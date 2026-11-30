@@ -43,9 +43,13 @@ def observed(panel: pd.DataFrame, macro: pd.DataFrame) -> pd.DataFrame:
     return rows[["cd_cvm", "quarter", "s", "y", "z"]].reset_index(drop=True)
 
 
-def stated_exposure(profile: pd.DataFrame, statements: pd.DataFrame) -> pd.DataFrame:
-    """e = unswapped FX debt of the debt note / total assets at 2024 Q4, for usable profiles."""
-    usable = profile[profile["status"].isin(USABLE)][["cd_cvm", "ticker", "fx_debt_brl"]].copy()
+def stated_exposure(profile: pd.DataFrame, statements: pd.DataFrame, universe: pd.Series | None = None) -> pd.DataFrame:
+    """e = unswapped FX debt of the debt note / total assets at 2024 Q4, for the universe
+    companies with a usable profile (the debt profile also holds 1 company outside it)."""
+    usable = profile[profile["status"].isin(USABLE)]
+    if universe is not None:
+        usable = usable[usable["cd_cvm"].isin(universe)]
+    usable = usable[["cd_cvm", "ticker", "fx_debt_brl"]].copy()
     usable["fx_debt_brl"] = usable["fx_debt_brl"].fillna(0.0)
     assets = statements[statements["quarter"] == BALANCE_DATE].drop_duplicates("cd_cvm").set_index("cd_cvm")["total_assets"]
     usable["assets_2024"] = usable["cd_cvm"].map(assets)
@@ -134,7 +138,8 @@ def main() -> pd.DataFrame:
     panel = pd.read_csv(DATA_DIR / "filed_panel.csv", parse_dates=["quarter"])
     macro = pd.read_csv(DATA_DIR / "macro_quarterly.csv", parse_dates=["quarter"])
     statements = pd.read_csv(DATA_DIR / "cvm_quarterly.csv", parse_dates=["quarter"])
-    exposure = stated_exposure(pd.read_csv(DATA_DIR / "debt_profile.csv"), statements)
+    universe = pd.read_csv(DATA_DIR / "universe.csv")["cd_cvm"]
+    exposure = stated_exposure(pd.read_csv(DATA_DIR / "debt_profile.csv"), statements, universe)
     rows = observed(panel, macro)
     table = report(rows, exposure)
     validation, result = validate(rows, exposure)

@@ -73,3 +73,9 @@ def test_shrinkage_pulls_noisy_gaps_toward_0():
 ])
 def test_classes(gap, se, n, expected):
     assert hg.classify(gap, se, n) == expected
+
+
+def test_only_universe_companies_are_used():
+    _, _, profile, statements = built(firms=4)
+    exposure = hg.stated_exposure(profile, statements, pd.Series([0, 1, 2]))
+    assert set(exposure["cd_cvm"]) == {0, 1, 2}
