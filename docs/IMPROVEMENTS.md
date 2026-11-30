@@ -617,3 +617,13 @@ The owner chose to measure the hedge gap against each company's own stated FX se
 - **Usable for a test:** 25 companies with a net figure (dollar or all currencies), high or medium confidence, and a verified quote. 10 more have partial tables (for example only derivatives), 8 give no dollar-rise scenario, 3 are low confidence.
 - Only a few companies state an effect on equity, so the equity half of the hedge gap is thin.
 
+**Step 8 test rule, fixed before any 2025 data was fetched** (`src/evaluation/stated_sensitivity_test.py`)
+- Companies: the 24 in `src/evaluation/stated_sensitivity_frozen.json`: the 25 usable companies minus CSN, excluded before any outcome because its reviewer found its scale doubtful (the amounts look like dollar notionals without the exchange rate). Suzano's figure is computed from 2 tables, and its derivative part is uncertain; it stays.
+- Frozen per company: the stated effect on the financial result per 1 % dollar rise, k_i = stated effect / stated rise (linear and symmetric: a fall gives the opposite sign); total assets at 2024 Q4; the normal financial result = the mean quarterly financial result of 2024.
+- Realized: the 2025 financial result (DRE 3.06, consolidated, or individual for a company that never files consolidated) of each quarter, from the 2025 ITR filings: Q1 = its year to date, Q2 and Q3 = the filed 3-month value. Abnormal result a_iq = realized - normal.
+- Prediction: p_iq = k_i × (100 × s_q), where s_q is the quarter-end PTAX move (SGS series 1, last value of the quarter). Both a and p are divided by total assets at 2024 Q4.
+- **Power rule, applied to PTAX before any company data:** the test runs only if the root mean square of s over the test quarters is at least 5 %. Test quarters start as 2025 Q1 to Q3; if the rule fails, add 2025 Q4 (from the DFP 2025) and then 2026 Q1 to Q3, in order, until it holds. If it still fails, the result is "inconclusive" and no company data is fetched.
+- **Pass** only if both: (1) skill = 1 - Σ(a - p)² / Σa² ≥ 10 % over all company-quarters; (2) the Spearman correlation of p and a over all company-quarters ≥ 0.2. At least 20 companies must be scored.
+- Reported without a verdict: the hedge gap per company (realized slope of a on 100 × s, over k_i), and the equity effect for the companies that state one.
+- The 2025 filings are downloaded once; their sha256 is recorded; the test runs once.
+
