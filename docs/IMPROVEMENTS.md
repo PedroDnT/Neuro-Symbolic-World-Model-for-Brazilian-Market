@@ -16,7 +16,7 @@ Background: `docs/network_panel.md`.
 | 6 | Contagion capacity bound for 4 historical shock sizes | done, corrected after RE3 | `python -m src.evaluation.contagion_bound` (`data/contagion_bound.csv`). The first run ("at most about 15 %") was wrong: a bug gave companies with negative equity no distress. Corrected worst case: the second round is **25 % to 53 %** of the direct loss (registered FX rule), about 14 % if companies insolvent before the shock pass on nothing. 2 or 3 links drive it. See "Step 6 result". |
 | RE3 | Re-evaluation of steps 5-6 | done | Step 5 cancellation: pass (2 of 2). Step 6: fail on the claim (2 of 2), then corrected. Verdicts and changes below. |
 | 7 | Hedge gap for credit analysts (method and pass rule below, fixed before the run) | **failed; method does not measure a hedge gap** | Validation failed (skill -1.0 %). RE4: 7 of the 9 named classes come from the method or the data, not from hedges (see "RE4"). Only Suzano and BRF are real, and neither is hidden. The blind 2025 test is not run on this method. |
-| 8 | Stated FX sensitivity (IFRS 7 tables) and a blind 2025 test of the hedge gap | extraction and review done; test not yet registered | 100 companies extracted (US$ 3.94; total spent US$ 26.02, cap raised to US$ 30 by the owner). 46 gave rows; the first pass was right for 22 of 46. A review read every table: 25 companies have a net dollar figure with a verified quote (`src/extraction/fx_sensitivity_reviewed.json`). |
+| 8 | Stated FX sensitivity (IFRS 7 tables) and a blind 2025 test of the hedge gap | **blind test failed** | 25 companies usable after review; 24 tested. Skill -1.8 % (rule: 10 %), rank correlation 0.15 (rule: 0.2). Large exposures held at 1 to 2 times the stated size; small ones are noise. See "Step 8 result". |
 
 ## Kill rules, fixed before the runs
 
@@ -626,4 +626,22 @@ The owner chose to measure the hedge gap against each company's own stated FX se
 - **Pass** only if both: (1) skill = 1 - Σ(a - p)² / Σa² ≥ 10 % over all company-quarters; (2) the Spearman correlation of p and a over all company-quarters ≥ 0.2. At least 20 companies must be scored.
 - Reported without a verdict: the hedge gap per company (realized slope of a on 100 × s, over k_i), and the equity effect for the companies that state one.
 - The 2025 filings are downloaded once; their sha256 is recorded; the test runs once.
+
+## Step 8 result, 2026-11-30
+
+**Power rule:** the PTAX moves of 2025 Q1 to Q3 were -7.3 %, -5.0 % and -2.5 % (root mean square 5.29 % ≥ 5 %), so the test ran on these 3 quarters. `itr_cia_aberta_2025.zip` sha256 `478914e836f8d22f36612ce998d6450113b002caad91b1c3a0fe8280f7dccb2c`, downloaded and run once.
+
+**Verdict, as registered: failed.** Skill -1.8 % (rule: at least 10 %); Spearman 0.15 (rule: at least 0.2); 24 companies, 72 company-quarters.
+
+**Hedge gap per company (descriptive, no verdict).** Realized effect on the financial result per 1 % dollar rise, over the stated one:
+
+| Group | Companies (realized / stated) |
+|---|---|
+| Large stated exposure, same sign | Braskem 1.09, Usiminas 1.10, Ultrapar 1.49, Taurus 1.77, Suzano 1.82, Petrobras 1.94 |
+| Stated effect small or 0; realized dominated by other moves | Americanas, CCR, Cemig, Copel, Equatorial, Neoenergia, Oi, Vivo, Taesa, Hypera and others |
+| Opposite sign with a material statement | Klabin (stated gain from hedge accounting; realized loss), Light |
+
+**Why the test failed (a design weakness, found after the result).** In 2025 the dollar fell in all 3 quarters while the SELIC rate rose from 12.25 % to 15 %. The "normal" level was each company's 2024 mean, so higher interest costs look like a reaction to the falling dollar. Step 7 removed the common move of each quarter; step 8 did not. With 3 moves of the same sign, the FX effect cannot be separated from that trend. Oi and Americanas add restructuring noise again.
+
+**What it shows.** For the 6 largest stated exposures, the statement predicted the direction, and the realized effect was 1 to 2 times the stated one: these companies understated their FX sensitivity, or other exposures (for example leases) are outside the table. This is a description of 3 quarters, not a tested claim.
 
