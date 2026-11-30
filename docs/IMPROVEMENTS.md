@@ -15,7 +15,7 @@ Background: `docs/network_panel.md`.
 | 5 | If step 3 passes: the stress engine uses the fitted signed layer; score the 2025 filings frozen | **cancelled** (step 3 failed) | The README states the result with the wording that RE2 corrected. |
 | 6 | Contagion capacity bound for 4 historical shock sizes | done, corrected after RE3 | `python -m src.evaluation.contagion_bound` (`data/contagion_bound.csv`). The first run ("at most about 15 %") was wrong: a bug gave companies with negative equity no distress. Corrected worst case: the second round is **25 % to 53 %** of the direct loss (registered FX rule), about 14 % if companies insolvent before the shock pass on nothing. 2 or 3 links drive it. See "Step 6 result". |
 | RE3 | Re-evaluation of steps 5-6 | done | Step 5 cancellation: pass (2 of 2). Step 6: fail on the claim (2 of 2), then corrected. Verdicts and changes below. |
-| 7 | Hedge gap for credit analysts (method and pass rule below, fixed before the run) | pending | |
+| 7 | Hedge gap for credit analysts (method and pass rule below, fixed before the run) | **validation failed**; classes are description only | `python -m src.evaluation.hedge_gap` (`data/hedge_gap.csv`, `data/hedge_gap_validation.csv`). 84 companies: 5 hidden exposure, 13 offset, 59 consistent, 7 too few quarters. Out-of-sample skill -0.1 %, 2024 Q2 negative. 2 restructuring gains (Oi, Americanas) decide the pooled score. See "Step 7 result". |
 
 ## Kill rules, fixed before the runs
 
@@ -452,4 +452,32 @@ The owner found the conclusion of steps 1-6 irrelevant ("the ranking follows lev
 - **Pass** only if all are true: (1) the pooled out-of-sample skill of "note + gap" over "note only" (1 - SSE ratio) is at least 10 %; (2) it is positive in both test quarters with a dollar move above 10 % (2024 Q2 and 2024 Q4); (3) at least 50 companies are scored.
 - If the validation fails, the class list is reported as description of 2019-2024 only, with no claim that it predicts.
 - Limit: the stated exposure is a 2024 snapshot; earlier quarters are judged against it.
+
+## Step 7 result, 2026-11-30
+
+**Validation, as registered: failed.** Pooled skill -0.1 % (rule: at least 10 %); 2024 Q2 -6.5 %, 2024 Q4 +54.8 % (rule: both positive); 75 companies. So the classes below are a description of 2019-2024 only, with no claim that they predict.
+
+| Test quarter | Companies | s | Skill of note + gap over note only |
+|---|---|---|---|
+| 2023 Q1 | 74 | -2.6 % | +2.7 % |
+| 2023 Q2 | 74 | -5.1 % | +20.0 % |
+| 2023 Q3 | 75 | +3.9 % | +19.1 % |
+| 2023 Q4 | 73 | -3.3 % | +4.8 % |
+| 2024 Q1 | 75 | +3.2 % | +18.1 % |
+| 2024 Q2 | 74 | +11.3 % | -6.5 % |
+| 2024 Q3 | 73 | -2.0 % | -0.1 % |
+| 2024 Q4 | 71 | +13.7 % | +54.8 % |
+
+**Why it failed.** 2 rows hold most of the pooled squared error: Oi 2024 Q2 (financial result +R$ 15.6 bn, 60 % of its assets) and Americanas 2024 Q3 (about 60 % of its assets). Both are debt-restructuring gains in judicial recovery, booked in the financial result. They are real filed values, not data errors, and they are not FX effects. The method had no rule for them.
+
+**Exploratory (chosen after the result; it cannot change the verdict).** Without the 6 companies with negative equity at some point in 2019-2024 (Braskem, Oi, Americanas, Minerva and 2 others): skill +40.5 %, 8 of 8 test quarters won, 2024 Q2 +61 %, 2024 Q4 +59 %, 70 companies. Without only Oi and Americanas: skill +36.4 %, 8 of 8.
+
+**Classes (2019 Q1 to 2024 Q4, description only).** Extra loss for a 10 % dollar rise, beyond the debt note, in R$ million:
+
+| Class | Companies (extra loss per 10 % dollar rise, R$ mn) |
+|---|---|
+| Hidden exposure | Petrobras (40,576), Suzano (3,978), Usiminas (463), SLC Agrícola (440), Cemig (369) |
+| Offset (loses less than its note) | JBS (-7,975), Vale (-5,574), Embraer (-1,576), BRF (-813), Klabin (-717), Iochpe-Maxion (-373), WEG (-348), Hypera (-148), Hapvida (-226), MRV (-209), Marcopolo (-106), Camil (-104), Mahle Metal Leve (-64) |
+
+Possible reasons, not tested: leases in dollars are not in the debt note (Petrobras, airlines); derivatives on export revenue go through the financial result (SLC Agrícola); intercompany loans to foreign subsidiaries put FX in the parent's result and the offset in translation (Petrobras, JBS); dollar cash and receivables (Embraer, WEG).
 
