@@ -16,6 +16,7 @@ Background: `docs/network_panel.md`.
 | 6 | Contagion capacity bound for 4 historical shock sizes | done, corrected after RE3 | `python -m src.evaluation.contagion_bound` (`data/contagion_bound.csv`). The first run ("at most about 15 %") was wrong: a bug gave companies with negative equity no distress. Corrected worst case: the second round is **25 % to 53 %** of the direct loss (registered FX rule), about 14 % if companies insolvent before the shock pass on nothing. 2 or 3 links drive it. See "Step 6 result". |
 | RE3 | Re-evaluation of steps 5-6 | done | Step 5 cancellation: pass (2 of 2). Step 6: fail on the claim (2 of 2), then corrected. Verdicts and changes below. |
 | 7 | Hedge gap for credit analysts (method and pass rule below, fixed before the run) | **failed; method does not measure a hedge gap** | Validation failed (skill -1.0 %). RE4: 7 of the 9 named classes come from the method or the data, not from hedges (see "RE4"). Only Suzano and BRF are real, and neither is hidden. The blind 2025 test is not run on this method. |
+| 8 | Stated FX sensitivity (IFRS 7 tables) and a blind 2025 test of the hedge gap | extraction and review done; test not yet registered | 100 companies extracted (US$ 3.94; total spent US$ 26.02, cap raised to US$ 30 by the owner). 46 gave rows; the first pass was right for 22 of 46. A review read every table: 25 companies have a net dollar figure with a verified quote (`src/extraction/fx_sensitivity_reviewed.json`). |
 
 ## Kill rules, fixed before the runs
 
@@ -606,4 +607,13 @@ Possible reasons, not tested: leases in dollars are not in the debt note (Petrob
 | Data defects: Usiminas currency; 6 companies with `fx_check = fx_lines_missing` (Axia/Eletrobras, Randon, Oi, Frasle, Sabesp, Schulz) and 12 profiles with `sum_over_filed` outside 0.8 to 1.25 pass the "usable" status | Recorded. Not fixed here; proposed as separate work. |
 | The exploratory +33 % depends on the exact exclusion wording (+4.4 % with "negative equity at 2024 Q4") and on 3 companies (64 % of the gain) | Recorded. It comes from persistent accounting structure, so it is not evidence of a hedge gap. |
 | Blind 2025 test design (freeze predictions, fetch PTAX first, power rule, keep 2019-2024 rows unchanged) | Not run: a test of this method would confirm accounting structure, not hedges. Kept here for a redesigned method. |
+
+## Step 8: stated FX sensitivity, 2026-11-30
+
+The owner chose to measure the hedge gap against each company's own stated FX sensitivity, reported as 2 numbers (financial result and equity; see `CONTEXT.md`), and approved a pilot, then a full run with the cap raised to US$ 30.
+
+- **Extraction** (`python -m src.extraction.pipeline --tasks fx_sensitivity`): 100 companies, US$ 3.94 with the pilot. 74 had sensitivity pages, 46 gave at least 1 row (259 rows), 25 had no sensitivity pages, 1 failed.
+- **Review** (6 independent checkers read the full tables of the 46): the first pass was right for only 22 of 46 (sub-lines instead of totals, wrong columns, missing scenario size or unit). Each company now has 1 reviewed figure: the net effect of a stated dollar rise, its size against the 31/12/2024 rate, unit, sign, quote and confidence. Code found 44 of 46 quotes in the source pages (Gerdau and Metalúrgica Gerdau: lines joined with "|").
+- **Usable for a test:** 25 companies with a net figure (dollar or all currencies), high or medium confidence, and a verified quote. 10 more have partial tables (for example only derivatives), 8 give no dollar-rise scenario, 3 are low confidence.
+- Only a few companies state an effect on equity, so the equity half of the hedge gap is thin.
 
