@@ -31,5 +31,6 @@ def test_the_25_percent_is_not_read_as_an_amount():
 def test_pages_need_sensitivity_and_currency_words():
     pages = [Section("page 1", "Empréstimos em dólar e câmbio, sem análise."),
              Section("page 2", "Análise de sensibilidade de juros: CDI."),
+             Section("page 4", "Análise de sensibilidade: real frente ao dólar."),
              Section("page 3", TEXT + " moeda estrangeira")]
-    assert [p.location for p in locate_sensitivity_pages(pages)] == ["page 3"]
+    assert {p.location for p in locate_sensitivity_pages(pages)} == {"page 3", "page 4"}
