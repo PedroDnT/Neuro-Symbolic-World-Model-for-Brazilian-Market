@@ -15,7 +15,7 @@ Background: `docs/network_panel.md`.
 | 5 | If step 3 passes: the stress engine uses the fitted signed layer; score the 2025 filings frozen | **cancelled** (step 3 failed) | The README states the result with the wording that RE2 corrected. |
 | 6 | Contagion capacity bound for 4 historical shock sizes | done, corrected after RE3 | `python -m src.evaluation.contagion_bound` (`data/contagion_bound.csv`). The first run ("at most about 15 %") was wrong: a bug gave companies with negative equity no distress. Corrected worst case: the second round is **25 % to 53 %** of the direct loss (registered FX rule), about 14 % if companies insolvent before the shock pass on nothing. 2 or 3 links drive it. See "Step 6 result". |
 | RE3 | Re-evaluation of steps 5-6 | done | Step 5 cancellation: pass (2 of 2). Step 6: fail on the claim (2 of 2), then corrected. Verdicts and changes below. |
-| 7 | Hedge gap for credit analysts (method and pass rule below, fixed before the run) | **validation failed**; classes are description only | `python -m src.evaluation.hedge_gap` (`data/hedge_gap.csv`, `data/hedge_gap_validation.csv`). 83 universe companies: 5 hidden exposure, 12 offset, 59 consistent, 7 too few quarters. Out-of-sample skill -1.0 %, 2024 Q2 negative. 2 restructuring gains (Oi, Americanas) decide the pooled score. See "Step 7 result". |
+| 7 | Hedge gap for credit analysts (method and pass rule below, fixed before the run) | **failed; method does not measure a hedge gap** | Validation failed (skill -1.0 %). RE4: 7 of the 9 named classes come from the method or the data, not from hedges (see "RE4"). Only Suzano and BRF are real, and neither is hidden. The blind 2025 test is not run on this method. |
 
 ## Kill rules, fixed before the runs
 
@@ -484,4 +484,126 @@ A first run included Hidrovias do Brasil, which is in the debt profile but outsi
 | Offset | JBS (-7,975), Vale (-5,574), Embraer (-1,576), BRF (-813), Klabin (-717), Iochpe-Maxion (-373), WEG (-348), MRV (-209), Hypera (-148), Marcopolo (-106), Copasa (-104), Mahle Metal Leve (-64) |
 
 Possible reasons, not tested: leases in dollars are not in the debt note (Petrobras); derivatives on export revenue go through the financial result (SLC Agrícola); intercompany loans to foreign subsidiaries put FX in the parent's result and the offset in translation (Petrobras, JBS); dollar cash and receivables (Embraer, WEG).
+
+### RE4 (step 7), 2026-11-30
+
+3 fresh reviewers, each with a different focus, with the instruction to treat the author's interpretation as a claim to test. **Verdicts, word for word:**
+
+**Reviewer 1 (focus: code against the method)** (blockers: 0)
+
+> **Verdict: the code follows the registered method, and the registered FAIL holds and reproduces** (pooled skill -1.03 %, 2024 Q2 -7.2 %, 2024 Q4 +50.8 %, 74 firms). There are no blockers. The author's diagnosis is right in substance but imprecise, and 2 data defects weaken the class list. Outputs are byte-identical on re-run, and all 11 tests pass.
+>
+> **Checked and matching the method:** commit order (method 98dd3c5 and ef386c5, then code a240dc2, then result e088b05); rows rule (suspect_q and NaN hedge dropped); quarter median over all panel rows (375-559 per quarter, non-universe firms included); benchmark sign -e·s; HC1 slope with intercept (matches the matrix formula); classes; shrinkage (τ²=0.00935, ddof choice immaterial); train/test split; event quarters (|s|>10 % picks exactly 2024 Q2 and Q4); 50-firm floor; 83 universe firms.
+>
+> **should-fix: the diagnosis wording.** The two rows hold 88.5 % of the note-only SSE, but only Oi decides the result:
+> - Oi 2024 Q2 adds +0.0338 to SSE(both), against a net total of +0.0086.
+> - Americanas 2024 Q3 adds only +0.0009; it mostly inflates the denominator.
+> - Dropping Oi's row alone gives 5.4 % (still a fail) and moves 2024 Q2 to +41 %. Dropping both rows gives 27.2 %.
+> - Fix: say that Oi alone flips the sign and the event quarter, and that both rows are needed to clear 10 %.
+>
+> **Raw filings confirm the two values.** ITR 2024 consolidated, 3-month figures:
+> - Oi: 3.06 = +15.645 bn, of which 3.06.01 financial income is 17.707 bn.
+> - Americanas: 3.06 = +14.159 bn, of which 3.06.01 is 15.249 bn.
+> - Restructuring as the cause fits net income (15.06 bn and 10.28 bn), but the CSVs cannot show the notes.
+> - Americanas also has R$ 1.349 bn of "hedge" OCI in that quarter, on a line labelled "Hedge de fluxo de caixa de controladas", while s was -2 %. That is not an FX hedge effect.
+>
+> **should-fix: Oi's stated exposure is an extraction defect.** In debt_profile Oi has fx_debt_brl=0 with fx_check=fx_lines_missing, while its filed FX loans are R$ 10.85 bn (55 % of 2024 assets). Its train gap of -0.256 therefore mostly measures debt the note missed, not a hedge gap. The status=ok rule lets in all 6 universe firms flagged fx_lines_missing: ELET3, RAPT4, OIBR3, FRAS3, SBSP3, SHUL4. Fix: record this, and in any new registered step exclude these firms or use the filed split.
+>
+> **should-fix: class labels can mislead a credit analyst.** 3 of the 5 "hidden exposure" firms have e=0:
+> - Cemig filed FX loans of R$ 5.8-7.8 bn in 2018-2022 and R$ 0 at 2024 Q4. The debt was repaid, so this is the 2024-snapshot limit, not hidden exposure.
+> - Usiminas' 2024 note was extracted only as a rate table (FIXED R$ 2.73 bn, CDI R$ 4.04 bn), so its currency is unknown.
+> - SLC files no FX split.
+> - Fix: flag e=0 and snapshot-change firms in the class table.
+>
+> **note: two unregistered implementation choices, both immaterial.**
+> - Training gaps need at least 12 quarters (this drops PTBL3, MILS3, PGMN3).
+> - Firms with no training gap (14443) are not scored.
+> - Scoring all 78 firms with shrunk=0 gives -1.06 %, the same verdict.
+> - The extra row filters (4 rows with no financial result, 69 with no lagged assets) are needed to compute y.
+>
+> **note: the exploratory numbers reproduce, and they are correctly labelled.**
+> - The 6 negative-equity firms are confirmed from the panel. Removing them gives +33.5 % with 69 firms, 8 of 8 quarters won, 2024 Q2 +55 % and Q4 +54 %. The +33.5 % needs them removed from the median too; keeping them in the median gives 33.6 %.
+> - Removing Oi and Americanas as whole firms gives +30.4 %, 8 of 8.
+> - The filter was chosen after the result, and 4 of the 6 firms play no part in the failure. It cannot change the verdict.
+>
+> **note: the registration was self-certified within 4 minutes.** The order is correct. The Hidrovias fix (c9a81eb) came after the result, but it applies the registered universe rule and leaves the verdict unchanged.
+>
+> **note: test gaps.** No test covers the suspect or NaN-hedge exclusion, the all-panel median, or the training filter.
+>
+> Scratch scripts: /tmp/claude-0/-home-user/5b8bca33-e002-5f72-9136-8e92e0ffce78/scratchpad/re4/check1.py and /tmp/claude-0/-home-user/5b8bca33-e002-5f72-9136-8e92e0ffce78/scratchpad/re4/check2.py
+
+**Reviewer 2 (focus: the named companies, against the raw filings)** (blockers: 2)
+
+> **Verdict: the registered result stands. The validation failed, and that reproduces (11 tests pass, classes match `data/hedge_gap.csv`). But 7 of the 9 named classes come from the method or the data, not from credit findings. Only Suzano and BRF describe something real, and neither is hidden.** All re-runs below are exploratory and change no registered verdict.
+>
+> **Blocker 1: Usiminas is a data error.** The extractor read the rate table (DFP 2024 p.76, "Pré-fixada 2.727.120") as FIXED. The currency table on p.75 says "Dólar norte-americano 2.727.120". With e = 0.068, the gap is -0.048: consistent with the note. Fix: cross-check the indexer against the currency table.
+>
+> **Blocker 2: the benchmark assumes a BRL functional currency, and the observed side counts hedge OCI but not translation.**
+> - **Petrobras.** The debt note covers finance debt only (R$ 143 bn; `sum_over_filed` 0.38, yet status ok). R$ 230 bn of leases are left out, and the parent owes about R$ 441 bn to subsidiaries whose currency is the dollar (individual R$ 585 bn vs consolidated). Its own table (p.202) shows R$ 706 bn of dollar liabilities, US$ 65.9 bn of them designated as hedges of future exports. So the R$ 40.6 bn is the right size for the gross pre-tax accounting hit, but it is not an economic loss. In 2024 (dollar +27.9 %), P&L FX -60.9 bn, hedge OCI -69.3 bn, translation +81.8 bn and tax +44 bn net to about -R$ 4 bn of equity. Adding translation and OCI tax gives a gap of -0.008: consistent.
+> - **JBS, Vale, Embraer.** The dollar debt sits in units whose currency is the dollar, and Embraer reports in dollars. JBS's own net exposure is +R$ 6.3 bn, long the dollar. Measured with the filed foreign-currency debt quarter by quarter, JBS is consistent (g = -0.045).
+> - Fix: measure exposure in each unit's own currency (the companies' sensitivity tables give it), or add translation.
+>
+> **Should-fix**
+> - **SLC Agrícola:** the -0.255 comes entirely from cash-flow hedges on sales (selling dollars forward) in OCI. The financial-result slope is 0.000. This is a hedge of a long-dollar business, not hidden debt. The author's reason ("through the financial result") is wrong.
+> - **Cemig:** e = 0 only because the Eurobond was repaid in December 2024. With the filed foreign-currency debt per quarter (e 0.03 to 0.17), g = +0.049: consistent. Fix: use exposure that varies over time.
+> - **Suzano:** real accounting exposure. There is no hedge accounting, so revenue collars and forwards (US$ 7.4 bn notional, fair value -R$ 4.7 bn) and the swaps that turn debt into dollars (82 % to 90 % of debt in dollars) all go through the financial result. It is disclosed, and it offsets dollar revenue. The R$ 4.0 bn is plausible, and it is cash at settlement.
+> - **BRF:** the offset is real and disclosed: dollar cash of 4.3 bn and receivables of 6.2 bn against 9.7 bn of loans leave a net R$ 0.2 bn. Net-investment hedge losses are counted without the translation they offset (small).
+> - **Usable rule:** 12 profiles marked usable have `sum_over_filed` below 0.8 or above 1.25. Flag them.
+>
+> **Credit conclusions**
+> - Petrobras: no hidden risk. Watch the leases (R$ 230 bn) as debt.
+> - Suzano: the financial result swings with the dollar because of its revenue hedges; check liquidity at settlement.
+> - Usiminas and Cemig: consistent with their notes.
+> - SLC: hedged.
+> - JBS, Vale, Embraer: the dollar debt is serviced by dollar cash flows; this is not an offset.
+> - BRF: genuinely offset.
+>
+> Scripts are in /tmp/claude-0/-home-user/5b8bca33-e002-5f72-9136-8e92e0ffce78/scratchpad/re4/.
+
+**Reviewer 3 (focus: a blind 2025 test)** (blockers: 2)
+
+> **Verdict: a blind 2025 test is feasible and worth running, but not with the code as it stands. Two blockers. The author's exploratory +33.5 % is fragile, so a 2025 pass would support a narrow claim.** The registered verdict (fail, skill -1.0 %) reproduces exactly. The method text (00:29) was committed before the code (00:31) and before the result (00:32).
+>
+> **B1 (blocker): with no large dollar move, the test fails automatically.** In `validate`, `event_skill_positive` requires `len(events) > 0`. I checked this: with no quarter above 10 %, the verdict is a fail whatever the skill. Fix: if no test quarter moves more than 10 %, criterion (2) becomes "skill > 0 in the quarter with the largest |s|".
+>
+> **B2 (blocker): rebuilding the data would change the 2019-2024 training rows.** `unit_fixes` uses the 2024 comparatives inside the 2025 ITR. In `filed_panel._scopes`, a company that first files consolidated statements in 2025 would lose its earlier individual-statement rows. Fix:
+> - Set `ITR_YEARS = range(2011, 2026)` and `fetch_macro END = "2025-09-30"`.
+> - Write the new build to separate files (`*_2025.csv`).
+> - Assert that rows up to 2024 match the committed files (md5 of filed_panel ecd4393a…, of macro b3bcda0b…). Take only the 2025 rows from the new build.
+> - Keep `universe.csv`, `debt_profile.csv` and the 2024 Q4 balance date unchanged.
+>
+> **S1 (should-fix): the negative-equity exclusion depends on its exact wording.** The author's rule, "equity ≤ 0 in any quarter of 2019-2024", drops AMER3, BEEF3, BRKM5, ETER3, OIBR3 and TASA4, and gives +33.6 %. A close variant, "equity ≤ 0 at 2024 Q4" (drops only BRKM5 and OIBR3), gives +4.4 %, a fail. Fix: register the author's rule word for word, with the 6 names listed, and propose no new variant. It uses only data from before 2025, so it is ex-ante for the 2025 test. Report the full population as a secondary result with no verdict. State in the claim that distressed companies, the ones credit analysts care most about, are out of scope.
+>
+> **S2 (should-fix): the exploratory skill comes from a few companies.** Petrobras, JBS and SLC give 64 % of the gain. Without the top 5 contributors the skill is +8.9 %. Fix: also report the skill without the top 3 contributors (a secondary result).
+>
+> **S3 (should-fix): power, exploratory, from a bootstrap of the 2019-2024 fit.**
+>
+> | \|s\| per quarter | P(pass), gaps persist fully | P(pass), half persist |
+> |---|---|---|
+> | 2 % | 0 | 0 |
+> | 5 % | 0.97 | 0.04 |
+>
+> A gap at half strength gives about 0 skill. The local data stop at 2024 Q4 (PTAX 6.1923), so the 2025 PTAX moves are unknown to me.
+>
+> **Proposed rule for the 2025 test:**
+> - Freeze the predictions first: fit the shrunk g_i on 2019 Q1-2024 Q4 and commit them, with e_i and the exclusion list, before any download.
+> - Then fetch PTAX only. If the root mean square of s over 2025 Q1-Q3 is below 5 %, add later quarters in order (2025 Q4 from DFP 2025, then 2026 Q1-Q3 from ITR 2026) until it reaches 5 %. If it is still below at 2026 Q3, report "inconclusive". This uses no company outcome, so it is not tuning.
+> - Then download the ITR files, record their sha256, and run once.
+> - Pass: pooled skill ≥ 10 %, criterion (2) as fixed in B1, at least 50 companies scored.
+>
+> **N1 (note): is a 2025 pass meaningful?** Partly. The 2025 results are unseen, and the 2025 debt note is ex-ante (in the 2023-24 test it was not). But the exclusion rule was chosen after seeing 2023-24, from at least 2 variants. A pass would confirm one fixed rule for companies with positive equity, driven by a few companies. It would not confirm the class list.
+>
+> Scratch scripts: /tmp/claude-0/-home-user/5b8bca33-e002-5f72-9136-8e92e0ffce78/scratchpad/re4/a.py, /tmp/claude-0/-home-user/5b8bca33-e002-5f72-9136-8e92e0ffce78/scratchpad/re4/power.py, /tmp/claude-0/-home-user/5b8bca33-e002-5f72-9136-8e92e0ffce78/scratchpad/re4/conc.py
+
+**What changed because of it**
+
+| Finding | Change |
+|---|---|
+| The failed validation reproduces; Oi's row alone flips the sign and 2024 Q2, both rows are needed to clear 10 % | Recorded. The "Why it failed" paragraph above is read with this precision. |
+| 7 of 9 named classes are artefacts: Usiminas (extraction read the rate table, its R$ 2.7 bn is dollar debt), Petrobras, JBS, Vale, Embraer (dollar debt in units with a dollar functional currency; translation was not counted), SLC (hedges of export sales), Cemig (Eurobond repaid in December 2024, so the 2024 snapshot shows 0) | **The class list is withdrawn as a credit finding.** The step 7 method measures accounting structure, not hedge failure. With translation and its tax, Petrobras is consistent with its note (2024 equity effect about -R$ 4 bn). |
+| Only Suzano and BRF are real: Suzano's revenue collars and forwards (US$ 7.4 bn notional, no hedge accounting) go through its financial result, which matters for liquidity at settlement; BRF has a real offset from dollar cash and receivables | Kept as the 2 company notes of step 7. |
+| Petrobras: R$ 230 bn of leases sit outside the debt note | Recorded as a credit note: the leases should be treated as debt. |
+| Data defects: Usiminas currency; 6 companies with `fx_check = fx_lines_missing` (Axia/Eletrobras, Randon, Oi, Frasle, Sabesp, Schulz) and 12 profiles with `sum_over_filed` outside 0.8 to 1.25 pass the "usable" status | Recorded. Not fixed here; proposed as separate work. |
+| The exploratory +33 % depends on the exact exclusion wording (+4.4 % with "negative equity at 2024 Q4") and on 3 companies (64 % of the gain) | Recorded. It comes from persistent accounting structure, so it is not evidence of a hedge gap. |
+| Blind 2025 test design (freeze predictions, fetch PTAX first, power rule, keep 2019-2024 rows unchanged) | Not run: a test of this method would confirm accounting structure, not hedges. Kept here for a redesigned method. |
 
