@@ -15,6 +15,7 @@ Background: `docs/network_panel.md`.
 | 5 | If step 3 passes: the stress engine uses the fitted signed layer; score the 2025 filings frozen | **cancelled** (step 3 failed) | The README states the result with the wording that RE2 corrected. |
 | 6 | Contagion capacity bound for 4 historical shock sizes | done, corrected after RE3 | `python -m src.evaluation.contagion_bound` (`data/contagion_bound.csv`). The first run ("at most about 15 %") was wrong: a bug gave companies with negative equity no distress. Corrected worst case: the second round is **25 % to 53 %** of the direct loss (registered FX rule), about 14 % if companies insolvent before the shock pass on nothing. 2 or 3 links drive it. See "Step 6 result". |
 | RE3 | Re-evaluation of steps 5-6 | done | Step 5 cancellation: pass (2 of 2). Step 6: fail on the claim (2 of 2), then corrected. Verdicts and changes below. |
+| 7 | Hedge gap for credit analysts (method and pass rule below, fixed before the run) | pending | |
 
 ## Kill rules, fixed before the runs
 
@@ -429,4 +430,26 @@ After the merge of PR #8, the owner asked for suggestions and approved them as w
 4. **Product framing:** the README leads with the audited debt-exposure data set, then the dollar pass-through, then the contagion bound. The ranked engine comes last, as a leverage screen.
 
 The improvement line is closed. `/advisor` can be run by the owner on this file at any time.
+
+## Step 7: hedge gap for credit analysts (owner decision, 2026-11-30)
+
+The owner found the conclusion of steps 1-6 irrelevant ("the ranking follows leverage" is the obvious answer) and chose a question for a credit analyst: **does each company's filed financial result move with the dollar the way its debt note says it should?** A company that loses more than its stated unhedged FX debt implies has **hidden FX exposure** (incomplete swaps, or FX debt that the note does not show). A company that loses less has an **offset** (for example dollar cash or receivables).
+
+**Method, fixed before the first run** (`src/evaluation/hedge_gap.py`)
+- Companies: the universe companies with a usable debt profile (status ok, ok_no_stated_total or ok_filed_total in `data/debt_profile.csv`).
+- Stated exposure e_i = `fx_debt_brl` (unswapped foreign-currency debt in the 2024 debt note) / total assets at 2024 Q4. A company with 0 has e_i = 0.
+- Observed: y_iq = (fin_result_q + oci_hedge_q) / total_assets_lag, so that FX on debt designated as a hedge (which goes to other comprehensive income) also counts. Rows with `suspect_q` true or an unknown hedge class are left out.
+- Common moves (the interest rate cycle) are removed: z_iq = y_iq - the median of y over all panel rows of quarter q that meet the same rule.
+- Accounting benchmark: unhedged FX debt revalues fully, so the expected part is -e_i × s_q. The gap residual is r_iq = z_iq + e_i × s_q.
+- Hedge gap g_i: the least-squares slope of r_iq on s_q, with an intercept, and a heteroskedasticity-robust (HC1) standard error.
+- Classes, for a company with at least 12 quarters: **hidden exposure** when g_i ≤ -0.05 and t ≤ -2 (an extra loss of at least 0.5 % of assets for a 10 % dollar rise); **offset** when g_i ≥ +0.05 and t ≥ +2; else **consistent with the note**.
+- Report for each company: e_i, g_i, its standard error and t, the class, the number of quarters, and the extra loss in R$ for a 10 % dollar rise (g_i × total assets at 2024 Q4 × 0.10).
+
+**Validation, fixed before the first run.** The class list is useful only if the gap persists out of sample.
+- Fit g_i on 2019 Q1 to 2022 Q4; test on 2023 Q1 to 2024 Q4.
+- Shrink each g_i toward 0 by its reliability before the test: g_i × τ² / (τ² + se_i²), with τ² = max(0, variance of the g_i - mean of se_i²) over the companies (empirical Bayes).
+- Prediction for a test row: the quarter median + (-e_i × s_q) for "note only", and the same + shrunk g_i × s_q for "note + gap". Both use the same quarter median, so the comparison isolates the company-specific FX part.
+- **Pass** only if all are true: (1) the pooled out-of-sample skill of "note + gap" over "note only" (1 - SSE ratio) is at least 10 %; (2) it is positive in both test quarters with a dollar move above 10 % (2024 Q2 and 2024 Q4); (3) at least 50 companies are scored.
+- If the validation fails, the class list is reported as description of 2019-2024 only, with no claim that it predicts.
+- Limit: the stated exposure is a 2024 snapshot; earlier quarters are judged against it.
 
