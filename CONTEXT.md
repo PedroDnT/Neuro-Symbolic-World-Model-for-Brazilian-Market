@@ -28,6 +28,14 @@ _Avoid_: FX loans (alone)
 
 ## Outcomes
 
+**Stated FX sensitivity**:
+The effect of a stated change of the exchange rate on a company's profit and on its equity, as the company itself reports it in the sensitivity analysis of its financial statements.
+_Avoid_: FX exposure, hedge position (when this reported figure is meant)
+
+**Hedge gap**:
+For 1 shock quarter, the difference between the realized FX effect and the stated FX sensitivity scaled to the PTAX move, reported as 2 numbers: 1 on the financial result (the covenant and coverage view) and 1 on equity (the solvency view).
+_Avoid_: hedge failure, hidden exposure (until a test supports the claim)
+
 **Filed effect**:
 For 1 quarter, a company's financial result plus the translation and hedge results in its other comprehensive income, over its equity at the end of the quarter before.
 _Avoid_: equity effect, impact, loss (when this measure is meant)
