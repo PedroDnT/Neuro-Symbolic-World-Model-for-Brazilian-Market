@@ -37,7 +37,7 @@ EFFORT = os.environ.get("EXTRACTION_EFFORT", "medium")
 CAP_USD = float(os.environ.get("EXTRACTION_CAP_USD", "25"))
 # Reasoning tokens count against this limit. With 16,000 a long debt table was cut and
 # the reply could not be parsed.
-MAX_OUTPUT_TOKENS = 32_000
+MAX_OUTPUT_TOKENS = int(os.environ.get("EXTRACTION_MAX_OUTPUT_TOKENS", "32000"))
 TIMEOUT_SECONDS = 300.0
 # US$ for each 1 million tokens (input, output). Standard price of the model page,
 # read 2026-10-04. Cached input is billed lower, so this ledger can only overstate.

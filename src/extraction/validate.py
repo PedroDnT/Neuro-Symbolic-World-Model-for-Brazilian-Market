@@ -89,3 +89,18 @@ def validate_debt(extraction: dict, sections: list[dict]) -> tuple[list[dict], l
         return None
 
     return _check(extraction["slices"], sections, extra)
+
+
+def validate_sensitivity(extraction: dict, sections: list[dict]) -> tuple[list[dict], list[dict]]:
+    """An effect must be 1 of the numbers of its own quote (the sign is read from the item, not the quote)."""
+    def extra(item: dict) -> str | None:
+        effects = [item.get("effect_on_profit"), item.get("effect_on_equity")]
+        if all(effect is None for effect in effects):
+            return "no effect given"
+        numbers = quote_numbers(item["quote"])
+        for effect in effects:
+            if effect is not None and not any(abs(abs(effect) - n) <= RELATIVE_TOLERANCE * max(1.0, n) for n in numbers):
+                return "effect not in quote"
+        return None
+
+    return _check(extraction["scenarios"], sections, extra)

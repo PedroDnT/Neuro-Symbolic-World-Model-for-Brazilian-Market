@@ -6,6 +6,7 @@ Graph:  fetch -> locate -> extract -> validate -> write
 Tasks:
     suppliers  FRE 2021, section 7  -> named suppliers and customers
     debt       DFP 2024, notes      -> debt by interest-rate indexer, with lenders
+    fx_sensitivity  DFP 2024, notes -> the stated exchange-rate sensitivity scenarios
 
 Outputs:
     data/extracted_facts.jsonl  1 line for each kept fact, with its quote and document
@@ -34,8 +35,10 @@ from src.extraction import llm, sources, validate
 from src.extraction.schemas import (
     COUNTERPARTY_INSTRUCTIONS,
     DEBT_INSTRUCTIONS,
+    FX_SENSITIVITY_INSTRUCTIONS,
     CounterpartyExtraction,
     DebtExtraction,
+    SensitivityExtraction,
 )
 
 TASKS = {
@@ -56,6 +59,15 @@ TASKS = {
         "items": "slices",
         "kind": "indexer",
         "check": validate.validate_debt,
+    },
+    "fx_sensitivity": {
+        "doc": "dfp",
+        "year": 2024,
+        "schema": SensitivityExtraction,
+        "instructions": FX_SENSITIVITY_INSTRUCTIONS,
+        "items": "scenarios",
+        "kind": "currency",
+        "check": validate.validate_sensitivity,
     },
 }
 MAX_ATTEMPTS = 2
@@ -94,6 +106,8 @@ def locate_node(state: State) -> dict:
     path = Path(state["document"]["path"])
     if state["task"] == "suppliers":
         found = sources.locate_supplier_sections(sources.fre_sections(path))
+    elif state["task"] == "fx_sensitivity":
+        found = sources.locate_sensitivity_pages(sources.dfp_pages(path))
     else:
         found = sources.locate_debt_pages(sources.dfp_pages(path))
     if not found:
