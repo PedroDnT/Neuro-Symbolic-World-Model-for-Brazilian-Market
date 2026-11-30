@@ -442,7 +442,7 @@ The owner found the conclusion of steps 1-6 irrelevant ("the ranking follows lev
 - Common moves (the interest rate cycle) are removed: z_iq = y_iq - the median of y over all panel rows of quarter q that meet the same rule.
 - Accounting benchmark: unhedged FX debt revalues fully, so the expected part is -e_i × s_q. The gap residual is r_iq = z_iq + e_i × s_q.
 - Hedge gap g_i: the least-squares slope of r_iq on s_q, with an intercept, and a heteroskedasticity-robust (HC1) standard error.
-- Classes, for a company with at least 12 quarters: **hidden exposure** when g_i ≤ -0.05 and t ≤ -2 (an extra loss of at least 0.5 % of assets for a 10 % dollar rise); **offset** when g_i ≥ +0.05 and t ≥ +2; else **consistent with the note**.
+- Classes, fitted on 2019 Q1 to 2024 Q4, for a company with at least 12 quarters in that window: **hidden exposure** when g_i ≤ -0.05 and t ≤ -2 (an extra loss of at least 0.5 % of assets for a 10 % dollar rise); **offset** when g_i ≥ +0.05 and t ≥ +2; else **consistent with the note**.
 - Report for each company: e_i, g_i, its standard error and t, the class, the number of quarters, and the extra loss in R$ for a 10 % dollar rise (g_i × total assets at 2024 Q4 × 0.10).
 
 **Validation, fixed before the first run.** The class list is useful only if the gap persists out of sample.
