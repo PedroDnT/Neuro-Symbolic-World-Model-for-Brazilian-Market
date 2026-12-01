@@ -184,3 +184,5 @@ Events of any cause count. The events where the notice cites the exchange rate a
 3. Every number, quote and document link is kept in `docs/deep_study/validation_2015_2020/`.
 
 **Known limits, stated before the result.** About 64 company-shocks give low power: a true risk ratio of 2 can still fail the Fisher test. The 2 shocks share companies, so they are not fully independent. The universe is today's 100 largest companies, so firms that failed and left the market before 2024 are missing (survivor bias against the method).
+
+**Change before extraction, 2026-12-01.** The dry run (no model call) found no sensitivity page for Sabesp in either year. Its FX scenario table is on a page with the words "cenário provável" but not "sensibilidade". The page search now accepts either term. This widens the search for every company; it does not change the rule, the flags or the pass test. The 2024 extraction of step 8 used the narrower search and is not run again.

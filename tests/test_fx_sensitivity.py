@@ -49,3 +49,9 @@ def test_the_older_tasks_use_the_version_received_by_the_information_date(monkey
     task = pipeline.TASKS["fx_sensitivity_2019"]
     assert task["year"] == 2019 and task["received_by"] == "2020-05-31"
     assert "2019 financial statements" in task["instructions"] and "2024" not in task["instructions"]
+
+
+def test_a_scenario_table_without_the_word_sensitivity_is_found():
+    page = Section("DFP 2014, page 114", "Dólar (perda) (73.875) (1.676.885) Para o cenário provável em moeda estrangeira foi considerada a taxa de câmbio média")
+    other = Section("DFP 2014, page 2", "Balanço patrimonial")
+    assert locate_sensitivity_pages([other, page]) == [page]

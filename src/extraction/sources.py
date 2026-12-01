@@ -197,7 +197,7 @@ def locate_supplier_sections(sections: list[Section]) -> list[Section]:
     return _within_budget(ranked, trimmed)
 
 
-SENSITIVITY_PATTERN = re.compile(r"sensibilidade", re.I)
+SENSITIVITY_PATTERN = re.compile(r"sensibilidade|cen[áa]rio prov[áa]vel", re.I)  # Sabesp 2014: no "sensibilidade" on the FX page
 CURRENCY_PATTERN = re.compile(r"c[âa]mbi|d[óo]lar|moeda estrangeira|US\$|euro", re.I)
 MAX_SENSITIVITY_PAGES = 6
 
