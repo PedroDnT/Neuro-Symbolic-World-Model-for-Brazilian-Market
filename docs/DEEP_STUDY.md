@@ -86,3 +86,20 @@ When a filing does not disclose enough to test a criterion, the criterion is "no
 **Aracruz, F2.** The Q2 2008 note says: "gains of US$ 24.2 million on foreign exchange derivative transactions with financial institutions (Non Deliverable Forward and Target Forward) … the notional amount of these derivatives totaled US$ 360 million with maturities ranging from July to November 2008." The target forward's own notional and terms are not given. F2 tests the contract, so it is "not disclosed". A looser reading that counts the whole pool would give 10.2 % of equity (BR GAAP) and flag Aracruz.
 
 **Gol, F3.** The test excludes off-balance-sheet operating leases (about US$ 1.19 bn), as the rule's "net FX debt" does. With them, F3 would be true.
+
+### Step 1 events and verdict, 2026-12-01 (read after the flags were committed)
+
+Documents read: material-fact notices, market notices, Q3 2008 releases, and Q4 2008 releases and annual statements delivered by 2009-03-31 (CVM notices). Gol's 2008 annual results were delivered after the window.
+
+| Company | Event (2008-09-01 to 2009-03-31) | Flag | Agree? |
+|---|---|---|---|
+| Aracruz | **Yes.** 2008-09-25: the exposure to "Target Forward" derivatives "pode ter excedido os limites previstos na Política Financeira". 2008-11-04: positions closed "com a realização de uma perda total de aproximadamente US$ 2,13 bilhões", and the amounts owed renegotiated with the banks (terms agreed 2009-01-19). | unknown | **missed** |
+| VCP | **Unclear.** Q4 release: mark-to-market expense of R$ 335 m for the year, plus a negative cash effect of R$ 121 m (together about 8 % of mid-2008 equity). The audited consolidated cash flow adds back R$ 920.7 m of derivative fair value (16 % of opening equity). The two could not be reconciled from these documents. The renegotiation passages in its statements concern Aracruz, which VCP took over in January 2009. | unknown | unclear |
+| Embraer | **Yes if read literally; no if the event must come from FX.** Its subsidiary OGMA breached an interest-coverage covenant at 2008-12-31 and obtained a waiver after that date. Derivative losses: about R$ 178 m in Q3 (3.5 % of equity). | not flagged | literal reading: missed |
+| Braskem | No. Ratings affirmed (Fitch cut its outlook from positive); covenants section shows no breach or waiver. | not flagged | yes |
+| Perdigão | No. 2008-09-26: "não contrata operações alavancadas em mercados derivativos". | not flagged | yes |
+| Gol | No event found in the window (Q3 release; no waiver or derivative loss notice). | not flagged | yes |
+
+**Verdict: the method fails the backtest.** Aracruz had the event and was not flagged, under every reading. The reason is disclosure, not the thresholds: its filings before September 2008 named the "Target Forward" but pooled it with plain forwards (US$ 360 m in total) and gave neither its own notional nor its terms. A looser reading that counts the whole pool flags Aracruz at 10.2 % of equity, just over the 10 % line, so the result would rest on a margin of 0.2 points. VCP gave no size for its 2008 hedges at all.
+
+**What it means for the study.** Filings from before the 2008 crisis do not carry enough information to test a derivative-risk method: the contracts that failed were not described. A backtest on 2008 therefore cannot validate the method in either direction. Later filings include sensitivity tables (step 8 extracted them for 2024), so validation must use events after 2010.
