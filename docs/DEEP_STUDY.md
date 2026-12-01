@@ -186,3 +186,29 @@ Events of any cause count. The events where the notice cites the exchange rate a
 **Known limits, stated before the result.** About 64 company-shocks give low power: a true risk ratio of 2 can still fail the Fisher test. The 2 shocks share companies, so they are not fully independent. The universe is today's 100 largest companies, so firms that failed and left the market before 2024 are missing (survivor bias against the method).
 
 **Change before extraction, 2026-12-01.** The dry run (no model call) found no sensitivity page for Sabesp in either year. Its FX scenario table is on a page with the words "cenário provável" but not "sensibilidade". The page search now accepts either term. This widens the search for every company; it does not change the rule, the flags or the pass test. The 2024 extraction of step 8 used the narrower search and is not run again.
+
+### Step 2 flags, fixed 2026-12-01 before any event was read
+
+**Extraction.** The `fx_sensitivity_2014` and `fx_sensitivity_2019` tasks read 63 company-shocks (31 for 2015, 32 for 2020; Oi is out of 2020 because it was in judicial recovery). Model cost: US$ 3.39. The owner raised the cap from US$ 30 to US$ 32 when the run stopped at 49 of 63.
+
+**Review.** 2 independent readers per company-shock read the notes pages; they did not see events. The first pass was wrong for most packs, as in 2024. For 17 packs with no figure on the pages found first, both readers read again a wider set (every page with a scenario or sensitivity word and a currency word, plus the page after it); 10 of the 17 then gave a figure. The 2 readings and the flags are in `docs/deep_study/validation_2015_2020/` (`reviews.json`, `flags.csv`).
+
+**F-S result.** The 2 readers give the same F-S flag for every company-shock with a figure.
+
+| | 2015 | 2020 | Pool |
+|---|---|---|---|
+| Flagged | 3 | 4 | 7 |
+| Unflagged | 25 | 24 | 49 |
+| Not disclosed | 3 | 4 | 7 |
+
+Flagged (stated loss at a 25 % rise, % of equity, readers A / B): Taurus 2015 (129 / 129), Minerva 2015 (200 / 200), Suzano 2015 (22 / 22), Braskem 2020 (291 / 291), Suzano 2020 (96 / 58), PetroRio 2020 (11.5 / 11.5), JBS 2020 (16.4 / 16.4).
+
+Not disclosed: BRF 2015 has a figure on equity only for the loss (its profit effect is a gain), so it is unflagged; CPFL 2015 and 2020 (the table numbers are not in the PDF text), Engie 2015 and 2020 and Tegma 2015 and 2020 (interest-rate tables only), Localiza 2020 (hedge stated in words, no number).
+
+**Choices that do not change a flag, stated now:**
+- Cemig 2020: −9.99 % of equity, just inside the 10 % line, so unflagged. It is the closest case.
+- Suzano 2020: reader A nets the derivatives table, reader B does not (−96 % or −58 %). Both are flagged.
+- Braskem 2020: the table shocks each line in its own adverse direction; a pure dollar rise gives about −2.3 times equity instead of −2.9. Both are flagged.
+- Energisa 2015 (−3.9 % or −0.6 %), JHSF 2015 (profit or equity), Marcopolo 2020 (rates and currencies moved together), Mills 2020 (only a dollar fall stated, mirrored to a rise): all unflagged in every reading.
+
+**F-D (comparator).** 20 company-shocks flagged (11 in 2015, 9 in 2020). F-S and F-D agree on 6 flagged company-shocks. JBS 2020 is flagged only by F-S. Of the 13 flagged only by F-D, the stated table nets the FX debt with swaps or dollar assets for most.
