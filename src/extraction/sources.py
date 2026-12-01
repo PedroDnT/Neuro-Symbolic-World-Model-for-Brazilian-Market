@@ -69,12 +69,13 @@ def document_link(doc: str, year: int, cd_cvm: int, received_by: str | None = No
     """The last filed version of a document of 1 company. None when the index has none.
 
     `received_by` (a date, YYYY-MM-DD) keeps only the versions that CVM received by that day.
+    When CVM received none by then, the first version is used (deep study step 2 rule).
     """
     rows = _index(doc, year)
-    rows = rows[rows["cd_cvm"] == cd_cvm]
+    rows = rows[rows["cd_cvm"] == cd_cvm].sort_values(["DT_REFER", "version"])
     if received_by is not None:
-        rows = rows[rows["DT_RECEB"] <= received_by]
-    rows = rows.sort_values(["DT_REFER", "version"])
+        early = rows[rows["DT_RECEB"] <= received_by]
+        rows = early if not early.empty else rows.head(1)
     if rows.empty:
         return None
     last = rows.iloc[-1]
@@ -141,7 +142,7 @@ def fre_sections(path: Path, group: str = ACTIVITY_GROUP) -> list[Section]:
     return sections
 
 
-def dfp_pages(path: Path) -> list[Section]:
+def dfp_pages(path: Path, year: int = 2024) -> list[Section]:
     """The pages of the statement PDF. The page text is cached next to the zip."""
     cache = path.with_suffix(".pages.json")
     if cache.exists():
@@ -152,7 +153,7 @@ def dfp_pages(path: Path) -> list[Section]:
             return []
         data = outer.read(max(pdfs, key=lambda name: outer.getinfo(name).file_size))
     pages = [
-        Section(f"DFP 2024, page {number}", text)
+        Section(f"DFP {year}, page {number}", text)
         for number, text in enumerate(_pdf_pages(data), start=1)
         if text.strip()
     ]
