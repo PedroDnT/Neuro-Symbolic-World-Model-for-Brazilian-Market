@@ -1,7 +1,11 @@
 {
   "permissions": {
     "allow": [
-      "mcp__Firecrawl__firecrawl_search"
+      "mcp__Firecrawl__firecrawl_search",
+      "mcp__Firecrawl__firecrawl_scrape",
+      "mcp__Context7__resolve-library-id",
+      "mcp__Context7__query-docs",
+      "Bash(unzip -l *)"
     ]
   }
 }
