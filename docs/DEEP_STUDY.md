@@ -67,3 +67,5 @@ When a filing does not disclose enough to test a criterion, the criterion is "no
 **Pass:** every company with an event is flagged, and at most 1 company without an event is flagged. Otherwise the method fails the backtest, and the study reports why: a wrong rule, or a disclosure too poor to test.
 
 **Method of reading:** 2 independent readers per company extract the numbers, each with a quote and its document; where they disagree, the author reads the source.
+
+**Change before reading, 2026-12-01 (owner decision).** The SEC refuses automated downloads that do not declare a contact email, and Sadia's 2008 filings exist only there (the CVM notices of 2008 hold none of its documents). The owner chose to drop Sadia rather than send an email to the SEC. The backtest has 6 companies: Aracruz, VCP, Perdigão, Embraer, Braskem and Gol, read from the CVM notices of 2008 (annual statements for 2007, statements and releases of 2008 Q1 and Q2). The flag rule, the event definition and the pass rule do not change.
