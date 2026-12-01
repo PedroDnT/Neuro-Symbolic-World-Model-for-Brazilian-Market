@@ -203,12 +203,13 @@ Events of any cause count. The events where the notice cites the exchange rate a
 
 Flagged (stated loss at a 25 % rise, % of equity, readers A / B): Taurus 2015 (129 / 129), Minerva 2015 (200 / 200), Suzano 2015 (22 / 22), Braskem 2020 (291 / 291), Suzano 2020 (96 / 58), PetroRio 2020 (11.5 / 11.5), JBS 2020 (16.4 / 16.4).
 
-Not disclosed: BRF 2015 has a figure on equity only for the loss (its profit effect is a gain), so it is unflagged; CPFL 2015 and 2020 (the table numbers are not in the PDF text), Engie 2015 and 2020 and Tegma 2015 and 2020 (interest-rate tables only), Localiza 2020 (hedge stated in words, no number).
+Not disclosed: CPFL 2015 and 2020 (the table numbers are not in the PDF text), Engie 2015 and 2020 and Tegma 2015 and 2020 (interest-rate tables only), Localiza 2020 (hedge stated in words, no number).
 
 **Choices that do not change a flag, stated now:**
 - Cemig 2020: −9.99 % of equity, just inside the 10 % line, so unflagged. It is the closest case.
 - Suzano 2020: reader A nets the derivatives table, reader B does not (−96 % or −58 %). Both are flagged.
 - Braskem 2020: the table shocks each line in its own adverse direction; a pure dollar rise gives about −2.3 times equity instead of −2.9. Both are flagged.
+- BRF 2015: a dollar rise is a gain in profit (+R$ 400 million) and a loss in equity, so it is unflagged.
 - Energisa 2015 (−3.9 % or −0.6 %), JHSF 2015 (profit or equity), Marcopolo 2020 (rates and currencies moved together), Mills 2020 (only a dollar fall stated, mirrored to a rise): all unflagged in every reading.
 
 **F-D (comparator).** 20 company-shocks flagged (11 in 2015, 9 in 2020). F-S and F-D agree on 6 flagged company-shocks. JBS 2020 is flagged only by F-S. Of the 13 flagged only by F-D, the stated table nets the FX debt with swaps or dollar assets for most.
