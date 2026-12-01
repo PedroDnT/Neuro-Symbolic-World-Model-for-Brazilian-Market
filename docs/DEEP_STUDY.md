@@ -155,3 +155,32 @@ A fresh reviewer, told to treat the author's text as a claim to test. **Verdict,
 
 **What changed because of it:** the verdict now states that the result depends on the F2 reading; the VCP row is reconciled (parent 5.8 %, consolidated over 10 % through Aracruz) and notes its own target forwards; Aracruz's pool is given on both equity bases; Braskem and Gol read "no event in the documents read"; the choice of controls and the event-rule defect are stated; the conclusion is limited to the documents read; Gol is named as distressed in step 0.
 
+
+## Step 2: validation on credit events after 2010 (rule fixed 2026-12-01, before any extraction or event reading)
+
+2008 cannot validate the method (RE6). This step tests the stated FX sensitivity on the 2 dollar shocks with structured filings: 2015 (PTAX 2.66 to 3.90, +47 %) and 2020 (PTAX 4.03 to 5.48 at 2020 Q2, +36 %).
+
+**Companies.** Universe companies (`data/universe.csv`) with filed FX loans above 10 % of filed debt at the information date (31 at 2014-12-31, 33 at 2019-12-31). Excluded: equity of 0 or less at that date, or judicial or extrajudicial recovery (RJ or RE) in force at that date. Gol is excluded from the 2020 shock only if it was in RJ then; it was not (its Chapter 11 started in January 2024). A company can be in both shocks; each shock counts as 1 company-shock.
+
+**Information set.** The DFP for 2014 (2015 shock) and for 2019 (2020 shock): the last version CVM received by 2015-04-30 and by 2020-05-31. If no version was received by then, the company uses its first version, and its event window starts the day after CVM received it.
+
+**Flag F-S (the method under test).** The stated effect on profit of a 25 % dollar rise, taken from the company's own sensitivity table in the notes (the "+25 %" scenario of CVM Instrução 475, net of the hedges that the table includes), is a loss above 10 % of equity at the information date. If the table uses another rise, the effect is scaled linearly to 25 %. If the notes give no usable table, F-S is "not disclosed" and the company is reported apart, not counted as unflagged.
+
+**Comparator F-D (free, filed data only).** 25 % of filed FX loans is above 10 % of equity: FX loans above 40 % of equity. It shows whether the paid extraction adds anything over the filed split.
+
+**Event, the outcome.** Read only after the flags are committed to this file. Between the day after the information date and 18 months after it (2015-05-01 to 2016-10-31; 2020-06-01 to 2021-11-30), a CVM notice (material fact, notice to the market, or the financial statements) reports any of:
+1. a covenant breach, or a waiver of a covenant asked from creditors;
+2. a renegotiation or restructuring of debt terms with creditors because of the company's financial condition (an ordinary refinancing or a new issue is not an event);
+3. a payment default on debt;
+4. a request for judicial or extrajudicial recovery.
+
+Events of any cause count. The events where the notice cites the exchange rate are reported apart. Rating downgrades are not events, because the sovereign downgrades of 2015 moved almost every rating; they are listed as context only.
+
+**Pass (F-S).** Pooled over the 2 shocks: the event rate of flagged company-shocks is at least 2 times the rate of unflagged ones, and the one-sided Fisher exact p-value is below 0.10. If the pool has fewer than 5 events, or fewer than 3 flagged company-shocks, the result is "inconclusive", not a pass or a fail. F-D is scored with the same rule. The claim "the extraction adds value" needs F-S to pass and its risk ratio to be above F-D's.
+
+**Method of reading.**
+1. Extraction: the `fx_sensitivity` task on DFP 2014 and DFP 2019, at most US$ 5 of model cost; a checker reviews each net figure against its quote, as for 2024.
+2. Events: 2 independent readers per company-shock read the CVM notices index (IPE) and the documents it links, without the flags. Where they disagree, the author reads the source.
+3. Every number, quote and document link is kept in `docs/deep_study/validation_2015_2020/`.
+
+**Known limits, stated before the result.** About 64 company-shocks give low power: a true risk ratio of 2 can still fail the Fisher test. The 2 shocks share companies, so they are not fully independent. The universe is today's 100 largest companies, so firms that failed and left the market before 2024 are missing (survivor bias against the method).
