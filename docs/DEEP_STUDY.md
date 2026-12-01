@@ -46,3 +46,24 @@ No company outcome was read in this step.
 1. The market check uses the largest daily PTAX rises since 2019, not since 2015.
 2. Covenants come from trustee reports, the reference form and the notes, not from indentures.
 3. The SEC cross-check applies to 6 of the 12 companies.
+
+## Step 1: backtest on 2008 (rule fixed 2026-12-01, before any 2008 filing was read in detail)
+
+The author knows that Sadia and Aracruz lost heavily on FX derivatives in 2008. A rule that only has to flag them can flag every exporter, so the backtest adds control companies: exporters that filed annual reports with the SEC in 2008.
+
+**Companies (7):** Sadia, Aracruz, Votorantim Celulose e Papel (VCP), Perdigão, Embraer, Braskem, Gol.
+
+**Information set:** only documents filed before 2008-09-01: the 20-F for 2007, and the interim reports and results releases of 2008 Q1 and Q2 (SEC 6-K, CVM notices). Nothing filed on or after 2008-09-01 is read for the flags.
+
+**Flag rule.** A company is flagged when any of these holds, at a dollar rise of 25 % from the last rate in its Q2 2008 report:
+- **F1, over-hedge:** the dollar it has sold forward or through options, due within 12 months, is more than its dollar export revenue of the last 12 months.
+- **F2, non-linear contract:** it discloses a contract whose notional or payoff grows when the dollar rises (for example a target forward, a knock-in, or an option sold at a multiple of the notional), and the notional is more than 10 % of equity.
+- **F3, loss:** the estimated loss on its FX derivatives plus the revaluation of its net FX debt is more than 30 % of equity.
+
+When a filing does not disclose enough to test a criterion, the criterion is "not disclosed", not "passed". The report lists these cases apart.
+
+**Event, the outcome (read only after all flags are fixed in this file):** between 2008-09-01 and 2009-03-31, a material-fact notice, results release or 6-K reporting a loss on FX derivatives of more than 10 % of equity, or a covenant waiver, a renegotiation of derivative positions with banks, or a rating downgrade that cites FX.
+
+**Pass:** every company with an event is flagged, and at most 1 company without an event is flagged. Otherwise the method fails the backtest, and the study reports why: a wrong rule, or a disclosure too poor to test.
+
+**Method of reading:** 2 independent readers per company extract the numbers, each with a quote and its document; where they disagree, the author reads the source.
