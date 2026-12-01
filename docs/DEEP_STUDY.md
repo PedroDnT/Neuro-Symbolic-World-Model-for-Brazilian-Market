@@ -94,12 +94,64 @@ Documents read: material-fact notices, market notices, Q3 2008 releases, and Q4 
 | Company | Event (2008-09-01 to 2009-03-31) | Flag | Agree? |
 |---|---|---|---|
 | Aracruz | **Yes.** 2008-09-25: the exposure to "Target Forward" derivatives "pode ter excedido os limites previstos na Política Financeira". 2008-11-04: positions closed "com a realização de uma perda total de aproximadamente US$ 2,13 bilhões", and the amounts owed renegotiated with the banks (terms agreed 2009-01-19). | unknown | **missed** |
-| VCP | **Unclear.** Q4 release: mark-to-market expense of R$ 335 m for the year, plus a negative cash effect of R$ 121 m (together about 8 % of mid-2008 equity). The audited consolidated cash flow adds back R$ 920.7 m of derivative fair value (16 % of opening equity). The two could not be reconciled from these documents. The renegotiation passages in its statements concern Aracruz, which VCP took over in January 2009. | unknown | unclear |
+| VCP | **No on its own derivatives; yes on a literal reading of its consolidated statements** (corrected after RE6). R$ 335 m is the parent company alone (losses 416.8 minus gains 82.2, about 5.8 % of equity). The consolidated statements include 12.4 % of Aracruz, consolidated proportionally, so the consolidated loss is R$ 996.7 m (cash-flow add-back R$ 920.7 m), over 10 %. Its covenant note says the clauses were met "ou foram obtidos respectivos 'waivers'". VCP also held its own target forwards (from March 2008), paying "multiplicado por 2" above the strike, which its filings before September did not show. | unknown | literal reading: missed |
 | Embraer | **Yes if read literally; no if the event must come from FX.** Its subsidiary OGMA breached an interest-coverage covenant at 2008-12-31 and obtained a waiver after that date. Derivative losses: about R$ 178 m in Q3 (3.5 % of equity). | not flagged | literal reading: missed |
-| Braskem | No. Ratings affirmed (Fitch cut its outlook from positive); covenants section shows no breach or waiver. | not flagged | yes |
+| Braskem | No event in the documents read (rating actions were not searched in a separate source). Ratings affirmed (Fitch cut its outlook from positive); covenants section shows no breach or waiver. | not flagged | yes |
 | Perdigão | No. 2008-09-26: "não contrata operações alavancadas em mercados derivativos". | not flagged | yes |
-| Gol | No event found in the window (Q3 release; no waiver or derivative loss notice). | not flagged | yes |
+| Gol | No event in the documents read (Q3 release; its Q4 results fall after the window; rating actions not searched). | not flagged | yes |
 
-**Verdict: the method fails the backtest.** Aracruz had the event and was not flagged, under every reading. The reason is disclosure, not the thresholds: its filings before September 2008 named the "Target Forward" but pooled it with plain forwards (US$ 360 m in total) and gave neither its own notional nor its terms. A looser reading that counts the whole pool flags Aracruz at 10.2 % of equity, just over the 10 % line, so the result would rest on a margin of 0.2 points. VCP gave no size for its 2008 hedges at all.
+**Verdict (corrected after RE6): the method fails the backtest under the strict reading; the result depends on how F2 is read.**
+- Strict reading (the committed flags): Aracruz had the event and was not flagged, so the method fails. The reason is disclosure: the filings before September 2008 named the "Target Forward" but pooled it with plain forwards (US$ 360 m in total), with neither its own notional nor its terms.
+- Looser reading (reader B: the pool counts as the contract): Aracruz is flagged. The pool is 10.2 % of BR GAAP equity and 15.2 % of US GAAP equity; the rule did not say which basis. With this reading, and with events limited to FX causes (Embraer's waiver is not one; VCP's own derivatives are not one), the method passes.
+- The event rule has a defect: "that cites FX" applies only to rating downgrades, so a covenant waiver for any cause counts (Embraer's subsidiary OGMA).
+- The 5 control companies were chosen by the author from 2008 SEC filers that export, with no stated rule. Someone who knows 2008 could pick controls that did not fail.
 
-**What it means for the study.** Filings from before the 2008 crisis do not carry enough information to test a derivative-risk method: the contracts that failed were not described. A backtest on 2008 therefore cannot validate the method in either direction. Later filings include sensitivity tables (step 8 extracted them for 2024), so validation must use events after 2010.
+**What it means for the study.** In the documents read (CVM notices only: no 2008 quarterly ITR forms, no 20-F or 6-K, and VCP's derivatives only as of 2007), the contracts that failed were not described well enough to test the rule. With Sadia dropped, 1 or 2 event cases remain, so this backtest cannot validate the method in either direction. Validation must use events after 2010, when sensitivity tables exist (step 8 extracted them for 2024).
+
+**Step 0 correction (RE6).** Gol was in Chapter 11 from January 2024 to June 2025 (reviewer's statement, not checked here), so at 2024 Q4 it is distressed and ranks first on FX debt over assets for that reason. By validation rule (4) it is named now: Gol is excluded from the validation set, or kept only as a described case. A credit analyst would also rank by FX debt net of dollar revenue, FX maturities within 12 months against cash, dollar lease liabilities, margin-call terms, rating triggers and cross-default clauses, and whether covenants convert debt at the closing or the average dollar rate.
+
+### RE6 (deep study steps 0-1), 2026-12-01
+
+A fresh reviewer, told to treat the author's text as a claim to test. **Verdict, word for word:**
+
+> **Verdict: PASS WITH FIXES.** The order was honest and the strict reading was applied consistently. Several sentences in the verdict, the VCP row and step 0 overstate what the documents show.
+>
+> **1. Order and hindsight**
+> - **Note.** The commits come in the right order: rule 12:57, Sadia dropped 16:57, flags 17:28:26. The scratch files agree: the event index was built at 17:28:40, the first event file arrived at 17:29:52, and the event texts were extracted at 17:45. The 2008 notice index (`cvm/ipe_2008.zip`, 12:38) was open before the rule, but step 0 says so.
+> - **Note.** F2 names "target forward", the very instrument the author knew sank Aracruz. That is the main hindsight risk. It did not turn into tuning: on F2 the author picked "not disclosed", the reading that makes the method fail.
+> - **Should-fix.** The five control companies have no stated way they were picked. Several other 2008 SEC filers were exporters. Someone who knows 2008 can choose controls that did not blow up, and the rule allows one false positive. Fix: state how the controls were chosen, or say that they were not.
+>
+> **2. Flags**
+> - **Should-fix: Aracruz F2 equity basis.** The rule does not say which accounting basis "equity" means. The verdict quotes only 10.2 % of BR GAAP equity ("a margin of 0.2 points"). The note it quotes is from the US GAAP statements, where the same US$ 360m is 15.2 % of equity (`aracruz_A.json` F2: `"pool_pct_us_gaap_equity": 15.2`). Fix: give both figures and drop "0.2 points".
+> - **Note.** "Not disclosed" is a fair reading of F2, and so is reader B's "true". Gol's operating-lease exclusion follows the rule's words and does not change the pass/fail result. VCP F1 and F3 "not disclosed" are correct.
+>
+> **3. Events**
+> - **Should-fix: the VCP figures can be reconciled.** R$ 335m is the parent company alone: derivative losses 416.8 minus gains 82.2 = 334.6 (`q4_vcp_7.txt` note 17). The consolidated statements fold in 12.4 % of Aracruz ("A consolidação da Aracruz foi efetuada de forma proporcional"). That is why the consolidated loss is R$ 996.7m and the cash-flow add-back is R$ 920.7m, against R$ 382.6m for the parent.
+>   - VCP's own loss is about 5.8 % of equity, so no event on its own derivatives. On a literal reading, its audited consolidated statements do report more than 10 %.
+>   - The covenant note says the clauses were met "ou foram obtidos respectivos 'waivers'" (met, or waivers obtained). That is a waiver event on a literal reading.
+>   - Fix: replace "could not be reconciled" with this split. The verdict does not change, because VCP's flag is unknown.
+> - **Should-fix: VCP held its own target forwards.** VCP held its own target forward (TARN) contracts from March 2008, which pay "multiplicada pelo valor base, multiplicado por 2" (twice the base amount) when the dollar is above the strike (`q4_vcp_7.txt`). Its F2 "false" was therefore a disclosure miss, not a clean pass. Report it.
+> - **Should-fix: Gol and Braskem "No".** Rating actions were never searched (a step 0 gap), and Gol's Q4 results fall outside the window. Fix: say "no event in the documents read".
+> - **Note.** Embraer's OGMA waiver is quoted correctly. The event rule ties "cites FX" only to rating downgrades, which is a defect in the rule worth naming. Perdigão is correct.
+>
+> **4. Verdict wording**
+> - **Should-fix.** The verdict says Aracruz was missed "under every reading", which is false. Under reader B's F2, with the FX-only reading of Embraer and VCP as no event, the method passes. Fix: say the result depends on the F2 reading. Then "fails because of disclosure" is still the rule's own fallback.
+> - **Should-fix.** "Filings from before 2008 do not carry enough information" generalizes from two companies and a partial document set:
+>   - no BR GAAP quarterly reports (ITR) for 2008 Q1 and Q2;
+>   - no 20-F and no 6-K;
+>   - VCP's derivatives only as of 2007.
+>   
+>   Fix: scope it to "the documents read". "Cannot validate in either direction" is justified once Sadia is dropped, because only one or two event cases remain.
+>
+> **5. Step 0**
+> - **Should-fix.** Gol was in Chapter 11 from January 2024 to June 2025, so it was distressed at 2024 Q4. It ranks first on FX debt over assets for that reason. Under validation rule (4) it should be named and excluded, or kept with the reason stated.
+> - **Note.** Ranking by FX debt over total assets ignores natural hedges, since protein and pulp exporters gain from a weaker real. A credit analyst would add:
+>   - FX debt net of dollar revenue;
+>   - FX maturities within 12 months against cash;
+>   - lease liabilities in dollars (on balance sheet under today's rules);
+>   - margin-call terms on derivatives;
+>   - rating triggers and cross-default clauses;
+>   - whether covenants convert debt at the closing dollar rate or the average rate (Braskem's note shows both).
+
+**What changed because of it:** the verdict now states that the result depends on the F2 reading; the VCP row is reconciled (parent 5.8 %, consolidated over 10 % through Aracruz) and notes its own target forwards; Aracruz's pool is given on both equity bases; Braskem and Gol read "no event in the documents read"; the choice of controls and the event-rule defect are stated; the conclusion is limited to the documents read; Gol is named as distressed in step 0.
+
