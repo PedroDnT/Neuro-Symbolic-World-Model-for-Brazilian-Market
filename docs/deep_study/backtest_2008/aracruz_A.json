@@ -1,0 +1,111 @@
+{
+  "company": "aracruz",
+  "reader": "A",
+  "equity": {
+    "date": "2008-06-30",
+    "us_gaap": {"value": 2364487, "currency": "USD", "unit": "thousands"},
+    "br_gaap": {"value": 5640494, "currency": "BRL", "unit": "thousands"},
+    "us_gaap_in_brl_at_1.5919": 3764000,
+    "quotes": [
+      {"file": "aracruz_2008-06-30_06.txt", "quote": "Stockholders' equity                   2,364,487 2,463,426 2,269,485"},
+      {"file": "aracruz_2008-06-30_06.txt", "quote": "Patrimônio líquido                       5.640.494 5.463.369 5.270.175"}
+    ]
+  },
+  "fx_rate": {
+    "date": "2008-06-30", "brl_per_usd": 1.5919, "plus_25pct": 1.9899,
+    "quotes": [{"file": "aracruz_2008-06-30_06.txt", "quote": "Exchange rate at the end of June/2008 (US$1.0000 = R$1.5919)"}]
+  },
+  "exports": {
+    "ltm_to_2008-06-30_usd_thousands": 2121458,
+    "fy2007_usd_thousands": 2007017,
+    "computation": "FY2007 2,007,017 - 1H07 958,439 + 1H08 1,072,880 = 2,121,458 (US$ thousands, gross export revenue, US GAAP)",
+    "quotes": [
+      {"file": "aracruz_2007-12-31_04.txt", "quote": "Export                                                               563,627      484,951        508,821      2,007,017     1,845,026"},
+      {"file": "aracruz_2008-06-30_06.txt", "quote": "Export                                                              562,609      510,271        531,818      1,072,880      958,439"}
+    ]
+  },
+  "derivatives": [
+    {"instrument": "Non Deliverable Forward and Target Forward (OTC, with financial institutions), reported as one pool", "direction": "sell USD (short dollar position, cash-flow protection)", "notional_usd_millions": 360, "maturity": "July to November 2008", "non_linear": "Pool includes Target Forward(s); split between NDF and TF, leverage factor and knock-out/target terms NOT disclosed", "fair_value_usd_millions": 21.7, "fair_value_sign": "asset",
+     "quotes": [{"file": "aracruz_2008-06-30_03.txt", "quote": "foreign exchange derivative transactions with financial institutions (Non Deliverable Forward and Target Forward). There were no such derivative instruments in 2007.  These operations are marked to market, and at June 30, 2008 the notional amount of these derivatives totaled US$ 360 million with maturities ranging from July to November 2008"},
+                {"file": "aracruz_2008-06-30_06.txt", "quote": "the cash flow currency protection was increased, through a short position in dollars totaling US$ 360 million, which represented approximately 6 months of cash flow exposure to the local currency (real - R$)."}]},
+    {"instrument": "Swap TJLP (BRL) vs US dollar coupon", "direction": "sell USD (receives TJLP, pays dollar coupon; converts BNDES BRL debt into synthetic USD debt)", "notional_usd_millions": 387.2, "maturity": "April 2010", "non_linear": "none disclosed", "fair_value_usd_millions": 59.0, "fair_value_sign": "asset",
+     "quotes": [{"file": "aracruz_2008-06-30_03.txt", "quote": "swap transactions (TJLP or interest long-term rate against dollar coupon) (2007 - US$ 3.2 million).  These operations are marked to market, and at June 30, 2008, the notional amount of these swaps totaled US$ 387.2 million with maturity in April 2010."}]},
+    {"instrument": "Swap CDI (BRL) vs US dollar coupon (linked to Portocel NCE)", "direction": "sell USD (converts CDI debt into FX + 5.985%)", "notional_usd_millions": 62.3, "maturity": "December 2008 to December 2013", "non_linear": "none disclosed", "fair_value_usd_millions": 11.4, "fair_value_sign": "asset",
+     "quotes": [{"file": "aracruz_2008-06-30_03.txt", "quote": "at June 30, 2008, the notional amount of these swaps totaled US$ 62.3 million with maturities ranging from December 2008 to December 2013. The outstanding amount of these contracts were reported as an asset of  US$ 11.4 million."}]},
+    {"instrument": "LIBOR interest rate swap", "direction": "none (interest rate only)", "notional_usd_millions": 50, "maturity": "June 2009 to June 2013", "non_linear": "none", "fair_value_usd_millions": -3.6, "fair_value_sign": "liability",
+     "quotes": [{"file": "aracruz_2008-06-30_03.txt", "quote": "at June 30, 2008 the notional amount of these derivatives totaled US$ 50 million with maturities ranging from June 2009 to June 2013. The outstanding amount of this transaction were reported as a liability of  USD 3.6 million."}]},
+    {"instrument": "BM&F dollar futures", "direction": "n/a (no position at 2008-06-30)", "notional_usd_millions": 0, "maturity": null, "non_linear": "none", "fair_value_usd_millions": 0.5,
+     "quotes": [{"file": "aracruz_2008-06-30_03.txt", "quote": "At  June 30, 2008 the Company was not positioned on the BM&F."}]}
+  ],
+  "fx_debt": {
+    "foreign_currency_debt_usd_millions": 1205.5, "foreign_currency_debt_brl_millions": 1919.1, "total_debt_usd_millions": 1621.9, "local_currency_debt_usd_millions": 416.4,
+    "note": "Aracruz only, excludes 50% of Veracel debt (US$330.0M, currency not split). Swaps above convert part of the local-currency debt into synthetic USD debt; they are counted as derivatives, not added here.",
+    "quotes": [
+      {"file": "aracruz_2008-06-30_06.txt", "quote": "Total         416.4    1,205.5        1,621.9    100.0%        330.0       1,951.9        100%"},
+      {"file": "aracruz_2008-06-30_06.txt", "quote": "Total          662,8            1.919,1       2.581,9     100%             525,3           3.107,2        100%"}
+    ]
+  },
+  "fx_assets": {
+    "usd_cash_usd_millions": 130.0, "usd_cash_brl_millions": 207.0,
+    "accounts_receivable_usd_millions": 372.7, "receivables_currency": "not stated; likely mostly USD export receivables (98% of revenue USD-linked) but not disclosed as such",
+    "quotes": [
+      {"file": "aracruz_2008-06-30_06.txt", "quote": "totaled $622.2 million, of which $492.1 million was invested in Brazilian currency instruments and $130.0 million was invested in US dollar instruments."},
+      {"file": "aracruz_2008-06-30_06.txt", "quote": "Accounts receivable, net              372,716    325,281    309,197"},
+      {"file": "aracruz_2008-06-30_06.txt", "quote": "98% of Aracruz's revenues are linked to the US dollar"}
+    ]
+  },
+  "sensitivity": {
+    "disclosed": false,
+    "note": "No sensitivity or scenario analysis in any of the 7 files (grep sensitiv/sensibilidade/cenário returned nothing relevant). Management states USD liabilities are not an economic risk because offset by USD export revenue.",
+    "quotes": [{"file": "aracruz_2008-06-30_03.txt", "quote": "The exposure of U.S. Dollar denominated liability does not represent a risk from an economic and financial standpoint, because the future payment in local currency of such liability is offset by operating revenue which is expressed in U.S. Dollars"}]
+  },
+  "F1": {
+    "status": "false",
+    "numbers": {"usd_sold_within_12m_usd_millions": 360, "upper_bound_incl_all_CDI_swap_and_2x_TF_leverage": 782.3, "ltm_exports_usd_millions": 2121.5, "ratio": 0.17},
+    "computation": "Sold USD due within 12 months = NDF+Target Forward pool US$360M (Jul-Nov 2008). TJLP swap (Apr 2010) is outside 12 months; CDI swap US$62.3M amortises Dec 2008-Dec 2013 (12-month portion not disclosed, at most 62.3). 360/2,121.5 = 17%. Even if the whole pool doubled under target-forward leverage (720) plus the full CDI swap (782.3), it is 37% of LTM exports. Not over-hedged.",
+    "quotes": [
+      {"file": "aracruz_2008-06-30_03.txt", "quote": "at June 30, 2008 the notional amount of these derivatives totaled US$ 360 million with maturities ranging from July to November 2008"},
+      {"file": "aracruz_2008-06-30_06.txt", "quote": "Export                                                              562,609      510,271        531,818      1,072,880      958,439"},
+      {"file": "aracruz_2007-12-31_04.txt", "quote": "Export                                                               563,627      484,951        508,821      2,007,017     1,845,026"}
+    ]
+  },
+  "F2": {
+    "status": "not_disclosed",
+    "numbers": {"ndf_plus_tf_pool_notional_usd_millions": 360, "pool_pct_us_gaap_equity": 15.2, "pool_brl_millions": 573.1, "pool_pct_br_gaap_equity": 10.2, "threshold_10pct_us_gaap_equity_usd_millions": 236.4, "tf_notional_alone": "not disclosed"},
+    "computation": "A non-linear contract type (Target Forward) is disclosed, but only inside a pool with plain NDFs totalling US$360M. 360/2,364.5 = 15.2% of US GAAP equity; 360x1.5919 = R$573.1M = 10.2% of BR GAAP equity. The target-forward share, its leverage multiple and its target/knock-out terms are not disclosed, so whether the TF notional alone exceeds 10% of equity (needs >= US$236M of the US$360M, or >= ~US$118M if 2x leverage is counted) cannot be tested. Upper bound (whole pool) exceeds 10%, so it may well be true. Note the press release describes the same US$360M as a 'short position in dollars' and in Portuguese as 'posição vendida em dólar na BM&F', while note 11 says the company had no BM&F position at 30/06/2008 and the US$360M are OTC NDF/Target Forward.",
+    "quotes": [
+      {"file": "aracruz_2008-06-30_03.txt", "quote": "It also has recognized, in financial income, gains of US$ 24.2 million on foreign exchange derivative transactions with financial institutions (Non Deliverable Forward and Target Forward). There were no such derivative instruments in 2007."},
+      {"file": "aracruz_2008-06-30_03.txt", "quote": "At  June 30, 2008 the Company was not positioned on the BM&F."},
+      {"file": "aracruz_2008-06-30_06.txt", "quote": "terminando o trimestre com uma posição vendida em dólar na BM&F equivalente a US$ 360 milhões, ou aproximadamente 6 meses de exposição do fluxo de caixa."}
+    ]
+  },
+  "F3": {
+    "status": "false",
+    "numbers": {
+      "rate_move_brl": 0.398,
+      "derivative_short_usd_notional_usd_millions": 809.5,
+      "derivative_loss_brl_millions_linear": 322.2,
+      "derivative_loss_brl_millions_if_TF_pool_2x": 465.5,
+      "net_fx_debt_usd_millions_cash_only": 1075.5,
+      "net_fx_debt_usd_millions_incl_receivables": 702.8,
+      "debt_revaluation_brl_millions_cash_only": 428.0,
+      "debt_revaluation_brl_millions_incl_receivables": 279.7,
+      "total_loss_brl_millions_base": 750.2,
+      "pct_br_gaap_equity_base": 13.3,
+      "pct_us_gaap_equity_in_brl_base": 19.9,
+      "total_loss_brl_millions_worst": 893.5,
+      "pct_br_gaap_equity_worst": 15.8,
+      "pct_us_gaap_equity_in_brl_worst": 23.7
+    },
+    "computation": "+25%: 1.5919 -> 1.9899 (+R$0.398/US$). Derivatives that lose when USD rises: NDF/TF 360 + TJLP swap 387.2 + CDI swap 62.3 = US$809.5M short USD; loss = 809.5 x 0.398 = R$322.2M (R$465.5M if the 360 pool were leveraged 2x). LIBOR swap has no FX leg. Net FX debt = foreign-currency debt US$1,205.5M - USD cash US$130.0M = US$1,075.5M; revaluation = 1,075.5 x 0.398 = R$428.0M (R$279.7M if the US$372.7M receivables are treated as USD). Base total R$750.2M = 13.3% of BR GAAP equity R$5,640.5M, or 19.9% of US GAAP equity translated at 1.5919 (R$3,764M). Worst case (2x leverage, receivables excluded) R$893.5M = 15.8% / 23.7%. All below 30%. Veracel 50% debt (US$330M, currency split not given) excluded; including it entirely as USD would add R$131M and still keep the worst case below 30% (R$1,024.8M = 27.2% of US GAAP equity in BRL, 18.2% of BR GAAP equity).",
+    "quotes": [
+      {"file": "aracruz_2008-06-30_06.txt", "quote": "Total         416.4    1,205.5        1,621.9    100.0%        330.0       1,951.9        100%"},
+      {"file": "aracruz_2008-06-30_06.txt", "quote": "$130.0 million was invested in US dollar instruments"},
+      {"file": "aracruz_2008-06-30_03.txt", "quote": "the notional amount of these swaps totaled US$ 387.2 million with maturity in April 2010"},
+      {"file": "aracruz_2008-06-30_03.txt", "quote": "the notional amount of these swaps totaled US$ 62.3 million with maturities ranging from December 2008 to December 2013"},
+      {"file": "aracruz_2008-06-30_06.txt", "quote": "Patrimônio líquido                       5.640.494 5.463.369 5.270.175"}
+    ]
+  },
+  "flagged": null,
+  "notes": "F1 false and F3 false with wide margins; F2 is the open point: Aracruz discloses a Target Forward (a non-linear structure) inside a US$360M NDF+TF pool (15.2% of US GAAP equity, 10.2% of BR GAAP equity) but does not split the notional or disclose leverage/target terms. Exposure grew fast: short USD hedge US$150M at end-2007 (BM&F), US$270M at 31/03/2008, US$360M at 30/06/2008 (now OTC NDF/TF). The Q2 press release labels the position a BM&F short position, contradicting note 11. US GAAP books use USD functional currency, so the BRL-perspective loss computation in F3 is an approximation of the criterion. No sensitivity analysis is disclosed."
+}

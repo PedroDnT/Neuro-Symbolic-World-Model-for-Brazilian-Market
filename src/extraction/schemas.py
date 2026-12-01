@@ -52,6 +52,34 @@ class DebtExtraction(BaseModel):
     )
 
 
+class SensitivityScenario(BaseModel):
+    currency: Literal["USD", "EUR", "OTHER_FX", "ALL_FX"] = Field(
+        description="The currency of the row. ALL_FX when the row covers all foreign currencies together"
+    )
+    scenario: str = Field(description="The scenario name as written, for example Provável, Possível (25%) or Remoto (50%)")
+    rate_change_pct: Optional[float] = Field(
+        description="The change of the exchange rate in the scenario, in percent, with its sign: +25 when the "
+        "real loses 25 % against the currency. Null when the text does not give it"
+    )
+    effect_on_profit: Optional[float] = Field(
+        description="The effect on profit or on the financial result, with its sign (a loss is negative), in "
+        "the unit of the table. Null when not given"
+    )
+    effect_on_equity: Optional[float] = Field(
+        description="The effect on equity, with its sign, in the unit of the table. Null when not given"
+    )
+    quote: str = Field(description=QUOTE_HELP)
+
+
+class SensitivityExtraction(BaseModel):
+    scenarios: list[SensitivityScenario]
+    unit: Literal["BRL", "BRL_thousand", "BRL_million", "not_stated"]
+    net_exposure: Optional[float] = Field(
+        description="The net foreign-currency exposure that the table shocks, in the same unit, with its sign "
+        "(a net liability is negative). Null when not given"
+    )
+
+
 COUNTERPARTY_INSTRUCTIONS = """You read sections of the annual reference form of a Brazilian listed company.
 Extract each supplier and each customer that the text names.
 
@@ -84,3 +112,23 @@ Rules:
 6. quote is the table line or sentence copied from the text exactly as written, at most
    300 characters.
 7. Return an empty list when the pages give no debt breakdown."""
+
+FX_SENSITIVITY_INSTRUCTIONS = """You read pages of the notes to the 2024 financial statements of a Brazilian listed company.
+Extract its sensitivity analysis of exchange-rate risk: the table or text that shows the effect
+of a change of the exchange rate on its profit or its equity.
+
+Rules:
+1. Use only the text. Do not use knowledge from outside the text.
+2. Give 1 item for each scenario row of the exchange-rate sensitivity: for example the probable,
+   the +25 % and the +50 % scenario. Use the consolidated figures. Do not give rows of interest-rate,
+   inflation or commodity risk. When a row is split by instrument, give only its total for the
+   currency.
+3. rate_change_pct is the change of the exchange rate in percent, with its sign: +25 when the real
+   loses 25 %, -25 when it gains. Use null when the text does not give it.
+4. effect_on_profit and effect_on_equity carry their sign: a loss is negative. Write the number as
+   in the table, with no thousands separator: write (1.234.567) as -1234567. Use null for an effect
+   that the text does not give.
+5. net_exposure is the net amount in foreign currency that the analysis shocks, when the text gives it.
+6. quote is the table line or sentence copied from the text exactly as written, at most 300
+   characters, and it must hold the numbers of the item.
+7. Return an empty list when the pages give no exchange-rate sensitivity."""

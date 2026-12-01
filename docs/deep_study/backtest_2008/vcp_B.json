@@ -1,0 +1,113 @@
+{
+  "company": "vcp",
+  "reader": "B",
+  "equity": {
+    "value": 5726, "currency": "BRL", "unit": "million", "date": "2008-06-30", "basis": "consolidated BR GAAP (Aracruz and Ripasa by equity method in press release)",
+    "quotes": [{"file": "vcp_2008-06-30_11.txt", "quote": "PATRIMÔNIO LÍQUIDO                                               5.726          5.744       5.483"}]
+  },
+  "fx_rate": {
+    "value": 1.7713, "date": "2007-12-31", "pair": "BRL per USD",
+    "note": "The Q2 2008 and Q1 2008 press releases state no closing rate. Q2 2008 says only that the closing rate appreciated 6% in the quarter. The latest rate in the files is 31 Dec 2007. F1 and F3 are computed in BRL, so they do not need the rate.",
+    "quotes": [
+      {"file": "vcp_2007-12-31_07.txt", "quote": "convertidas para Reais pela taxa de US$1: R$1,7713 (US$1: R$2,1380 em 2006)"},
+      {"file": "vcp_2008-06-30_11.txt", "quote": "efeito da apreciação de 6% do câmbio final sobre a dívida em dólar mais operações de tesouraria"}
+    ]
+  },
+  "exports": {
+    "ltm_brl_million": 1189,
+    "computation": "2007 Mercado Externo 1,215 + 1H08 618 - 1H07 644 = R$1,189 million (BR GAAP net revenue, external market, through 2008-06-30)",
+    "fy2007_usd_million": 624,
+    "fy2007_brl_million": 1215,
+    "note": "About 64% of total revenue is USD-indexed (this includes domestic pulp priced in USD), which is about R$1.6bn in the last 12 months. This is a wider measure than exports.",
+    "quotes": [
+      {"file": "vcp_2008-06-30_11.txt", "quote": "Mercado Externo                                          618       51%        644        48%"},
+      {"file": "vcp_2007-12-31_09.txt", "quote": "Mercado Externo                                    288        283              2%           384           -25%           1.215        1.374      -12%"},
+      {"file": "vcp_2007-12-31_08.txt", "quote": "Export sales                                                    624      632      566"},
+      {"file": "vcp_2008-06-30_11.txt", "quote": "Aproximadamente 64% da receita total da VCP são indexadas ao dólar americano"}
+    ]
+  },
+  "derivatives": [
+    {
+      "instrument": "cross-currency swap (yen to US dollar)",
+      "direction": "converts yen debt into a USD liability (company receives yen and pays the USD leg), so it loses when the dollar rises, as USD debt does; it is not a forward USD sale against export revenue",
+      "notional": "R$150.0 million (BR GAAP, consolidated) = US$45 million (US GAAP)",
+      "maturity": "2014",
+      "non_linear_feature": "none disclosed (plain swap)",
+      "fair_value": "R$ -3.169 million market value (book -0.981); US GAAP fair value negative US$1 million",
+      "date": "2007-12-31",
+      "quotes": [
+        {"file": "vcp_2007-12-31_07.txt", "quote": "Em fevereiro de 2007, a Empresa liquidou os contratos de Dólar vigentes, mantendo apenas os contratos indexados em iene para dólar."},
+        {"file": "vcp_2007-12-31_07.txt", "quote": "Em 31 de dezembro de 2007, os contratos de \"swap\" montavam, no consolidado, a R$150.000 (R$1.089.463 em 2006). Estes possuem vencimentos em 2014."},
+        {"file": "vcp_2007-12-31_08.txt", "quote": "the notional amounts of our outstanding cross currency interest rate swap contracts were US$ 45 and US$ 480, respectively and their fair values of negative US$ 1 and positive US$ 8, respectively."}
+      ]
+    },
+    {
+      "instrument": "swap receivable on Q2 2008 balance sheet (contract not described)",
+      "direction": "not disclosed",
+      "notional": "not disclosed",
+      "maturity": "not disclosed (current asset)",
+      "non_linear_feature": "not disclosed",
+      "fair_value": "R$3 million asset at 2008-06-30",
+      "quotes": [{"file": "vcp_2008-06-30_11.txt", "quote": "Créditos a receber de contratos swap                                3             0           6"}]
+    },
+    {
+      "instrument": "treasury hedge operations ('operações de tesouraria (hedge)'), Q2 2008",
+      "direction": "gained when the real appreciated, so economically short USD (USD sold), the side that loses when the dollar rises",
+      "notional": "not disclosed",
+      "maturity": "not disclosed",
+      "non_linear_feature": "not disclosed",
+      "fair_value": "not disclosed",
+      "quotes": [
+        {"file": "vcp_2008-06-30_11.txt", "quote": "Lucro Líquido de R$135 milhões, 23% maior que 1T08, especialmente em função do efeito positivo da valorização cambial na dívida em dólar e operações de tesouraria (hedge),"}
+      ]
+    }
+  ],
+  "fx_debt": {
+    "value": 2478, "currency": "BRL", "unit": "million", "date": "2008-06-30",
+    "quotes": [{"file": "vcp_2008-06-30_11.txt", "quote": "DÍVIDA BRUTA TOTAL                                                       3.006               2.609                    2,776 ... USD                                                                      2.652               2.292                    2.478"}]
+  },
+  "fx_assets": {
+    "cash_usd_brl_million": 534,
+    "export_receivables": "not disclosed for 2008-06-30. US GAAP 2007-12-31: US$60 million. Total Clientes at 2008-06-30: R$171 million (currency mix not given).",
+    "date": "2008-06-30",
+    "quotes": [
+      {"file": "vcp_2008-06-30_11.txt", "quote": "CAIXA TOTAL                                                              1.350               1.171                      934 ... USD                                                                        261                 473                      534"},
+      {"file": "vcp_2007-12-31_08.txt", "quote": "Export receivables, denominated in U.S. dollars                              60                100"}
+    ]
+  },
+  "sensitivity": {
+    "disclosed": false,
+    "note": "No sensitivity analysis appears in any file. The 2007 BR GAAP statements give only the net FX exposure.",
+    "quotes": [{"file": "vcp_2007-12-31_07.txt", "quote": "Em 31 de dezembro de 2007 a exposição cambial líquida era de R$1.831.400 (R$1.781.229 em 2006)."}]
+  },
+  "F1": {
+    "status": "not_disclosed",
+    "numbers": {"usd_sold_forward_or_options_12m": "not disclosed", "ltm_exports_brl_million": 1189},
+    "computation": "Requires USD sold within 12 months > R$1,189 million (about US$ 0.67bn at 1.7713). The only derivative with a notional in the files is the R$150 million yen-to-USD swap maturing in 2014. It is not a USD sale and does not mature within 12 months. Q2 2008 mentions treasury hedge operations that gained when the real appreciated, which means USD were sold, but gives no notional or maturity. The criterion cannot be tested.",
+    "quotes": [
+      {"file": "vcp_2008-06-30_11.txt", "quote": "positivo da valorização cambial na dívida em dólar e operações de tesouraria (hedge),"},
+      {"file": "vcp_2007-12-31_07.txt", "quote": "Em 31 de dezembro de 2007, os contratos de \"swap\" montavam, no consolidado, a R$150.000 (R$1.089.463 em 2006). Estes possuem vencimentos em 2014."}
+    ]
+  },
+  "F2": {
+    "status": "false",
+    "numbers": {"largest_disclosed_derivative_notional_brl_million": 150, "equity_brl_million": 5726, "threshold_10pct_equity": 572.6},
+    "computation": "No filing discloses a contract with leverage, a knock-in, a target forward or a sold option on a multiple of the notional. The only derivative described is a plain yen/USD swap (R$150 million, 2.6% of equity). The put/call option on VCP shares held by former Ripasa shareholders is not an FX contract. Caveat: the Q2 2008 treasury hedge operations are not described, so a non-linear feature there cannot be excluded.",
+    "quotes": [
+      {"file": "vcp_2007-12-31_07.txt", "quote": "Os instrumentos financeiros derivativos mantidos pela Empresa em 31 de dezembro de 2007 consistiam de \"swap\" de moeda estrangeira."},
+      {"file": "vcp_2008-06-30_11.txt", "quote": "PATRIMÔNIO LÍQUIDO                                               5.726"}
+    ]
+  },
+  "F3": {
+    "status": "not_disclosed",
+    "numbers": {"fx_debt": 2478, "fx_cash": 534, "net_fx_debt": 1944, "debt_revaluation_loss_25pct": 486, "derivative_loss_25pct": "not disclosed", "equity": 5726, "threshold_30pct": 1717.8, "debt_part_pct_equity": 8.5},
+    "computation": "Net FX debt = USD debt R$2,478m - USD cash R$534m = R$1,944m. Export receivables are not given, and deducting them would lower the figure further. Its revaluation at +25% is a loss of R$486m, which is 8.5% of equity of R$5,726m. Crossing 30% (R$1,718m) would need a derivative loss of about R$1,232m, which means about R$4.9bn (about US$2.8bn at 1.7713) of USD sold. The derivative leg cannot be quantified: the Q2 2008 hedge operations that lose when the dollar rises have no disclosed notional. On the disclosed numbers alone (the swap is small and already in the USD debt/net exposure), the result is well under 30%.",
+    "quotes": [
+      {"file": "vcp_2008-06-30_11.txt", "quote": "USD                                                                      2.652               2.292                    2.478"},
+      {"file": "vcp_2008-06-30_11.txt", "quote": "USD                                                                        261                 473                      534"},
+      {"file": "vcp_2008-06-30_11.txt", "quote": "efeito da apreciação de 6% do câmbio final sobre a dívida em dólar mais operações de tesouraria"}
+    ]
+  },
+  "flagged": null,
+  "notes": "The latest documents (Q1/Q2 2008) are press releases with no derivatives note. The derivative detail is from 31 Dec 2007: only a yen-to-USD swap of R$150m/US$45m, after the USD contracts were settled in Feb 2007. Q2 2008 credits part of the FX gain to 'operações de tesouraria (hedge)', which shows a short-USD derivative position of unknown size. A rough inference (not used for any status): the Q2 non-cash FX gain of R$236m in the cash-flow adjustments is above what a 6% appreciation on net USD debt of about R$1.8bn explains (about R$110m). That points to a short-USD hedge book of perhaps around R$2bn, but the cash-flow line mixes items, so this is speculative. The 30 Jun 2008 exchange rate is not stated in the files. Net debt was 31% of equity (including Conpacel) per Q2 2008."
+}

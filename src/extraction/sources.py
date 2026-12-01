@@ -196,6 +196,21 @@ def locate_supplier_sections(sections: list[Section]) -> list[Section]:
     return _within_budget(ranked, trimmed)
 
 
+SENSITIVITY_PATTERN = re.compile(r"sensibilidade", re.I)
+CURRENCY_PATTERN = re.compile(r"c[âa]mbi|d[óo]lar|moeda estrangeira|US\$|euro", re.I)
+MAX_SENSITIVITY_PAGES = 6
+
+
+def locate_sensitivity_pages(pages: list[Section]) -> list[Section]:
+    """Pages that name a sensitivity analysis and at least 1 currency word, the most currency
+    words first. The FX table can sit on a page with few currency words (BRF, 2024)."""
+    def score(page: Section) -> int:
+        return len(CURRENCY_PATTERN.findall(page.text)) if SENSITIVITY_PATTERN.search(page.text) else 0
+
+    ranked = sorted((p for p in pages if score(p) >= 1), key=lambda p: -score(p))
+    return _within_budget(ranked[:MAX_SENSITIVITY_PAGES], pages)
+
+
 def locate_debt_pages(pages: list[Section]) -> list[Section]:
     def score(page: Section) -> int:
         return len(INDEXER_PATTERN.findall(page.text)) if DEBT_PATTERN.search(page.text) else 0

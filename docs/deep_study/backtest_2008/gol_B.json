@@ -1,0 +1,243 @@
+{
+ "company": "gol",
+ "reader": "B",
+ "equity": {
+  "value": 2011647,
+  "currency": "BRL",
+  "unit": "thousands",
+  "date": "2008-06-30",
+  "basis": "BR GAAP consolidated (ITR)",
+  "alt_us_gaap": 2092589,
+  "quotes": [
+   {
+    "file": "gol_2008-06-30_35.txt",
+    "quote": "2.04             Patrimônio Líquido                                          2.011.647                             2.279.961"
+   },
+   {
+    "file": "gol_2008-06-30_31.txt",
+    "quote": "Total shareholders’ equity                      2,092,589        2,375,263"
+   }
+  ]
+ },
+ "fx_rate": {
+  "value": 1.5919,
+  "unit": "BRL per USD",
+  "date": "2008-06-30",
+  "shocked_plus25": 1.989875,
+  "quotes": [
+   {
+    "file": "gol_2008-06-30_35.txt",
+    "quote": "** A taxa de câmbio em 30.06.2008 era de R$ 1,5919 / US$ 1,00"
+   }
+  ]
+ },
+ "exports": {
+  "value": null,
+  "status": "not_disclosed",
+  "note": "Airline; no USD revenue figure given. Revenue is in BRL except a small portion in other Latin American currencies and euros (USD not listed).",
+  "quotes": [
+   {
+    "file": "gol_2008-06-30_31.txt",
+    "quote": "The Company’s revenue is generated in Brazilian Reais (except for a small portion in Argentine Pesos, Bolivian Bolivianos, Chilean Pesos, Colombian Pesos, Euros,"
+   }
+  ]
+ },
+ "derivatives": [
+  {
+   "instrument": "BM&F exchange-listed USD futures (and USD options, split not given)",
+   "direction": "buy USD",
+   "notional_usd_thousands": 401500,
+   "notional_within_12m_usd_thousands": 380500,
+   "schedule_usd_thousands": {
+    "3T08": 228250,
+    "4T08": 126750,
+    "1T09": 12000,
+    "2T09": 13500,
+    "3T09": 9000,
+    "4T09": 12000
+   },
+   "contracted_rate_avg": 1.99,
+   "maturity": "up to 4Q09 (longest remaining term 19 months)",
+   "nonlinear_feature": "none disclosed; options mentioned but described as hedges against USD increases (long protection)",
+   "fair_value_brl_thousands": 1853,
+   "hedged_volume_reported_usd_thousands": 273000,
+   "quotes": [
+    {
+     "file": "gol_2008-06-30_35.txt",
+     "quote": "Fator de risco de mercado: Taxa de câmbio\n        Mercado de bolsa\n        Contratos futuros comprados"
+    },
+    {
+     "file": "gol_2008-06-30_35.txt",
+     "quote": "Valor nominal em dólar            228.250    126.750   12.000   13.500     9.000   12.000    401.500"
+    },
+    {
+     "file": "gol_2008-06-30_35.txt",
+     "quote": "Valor justo dos instrumentos financeiros derivativos ao final do período       R$ 1.853          R$ 4.578"
+    },
+    {
+     "file": "gol_2008-06-30_35.txt",
+     "quote": "Volume hedgeado                                                                 273.000             223.750"
+    },
+    {
+     "file": "gol_2008-06-30_31.txt",
+     "quote": "To manage this risk, the Company uses US options and futures contracts."
+    }
+   ]
+  },
+  {
+   "instrument": "Interest-rate derivatives on lease rates (not FX)",
+   "direction": "n/a",
+   "notional_usd_thousands": 255075,
+   "note": "US$60,575k cash-flow hedges + US$194,500k non-hedge; interest-rate risk, not FX",
+   "quotes": [
+    {
+     "file": "gol_2008-06-30_31.txt",
+     "quote": "Company had contracts in the nominal amount of R$ 309,625 (US$ 194,500) and"
+    }
+   ]
+  },
+  {
+   "instrument": "Fuel derivatives: purchased calls, collars, call spreads, swaps (commodity, USD-priced)",
+   "direction": "n/a (long crude oil)",
+   "notional_barrels": 2562000,
+   "notional_brl_thousands": 538812,
+   "fair_value_brl_thousands": 25060,
+   "quotes": [
+    {
+     "file": "gol_2008-06-30_35.txt",
+     "quote": "Total em reais **                                 402.959   135.853          538.812"
+    }
+   ]
+  },
+  {
+   "instrument": "Cash-management swaps fixed->CDI; no FX swaps outstanding",
+   "direction": "none",
+   "notional_brl_thousands": 5600,
+   "fair_value_brl_thousands": 207,
+   "quotes": [
+    {
+     "file": "gol_2008-06-30_35.txt",
+     "quote": "pré-fixadas era de R$ 5.600, com um valor de mercado de R$ 207 e não haviam\n       operações de swap cambial"
+    }
+   ]
+  }
+ ],
+ "fx_debt": {
+  "loans_brl_thousands": 1350098,
+  "capital_leases_brl_thousands": 970016,
+  "capital_leases_usd_thousands": 609344,
+  "other_fx_liabilities_brl_thousands": 62978,
+  "total_brl_thousands": 2383092,
+  "off_balance_operating_leases_brl_thousands": 1893394,
+  "computation": "Loans ITR: current FX 427,884 + LT PDP 185,960 + IFC 59,696 + senior notes 358,178 + perpetual 318,380 = 1,350,098; capital leases (US GAAP PV) 970,016; foreign suppliers 53,014 + leases payable 9,964 = 62,978",
+  "quotes": [
+   {
+    "file": "gol_2008-06-30_35.txt",
+    "quote": "Juros                                                                            15.201         22.292\n                                                                                      427.884        410.235"
+   },
+   {
+    "file": "gol_2008-06-30_35.txt",
+    "quote": "Bônus sênior                             7,50%          7,50%                   358.178       388.081"
+   },
+   {
+    "file": "gol_2008-06-30_35.txt",
+    "quote": "Bônus perpétuos                          8,75%          8,75%                   318.380       344.960"
+   },
+   {
+    "file": "gol_2008-06-30_31.txt",
+    "quote": "Present value of net minimum lease payments          970,016                 609,344"
+   },
+   {
+    "file": "gol_2008-06-30_35.txt",
+    "quote": "Fornecedores estrangeiros                                  53.014              44.889"
+   }
+  ]
+ },
+ "fx_assets": {
+  "value_brl_thousands": 726965,
+  "cash_component": 462354,
+  "note": "Company's own FX exposure table; foreign-currency receivables of 30,277 shown elsewhere not added (currency unspecified)",
+  "quotes": [
+   {
+    "file": "gol_2008-06-30_35.txt",
+    "quote": "Caixa e bancos e aplicações financeiras                   462.354             500.222"
+   },
+   {
+    "file": "gol_2008-06-30_35.txt",
+    "quote": "726.965             720.896"
+   }
+  ]
+ },
+ "sensitivity": {
+  "disclosed": false,
+  "note": "No FX sensitivity analysis in the Q2 2008, Q1 2008 or 2007 filings (searched sensibilidade/sensitivity/hypothetical)."
+ },
+ "F1": {
+  "status": "false",
+  "numbers": {
+   "usd_sold_forward_12m": 0,
+   "usd_bought_futures_12m_usd_thousands": 380500,
+   "usd_export_revenue": "not disclosed (small)"
+  },
+  "computation": "All disclosed FX derivatives are bought USD futures/options hedging USD costs; USD sold forward = 0, which cannot exceed any non-negative export revenue.",
+  "quotes": [
+   {
+    "file": "gol_2008-06-30_35.txt",
+    "quote": "Contratos futuros comprados"
+   },
+   {
+    "file": "gol_2008-06-30_31.txt",
+    "quote": "The Company utilizes financial derivative instruments as hedges to decrease its exposure to increases in the US$ exchange rate."
+   }
+  ]
+ },
+ "F2": {
+  "status": "false",
+  "numbers": {
+   "fx_derivative_notional_usd_thousands": 401500,
+   "notional_brl_thousands": 639148,
+   "pct_equity": 31.8
+  },
+  "computation": "Notional 401,500 x 1.5919 = R$639,148k = 31.8% of equity, but the contracts are exchange-listed bought USD futures and USD options used as hedges against USD increases; no target forward, knock-in, sold option at a multiple, or leverage disclosed. Linear (futures) / long-protection payoff, so not a non-linear contract in the sense of F2.",
+  "quotes": [
+   {
+    "file": "gol_2008-06-30_35.txt",
+    "quote": "estratégias de hedge com contratos futuros de dólar e de opções de dólar listados na\n       BM&F."
+   },
+   {
+    "file": "gol_2008-06-30_31.txt",
+    "quote": "The Company’s foreign exchange derivatives consist of exchange-listed futures and options contracts."
+   }
+  ]
+ },
+ "F3": {
+  "status": "false",
+  "numbers": {
+   "net_fx_liability_brl_thousands": 1656127,
+   "reval_loss_brl_thousands": 414032,
+   "derivative_gain_brl_thousands": 159787,
+   "net_loss_brl_thousands": 254245,
+   "equity": 2011647,
+   "pct_equity_net": 12.6,
+   "pct_equity_without_derivative_gain": 20.6,
+   "pct_equity_gross_liabilities_no_assets_offset": 29.6
+  },
+  "computation": "Net FX liability = 1,350,098 + 970,016 + 62,978 - 726,965 = 1,656,127; x25% = 414,032. Bought USD futures gain = 401,500 x 1.5919 x 25% = 159,787. Net loss 254,245 = 12.6% of equity 2,011,647 (US GAAP equity 2,092,589: 12.1%). Even ignoring the derivative gain: 20.6% < 30%. Off-balance operating leases (R$1.89bn) and aircraft commitments excluded (future payments, not balance-sheet revaluation).",
+  "quotes": [
+   {
+    "file": "gol_2008-06-30_35.txt",
+    "quote": "Exposição cambial em R$                                    663.987             648.773"
+   },
+   {
+    "file": "gol_2008-06-30_31.txt",
+    "quote": "Present value of net minimum lease payments          970,016                 609,344"
+   },
+   {
+    "file": "gol_2008-06-30_35.txt",
+    "quote": "Valor nominal em dólar            228.250    126.750   12.000   13.500     9.000   12.000    401.500"
+   }
+  ]
+ },
+ "flagged": false,
+ "notes": "Gol is structurally short USD (FX debt + capital leases + USD costs) and hedges by BUYING USD futures/options on BM&F, so a USD rise produces derivative gains, not losses. Two volume figures: 'Volume hedgeado' US$273,000k vs futures schedule US$401,500k; using 273,000 gives gain R$108.6m and net loss 15.2% of equity, still <30%. If FX cash is not netted, gross revaluation = 29.6% of BR GAAP equity (just under 30%). Capital leases are only on the US GAAP balance sheet; BR GAAP equity used as denominator (more conservative). Operating lease obligations (US$1.19bn) are off-balance and excluded."
+}

@@ -1,6 +1,6 @@
 # Brazilian Macro-Corporate Contagion Engine
 
-Audited data and tested evidence on how macro shocks (SELIC, IPCA, USD/BRL) reach 100 non-financial companies listed on B3. The parts are in order of evidence:
+Audited, quote-backed data on the debt exposure and the stated FX sensitivity of about 100 non-financial companies listed on B3, cross-checked against their filed totals and FX split. Where these sources disagree, they point a credit analyst to the notes worth reading. 3 registered tests failed (a signed FX layer, a note-implied hedge gap and the stated sensitivity; see `docs/IMPROVEMENTS.md`), so nothing here predicts FX losses. The parts are in order of evidence:
 
 1. **Audited debt-exposure data set** (`data/debt_profile.csv`): for each company, the amounts in reais of floating-rate, IPCA-linked and unswapped foreign-currency debt, read from the debt notes of its filings. Corrections are applied only with quoted evidence (`src/extraction/corrections.json`), and the data are checked against the filed totals and the filed foreign-currency split.
 2. **Dollar pass-through** (`src/evaluation/pass_through.py`): for about 125 firms per quarter that file a foreign-currency split, 0.67 of the move of the dollar on their FX loans shows in their financial result in the same quarter. This result is fragile: see "What the network panel and the tests found".
@@ -144,6 +144,8 @@ The owner asked how to make the engine a real network model, as first planned. A
 - **Step 6, a worst-case bound on firm-to-firm contagion.** In a dollar shock, the known links (supplier, related party, ownership) add 25 % to 53 % to the direct losses in the worst case (the headline, by owner decision). The figure is about 14 % if companies that were already insolvent before the shock pass on nothing; that is not a bound.
   - 2 or 3 links decide the number. Petrobras's receivables are owed by Braskem, whose equity is negative. Copel is linked to Klabin by a weak supplier link.
   - The worst case assumes that all of a company's receivables are owed by 1 linked counterparty, so the real figure is smaller. A first run reported "at most about 15 %" because of a bug; RE3 found and fixed it.
+- **Step 7, failed: the hedge gap against the debt note.** It measured accounting structure (functional currency, translation, revenue hedges), not failed hedges. Only 2 company findings held: Suzano's revenue hedges go through its financial result, and BRF has a real offset. Petrobras has R$ 230 bn of leases outside its debt note.
+- **Step 8, failed and uninformative: a blind test of the companies' own stated FX sensitivity on the 2025 filings.** 46 companies' stated sensitivities were extracted and reviewed (each with its quote). 1 Oi quarter and a flaw in the 2024 baseline decide the result, so the test could not judge the statements.
 - **What this means for the ranking above.** Treat it as a leverage screen, not as a measured FX response. The audited debt-exposure data is the part with the most evidence. The step 4 pass-through and the step 6 bound are usable with the limits above.
 
 ## Limits

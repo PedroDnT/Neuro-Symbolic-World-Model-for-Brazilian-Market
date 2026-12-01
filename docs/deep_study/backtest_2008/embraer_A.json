@@ -1,0 +1,259 @@
+{
+ "company": "embraer",
+ "reader": "A",
+ "equity": {
+  "value": 5051796,
+  "currency": "BRL",
+  "unit": "thousands",
+  "date": "2008-06-30",
+  "basis": "consolidated",
+  "quotes": [
+   {
+    "file": "embraer_2008-06-30_17.txt",
+    "quote": "Total do Patrimônio Líquido                                    4.942.794         5.051.796"
+   },
+   {
+    "file": "embraer_2008-06-30_17.txt",
+    "quote": "Patrimônio líquido                              5.088,2       4.942,8      5.051,8"
+   }
+  ]
+ },
+ "fx_rate": {
+  "value": 1.7713,
+  "date": "2007-12-31",
+  "pair": "BRL per USD",
+  "note": "The Q2 2008 and Q1 2008 press releases disclose no closing exchange rate; the latest disclosed closing rate is 31 Dec 2007 (annual statements). Used as the base for the +25% shock.",
+  "quotes": [
+   {
+    "file": "embraer_2007-12-31_14.txt",
+    "quote": "Dólar norte-americano                                                             1,7713               2,1380               1,9483                 2,1771"
+   }
+  ]
+ },
+ "exports": {
+  "value_usd_millions": 4736.8,
+  "period": "2007",
+  "also": "Foreign-market gross sales 2007 consolidated R$ 9,999,759 thousand; ~97% of revenue in USD",
+  "quotes": [
+   {
+    "file": "embraer_2007-12-31_14.txt",
+    "quote": "No exercício, as exportações da Embraer totalizaram US$4.736,8 milhões, um aumento de 45% em relação a 2006"
+   },
+   {
+    "file": "embraer_2007-12-31_14.txt",
+    "quote": "Mercado externo                                                                         8.887.368              7.223.801         9.999.759          8.198.628"
+   },
+   {
+    "file": "embraer_2007-12-31_14.txt",
+    "quote": "aproximadamente 97% do faturamento da Companhia no exercício foi denominado em Dólares norte-americanos"
+   }
+  ]
+ },
+ "derivatives": [
+  {
+   "instrument": "NDF (hedging receivables)",
+   "direction": "sell USD (USD receivables converted to R$)",
+   "notional": "US$ 250,000 thousand",
+   "maturity": "not disclosed",
+   "non_linear": "none",
+   "fair_value": "R$ +14,250 thousand (gain) at 2007-12-31",
+   "date": "2007-12-31",
+   "quotes": [
+    {
+     "file": "embraer_2007-12-31_14.txt",
+     "quote": "Contas a receber                                         “NDF”         US$                    R$              250.000              14.250             14.250"
+    }
+   ]
+  },
+  {
+   "instrument": "currency swap (import financing)",
+   "direction": "buy USD (receives USD leg, pays 64.03% of CDI in R$)",
+   "notional": "4,788 thousand (column 'Montante swap (em milhares)'; currency not stated, original currency US$)",
+   "maturity": "not disclosed",
+   "non_linear": "none",
+   "fair_value": "R$ -14,124 thousand (book -14,351)",
+   "date": "2007-12-31",
+   "quotes": [
+    {
+     "file": "embraer_2007-12-31_14.txt",
+     "quote": "Financiamento de importação           “Swap”              US$          R$                4.788         64,03% do CDI              (14.351)           (14.124)"
+    }
+   ]
+  },
+  {
+   "instrument": "interest-rate swap (working capital/FINIMP), USD to USD, locks LIBOR",
+   "direction": "no FX exposure",
+   "notional": "US$ 200,805 thousand",
+   "maturity": "not disclosed",
+   "non_linear": "none",
+   "fair_value": "R$ -5,154 thousand (book +299)",
+   "date": "2007-12-31",
+   "quotes": [
+    {
+     "file": "embraer_2007-12-31_14.txt",
+     "quote": "Capital de giro/FINIMP                “Swap”              US$       US$(*)             200.805             6,01% a.a.                  299            (5.154)"
+    },
+    {
+     "file": "embraer_2007-12-31_14.txt",
+     "quote": "(*) Esse “swap” apenas trava a taxa LIBOR, protegendo a Companhia de uma possível alta de juros."
+    }
+   ]
+  },
+  {
+   "instrument": "NDF (suppliers)",
+   "direction": "GBP to R$ (not USD)",
+   "notional": "GBP 295 thousand",
+   "maturity": "not disclosed",
+   "non_linear": "none",
+   "fair_value": "R$ +41 thousand",
+   "date": "2007-12-31",
+   "quotes": [
+    {
+     "file": "embraer_2007-12-31_14.txt",
+     "quote": "Fornecedores                                             “NDF”         GBP                    R$                  295                  41                 41"
+    }
+   ]
+  }
+ ],
+ "fx_debt": {
+  "2008-06-30": {
+   "value_brl_millions": 1485.5,
+   "computation": "56.4% x R$2,633.8m total debt"
+  },
+  "2007-12-31": {
+   "value_brl_thousands": 1727107,
+   "detail": "USD 1,641,753 + EUR 75,766 + other 9,588 (without derivatives)"
+  },
+  "quotes": [
+   {
+    "file": "embraer_2008-06-30_17.txt",
+    "quote": "No 2T08, 43,6% do endividamento total estava denominado em Reais, a um custo médio ponderado de 8,29% ao ano, enquanto os restantes 56,4% estavam denominados em moedas estrangeiras, basicamente em dólares"
+   },
+   {
+    "file": "embraer_2008-06-30_17.txt",
+    "quote": "Na mesma data, o endividamento total era de R$ 2.633,8 milhões."
+   },
+   {
+    "file": "embraer_2007-12-31_14.txt",
+    "quote": " Dólar norte-americano                                                    1.641.753                 2.186.602            1.411.243                 2.172.586"
+   }
+  ]
+ },
+ "fx_assets": {
+  "2008-06-30": {
+   "cash_brl_millions": 1983.3,
+   "computation": "57.6% x R$3,443.2m cash and securities",
+   "receivables": "R$642.5m total receivables, currency split not disclosed in Q2 (97% of revenue is USD)"
+  },
+  "2007-12-31": {
+   "cash_brl_thousands": 2533488,
+   "receivables_brl_thousands": 712454,
+   "detail": "cash USD 2,378,545 + EUR 68,032 + other 86,911; receivables USD 622,505 + EUR 89,762 + other 187"
+  },
+  "quotes": [
+   {
+    "file": "embraer_2008-06-30_17.txt",
+    "quote": "Do total do Caixa, que inclui aplicações financeiras de curto prazo e títulos e valores mobiliários, 42,4% são aplicações denominadas em reais e os demais 57,6% em moeda estrangeira, principalmente em dólar."
+   },
+   {
+    "file": "embraer_2008-06-30_17.txt",
+    "quote": "totalizava R$ 3.443,2 milhões"
+   },
+   {
+    "file": "embraer_2007-12-31_14.txt",
+    "quote": " Dólar norte-americano                                                    2.378.545                 1.736.590            2.378.545                 1.736.590"
+   },
+   {
+    "file": "embraer_2007-12-31_14.txt",
+    "quote": " Dólar norte-americano                                                      622.505                   517.289              622.505                   517.289"
+   },
+   {
+    "file": "embraer_2007-12-31_14.txt",
+    "quote": " Dólar norte-americano                                                           70.184              1.648.258            (160.326)                1.634.242"
+   }
+  ]
+ },
+ "sensitivity": {
+  "disclosed": false,
+  "note": "No quantitative FX sensitivity analysis in any file. The 2007 notes give a currency exposure table (net USD exposure with derivatives: R$ -160,326 thousand, i.e. USD assets exceed USD loans+suppliers) and say the USD revenue is a natural hedge; VaR mentioned only for financial investments' interest-rate risk.",
+  "quotes": [
+   {
+    "file": "embraer_2007-12-31_14.txt",
+    "quote": "a Administração considera que o faturamento atua como um “hedge” natural para suas operações passivas também denominadas em moeda estrangeira."
+   }
+  ]
+ },
+ "F1": {
+  "status": "false",
+  "numbers": {
+   "usd_sold_forward_usd_m": 250.0,
+   "as_of": "2007-12-31",
+   "maturity": "not disclosed (treated conservatively as all within 12 months)",
+   "exports_2007_usd_m": 4736.8
+  },
+  "computation": "US$250m sold via receivables NDF (latest disclosed position, Dec 2007) vs US$4,736.8m 2007 exports: 250/4736.8 = 5.3% << 100%. Q2 2008 position not disclosed; would need to grow ~19x to breach.",
+  "quotes": [
+   {
+    "file": "embraer_2007-12-31_14.txt",
+    "quote": "Contas a receber                                         “NDF”         US$                    R$              250.000              14.250             14.250"
+   },
+   {
+    "file": "embraer_2007-12-31_14.txt",
+    "quote": "No exercício, as exportações da Embraer totalizaram US$4.736,8 milhões"
+   }
+  ]
+ },
+ "F2": {
+  "status": "false",
+  "numbers": {
+   "non_linear_contracts": 0,
+   "threshold_brl_m": 505.2
+  },
+  "computation": "Disclosed derivatives are plain currency/interest swaps and NDFs; policy states they are not speculative. No target forward, knock-in, written option or leverage clause disclosed. Trade-in 'options' are aircraft-price commitments, not FX.",
+  "quotes": [
+   {
+    "file": "embraer_2007-12-31_14.txt",
+    "quote": "Os instrumentos derivativos contratados pela Companhia têm o propósito de mitigar as operações da Companhia contra os riscos de variação cambial e de flutuação na taxa de juros e não são utilizados para fins especulativos."
+   },
+   {
+    "file": "embraer_2007-12-31_14.txt",
+    "quote": "os mesmos consistem de “swaps” de moeda estrangeira, taxas de juros, e de “NDF”, conforme tabela a seguir:"
+   }
+  ]
+ },
+ "F3": {
+  "status": "false",
+  "numbers": {
+   "equity_brl_m": 5051.796,
+   "threshold_30pct_brl_m": 1515.5,
+   "fx_rate_base": 1.7713,
+   "shock": 0.25,
+   "ndf_loss_brl_m": 110.7,
+   "swap_usd_leg_gain_brl_m": 2.1,
+   "net_fx_debt_q2_brl_m": "<= 1485.5 - 1983.3 = -497.8 (before receivables)",
+   "net_fx_debt_revaluation_brl_m": "gain >= 124.5",
+   "net_fx_debt_dec07_brl_m": -1518.8
+  },
+  "computation": "Derivatives: NDF sell US$250m: loss ~ 250 x 1.7713 x 25% = R$110.7m; swap long USD 4.788m: gain ~R$2.1m. Net FX debt at 30 Jun 2008 = FX debt 1,485.5 - FX cash 1,983.3 - FX receivables (>0) <= -497.8 (net FX asset), so +25% revaluation is a gain of >= R$124.5m (Dec 2007 net FX debt -1,518.8 -> gain ~R$379.7m). Total loss <= 110.7 - 2.1 - 124.5 < 0, i.e. no net loss; even the gross derivative loss 110.7 is 2.2% of equity vs 30% threshold (1,515.5).",
+  "quotes": [
+   {
+    "file": "embraer_2008-06-30_17.txt",
+    "quote": "No 2T08, 43,6% do endividamento total estava denominado em Reais"
+   },
+   {
+    "file": "embraer_2008-06-30_17.txt",
+    "quote": "42,4% são aplicações denominadas em reais e os demais 57,6% em moeda estrangeira, principalmente em dólar."
+   },
+   {
+    "file": "embraer_2008-06-30_17.txt",
+    "quote": "Patrimônio líquido                              5.088,2       4.942,8      5.051,8"
+   },
+   {
+    "file": "embraer_2007-12-31_14.txt",
+    "quote": "Contas a receber                                         “NDF”         US$                    R$              250.000              14.250             14.250"
+   }
+  ]
+ },
+ "flagged": false,
+ "notes": "Q2 2008 and Q1 2008 files are press releases without derivative notes or a closing FX rate; derivative positions are from the 31 Dec 2007 annual statements (note 33) and may have changed by June 2008. The +25% shock uses the Dec 2007 closing rate 1.7713 because no later closing rate is disclosed (using a lower mid-2008 rate would shrink the R$ loss further). Swap notional 4,788 currency unit not explicit. Embraer is a net long-USD balance-sheet holder (USD cash + receivables exceed USD debt), so a USD rise is a gain on the balance sheet. Suppliers in USD (R$1,429m Dec 2007) are excluded per the criterion definition; including them would still keep the result far below 30% of equity."
+}
