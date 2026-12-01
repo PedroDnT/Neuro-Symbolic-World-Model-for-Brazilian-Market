@@ -1,0 +1,278 @@
+{
+ "company": "braskem",
+ "reader": "B",
+ "equity": {
+  "value": 6889184,
+  "unit": "R$ thousand",
+  "date": "2008-06-30",
+  "basis": "consolidated (excl. minority interest of 12,358)",
+  "quotes": [
+   {
+    "file": "braskem_2008-06-30_21.txt",
+    "quote": "2.04            Shareholders’ equity                                     6,889,184        5,839,087"
+   }
+  ]
+ },
+ "fx_rate": {
+  "value": 1.5919,
+  "unit": "R$/US$",
+  "date": "2008-06-30",
+  "shocked_plus25": 1.98988,
+  "quotes": [
+   {
+    "file": "braskem_2008-06-30_24.txt",
+    "quote": "Em 30 de junho de 2008, a taxa de câmbio Real/Dólar era de R$ 1,5919/US$ 1,00."
+   }
+  ]
+ },
+ "exports": {
+  "value_usd_m_ltm": 2165,
+  "components": {
+   "3Q07": 548,
+   "4Q07": 582,
+   "1Q08": 509,
+   "2Q08": 526
+  },
+  "fy2007_usd_bn": 2.3,
+  "quotes": [
+   {
+    "file": "braskem_2008-06-30_24.txt",
+    "quote": "A receita com exportações no 2T08 foi de US$ 526 milhões (20% da receita líquida)"
+   },
+   {
+    "file": "braskem_2008-03-31_23.txt",
+    "quote": "As exportações do 1T08 alcançaram US$ 509 milhões (20% da receita líquida)"
+   },
+   {
+    "file": "braskem_2007-12-31_22.txt",
+    "quote": "As exportações do 4T07 alcançaram US$ 582 milhões (22% da receita líquida), com aumento de 6% em relação ao trimestre anterior, quando foram de US$ 548 milhões (23% da receita líquida)."
+   },
+   {
+    "file": "braskem_2007-12-31_22.txt",
+    "quote": "o crescimento de 12% nas exportações, que alcançaram 24% da receita líquida, ou US$ 2,3 bilhões."
+   }
+  ]
+ },
+ "derivatives": [
+  {
+   "instrument": "Swap Real+CDI / Yen+Tibor",
+   "direction": "buy JPY (receive yen, pay CDI) - hedge of NEXI yen loan; not a USD sale",
+   "notional": "R$ 99,269 thousand",
+   "maturity": "Mar/2012",
+   "non_linear": "none disclosed",
+   "fair_value": "R$ -44,945 thousand",
+   "quote": {
+    "file": "braskem_2008-06-30_21.txt",
+    "quote": "Real + CDI / Yen + Tibor (swap)   Mar/2012     R$ 99,269            (44,945)     (33,185)     (44,945)       (33,185)"
+   }
+  },
+  {
+   "instrument": "Swap Real+CDI / Yen+Tibor",
+   "direction": "buy JPY - hedge of NEXI yen loan",
+   "notional": "R$ 104,001 thousand",
+   "maturity": "Jun/2012",
+   "non_linear": "none disclosed",
+   "fair_value": "R$ -31,853 thousand",
+   "quote": {
+    "file": "braskem_2008-06-30_21.txt",
+    "quote": "Real + CDI / Yen + Tibor (swap)   Jun/2012     R$ 104,001           (31,853)     (25,347)     (31,853)       (25,347)"
+   }
+  },
+  {
+   "instrument": "Credit Default Swap",
+   "direction": "not FX (credit); direction not disclosed",
+   "notional": "US$ 100,000 thousand",
+   "maturity": "Jun/2015",
+   "non_linear": "none disclosed",
+   "fair_value": "R$ 92 thousand",
+   "quote": {
+    "file": "braskem_2008-06-30_21.txt",
+    "quote": "Credit Default Swap               Jun/2015     US$ 100,000 th.                                      92            423"
+   }
+  },
+  {
+   "instrument": "Total Return Swap",
+   "direction": "not disclosed",
+   "notional": "US$ 110,000 thousand (down from 410,000 at Dec/07)",
+   "maturity": "Aug/2008",
+   "non_linear": "none disclosed",
+   "fair_value": "R$ 12,786 thousand",
+   "quote": {
+    "file": "braskem_2008-06-30_21.txt",
+    "quote": "Total Return Swap                 Aug/2008     US$ 110,000 th.                                  12,786         20,504"
+   }
+  },
+  {
+   "instrument": "Swap Austrian Notes",
+   "direction": "not disclosed (negative MV during real appreciation suggests long USD/hedge of debt)",
+   "notional": "R$ 259,622 thousand",
+   "maturity": "Jan/2010",
+   "non_linear": "none disclosed",
+   "fair_value": "R$ -32,776 thousand",
+   "quote": {
+    "file": "braskem_2008-06-30_21.txt",
+    "quote": "Swap Austrian Notes               Jan/2010     R$ 259,622           (32,776)     (38,759)     (32,776)       (38,759)"
+   }
+  },
+  {
+   "instrument": "Swap Austrian Notes",
+   "direction": "not disclosed (as above)",
+   "notional": "R$ 40,230 thousand",
+   "maturity": "Jan/2011",
+   "non_linear": "none disclosed",
+   "fair_value": "R$ -4,846 thousand",
+   "quote": {
+    "file": "braskem_2008-06-30_21.txt",
+    "quote": "Swap Austrian Notes               Jan/2011     R$ 40,230             (4,846)     (37,377)      (4,846)       (37,377)"
+   }
+  },
+  {
+   "instrument": "Swap Coupon vs Libor",
+   "direction": "interest-rate (USD coupon vs Libor); not a USD sale",
+   "notional": "US$ 150,000 thousand",
+   "maturity": "Jul/2008",
+   "non_linear": "none disclosed",
+   "fair_value": "R$ 770 thousand",
+   "quote": {
+    "file": "braskem_2008-06-30_21.txt",
+    "quote": "Swap Coupon vs Libor              Jul/2008     US$ 150,000 th.                                    770             532"
+   }
+  },
+  {
+   "instrument": "Swap EPP (export prepayment)",
+   "direction": "direction not stated; MV fell from +6,623 to -21,372 as the real appreciated, consistent with long USD (hedge of US$150m Feb/2009 export prepayment)",
+   "notional": "US$ 150,000 thousand",
+   "maturity": "Feb/2009",
+   "non_linear": "none disclosed",
+   "fair_value": "R$ -21,372 thousand",
+   "quote": {
+    "file": "braskem_2008-06-30_21.txt",
+    "quote": "Swap EPP                          Feb/2009     US$ 150,000 th.      (21,372)       6,623      (21,372)           6,623"
+   }
+  }
+ ],
+ "fx_debt": {
+  "value": 6107544,
+  "unit": "R$ thousand",
+  "date": "2008-06-30",
+  "composition": "consolidated US$-linked loans: Eurobonds 2,059,192 + ACC 1,075 + export prepayment 1,627,808 + MTN 568,893 + raw material 15,804 + permanent asset financing 1,134,382 + BNDES US$ 83,734 + working capital 616,656. Excluded: NEXI yen loan 206,746 (fully swapped to CDI), UMBNDES basket 24,599. Plus ACE advances on export receivables 266,880 netted against receivables below.",
+  "cross_check": "Press release: 70% of gross debt R$ 8,799m linked to US$ = ~R$ 6,159m",
+  "quotes": [
+   {
+    "file": "braskem_2008-06-30_21.txt",
+    "quote": "Eurobonds                                     Note 14(a)                                                 2,059,192    1,378,900"
+   },
+   {
+    "file": "braskem_2008-06-30_21.txt",
+    "quote": "Permanent asset financing            Jun/08   US$ exchange variation + LIBOR 0,35%                       1,134,382    2,109,019"
+   },
+   {
+    "file": "braskem_2008-06-30_24.txt",
+    "quote": "Ao final de junho de 2008 o endividamento atrelado ao dólar norte-americano era de 70% contra 73% observado ao final do 1T08."
+   }
+  ]
+ },
+ "fx_assets": {
+  "value": 986044,
+  "unit": "R$ thousand",
+  "date": "2008-06-30",
+  "composition": "cash invested abroad 663,543 + foreign-market receivables 589,381 less ACE advances 266,880 (= 322,501)",
+  "quotes": [
+   {
+    "file": "braskem_2008-06-30_21.txt",
+    "quote": "Abroad                                                   405,726       519,678       663,543        674,410"
+   },
+   {
+    "file": "braskem_2008-06-30_21.txt",
+    "quote": "Foreign market                                       367,827            390,527              589,381         695,970"
+   },
+   {
+    "file": "braskem_2008-06-30_21.txt",
+    "quote": "Advances on bills of exchange delivered              (133,699)           (169,265)           (266,880)       (288,335)"
+   }
+  ]
+ },
+ "sensitivity": {
+  "disclosed": false,
+  "note": "No FX sensitivity analysis in the 2007 DFP, Q1 or Q2 2008 ITR/press releases; only a policy statement on hedging 60%/75% of debt due within 12 months.",
+  "quotes": [
+   {
+    "file": "braskem_2008-06-30_21.txt",
+    "quote": "hedging of the principal and interest falling due in the next 12 months in, at least (i) 60% of the debt linked to exports (trade finance), except for Advances on Exchange Contracts (“ACCs”) of up to six months and Advances on Export Contracts (“ACEs”); and (ii) 75% of the debt not linked to exports"
+   }
+  ]
+ },
+ "F1": {
+  "status": "false",
+  "numbers": {
+   "usd_sold_forward_or_options_12m": 0,
+   "ltm_exports_usd_m": 2165
+  },
+  "computation": "No forward, NDF or option selling USD is disclosed at 2008-06-30 (the only past USD option, a put maturing Feb/2007, had expired). Derivatives listed are yen/CDI swaps, rate/credit swaps and debt-hedge swaps (long USD per MV behaviour). Sold USD = 0 < US$ 2,165m LTM exports (548+582+509+526).",
+  "quotes": [
+   {
+    "file": "braskem_2008-06-30_21.txt",
+    "quote": "These rules prohibit speculative trading and selling short, and provide for the diversification of instruments and counterparties."
+   },
+   {
+    "file": "braskem_2007-12-31_19.txt",
+    "quote": "Real / US$ - Option (Put US$)     Feb/2007      US$ 306,000 th.                   (11,592)              (11,592)"
+   },
+   {
+    "file": "braskem_2008-06-30_24.txt",
+    "quote": "A receita com exportações no 2T08 foi de US$ 526 milhões (20% da receita líquida)"
+   }
+  ]
+ },
+ "F2": {
+  "status": "false",
+  "numbers": {
+   "non_linear_notional": 0,
+   "equity_R$k": 6889184,
+   "threshold_10pct_R$k": 688918
+  },
+  "computation": "No target forward, knock-in, leveraged or sold-option contract is disclosed in the derivative table (Note 21(f)) or text. Largest USD-notional items (TRS US$110m, Swap EPP US$150m, coupon swap US$150m) have no disclosed leverage or notional-growth feature.",
+  "quotes": [
+   {
+    "file": "braskem_2008-06-30_21.txt",
+    "quote": "The forms of currency hedge which do not involve the use of cash are swaps, forwards and options."
+   },
+   {
+    "file": "braskem_2008-06-30_21.txt",
+    "quote": "Total Return Swap                 Aug/2008     US$ 110,000 th.                                  12,786         20,504"
+   }
+  ]
+ },
+ "F3": {
+  "status": "false",
+  "numbers": {
+   "net_fx_debt_R$k": 5121500,
+   "net_fx_debt_usd_m": 3217,
+   "rate": 1.5919,
+   "shock": 0.25,
+   "revaluation_loss_R$k": 1280375,
+   "derivative_loss_R$k": 0,
+   "total_loss_R$k": 1280375,
+   "equity_R$k": 6889184,
+   "ratio": 0.186,
+   "threshold": 0.3
+  },
+  "computation": "Net FX debt = 6,107,544 - 986,044 = 5,121,500 R$k. +25% => loss 1,280,375 R$k. FX derivatives: none sell USD; Swap EPP (US$150m) and likely Austrian-notes swaps are long USD and would gain (~R$60m for EPP), conservatively set to 0. Loss/equity = 18.6% < 30%. Sensitivity checks: adding unswapped yen/UMBNDES exposure (+~58k) or using press-release figures (70% x 8,799 = 6,159 minus US$ cash 697 => net 5,462 => loss 1,366) gives 19-20%, still < 30%.",
+  "quotes": [
+   {
+    "file": "braskem_2008-06-30_24.txt",
+    "quote": "Em dólares, a dívida líquida aumentou de US$ 4,2 bilhões em 31 de março de 2008 para US$ 4,4 bilhões em 30 de junho de 2008."
+   },
+   {
+    "file": "braskem_2008-06-30_21.txt",
+    "quote": "2.04            Shareholders’ equity                                     6,889,184        5,839,087"
+   },
+   {
+    "file": "braskem_2008-06-30_21.txt",
+    "quote": "Abroad                                                   405,726       519,678       663,543        674,410"
+   }
+  ]
+ },
+ "flagged": false,
+ "notes": "Directions of the Swap EPP, Austrian Notes, TRS and CDS are not stated in the filings; inferred from fair-value moves during Q2 2008 real appreciation (Swap EPP went from +6,623 to -21,372). Even if all USD-notional swaps were short USD (about US$ 410m plus R$ 300m), the extra loss at +25% would be under R$ 300m, so F3 would stay near 23%, below 30%. The press release's total net debt in US$ (4.4bn) includes BRL debt; only US$-linked net debt is used for F3. No FX sensitivity analysis is disclosed in these filings."
+}

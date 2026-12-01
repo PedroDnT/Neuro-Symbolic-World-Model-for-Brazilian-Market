@@ -69,3 +69,20 @@ When a filing does not disclose enough to test a criterion, the criterion is "no
 **Method of reading:** 2 independent readers per company extract the numbers, each with a quote and its document; where they disagree, the author reads the source.
 
 **Change before reading, 2026-12-01 (owner decision).** The SEC refuses automated downloads that do not declare a contact email, and Sadia's 2008 filings exist only there (the CVM notices of 2008 hold none of its documents). The owner chose to drop Sadia rather than send an email to the SEC. The backtest has 6 companies: Aracruz, VCP, Perdigão, Embraer, Braskem and Gol, read from the CVM notices of 2008 (annual statements for 2007, statements and releases of 2008 Q1 and Q2). The flag rule, the event definition and the pass rule do not change.
+
+### Step 1 flags, fixed 2026-12-01 before any event was read
+
+12 readers (2 per company) read only the documents filed before 2008-09-01. Their files, with every number and quote, are in `docs/deep_study/backtest_2008/`. Where the readers disagreed, the author read the source.
+
+| Company | Latest data | F1 over-hedge | F2 non-linear | F3 loss at +25 % | Flag | Readers |
+|---|---|---|---|---|---|---|
+| Aracruz | 2008 Q2 | false (US$ 360 m sold vs US$ 2,121 m exports) | **not disclosed** | false (12.8 % to 13.3 % of equity) | **unknown** | A: unknown; B: flagged (F2 true on the pooled notional). Author's reading below. |
+| VCP | 2008 Q2 releases; derivatives only at 2007 | not disclosed (the Q2 release reports gains on "treasury operations (hedge)" with no size) | false | not disclosed (net FX debt alone: 8.5 % of equity) | **unknown** | agree |
+| Perdigão | 2007 only | false (buys dollars) | false | false (4.2 %) | not flagged | agree |
+| Embraer | 2007 derivatives; 2008 Q2 balance | false (5.3 % of exports) | false | false (net dollar assets) | not flagged | agree |
+| Braskem | 2008 Q2 | false (sells no dollars) | false | false (17.7 % to 18.6 %) | not flagged | agree |
+| Gol | 2008 Q2 | false (buys dollars) | false (bought, listed contracts) | false (12.6 % to 19.6 %; operating leases off balance sheet excluded) | not flagged | agree |
+
+**Aracruz, F2.** The Q2 2008 note says: "gains of US$ 24.2 million on foreign exchange derivative transactions with financial institutions (Non Deliverable Forward and Target Forward) … the notional amount of these derivatives totaled US$ 360 million with maturities ranging from July to November 2008." The target forward's own notional and terms are not given. F2 tests the contract, so it is "not disclosed". A looser reading that counts the whole pool would give 10.2 % of equity (BR GAAP) and flag Aracruz.
+
+**Gol, F3.** The test excludes off-balance-sheet operating leases (about US$ 1.19 bn), as the rule's "net FX debt" does. With them, F3 would be true.

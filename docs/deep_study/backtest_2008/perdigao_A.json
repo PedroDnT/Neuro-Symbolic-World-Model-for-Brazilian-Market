@@ -1,0 +1,265 @@
+{
+ "company": "perdigao",
+ "reader": "A",
+ "reference_date": "2007-12-31 (latest report available before 2008-09-01: 2007 annual statements filed 2008-02-26 and 2007 press release filed 2008-02-25); +25% shock applied to the 2007-12-31 rate",
+ "equity": {
+  "value": 3225979,
+  "currency": "BRL",
+  "unit": "thousands",
+  "date": "2007-12-31",
+  "scope": "consolidated",
+  "quotes": [
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Total do Patrimônio Líquido 3.229.921 2.104.512 3.225.979 2.104.872 [columns: Controladora 2007, 2006, Consolidado 2007, 2006; valores expressos em milhares de reais]"
+   }
+  ]
+ },
+ "fx_rate": {
+  "value": 1.7713,
+  "pair": "BRL per USD",
+  "date": "2007-12-31",
+  "shocked_+25pct": 2.2141,
+  "quotes": [
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Taxa final 31.12.07 31.12.06 Dólar dos EUA (US$) 1,7713 2,1380"
+   }
+  ]
+ },
+ "exports": {
+  "value_brl_thousands": 3199441,
+  "period": "2007 (gross 'vendas no mercado externo', consolidated)",
+  "approx_usd_millions": 1791.4,
+  "usd_conversion_note": "converted at 2007 average rate 1,7860 (disclosed); exports not all in USD (EUR/GBP also disclosed exposures)",
+  "quotes": [
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Vendas no mercado externo - - 3.199.441 2.461.413"
+   },
+   {
+    "file": "perdigao_2007-12-31_13.txt",
+    "quote": "A receita das exportações em 2007 atingiu R$ 3,2 bilhões"
+   }
+  ]
+ },
+ "derivatives": [
+  {
+   "instrument": "Swap receive US$ / pay R$",
+   "direction": "buy USD (long USD)",
+   "notional_brl_thousands": 276800,
+   "maturity": "Jan 2008 - Jul 2008",
+   "nonlinear": false,
+   "fair_value_brl_thousands": -5813,
+   "fair_value_note": "unrealized loss (book)",
+   "quotes": [
+    {
+     "file": "perdigao_2007-12-31_12.txt",
+     "quote": "Swap De janeiro de 2008 a julho de 2008 US$ R$ 276.800 (5.813) Swap De janeiro de 2008 a março de 2008 US$ Euro 37.869 (1.404) Swap Janeiro de 2008 US$ Libra 7.621 120 [columns: Instrumento, Vencimento, A receber, A pagar, Valor de referência, Perda não realizada]"
+    }
+   ]
+  },
+  {
+   "instrument": "Swap receive US$ / pay Euro",
+   "direction": "buy USD vs EUR (cross-currency)",
+   "notional_brl_thousands": 37869,
+   "maturity": "Jan 2008 - Mar 2008",
+   "nonlinear": false,
+   "fair_value_brl_thousands": -1404,
+   "quotes": [
+    {
+     "file": "perdigao_2007-12-31_12.txt",
+     "quote": "Swap De janeiro de 2008 a julho de 2008 US$ R$ 276.800 (5.813) Swap De janeiro de 2008 a março de 2008 US$ Euro 37.869 (1.404) Swap Janeiro de 2008 US$ Libra 7.621 120 [columns: Instrumento, Vencimento, A receber, A pagar, Valor de referência, Perda não realizada]"
+    }
+   ]
+  },
+  {
+   "instrument": "Swap receive US$ / pay Libra",
+   "direction": "buy USD vs GBP (cross-currency)",
+   "notional_brl_thousands": 7621,
+   "maturity": "Jan 2008",
+   "nonlinear": false,
+   "fair_value_brl_thousands": 120,
+   "quotes": [
+    {
+     "file": "perdigao_2007-12-31_12.txt",
+     "quote": "Swap De janeiro de 2008 a julho de 2008 US$ R$ 276.800 (5.813) Swap De janeiro de 2008 a março de 2008 US$ Euro 37.869 (1.404) Swap Janeiro de 2008 US$ Libra 7.621 120 [columns: Instrumento, Vencimento, A receber, A pagar, Valor de referência, Perda não realizada]"
+    }
+   ]
+  },
+  {
+   "instrument": "Swap receive R$/TR / pay R$/CDI (98.2% CDI)",
+   "direction": "not FX (BRL interest-rate swap)",
+   "notional_brl_thousands": 11944,
+   "maturity": "Jul 2009",
+   "nonlinear": false,
+   "fair_value_brl_thousands": null,
+   "quotes": [
+    {
+     "file": "perdigao_2007-12-31_12.txt",
+     "quote": "Swap Julho de 2009 R$/TR R$/CDI (média ponderada de 98,2% do CDI) 11.944 -"
+    }
+   ]
+  },
+  {
+   "instrument": "Dollar futures (contratos de dólar futuro)",
+   "direction": "buy USD (long USD): listed with a positive sign among FX assets, the table sums to net -546.827",
+   "notional_brl_thousands": 375073,
+   "maturity": "not disclosed",
+   "nonlinear": false,
+   "fair_value_brl_thousands": null,
+   "quotes": [
+    {
+     "file": "perdigao_2007-12-31_12.txt",
+     "quote": "Caixa, equivalentes a caixa e aplicações financeiras 384.361 ... Contratos de troca de índices (\"swaps\") - valor nominal 334.234 ... Contratos de dólar futuro - valor nominal 375.073 ... Empréstimos e financiamentos (1.638.708) ... Outros ativos e passivos operacionais, líquidos (1.787) ... (546.827)"
+    }
+   ]
+  }
+ ],
+ "derivatives_total_fair_value": {
+  "book_brl_thousands": -7097,
+  "market_brl_thousands": -5501,
+  "quotes": [
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Perdas não realizadas com derivativos (vide nota 16 acima) (7.097) (5.501) [Valor contábil, Valor de mercado]"
+   }
+  ]
+ },
+ "fx_debt": {
+  "value_brl_thousands": 1645798,
+  "note": "Total foreign-currency debt incl. ACC/ACE 494.936, commercial lines 469.563, export prepayment 646.920, FINEM 27.290, net swap balance 7.089; FX table uses loans of 1.638.708 (excludes swap balance)",
+  "quotes": [
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Total moeda estrangeira 814.157 831.641 1.645.798 1.331.257 [Circulante, Não circulante, Saldo 2007, Saldo 2006]"
+   },
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Caixa, equivalentes a caixa e aplicações financeiras 384.361 ... Contratos de troca de índices (\"swaps\") - valor nominal 334.234 ... Contratos de dólar futuro - valor nominal 375.073 ... Empréstimos e financiamentos (1.638.708) ... Outros ativos e passivos operacionais, líquidos (1.787) ... (546.827)"
+   }
+  ]
+ },
+ "fx_assets": {
+  "cash_brl_thousands": 384361,
+  "receivables_abroad_brl_thousands": 327853,
+  "other_operating_net_brl_thousands": -1787,
+  "net_fx_position_company_brl_thousands": -546827,
+  "net_fx_position_usd_millions": 308.7,
+  "quotes": [
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Caixa, equivalentes a caixa e aplicações financeiras 384.361 ... Contratos de troca de índices (\"swaps\") - valor nominal 334.234 ... Contratos de dólar futuro - valor nominal 375.073 ... Empréstimos e financiamentos (1.638.708) ... Outros ativos e passivos operacionais, líquidos (1.787) ... (546.827)"
+   },
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Contas a receber no exterior 325.695 303.327 ... Não circulante ... Contas a receber no exterior 2.158 2.605"
+   },
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "A dívida líquida em relação ao EBITDA gerado, anualizada dos últimos doze meses, ficou em  0,5 vez, com a exposição cambial totalizando US$ 308,7 milhões"
+   }
+  ]
+ },
+ "sensitivity": {
+  "disclosed": false,
+  "note": "No sensitivity analysis in the 2007 statements (pre-CVM 475 format); only the net FX exposure table and the derivative position table. Realized net derivative expense in 2007 R$145,006k.",
+  "quotes": [
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Em 2007 a despesa líquida com derivativos, reconhecida como despesa financeira, totalizou R$145.006 (R$35.102 em 2006)."
+   }
+  ]
+ },
+ "F1": {
+  "status": "false",
+  "numbers": {
+   "usd_sold_forward_within_12m_brl_thousands": 0,
+   "exports_2007_brl_thousands": 3199441
+  },
+  "computation": "All disclosed FX derivatives receive USD (swaps US$ vs R$/EUR/GBP) or are long dollar futures counted as FX assets; no USD sold forward/options disclosed. 0 < 3,199,441.",
+  "quotes": [
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Swap De janeiro de 2008 a julho de 2008 US$ R$ 276.800 (5.813) Swap De janeiro de 2008 a março de 2008 US$ Euro 37.869 (1.404) Swap Janeiro de 2008 US$ Libra 7.621 120 [columns: Instrumento, Vencimento, A receber, A pagar, Valor de referência, Perda não realizada]"
+   },
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Caixa, equivalentes a caixa e aplicações financeiras 384.361 ... Contratos de troca de índices (\"swaps\") - valor nominal 334.234 ... Contratos de dólar futuro - valor nominal 375.073 ... Empréstimos e financiamentos (1.638.708) ... Outros ativos e passivos operacionais, líquidos (1.787) ... (546.827)"
+   },
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Vendas no mercado externo - - 3.199.441 2.461.413"
+   }
+  ]
+ },
+ "F2": {
+  "status": "false",
+  "numbers": {
+   "nonlinear_notional_brl_thousands": 0,
+   "threshold_10pct_equity_brl_thousands": 322598
+  },
+  "computation": "Disclosed open derivatives are plain swaps and dollar futures (linear); no options, target forwards, knock-ins or leverage clauses disclosed; commodity derivatives none. 0 < 322,598.",
+  "quotes": [
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Swap De janeiro de 2008 a julho de 2008 US$ R$ 276.800 (5.813) Swap De janeiro de 2008 a março de 2008 US$ Euro 37.869 (1.404) Swap Janeiro de 2008 US$ Libra 7.621 120 [columns: Instrumento, Vencimento, A receber, A pagar, Valor de referência, Perda não realizada]"
+   },
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Caixa, equivalentes a caixa e aplicações financeiras 384.361 ... Contratos de troca de índices (\"swaps\") - valor nominal 334.234 ... Contratos de dólar futuro - valor nominal 375.073 ... Empréstimos e financiamentos (1.638.708) ... Outros ativos e passivos operacionais, líquidos (1.787) ... (546.827)"
+   },
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Em 31.12.07 não havia derivativos de commodities em aberto e durante o ano a Companhia não entrou em contratos de derivativos envolvendo commodities."
+   }
+  ]
+ },
+ "F3": {
+  "status": "false",
+  "numbers": {
+   "method_company_net_exposure": {
+    "net_short_usd_brl_thousands": 546827,
+    "loss_at_25pct": 136707,
+    "pct_equity": 4.24
+   },
+   "method_reader_build": {
+    "fx_derivative_gain_brl_thousands": 174341,
+    "net_fx_debt_brl_thousands": 926494,
+    "reval_loss_brl_thousands": 231624,
+    "net_loss_brl_thousands": 57283,
+    "pct_equity": 1.78
+   },
+   "worst_case_gross_fx_debt_no_offsets": {
+    "loss_brl_thousands": 411450,
+    "pct_equity": 12.75
+   },
+   "threshold_30pct_equity_brl_thousands": 967794
+  },
+  "computation": "Company's own net FX position (cash + swap notional + futures notional - FX loans + other) = -546,827 (US$308.7m short). At +25%: loss 136,707 = 4.24% of equity 3,225,979. Reader build: net FX debt 1,638,708-384,361-327,853=926,494, loss 231,624; long-USD derivatives (swaps 322,290 + futures 375,073) gain 174,341; net loss 57,283 = 1.78%. Even gross FX debt without any offset: 411,450 = 12.75%. All < 30%.",
+  "quotes": [
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Caixa, equivalentes a caixa e aplicações financeiras 384.361 ... Contratos de troca de índices (\"swaps\") - valor nominal 334.234 ... Contratos de dólar futuro - valor nominal 375.073 ... Empréstimos e financiamentos (1.638.708) ... Outros ativos e passivos operacionais, líquidos (1.787) ... (546.827)"
+   },
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Total do Patrimônio Líquido 3.229.921 2.104.512 3.225.979 2.104.872 [columns: Controladora 2007, 2006, Consolidado 2007, 2006; valores expressos em milhares de reais]"
+   },
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Total moeda estrangeira 814.157 831.641 1.645.798 1.331.257 [Circulante, Não circulante, Saldo 2007, Saldo 2006]"
+   },
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Contas a receber no exterior 325.695 303.327 ... Não circulante ... Contas a receber no exterior 2.158 2.605"
+   },
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "A dívida líquida em relação ao EBITDA gerado, anualizada dos últimos doze meses, ficou em  0,5 vez, com a exposição cambial totalizando US$ 308,7 milhões"
+   }
+  ]
+ },
+ "flagged": false,
+ "notes": "Only the 2007 annual statements (filed 2008-02-26) and 2007 press release are available; no 2008 ITRs. Derivatives at 2007-12-31 are hedges that BUY USD (reduce a net short-USD position from FX debt, mostly export finance ACC/ACE/PPE). Direction of dollar futures inferred from the sign in the FX exposure table (counted with assets; the table sums exactly to -546,827, matching the US$308.7m exposure in management report). Dollar-future maturity not disclosed. The 334,234 swap total includes an 11,944 BRL TR/CDI swap that is not FX. The position could have changed materially by 2008-08-31; filings do not show it."
+}

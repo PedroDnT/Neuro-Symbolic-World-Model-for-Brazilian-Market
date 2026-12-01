@@ -1,0 +1,268 @@
+{
+ "company": "perdigao",
+ "reader": "B",
+ "reference_date": "2007-12-31 (latest report available before 2008-09-01: 2007 annual statements filed 2008-02-26, press release 2008-02-25)",
+ "equity": {
+  "value": 3225979,
+  "currency": "BRL",
+  "unit": "thousands",
+  "date": "2007-12-31",
+  "scope": "consolidated",
+  "quotes": [
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "(valores expressos em milhares de reais) ... Controladora Consolidado PASSIVO 2007 2006 2007 2006"
+   },
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Total do Patrimônio Líquido 3.229.921 2.104.512 3.225.979 2.104.872"
+   }
+  ]
+ },
+ "fx_rate": {
+  "value": 1.7713,
+  "pair": "BRL per USD",
+  "date": "2007-12-31",
+  "shock_+25pct": 2.2141,
+  "quotes": [
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Taxa final 31.12.07 31.12.06 Dólar dos EUA (US$) 1,7713 2,1380"
+   }
+  ]
+ },
+ "exports": {
+  "value_brl_thousands": 3199441,
+  "period": "2007",
+  "avg_rate_2007": 1.786,
+  "approx_usd_millions": 1791.4,
+  "note": "Gross export sales (consolidated). USD figure is derived using the disclosed 2007 average rate; filings give exports only in BRL.",
+  "quotes": [
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Vendas no mercado externo - - 3.199.441 2.461.413"
+   },
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Taxa média 31.12.07 31.12.06 Dólar dos EUA (US$) 1,7860 2,1499"
+   },
+   {
+    "file": "perdigao_2007-12-31_13.txt",
+    "quote": "A receita das exportações em 2007 atingiu R$ 3,2 bilhões"
+   }
+  ]
+ },
+ "derivatives": [
+  {
+   "instrument": "swap R$/TR vs R$/CDI",
+   "direction": "not FX (interest-rate)",
+   "notional_brl_thousands": 11944,
+   "maturity": "July 2009",
+   "nonlinear": false,
+   "fair_value": "not separately given (no unrealized loss shown)",
+   "quotes": [
+    {
+     "file": "perdigao_2007-12-31_12.txt",
+     "quote": "Swap Julho de 2009 R$/TR R$/CDI (média ponderada de 98,2% do CDI) 11.944 -"
+    }
+   ]
+  },
+  {
+   "instrument": "swap receive US$ / pay R$",
+   "direction": "buy USD (long USD)",
+   "notional_brl_thousands": 276800,
+   "maturity": "Jan 2008 to Jul 2008",
+   "nonlinear": false,
+   "unrealized_loss_brl_thousands": -5813,
+   "quotes": [
+    {
+     "file": "perdigao_2007-12-31_12.txt",
+     "quote": "Swap De janeiro de 2008 a julho de 2008 US$ R$ 276.800 (5.813)"
+    },
+    {
+     "file": "perdigao_2007-12-31_12.txt",
+     "quote": "Instrumento Vencimento A receber A pagar Valor de referência Perda não realizada"
+    }
+   ]
+  },
+  {
+   "instrument": "swap receive US$ / pay EUR",
+   "direction": "buy USD vs EUR (cross-currency)",
+   "notional_brl_thousands": 37869,
+   "maturity": "Jan 2008 to Mar 2008",
+   "nonlinear": false,
+   "unrealized_loss_brl_thousands": -1404,
+   "quotes": [
+    {
+     "file": "perdigao_2007-12-31_12.txt",
+     "quote": "Swap De janeiro de 2008 a março de 2008 US$ Euro 37.869 (1.404)"
+    }
+   ]
+  },
+  {
+   "instrument": "swap receive US$ / pay GBP",
+   "direction": "buy USD vs GBP (cross-currency)",
+   "notional_brl_thousands": 7621,
+   "maturity": "Jan 2008",
+   "nonlinear": false,
+   "unrealized_gain_brl_thousands": 120,
+   "quotes": [
+    {
+     "file": "perdigao_2007-12-31_12.txt",
+     "quote": "Swap Janeiro de 2008 US$ Libra 7.621 120"
+    }
+   ]
+  },
+  {
+   "instrument": "US dollar futures",
+   "direction": "buy USD (shown as an asset in the FX position table)",
+   "notional_brl_thousands": 375073,
+   "maturity": "not disclosed",
+   "nonlinear": false,
+   "fair_value": "not disclosed (exchange-traded, daily settled)",
+   "quotes": [
+    {
+     "file": "perdigao_2007-12-31_12.txt",
+     "quote": "Contratos de dólar futuro - valor nominal 375.073 509.913"
+    }
+   ]
+  },
+  {
+   "instrument": "total swaps",
+   "fair_value_note": "book unrealized loss (7,097); market value (5,501), R$ thousands",
+   "quotes": [
+    {
+     "file": "perdigao_2007-12-31_12.txt",
+     "quote": "Perdas não realizadas com derivativos (vide nota 16 acima) (7.097) (5.501)"
+    }
+   ]
+  }
+ ],
+ "fx_debt": {
+  "value_brl_thousands": 1638708,
+  "breakdown_total_foreign_currency_loans": 1645798,
+  "composition": "ACC/ACE 494,936; commercial credit lines 469,563; export prepayment 646,920; FINEM-BNDES basket 27,290; net swap balance 7,089 (R$ thousands)",
+  "quotes": [
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Empréstimos e financiamentos (1.638.708) (1.321.019)"
+   },
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Total moeda estrangeira 814.157 831.641 1.645.798 1.331.257"
+   }
+  ]
+ },
+ "fx_assets": {
+  "cash_and_investments_brl_thousands": 384361,
+  "other_operating_net_brl_thousands": -1787,
+  "note": "FX receivables not shown separately; the company nets them into 'Outros ativos e passivos operacionais, líquidos'.",
+  "quotes": [
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Caixa, equivalentes a caixa e aplicações financeiras 384.361 243.923"
+   },
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Outros ativos e passivos operacionais, líquidos (1.787) 10.164"
+   }
+  ]
+ },
+ "net_fx_exposure": {
+  "value_brl_thousands": -546827,
+  "usd_millions": 308.7,
+  "quotes": [
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Contratos de troca de índices (\"swaps\") - valor nominal 334.234 318.886 Contratos de dólar futuro - valor nominal 375.073 509.913 Empréstimos e financiamentos (1.638.708) (1.321.019) Outros ativos e passivos operacionais, líquidos (1.787) 10.164 (546.827) (238.133)"
+   },
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "com a exposição cambial totalizando US$ 308,7 milhões, aumento de 177,2% em relação ao mesmo período de 2006"
+   }
+  ]
+ },
+ "sensitivity": {
+  "disclosed": false,
+  "note": "No sensitivity analysis in the 2007 filings (CVM 475 scenario tables not present). Only related figure: 2007 net derivative expense R$145,006 thousand.",
+  "quotes": [
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Em 2007 a despesa líquida com derivativos, reconhecida como despesa financeira, totalizou R$145.006 (R$35.102 em 2006)."
+   }
+  ]
+ },
+ "F1": {
+  "status": "false",
+  "numbers": {
+   "usd_sold_forward_or_options_12m": 0,
+   "exports_2007_brl_thousands": 3199441,
+   "exports_2007_usd_millions_approx": 1791.4
+  },
+  "computation": "All disclosed FX derivatives are long USD: swaps receive US$ (pay R$, EUR or GBP), and dollar futures are listed with a positive sign alongside FX assets. No USD is sold forward or through options. 0 < ~US$1.79 bn of exports, so not an over-hedge.",
+  "quotes": [
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Swap De janeiro de 2008 a julho de 2008 US$ R$ 276.800 (5.813)"
+   },
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Contratos de dólar futuro - valor nominal 375.073 509.913"
+   },
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Vendas no mercado externo - - 3.199.441 2.461.413"
+   }
+  ]
+ },
+ "F2": {
+  "status": "false",
+  "numbers": {
+   "nonlinear_notional": 0,
+   "threshold_10pct_equity_brl_thousands": 322598
+  },
+  "computation": "Instruments disclosed are plain swaps and dollar futures. No options, target forwards, knock-ins or leverage clauses are mentioned. The only 'opção' in the filing is a put option on Batávia shares, which is unrelated to FX.",
+  "quotes": [
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "A posição de derivativos em aberto em 31 de dezembro é como segue:"
+   },
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "os quais exerceram a opção de venda nos termos do contrato inicial"
+   }
+  ]
+ },
+ "F3": {
+  "status": "false",
+  "numbers": {
+   "equity": 3225979,
+   "threshold_30pct": 967794,
+   "net_fx_exposure_incl_derivatives": -546827,
+   "loss_at_+25pct_company_table": 136707,
+   "net_fx_debt_ex_derivatives": 1256134,
+   "revaluation_loss_debt": 314034,
+   "fx_derivative_long_usd_notional": 697363,
+   "derivative_gain": 174341,
+   "net_loss_alt": 139693,
+   "worst_case_ignoring_derivatives_pct_equity": 9.7
+  },
+  "computation": "Using the company's own net FX position (R$ thousands): -546,827, which includes the swaps and futures. 25% x 546,827 = 136,707 = 4.2% of equity (3,225,979), well below the 30% threshold (967,794). Alternative build: net FX debt = 1,638,708 - 384,361 + 1,787 = 1,256,134, so the +25% loss is 314,034. Less the gain on long-USD derivatives (25% x 697,363 = 174,341) gives 139,693 (4.3%). Even ignoring the hedges entirely, the loss is 9.7% of equity. Treating the USD/EUR and USD/GBP cross swaps as USD-long is approximate. It does not change the result.",
+  "quotes": [
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "(546.827) (238.133)"
+   },
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Total do Patrimônio Líquido 3.229.921 2.104.512 3.225.979 2.104.872"
+   },
+   {
+    "file": "perdigao_2007-12-31_12.txt",
+    "quote": "Empréstimos e financiamentos (1.638.708) (1.321.019)"
+   }
+  ]
+ },
+ "flagged": false,
+ "notes": "Only 2007 annual statements (DFP, filed 2008-02-26) and the 2007 press release exist before 2008-09-01, so the test is at 2007-12-31, R$1.7713/US$, shock to R$2.2141. Perdigão's derivative book at that date was long USD (it bought USD through swaps and futures), which reduces its FX liability exposure. Main uncertainty: anything contracted during 2008 is invisible, because no ITRs for 2008 are in the file set. The direction of the dollar futures is inferred from the sign in the position table (summed with assets to reach -546,827), and their maturity is not disclosed."
+}
