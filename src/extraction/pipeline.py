@@ -70,6 +70,13 @@ TASKS = {
         "check": validate.validate_sensitivity,
     },
 }
+# Deep study step 2 (docs/DEEP_STUDY.md): the same task on older notes, with the version CVM
+# had received by the information date of the rule.
+for _year, _by in ((2014, "2015-04-30"), (2019, "2020-05-31")):
+    TASKS[f"fx_sensitivity_{_year}"] = {
+        **TASKS["fx_sensitivity"], "year": _year, "received_by": _by,
+        "instructions": FX_SENSITIVITY_INSTRUCTIONS.replace("2024 financial statements", f"{_year} financial statements"),
+    }
 MAX_ATTEMPTS = 2
 FACTS = DATA_DIR / "extracted_facts.jsonl"
 RUNS = DATA_DIR / "extraction_runs.jsonl"
@@ -95,7 +102,7 @@ class State(TypedDict, total=False):
 
 def fetch_node(state: State) -> dict:
     task = TASKS[state["task"]]
-    document = sources.document_link(task["doc"], task["year"], state["cd_cvm"])
+    document = sources.document_link(task["doc"], task["year"], state["cd_cvm"], task.get("received_by"))
     if document is None:
         return {"status": "no_document"}
     document["path"] = str(sources.fetch(document))
@@ -106,8 +113,8 @@ def locate_node(state: State) -> dict:
     path = Path(state["document"]["path"])
     if state["task"] == "suppliers":
         found = sources.locate_supplier_sections(sources.fre_sections(path))
-    elif state["task"] == "fx_sensitivity":
-        found = sources.locate_sensitivity_pages(sources.dfp_pages(path))
+    elif state["task"].startswith("fx_sensitivity"):
+        found = sources.locate_sensitivity_pages(sources.dfp_pages(path, TASKS[state["task"]]["year"]))
     else:
         found = sources.locate_debt_pages(sources.dfp_pages(path))
     if not found:

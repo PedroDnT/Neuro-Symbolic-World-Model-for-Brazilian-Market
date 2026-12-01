@@ -1,0 +1,1892 @@
+{
+ "ALPA4_2014": {
+  "A": {
+   "pack": "ALPA4_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": 38661000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Impacto total no resultado com derivativos 8.703 38.661 76.105",
+   "location": "[DFP 2014, page 139]",
+   "confidence": "medium",
+   "first_pass_correct": true,
+   "note": "Cenário possível = R$3,3203, i.e. +25% over the balance-date R$2,6562 (stated). Total with derivatives (gain) 38.661; without derivatives only 10. Unit not printed on the page; thousands inferred because 25% x consolidated receivables 102.406 = 25.602, matching the line."
+  },
+  "B": {
+   "pack": "ALPA4_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": 38661000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Impacto total no resultado com derivativos 8.703 38.661 76.105",
+   "location": "[DFP 2014, page 139]",
+   "confidence": "medium",
+   "first_pass_correct": true,
+   "note": "Possible scenario = real devalued 25% vs balance-date rate (R$3,3203 = 2,6562 x 1,25). Line effects equal exposure x 25% (e.g. receivables 102.406 x 0,25 = 25.602), so they are measured from the balance date. Total including derivatives is a gain of 38.661; the pages do not state the unit, read as R$ thousands. Without derivatives the total is only 10."
+  }
+ },
+ "AZZA3_2014": {
+  "A": {
+   "pack": "AZZA3_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -2141000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Dólar 2,65 3,31 3,98\nEfeito no lucro antes da tributação R$ (2.141) (4.283)",
+   "location": "[DFP 2014, page 97]",
+   "confidence": "medium",
+   "first_pass_correct": true,
+   "note": "Cenário A = 3,31 vs 2,65 (balance date), +25%. Effect is on pre-tax profit, difference from book value (25% x net exposure (8.566)). Thousands inferred, not stated on the page."
+  },
+  "B": {
+   "pack": "AZZA3_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -2141000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Dólar 2,65 3,31 3,98\nEfeito no lucro antes da tributação R$ (2.141) (4.283)",
+   "location": "[DFP 2014, page 97]",
+   "confidence": "medium",
+   "first_pass_correct": true,
+   "note": "25% depreciation of the real vs the carrying-value (balance-date) rate 2,65 to 3,31. Effect = net exposure (8.566) x 25% = (2.141), a pre-tax loss. The unit is not stated but the amounts are clearly R$ thousands (consolidated exposure table)."
+  }
+ },
+ "BRFS3_2019": {
+  "A": {
+   "pack": "BRFS3_2019",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": 572556000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "E feito líquido: (17.030) (244.723) (586.023) 555.526 1.124.359",
+   "location": "[DFP 2019, page 133]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "R$xUSD table: Cenário III 5,0384 = 4,0307 x 1,25 (dollar +25%). Columns are levels (Atual column = (17.030); bond line moves linearly from the Atual value), so effect = 555.526 - (-17.030) = 572.556 thousand (gain). Total includes hedge-accounting instruments and hedged objects (exports, costs) as the table nets them; EUR table ignored. Unit (thousands) inferred. If read as stated, 555.526."
+  },
+  "B": {
+   "pack": "BRFS3_2019",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": 572556000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Compra de Futuro - B3 Apreciação do R$ 1.605 (76.792) (194.388) 197.598 393.591 \nE feito líquido: (17.030) (244.723) (586.023) 555.526 1.124.359",
+   "location": "[DFP 2019, page 133]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "USD table: Atual column at 4,0307 (balance date); Depreciação 25% = 5,0384 = 4,0307 x 1,25. The columns are LEVELS, not increments: each line moves linearly from its Atual value (e.g. NDF 46.325 -> 248.991 at -10%, 552.991 at -25%, -460.341 at +25%). Effect = 555.526 - (-17.030) = 572.556 thousand, a gain. Includes hedged objects (exports, cost) and derivatives as the table does. EUR table ignored. Unit not printed on page, read as thousands. The first pass used the level 555.526 and mislabeled the scenario signs."
+  }
+ },
+ "CPFE3_2019": {
+  "A": {
+   "pack": "CPFE3_2019",
+   "disclosed": false,
+   "rise_pct": null,
+   "effect_on_profit_brl": null,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": null,
+   "quote": null,
+   "location": "[DFP 2019, page 125]",
+   "confidence": "high",
+   "first_pass_correct": true,
+   "note": "Note 35 d.1 exchange-rate sensitivity: only footnotes (rate R$ 4,03; probable R$ 4,12) survive in the text, table values missing. No number."
+  },
+  "B": {
+   "pack": "CPFE3_2019",
+   "disclosed": false,
+   "rise_pct": null,
+   "effect_on_profit_brl": null,
+   "effect_on_equity_brl": null,
+   "unit_stated": null,
+   "scope": null,
+   "quote": null,
+   "location": null,
+   "confidence": null,
+   "first_pass_correct": true,
+   "note": "Note 35 d.1 text and footnotes (rates R$ 4,03 / 4,12) but the FX table values are not in the pack text. No FX number."
+  }
+ },
+ "ELET3_2014": {
+  "A": {
+   "pack": "ELET3_2014",
+   "disclosed": true,
+   "rise_pct": 31.77,
+   "effect_on_profit_brl": 1748627000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Impacto no resultado - USD 295.848 1.748.627 3.201.405",
+   "location": "[DFP 2014, page 290]",
+   "confidence": "medium",
+   "first_pass_correct": true,
+   "note": "Second table is the consolidated one (no intercompany EUR/JPY loans granted). Cenário II rate 3,50 is +25% over probable 2,80 but +31,77% over PTAX 2,6562. Effects are measured from the balance-date rate (e.g. USD 4.324.295 x (3,50-2,6556) = 3.651.435), so used as stated, USD lines summed by the table (gain, net USD asset incl. Itaipu). Thousands inferred."
+  },
+  "B": {
+   "pack": "ELET3_2014",
+   "disclosed": true,
+   "rise_pct": 31.77,
+   "effect_on_profit_brl": 1748627000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Ativo financeiro - ITAIPU 2.009.017 5.336.351 288.897 1.695.209 3.101.520\nImpacto no resultado - USD 295.848 1.748.627 3.201.405",
+   "location": "[DFP 2014, page 290]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "'Risco de apreciação das taxas de câmbio' = foreign currency rises. Scenario II USD = 3,500 (probable 2,800 x 1,25), i.e. +31,77% vs PTAX 2,6562. The effects are measured from the balance-date rate: loans taken 11.483.597 x (3,50/2,6556 - 1) = 3.651.435. Of the two blocks, the second is read as CONSOLIDADO (fewer intercompany EUR/JPY loans; label order controladora then consolidado). USD-only consolidated total is a gain of 1.748.627 thousand. Unit not stated on the page, read as thousands. The first pass gave the right number but with rise_pct 25 and did not set the consolidated scope explicitly."
+  }
+ },
+ "ENGI11_2014": {
+  "A": {
+   "pack": "ENGI11_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -115526000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Total Líquido – ganhos (perdas) - 294.086 178.560 (11.008)",
+   "location": "[DFP 2014, page 154]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Table shows present values per scenario (probable 294.086, +25% 178.560). Taken as levels: effect of 25% deterioration = 178.560 - 294.086 = -115.526 thousand vs the probable scenario (Focus 2015 path; rate not given, so the rise against PTAX cannot be computed; 25% is vs probable). Covers swap-with-options derivatives and hedged debt only. Read literally the +25% value is a 178.560 'gain'."
+  },
+  "B": {
+   "pack": "ENGI11_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -19087000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Subtotal 197.647 126.753 393.630 586.455\nTotal Líquido – ganhos (perdas) - 294.086 178.560 (11.008)",
+   "location": "[DFP 2014, page 154]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "The table holds present-value LEVELS of the swap-with-options position, not increments. Balance-date value = 1.723.797 - 1.435.984 - 90.166 = 197.647 (exposure column). Scenario II (25% deterioration) level = 178.560, so the effect vs base = 178.560 - 197.647 = -19.087 thousand (vs probable it would be -115.526). The 25% is measured from the probable (Focus) scenario, whose rate is not given, so rise_pct is not converted to the balance date. The table covers only the derivative position, not the dollar debt it hedges. Low confidence."
+  }
+ },
+ "GRND3_2019": {
+  "A": {
+   "pack": "GRND3_2019",
+   "disclosed": true,
+   "rise_pct": 24.75,
+   "effect_on_profit_brl": -50283000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Cenário Possível – 25% 50.000 5,0281 251.405 (50.283)",
+   "location": "[DFP 2019, page 86]",
+   "confidence": "medium",
+   "first_pass_correct": true,
+   "note": "Only the FX derivative (USD 50.000 thousand sold) is sensitized. 5,0281 is +25% over 4,0224 and +24,75% over PTAX 4,0307. Impact (50.283) = 251.405 - 201.122, difference from book value. Notes header: em milhares de reais."
+  },
+  "B": {
+   "pack": "GRND3_2019",
+   "disclosed": true,
+   "rise_pct": 24.75,
+   "effect_on_profit_brl": -50283000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Cenário Provável – Valor contábil 50.000 4,0224 201.122 1.371\nCenário Possível – 25% 50.000 5,0281 251.405 (50.283)",
+   "location": "[DFP 2019, page 86]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "A short USD 50.000 thousand hedge position. Possible scenario rate 5,0281 = 4,0224 x 1,25, which is +24,75% vs PTAX 4,0307. The impact (50.283) = 50.000 x (4,0224 - 5,0281), a difference from the probable scenario; the probable 1.371 is the carrying value. Unit: 'Em milhares de reais'. Scope: the pages do not label the table as consolidated or parent. The first pass gave rise_pct 25 against the probable rate, not the balance date."
+  }
+ },
+ "JBSS3_2019": {
+  "A": {
+   "pack": "JBSS3_2019",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -5314216000.0,
+   "effect_on_equity_brl": -8435620000.0,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "(176.757) (364.361) (2.578.006) (5.314.216) (5.155.988) (10.628.377)",
+   "location": "[DFP 2019, page 102]",
+   "confidence": "high",
+   "first_pass_correct": true,
+   "note": "US$ table, cenário (ii) 5,0384 = 4,0307 x 1,25. Consolidated profit effect sums operational, financial and derivatives lines = (5.314.216) thousand. Separate equity effect (net debt of foreign subsidiaries) (8.435.620) thousand. Note 1 text confirms 'variação do câmbio em 25% seria uma perda cambial de R$5,3 bilhões'."
+  },
+  "B": {
+   "pack": "JBSS3_2019",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -5314216000.0,
+   "effect_on_equity_brl": -8435620000.0,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Financeira Depreciação 4,0307 4,0998 (280.236) (522.382) 5,0384 (4.087.257) (7.618.959) 6,0461 (8.174.474) (15.237.842)\nDerivativos Apreciação 4,0307 4,0998 — 858 5,0384 — 12.515 6,0461 — 25.031\n(176.757) (364.361) (2.578.006) (5.314.216) (5.155.988) (10.628.377)",
+   "location": "[DFP 2019, page 102]",
+   "confidence": "high",
+   "first_pass_correct": true,
+   "note": "Scenario (ii) 5,0384 = 4,0307 x 1,25. The consolidated profit total sums operational (+2.292.228), financial (-7.618.959) and derivatives (+12.515) = -5.314.216 thousand. Effects are from the current rate (operational 9.168.867 x 25% = 2.292.217). The subsequent-events note confirms a 25% move = R$5,3 bn loss. Separate equity table: net debt of foreign subsidiaries -8.435.620 thousand at 25%. Unit: 'Em milhares de reais'."
+  }
+ },
+ "LIGT3_2019": {
+  "A": {
+   "pack": "LIGT3_2019",
+   "disclosed": true,
+   "rise_pct": 27.03,
+   "effect_on_profit_brl": -7057000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "TOTAL DE PERDA (432) (7.057) (13.683)",
+   "location": "[DFP 2019, page 151]",
+   "confidence": "medium",
+   "first_pass_correct": true,
+   "note": "Cenário II = 5,12 (+25% over probable 4,10), i.e. +27,0% over PTAX 4,0307. Effects are measured from the balance-date rate (bonds 262.985 x (5,12-4,03) ~ 286.933), net of currency swaps. Pre-tax financial result. Thousands inferred from US$ mil x rate."
+  },
+  "B": {
+   "pack": "LIGT3_2019",
+   "disclosed": true,
+   "rise_pct": 27.03,
+   "effect_on_profit_brl": -7057000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "TOTAL DE PERDA (432) (7.057) (13.683)\nReferência para Ativos e Passivos Financeiros +25% +50%\n Cotação R$/US$ (em 31.12.2020) 4,10 5,12 6,15",
+   "location": "[DFP 2019, page 151]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Scenario II rate 5,12 (probable 4,10 +25%), which is +27,03% vs PTAX 4,0307. The line effects are measured from the balance-date rate (Par Bond US$39.422 thousand x (5,12-4,03) is about 43.0). Debt plus swaps net to a pre-tax loss of 7.057; the header says only 'R$', but debt is in US$ thousands so the effects are R$ thousands. Light SESA + Light Energia = group. The first pass gave rise_pct 25."
+  }
+ },
+ "MYPK3_2014": {
+  "A": {
+   "pack": "MYPK3_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -63000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Aumento do dólar norte-americano 63 125",
+   "location": "[DFP 2014, page 108]",
+   "confidence": "medium",
+   "first_pass_correct": true,
+   "note": "Possible scenario R$3,3203 = +25% over R$2,6562 (stated). Loss 63 thousand: 25% x consolidated exposure (250) = 62,5. Foreign subsidiaries' local-currency balances excluded by the company. Thousands inferred."
+  },
+  "B": {
+   "pack": "MYPK3_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -63000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Aumento do dólar norte-americano 63 125\nO cenário possível considera uma desvalorização do real em 25% sobre o dólar norte-\n-americano, considerando a taxa de câmbio em 31 de dezembro de 2014 de R$2,6562/US$1,00\n(R$3,3203/US$1,00)",
+   "location": "[DFP 2014, page 108]",
+   "confidence": "medium",
+   "first_pass_correct": true,
+   "note": "Loss of 63 in the possible scenario (+25% vs balance-date 2,6562). Consistent with consolidated exposure for sensitivity (250) x 25% = 62,5, so the unit is R$ thousands (text says 'R$63', no unit header on the pages). Foreign subsidiaries with local functional currency are excluded by the table."
+  }
+ },
+ "OIBR3_2014": {
+  "A": {
+   "pack": "OIBR3_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": 103871000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Dívidas em Dólar Alta do Dólar 12.706.455 15.883.069 19.059.683\nDerivativos (Posição Líquida - USD) Queda do Dólar (12.835.310) (16.044.138) (19.252.965)\nCaixa em Dólar Queda do Dólar (286.628) (358.285) (429.942)",
+   "location": "[DFP 2014, page 94]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Possible scenario dollar 3,32025 = PTAX +25%. Table shows levels (probable = balance-date rate, 0%), debts positive and assets negative. USD-only change: debt +3.176.614 (loss), derivatives +3.208.828 and cash +71.657 (gains) -> net gain 103.871 thousand. Combined USD+EUR total moves (3.470.502)->(4.338.128), i.e. ~867.626 in the asset direction, but EUR lines ignored per rules. Sign convention and thousands inferred."
+  },
+  "B": {
+   "pack": "OIBR3_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": 103871000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Dívidas em Dólar Alta do Dólar 12.706.455 15.883.069 19.059.683\nDerivativos (Posição Líquida - USD) Queda do Dólar (12.835.310) (16.044.138) (19.252.965)\nCaixa em Dólar Queda do Dólar (286.628) (358.285) (429.942)",
+   "location": "[DFP 2014, page 94]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "The consolidated table gives LEVELS of exposure (liabilities positive, assets negative) at probable = balance-date rate 2,6562 (0%), possible 3,32025 (+25%). USD change vs probable: debt +3.176.614, derivatives -3.208.828, cash -71.657, net -103.871 in the table's liability-positive sign. That means USD assets plus hedges grow more than the debt, a gain of about 103.871 thousand. EUR lines excluded. Several inferences: the sign convention, levels vs effects, and the thousands unit. The first pass took the exposure level (3.470.502) as a loss."
+  }
+ },
+ "RAIL3_2019": {
+  "A": {
+   "pack": "RAIL3_2019",
+   "disclosed": true,
+   "rise_pct": 24.13,
+   "effect_on_profit_brl": -246000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Impactos no resultado do exercício 7 (246) (490) 246 490",
+   "location": "[DFP 2019, page 61]",
+   "confidence": "medium",
+   "first_pass_correct": true,
+   "note": "Effect is incremental vs probable (4,0028); +25% scenario 5,0035 = +24,13% over PTAX 4,0307. Table combines USD and EUR instruments in one total (no per-currency split), so the combined total is used. Pre-tax; net of FX derivatives (notional). Thousands inferred."
+  },
+  "B": {
+   "pack": "RAIL3_2019",
+   "disclosed": true,
+   "rise_pct": 24.14,
+   "effect_on_profit_brl": -246000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Impactos no resultado do exercício 7 (246) (490) 246 490",
+   "location": "[DFP 2019, page 61]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "The 25% scenario is the incremental effect vs the probable scenario (stated). Dollar 5,0035 is +24,14% vs PTAX 4,0307 (euro moved the same 25% from its probable). The table only gives a combined USD+EUR total, used as such. Pre-tax loss of 246; unit not stated, read as R$ thousands. The first pass gave rise_pct 25 against the probable rate, not the balance date."
+  }
+ },
+ "SBSP3_2014": {
+  "A": {
+   "pack": "SBSP3_2014",
+   "disclosed": true,
+   "rise_pct": 31.77,
+   "effect_on_profit_brl": -1038876000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Efeito no resultado financeiro liquido em R$ - (perda) (177.045) (1.038.876) (1.900.708)",
+   "location": "[DFP 2014, page 114]",
+   "confidence": "high",
+   "first_pass_correct": false,
+   "note": "USD only (yen shown separately and ignored). Cenário II rate 3,50 vs balance-date 2,6562 = +31,77%; effect computed on the difference from the balance-date rate (0,8438 x US$1.231.188 thousand). Notes in thousands of reais. First pass used the USD+JPY total (1.372.941)."
+  },
+  "B": {
+   "pack": "SBSP3_2014",
+   "disclosed": true,
+   "rise_pct": 31.77,
+   "effect_on_profit_brl": -1038876000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Taxa cambial estimada conforme cenário 2,8000 3,5000 4,2000 \nDiferença entre as taxas (0,1438) (0,8438) (1,5438) \n \nEfeito no resultado financeiro liquido em R$ - (perda) (177.045) (1.038.876) (1.900.708)",
+   "location": "[DFP 2014, page 114]",
+   "confidence": "high",
+   "first_pass_correct": false,
+   "note": "USD only: net liability exposure US$1.231.188 thousand x (3,50 - 2,6562) = (1.038.876) thousand, measured from the balance-date rate. A rate of 3,50 is +31,77% vs 2,6562. The yen line is excluded. Unit: 'Em milhares de reais'. The first pass used the USD+JPY total and rise 25%."
+  }
+ },
+ "SLCE3_2014": {
+  "A": {
+   "pack": "SLCE3_2014",
+   "disclosed": true,
+   "rise_pct": 31.77,
+   "effect_on_profit_brl": 141327000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "parent",
+   "quote": "Total (282.655) (141.327) (29.034) 141.327 282.655",
+   "location": "[DFP 2014, page 119]",
+   "confidence": "low",
+   "first_pass_correct": true,
+   "note": "Only the Controladora table is complete; the Consolidado table is cut off after three 2015 lines. Scenario 3,50 = +25% over probable 2,80, +31,77% over PTAX 2,6562; the scenario columns are differences from probable (revenue US$ x 0,70). Total includes forecast highly probable export revenue and commitments, net of NDFs and trade finance (gain). Thousands inferred."
+  },
+  "B": {
+   "pack": "SLCE3_2014",
+   "disclosed": true,
+   "rise_pct": 31.77,
+   "effect_on_profit_brl": 141327000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "parent",
+   "quote": "Total (282.655) (141.327) (29.034) 141.327 282.655",
+   "location": "[DFP 2014, page 119]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Only the CONTROLADORA total is in the pack; the consolidated table is cut off after three 2015 lines. The 3,50 scenario (probable 2,80 +25%) is +31,77% vs PTAX 2,6562. The scenario values are symmetric around zero, so they are differences from the probable scenario (2,10 and 3,50 give equal and opposite amounts). The total includes highly probable USD revenue forecasts, so it is an economic exposure, not strictly an effect on profit. Gain 141.327; unit not stated, read as thousands. The first pass mapped the columns to the wrong rises (it read -50% as the first column, which is right, but rise_pct and scope are not against the balance date)."
+  }
+ },
+ "TAEE11_2014": {
+  "A": {
+   "pack": "TAEE11_2014",
+   "disclosed": true,
+   "rise_pct": 38.8,
+   "effect_on_profit_brl": 0.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "- Ponta ativa (risco de alta do dólar norte-americano e Libor) 528.454 58.480 205.551 352.622 ... - Moeda estrangeira (risco de alta do dólar norte-americano e Libor) (528.454) (58.480) (205.551) (352.622)",
+   "location": "[DFP 2014, page 133]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "PTAX scenarios: probable 2,95, A 3,6875 (+25% over probable, +38.8% vs 2,6562), B 4,4250. The swap's USD asset leg and the protected USD debt offset exactly, so the dollar effect is 0. The stated 'Efeito líquido' (-25.398 in A) is the CDI risk on the swap's liability leg, not dollar risk, so it is excluded."
+  },
+  "B": {
+   "pack": "TAEE11_2014",
+   "disclosed": true,
+   "rise_pct": 38.83,
+   "effect_on_profit_brl": 0.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "- Ponta ativa (risco de alta do dólar norte￾americano e Libor) 528.454 58.480 205.551 352.622",
+   "location": "[DFP 2014, page 133]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Swap asset leg +205.551 and protected USD debt (205.551) at Cenario A cancel: dollar net = 0 in every scenario. The 'Efeito líquido' (25.398) is the CDI passive leg (interest-rate risk), not FX. Cenario A dollar 3,6875 = +25% over probable 2,95; vs PTAX 2,6562 = +38,83%."
+  }
+ },
+ "TUPY3_2014": {
+  "A": {
+   "pack": "TUPY3_2014",
+   "disclosed": true,
+   "rise_pct": 27.25,
+   "effect_on_profit_brl": 17794000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Impacto Potencial (R$ mil) - 1.077 17.794 34.265 (15.394) (32.111)",
+   "location": "[DFP 2014, page 82]",
+   "confidence": "medium",
+   "first_pass_correct": true,
+   "note": "+25% scenario is 25% over probable 2,70 (3,38); vs PTAX 2,6562 the rise is 27,25% (exposure 65.299 -> 83.093). Impact 17.794 R$ mil is the difference from the disclosed (balance-date) exposure, a gain on a net USD asset of US$24.584 thousand (after net-investment hedge)."
+  },
+  "B": {
+   "pack": "TUPY3_2014",
+   "disclosed": true,
+   "rise_pct": 27.25,
+   "effect_on_profit_brl": 17794000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Exposiçao líquida (R$ mil) 65.299 66.376 83.093 99.564 49.905 33.188\nExposiçao líquida (US$ mil) 24.584 24.584 24.584 24.584 24.584 24.584\nImpacto Potencial (R$ mil) - 1.077 17.794 34.265 (15.394) (32.111)",
+   "location": "[DFP 2014, page 82]",
+   "confidence": "high",
+   "first_pass_correct": false,
+   "note": "The +25% scenario (from the probable 2,70) is a rate of 3,38, which is +27,25% vs the disclosed 2,6562. The impact is measured from the disclosed balance-date exposure (83.093 - 65.299 = 17.794), a gain in R$ thousands (net asset exposure US$24.584 thousand). The figure is right in the first pass, but its rise_pct (25) is against the probable rate."
+  }
+ },
+ "AMER3_2019": {
+  "B": {
+   "pack": "AMER3_2019",
+   "disclosed": true,
+   "rise_pct": 26.84,
+   "effect_on_profit_brl": 0.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Taxa de câmbio estimada para 31 de dezembro de 2020 4,0900 5,1125 6,1350\nEmpréstimos em moeda estrangeira (variação US$) 4.360 79.542 154.724\nSwaps (Ponta Ativa em moeda estrangeira) (variação US$) (4.360) (79.542) (154.724)\n Efeito líquido Nulo Nulo Nulo",
+   "location": "[DFP 2019, page 64]",
+   "confidence": "high",
+   "first_pass_correct": false,
+   "note": "Consolidated dollar table: loan FX variation fully offset by swap asset leg, net effect stated as 'Nulo' in every scenario. Scenario I rate 5,1125 vs PTAX 4,0307 = +26.84% (25% above the probable 4,09). Gross loan line would be -79.542 thousand but the table nets it to zero."
+  },
+  "A": {
+   "pack": "AMER3_2019",
+   "disclosed": true,
+   "rise_pct": 26.84,
+   "effect_on_profit_brl": 0.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Taxa de câmbio estimada para 31 de dezembro de 2020 4,0900 5,1125 6,1350\nEmpréstimos em moeda estrangeira (variação US$) 4.360 79.542 154.724\nSwaps (Ponta Ativa em moeda estrangeira) (variação US$) (4.360) (79.542) (154.724)\n Efeito líquido Nulo Nulo Nulo",
+   "location": "[DFP 2019, page 64]",
+   "confidence": "high",
+   "first_pass_correct": false,
+   "note": "Consolidated dollar table: loan variation fully offset by swap asset leg, stated net effect 'Nulo'. Cenário I rate 5,1125 vs balance-date 4,0307 = +26.84% (25% above the 4,09 probable). Net effect zero in every scenario."
+  }
+ },
+ "BRFS3_2014": {
+  "B": {
+   "pack": "BRFS3_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": 400260000.0,
+   "effect_on_equity_brl": -480294000.0,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": " 2,6562 2,3906 1,9922 3,3203 3,9843\nParidade - R$ x US$ Cenário Cenário I Cenário II Cenário III Cenário IV",
+   "location": "[DFP 2014, page 113]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "USD table, Cenario Atual = PTAX 2,6562; Depreciacao 25% = 3,3203 (+25%). Row 'Demonstração do resultado' (48.339) atual -> 351.921 at +25%: profit effect = 351.921 - (-48.339) = +400.260 thousand (gain: non-designated embedded derivative). Equity row (528.297) -> (1.008.591): -480.294 thousand. Columns are levels, so differences from Atual were computed. Unit inferred as R$ thousand (page heading not in pack; consistent with notes elsewhere)."
+  },
+  "A": {
+   "pack": "BRFS3_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": 400260000.0,
+   "effect_on_equity_brl": -480294000.0,
+   "unit_stated": false,
+   "scope": "unclear",
+   "quote": "2,6562 2,3906 1,9922 3,3203 3,9843 ... Patrimônio líquido (528.297) (336.179) (48.003) (1.008.591) (1.488.885)  Demonstração do resultado (48.339) (208.443) (448.598) 351.921 752.180",
+   "location": "[DFP 2014, page 113]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "USD table (R$ x US$). Cenário III 'Depreciação 25%' at 3,3203 = +25.0% vs PTAX 2,6562. Columns are levels (the 'Cenário Atual' column at 2,6562 is non-zero), so effect = 351.921 - (-48.339) = 400.260 thousand on the income statement (a GAIN, driven by the embedded derivative and export lines); equity 1.008.591 - 528.297 = -480.294 thousand. Unit not stated on the page, taken as R$ thousand (DFP convention). Table says 'Companhia', consolidated or parent not stated. USD only; EUR/GBP/JPY tables ignored."
+  }
+ },
+ "CPFE3_2014": {
+  "B": {
+   "pack": "CPFE3_2014",
+   "disclosed": false,
+   "rise_pct": null,
+   "effect_on_profit_brl": null,
+   "effect_on_equity_brl": null,
+   "unit_stated": null,
+   "scope": null,
+   "quote": null,
+   "location": null,
+   "confidence": null,
+   "first_pass_correct": true,
+   "note": "Note 35 c.1 says the FX simulation is shown, but the table itself is not in the pack text (only interest-rate total figures). No FX number."
+  },
+  "A": {
+   "pack": "CPFE3_2014",
+   "disclosed": false,
+   "rise_pct": null,
+   "effect_on_profit_brl": null,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": null,
+   "quote": null,
+   "location": "[DFP 2014, page 143]",
+   "confidence": "high",
+   "first_pass_correct": true,
+   "note": "Note 35 c.1 exchange-rate sensitivity is referred to, but its table is not in the pack text (likely an image); only narrative. No number."
+  }
+ },
+ "EGIE3_2019": {
+  "B": {
+   "pack": "EGIE3_2019",
+   "disclosed": false,
+   "rise_pct": null,
+   "effect_on_profit_brl": null,
+   "effect_on_equity_brl": null,
+   "unit_stated": null,
+   "scope": null,
+   "quote": null,
+   "location": null,
+   "confidence": null,
+   "first_pass_correct": true,
+   "note": "Sensitivity table covers only interest/inflation indices; MD&A says no FX exposure. No FX number."
+  },
+  "A": {
+   "pack": "EGIE3_2019",
+   "disclosed": false,
+   "rise_pct": null,
+   "effect_on_profit_brl": null,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": null,
+   "quote": null,
+   "location": "[DFP 2019, page 133]",
+   "confidence": "high",
+   "first_pass_correct": true,
+   "note": "Sensitivity tables cover only interest and inflation indices; report says no FX exposure, but no FX number."
+  }
+ },
+ "EMBR3_2019": {
+  "B": {
+   "pack": "EMBR3_2019",
+   "disclosed": true,
+   "rise_pct": 25.29,
+   "effect_on_profit_brl": -168607000.0,
+   "effect_on_equity_brl": -151411000.0,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Total Líquido 10.887 21.824 5.418 (50) (5.519) (10.987) Taxa de Câmbio considerada 4,0307 2,0200 3,0300 4,0400 5,0500 6,0600 ... Opções de moeda designado fluxo de caixa (**) US$/R$ (483) 263.895 100.520 (9.969) (151.411) (328.901) ... US$/R$ 321.712 (16.110) 160.112 (1.488) (163.088) (324.688)",
+   "location": "[DFP 2019, pages 138-139]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "USD functional currency; +25% column uses R$/US$ 5,05 vs 4,0307 = +25.29%. Profit = consolidated R$-exposure 'Total Líquido' (5.519) + non-hedge-accounting 'Opção câmbio US$/R$' (163.088) = -168.607 thousand (columns are 'variações adicionais no saldo contábil' vs the balance). Cash-flow-hedge currency options (151.411) go to equity per footnote (**); put in equity field (OCI line only). EUR/US$ option and interest swaps excluded."
+  },
+  "A": {
+   "pack": "EMBR3_2019",
+   "disclosed": true,
+   "rise_pct": 25.29,
+   "effect_on_profit_brl": -168607000.0,
+   "effect_on_equity_brl": -151411000.0,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Opções de moeda designado fluxo de caixa (**) US$/R$ (483) 263.895 100.520 (9.969) (151.411) (328.901) Outros derivativos Swap juros LIBOR (536) (213) (138) (64) 8 78 Opção câmbio EUR/US$ (9.440) 1.349 (5.250) (1.060) 3.130 7.320 US$/R$ 321.712 (16.110) 160.112 (1.488) (163.088) (324.688)",
+   "location": "[DFP 2019, pages 138-139]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Functional currency USD; exposures are R$ items. Text extraction swaps the first two columns (exposed value vs -50%): consolidated FX table net exposed 21.824, +25% (rate 5,05 vs 4,0307 = +25.29%) = (5.519). Added the consolidated non-hedge-accounting US$/R$ option at +25% (163.088) => -168.607 thousand on profit. Cash-flow-hedge currency options (151.411) go to equity (per footnote **). FX-table-only figure would be -5.519.000. First pass mislabeled the column order. FX table line used: 'Total Líquido 10.887 21.824 5.418 (50) (5.519) (10.987)' (page 138)."
+  }
+ },
+ "GRND3_2014": {
+  "B": {
+   "pack": "GRND3_2014",
+   "disclosed": true,
+   "rise_pct": 25.56,
+   "effect_on_profit_brl": -36686000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "unknown",
+   "quote": "Cenário Provável \nCompromissos de Venda \nPosição Vendida US$ 55.000 R$2,6680 146.739 3.067 \nCenário Possível - 25% \nCompromissos de Venda \nPosição Vendida US$ 55.000 R$3,3350 183.425 (36.686)",
+   "location": "[DFP 2014, page 117]",
+   "confidence": "medium",
+   "first_pass_correct": true,
+   "note": "Only instrument is a short USD 55 million hedge (sale commitments). Possible scenario R$3,3350 is 25% above the probable 2,6680, i.e. +25.56% vs PTAX 2,6562. The (36.686) equals 183.425-146.739, i.e. the difference from the probable scenario, so used as stated. Company-level (no consolidado/controladora label)."
+  },
+  "A": {
+   "pack": "GRND3_2014",
+   "disclosed": true,
+   "rise_pct": 25.56,
+   "effect_on_profit_brl": -36686000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Posição Vendida US$ 55.000 R$2,6680 146.739 3.067 \nCenário Possível - 25% \nCompromissos de Venda \nPosição Vendida US$ 55.000 R$3,3350 183.425 (36.686)",
+   "location": "[DFP 2014, page 117]",
+   "confidence": "medium",
+   "first_pass_correct": true,
+   "note": "Only FX derivatives (sold US$ 55.000 thousand). Possible-scenario rate 3,3350 vs PTAX 2,6562 = +25.56%. Impact (36.686) equals 183.425 - 146.739, i.e. the difference from the probable scenario, used as stated; thousands -> reais. Statements are not split controladora/consolidado on this page."
+  }
+ },
+ "JBSS3_2014": {
+  "B": {
+   "pack": "JBSS3_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": 1743426000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Depreciação do R$ (441.597) (5.575.372) (11.149.905)\n Apreciação do R$ 152.625 1.926.959 3.853.628 \n Apreciação do R$ 427.060 5.391.839 10.782.866 \n 138.088 1.743.426 3.486.589 \n ... Depreciação do R$ em relação ao dólar 2,6562 2,7088 3,3203 3,9843",
+   "location": "[DFP 2014, pages 119-120]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Consolidated USD table (lines match 25% of consolidated financial -22.299.809, operational 7.707.256 and derivatives 21.565.731 exposures). Scenario II rate 3,3203 = +25% vs 2,6562. Net long USD exposure 6.973.178 x 25% ≈ 1.743.426: financial loss offset by operational and derivative gains, net gain. Labels garbled in extraction; sign taken from the net exposure. Excludes CAD/EUR/GBP tables."
+  },
+  "A": {
+   "pack": "JBSS3_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": 1743426000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": " Depreciação do R$ (441.597) (5.575.372) (11.149.905)\n Apreciação do R$ 152.625 1.926.959 3.853.628 \n Apreciação do R$ 427.060 5.391.839 10.782.866 \n 138.088 1.743.426 3.486.589",
+   "location": "[DFP 2014, page 120]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "US$ table, 'Efeito no resultado - Consolidado' (total 1.743.426 = 25% of consolidated net exposure 6.973.178; the page-119 table matches the controladora exposure 6.877.839). Scenario II rate 3,3203 = 2,6562 x 1,25. Net long USD after derivatives, so a dollar rise is a gain. Row labels garbled in extraction; thousands -> reais."
+  }
+ },
+ "LIGT3_2014": {
+  "B": {
+   "pack": "LIGT3_2014",
+   "disclosed": true,
+   "rise_pct": 2.4,
+   "effect_on_profit_brl": 3379000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "unknown",
+   "quote": "PASSIVOS FINANCEIROS 333.550 (41.849) 708.946 ... DERIVATIVOS (366.190) 45.228 (777.604) ... TOTAL DE GANHO (PERDA) (32.640) 3.379 (68.658) ... Cotação R$/US$ (Fim do exercício) 2,7200 2,0400 1,3600",
+   "location": "[DFP 2014, page 148]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Columns are scrambled: summing the debt lines gives probable = (41.849), so the TOTAL row is probable 3.379, scenario II (32.640), III (68.658). Scenarios II/III are a dollar FALL (2,04 and 1,36), adverse because swaps exceed debt. The only dollar-rise scenario is the probable 2,72 (+2.40% vs 2,6562): net gain 3.379 (EUR lines net to zero, so this is the USD total). Effects are vs the balance-date rate (line effect = 2.4% of exposure). Unit assumed R$ thousand (not stated on page)."
+  },
+  "A": {
+   "pack": "LIGT3_2014",
+   "disclosed": true,
+   "rise_pct": 2.4,
+   "effect_on_profit_brl": 3379000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "TOTAL DE GANHO (PERDA) (32.640) 3.379 (68.658) \nReferência para Ativos e Passivos Financeiros -25% -50%\n Cotação R$/US$ (Fim do exercício) 2,7200 2,0400 1,3600",
+   "location": "[DFP 2014, page 148]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Columns are jumbled: line sums show provável = 3.379, scenario II = (32.640), III = (68.658). Stress scenarios are dollar FALLS (2,04 and 1,36, -25%/-50% from the 2,72 probable; the company is net long USD through swaps). The only dollar-rise scenario is the probable 2,72 vs 2,6562 = +2.40%, total +3.379 thousand (EUR lines net to zero, so USD-only is also 3.379). R$ thousands inferred from the note's other figures."
+  }
+ },
+ "MDIA3_2019": {
+  "B": {
+   "pack": "MDIA3_2019",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -116481000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "unknown",
+   "quote": "Descrição Posição em risco (USD) Risco Cenário provável Cenário possível (R$) Cenário remoto (R$) \nContratos futuros 115.594 Alta do dólar - (116.481) (232.962)",
+   "location": "[DFP 2019, page 93]",
+   "confidence": "medium",
+   "first_pass_correct": true,
+   "note": "Probable = balance rate 4,0307, possible 5,0384 (+25%). Only the USD 115.594 thousand future wheat/oil purchase commitments are tabled; FX debt is swapped (surplus 10 thousand, no sensitivity). Not labeled controladora/consolidado."
+  },
+  "A": {
+   "pack": "MDIA3_2019",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -116481000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Contratos futuros 115.594 Alta do dólar - (116.481) (232.962)",
+   "location": "[DFP 2019, page 93]",
+   "confidence": "high",
+   "first_pass_correct": true,
+   "note": "Only FX sensitivity table: future purchase contracts US$ 115.594 thousand; 5,0384 = 4,0307 x 1,25; probable '-' so effect is vs balance date. FX loans fully swapped (surplus 10, no scenario numbers). Thousands -> reais. Scenario rate stated: 'aumento na cotação do dólar em 25% (R$ 5,0384)'."
+  }
+ },
+ "NEOE3_2019": {
+  "B": {
+   "pack": "NEOE3_2019",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": 16940000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Alta do Dólar 4,031 (6.262.052) (1.565.581) (3.131.162)\nSwap Ponta Ativa em Dólar Queda do Dólar 6.330.081 1.582.521 3.165.041\nExposição Líquida 68.029 16.940 33.879",
+   "location": "[DFP 2019, page 161]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Dollar debt -1.565.581 plus swap asset leg +1.582.521 at a 25% dollar rise (cotacao 4,031 = balance) = net +16.940 thousand (gain; net long dollar position after swaps). Collar and NDF lines are stated only for a dollar fall and go to hedge accounting; excluded. Unit: 'Em milhares de reais'."
+  },
+  "A": {
+   "pack": "NEOE3_2019",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": 16940000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Dívida em Dólar ... Alta do Dólar 4,031 (6.262.052) (1.565.581) (3.131.162) Swap Ponta Ativa em Dólar Queda do Dólar 6.330.081 1.582.521 3.165.041 Exposição Líquida 68.029 16.940 33.879",
+   "location": "[DFP 2019, page 161]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Cenário II = 25% deterioration from 4,031 (≈ PTAX 4,0307). USD debt (-1.565.581) plus the swap asset leg (+1.582.521) give a net +16.940 thousand (a gain) at +25% (R$ thousand per the page header). The collar and USD NDF lines are stated only for a dollar FALL ('Queda do Dólar') and hedge-accounted; they are excluded because they cannot be converted to a rise."
+  }
+ },
+ "PRIO3_2019": {
+  "B": {
+   "pack": "PRIO3_2019",
+   "disclosed": true,
+   "rise_pct": 25.96,
+   "effect_on_profit_brl": -258321000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "unknown",
+   "quote": "Impacto nas aplicações financeiras Queda do dólar 453 (14.661) (29.322)\nProvisão para abandono (ARO) Aumento do dólar (8.427) (272.982) (545.964)\n... (US$ 1/R$ 4,0618). No cenário I esta projeção foi majorada em 25%",
+   "location": "[DFP 2019, page 85]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Scenario I = 4,0618 x 1,25 = 5,0773, +25.96% vs 4,0307. For a dollar rise ARO loss (272.982); the USD investments line is stated for a dollar FALL (14.661 loss), so assumed +14.661 gain on a rise: net -258.321 thousand. Stated rise-only figure would be -272.982. Effect on 'resultado e patrimônio' before tax."
+  },
+  "A": {
+   "pack": "PRIO3_2019",
+   "disclosed": true,
+   "rise_pct": 25.97,
+   "effect_on_profit_brl": -258321000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Impacto nas aplicações financeiras Queda do dólar 453 (14.661) (29.322)\nProvisão para abandono (ARO) Aumento do dólar (8.427) (272.982) (545.964)",
+   "location": "[DFP 2019, page 85]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Scenario I = 4,0618 x 1,25 = 5,0773, +25.97% vs 4,0307; values are differences from the probable (272.982 ~ ARO US$ ~269k x 1,0155). Dollar rise: ARO (272.982); the USD applications line is shown only for a dollar fall (14.661 loss), so its dollar-rise effect is taken as +14.661 by symmetry of a linear position. Net -258.321 thousand; ARO-only stated figure is -272.982.000."
+  }
+ },
+ "RENT3_2019": {
+  "B": {
+   "pack": "RENT3_2019",
+   "disclosed": false,
+   "rise_pct": null,
+   "effect_on_profit_brl": null,
+   "effect_on_equity_brl": null,
+   "unit_stated": null,
+   "scope": null,
+   "quote": null,
+   "location": null,
+   "confidence": null,
+   "first_pass_correct": true,
+   "note": "Only text: FX effect on debt 'totalmente compensado' by derivatives; no number. Only CDI table."
+  },
+  "A": {
+   "pack": "RENT3_2019",
+   "disclosed": false,
+   "rise_pct": null,
+   "effect_on_profit_brl": null,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": null,
+   "quote": null,
+   "location": "[DFP 2019, page 110]",
+   "confidence": "high",
+   "first_pass_correct": true,
+   "note": "Only words: FX debt fully offset by derivatives ('totalmente compensado'); no number. Interest table only."
+  }
+ },
+ "SHUL4_2019": {
+  "B": {
+   "pack": "SHUL4_2019",
+   "disclosed": true,
+   "rise_pct": 1.72,
+   "effect_on_profit_brl": 624000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Exposição Líquida Ativa - R$ Mil Baixa do Dólar 36.326 36.950 34.696 31.542\nExposição Líquida Ativa - US$ Mil Baixa do Dólar 9.012 9.012 9.012 9.012\n Taxa Dólar 4,0307 4,1000 3,8500 3,5000",
+   "location": "[DFP 2019, page 74]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Table gives levels; adverse scenarios II/III are a dollar fall (3,85; 3,50). Only the probable 4,10 (+1.72% vs 4,0307) is a rise: 36.950 - 36.326 = +624 thousand gain on the net long USD 9.012 thousand. Balances match consolidated cash note."
+  },
+  "A": {
+   "pack": "SHUL4_2019",
+   "disclosed": true,
+   "rise_pct": 1.72,
+   "effect_on_profit_brl": 624000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Exposição Líquida Ativa - R$ Mil Baixa do Dólar 36.326 36.950 34.696 31.542\nExposição Líquida Ativa - US$ Mil Baixa do Dólar 9.012 9.012 9.012 9.012\n Taxa Dólar 4,0307 4,1000 3,8500 3,5000",
+   "location": "[DFP 2019, page 74]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Net long US$ 9.012 thousand; adverse scenarios are dollar falls (3,85 / 3,50). Only dollar rise is the probable 4,10 vs 4,0307 = +1.72%: level 36.950 - base 36.326 = +624 thousand (computed from levels). Balances match the consolidated cash note."
+  }
+ },
+ "SUZB3_2019": {
+  "B": {
+   "pack": "SUZB3_2019",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -10569666000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Provável Possível (25%) Remoto (50%) \nCaixa e equivalentes de caixa 2.527.834 631.959 1.263.917 \nContas a receber de clientes 2.027.018 506.755 1.013.509 \nFornecedores 1.085.207 271.302 542.604 \nEmpréstimos e financiamentos 45.460.138 11.365.035 22.730.069",
+   "location": "[DFP 2019, pages 117-118]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Non-derivative table in absolute values; signs from exposure table: assets +631.959 +506.755, liabilities -271.302 -11.365.035 -72.043 (aquisição) = -10.569.666 thousand for a 25% dollar rise (probable = balance rate 4,0307). Derivative table (opções/swaps +25%: (4.087.518)/(2.710.465)) excluded: values look like absolute magnitudes with ambiguous sign and the provável labels appear swapped vs fair values, so a net-of-hedge total cannot be computed reliably. Effect is on 'resultado e patrimônio' combined."
+  },
+  "A": {
+   "pack": "SUZB3_2019",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -17367649000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Derivativos opções (2.198.750) (4.087.518) (8.175.033) (4.087.510) (8.175.024)\nDerivativos swaps 66.981 (2.710.465) (6.048.324) (3.011.787) (6.383.188)",
+   "location": "[DFP 2019, pages 117-118]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Non-derivative table is in absolute values: signs inferred for a dollar rise (+25% on 4,0307): assets +631.959 +506.755, liabilities -271.302 -11.365.035 -72.043 => -10.569.666. Derivatives +25% column: options (4.087.518) + swaps (2.710.465) = -6.797.983. Total -17.367.649 thousand. Derivative table shows losses in both directions, so its signs/labels are doubtful; non-derivative-only figure -10.569.666.000. Thousands -> reais. Non-derivative lines used (page 117): Caixa 631.959, Contas a receber 506.755, Fornecedores 271.302, Empréstimos 11.365.035, Contas a pagar aquisição 72.043."
+  }
+ },
+ "TGMA3_2019": {
+  "B": {
+   "pack": "TGMA3_2019",
+   "disclosed": false,
+   "rise_pct": null,
+   "effect_on_profit_brl": null,
+   "effect_on_equity_brl": null,
+   "unit_stated": null,
+   "scope": null,
+   "quote": null,
+   "location": null,
+   "confidence": null,
+   "first_pass_correct": true,
+   "note": "Only swap details and cash notes; no FX sensitivity figure in pack."
+  },
+  "A": {
+   "pack": "TGMA3_2019",
+   "disclosed": false,
+   "rise_pct": null,
+   "effect_on_profit_brl": null,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": null,
+   "quote": null,
+   "location": "[DFP 2019, page 72]",
+   "confidence": "high",
+   "first_pass_correct": true,
+   "note": "Only the swap description (USD long vs CDI, tied to the 4131 loan); no FX sensitivity table with numbers in the pack."
+  }
+ },
+ "AMER3_2014": {
+  "B": {
+   "pack": "AMER3_2014",
+   "disclosed": true,
+   "rise_pct": 31.77,
+   "effect_on_profit_brl": 0.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Empréstimos em moeda estrangeira (variação US$) 21.620 126.861 232.103 Swaps (Ponta Ativa em moeda estrangeira) (variação US$) (21.620) (126.861) (232.103) Efeito líquido Nulo Nulo Nulo 2,8000 3,5000 4,2000 Consolidado",
+   "location": "[DFP 2014, page 75]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Consolidated table: debt variation fully offset by swap asset leg, net effect stated as 'Nulo' in every scenario. Scenario I (deterioration 25% over the probable 2,80) uses 3,50 R$/US$, i.e. +31.77% vs the 2,6562 balance-date rate. Net profit effect 0."
+  },
+  "A": {
+   "pack": "AMER3_2014",
+   "disclosed": true,
+   "rise_pct": 31.77,
+   "effect_on_profit_brl": 0.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Empréstimos em moeda estrangeira (variação US$) 21.620 126.861 232.103 \nSwaps (Ponta Ativa em moeda \nestrangeira) (variação US$) (21.620) (126.861) (232.103)\nEfeito líquido Nulo Nulo Nulo",
+   "location": "[DFP 2014, page 75]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Second table is consolidated (21.620 = 399.346 consolidated USD debt x (2,80/2,6562-1)). Scenario I rate R$3,50 vs 2,6562 = +31.77%. Loan loss fully offset by swap asset leg: net effect stated as 'Nulo', so 0."
+  }
+ },
+ "BEEF3_2014": {
+  "B": {
+   "pack": "BEEF3_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -958473000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Derivativos Hedge Alta Dólar (62.359) (259.829) (519.657) Invoices + Caixa - em $US Alta Dólar 29.982 124.924 249.848 Net (32.377) (134.905) (269.809) ... Derivativos Hedge Alta Dólar 52.115 217.144 434.289 Captações em $US Alta Dólar (249.771) (1.040.712) (2.081.425) Net (197.656) (823.568) (1.647.136)",
+   "location": "[DFP 2014, page 156]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Two dollar blocks at the 25% oscillation (vs PTAX 2,6562): (134.905) + (823.568) = (958.473) thousand. Table in R$ mil. The narrative on page 157 calls the invoices+cash block a 'ganho', contradicting the table sign; table sign used. Table is a 'sensibilidade de caixa'; treated as profit effect."
+  },
+  "A": {
+   "pack": "BEEF3_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -958473000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Derivativos Hedge Alta Dólar (62.359) (259.829) (519.657)\nInvoices + Caixa - em $US Alta Dólar 29.982 124.924 249.848\nNet (32.377) (134.905) (269.809)",
+   "location": "[DFP 2014, page 156]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Two USD blocks summed at the 25% oscillation (from PTAX 2,6562): invoices+cash net (134.905) plus 'Derivativos Hedge 217.144 / Captações em $US (1.040.712) Net (197.656) (823.568) (1.647.136)' = -958.473 thousand. Text calls the first net a 'ganho' but table arithmetic gives a loss; table sign used. Cash-sensitivity table (CVM 475)."
+  }
+ },
+ "CMIG4_2019": {
+  "B": {
+   "pack": "CMIG4_2019",
+   "disclosed": true,
+   "rise_pct": 24.05,
+   "effect_on_profit_brl": -1527659000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Passivo líquido exposto (6.352.559) (6.304.174) (7.880.218) (9.456.261) Efeito líquido da variação cambial - 48.385 (1.527.659) (3.103.702)",
+   "location": "[DFP 2019, page 239]",
+   "confidence": "medium",
+   "first_pass_correct": true,
+   "note": "Possible scenario at R$5,00 vs PTAX 4,0307 = +24.05%. Effect is measured against carrying value (7.880.218 - 6.352.559 = 1.527.659). Unit not printed on these pages but magnitudes (R$6.1bn debt from US$1.5bn) imply thousands. The table excludes the Eurobond swap/call spread, which is in a separate table sensitized jointly with rates; not netted. First pass had the right figure but labelled the rise 25%."
+  },
+  "A": {
+   "pack": "CMIG4_2019",
+   "disclosed": true,
+   "rise_pct": 24.05,
+   "effect_on_profit_brl": -1527659000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Passivo líquido exposto (6.352.559) (6.304.174) (7.880.218) (9.456.261)\nEfeito líquido da variação cambial - 48.385 (1.527.659) (3.103.702)",
+   "location": "[DFP 2019, page 239]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Possible scenario R$5,00 vs PTAX 4,0307 = +24.05%; effect is vs book value (balance date). Unit not printed on page but amounts are clearly R$ thousands (US$1,516m debt = 6.109.793). Table excludes the Eurobond swap/call spread hedge, which is shown separately with combined rate/FX/volatility shocks; not added."
+  }
+ },
+ "EGIE3_2014": {
+  "B": {
+   "pack": "EGIE3_2014",
+   "disclosed": false,
+   "rise_pct": null,
+   "effect_on_profit_brl": null,
+   "effect_on_equity_brl": null,
+   "unit_stated": null,
+   "scope": null,
+   "quote": null,
+   "location": null,
+   "confidence": null,
+   "first_pass_correct": true,
+   "note": "Sensitivity table covers only TJLP, CDI, IPCA, IGP-M; NDFs described but no FX scenario figure."
+  },
+  "A": {
+   "pack": "EGIE3_2014",
+   "disclosed": false,
+   "rise_pct": null,
+   "effect_on_profit_brl": null,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": null,
+   "quote": null,
+   "location": "[DFP 2014, page 152]",
+   "confidence": "high",
+   "first_pass_correct": true,
+   "note": "Sensitivity tables cover only TJLP, CDI, IPCA, IGP-M; no exchange-rate figure."
+  }
+ },
+ "EMBR3_2014": {
+  "B": {
+   "pack": "EMBR3_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -132456000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Hedge Designado - Fluxo de Caixa US$/R$ (9.641) 394.937 102.461 (933) (97.867) (351.750) Opção de Conversão de Ações US$/R$ (2.924) 170.483 53.502 (415) (34.589) (128.682) ... Taxas Consideradas US$/R$ 2,6562 1,3281 1,9922 2,6800 3,3203 3,9843",
+   "location": "[DFP 2014, page 139]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Only the consolidated derivatives table is in the pack; the FX-factor table for non-derivative balances (net USD exposure 2.223.971) is on a missing page. Sum of the two US$/R$ derivative lines at +25% (3,3203 vs 2,6562): (97.867)+(34.589) = (132.456) thousand. The cash-flow hedge line may go to equity (OCI) rather than profit. Partial total."
+  },
+  "A": {
+   "pack": "EMBR3_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -132456000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Hedge Designado - Fluxo de Caixa US$/R$ (9.641) 394.937 102.461 (933) (97.867) (351.750) \nOpção de Conversão de Ações US$/R$ (2.924) 170.483 53.502 (415) (34.589) (128.682)",
+   "location": "[DFP 2014, page 139]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Derivatives-only table (consolidated); +25% column (US$/R$ 3,3203 = 2,6562 x 1,25) summed for the two US$/R$ rows: -97.867 + -34.589 = -132.456 thousand. The non-derivative FX table (likely page 138) is not in the pack, and the designated cash-flow hedge row may go to equity rather than profit."
+  }
+ },
+ "FRAS3_2019": {
+  "B": {
+   "pack": "FRAS3_2019",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -40523000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Exposição líquida de instrumentos Alta do US$ (162.094) (202.617) (243.141)",
+   "location": "[DFP 2019, page 134]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Second block of the table has no visible 'Consolidado' header but its base (162.094) = consolidated deficit US$ 40.215k x 4,0307, so it is the consolidated block. Probable = 4,03 (balance rate), possible = 5,04 (+25%). Levels: (202.617) - (162.094) = -40.523 thousand. Unit not stated on page; R$ thousand inferred from the exposure match."
+  },
+  "A": {
+   "pack": "FRAS3_2019",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -40523000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Exposição líquida de instrumentos Alta do US$ (162.094) (202.617) (243.141)",
+   "location": "[DFP 2019, page 134]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Probable 4,03, possible 5,04 (+25.0% vs PTAX 4,0307), remote 6,05 (page 132). The table shows exposure levels; effect = -202.617 - (-162.094) = -40.523 thousand. The second block is unlabelled, but it is the consolidated one: consolidated deficit US$ -40.215 thousand x 4,03 = R$ -162.067 thousand (the first block, 155.911, matches the parent's US$ 38.681 thousand). Text says the effect is on profit before tax and on equity."
+  }
+ },
+ "ISAE4_2019": {
+  "B": {
+   "pack": "ISAE4_2019",
+   "disclosed": true,
+   "rise_pct": 25.06,
+   "effect_on_profit_brl": 0.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Efeito líquido da variação - - - - -",
+   "location": "[DFP 2019, page 120]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Table 'Controladora e Consolidado': USD loans (Lei 4131 MUFG, CITI) fully offset by swap asset legs; net effect shown as '-' (zero) in every scenario. Cenario I dollar 5,0409 (base 4,0327 = Mar-2020 futures); 5,0409/4,0307 - 1 = 25,06% vs balance date."
+  },
+  "A": {
+   "pack": "ISAE4_2019",
+   "disclosed": true,
+   "rise_pct": 25.1,
+   "effect_on_profit_brl": 0.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Efeito líquido da variação - - - - - ... Taxa do Dólar USD/R$ (março de 2020) (*) 4,0327 5,0409 6,0491",
+   "location": "[DFP 2019, page 120]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Table 'Controladora e Consolidado'. Cenário I 5,0409 = +25.1% vs PTAX 4,0307. The 4131 loans (e.g. (3.661)) and swap asset legs (3.661) cancel line by line; the stated net effect is '-' (zero) in every scenario."
+  }
+ },
+ "LEVE3_2019": {
+  "B": {
+   "pack": "LEVE3_2019",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": 15751000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "25% Melhor 5,0384 15.630 15.142 4,0696 Cenário provável 4,0307 15.630 4,0696 (609)",
+   "location": "[DFP 2019, page 137]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Net USD asset exposure US$15.630 mil (Controladora e Consolidado). The table is measured against the average shipment rate 4,0696, so the probable (balance-date 4,0307) row shows (609). Effect of the +25% rise (5,0384) vs balance-date base: 15.142 - (-609) = 15.751 thousand gain. A separate NDF cash-flow-hedge table (forecast flows) shows USD (21.357) at 5,0384 vs 1.697 probable (diff -23.054); not netted, as it is a different table that hedges budgeted flows. First pass mixed currencies and an ALL_FX derivative total."
+  },
+  "A": {
+   "pack": "LEVE3_2019",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": 15751000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "25% Melhor 5,0384 15.630 15.142 4,0696 \nCenário provável 4,0307 15.630 4,0696 (609)",
+   "location": "[DFP 2019, page 137]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Net USD asset exposure US$15.630k. Table gives levels vs average shipment rate; difference from balance-date (probable = 4,0307) scenario: 15.142 - (-609) = 15.751 thousand gain at 5,0384 (+25%). Separate NDF cash-flow-hedge table (USD 25% Pior (21.357) vs probable 1.697, i.e. -23.054) is for budgeted flows under hedge accounting and not included."
+  }
+ },
+ "MDIA3_2014": {
+  "B": {
+   "pack": "MDIA3_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -25788000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Os demais cenários, possível e remoto, consideraram um aumento na cotação do dólar em 25% (R$3,3203) e 50% (R$3,9843) ... Contratos futuros US$ US$38,835 Alta do dólar - (25.788) (51.577)",
+   "location": "[DFP 2014, page 81]",
+   "confidence": "high",
+   "first_pass_correct": true,
+   "note": "Only open FX exposure is wheat/oil purchase commitments of US$38.835 mil (debt fully swapped). Probable = balance-date rate, +25% gives (25.788) thousand (= 38.835 x 0,6641)."
+  },
+  "A": {
+   "pack": "MDIA3_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -25788000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Contratos \nfuturos US$ \nUS$38,835\nAlta do \ndólar - (25.788) (51.577)",
+   "location": "[DFP 2014, page 81]",
+   "confidence": "high",
+   "first_pass_correct": true,
+   "note": "Probable = 2,6562 (balance date); possible = +25% (R$3,3203). Only unhedged USD exposure (wheat/oil purchase contracts); FX debt fully swapped."
+  }
+ },
+ "NEOE3_2014": {
+  "B": {
+   "pack": "NEOE3_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": 1651000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Dívida em Dólar 2,6562 (2.380.264) (631.924) (780.098) (652.592) Swap Ponta Ativa em Dólar 2.379.679 638.697 788.523 662.595 Exposição Líquida 6.774 8.425 10.003",
+   "location": "[DFP 2014, page 165]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Debt 100% swapped. Probable projects next-period charges at the balance-date rate; scenario II raises the projection 25%. Net dollar line: 6.774 probable, 8.425 scenario II; difference +1.651 thousand. Sign read as a gain (debt negative, swap leg positive), but the column pattern (III below II) is irregular and the sign convention is unclear."
+  },
+  "A": {
+   "pack": "NEOE3_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": 1651000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Dívida em Dólar 2,6562 (2.380.264) (631.924) (780.098) (652.592)\nSwap Ponta Ativa em Dólar 2.379.679 638.697 788.523 662.595 \nExposição Líquida 6.774 8.425 10.003",
+   "location": "[DFP 2014, page 165]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Levels of projected charges; probable uses balance-date rate and scenario II is +25% over probable. Net effect = 8.425 - 6.774 = +1.651 thousand (swap fully covers debt; positive = gain). Column for scenario III looks odd (debt level falls), so low confidence."
+  }
+ },
+ "POMO4_2019": {
+  "B": {
+   "pack": "POMO4_2019",
+   "disclosed": true,
+   "rise_pct": 27.27,
+   "effect_on_profit_brl": -69477000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Taxa cambial - US$ 4,10 5,13 6,15",
+   "location": "[DFP 2019, page 71]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Only a combined table (CDI, TJLP, US$, Euro, Libor, ACC all moved together). Ganho/(Perda) 19.615 (probable) -> (49.862) (Cenario II): difference -69.477 thousand. Cenario II dollar 5,13 = +27,27% vs 4,0307. Not dollar-only (includes interest-rate effects); scope and unit not stated on page, inferred."
+  },
+  "A": {
+   "pack": "POMO4_2019",
+   "disclosed": true,
+   "rise_pct": 27.3,
+   "effect_on_profit_brl": -69477000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "unclear",
+   "quote": "Taxa cambial - US$ 4,10 5,13 6,15 ... Forwards 85 (3.215) (6.177) Contas a receber subtraído do contas a pagar 6.058 94.897 183.735 Ganho/(Perda) 19.615 (49.862) (120.666)",
+   "location": "[DFP 2019, page 71]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Single combined table: CDI, TJLP, US$, Euro, LIBOR and ACC are all stressed at once, so this is NOT a dollar-only figure. Cenário II US$ 5,13 = +27.3% vs PTAX 4,0307 (+25% over probable 4,10). Effect taken as the change in total from Cenário I to II: -49.862 - 19.615 = -69.477 thousand (unit assumed R$ thousand). Use with caution, or treat as not separable."
+  }
+ },
+ "RAPT4_2019": {
+  "B": {
+   "pack": "RAPT4_2019",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -27779000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Taxa Alta do US$ 4,03 5,03 6,04\nDéficit apurado (111.114) (138.893) (166.671)",
+   "location": "[DFP 2019, page 131]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Consolidado block: deficit (111.114) at 4,03 (= US$ 27.567k x 4,0307) -> (138.893) at 5,03 (stated 25% deterioration; 5,03/4,0307 = +24,8%). Difference -27.779 thousand. Unit R$ thousand per note heading of the DFP."
+  },
+  "A": {
+   "pack": "RAPT4_2019",
+   "disclosed": true,
+   "rise_pct": 24.8,
+   "effect_on_profit_brl": -27779000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Consolidado ... Taxa Alta do US$ 4,03 5,03 6,04 Déficit apurado (111.114) (138.893) (166.671)",
+   "location": "[DFP 2019, page 131]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Cenário A 5,03 = +24.8% vs PTAX 4,0307. Levels of the net USD deficit (US$ -27.567 thousand x 4,03 ≈ 111.095); effect = -138.893 - (-111.114) = -27.779 thousand. Unit taken as R$ thousand. Effect on profit before tax and equity per the text."
+  }
+ },
+ "SHUL4_2014": {
+  "B": {
+   "pack": "SHUL4_2014",
+   "disclosed": true,
+   "rise_pct": 5.41,
+   "effect_on_profit_brl": -219000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Exposição Líquida - R$ Mil 4.148 4.081 4.224 4.300 Exposição Líquida - US$ Mil 1.536 1.536 1.536 1.536 Taxa Dólar 2,6562 2,7000 2,7500 2,8000",
+   "location": "[DFP 2014, page 57]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Net liability exposure US$1.536 mil. Largest scenario III at 2,80 = +5.41% vs 2,6562. Columns look mislabelled: 4.081 = 1.536 x 2,6562 (balance-date value), 4.148 ~ 1.536 x 2,70. Loss = 4.300 - 4.081 = 219 thousand (vs stated base 4.148 it would be 152). Scope not labelled (single table)."
+  },
+  "A": {
+   "pack": "SHUL4_2014",
+   "disclosed": true,
+   "rise_pct": 5.41,
+   "effect_on_profit_brl": -152000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Exposição Líquida - R$ Mil 4.148 4.081 4.224 4.300 \nExposição Líquida - US$ Mil 1.536 1.536 1.536 1.536 \n Taxa Dólar 2,6562 2,7000 2,7500 2,8000",
+   "location": "[DFP 2014, page 57]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Net liability (liabilities 103.606 > assets 99.458). Largest scenario III rate 2,80 vs 2,6562 = +5.41%; loss = 4.300 - 4.148 = 152 thousand. Columns look misaligned (1.536 x 2,6562 = 4.080 = Cenário I value), so using 4.081 as base would give -219; no 25%/50% scenario given."
+  }
+ },
+ "SUZB3_2014": {
+  "B": {
+   "pack": "SUZB3_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -2265943000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Financiamentos e empréstimos (7.498.798) (1.874.699) (3.749.399) 1.874.699 3.749.399 ... Derivativo NDF (268.500) (20.954) (537.000) 268.500 537.000 TOTAL (2.265.943) (7.696.658) (4.544.853) 2.291.876 4.570.786",
+   "location": "[DFP 2014, page 59]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Columns are scrambled in extraction (some rows put the exposure in the 'Alta 25%' slot). Summing the 25% effects: -1.874.699 +65.976 -8.030 -83.325 -97.365 -268.500 = -2.265.943 (50%: -4.544.853, matching the TOTAL row). So the first TOTAL figure is the +25% effect and 7.696.658 is the exposure. Thousands per the exposure table header. USD only; ARS/CHF/GBP ignored."
+  },
+  "A": {
+   "pack": "SUZB3_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -2265943000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Financiamentos e empréstimos (7.498.798) (1.874.699) (3.749.399) 1.874.699 3.749.399 \nTOTAL (2.265.943) (7.696.658) (4.544.853) 2.291.876 4.570.786",
+   "location": "[DFP 2014, page 59]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Columns in the USD table are misaligned: first column is exposure for most rows. Summing the Alta 25% impact per line (-1.874.699 +65.976 -8.030 -83.325 -97.365 swap -268.500 NDF) = -2.265.943 thousand, which is the TOTAL's first figure; Alta 50% sums to -4.544.853. Shock is 25% depreciation of the real vs book rate. Unit 'valores em milhares de R$' is on the exposure table, not this one."
+  }
+ },
+ "TGMA3_2014": {
+  "B": {
+   "pack": "TGMA3_2014",
+   "disclosed": false,
+   "rise_pct": null,
+   "effect_on_profit_brl": null,
+   "effect_on_equity_brl": null,
+   "unit_stated": null,
+   "scope": null,
+   "quote": null,
+   "location": null,
+   "confidence": null,
+   "first_pass_correct": true,
+   "note": "All FX debt swapped to CDI; only CDI sensitivity table with numbers. FX exposure 127.810 shown but no FX scenario effect."
+  },
+  "A": {
+   "pack": "TGMA3_2014",
+   "disclosed": false,
+   "rise_pct": null,
+   "effect_on_profit_brl": null,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": null,
+   "quote": null,
+   "location": "[DFP 2014, page 80]",
+   "confidence": "high",
+   "first_pass_correct": true,
+   "note": "FX debt fully swapped to CDI; sensitivity tables cover only CDI. No FX number."
+  }
+ },
+ "WEGE3_2019": {
+  "B": {
+   "pack": "WEGE3_2019",
+   "disclosed": true,
+   "rise_pct": 25.05,
+   "effect_on_profit_brl": -15626000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Alta do Dólar USD/BRL 15.500 4,0324 (1.531) 5,0405 (17.157) 6,0486 (32.783)",
+   "location": "[DFP 2019, page 64]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Only derivative tables; the only dollar-rise line is the USD/BRL NDF (USD 15,5 mn): MTM (1.531) -> (17.157) at 5,0405. Difference -15.626 thousand. Other dollar lines are stated for a dollar fall; underlying assets/liabilities not included. 5,0405/4,0307 - 1 = 25,05%."
+  },
+  "A": {
+   "pack": "WEGE3_2019",
+   "disclosed": true,
+   "rise_pct": 25.1,
+   "effect_on_profit_brl": -15626000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Alta do Dólar USD/BRL 15.500 4,0324 (1.531) 5,0405 (17.157) 6,0486 (32.783)",
+   "location": "[DFP 2019, page 64]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Only derivatives are stressed. The only USD/BRL dollar-rise line is the non-designated NDF (US$ 15,5 million); possible scenario 5,0405 = +25.1% vs PTAX. Levels, so effect = -17.157 - (-1.531) = -15.626 thousand. The other USD lines are USD/ZAR and USD/EUR falls, or hedge-accounted dollar falls. The company says these effects are offset by the underlying FX assets and liabilities, which are not in the table, so this is not a total exposure figure."
+  }
+ },
+ "ALPA4_2019": {
+  "B": {
+   "pack": "ALPA4_2019",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -135000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Impacto no resultado 543 135 272 (135) (272)",
+   "location": "[DFP 2019, page 95]",
+   "confidence": "low",
+   "first_pass_correct": true,
+   "note": "Column 'Cenario de Alta do Dolar 25%' gives (135) thousand. The table is internally odd: each 25%/50% column equals 25%/50% of the base-scenario effect (4.2% move on net exposure 12,943), and the base scenario is described as a real appreciation yet shows a gain on a net asset exposure. Rise taken as labelled (25%); cannot reconcile to the balance-date rate."
+  },
+  "A": {
+   "pack": "ALPA4_2019",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -135000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Cenário-base 25 % 50% 25% 50% ... Impacto no resultado 543 135 272 (135) (272)",
+   "location": "[DFP 2019, page 95]",
+   "confidence": "low",
+   "first_pass_correct": true,
+   "note": "Taken literally from the 'Cenário de Alta do Dólar 25%' column, R$ thousands. The table is internally inconsistent: base scenario (R$4,20, a 4.2% dollar rise) gives +543 on a net long exposure of 12.943, and the 25%/50% columns are just 25%/50% of the base effect, with a loss shown under 'alta'. A true 25% rise on 12.943 net long would be about +3.236. rise_pct is the label, not verifiable against the balance-date rate."
+  }
+ },
+ "AZZA3_2019": {
+  "B": {
+   "pack": "AZZA3_2019",
+   "disclosed": true,
+   "rise_pct": 25.04,
+   "effect_on_profit_brl": -37075000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Dólar 4,03 5,04 6,05 \nEfeito no lucro antes da tributação R$ (37.075) (74.152)",
+   "location": "[DFP 2019, page 108]",
+   "confidence": "high",
+   "first_pass_correct": true,
+   "note": "Probable = 4.03 (balance-date rate); scenario A = 5.04, i.e. +25.04% vs PTAX 4.0307. Effect on pre-tax profit (37,075) thousand = (28,968-23,174)+(-214,346+171,477)."
+  },
+  "A": {
+   "pack": "AZZA3_2019",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -37075000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Apreciação da taxa de câmbio em referência 25% 50%\nDólar 4,03 5,04 6,05 \nEfeito no lucro antes da tributação R$ (37.075) (74.152)",
+   "location": "[DFP 2019, page 108]",
+   "confidence": "high",
+   "first_pass_correct": true,
+   "note": "Probable = 4,03 (balance-date rate); 5,04 = +25%. Effect before tax, R$ thousands; equals 25% of net exposure (148.303)."
+  }
+ },
+ "BRKM5_2019": {
+  "B": {
+   "pack": "BRKM5_2019",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -11492064000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Bonds (345.206) (7.055.927) (14.111.853) Financiamentos Braskem Idesa (81.773) (1.671.426) (3.342.851) Pré-pagamento de exportações (10.559) (215.823) (431.647) Investimentos (9.190) (187.844) (375.688)",
+   "location": "[DFP 2019, page 135]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Sum of the ten dollar-real lines in the 'Adverso possivel (25%)' column: 7,055,927+1,671,426+215,823+187,844+419,744+478,958+82,372+107,743+345,832+926,395 = 11,492,064 thousand loss. Bonds line implies the 25% shock is on the balance-date rate (probable 4.08 vs 4.0307 gives 345,206 = 0.0493 x US$7.0bn; 25% of that exposure = 7,055,927), so rise 25%. Caveat: asset lines (Investimentos, Aplicacoes no exterior) are also shown as losses, so the table seems to shock each line in its adverse direction; for a pure dollar rise those two would be gains (net would be about -9,190,000 thousand). First pass gave per-line figures, not the total."
+  },
+  "A": {
+   "pack": "BRKM5_2019",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -11492064000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Bonds (345.206) (7.055.927) (14.111.853) Financiamentos Braskem Idesa (81.773) (1.671.426) (3.342.851) ... SACE (20.536) (419.744) (839.487) ... Aplicações financeiras no exterior (45.323) (926.395) (1.852.791)",
+   "location": "[DFP 2019, page 135]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Sum of the ten dollar-real lines in the 25% column (R$ thousands): 7.055.927+1.671.426+215.823+187.844+419.744+478.958+82.372+107.743+345.832+926.395 = 11.492.064 loss. Columns are value changes vs the balance-date rate (probable column ≈1.22% of exposure = 4,08 vs 4,0307; 25% column = exactly 25.0% of same exposure), so rise_pct 25 vs spot, although note 38 says 25% over 4,08 (would be +26.5%). Caveats: every line, including asset lines (investments, offshore deposits), is shown as a loss, so the table may show each instrument's adverse direction; part of the bond effect is hedge-accounted (equity), not profit. Table mixes controladora/consolidated heading; Braskem Idesa lines imply consolidated."
+  }
+ },
+ "DXCO3_2014": {
+  "B": {
+   "pack": "DXCO3_2014",
+   "disclosed": true,
+   "rise_pct": 46.4,
+   "effect_on_profit_brl": 0.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Cambial SWAP - US$ / CDI ( Res 4131) Queda US$ 9.717 (244.247) (498.211)\nObjeto de \"hedge\": dívida em moeda estrangeira ( US$ ) ( aumento US$ ) (9.717) 244.247 498.211\nEfeito Líquido - - -",
+   "location": "[DFP 2014, page 51]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "FX debt fully swapped; the table shows swap and hedged debt offsetting, net effect zero in every scenario. Scenarios are 25%/50% deterioration from the probable average dollar R$3.1107; as a dollar rise 3.1107x1.25=3.888, +46.4% vs PTAX 2.6562. The table's direction is ambiguous (swap labelled 'Queda US$', debt 'aumento US$'), but the net is zero either way. First pass found nothing."
+  },
+  "A": {
+   "pack": "DXCO3_2014",
+   "disclosed": true,
+   "rise_pct": -12.2,
+   "effect_on_profit_brl": 0.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Cambial SWAP - US$ / CDI ( Res 4131) Queda US$ 9.717 (244.247) (498.211)\nObjeto de \"hedge\": dívida em moeda estrangeira ( US$ ) ( aumento US$ ) (9.717) 244.247 498.211\nEfeito Líquido - - -",
+   "location": "[DFP 2014, page 51]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Net FX effect is zero in every scenario (swap offsets the USD debt). Scenarios are 25%/50% deterioration from a probable average dollar of R$3,1107; for the swap the adverse direction is a dollar fall, so scenario II ≈ 3,1107×0,75 = 2,333, i.e. -12.2% vs 2,6562. A rise of the same size would also net to zero. First pass found nothing."
+  }
+ },
+ "ELET3_2019": {
+  "B": {
+   "pack": "ELET3_2019",
+   "disclosed": true,
+   "rise_pct": 24.05,
+   "effect_on_profit_brl": -171200000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Impacto no resultado - USD 3.978.952 16.036.714 4.136 (171.200) (346.536) 179.472 354.810",
+   "location": "[DFP 2019, page 275]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Second FX table (labelled CONSOLIDADO in the page layout; the first is CONTROLADORA). Scenario II (+25%) uses USD 5.00 (probable 4.00), i.e. +24.05% vs PTAX 4.0307. Effects are vs the balance-date reais balance (e.g. loans 2,077,144 x 5.00 - 8,371,098 = 2,014,622 loss). USD total (171,200), assumed R$ thousand (unit not printed on these pages). First pass used the controladora all-currency line with the wrong sign."
+  },
+  "A": {
+   "pack": "ELET3_2019",
+   "disclosed": true,
+   "rise_pct": 24.0,
+   "effect_on_profit_brl": -171200000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Impacto no resultado - USD 3.978.952 16.036.714 4.136 (171.200) (346.536) 179.472 354.810",
+   "location": "[DFP 2019, page 275]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Second FX table (footer 'CONSOLIDADO'; PDF layout placed it under the LIBOR heading). Scenario +25% uses USD 5,00 (premissas: provável 4,00, +25% 5,00), i.e. +24.0% vs 4,0307. Effects are vs balance-date rate (net USD exposure ≈ -705.482 × 24% ≈ -169.700). USD line only, assumed R$ thousands. First pass used the controladora all-currency 'apreciação' line with the wrong sign."
+  }
+ },
+ "ENGI11_2019": {
+  "B": {
+   "pack": "ENGI11_2019",
+   "disclosed": true,
+   "rise_pct": 25.3,
+   "effect_on_profit_brl": 0.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Variação Dívida - 76.944 (839.564) (1.756.073)",
+   "location": "[DFP 2019, page 156]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Debt variation in Cenario II (839,564) is offset exactly by swap variation 839,564 ('Variação – USD e LIBOR - (76.944) 839.564 1.756.073'); Total Liquido unchanged at (2,912,688) in all scenarios, so net effect 0. Rise: scenario II debt 4,158,175 / balance-date exposure 3,318,610 = +25.3%. Unit not printed on the pages."
+  },
+  "A": {
+   "pack": "ENGI11_2019",
+   "disclosed": true,
+   "rise_pct": 25.3,
+   "effect_on_profit_brl": 0.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Variação Dívida - 76.944 (839.564) (1.756.073) ... Variação – USD e LIBOR - (76.944) 839.564 1.756.073 ... Total Líquido (2.912.688) (2.912.688) (2.912.688) (2.912.688)",
+   "location": "[DFP 2019, page 156]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Debt loss in the 25% deterioration scenario is exactly offset by the swap; net total unchanged, so net effect 0. Scenario is 25% over the Focus probable curve; debt value 4.158.175 vs exposure 3.318.610 implies about +25.3% vs balance date. Unit not stated (presumably R$ thousands)."
+  }
+ },
+ "HYPE3_2014": {
+  "B": {
+   "pack": "HYPE3_2014",
+   "disclosed": true,
+   "rise_pct": 25.1,
+   "effect_on_profit_brl": -6632000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Efeito líquido 1.107 (1.107) 2.653 (2.653) 5.306 (5.306)\nOutros passivos 1.660 (1.660) 3.979 (3.979) 7.958 (7.958)",
+   "location": "[DFP 2014, page 66]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Cenario II depreciacao: dollar 3,323 = +25.1% vs PTAX 2.6562. Hedged block net (2,653) plus unhedged 'Outros passivos' (3,979) = (6,632) R$ thousand. First pass took only the hedged-block net (2,653)."
+  },
+  "A": {
+   "pack": "HYPE3_2014",
+   "disclosed": true,
+   "rise_pct": 25.1,
+   "effect_on_profit_brl": -6632000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Cotação do dólar 2,381 2,936 1,994 3,323 1,329 3,988 ... Efeito líquido 1.107 (1.107) 2.653 (2.653) 5.306 (5.306)\nOutros passivos 1.660 (1.660) 3.979 (3.979) 7.958 (7.958)",
+   "location": "[DFP 2014, page 66]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Scenario II real depreciation: 3,323 vs 2,6562 = +25.1%. Dollar total = hedged net effect (2.653) + unhedged other FX liabilities (3.979) = (6.632) R$ thousands. First pass took only the hedged net line."
+  }
+ },
+ "JHSF3_2014": {
+  "B": {
+   "pack": "JHSF3_2014",
+   "disclosed": true,
+   "rise_pct": 9.18,
+   "effect_on_profit_brl": 18627000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Taxa de fechamento em 31/12/2014 2,6562 Dólar 2,9000 2,1750 1,4500",
+   "location": "[DFP 2014, page 74]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Only scenario with a dollar rise is the probable (2.90, +9.18% vs 2.6562): 'Ativos Líquidos 202.907 221.532 18.627' gain on net USD assets. Scenarios 2/3 are dollar falls (2.175, 1.45). Net assets include non-monetary items of foreign subsidiaries (imobilizado, imoveis), so part may hit equity (translation) rather than profit; the table does not say which. Amounts read as R$ thousand (US$183,119 loan = 486,402)."
+  },
+  "A": {
+   "pack": "JHSF3_2014",
+   "disclosed": true,
+   "rise_pct": 9.2,
+   "effect_on_profit_brl": null,
+   "effect_on_equity_brl": 18627000.0,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Taxa de fechamento em 31/12/2014 2,6562 Dólar 2,9000 2,1750 1,4500 ... Ativos Líquidos 202.907 221.532 18.627 166.152 (36.756) 110.769 (92.139)",
+   "location": "[DFP 2014, page 74]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Only the probable scenario (2,90 = +9.2%) is a dollar rise; scenarios 2/3 are falls of 25%/50% from 2,90. Effect +18.627 thousand on net USD assets (unit R$ thousands per loan reconciliation R$486.402 = US$183.119). Table does not say profit or equity; most of the exposure is fixed assets, property and foreign subsidiaries (translation, equity), so put under equity; the US$ loan part (-44.644) would hit profit."
+  }
+ },
+ "LREN3_2019": {
+  "B": {
+   "pack": "LREN3_2019",
+   "disclosed": true,
+   "rise_pct": 25.07,
+   "effect_on_profit_brl": -20344000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Exposição líquida total/Efeito 235 (20.344) (40.923) 20.815 41.392\nExposição total, líquida de IR/CS de \n36,26% 150 (12.967) (26.084) 13.267 26.383",
+   "location": "[DFP 2019, page 61]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Possivel +25% = R$5.0413, +25.07% vs PTAX 4.0307. Effects are vs balance date (probable 4.0330 gives only 235). Pre-tax total net of NDF and swap = (20,344); after-tax (12,967). Used pre-tax; unit assumed R$ thousand (not printed). First pass used the after-tax figure."
+  },
+  "A": {
+   "pack": "LREN3_2019",
+   "disclosed": true,
+   "rise_pct": 25.1,
+   "effect_on_profit_brl": -20344000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Exposição líquida total/Efeito 235 (20.344) (40.923) 20.815 41.392\nExposição total, líquida de IR/CS de \n36,26% 150 (12.967) (26.084) 13.267 26.383",
+   "location": "[DFP 2019, page 61]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "+25% scenario rate 5,0413 vs 4,0307 = +25.1%. Pre-tax effect (20.344) R$ thousands (net of tax: (12.967)). Effects appear measured vs current rate (probable 4,0330 gives only 235). Part of it (NDF/import orders) is under hedge accounting. First pass took after-tax figure."
+  }
+ },
+ "MYPK3_2019": {
+  "B": {
+   "pack": "MYPK3_2019",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": 3532000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Os resultados à luz das paridades consideradas seriam perdas de R$3.532 e R$7.064 nos cenários possível e remoto, respectivamente.",
+   "location": "[DFP 2019, page 97]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Company only discloses dollar-fall scenarios (-25% to R$3.0230: loss 3,532; -50%: loss 7,064) on net asset exposure 14,128. A +25% rise is the linear mirror: +3,532 (25% x 14,128). Inferred, not stated. Unit assumed R$ thousand."
+  },
+  "A": {
+   "pack": "MYPK3_2019",
+   "disclosed": true,
+   "rise_pct": -25.0,
+   "effect_on_profit_brl": -3532000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "(R$3,0230/US$1,00), e o cenário remoto, uma valorização de 50% (R$2,0154 /US$1,00).\nOs resultados à luz das paridades consideradas seriam perdas de R$3.532 e R$7.064 nos cenários",
+   "location": "[DFP 2019, page 97]",
+   "confidence": "medium",
+   "first_pass_correct": true,
+   "note": "Only dollar-fall scenarios are disclosed (-25% vs balance date). Loss 3.532 (R$ thousands assumed) on net long exposure 14.128. No rise scenario; by symmetry a 25% rise would be about +3.532."
+  }
+ },
+ "POMO4_2014": {
+  "B": {
+   "pack": "POMO4_2014",
+   "disclosed": true,
+   "rise_pct": 22.35,
+   "effect_on_profit_brl": 59983000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Taxa cambial - US$ 2,60 3,25 3,90\nTaxa cambial - Euro 3,25 4,06 4,88",
+   "location": "[DFP 2014, page 69]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Combined all-risk table (CDI, TJLP, USD, EUR, LIBOR moved together). Cenario II US$ 3.25 = +22.35% vs PTAX 2.6562. FX-only lines, difference from probable: Forwards (3,287)-(279) = -3,008; 'Contas a receber subtraído do contas a pagar' 57,603-(-5,388) = +62,991; total +59,983 thousand (USD and EUR combined). Loans line (90,463)->(150,208) mixes FX and interest and is excluded. Unit not printed."
+  },
+  "A": {
+   "pack": "POMO4_2014",
+   "disclosed": true,
+   "rise_pct": 22.4,
+   "effect_on_profit_brl": 59983000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "consolidated",
+   "quote": "Taxa cambial - US$ 2,60 3,25 3,90 ... Forwards (279) (3.287) (1.809)\nContas a receber subtraído do contas a pagar (5.388) 57.603 120.593\n59.113 88.873 122.844",
+   "location": "[DFP 2014, page 69]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Combined table across CDI, TJLP, USD, EUR, LIBOR; no dollar-only total. Scenario II dollar 3,25 = +22.4% vs 2,6562 (25% over probable 2,60). Took FX-driven lines as difference from probable: forwards -3.008 + receivables minus payables +62.991 = +59.983 (R$ thousands assumed; may include euro). Loans line mixes interest and FX and is excluded; full table total changes by +29.760."
+  }
+ },
+ "RAPT4_2014": {
+  "B": {
+   "pack": "RAPT4_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -78689000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Consolidado\nCenário\nOperação Risco provável Cenário A Cenário B\nTaxa Alta do US$ 2,66 3,32 3,98\nDéficit apurado (314.754) (393.443) (472.132)",
+   "location": "[DFP 2014, page 146]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Levels: deficit (314.754) at 2,66 (= US$ 118.498k x 2,6562) -> (393.443) at 3,32 (+25%). Difference -78.689 thousand. Exposure already includes derivatives (line C). Unit: 'Em milhares de Reais'."
+  },
+  "A": {
+   "pack": "RAPT4_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -78689000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Consolidado ... Taxa Alta do US$ 2,66 3,32 3,98 Déficit apurado (314.754) (393.443) (472.132)",
+   "location": "[DFP 2014, page 146]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Probable 2,66 ≈ PTAX; Cenário A 3,32 = +25.0%. Levels of the net USD deficit (US$ -118.498 thousand, including derivative fair value); effect = -393.443 - (-314.754) = -78.689 thousand (R$ thousand per the page header). Text: effect on profit before tax and on equity. The separate NDF/swap table (page 151) is not added, since the exposure already includes derivative fair value."
+  }
+ },
+ "SBSP3_2019": {
+  "B": {
+   "pack": "SBSP3_2019",
+   "disclosed": true,
+   "rise_pct": 26.53,
+   "effect_on_profit_brl": -1124776000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Taxa cambial estimada conforme cenário 4,0800 5,1000 6,1200 \nDiferença entre as taxas (0,0493) (1,0693) (2,0893) \n \nEfeito no resultado financeiro líquido em R$ - (perda) (51.858) (1.124.776) (2.197.695)",
+   "location": "[DFP 2019, page 85]",
+   "confidence": "high",
+   "first_pass_correct": false,
+   "note": "USD line only: Cenario II 5.10 vs 4.0307 = +26.53%; effect computed vs balance-date rate, (1,124,776) thousand. First pass used USD+yen total (1,676,885)."
+  },
+  "A": {
+   "pack": "SBSP3_2019",
+   "disclosed": true,
+   "rise_pct": 26.5,
+   "effect_on_profit_brl": -1124776000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Taxa cambial estimada conforme cenário 4,0800 5,1000 6,1200 \nDiferença entre as taxas (0,0493) (1,0693) (2,0893) \n \nEfeito no resultado financeiro líquido em R$ - (perda) (51.858) (1.124.776) (2.197.695)",
+   "location": "[DFP 2019, page 85]",
+   "confidence": "high",
+   "first_pass_correct": false,
+   "note": "USD only: scenario II 5,10 vs 4,0307 = +26.5%; effect measured vs balance-date rate, R$ thousands. First pass used USD+yen total (1.676.885)."
+  }
+ },
+ "STBP3_2014": {
+  "B": {
+   "pack": "STBP3_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -7214000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "parent",
+   "quote": "Empréstimos e financiamentos US$/€ 51.225 64.410 38.040 77.595 24.855\nSwap - Safra (ganho) / perda US$/CDI (1.506) (7.477) 4.465 (13.448) 10.436\nTaxas:\nUS$ 2,66 3,32 1,99 3,98 1,33",
+   "location": "[DFP 2014, page 115]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Only the controladora table is in the pack. Levels: loans 51,225 -> 64,410 at US$3.32 (+25.0% vs 2.6562): loss 13,185; swap (gain) grows from 1,506 to 7,477: gain 5,971. Net loss 7,214 R$ thousand (USD and EUR loans combined). First pass reported loan balances as effects."
+  },
+  "A": {
+   "pack": "STBP3_2014",
+   "disclosed": true,
+   "rise_pct": 25.0,
+   "effect_on_profit_brl": -7214000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": false,
+   "scope": "parent",
+   "quote": "Empréstimos e financiamentos US$/€ 51.225 64.410 38.040 77.595 24.855\nSwap - Safra (ganho) / perda US$/CDI (1.506) (7.477) 4.465 (13.448) 10.436\nTaxas:\nUS$ 2,66 3,32 1,99 3,98 1,33",
+   "location": "[DFP 2014, page 115]",
+   "confidence": "low",
+   "first_pass_correct": false,
+   "note": "Controladora table only (consolidated not in pack). Levels: probable US$2,66 = balance date; +25% = 3,32. Loan balance rises 13.185 (loss), swap gain rises 5.971 (from 1.506 to 7.477) -> net -7.214 R$ thousands. Loans are US$/€ combined (euro minor)."
+  }
+ },
+ "TASA4_2014": {
+  "B": {
+   "pack": "TASA4_2014",
+   "disclosed": true,
+   "rise_pct": 31.77,
+   "effect_on_profit_brl": -85286000.0,
+   "effect_on_equity_brl": -85286000.0,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "R$/USD (taxa projetada 2,80) (14.534) (14.534) (14.071) (14.071)\nR$/USD (25% - taxa projetada 2,95) (85.286) (85.286) (82.566) (82.566)",
+   "location": "[DFP 2014, page 70]",
+   "confidence": "medium",
+   "first_pass_correct": true,
+   "note": "Consolidated resultado (85,286) thousand in the 25% scenario. The printed rate 2,95 is inconsistent with the effects: probable 2.80 gives 14,534 for a 0.1438 move from 2.6562 (about 101,071 per R$1), so 85,286 implies 3.50 (=2.80x1.25) and 156,038 implies 4.20. Rise taken as 3.50 vs 2.6562 = +31.77%. Equity effect is the same figure."
+  },
+  "A": {
+   "pack": "TASA4_2014",
+   "disclosed": true,
+   "rise_pct": 31.8,
+   "effect_on_profit_brl": -85286000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "R$/USD (taxa projetada 2,80) (14.534) (14.534) (14.071) (14.071)\nR$/USD (25% - taxa projetada 2,95) (85.286) (85.286) (82.566) (82.566)",
+   "location": "[DFP 2014, page 70]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Consolidated resultado column, R$ thousands, effects vs balance date. Label says 2,95 but effects are proportional to (rate - 2,6562): 14.534 at 2,80 implies 85.286 at 3,50 (=2,80×1,25) and 156.038 at 4,20, so rise = 3,50/2,6562 = +31.8%. Same figure is shown for equity."
+  }
+ },
+ "TUPY3_2019": {
+  "B": {
+   "pack": "TUPY3_2019",
+   "disclosed": true,
+   "rise_pct": 24.05,
+   "effect_on_profit_brl": 68809000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Taxa do dólar 4,0307 4,00 5,00 6,00 3,00 2,00",
+   "location": "[DFP 2019, page 93]",
+   "confidence": "medium",
+   "first_pass_correct": false,
+   "note": "Impacto Potencial (R$ mil) vs 'Divulgado' (4,0307): +25% scenario (5,00, 25% over probable 4,00) = +68.809 thousand (gain, net long US$ 70.988k). 5,00/4,0307 - 1 = 24,05%. Table labelled Consolidado but exposure equals the Controladora R$-functional exposure."
+  },
+  "A": {
+   "pack": "TUPY3_2019",
+   "disclosed": true,
+   "rise_pct": 24.0,
+   "effect_on_profit_brl": 68809000.0,
+   "effect_on_equity_brl": null,
+   "unit_stated": true,
+   "scope": "consolidated",
+   "quote": "Taxa do dólar 4,0307 4,00 5,00 6,00 3,00 2,00 ... Impacto Potencial (R$ mil) - (2.179) 68.809 139.797 (73.168) (144.156)",
+   "location": "[DFP 2019, page 93]",
+   "confidence": "high",
+   "first_pass_correct": false,
+   "note": "Impacts are stated against the balance-date column (4,0307). The +25% scenario is 5,00 (+25% over probable 4,00) = +24.0% vs PTAX; impact +68.809 thousand (a gain; the net USD asset exposure of US$ 70.988 thousand is net of the PPE designated as net-investment hedge). Labelled Consolidado, though the exposure matches the parent's table. MXN exposure of subsidiaries ignored."
+  }
+ }
+}

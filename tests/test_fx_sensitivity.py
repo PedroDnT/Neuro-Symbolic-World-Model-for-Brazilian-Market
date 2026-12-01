@@ -1,4 +1,5 @@
 """The FX-sensitivity extraction check and page search. No download, no model call."""
+import pandas as pd
 from src.extraction.sources import Section, locate_sensitivity_pages
 from src.extraction.validate import validate_sensitivity
 
@@ -34,3 +35,23 @@ def test_pages_need_sensitivity_and_currency_words():
              Section("page 4", "Análise de sensibilidade: real frente ao dólar."),
              Section("page 3", TEXT + " moeda estrangeira")]
     assert {p.location for p in locate_sensitivity_pages(pages)} == {"page 3", "page 4"}
+
+
+def test_the_older_tasks_use_the_version_received_by_the_information_date(monkeypatch):
+    from src.extraction import pipeline, sources
+    index = pd.DataFrame({"cd_cvm": [1, 1, 2], "version": [1, 2, 1], "DT_REFER": "2014-12-31",
+                          "DT_RECEB": ["2015-03-20", "2015-08-01", "2015-06-10"],
+                          "ID_DOC": ["a", "b", "c"], "LINK_DOC": ["la", "lb", "lc"]})
+    monkeypatch.setattr(sources, "_index", lambda doc, year: index)
+    assert sources.document_link("dfp", 2014, 1, "2015-04-30")["id_doc"] == "a"  # version 2 came later
+    assert sources.document_link("dfp", 2014, 2, "2015-04-30")["id_doc"] == "c"  # none by then: the first
+    assert sources.document_link("dfp", 2014, 1)["id_doc"] == "b"
+    task = pipeline.TASKS["fx_sensitivity_2019"]
+    assert task["year"] == 2019 and task["received_by"] == "2020-05-31"
+    assert "2019 financial statements" in task["instructions"] and "2024" not in task["instructions"]
+
+
+def test_a_scenario_table_without_the_word_sensitivity_is_found():
+    page = Section("DFP 2014, page 114", "Dólar (perda) (73.875) (1.676.885) Para o cenário provável em moeda estrangeira foi considerada a taxa de câmbio média")
+    other = Section("DFP 2014, page 2", "Balanço patrimonial")
+    assert locate_sensitivity_pages([other, page]) == [page]
