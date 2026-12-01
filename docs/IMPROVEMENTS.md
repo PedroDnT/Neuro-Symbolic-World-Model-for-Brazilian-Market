@@ -16,7 +16,8 @@ Background: `docs/network_panel.md`.
 | 6 | Contagion capacity bound for 4 historical shock sizes | done, corrected after RE3 | `python -m src.evaluation.contagion_bound` (`data/contagion_bound.csv`). The first run ("at most about 15 %") was wrong: a bug gave companies with negative equity no distress. Corrected worst case: the second round is **25 % to 53 %** of the direct loss (registered FX rule), about 14 % if companies insolvent before the shock pass on nothing. 2 or 3 links drive it. See "Step 6 result". |
 | RE3 | Re-evaluation of steps 5-6 | done | Step 5 cancellation: pass (2 of 2). Step 6: fail on the claim (2 of 2), then corrected. Verdicts and changes below. |
 | 7 | Hedge gap for credit analysts (method and pass rule below, fixed before the run) | **failed; method does not measure a hedge gap** | Validation failed (skill -1.0 %). RE4: 7 of the 9 named classes come from the method or the data, not from hedges (see "RE4"). Only Suzano and BRF are real, and neither is hidden. The blind 2025 test is not run on this method. |
-| 8 | Stated FX sensitivity (IFRS 7 tables) and a blind 2025 test of the hedge gap | **blind test failed** | 25 companies usable after review; 24 tested. Skill -1.8 % (rule: 10 %), rank correlation 0.15 (rule: 0.2). Large exposures held at 1 to 2 times the stated size; small ones are noise. See "Step 8 result". |
+| 8 | Stated FX sensitivity (IFRS 7 tables) and a blind 2025 test of the hedge gap | **blind test failed; uninformative** | 24 companies tested. Skill -1.8 % (rule: 10 %), rank correlation 0.15 (rule: 0.2). RE5: 1 Oi quarter holds 96 % of the error, and the 2024 baseline holds the 2024 FX losses, so the test could| RE5 | Re-evaluation of steps 7-8 | done | Both failures final. 2 author claims wrong (cause of the step 8 failure; the "understated" reading). 2 frozen figures wrong (Braskem, Light); the verdict does not change. All 3 reviewers: stop the predictive line. |
+ not judge the statements. The "1 to 2 times" reading is withdrawn. |
 
 ## Kill rules, fixed before the runs
 
@@ -633,15 +634,106 @@ The owner chose to measure the hedge gap against each company's own stated FX se
 
 **Verdict, as registered: failed.** Skill -1.8 % (rule: at least 10 %); Spearman 0.15 (rule: at least 0.2); 24 companies, 72 company-quarters.
 
-**Hedge gap per company (descriptive, no verdict).** Realized effect on the financial result per 1 % dollar rise, over the stated one:
+**Corrected after RE5.** The first version of this section said that the SELIC rise caused the failure, and that the 6 largest exposures were realized at 1 to 2 times their stated size, "so these companies understated their FX sensitivity". Both are wrong:
+- **1 Oi quarter decides the result:** Oi holds 96 % of the squared error, through a 2025 Q3 financial result of -R$ 30.8 bn (171 % of its 2024 assets) while the dollar fell. Its 2024 baseline also holds a judicial-recovery gain. Removing the common move of each quarter changes the skill only from -1.8 % to -1.7 %. RE4 had warned about distressed companies before the rule was fixed.
+- **The 2024 baseline holds the 2024 FX losses** (the dollar rose 6.5 % per quarter on average in 2024). With 3 dollar falls in 2025, a company whose statement is exactly right shows a ratio of 2.15. So the "1 to 2 times" reading is an artefact, and it is withdrawn.
+- Exploratory, no verdict: without Oi the skill is +14.2 %; with the baseline also corrected it is -4.7 %. The 2 flaws cancel, so the test could not judge the statements. It is recorded as failed and uninformative.
+- Frozen figures found wrong by RE5 (exploratory corrections do not change the verdict): Braskem about 2.8 times too large (gross rows including export-hedge debt and Braskem Idesa); Light's scenario is +34.5 %, not +25 %; Klabin's is +20.5 %, and its stated gain contradicts its 2024 FX line. Usiminas's own table is inconsistent.
+- The extraction must not be used without a review: the first pass was right for 22 of 46, and even the reviewed figures held 2 material errors in a sample of 8. An automatic check (stated effect × the 2024 dollar move against the 2024 FX line) would flag Braskem and Klabin.
+- Added after the run: `src/evaluation/freeze_stated_sensitivity.py` rebuilds the frozen file (it matches). The power rule was applied by hand before the download (root mean square 5.29 %); it is not in the test code.
 
-| Group | Companies (realized / stated) |
+### RE5 (steps 7-8), 2026-12-01
+
+3 fresh reviewers, each with a different focus, with the instruction to treat the author's interpretation as a claim to test. **Verdicts, word for word:**
+
+**Reviewer 1 (focus: the blind test)** (blockers: 2)
+
+> **Verdict: the registered fail is real, final, and reproduces exactly. The author's explanation for it is wrong: one Oi quarter decides the result, not SELIC. The "1 to 2 times understated" reading is an artefact.** Exploratory checks below cannot change the verdict.
+>
+> **Order and implementation (no problems)**
+> - Commit order: rule and frozen 24 at 21:46:10, code at 21:47:12, `itr_cia_aberta_2025.zip` file time 21:47:16, result at 21:47:40. The sha256 matches the tracker (478914e8...).
+> - The code matches the rule: 3-month rows of the latest version, consolidated scope (all 72 rows), p = k × 100 × s, Spearman on ranks, at least 20 companies. Recomputed from the CSV: skill -0.0176, Spearman 0.151, 24 companies. The 3 tests pass.
+> - Hand check against the ITR: Petrobras 10,595 / 5,572 / 1,316; Suzano 7,696 / 4,425 / 1,052; Braskem 717 / -28 / -904; Oi -237 / -353 / -30,757 (R$ mn). All match, and the 3-month values add up to the year-to-date values.
+> - The 2024 normal levels and total assets match the 2024 DFP and ITR for Oi, Petrobras, Suzano and Braskem.
+>
+> **B1 (blocker): the tracker gives the wrong reason for the failure.**
+> - Oi makes up 96.1 % of Σa², and its 2025 Q3 alone 94.3 %. That quarter's result is -R$ 30.8 bn while the dollar fell, so it is not an FX effect. Oi's 2024 normal (+R$ 3.0 bn per quarter) includes a 2024 judicial-recovery gain of R$ 15.6 bn.
+> - Without Oi (exploratory): skill 14.2 %, Spearman 0.269. Without Oi and Americanas: 74.5 %, 0.291.
+> - Removing the common move of each quarter, as in step 7, does not help: -1.3 % (mean) or -1.7 % (median) with all companies, and 74.4 % vs 74.5 % without Oi and Americanas.
+> - The average abnormal result is positive in every quarter (+0.76 %, +0.58 %, +0.35 % of assets), so there is no negative SELIC shift in common. The rate rise does show in the small-exposure utilities, but it is second order.
+> - Fix: rewrite "Why the test failed" to say that one Oi quarter decides it.
+>
+> **B2 (blocker): the "realized 1 to 2 times the stated" description is an artefact.**
+> - The 2024 normal level contains the losses from the 2024 dollar rise (average quarterly PTAX move +6.5 %). With 3 dollar falls in a row, the slope through the origin picks up that reversal.
+> - Two exploratory alternatives:
+>   - Normal cleaned of the 2024 FX effect (assumes the statements were right in 2024): Braskem -0.06, Usiminas -0.05, Petrobras 0.79.
+>   - Slope within each company (needs no normal level, but has only 3 points): Braskem 0.49, Usiminas 0.96, Petrobras 0.77, Suzano 1.15, Taurus 1.04.
+> - Fix: withdraw the claim that companies understated their FX sensitivity.
+>
+> **Should-fix**
+> - S1: the problem was visible before the test. The 2024 normal level of Oi and Americanas carried judicial-recovery gains, and RE4 had already flagged distressed companies. Any future test needs either an exclusion fixed in advance (companies in judicial recovery, or a normal level built from a large 2024 one-off) or a robust statistic, and the normal level must be cleaned of FX.
+> - S2: no committed script builds `stated_sensitivity_frozen.json`, so the frozen normal levels and total assets cannot be reproduced. Add the script.
+> - S3: the power rule is not in the code (it reads the ITR without checking the RMS). It makes no difference here (RMS 5.29 %). Also, the rule ignores sign: 3 moves in the same direction are confounded with level effects.
+>
+> **Notes**
+> - The rule had no provision for a second run, so "failed" stands. A new blind test is possible: the DFP 2025 and the 2026 ITR are not in data/raw yet, so a new rule can be fixed before they are downloaded.
+> - How blind the test was depends on not having read the filings. The 2025 PTAX moves were public.
+>
+> Scripts: /tmp/claude-0/-home-user/5b8bca33-e002-5f72-9136-8e92e0ffce78/scratchpad/re5/scripts/hand.py, /tmp/claude-0/-home-user/5b8bca33-e002-5f72-9136-8e92e0ffce78/scratchpad/re5/scripts/expl.py, /tmp/claude-0/-home-user/5b8bca33-e002-5f72-9136-8e92e0ffce78/scratchpad/re5/scripts/fxnorm.py, /tmp/claude-0/-home-user/5b8bca33-e002-5f72-9136-8e92e0ffce78/scratchpad/re5/scripts/within.py
+
+**Reviewer 2 (focus: the frozen figures against the filings)** (blockers: 1)
+
+> **Verdict: the registered result (failed) stands. No error in the frozen figures could turn it into a pass. But the tracker's main finding, that "the 6 largest understated their FX sensitivity, realized 1-2x stated", is an artifact of how the test sets its normal level, and it must be withdrawn.** The commit order is clean: the rule and frozen file were committed at 21:46:10, the test code at 21:47:12, the ITR 2025 zip has an mtime of 21:47:16 and the CSV of 21:47:17. No 2025 rows appear in any earlier panel. The 7 tests pass.
+>
+> **Blocker: the normal level includes the 2024 FX loss.** The 2024 PTAX quarterly moves were +3.2%, +11.3%, -2.0% and +13.7% (mean +6.53%), so the 2024 mean financial result carries each company's FX loss. Petrobras's DRE 2024 shows Real x Dólar -48.1 bn plus hedge recycling -16.2 bn, about -16 bn a quarter in its normal level. Its abnormal Q3 is +21.9 bn on a 2.5% fall. With the normal level net of k × 6.53 (exploratory): Petrobras 0.79 (registered 1.94), Suzano 0.67 (1.82), Ultrapar 0.34 (1.49). **Fix:** withdraw the 1-2x claim. The SELIC explanation is secondary.
+>
+> **Should-fix: Oi alone decides the verdict.** Oi makes up 96% of Σa², through Q3 a = -1.71 × assets (-30.8 bn). Without Oi, skill is 14.2% and Spearman 0.27, a pass. With the normal level also corrected, skill is -4.7% and Spearman -0.07. Both flaws cancel. The test could not judge stated sensitivity. Record it as failed and uninformative. Both runs are exploratory.
+>
+> **Frozen-figure check (8 companies against the DFP 2024 notes)**
+> - **Petrobras: correct.** -50,672 is the net Dólar/real row after the export cash-flow hedge row (+408,073), and it is 20% of the -253,360 exposure at spot. The reviewer's "mixes OCI" caveat is wrong: the hedge row removes the OCI part.
+> - **Braskem: wrong, about 2.8x too large.** The figure sums the gross instrument rows. Those rows include export-hedge debt (OCI -3.85 bn in 2024) and debt held by Braskem Idesa, whose functional currency is the US dollar. The company's own management report gives a net exposure of US$ 4.1 bn, about R$ 254 mn per 1%, against the frozen 705. The realized 2024 line, about -11.5 bn, does not fit 705 × 27.9 = -19.7 bn.
+> - **Light: wrong scenario size.** The effects run from 6.1923 to 8.33, a rise of 34.5%, not 25%. k = -28.1 mn per 1%, not -38.8 (38% too large).
+> - **Klabin: wrong scenario size, and the company's figure is doubtful.** B = 5.97 × 1.25 = 7.46, which is +20.5% against spot, so k = 53.3, not 43.65. Its 2024 DRE also shows a net FX loss of -293 mn, while the stated figure predicts a gain of 1.2 bn. Treat it as unreliable.
+> - **Taurus:** the move is +24.4%, not 25%. Small.
+> - **Usiminas:** the right row (consolidated, profit). But the company's own table is inconsistent: 12.7 mn per 1% at the 5% scenario against 20.3 at 25%. Mark it as ambiguous.
+> - **Ultrapar:** a 3.72% scenario, but the effect implies 4.64%. Small.
+> - **Suzano:** acceptable. The derivative column is incremental, read the same way as the commodity row. The options are non-linear.
+>
+> Applying all four corrections (Klabin, Light, Taurus, Braskem; exploratory): skill -1.8%, Spearman 0.145. The verdict does not change.
+>
+> **Should-fix: a review step is required.** The first pass was right for 22 of 46. In my sample of 8, the reviewed figures still hold 2 material errors (Braskem, Light), 1 understatement of 22% (Klabin) and 1 company table that contradicts itself (Usiminas). Do not use the extraction without review. Add an automatic check: k × the 2024 PTAX move against the 2024 DRE FX line. It flags Braskem and Klabin. Also enforce the rule "size against 31/12/2024" in validate.py.
+>
+> Scripts: /tmp/claude-0/-home-user/5b8bca33-e002-5f72-9136-8e92e0ffce78/scratchpad/re5/explore.py, /tmp/claude-0/-home-user/5b8bca33-e002-5f72-9136-8e92e0ffce78/scratchpad/re5/oi.py
+
+**Reviewer 3 (focus: value for a credit analyst and the claims)** (blockers: 1)
+
+> **Verdict: the registered FAIL holds. It reproduces at skill -1.8 %, Spearman 0.15, 24 firms, and 148 tests pass. The order is clean: rule and frozen predictions 21:46:10, test code 21:47:12, zip downloaded 21:47:16 (sha matches), result 21:47:40. But the tracker's explanation of the failure is wrong, and its one positive claim is a mechanical artefact.**
+>
+> **Blocker 1: "realized 1 to 2 times the stated one … these companies understated their FX sensitivity".** This comes from the baseline. "Normal" is the 2024 mean, and in 2024 the PTAX rose on average +6.53 % per quarter (+3.2, +11.3, -2.0, +13.7). So the 2024 mean already holds the FX loss. Take a company whose stated k is exactly right. With the 2025 moves (-7.27, -4.97, -2.54) and a slope through the origin, its ratio is 1 + 6.53·Σ|x|/Σx² = **2.15**. So Petrobras at 1.94 and Suzano at 1.82 fit an accurate or overstated statement. *Exploratory:* once the 2024 FX part is removed from the baseline, the ratios fall to 0.79, 0.67, -0.06, -0.05, 0.34 and 0.62. With an intercept they are 0.77, 1.15, 0.49, 0.96, 6.19 and 1.04 (3 points each). There is a second problem. The reviewer's own note says Petrobras' figure includes the export cash-flow hedge, which goes to OCI. So it should overstate the effect on the financial result, not understate it. "The 6 largest stated exposures" is also not true. By |k| the largest 7 include Oi, Klabin and Light, and all 3 have the opposite sign. By k/assets the top 6 include Oi and Light, while Ultrapar ranks low. **Fix:** delete the sentence and the "same sign" grouping, or state the 2.15 artefact beside them.
+>
+> **Should-fix: the "Why the test failed" paragraph is wrong.** Oi holds 96 % of Σa² and 97 % of SSE. Its 2025 Q3 financial result is -R$ 30.8 bn, which is 171 % of its 2024 assets. Removing each quarter's median, as the SELIC story suggests, moves the skill only from -1.8 % to -1.7 %. *Exploratory:* without Oi and Americanas the skill is +74.6 % with Spearman 0.29. With the baseline also corrected it is -86 %. Neither number can change the verdict. RE4's S1 had warned about these 2 firms before the rule was frozen. **Fix:** say that Oi decides the result, and that the 2024 baseline is the design flaw.
+>
+> **Should-fix: the README is stale.** It stops at step 6 and does not mention steps 7 or 8.
+>
+> **Note:** the power rule (RMS ≥ 5 %) is not in the code. `main()` reads the ITR whether the rule holds or not. It held, at 5.29 %.
+>
+> **(2) Value to a credit analyst: not decision-useful as it stands.** Of the 46 reviewed companies, 4 are high confidence and 14 low. 17 have an inferred unit, 4 state an effect on equity, and the reviewers are agents. It becomes useful as a 1-page sheet per company, built from 3 independent sources. *Exploratory*, comparing stated k per 10 % with the note's unswapped FX debt × 10 % for 34 firms: 8 agree within 0.5 to 2×, 5 have opposite signs (Klabin +436 mn vs -3,407 mn, Embraer, Leve…), and 11 show 0 in the note against a nonzero stated effect (Oi, Usiminas, Ultrapar…). **Fix:** for each company, show the stated effect on profit and on equity, its scope and confidence, the unswapped FX debt, the filed split, the 2024 realized financial-result, hedge-OCI and translation lines, and a disagreement flag. The flag tells the analyst where to read the note.
+>
+> **(3) Proposed README text:** "This project offers audited, quote-backed data on the debt exposure and stated FX sensitivity of about 100 B3 non-financial companies, cross-checked against their filed totals and FX split. The disagreements between those sources point the analyst to the notes worth reading. Three registered tests failed: signed FX layer (step 3), note-implied hedge gap (step 7), and stated sensitivity (step 8). The engine's ranking is a leverage screen, not a measured FX response. The dollar pass-through (0.67) and the contagion bound are fragile, with their limits stated."
+>
+> **(4) Stop the predictive line.** A new blind window does exist: 2025 Q4 and 2026 Q1 to Q3. But a fixed test (exclude named distressed firms, baseline net of k·s̄) would mostly test 3 firms: Petrobras, Suzano and Braskem. Spend the effort on the per-company sheet and the disagreement flags.
+>
+> Scripts: /tmp/claude-0/-home-user/5b8bca33-e002-5f72-9136-8e92e0ffce78/scratchpad/re5/x1.py, /tmp/claude-0/-home-user/5b8bca33-e002-5f72-9136-8e92e0ffce78/scratchpad/re5/x2.py
+
+**What changed because of it**
+
+| Finding | Change |
 |---|---|
-| Large stated exposure, same sign | Braskem 1.09, Usiminas 1.10, Ultrapar 1.49, Taurus 1.77, Suzano 1.82, Petrobras 1.94 |
-| Stated effect small or 0; realized dominated by other moves | Americanas, CCR, Cemig, Copel, Equatorial, Neoenergia, Oi, Vivo, Taesa, Hypera and others |
-| Opposite sign with a material statement | Klabin (stated gain from hedge accounting; realized loss), Light |
-
-**Why the test failed (a design weakness, found after the result).** In 2025 the dollar fell in all 3 quarters while the SELIC rate rose from 12.25 % to 15 %. The "normal" level was each company's 2024 mean, so higher interest costs look like a reaction to the falling dollar. Step 7 removed the common move of each quarter; step 8 did not. With 3 moves of the same sign, the FX effect cannot be separated from that trend. Oi and Americanas add restructuring noise again.
-
-**What it shows.** For the 6 largest stated exposures, the statement predicted the direction, and the realized effect was 1 to 2 times the stated one: these companies understated their FX sensitivity, or other exposures (for example leases) are outside the table. This is a description of 3 quarters, not a tested claim.
+| The cause of the step 8 failure is 1 Oi quarter, not SELIC | "Step 8 result" corrected. |
+| The "1 to 2 times, understated" reading is an artefact of the 2024 baseline | Withdrawn. |
+| Braskem, Light, Klabin and Usiminas frozen figures | Recorded; the verdict does not change; the frozen file stays as run. |
+| No script rebuilt the frozen file | `src/evaluation/freeze_stated_sensitivity.py` added; it matches. |
+| The power rule is not in the code | Recorded. |
+| README stops at step 6, and its framing should say what the project offers | README updated with steps 7-8, using the reviewer's proposed wording. |
+| Stop the predictive line; build a per-company sheet with disagreement flags instead | Open decision for the owner. |
 
