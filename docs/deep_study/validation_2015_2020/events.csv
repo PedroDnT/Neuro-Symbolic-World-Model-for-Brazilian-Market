@@ -1,0 +1,64 @@
+company_shock,shock,ticker,F_S,F_D,event,first_event_date,categories,cites_fx,reader_A,reader_B,doubtful,confidence_A,confidence_B
+ALPA4_2015,2015,ALPA4,unflagged,unflagged,False,,,False,False,False,False,high,high
+ALPA4_2020,2020,ALPA4,unflagged,unflagged,False,,,False,False,False,False,high,high
+AMER3_2015,2015,AMER3,unflagged,unflagged,False,,,False,False,False,False,medium,medium
+AMER3_2020,2020,AMER3,unflagged,unflagged,False,,,False,False,False,False,medium,medium
+AZZA3_2015,2015,AZZA3,unflagged,unflagged,False,,,False,False,False,False,high,high
+AZZA3_2020,2020,AZZA3,unflagged,unflagged,False,,,False,False,False,False,high,high
+BEEF3_2015,2015,BEEF3,flagged,flagged,False,,,False,False,False,False,high,high
+BRFS3_2015,2015,BRFS3,unflagged,flagged,False,,,False,False,False,False,high,medium
+BRFS3_2020,2020,BRFS3,unflagged,flagged,False,,,False,False,False,False,high,high
+BRKM5_2020,2020,BRKM5,flagged,flagged,True,2020-12-31,1,False,True,True,True,medium,medium
+CMIG4_2020,2020,CMIG4,unflagged,unflagged,False,,,False,False,False,False,medium,medium
+CPFE3_2015,2015,CPFE3,not disclosed,unflagged,True,2015-06-30,1,False,True,True,False,high,medium
+CPFE3_2020,2020,CPFE3,not disclosed,unflagged,False,,,False,False,False,False,medium,high
+DXCO3_2015,2015,DXCO3,unflagged,unflagged,True,2016-08-22,1,False,True,True,False,high,high
+EGIE3_2015,2015,EGIE3,not disclosed,unflagged,False,,,False,False,False,False,high,high
+EGIE3_2020,2020,EGIE3,not disclosed,flagged,False,,,False,False,False,False,high,high
+ELET3_2015,2015,ELET3,unflagged,unflagged,True,2015-08-14,2,False,True,True,False,medium,medium
+ELET3_2020,2020,ELET3,unflagged,unflagged,False,,,False,False,False,False,high,medium
+EMBR3_2015,2015,EMBR3,unflagged,flagged,False,,,False,False,False,False,high,high
+EMBR3_2020,2020,EMBR3,unflagged,unflagged,False,,,False,False,False,False,high,high
+ENGI11_2015,2015,ENGI11,unflagged,flagged,True,2016-03-04,1,False,True,True,False,high,medium
+ENGI11_2020,2020,ENGI11,unflagged,flagged,False,,,False,False,False,False,high,medium
+FRAS3_2020,2020,FRAS3,unflagged,unflagged,False,,,False,False,False,False,high,high
+GRND3_2015,2015,GRND3,unflagged,unflagged,False,,,False,False,False,False,medium,medium
+GRND3_2020,2020,GRND3,unflagged,unflagged,False,,,False,False,False,False,high,high
+HYPE3_2015,2015,HYPE3,unflagged,unflagged,False,,,False,False,False,False,medium,medium
+ISAE4_2020,2020,ISAE4,unflagged,unflagged,False,,,False,False,False,False,high,high
+JBSS3_2015,2015,JBSS3,unflagged,flagged,False,,,False,False,False,False,high,low
+JBSS3_2020,2020,JBSS3,flagged,unflagged,False,,,False,False,False,False,high,medium
+JHSF3_2015,2015,JHSF3,unflagged,unflagged,True,2015-12-30,1 2,False,True,True,False,medium,high
+LEVE3_2020,2020,LEVE3,unflagged,unflagged,False,,,False,False,False,False,high,high
+LIGT3_2015,2015,LIGT3,unflagged,flagged,True,2015-06-30,1,False,True,True,False,high,high
+LIGT3_2020,2020,LIGT3,unflagged,unflagged,False,,,False,False,False,False,medium,medium
+LREN3_2020,2020,LREN3,unflagged,unflagged,False,,,False,False,False,False,high,high
+MDIA3_2015,2015,MDIA3,unflagged,unflagged,False,,,False,False,False,False,medium,medium
+MDIA3_2020,2020,MDIA3,unflagged,unflagged,False,,,False,False,False,False,high,high
+MYPK3_2015,2015,MYPK3,unflagged,flagged,True,2015-06-10,1 2,False,True,True,False,medium,high
+MYPK3_2020,2020,MYPK3,unflagged,flagged,True,2020-06-09,1,False,True,True,False,high,high
+NEOE3_2015,2015,NEOE3,unflagged,unflagged,True,2015-12-31,1,False,True,True,False,medium,medium
+NEOE3_2020,2020,NEOE3,unflagged,unflagged,False,,,False,False,False,False,medium,medium
+OIBR3_2015,2015,OIBR3,unflagged,flagged,True,2015-05-07,1 2 4,False,True,True,False,high,high
+POMO4_2015,2015,POMO4,unflagged,unflagged,False,,,False,False,False,False,medium,medium
+POMO4_2020,2020,POMO4,unflagged,unflagged,False,,,False,False,False,False,medium,medium
+PRIO3_2020,2020,PRIO3,flagged,flagged,True,2020-06-16,2,False,True,True,True,medium,medium
+RAIL3_2020,2020,RAIL3,unflagged,flagged,False,,,False,False,False,False,medium,high
+RAPT4_2015,2015,RAPT4,unflagged,unflagged,True,2015-12-31,1,False,True,True,False,high,high
+RAPT4_2020,2020,RAPT4,unflagged,unflagged,False,,,False,False,False,False,low,low
+RENT3_2020,2020,RENT3,not disclosed,unflagged,False,,,False,False,False,False,high,high
+SBSP3_2015,2015,SBSP3,unflagged,unflagged,True,2015-09-30,1 2,True,False,True,True,medium,medium
+SBSP3_2020,2020,SBSP3,unflagged,unflagged,False,,,False,False,False,False,high,high
+SHUL4_2015,2015,SHUL4,unflagged,unflagged,False,,,False,False,False,False,medium,medium
+SHUL4_2020,2020,SHUL4,unflagged,unflagged,False,,,False,False,False,False,high,high
+SLCE3_2015,2015,SLCE3,unflagged,unflagged,False,,,False,False,False,False,high,high
+STBP3_2015,2015,STBP3,unflagged,unflagged,True,2016-02-26,1 2,False,True,True,False,medium,medium
+SUZB3_2015,2015,SUZB3,flagged,flagged,False,,,False,False,False,False,high,high
+SUZB3_2020,2020,SUZB3,flagged,flagged,False,,,False,False,False,False,high,high
+TAEE11_2015,2015,TAEE11,unflagged,unflagged,False,,,False,False,False,False,high,high
+TASA4_2015,2015,TASA4,flagged,flagged,True,2015-06-25,1 2 3,False,True,True,False,high,high
+TGMA3_2015,2015,TGMA3,not disclosed,unflagged,False,,,False,False,False,False,medium,medium
+TGMA3_2020,2020,TGMA3,not disclosed,unflagged,False,,,False,False,False,False,high,high
+TUPY3_2015,2015,TUPY3,unflagged,flagged,False,,,False,False,False,False,high,high
+TUPY3_2020,2020,TUPY3,unflagged,flagged,False,,,False,False,False,False,high,high
+WEGE3_2020,2020,WEGE3,unflagged,unflagged,False,,,False,False,False,False,high,high

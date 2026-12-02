@@ -1,0 +1,2227 @@
+{
+ "A": [
+  {
+   "company_shock": "ELET3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2021-03-19",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=102103",
+     "quote": "Os principais covenants são referentes a: atendimento de certos índices financeiros (Dívida Líquida sobre EBITDA, Índice de Cobertura do Serviço da Dívida - ICSD, entre outros)... A Companhia não identificou nenhum evento de não conformidade em 31 de dezembro de 2020."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Near misses not counted: 2021-10-22 board consent for BNDES 'Stand Still' (temporary suspension of principal and interest) by hydro SPEs Norte Energia, Santo Antônio, Jirau, Teles Pires, SINOP, São Manoel, which are minority investees (15-43%), not consolidated, and the program is a sector-wide emergency measure. Debt renegotiations of Amazonas Energia (Dec 2020), CEA (May 2021) and the Amazonas Energia debt confession (Jul 2021) have Eletrobras as creditor. 'Sindicato de bancos' notices concern the privatization follow-on. Debenture issues by Eletronorte and CGT Eletrosul are ordinary refinancing. Fitch negative outlook (Jun 2020) and other rating notices are context only.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "NEOE3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2021-02-09",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100039",
+     "quote": "Condições restritivas financeiras (Covenants) Alguns contratos de dívida da Companhia contêm cláusulas de covenants... Consolidado Neoenergia: (i) Endividamento líquido dividido pelo EBITDA, menor ou igual a 4"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "The DFP covenant passage is cut before its compliance sentence, so no explicit 'covenants met' line is available; nothing names a breach or waiver. Notices in window: 7th debenture issue (Jan 2021), BNDES/JICA funding, optional extraordinary amortization of 7th issue (Aug 2021): ordinary financing. Conta-Covid adhesion (Jul 2020) is a sector regulatory loan, structured off-balance 'para não comprometer os covenants'.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "TUPY3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2021-03-04",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100661",
+     "quote": "Em 31 de dezembro de 2020 a Companhia está adimplente com todas as cláusulas restritivas específicas a cada operação."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Notices: new international bond issue (Feb 2021), rating maintained / S&P outlook raised to positive (Jul 2021), Teksid acquisition. No debenture holder meetings.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "SBSP3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2016-03-25",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=54474",
+     "quote": "O valor cedido em garantia em 31 de dezembro de 2015, para os contratos acima citados, era de R$ 204,3 milhões"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Near miss: the BNDES contracts' guarantee mechanism shows the escrowed receivables at the stepped-up level (R$204.3m/month, the automatic 20% increase that applies when indicators fall into the second band for two quarters), and the DFP refers to 'covenants repactuados/aditados' without dating the amendment. This is a contractual mechanism, not a breach (breach is defined only below the second band), and no notice in the window reports a waiver, breach or renegotiation. No explicit 'covenants met' sentence is in the passages. Notices: early redemption of 16th issue, 20th debenture issue (ordinary).",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "STBP3_2015",
+   "event": true,
+   "categories": [
+    1,
+    2
+   ],
+   "first_event_date": "2016-02-26",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2016-02-26",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=502505&numSequencia=45253&numVersao=1",
+     "quote": "A não declaração do Vencimento Antecipado das Debêntures diante do Evento de Inadimplemento ocorrido, por descumprimento da cláusula 6.24.2, inciso XI da Escritura de Emissão, face o rebaixamento da classificação de risco corporativo da Companhia em duas ou mais notas em escala nacional."
+    },
+    {
+     "date": "2016-03-28",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=506919&numSequencia=49667&numVersao=1",
+     "quote": "foi aprovada, nas respectivas Assembleias Gerais de Debenturistas, a não declaração do vencimento antecipado das Debêntures da 2ª e da 3ª Emissão... Em consequência disto, foram aprovadas as seguintes novas características das emissões: Taxa de Remuneração CDI + 2,00% a.a."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "The event of default was triggered by a rating-downgrade clause in the debenture deeds (the downgrade itself is not an event); holders waived early maturity in exchange for higher spreads (CDI+0.96% to CDI+2.00%; CDI+1.40% to CDI+2.40%) and new Net debt/EBITDA <= 2.5x and minimum rating covenants. First-call meeting of 2016-03-14 was not installed for lack of quorum; approval on 2016-03-28. DFP 2015 says loans have no covenants. Rating revisions Sep 2015 / Feb 2016 are context.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "MYPK3_2020",
+   "event": true,
+   "categories": [
+    1
+   ],
+   "first_event_date": "2020-06-09",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-06-26",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=771675&numSequencia=296422&numVersao=1",
+     "quote": "em continuidade ao Fato Relevante divulgado em 09 de junho de 2020, que os titulares das debêntures da oitava, nona e décima emissões... aprovaram, nesta data, a concessão de renúncia e perdão prévios para a eventual não observância pela Companhia do índice financeiro"
+    },
+    {
+     "date": "2021-04-16",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=854677&numSequencia=379414&numVersao=1",
+     "quote": "aprovaram, nesta data, a concessão de renúncia e perdão prévios para a eventual não observância pela Companhia do índice financeiro previsto nas escrituras das respectivas emissões, sem que haja a configuração de evento de inadimplemento"
+    },
+    {
+     "date": "2021-03-03",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100638",
+     "quote": "aprovaram, naquela data, a concessão de renúncia e perdão prévios para a eventual não observância pela Companhia do índice financeiro em 30 de junho e 31 de dezembro de 2020 previsto nas escrituras das respectivas emissões"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Waivers requested 2020-06-09 (meeting call) and approved 2020-06-26 for the 8th, 9th and 10th debenture issues; a second waiver was requested 2021-03-31 and approved 2021-04-16. The DFP also mentions waivers on bank loans. North America restructuring (Aug 2020) is operational. S&P rating notice Aug 2021 is context.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "MDIA3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2021-03-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=102539",
+     "quote": "contêm cláusulas restritivas, habituais para esses tipos de operações, que, na hipótese de não serem atendidas, podem acarretar o vencimento antecipado das respectivas operações."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "No breach or waiver named; no explicit 'met' sentence in the passages. Notices: Fitch affirms AAA (Sep 2020, Sep 2021), 3rd debenture issue and green CRAs (ordinary financing), buyback, acquisitions.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "MYPK3_2015",
+   "event": true,
+   "categories": [
+    1,
+    2
+   ],
+   "first_event_date": "2015-06-10",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-06-10",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=474441&numSequencia=17188&numVersao=1",
+     "quote": "Modificar os índices financeiros e a remuneração das debêntures da 6ª emissão"
+    },
+    {
+     "date": "2015-06-26",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=475697&numSequencia=18444&numVersao=1",
+     "quote": "Aprovar a modificação dos índices financeiros indicados nos subitens do inciso XXVIII da Cláusula 6.26 da Escritura de Emissão exclusivamente com relação às Demonstrações Financeiras Consolidadas da Companhia a partir, inclusive, da data de 30 de junho de 2015"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Company asked holders of the 5th, 6th and 7th debenture issues to loosen the Net debt/EBITDA covenant (limit raised to 4.25x for Jun/Dec 2015, from a declining schedule) in exchange for higher remuneration (and a premium paid to 5th-issue holders, notice 2015-07-06). Pre-emptive reset rather than a reported breach; DFP 2015 states 'Na data-base de 31 de dezembro de 2015, a Companhia encontrava-se adimplente com todas as cláusulas'. 2015-08-28 meeting (5th issue) waived a pledge clause on dividend distributions, not a financial covenant. Optional full early redemption June 2016 is not an event.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "DXCO3_2015",
+   "event": true,
+   "categories": [
+    1
+   ],
+   "first_event_date": "2016-08-22",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2016-08-22",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=528762&numSequencia=71510&numVersao=1",
+     "quote": "para deliberarem sobre (i) o que trata o item 25.2 da Cláusula III da Escritura de Emissão pelo não cumprimento da obrigação especial da Emissora descrita no item 24.1.\"s\" da Cláusula III da Escritura de Emissão relativa ao trimestre encerrado em 30.06.2016"
+    },
+    {
+     "date": "2016-09-23",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=532003&numSequencia=74751&numVersao=1",
+     "quote": "pelo não cumprimento do índice financeiro EBITDA sobre Despesa Financeira Líquida Consolidada ≥ 3,0 no 2° trimestre de 2016... aprovar a Declaração de Inadimplemento para Vencimento Antecipado das Debêntures da 1ª Emissão Privada"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Covenant breach at 2Q16 on the 1st private convertible debenture issue (BNDESPAR among holders). Holders proposed a waiver fee, which the company refused; the company's proposal to change the ratio for 3Q/4Q16 lapsed; holders declared early maturity and the company paid in full on 2016-09-26 plus a non-financial default fine. No payment default. The breach itself occurred at the 2Q16 results release (date not given); the notice date is used.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "POMO4_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2021-02-25",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100437",
+     "quote": "Quanto as dívidas já contraídas, obtivemos algumas renegociações no fluxo de pagamentos e não antecipadas restrições à capacidade da Companhia proceder ao seu pagamento na data de vencimento. Adicionalmente, não possuímos contratos de empréstimos com cláusulas restritivas de Covenants."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Near miss: the COVID note says some debt payment flows were renegotiated, but gives no date, counterparty or amount, and states no restriction on the ability to pay; it reads as pandemic deferrals rather than a restructuring caused by financial condition, and may predate the window (start of pandemic). No covenants. No credit-related notices in the window.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "LEVE3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2021-03-15",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100934",
+     "quote": "Os empréstimos que possuem cláusulas de covenants estão sendo cumpridos e monitorados constantemente"
+    },
+    {
+     "date": "2021-03-15",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100934",
+     "quote": "Em 31 de dezembro de 2020, a Companhia não possuía nenhuma situação de atraso de pagamento de principal ou juros e tão pouco de descumprimento das cláusulas contratuais dos contratos de FINEP e do BNDES."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Notices: impairment of MAHLE Argentina, CADE decisions; nothing credit-related.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "AZZA3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2016-03-02",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=53767",
+     "quote": "Os empréstimos estão garantidos por aval dos acionistas controladores e também com carta de fiança bancária e não possuem cláusulas restritivas (\"covenants\") relacionadas a indicadores financeiros."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Only 16 notices; untitled 2015-12-18 notice is an auditor change. Nothing credit-related.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "NEOE3_2015",
+   "event": true,
+   "categories": [
+    1
+   ],
+   "first_event_date": "2015-12-31",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=70264",
+     "quote": "com exceção da dívida captada junto a Eletrobrás, no montante de R$ 12.807, da controlada Celpe, cujo indicador Dívida Líquida/EBITDA apurado de 3,39... superou o limite estabelecido nos contratos firmados com a Eletrobrás de ≤ 3."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Covenant breach by consolidated subsidiary Celpe on a small Eletrobras loan (R$12.8m), reported in Neoenergia's own 2015 statements; contractual consequence is that Eletrobras consent is needed for new debt, no acceleration. Debentures met all ratios. Minor; no CVM notice of breach or waiver. GSF repactuação (Dec 2015) is a regulatory hydrological-risk program, not debt.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "PRIO3_2020",
+   "event": true,
+   "categories": [
+    2
+   ],
+   "first_event_date": "2020-06-16",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-06-16",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=769355&numSequencia=294105&numVersao=1",
+     "quote": "O novo perfil de amortizações, que passa a vigorar imediatamente, prevê US$ 15 milhões em novembro de 2020, US$ 30 milhões em maio de 2021 e US$ 97 milhões em novembro de 2021 a uma nova taxa de juros de 7% ao ano."
+    },
+    {
+     "date": "2020-06-16",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=769355&numSequencia=294105&numVersao=1",
+     "quote": "A negociação dos referidos instrumentos, que aconteceu no contexto da pandemia de COVID19, possibilitará uma melhora substancial na liquidez de curto e médio prazo"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Bilateral reprofiling of the Chevron vendor finance (Frade acquisition): near-term maturities deferred, rate raised from 5.82% to 7%, explicitly for liquidity during COVID/oil-price stress; judged a renegotiation driven by financial condition rather than an ordinary refinancing, but it is borderline (no covenant breach or default disclosed). Dec 2020 conversion of the Prisma bridge loan into long-term financing was a pre-agreed contractual extension (not an event). Sep 2020 and May 2021 notes issues are new issues. No DFP 2020 passage file was provided for this company.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "LIGT3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "No DFP 2020 passage file was provided for this company, so no covenant note could be checked. Notices in window show new debenture issues (19th-23rd Light SESA, 7th Light Energia), BNDES prepayment (Feb 2021), international notes issue and redemption, equity offering (Jan 2021), Fitch and Moody's upgrades; the 7th amendment (Nov 2021) is to the concession contract. Nothing reports a breach, waiver, restructuring or default.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "OIBR3_2015",
+   "event": true,
+   "categories": [
+    1,
+    2,
+    4
+   ],
+   "first_event_date": "2015-05-07",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-05-07",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=470028&numSequencia=12775&numVersao=1",
+     "quote": "alteração temporária dos ratios resultantes da apuração dos índices financeiros descritos na Cláusula 6.22, item XVII da Escritura, para o exercício de 2015"
+    },
+    {
+     "date": "2015-12-30",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=496763&numSequencia=39511&numVersao=1",
+     "quote": "suspensão temporária da medição do covenant financeiro calculado a partir da razão “Dívida Bruta Total da Emissora/Ebitda”, exclusivamente para o período do quarto trimestre de 2015"
+    },
+    {
+     "date": "2016-06-20",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=521308&numSequencia=64056&numVersao=1",
+     "quote": "O pedido de recuperação foi ajuizado em razão dos obstáculos enfrentados pela administração da Companhia para encontrar uma alternativa viável junto aos seus credores"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "10th-issue (8th public) debenture holders approved on 2015-05-07 a temporary change of the 2015 leverage ratios against a premium; this was linked to the PT Portugal sale and its effect on consolidated EBITDA. The 8th-issue holders approved on 2015-12-30 a suspension of the Gross Debt/EBITDA test for 4Q15, with 10.77% voting against. RJ was filed on 2016-06-20 after failed consensual debt restructuring talks (board approved creditor negotiations on 2016-05-16). Not opened: 2016-04 early-maturity debenture meetings (not installed) and the 2016-10-03 PTIF payment suspension. The DFP snippets are cover pages only. Direct curl to RAD failed through the proxy; documents were read through a scraping service.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "BRKM5_2020",
+   "event": true,
+   "categories": [
+    1
+   ],
+   "first_event_date": "2020-12-31",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100840",
+     "quote": "Na data base relativa às demonstrações financeiras de 31 de dezembro de 2020, há um descumprimento relacionado a parte de obrigações não pecuniárias previstas nos contratos."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "The breach is in the project finance of Braskem Idesa (consolidated subsidiary, Mexico); its R$6.5bn non-current balance was moved to current liabilities. The DFP says no creditor asked for acceleration and payments followed the original schedule. The breach is non-pecuniary and long-standing, not new in the window. No CVM notice in the window names a waiver or breach. Rating actions: Fitch (2020-07-03) and S&P (2020-07-09) changed Braskem's ratings (direction not opened); Fitch changed the outlook on 2021-05-13; S&P raised the rating on 2021-09-02.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "LIGT3_2015",
+   "event": true,
+   "categories": [
+    1
+   ],
+   "first_event_date": "2015-06-30",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-06-30",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=60681",
+     "quote": "Em 30 de junho de 2015, a Companhia não havia atendido aos indicadores de endividamento e cobertura de juros requeridos contratualmente."
+    },
+    {
+     "date": "2015-11-11",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=60681",
+     "quote": "Em 11 de novembro de 2015, a Companhia concluiu negociações com todos os credores e obteve os respectivos waivers, alterando o limite dos indicadores inclusive para a data de 30 de setembro de 2015"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Breach of the net debt/EBITDA and interest cover covenants at 2015-06-30 (debentures of Light SESA and Light Energia, and bank loans), followed by waivers from all creditors on 2015-11-11. All covenants were met at 2015-12-31 (Net debt/EBITDA 4.23x). The CVM notices hold no debenture holder meeting, because those debentures belong to the subsidiaries. Moody's, Fitch and S&P rating reports were filed in the window.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "EMBR3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=54195",
+     "quote": "Em 31 de dezembro de 2015, a Controladora e as controladas estavam totalmente adimplentes com as cláusulas restritivas."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "The only debt notice is a new US$1bn 2025 notes issue (2015-06). Republic Airways' RJ (2016-02-29) is a customer's, not Embraer's. Fitch granted investment grade on 2016-04-04 and S&P confirmed it on 2016-04-20.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "JBSS3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "The 2021-06-21 consent solicitations (notes and credit agreements) were read; they only conform restrictive covenants to new 2031/2032 sustainability-linked notes, so they are elective, not a distress waiver. Notes calls and redemptions are liability management. Ratings went up: Fitch BB+ (2020-06), S&P BB+ (2020-10), Moody's Ba1 (2021-04), Fitch IG (2021-06), Moody's IG (2021-11). The DFP snippets describe covenants and default clauses but state no breach and no explicit compliance line.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "BRFS3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "No covenant or waiver passage in the DFP snippets. Notices show only liability management (2015 tender offer on the 2017 notes, the 2016 tender offer, new bonds and green bonds) and rating upgrades by S&P, Fitch and Moody's in 2015.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "ENGI11_2015",
+   "event": true,
+   "categories": [
+    1
+   ],
+   "first_event_date": "2016-03-04",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2016-03-11",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=504805&numSequencia=47553&numVersao=1",
+     "quote": "a Assembleia Geral ocorrerá para que os debenturistas da 5ª Emissão possam deliberar acerca da dispensa temporária à Emissora do quanto se encontra previsto nos itens XVI, XXV e XXVI da Cláusula 7.1 da Escritura de Emissão"
+    },
+    {
+     "date": "2016-05-23",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=518234&numSequencia=60982&numVersao=1",
+     "quote": "foi aprovada a dispensa de cumprimento dos índices financeiros previstos na cláusula 7.1, itens XXV e XXVI da Escritura de Emissão apurados até o trimestre a findar em 31 de março de 2017 (inclusive)"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "The waiver request for the 5th-issue financial ratios (call published 2016-03-04) was approved on 2016-05-23. It raised the Net debt/EBITDA limit from 3.5x to 4.5x and cut the EBITDA/interest limit from 2.5x to 1.7x, against a waiver fee. A similar temporary waiver for the 7th issue was approved on 2016-06-30 (minutes not opened). The 2015-05-06 waiver only shortened a notice period for extraordinary amortization, which is procedural, not a credit event. The DFP says covenants were met at 2015-12-31. The Rede Energia RJ (2012) is pre-window; it was closed in 2016-09.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "RENT3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100482",
+     "quote": "Em 31 de dezembro de 2020, essas cláusulas restritivas foram cumpridas."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Debenture buyback programs and new 17th and 18th debenture issues are ordinary. Hertz's RJ is a partner's, not Localiza's. Ratings were AAA(bra) stable.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "ALPA4_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100169",
+     "quote": "A Companhia e suas controladas encontram-se adimplentes com estas cláusulas."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "No debt-related notices in the window. 'Reestruturação' lines in the DFP are operating restructuring costs.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "JBSS3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "The 2016-08-08 consent solicitation was read; it asks for waivers and amendments to allow the group's global corporate reorganization, which is elective, not distress. The 2015 notes redemption and new issues are liability management. S&P raised the rating to BB+ (2015-05-19) and Fitch did the same (2015-09-30). The DFP snippets carry no breach and no explicit compliance line.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "BEEF3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=53924",
+     "quote": "destacamos que a mesma cumpriu naquela data com todas as cláusulas contratuais restritivas (covenants) a seguir evidenciadas em cada modalidade de empréstimos e financiamentos"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Bond buybacks (2016-01, 2016-08) are liability management. S&P raised the rating on 2016-03-23.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "ALPA4_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=53857",
+     "quote": "os contratos de empréstimos e financiamentos mantidos pela Companhia e por suas controladas não continham cláusulas restritivas que estabelecem obrigações quanto à manutenção de índices financeiros"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "'Anuências contratuais' relate to brand licensing and lease contracts after the change of control (J&F), not debt. The Argentine subsidiary's debt restructuring dates from 2001-2006, before the window; only scheduled amortization continues.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "EGIE3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=53572",
+     "quote": "Os covenants estão sendo integralmente cumpridos pela Companhia."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "The 'Repactuação GSF' (2015-12) is the hydrological risk renegotiation with ANEEL, not debt. Rating downgrades: Fitch international (2015-12-17), S&P national (2016-02-19) and Fitch international (2016-05-11).",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "SLCE3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=53951",
+     "quote": "A Companhia está em conformidade com as cláusulas de compromisso."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Notices cover only corporate reorganization (farm incorporations) and dividends.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "GRND3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "The DFP passage file exists but holds no passages (snips list empty). The 22 notices hold nothing debt-related (presentations, AGOs, shareholder transfer).",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "MDIA3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "The DFP describes restrictive clauses (change of control and protests) but states no breach and no explicit compliance line. The 11 notices hold nothing debt-related.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "ELET3_2015",
+   "event": true,
+   "categories": [
+    2
+   ],
+   "first_event_date": "2015-08-14",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-08-14",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=481769&numSequencia=24516&numVersao=1",
+     "quote": "o Conselho de Administração da Eletrobras aprovou, nesta data, nova repactuação de dívida das empresas de [...] de óleo e gás, no montante de cerca de R$ 3,3 bilhões [...] As dívidas acima referidas [...] serão pagas em 18 parcelas mensais e sucessivas"
+    },
+    {
+     "date": "2016-02-24",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=54894",
+     "quote": "Em 24 de fevereiro de 2016, o Conselho de Administração da Eletrobras aprovou a renegociação do serviço da dívida de contratos de financiamentos da Controlada Eletrosul junto à Eletrobras, com suspensão da exigibilidade de principal e incorporação de juros"
+    }
+   ],
+   "documents_failed": 2,
+   "context": "Event = renegotiation (second one, after Dec 2014 and Mar 2015) of overdue fuel-supply debts of the consolidated distribution subsidiaries (Amazonas Energia etc.) with oil-and-gas suppliers, about R$3.3bn into 18 monthly installments, notice from Eletrobras. The PDF was truncated; the creditor names were in an unreadable font, so the quote has [...] gaps. Judgement call: these are supplier debts, not bank or bond debt. The Eletrosul renegotiation (2nd quote) is intragroup with the parent and eliminated on consolidation: context only. Failed downloads (RAD errors): 2016-02-03 \"Repactuação da Dívida da CELG-D\" (a possible further event) and the 2015-11-09 20-F notice. The 20-F filing delay (Lava Jato) was handled by SEC/NYSE extensions (2015-05-14 and 2015-11-13 notices read); no creditor waiver seen. Downgrades: S&P 2015-09-11, Moody's 2016-02-26 (context only).",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "ISAE4_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2021-02-22",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100343",
+     "quote": "Em 31 de dezembro de 2020, inexiste evento de vencimento antecipado da dívida relacionado a cláusulas restritivas (“covenants”), da controladora, controladas e controladas em conjunto."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "No waiver or restructuring subject among the notices. \"Reperfilamento do componente financeiro do RBSE\" (2021-04-22) reprofiles a regulatory receivable, not debt. Debenture issues (9th, 10th) and interest payments are ordinary. Three notices with blank subjects (2021-10-14, 2021-10-15, and a 2021-11-12 Aviso aos Debenturistas) were not opened.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "AMER3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "Debenture holder meetings of Nov 2021 (5th, 13th-16th issues) grant \"Anuência Prévia para a Reorganização Societária\" (Lojas Americanas/B2W combination), a corporate-reorganization consent, not a financial-condition waiver. Judged from subjects; minutes not downloaded. Early redemptions in Sep 2021 are voluntary. Fitch upgrade 2020-07-27. The DFP 2020 passages hold no covenant statement (only the later company name \"em Recuperação Judicial\", which refers to the 2023 RJ, outside the window).",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "RAIL3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2021-06-01",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=105707",
+     "quote": "Em 31 de dezembro de 2020, a Companhia e suas subsidiárias estavam cumprindo todas as cláusulas restritivas financeiras."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Near miss: DFP 2020 says the company joined the BNDES temporary payment suspension (standstill) during the COVID crisis while raising liquidity from March 2020, with leverage 1.96x against a 3.3x covenant. The date is not given and is probably before the 2020-06-01 window start. This was a broad optional program, not distress: not counted. The 2020-07-21 and 2021-05-20 notices on the relicitação of Malha Oeste concern the rail concession, not debt.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "LREN3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2021-02-11",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100134",
+     "quote": "Os covenants, apesar da queda no EBITDA e o aumento no endividamento, continuaram a apresentar-se abaixo dos limites estabelecidos, com boa margem de segurança."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Notices show only an ordinary debenture issue and payments, and an equity offering.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "SUZB3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2021-02-10",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100089",
+     "quote": "A Companhia não possui contratos com cláusulas restritivas financeiras (covenants financeiros) a serem cumpridos."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "The debenture holder meeting of 2020-11-03 replaced the fiduciary agent. Prepayments, bond buybacks and notes redemptions are liability management at the company's choice.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "TASA4_2015",
+   "event": true,
+   "categories": [
+    1,
+    2
+   ],
+   "first_event_date": "2015-07-09",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-07-09",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=477258&numSequencia=20005&numVersao=1",
+     "quote": "O Debenturista presente representando 88% (oitenta e oito por cento) das Debêntures em circulação deliberou por aprovar a proposta da Emissora de dispensa de atendimento dos índices financeiros dispostos na cláusula 5.1.1 (xix) da Escritura de Emissão"
+    },
+    {
+     "date": "2015-12-28",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=54458",
+     "quote": "O contrato da 3ª emissão determina que os índices sejam atendidos anualmente, sendo que estes índices não foram atendidos no exercício social corrente, no entanto foi obtido waiver das instituições financeiras em Assembleia Geral de Debenturistas realizada em 28 de dezembro de 2015."
+    },
+    {
+     "date": "2015-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=54458",
+     "quote": "A Companhia não cumpriu as cláusulas de covenants, entretanto recebeu um waiver do banco no mês de dezembro de 2015, informando que não há intenção de decretar o vencimento antecipado do financiamento."
+    }
+   ],
+   "documents_failed": 3,
+   "context": "Repeated covenant waivers on the 2nd and 3rd debenture issues and a bank loan (Jul, Sep, Dec 2015; Feb 2016), plus renegotiation. Minutes: \"Postergação do Pagamento de Juros\" (2015-09-09, 2016-01-07), \"Reperfilamento de Dívida\" (2016-02-05, 2016-06-30), \"Outorga de Garantias e Obtenção de Waiver\" and \"Renegociação - 3a Emissão\" (2016-09-15). Possible earlier event: minutes \"Vencimento Antecipado de Debêntures\" filed 2015-06-18; its download failed, so first_event_date is the confirmed 2015-07-09. Failed: the 2015-06-18 minutes, the 2016-02-05 reperfilamento notice, and the 2015-09-09 minutes (scanned image, unreadable).",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "SUZB3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "The DFP 2015 passages hold no covenant breach or waiver. The notices have no debt-related subject except a new syndicated export prepayment (PPE), 2015-05-14. Rating upgrades in 2015 (S&P BB+, Fitch AA-(bra)).",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "POMO4_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "The DFP covenant note states only the policy (reclassify to current and restore the ratios if a covenant is missed). It reports no breach or waiver, and no explicit compliance statement either. No debt-related notice subjects. The interest on equity (JCP) cancellations of Sep and Nov 2015 are equity distributions, not debt.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "TAEE11_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2016-03-14",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=54034",
+     "quote": "Em 31 de dezembro de 2015, as cláusulas restritivas (“covenants”) foram cumpridas."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Notices: ordinary amortization and interest payments, auctions, shareholder matters.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "GRND3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "Negligible debt. DFP 2020 mentions only customers in judicial recovery (receivables). Notices are operational (COVID plant stoppages, JV).",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "CPFE3_2015",
+   "event": true,
+   "categories": [
+    1
+   ],
+   "first_event_date": "2015-06-30",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-06-30",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=54212",
+     "quote": "A controlada obteve anuência dos debenturistas para os descumprimentos abaixo: (i) Índice de Cobertura do Serviço da Dívida Operação referente a apuração de junho de 2015, por meio de Assembleia Geral de Debenturistas, realizada em 30 de junho de 2015."
+    },
+    {
+     "date": "2015-12-21",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=54212",
+     "quote": "(ii) Índice de Cobertura do Serviço da Dívida referente a apuração de dezembro de 2015, por meio de Assembleia Geral de Debenturistas, realizada em 21 de dezembro de 2015."
+    },
+    {
+     "date": "2015-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=54212",
+     "quote": "Em dezembro de 2015 a Companhia obteve do BNDES a anuência para descumprimento do ICSD sem que seja declarado o vencimento antecipado da dívida, referente ao exercício findo em 31 de dezembro de 2015."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "The debenture waivers belong to the consolidated subsidiary CPFL Renováveis (1st debenture issue, ICSD), reported in CPFL Energia's own consolidated DFP 2015. The BNDES ICSD consent is also in that DFP. The company's CVM notices in the window have no related subject. Group-level ratios are reported as met.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "SHUL4_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "DFP 2020 lists COVID measures (tax deferral; renegotiation of service and supply contracts, which is not debt) and no covenant breach. No debt-related notice subjects.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "AMER3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "No debt-related notice subject (sale of Ingresso.com, capital increase May 2016). The DFP 2015 passages hold no covenant statement (the name \"em Recuperação Judicial\" refers to the 2023 RJ, outside the window).",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "SHUL4_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "The DFP 2015 passage file exists but holds no passage with the keywords. Only 7 notices, none debt-related.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "CPFE3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "The DFP 2020 passage file is missing for this company-shock. No debt-related notice subjects (CPFL Renováveis tender offer and delisting, CEEE-T acquisition, SEC deregistration).",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "SBSP3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=102262",
+     "quote": "Embora tenha havido um acréscimo do covenant (indicador financeiro) “Dívida Total / EBITDA Ajustado”, de 1,75 vezes, em 2019, para 2,66 vezes, em 2020, esse nível de endividamento ainda assim é significativamente inferior ao limite contratual de 3,65 vezes"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "No waiver or covenant AGD in window; debenture notices are new issues (26th-29th) and deed amendments; Feb 2021 AGD only replaced the trustee of the 17th issue. Customer debt renegotiation (Feb 2021) concerns receivables, not company debt.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "CMIG4_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=102461",
+     "quote": "A Companhia entende, entretanto, que a manutenção das iniciativas de desinvestimento e consequente desalavancagem, bem como de eficiência operacional, assegurarão o cumprimento desses covenants financeiros."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Renova Energia RJ notices (plans filed 2020-07-07, homologated 2020-12-19) concern an equity-accounted investee (investment balance zero), not consolidated, and the RJ request predates the window (2019). Rating upgrades by Moody's (2020-09), Fitch (2020-10, 2021-10), S&P (2021-02). Cemig GT 2021 tender offer is voluntary liability management. Postponement of dividend payment (2020-06-19) is not debt.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "EMBR3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=102072",
+     "quote": "Em 31 de dezembro de 2020, a Controladora e as controladas estavam totalmente adimplentes com as cláusulas restritivas, conforme disposições contratuais."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "2020 financings (export credit lines, 2020-06/07 notices) and bond repurchases (2020-09) are ordinary financing/liability management; documents not opened (RAD unreachable) but subjects show new financing. Customer receivables renegotiated (Embraer as creditor), not an event.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "EGIE3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=102963",
+     "quote": "Em 31.12.2020, a Companhia cumpriu todas as cláusulas restritivas de seus contratos (Nota 19 – Empréstimos e financiamentos e Nota 20 – Debêntures)."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Only debenture payment notices and a subsidiary debenture offering in window; Fitch rating reaffirmed 2021-03.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "ENGI11_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=102789",
+     "quote": "Os limites dos covenants para o ano de 2020 estão em 4,25 vezes."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Consolidated net debt/adjusted EBITDA 3.1x at Dec 2020 vs 4.25x limit. Old Rede Energia RJ (2012, closed) and its restructured FI-FGTS debt are legacy, outside window. Notices are new issues (13th-15th debentures), BNDES financing and Rede OPA.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "BRFS3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100468",
+     "quote": "Em 31.12.20 e em 31.12.19, a Companhia não possuía cláusulas de covenants financeiros relacionados aos seus contratos de empréstimos e financiamentos."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Prepayment of credit lines (2020-08, 2020-10), new 30-year bonds and debentures are ordinary financing. S&P (2020-11) and Moody's (2021-06) rating reviews listed only.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "RAPT4_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100867",
+     "quote": "Em 31 de dezembro de 2020 e 2019, os índices financeiros estabelecidos estavam sendo atendidos pela Companhia e suas controladas."
+    }
+   ],
+   "documents_failed": 2,
+   "context": "Near miss: AGD minutes of 2020-06-26 (3rd debenture issue) approved changes to spread, maturity, amortization schedule and remuneration flow plus early redemption authorisation, with a 2nd deed amendment the same day; DFP says the 2016 1st series maturity was renegotiated to 2024-11-30. Minutes and deed could not be downloaded (RAD connection resets), so the reason (financial condition vs. company-chosen liability management) is unverified; company kept covenants, issued 8th debentures in Dec 2020 and got an S&P upgrade in 2021-07, so read as liability management.",
+   "confidence": "low"
+  },
+  {
+   "company_shock": "FRAS3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100646",
+     "quote": "Em 31 de dezembro de 2019, data da última medição anual de indicadores, os índices financeiros estabelecidos estavam sendo integralmente atendidos pela Companhia. Não existem contratos ativos com cláusulas restritivas que possuam medição de indicadores de covenants para a data base de 31 de dezembro de 2020."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Notices are new debenture issues (3rd, 4th in 2020) and M&A; BNDES contracts with covenants were prepaid in 2020.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "AZZA3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100689",
+     "quote": "A Companhia não possui contratos com cláusulas restritivas (covenants) relacionadas a indicadores financeiros."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Notices are M&A (Reserva, Baw, Carol Bassi, Hering proposal); no debt-related notice.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "WEGE3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100392",
+     "quote": "As cláusulas de covenants, que são exclusivas aos contratos com o BNDES, relacionadas a indicadores de capitalização, liquidez corrente e relação da dívida líquida/EBITDA, estão sendo atendidas."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "No debt-related notice in window.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "JHSF3_2015",
+   "event": true,
+   "categories": [
+    1,
+    2
+   ],
+   "first_event_date": "2016-01-04",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2016-01-04",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=496796&numSequencia=39544&numVersao=1",
+     "quote": "AGDEB Ata: Aprovação da alteração da Cláusula 6.3.1, inciso (xx), da Escritura de Emissão que trata da não manutenção de Índice Financeiro equivalente à divisão da Dívida Financeira Líquida pelo PL"
+    },
+    {
+     "date": "2016-06-17",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=521141&numSequencia=63889&numVersao=2",
+     "quote": "AGDEB Ata: (I)Alterar as datas de Amortização Programada das debêntures previstas na Cláusula 5.8.1, da Escritura de Emissão, visando à ampliação da carência parapagamento das parcelas de amortização||(II)Alterar a Remuneração das Debêntures"
+    },
+    {
+     "date": "2016-06-17",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=521144&numSequencia=63892&numVersao=1",
+     "quote": "Fato Relevante: Renegociação de condições da 5º emissão da Companhia e 1º emissão de Controladas"
+    },
+    {
+     "date": "2016-09-12",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=531239&numSequencia=73987&numVersao=2",
+     "quote": "Comunicado ao Mercado: Reperfilamento de Dívidas da Companhia"
+    }
+   ],
+   "documents_failed": 4,
+   "context": "All four documents failed to download (RAD connection resets, repeated retries); the reading rests on the subject lines filed with CVM, which are explicit: debenture holders approved changing the net debt/equity ratio acceleration clause (Jan 2016) and later a longer amortization grace period with changed remuneration (Jun 2016), followed by a debt reprofiling notice (Sep 2016). DFP 2015 says no breach was observed at 31/12/2015 (limit DFL/PL<=1.15), so the Jan 2016 change is a covenant amendment/waiver request rather than a reported breach. FX not cited in subjects.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "HYPE3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=53699",
+     "quote": "Caso ocorra algum desses eventos sem anuência dos credores, os saldos em aberto terão vencimento antecipado. Em 31 de dezembro de 2015 as cláusulas restritivas foram atendidas."
+    }
+   ],
+   "documents_failed": 1,
+   "context": "Near miss: AGDEB of 2015-12-09 approved the sale of the cosmetics business (creditor consent to an asset sale required by the deed, not a financial-ratio waiver or distress). Minutes could not be downloaded. 2016 bond tender and early redemptions of 5th/6th/7th debentures are voluntary prepayments funded by divestitures.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "RAPT4_2015",
+   "event": true,
+   "categories": [
+    1
+   ],
+   "first_event_date": "2015-12-31",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=54341",
+     "quote": "Em 31 de dezembro de 2015 o contrato apresentou um desenquadramento do índice de endividamento líquido com relação ao EBITDA e também da cobertura de dívida."
+    },
+    {
+     "date": "2015-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=54341",
+     "quote": "o índice de Dívida Financeira Líquida/EBITDA (Consolidado) foi de 8,4 vezes o EBITDA dos últimos doze meses, portanto acima do definido pelo covenant. [...] a Companhia obteve declaração (waiver) das instituições financeiras"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Breach of IFC contract ratios and of ND/EBITDA covenants (8.4x vs max 2.5x consolidated) at 31/12/2015 with waivers obtained from lenders; reported in DFP 2015 (filed 2016-03-23). No CVM notice on it in the window.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "TGMA3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100790",
+     "quote": "O índice dívida líquida / EBITDA ajustado LTM do 4T20 e do 3T20 foram não aplicáveis, por conta do caixa excedente de ambos trimestres. O cálculo do índice de cobertura [...] do 4T20 foi de 17,7x. Os covenants da Companhia são <2,5x e >1,5x"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "No debt-related notice in window (JSL business combination proposal only).",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "TUPY3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=53829",
+     "quote": "Em 31 de dezembro de 2015 a Companhia está adimplente com todas as cláusulas restritivas específicas a cada operação."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "No debt-related notice in window.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "TGMA3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "DFP 2015 passages contain no covenant note (only operational restructuring and cost renegotiation); net debt R$150m = 1.5x adjusted EBITDA. Only debt notice is the 2nd debenture issue deed (2016-01-04), an ordinary new issue; not opened.",
+   "confidence": "medium"
+  }
+ ],
+ "B": [
+  {
+   "company_shock": "ELET3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2021-03-15",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=102103",
+     "quote": "A Companhia não identificou nenhum evento de não conformidade em 31 de dezembro de 2020."
+    }
+   ],
+   "documents_failed": 19,
+   "context": "No credit event found. 2021-10-22 notice: hydro SPEs in which Eletrobras or its subsidiaries hold stakes (Norte Energia, Santo Antônio, Jirau, Teles Pires, Sinop, São Manoel) joined the BNDES Stand Still (up to 7 months of suspended principal and interest). These are investees, not consolidated subsidiaries, so it does not count. Debt confession / renegotiation notices (Amazonas Energia, CEA) have Eletrobras as the creditor. The Eletronuclear material facts read concern Operation Fiat Lux, not debt. Fitch FC/LC IDR BB- with negative outlook (2020-06-10). 19 RAD documents failed to download (truncated or reset). Unread subjects include Debêntures Eletronorte/CGT Eletrosul and Sindicato dos Bancos (Oct 2021).",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "NEOE3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2021-02-09",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100039",
+     "quote": "A operação foi lastreada por adiantamento de ativos tarifários num formato off-balance para não comprometer os covenants das empresas."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "The DFP covenant note lists parameters but its compliance sentence is cut off in the passage. Notice subjects show only ordinary issuance, a voluntary extraordinary amortization and the Conta-Covid (a sector loan). Nothing needed opening.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "TUPY3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2021-03-05",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100661",
+     "quote": "A Emissão possui Covenants tendo como principal indicador financeiro, dívida líquida/EBITDA ajustado e a Companhia, em 31 de dezembro de 2020, atende todos os critérios estabelecidos."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Notices show only a new international bond (Feb 2021), rating affirmations and an S&P outlook raised to positive (Jul 2021).",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "SBSP3_2015",
+   "event": true,
+   "categories": [
+    1,
+    2
+   ],
+   "first_event_date": "2015-09-30",
+   "cites_fx": true,
+   "evidence": [
+    {
+     "date": "2015-09-30",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=54474",
+     "quote": "A crise hídrica, com seu reflexo direto no resultado da Companhia, e os efeitos da variação cambial sobre a dívida total, geraram pressões em nossos indicadores contratuais (covenants)... em 30 de setembro de 2015, a Companhia e o BID firmaram acordo denominado “Letter Agreement”"
+    },
+    {
+     "date": "2015-09-30",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=54474",
+     "quote": "O ajuste no contrato acima permitiu o alinhamento do seu indicador (covenant) com os demais contratos de dívida em que o mesmo está presente, cujo descumprimento só se caracteriza com a não observância do limite de 3,65 vezes em dois períodos trimestrais"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "The covenant amendment with IDB (AB Loan 1983AB) was made to avoid a breach of the 3.65x limit. The cause given is the water crisis plus the FX effect on debt. The DFP also mentions renegotiated/amended BNDES covenants ('covenants repactuados/aditados'). No CVM notice on it: the notices are ordinary debenture payments and a 2015 voluntary redemption. It is a borderline call between a covenant amendment and a near miss.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "STBP3_2015",
+   "event": true,
+   "categories": [
+    1
+   ],
+   "first_event_date": "2016-02-26",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2016-02-29",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=502690&numSequencia=45438&numVersao=1",
+     "quote": "Aprovação prévia para não declaração de vencimento antecipado das Debêntures diante do Evento de Inadimplemento ocorrido, por descumprimento da cláusula 6.26.2, inciso XI da Escritura de Emissão"
+    },
+    {
+     "date": "2016-05-06",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=515598&numSequencia=58346&numVersao=2",
+     "quote": "os Debenturistas, por unanimidade, aprovaram ... Não declarar o Vencimento Antecipado das Debêntures diante do Evento de Inadimplemento ocorrido, por descumprimento da Cláusula 6.24.2, inciso XI ... face o rebaixamento da classificação de risco corporativo"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "The trigger was a rating clause: an S&P downgrade of two or more notches was an event of default in the 2nd and 3rd debenture deeds. The waiver was granted in exchange for a spread step-up to 2.00% a.a. The downgrade alone is not an event; the waiver asked from debenture holders is. The DFP says the loans have no financial covenants.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "MYPK3_2020",
+   "event": true,
+   "categories": [
+    1
+   ],
+   "first_event_date": "2020-06-09",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-06-26",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100638",
+     "quote": "os titulares das debentures da oitava, nona e décima emissões ... aprovaram, naquela data, a concessão de renúncia e perdão prévios para a eventual não observância pela Companhia do índice financeiro em 30 de junho e 31 de dezembro de 2020"
+    },
+    {
+     "date": "2020-06-09",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=767737&numSequencia=292488&numVersao=1",
+     "quote": "Fato Relevante: Convocação de Assembleia de Debenturistas (subject line; document download failed)"
+    },
+    {
+     "date": "2021-04-16",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=854677&numSequencia=379414&numVersao=1",
+     "quote": "Assembleia de Debenturistas - Aprovação concessão de renúncia e perdão prévios para a eventual não observância pela Companhia de índices fina[nceiros] (subject line)"
+    }
+   ],
+   "documents_failed": 5,
+   "context": "Waivers were also obtained from the European syndicated lenders and from the Mexican subsidiary's lender. A second waiver round followed in April 2021. The CVM PDFs failed to download, so the evidence comes from the DFP passage and the subject lines.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "MDIA3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "The DFP describes restrictive clauses but has no compliance sentence in the passage. Notices show Fitch reaffirming AAA (2020, 2021) and new issuance (debentures, green CRA). No event.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "MYPK3_2015",
+   "event": true,
+   "categories": [
+    1,
+    2
+   ],
+   "first_event_date": "2015-06-10",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-06-26",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=475697&numSequencia=18444&numVersao=1",
+     "quote": "Aprovar a modificação dos índices financeiros indicados nos subitens do inciso XXVIII da Cláusula 6.26 da Escritura de Emissão exclusivamente com relação às Demonstrações Financeiras Consolidadas da Companhia a partir, inclusive, da data de 30 de junho de 2015, nos termos propostos pela Emissora"
+    },
+    {
+     "date": "2015-09-15",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=484848&numSequencia=27595&numVersao=2",
+     "quote": "Dispensa de cumprimento do disposto em Cláusula e autorização do Agente Fiduciário, Emissora e Garantidora (subject line; document not read)"
+    }
+   ],
+   "documents_failed": 4,
+   "context": "The meetings were called on 2015-06-10 at the company's request. The 6th issue's net debt/EBITDA limit for Jun/Dec 2015 was raised from 3.75x to 4.25x (4.0x for 2016), with the spread raised to CDI+2.0%. The 5th and 7th issues were amended the same day, with a premium paid to the 5th issue's holders. A minority holder voted against. Year-end 2015 covenants were then met ('adimplente com todas as cláusulas').",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "DXCO3_2015",
+   "event": true,
+   "categories": [
+    1
+   ],
+   "first_event_date": "2016-08-22",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2016-09-23",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=532003&numSequencia=74751&numVersao=1",
+     "quote": "pelo não cumprimento do índice financeiro EBITDA sobre Despesa Financeira Líquida Consolidada ≥ 3,0 no 2° trimestre de 2016 ... aprovar a Declaração de Inadimplemento para Vencimento Antecipado das Debêntures da 1ª Emissão Privada"
+    }
+   ],
+   "documents_failed": 2,
+   "context": "The covenant breach was at Q2 2016, the meeting call 2016-08-22, and acceleration and payment 2016-09-23/26 after the company refused a waiver fee. The holders accelerated and the company paid. The first event date is the call notice; the breach itself relates to 2016-06-30.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "POMO4_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2021-02-25",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100437",
+     "quote": "Adicionalmente, não possuímos contratos de empréstimos com cláusulas restritivas de Covenants."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "The DFP mentions 'algumas renegociações no fluxo de pagamentos' in a Covid section. It appears to concern customer receivables or supplier flows, not debt. Notices have nothing debt-related.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "LEVE3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2021-03-15",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100934",
+     "quote": "Os empréstimos que possuem cláusulas de covenants estão sendo cumpridos e monitorados constantemente"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Notices have nothing debt-related (impairment of an Argentine subsidiary, CADE rulings).",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "AZZA3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": null,
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=53767",
+     "quote": "não possuem cláusulas restritivas (“covenants”) relacionadas a indicadores financeiros"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Only 16 notices, none debt-related.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "NEOE3_2015",
+   "event": true,
+   "categories": [
+    1
+   ],
+   "first_event_date": "2015-12-31",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=70264",
+     "quote": "com exceção da dívida captada junto a Eletrobrás, no montante de R$ 12.807, da controlada Celpe, cujo indicador Dívida Líquida/EBITDA apurado de 3,39 ... superou o limite estabelecido nos contratos firmados com a Eletrobrás de ≤ 3."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "The breach was by the consolidated subsidiary Celpe on a small loan (R$12.8m) from Eletrobras. The consequence is only that Eletrobras's consent is needed for new debt, and it is disclosed in the company's own DFP. All other covenants and the debenture covenants were met. Notices hold nothing related. It is a small, technical event.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "PRIO3_2020",
+   "event": true,
+   "categories": [
+    2
+   ],
+   "first_event_date": "2020-06-16",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-06-16",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=769355&numSequencia=294105&numVersao=1",
+     "quote": "A negociação dos referidos instrumentos, que aconteceu no contexto da pandemia de COVID19, possibilitará uma melhora substancial na liquidez de curto e médio prazo e, consequentemente, um maior equilíbrio na gestão de caixa da Companhia"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "The Frade vendor-finance debt with Chevron was reprofiled: US$77m due Sep/2020 and US$64m due Mar/2021 became US$15m Nov/2020, US$30m May/2021 and US$97m Nov/2021, at 7% instead of 5.82%. It was negotiated for liquidity during Covid and the oil price shock. This is borderline with liability management at the company's choice. No DFP passage file exists. The 2020-12-21 'Conversão do Financiamento com a Prisma' was not read.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "LIGT3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "No DFP passage file exists, so the covenant note was not checked. Notices show new debentures, an equity follow-on (Jan 2021), BNDES prepayment, notes issue and redemption, and Fitch and Moody's upgrades. The '7º Aditivo' (2021-11-09) is the concession contract with ANEEL, not debt.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "OIBR3_2015",
+   "event": true,
+   "categories": [
+    4,
+    2
+   ],
+   "first_event_date": "2016-06-20",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2016-06-20",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=521308&numSequencia=64056&numVersao=1",
+     "quote": "Fato Relevante: Pedido de Recuperação Judicial"
+    },
+    {
+     "date": "2016-06-20",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=521348&numSequencia=64096&numVersao=3",
+     "quote": "Fato Relevante: Renegociação de Dívidas"
+    },
+    {
+     "date": "2016-06-29",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=522069&numSequencia=64817&numVersao=1",
+     "quote": "Sentenças: Deferimento do pedido de recuperação judicial"
+    }
+   ],
+   "documents_failed": 3,
+   "context": "Quotes are notice subjects: RAD downloads failed with connection resets for every document tried (OIBR3 lines 2 and 82 tried repeatedly, RJ notice not reachable). RJ filed 2016-06-20 with petition, processing granted 2016-06-29, plan filed 2016-09-05; Dutch suspension of payments for Oi Brasil Holdings Coop (2016-08) and PTIF (2016-10). Possible earlier events not confirmed: AGDEB minutes 2016-04-15 titled \"Vencimento Antecipado de Debêntures\" (9th issue; 5th issue meetings not installed 2016-04-15 and 2016-04-27); board approval for negotiations with certain creditors 2016-05-16; AGDEB 8th and 10th issues 2015-12-30; AGDEB 7th, 8th, 10th issues May 2015. Oi denied a debt restructuring 2015-09-21. Rating downgrades: Moody's 2015-10-07, 2016-03-01, 2016-06-21; S&P 2016-02-15, 2016-02-26, 2016-03-10, 2016-04-26, 2016-06-21; Fitch 2016-02-26, 2016-03-11, 2016-06-17, 2016-06-21. DFP passages cover only the first pages of the 2015 DFP (no debt note).",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "BRKM5_2020",
+   "event": true,
+   "categories": [
+    1
+   ],
+   "first_event_date": "2020-12-31",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100840",
+     "quote": "Na data base relativa às demonstrações financeiras de 31 de dezembro de 2020, há um descumprimento relacionado a parte de obrigações não pecuniárias previstas nos contratos."
+    },
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100840",
+     "quote": "Em 31 de dezembro de 2020, devido ao descumprimento de certas obrigações contratuais (covenants) previstas em seu contrato de financiamento (Nota 16), a controlada Braskem Idesa registrou no passivo circulante suas obrigações financeiras com vencimentos originais de longo prazo."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Breach is at the consolidated subsidiary Braskem Idesa (Mexico project finance), non-pecuniary obligations, reported in Braskem's own 2020 consolidated DFP; no creditor asked for acceleration and payments stayed current; no waiver found. No CVM notice in the window names a covenant breach or waiver. Rating notices in window: Fitch (2020-07-03) and S&P (2020-07-09) rating changes, Fitch outlook change 2021-05-13, S&P upgrade 2021-09-02. Cenagas gas-transport interruption notice for Braskem Idesa 2020-12-02 (operational). No documents downloaded (snippet decisive).",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "LIGT3_2015",
+   "event": true,
+   "categories": [
+    1
+   ],
+   "first_event_date": "2015-06-30",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-06-30",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=60681",
+     "quote": "Em 30 de junho de 2015, a Companhia não havia atendido aos indicadores de endividamento e cobertura de juros requeridos contratualmente."
+    },
+    {
+     "date": "2015-11-11",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=60681",
+     "quote": "Em 11 de novembro de 2015, a Companhia concluiu negociações com todos os credores e obteve os respectivos waivers, alterando o limite dos indicadores inclusive para a data de 30 de setembro de 2015 ou obtendo waiver até o final do referido contrato."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Covenant breach (net debt/EBITDA and interest cover) at 2015-06-30 on loans and on debentures of consolidated subsidiaries Light SESA and Light Energia, waivers from all creditors concluded 2015-11-11 (2015 DFP, version 3). Covenants met at 2015-12-31. Notices file holds no debenture holder meeting (those are filed by the subsidiaries). Moody's rating reports 2015-08-11, 2016-02-26, 2016-05-10, 2016-07-21; Fitch 2016-06-07; S&P 2016-06-10 (direction not read). Light SESA asked ANEEL for an extraordinary tariff review citing economic imbalance (2016).",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "EMBR3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=54195",
+     "quote": "Em 31 de dezembro de 2015, a Controladora e as controladas estavam totalmente adimplentes com as cláusulas restritivas."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "No covenant, waiver, restructuring or default notice in window. Provision for guarantees after customer Republic Airways Chapter 11 (customer event, not Embraer debt). Fitch investment grade 2016-04-04, S&P confirmed 2016-04-20. New US$1.0bn 2025 notes issued June 2015 (new issue).",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "JBSS3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "2020 DFP covenant note lists covenants and events of default but no breach and no explicit compliance sentence in the passages. Notices: early redemptions of 2023/2024/2025 notes (liability management), new issues, and a consent solicitation for senior notes (2021-06-21, results 2021-06-30) while ratings were being raised to investment grade (Fitch IG 2021-06-08, Moody's IG 2021-11-05); treated as a voluntary indenture amendment, not distress. Not opened (RAD unavailable). Ratings upgraded throughout window.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "BRFS3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "Snippet file has only 7 passages and no covenant compliance note. Notices in window: rating upgrades (S&P BBB 2015-05-19, Fitch BBB 2015-08-07, Moody's Baa2 2015-10-29), 2017 notes tender (2015-05), green bond issue, CRA issues, 2016 notes tender and new bonds (liability management). Nothing that reads as covenant waiver, restructuring, default or recovery.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "ENGI11_2015",
+   "event": true,
+   "categories": [
+    1
+   ],
+   "first_event_date": "2016-05-06",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2016-05-06",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=515519&numSequencia=58267&numVersao=1",
+     "quote": "AGDEB, Edital de Convocação: Dispensa temporária do atendimento de índices financeiros"
+    },
+    {
+     "date": "2016-05-23",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=518234&numSequencia=60982&numVersao=1",
+     "quote": "AGDEB, Ata: Dispensa temporária de índices financeiros"
+    },
+    {
+     "date": "2016-06-10",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=520204&numSequencia=62952&numVersao=1",
+     "quote": "AGDEB, Edital de Convocação: Dispensa de cumprimento de índices financeiros da 7ª emissão de debêntures"
+    },
+    {
+     "date": "2016-06-30",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=522101&numSequencia=64849&numVersao=1",
+     "quote": "AGDEB, Ata: Dispensa temporária de indices financeiros da 7ª emissão de debêntures"
+    }
+   ],
+   "documents_failed": 1,
+   "context": "Quotes are notice subjects; the minutes (line 54) failed to download after 20 tries, so whether the waiver was approved is not read, but the calls are evidence of the request. 2015 DFP: covenants met at 2015-12-31 (\"Em 31 de dezembro de 2015, os índices foram cumpridos\"). Possibly earlier: 2016-03-11 notice \"Dispensa de cumprimento de itens da Cláusula 7.1 da Escritura da 5ª emissão\" and 5th-issue parameter change (AGDEB 2016-03-30, remuneration change 2016-04-01) not read. 2015 AGDEBs (6th issue: waiver of a deadline for extraordinary amortization, capital increase deadline extension, release of collateral) look like ordinary terms changes. Rede Energia RJ (2012) predates the window; its closing was announced 2016-09-02. Fitch upgrade 2016-10-25.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "RENT3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100482",
+     "quote": "Conforme demonstrado abaixo, os covenants financeiros foram cumpridos em 31 de dezembro de 2020 e de 2019"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Notices: debenture buyback programs, new 17th and 18th debenture issues, Unidas merger. Nothing pointing to a waiver or restructuring.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "ALPA4_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100169",
+     "quote": "A Companhia e suas controladas encontram-se adimplentes com estas cláusulas."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Notices: Mizuno and Osklen sales, Ioasys acquisition, results presentations. No debt-related meeting or notice.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "JBSS3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 1,
+   "context": "Possible event not confirmed: material facts 2016-08-08 \"Pedido de Consentimento - Notas JBS S.A. e JBS USA\" and 2016-08-17 receipt of the consents, three days after the voluntary restatement of financial statements (2016-08-05) and before the corporate reorganization (2016-09-20); the consent purpose could not be read (download failed 8 tries), so it is not classed as a covenant waiver. 2015 DFP (restated version) lists covenants and events of default with no breach. Ratings raised in 2015 (S&P BB+ 2015-05-19, Fitch BB+ 2015-09-30). New notes issued 2015-05, 2018 notes partially redeemed, term loans for acquisitions.",
+   "confidence": "low"
+  },
+  {
+   "company_shock": "BEEF3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=53924",
+     "quote": "destacamos que a mesma cumpriu naquela data com todas as cláusulas contratuais restritivas (covenants) a seguir evidenciadas em cada modalidade de empréstimos e financiamentos"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Notices: maturity of mandatorily convertible debentures (2015-06), capital increase with shareholder agreement (Dec 2015-Apr 2016), cancellation of repurchased bonds, 2019 notes buyback and new notes issue (Aug-Sep 2016, liability management). S&P upgrade 2016-03-23.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "ALPA4_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=53857",
+     "quote": "Em 31 de dezembro de 2015 e de 2014, os contratos de empréstimos e financiamentos mantidos pela Companhia e por suas controladas não continham cláusulas restritivas"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "DFP mentions a debt restructuring agreement of the Argentine subsidiary implemented from 2006 (outside window). Notices: Topper/Rainha sale, control transfer to J&F and mandatory tender offer. No debt event.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "EGIE3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=53572",
+     "quote": "Os covenants estão sendo integralmente cumpridos pela Companhia"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Rating downgrades listed only as context: Fitch international downgrade 2015-12-17 and 2016-05-11, S&P national downgrade 2016-02-19 (sovereign-driven). \"Repactuação GSF\" (2015-12-18, 2015-12-31) is the renegotiation of hydrological risk with the regulator, not debt.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "SLCE3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=53951",
+     "quote": "O não cumprimento das cláusulas contratuais de compromissos financeiros pode ocasionar o vencimento antecipado dos empréstimos e financiamentos. A Companhia está em conformidade com as cláusulas de compromisso."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Notices: farm incorporations, land appraisal, crop estimates, dividends. No debt event.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "GRND3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "DFP passage file exists but holds no passages (none of the keywords matched in the 2015 DFP). Notices in window are AGO, buyback, shareholder transfers; no debt notice. Company is net cash historically, but that is not from the material.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "MDIA3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "DFP passages only describe restrictive clauses (\"na hipótese de não serem atendidas, podem acarretar o vencimento antecipado\"); no compliance or breach sentence found. Notices: interest on capital, treasury share cancellation, CADE process news, AGO/E. No debt event.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "ELET3_2015",
+   "event": true,
+   "categories": [
+    2
+   ],
+   "first_event_date": "2015-08-14",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-08-14",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=481769&numSequencia=24516&numVersao=1",
+     "quote": "o Conselho de Administração da Eletrobras aprovou, nesta data, nova repactuação de dívida das empresas de distribuição Amazonas Energia Distribuidora de Energia S.A (“Amazonas Energia”), Companhia de Eletricidade do Acre (“Eletroacre”)"
+    },
+    {
+     "date": "2015-08-14",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=481769&numSequencia=24516&numVersao=1",
+     "quote": "referente ao fornecimento de combustível de óleo e gás, no montante de cerca de R$ 3,3 bilhões, data base de 10 de junho de 2015."
+    },
+    {
+     "date": "2016-02-03",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=499781&numSequencia=42529&numVersao=1",
+     "quote": "aprovou a repactuação da dívida da CELG Distribuição S.A (\"CELG D\"), em moeda estrangeira, referente a Conta de Itaipu, para que seja convertida em moeda nacional, com remuneração mensal pela variação da taxa do Sistema Especial de Liquidação e Custódia – SELIC"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Event rests on renegotiation of overdue fuel-supply debts (R$3.3bn, 18 monthly instalments, part guaranteed by Eletrobras) of consolidated distribution subsidiaries (Amazonas Energia, Eletroacre, Ceron, Boa Vista) with Petrobras/BR, announced by Eletrobras; it is supplier debt, not bank or bond debt, hence medium confidence. Earlier repactuações of the same debts were announced 2014-12-12 and 2015-03-17 (outside window). CELG-D Itaipu debt repactuação (2016-02-03) was a condition of its privatisation. DFP note 48.9: Feb-2016 renegotiation of Eletrosul's debt to the parent (intra-group, eliminated on consolidation, not counted). Downgrades: S&P 2015-09-11, Moody's 2016-02-26 (other rating notices 2015-05-22, 2015-12-01/02, 2016-02-18, 2016-05-19). Late 20-F / NYSE suspension (May 2016): company states no covenant is tied to 20-F filing or NYSE delisting. No covenant breach, waiver, payment default or RJ found. RAD downloads by curl failed repeatedly (proxy connection resets, truncated PDFs); every document opened was read through an external page fetcher instead, none left unread.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "ISAE4_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2021-02-22",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100343",
+     "quote": "Em 31 de dezembro de 2020, inexiste evento de vencimento antecipado da dívida relacionado a cláusulas restritivas (“covenants”), da controladora, controladas e controladas em conjunto."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Only debenture interest payments, new issues (9th, 10th, 11th) and promissory notes. RBSE financial-component reperfilamento (2021-04-22) concerns regulatory receivables, not company debt. RAD downloads by curl failed repeatedly (proxy connection resets, truncated PDFs); every document opened was read through an external page fetcher instead, none left unread.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "AMER3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "DFP passages only match the later 'em Recuperação Judicial' page header (RJ filed 2023, outside window); no covenant note in the passages. Nov-2021 debenture holder meetings (13th-16th issues) granted prior consent (anuência prévia) for the voluntary Lojas Americanas/B2W corporate reorganization and change of control 'sem que isso seja considerado um Evento de Vencimento Antecipado' (minutes 2021-11-25): consent for an M&A transaction, not a financial covenant breach or distress waiver - near miss. Early redemptions (Sep/Nov 2021) are liability management. Fitch upgrade 2020-07-27. RAD downloads by curl failed repeatedly (proxy connection resets, truncated PDFs); every document opened was read through an external page fetcher instead, none left unread.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "RAIL3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2021-06-01",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=105707",
+     "quote": "Em 31 de dezembro de 2020, a Companhia e suas subsidiárias estavam cumprindo todas as cláusulas restritivas financeiras."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Near miss: DFP says the company joined the BNDES COVID standstill (temporary suspension of instalments) while choosing to keep liquidity high; a voluntary sector-wide programme begun before the window, treated as liability management. Leverage 1.96x vs 3.3x covenant. Malha Oeste relicitação request (2020-07-21) is a concession matter. Equity offering Aug-2020, green notes.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "LREN3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2021-02-11",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100134",
+     "quote": "Os covenants, apesar da queda no EBITDA e o aumento no endividamento, continuaram a apresentar-se abaixo dos limites estabelecidos, com boa margem de segurança."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Renegotiations in the DFP concern card-customer receivables and operating contracts, not company debt. Notices: debenture payments, 12th issue, equity offering.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "SUZB3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2021-02-10",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100089",
+     "quote": "A Companhia não possui contratos com cláusulas restritivas financeiras (covenants financeiros) a serem cumpridos."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Liability management only: prepayment of committed credit line (2020-08-13), bond buybacks and sustainability-linked notes, PPE/BNDES debt management (2021-02-11), bond 2024 redemption. AGD 2020-11-03 only replaced the trustee.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "TASA4_2015",
+   "event": true,
+   "categories": [
+    3,
+    1,
+    2
+   ],
+   "first_event_date": "2015-06-25",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-06-26",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=483807&numSequencia=26554&numVersao=2",
+     "quote": "(i) afastar os efeitos do vencimento antecipado automático da Emissão, previsto nas cláusulas 5.3.1 (a) e 5.3.1.1 da Escritura de Emissão, em razão do inadimplemento no pagamento de juros devidos em 25 de junho de 2015, eximindo o Agente Fiduciário de declarar do vencimento antecipado da Emissão; e"
+    },
+    {
+     "date": "2015-07-09",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=477258&numSequencia=20005&numVersao=1",
+     "quote": "deliberou por aprovar a proposta da Emissora de dispensa de atendimento dos índices financeiros dispostos na cláusula 5.1.1 (xix) da Escritura de Emissão, conforme aditada, exclusivamente para o trimestre que se encerrou em 30 de junho de 2015."
+    },
+    {
+     "date": "2016-03-24",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=54458",
+     "quote": "A Companhia não cumpriu as cláusulas de covenants, entretanto recebeu um waiver do banco no mês de dezembro de 2015, informando que não há intenção de decretar o vencimento antecipado do financiamento."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "3rd debenture issue: interest due 2015-06-25 not paid; holders waived automatic acceleration and postponed the payment to 2015-12-23 (minutes of 2015-06-26 filed 2015-09-09). 2nd issue: repeated financial-ratio waivers (minutes of 2015-01-08 filed 2015-06-18 are outside the window by event date; in window: 2015-07-09, Sep-2015 call, 2015-12-28 minutes, AGD 2016-02-24 per DFP). Further interest postponement 2016-01-07; debt reperfilamento notices 2016-02-05 and 2016-06-30; AGD 2016-09-15 'Outorga de Garantias e Obtenção de Waiver' and 'Renegociação - 3a Emissão'. DFP attributes the 2015 net loss partly to BRL depreciation (68% of debt in USD), but the notices do not give FX as the cause of the events. RAD downloads by curl failed repeatedly (proxy connection resets, truncated PDFs); every document opened was read through an external page fetcher instead, none left unread.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "SUZB3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "DFP passages contain no covenant statement (only rating upgrades: S&P BB to BB+, Fitch AA-(bra)). Notices: syndicated PPE, green bond 2016 - ordinary financing.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "POMO4_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "DFP covenant note is generic (covenants allow acceleration if ratios are missed; if that happens the company reclassifies the debt and restores the ratios) and states no breach or waiver; no explicit 'covenants met' sentence in the passages. Cancelled JCP instalments (Sep/Nov 2015) are payout decisions, not credit events. No debenture meetings in window.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "TAEE11_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2016-03-14",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=54034",
+     "quote": "Em 31 de dezembro de 2015, as cláusulas restritivas (“covenants”) foram cumpridas."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Notices only routine debenture payments, board changes, auctions and shareholder transactions.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "GRND3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "DFP passages mention only a customer's judicial recovery (receivable provision). No covenant note in passages; notices contain no debt items.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "CPFE3_2015",
+   "event": true,
+   "categories": [
+    1
+   ],
+   "first_event_date": "2015-12-01",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2016-03-21",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=54212",
+     "quote": "Em dezembro de 2015 a Companhia obteve do BNDES a anuência para descumprimento do ICSD sem que seja declarado o vencimento antecipado da dívida, referente ao exercício findo em 31 de dezembro de 2015."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Waiver of a BNDES debt-service-coverage covenant (ICSD) obtained in December 2015; the day is not given, first_event_date set to 2015-12-01 (month only). The sentence sits in the covenant list of the consolidated renewables subsidiary (CPFL Renováveis) inside CPFL Energia's own DFP, hence medium confidence; the same note says all restrictive conditions were met at 31-12-2015. DFP also notes subsidiaries deferred energy-purchase invoices due Jul-Dec 2015 with jointly controlled BAESA/Chapecoense/ENERCAN to Jan-2016 (related-party trade payables, not counted). No credit-relevant notices in window.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "SHUL4_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "DFP: COVID measures (PIS/COFINS deferral, renegotiation of service/supply contracts, payroll measures), no debt renegotiation or covenant item; no covenant note in passages. Notices routine.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "AMER3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "DFP passages are only the later 'em Recuperação Judicial' page header (RJ outside window); no covenant note captured. Notices: Ingresso.com sale, 2016 capital increase - no debt events.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "SHUL4_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "DFP passage file exists but holds no passages (no keyword hits). Only 8 notices in window, none debt-related.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "CPFE3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2021-03-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=102515",
+     "quote": "A dívida líquida da Companhia alcançou 2,24 vezes o EBITDA em 2020 (2,52 vezes em 2019), no critério de medição dos covenants financeiros da Companhia, menor do que no ano anterior."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "No explicit 'covenants met' sentence; leverage 2.24x against the 3.75x covenant reference. Prepayments of loans and debentures in 2020 (liability management). Notices: CPFL Renováveis integration, CEEE-T acquisition. No waiver found.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "SBSP3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=102262",
+     "quote": "Embora tenha havido um acréscimo do covenant (indicador financeiro) “Dívida Total / EBITDA Ajustado”, de 1,75 vezes, em 2019, para 2,66 vezes, em 2020, esse nível de endividamento ainda assim é significativamente inferior ao limite contratual de 3,65 vezes"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Only debenture-holder meeting in window (Feb 2021, 17th issue) replaced the fiduciary agent. 'Renegociação de dívidas' notices (2021-02-03) concern customer bills, not company debt. New issues (26th-29th) are not events.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "CMIG4_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=102461",
+     "quote": "A Companhia entende, entretanto, que a manutenção das iniciativas de desinvestimento e consequente desalavancagem, bem como de eficiência operacional, assegurarão o cumprimento desses covenants financeiros."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Renova Energia (jointly controlled, equity-accounted, not consolidated; RJ filed 2019) filed new RJ plans 2020-07-07, plan approved 2020-12-19: not counted. Dividend payment postponement 2020-06-19 is not debt. Rating upgrades: Moody's 2020-09-17, Fitch 2020-10-29 and 2021-10-25, S&P 2021-02-01. Cemig GT bond tender offer Jul 2021 is liability management. No explicit 'covenants met' sentence in the passages.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "EMBR3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=102072",
+     "quote": "Em 31 de dezembro de 2020, a Controladora e as controladas estavam totalmente adimplentes com as cláusulas restritivas, conforme disposições contratuais"
+    }
+   ],
+   "documents_failed": 2,
+   "context": "Notices 'Financiamentos Embraer' (2020-06-15, 2020-07-23) could not be downloaded (RAD resets); subjects suggest new financing. Bond repurchases Sep 2020 are liability management.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "EGIE3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=102963",
+     "quote": "2020, a Companhia cumpriu todas as cláusulas restritivas de seus contratos (Nota 19 – Empréstimos e financiamentos e Nota 20 – Debêntures)"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Debenture notices are ordinary interest payments. Fitch ratings reaffirmed 2021-03-08.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "ENGI11_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=102789",
+     "quote": "relação dívida líquida por EBITDA Ajustado consolidado passou de 3,3 vezes em setembro para 3,1 vezes em dezembro de 2020. [...] Os limites dos covenants para o ano de 2020 estão em 4,25 vezes."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Subsidiary Rede Energia RJ dates from 2012 and was closed in 2016 (outside window). New debenture issues and BNDES loans are not events. Covenant table itself is cut from the passages.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "BRFS3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100468",
+     "quote": "Em 31.12.20 e em 31.12.19, a Companhia não possuía cláusulas de covenants financeiros relacionados aos seus contratos de empréstimos e financiamentos."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Prepayment of credit lines (Aug/Oct 2020), bond tender offers and new 30-year bonds are liability management. Rating revisions S&P 2020-11-24 and Moody's 2021-06-25 (direction not read).",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "RAPT4_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100867",
+     "quote": "Em 31 de dezembro de 2020 e 2019, os índices financeiros estabelecidos estavam sendo atendidos pela Companhia e suas controladas."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Near miss: debenture holders' meeting of 2020-06-24 (3rd issue, single holder Bradesco, 100%) approved, at the issuer's proposal, extension of maturity to 2022-08-03, rescheduled amortization (25% Feb 2022, 25% at maturity) and spread raised from 1.15% to 2.50% over CDI (https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=771787&numSequencia=296534&numVersao=1). No waiver, breach or financial-distress reason stated; company kept covenants and issued an 8th debenture in Dec 2020, so read as liability management. A reader treating a COVID-period maturity extension as a renegotiation would code category 2 on 2020-06-24.",
+   "confidence": "low"
+  },
+  {
+   "company_shock": "FRAS3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100646",
+     "quote": "Não existem contratos ativos com cláusulas restritivas que possuam medição de indicadores de covenants para a data base de 31 de dezembro de 2020."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "BNDES loans with covenants were settled in 2020; new 3rd and 4th debenture issues (2020) are not events.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "AZZA3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100689",
+     "quote": "A Companhia não possui contratos com cláusulas restritivas (covenants) relacionadas a indicadores financeiros."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "No debt-related notices in window; notices are M&A.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "WEGE3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100392",
+     "quote": "As cláusulas de covenants, que são exclusivas aos contratos com o BNDES, relacionadas a indicadores de capitalização, liquidez corrente e relação da dívida líquida/EBITDA, estão sendo atendidas."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "No debt-related notices in window.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "JHSF3_2015",
+   "event": true,
+   "categories": [
+    1,
+    2
+   ],
+   "first_event_date": "2015-12-30",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-12-30",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=496796&numSequencia=39544&numVersao=1",
+     "quote": "Aprovar a alteração da Cláusula 6.3.1, inciso (xx) [...] Dívida Financeira Líquida pelo PL do Grupo em até 1 (um) [...] exceto para o exercício de 2015, no qual será considerado até 1,15 [...] prêmio incondicional (“Waiver Fee Incondicional”) equivalente a 0,25%"
+    },
+    {
+     "date": "2016-06-16",
+     "doc": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=521144&numSequencia=63892&numVersao=1",
+     "quote": "Ampliação do período de carência para amortização do principal da 5ª Emissão, passando de dois para quatro anos [...] Mudança do spread anual contratado, com incremento de 70 basis points, passando a 3,4% ao ano"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "4th-issue AGD (held 2015-12-30, filed 2016-01-04) relaxed the net debt/equity covenant for FY2015 from 1.0 to 1.15 against waiver fees. 2016-06-16 AGDs of 5th issue and subsidiaries' 1st issue extended grace period and raised spread (category 2, stated as capital-structure management). DFP 2015 says no breach observed (limit 1.15). Asset sales in 2016 (overseas assets, Shopping Metrô Tucuruvi).",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "HYPE3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=53699",
+     "quote": "Em 31 de dezembro de 2015 as cláusulas restritivas foram atendidas."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Near miss: debenture holders' meeting of 2015-12-09 (1st private issue) approved the sale of the cosmetics business as required by the deed's asset-sale clause; a consent to a strategic sale, not a financial-ratio waiver or distress. Debentures and bonds were then prepaid/repurchased (2016), which is not an event.",
+   "confidence": "medium"
+  },
+  {
+   "company_shock": "RAPT4_2015",
+   "event": true,
+   "categories": [
+    1
+   ],
+   "first_event_date": "2015-12-31",
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=54341",
+     "quote": "portanto acima do definido pelo covenant. Considerando que a cláusula contratual se refere aos índices calculados sobre as demonstrações financeiras anuais, a Companhia obteve declaração (waiver) das instituições financeiras indicando que não exigirá nenhuma das compensações previstas em contrato"
+    }
+   ],
+   "documents_failed": 0,
+   "context": "Net debt/EBITDA 8.5x (industrial) and 8.4x (consolidated) vs limits 3.0x/2.5x at 2015-12-31; IFC contract also breached ('desenquadramento'). Event date is the measurement date; the waiver date is not given (stated as obtained before year end). No CVM notice on it; no rating notices in window.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "TGMA3_2020",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2020-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100790",
+     "quote": "O cálculo do índice de cobertura (que equivale a EBITDA ajustado* sobre resultado financeiro) do 4T20 foi de 17,7x. Os covenants da Companhia são <2,5x e >1,5x, respectivamente."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "No debt-related notices in window; lease renegotiations (IFRS 16) are not debt.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "TUPY3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [
+    {
+     "date": "2015-12-31",
+     "doc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=53829",
+     "quote": "Em 31 de dezembro de 2015 a Companhia está adimplente com todas as cláusulas restritivas específicas a cada operação."
+    }
+   ],
+   "documents_failed": 0,
+   "context": "No debt-related notices in window.",
+   "confidence": "high"
+  },
+  {
+   "company_shock": "TGMA3_2015",
+   "event": false,
+   "categories": [],
+   "first_event_date": null,
+   "cites_fx": false,
+   "evidence": [],
+   "documents_failed": 0,
+   "context": "Passages hold no covenant-compliance statement. Only debt notice is the deed of a new 2nd debenture issue (2016-01-04), not an event; Feb 2016 scheduled debenture payment made. Operational restructuring of warehouses is not debt.",
+   "confidence": "medium"
+  }
+ ]
+}
