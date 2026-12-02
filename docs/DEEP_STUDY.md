@@ -213,3 +213,36 @@ Not disclosed: CPFL 2015 and 2020 (the table numbers are not in the PDF text), E
 - Energisa 2015 (−3.9 % or −0.6 %), JHSF 2015 (profit or equity), Marcopolo 2020 (rates and currencies moved together), Mills 2020 (only a dollar fall stated, mirrored to a rise): all unflagged in every reading.
 
 **F-D (comparator).** 20 company-shocks flagged (11 in 2015, 9 in 2020). F-S and F-D agree on 6 flagged company-shocks. JBS 2020 is flagged only by F-S. Of the 13 flagged only by F-D, the stated table nets the FX debt with swaps or dollar assets for most.
+
+### Step 2 result, 2026-12-02: F-S fails, F-D passes but is fragile
+
+**Events.** 2 readers per company-shock read the CVM notices and the 2015 or 2020 statements without the flags. They agree on event or no event for 62 of 63 company-shocks. For SBSP3 2015, reader A found no event and reader B found one. The author read the source. The 2015 management report says that the water crisis and the FX effect on debt put pressure on the covenants, and that on 2015-09-30 Sabesp and the IDB signed a "Letter Agreement" to avoid a breach. That is a covenant change asked from a creditor and a renegotiation because of the financial condition (categories 1 and 2), so it counts. The readers give different dates for 5 events. `events.csv` keeps the earlier date. All 5 dates are inside the window, so the score does not change. The settled list is `events.csv`, and the 2 full readings are `event_readings.json`.
+
+16 events: Oi, Light, Energisa, Eletrobras, Taurus, CPFL, Santos Brasil, Iochpe, Duratex, Neoenergia, JHSF, Randon, Sabesp (2015); Iochpe, Braskem, PetroRio (2020). Only Sabesp names the exchange rate as a cause. 3 events are doubtful, and their readers say so:
+- Braskem 2020: the Braskem Idesa covenant breach is non-financial, it started before the window, and no creditor asked for early payment.
+- PetroRio 2020: Chevron agreed to defer the Frade seller loan during COVID. This is close to a refinancing at the company's choice.
+- Sabesp 2015: an amendment to avoid a breach, not a breach.
+
+**Score (pooled, the pre-registered rule).** The pool has 16 events (15 in the F-S table) and 7 F-S flags, so the result is not inconclusive.
+
+| | Flagged: events / n | Unflagged: events / n | Risk ratio | Fisher p (one-sided) | Result |
+|---|---|---|---|---|---|
+| F-S | 3 / 7 | 12 / 49 | 1.75 | 0.27 | **fail** |
+| F-D | 8 / 20 | 8 / 43 | 2.15 | 0.068 | **pass** |
+
+CPFL 2015 has an event and its F-S is not disclosed, so it is out of the F-S table and in the F-D table.
+
+**Sensitivity to the doubtful events.**
+- Without Braskem 2020 and PetroRio 2020: F-S 1 / 7 against 12 / 49 (risk ratio 0.58); F-D 6 / 20 against 8 / 43 (1.61, p 0.24). Both fail.
+- Without Sabesp 2015 (reader A's reading): F-S risk ratio 1.91, still a fail; F-D still passes.
+- The F-D pass depends on Braskem 2020 and PetroRio 2020. The F-S fail holds in every reading.
+
+**By shock.** 2015: F-S 1 / 3 against 11 / 25, F-D 5 / 11 against 8 / 20. Most 2015 events came from the domestic recession, not from FX debt. 2020: F-S 2 / 4 against 1 / 24, F-D 3 / 9 against 0 / 23. The 2020 split looks strong, but it rests on the 2 doubtful events.
+
+**Verdict.**
+1. The test did not show that the stated FX sensitivity (F-S) predicts credit events after the 2015 and 2020 dollar shocks. Step 2 fails for the method under test. The test has low power, so this is not proof that F-S has no value; the 2020 shock alone gives 2 / 4 against 1 / 24 (p 0.045), but on 2 doubtful events.
+2. The free comparator (F-D, FX loans above 40 % of equity) passes the rule as written, but the pass depends on 2 doubtful events. Read it as a weak signal, not as a result.
+3. The claim "the paid extraction adds value over the filed FX split" is not supported: F-S fails, and its risk ratio (1.75) is below F-D's (2.15).
+4. The known limits apply: about 63 company-shocks, shared companies across the 2 shocks, and survivor bias against the method.
+
+**RE7, independent re-evaluation, 2026-12-02 (verbatim summary of its verdicts).** Check 1, the 2x2 tables, risk ratios and Fisher p: PASS (F-S 3/7 against 12/49, 1.750, p 0.2730; F-D 8/20 against 8/43, 2.150, p 0.0682; every flag recomputed from the raw ratios). Check 2, events follow the readers: PASS WITH NOTES ("the readers give different dates for 6 events. I count 5"; the Sabesp settlement "is fair" and "works against a pass, not for one"; Sabesp's category in the text was "category 2" against "1 2" in `events.csv`; BRKM5_2020 "counts under the rule as written"; PRIO3_2020 is "a borderline category 2", counting it "is defensible"). Check 3, the verdict follows the rule: PASS WITH NOTES ("The rule was applied as written and not changed after the result"; verdict 1 "is too strong for a test the document itself calls low-power", the supported wording is "the test did not show that F-S predicts"; the F-S table has 15 events, not 16, still at least 5). Check 4, an error that changes a verdict: PASS ("None found. The F-S fail holds in every reading I tested"). Overall: "PASS WITH NOTES. The numbers and verdicts are correct." The 3 wording notes are fixed above.
