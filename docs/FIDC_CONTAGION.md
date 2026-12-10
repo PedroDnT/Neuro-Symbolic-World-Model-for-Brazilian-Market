@@ -38,3 +38,27 @@ Only the column names of the CVM files were read before this section was committ
 - CVM's files hold the last version of each report. A report that was corrected later can leak information that was not known at the time.
 - Tab I names only the largest originators, so the network is partial.
 - Funds that share an originator often share an administrator or a strategy too. A lift does not prove contagion through the originator.
+
+## Result (run 2026-12-10, after the rule above was committed)
+
+**Verdict: FAIL.** The neighbours' delinquency adds no lift over the fund's own history.
+
+| | Model A (own history) | Model B (+ network) |
+|---|---|---|
+| Gini | 0.610 | 0.609 |
+| KS | 0.475 | 0.475 |
+| PR-AUC | 0.551 | 0.548 |
+
+- Lift = −0.001. Fund-bootstrap 95 % interval: −0.004 to +0.002. The rule needs ≥ 0.02 and a lower end above 0.
+- Rows: 26,278 train, 51,827 test (2,949 funds). Event rate: 25.7 % train, 24.9 % test.
+- Lift by test year: 2024 −0.000, 2025 −0.002, 2026 −0.000.
+
+**Reported without a verdict.**
+- Threshold 3 points: lift +0.001. Threshold 10 points: lift +0.001.
+- Without the 5 originators with the most funds (155, 51, 44, 20 and 12 funds in train): lift +0.002.
+- Coverage: 45 % of test rows name at least 1 CNPJ originator; 21 % have at least 1 neighbour.
+- The raw signal exists. The test event rate is 34.5 % in the top third of the neighbours' mean Δ3 d, against 25.2 % in the bottom third, and 28.4 % for rows with a neighbour against 24.0 % without. The fund's own history already holds this information, so Model B gains nothing.
+
+**Reading.** In this data, shared-originator stress is not a leading indicator of a fund's delinquency rise beyond what the fund's own aging already shows. The known limits above (partial network, last-version files) apply. They can hide a small effect. They do not explain a lift that is 0 to 3 decimal places with a tight interval.
+
+Code: `src/fidc/contagion.py` (`python -m src.fidc.contagion`). Output: `data/fidc_result.json` (not committed; it rebuilds from the public CVM zips in about 1 minute).
