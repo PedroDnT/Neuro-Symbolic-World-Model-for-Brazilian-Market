@@ -45,7 +45,7 @@ Each test followed the same 4 rules:
 2. **A few rows can decide a test.** 1 Oi quarter decided step 8. 2 doubtful events decided the free check in the deep study. Name the outliers before the test, not after it.
 3. **LLM extraction needs mechanical proof.** A verbatim quote and an exact number match caught wrong units, wrong columns and wrong-scale amounts. A model's own labels were wrong in 3 debt tables.
 4. **The target must measure the thing.** In step 3 the target was mostly the normal interest cost of each firm, so no FX signal could win.
-5. **Stop when the evidence says stop.** After 4 failures with independent checks, more tests would cost money and most likely fail again.
+5. **Stop when the evidence says stop.** After 5 failures with independent checks, more tests would cost money and most likely fail again.
 6. **A network feature must beat the entity's own history, not a naive baseline.** In the FIDC side test, the signal from funds that share an originator was real: 34.5 % of funds had a delinquency rise when their linked funds were most stressed, against 25.2 % when least. But a fund's own aging data already held it. The network added no lift (Gini 0.610 against 0.609, interval -0.004 to +0.002). A raw correlation is not new information.
 
 ## What I would do differently
