@@ -32,6 +32,7 @@ Each test followed the same 4 rules:
 | Step 7 | Can the notes reveal a hidden hedge gap? | **Failed**: 7 of the 9 findings came from the method or the data, not from hedges. |
 | Step 8 | Does the stated FX sensitivity (IFRS 7 tables) predict 2025 FX results? | **Failed**: skill -1.8 %, rule needed 10 %. 1 Oi quarter holds 96 % of the error. |
 | Deep study step 2 | Does the stated FX sensitivity predict credit events after the 2015 and 2020 dollar shocks (63 company-shocks, 16 events)? | **Failed**: risk ratio 1.75, p 0.27. A free check (FX loans above 40 % of equity) passed at p 0.068, but only because of 2 doubtful events. |
+| Side test: FIDC contagion | Does the delinquency of funds that share an originator predict a fund's delinquency rise (51,827 test fund-months, 2024 to 2026)? | **Failed**: Gini lift -0.001 (interval -0.004 to +0.002), rule needed 0.02. The raw signal exists, but the fund's own history already holds it. See `docs/FIDC_CONTAGION.md`. |
 
 ## What survives
 
