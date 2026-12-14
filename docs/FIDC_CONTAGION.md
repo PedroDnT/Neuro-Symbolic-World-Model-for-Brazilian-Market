@@ -12,7 +12,7 @@ Only the column names of the CVM files were read before this section was committ
 
 **Data.** CVM monthly FIDC report (informe mensal), public zips, 2021-01 to 2026-10 (the 2026-11 file is partial and is not used). Tabs I (assets, originators), V and VI (aging, with and without risk retention by the originator). One row per fund (`CNPJ_FUNDO_CLASSE`) and month (`DT_COMPTC`). The start is 2021-01 because CVM changed the delinquency field in 2020-11.
 
-**Delinquency.** d(i, m) = overdue / (overdue + not yet due), where overdue = `TAB_V_B_VL_DIRCRED_INAD` + `TAB_VI_B_VL_DIRCRED_INAD` and not yet due = `TAB_V_A_VL_DIRCRED_PRAZO` + `TAB_VI_A_VL_DIRCRED_PRAZO`. Blank fields are missing, not 0. If all 4 fields are blank or the denominator is 0, d is missing.
+**Delinquency.** d(i, m) = overdue / (overdue + not yet due), where overdue = `TAB_V_B_VL_DIRCRED_INAD` + `TAB_VI_B_VL_DIRCRED_INAD` and not yet due = `TAB_V_A_VL_DIRCRED_PRAZO` + `TAB_VI_A_VL_DIRCRED_PRAZO`. Blank fields are missing, not 0. If all 4 fields are blank or the denominator is 0, d is missing. Implementation note: tabs V and VI split one book (with and against without risk retention), so a fund that reports one tab leaves the other blank. The code treats a blank V side or VI side as 0 when it sums the two, which is a true zero for that side, not a guess. The "all 4 blank" rule still drops a fund-month with no aging at all.
 
 **Rows.** A fund-month enters if d is known at m and at m − 3, and receivables (the denominator) are at least R$ 10 million at m.
 
@@ -55,9 +55,11 @@ Only the column names of the CVM files were read before this section was committ
 
 **Reported without a verdict.**
 - Threshold 3 points: lift +0.001. Threshold 10 points: lift +0.001.
-- Without the 5 originators with the most funds (155, 51, 44, 20 and 12 funds in train): lift +0.002.
+- Without the 5 originators with the most funds (155, 51, 44, 20 and 12 funds in train): lift +0.002. This run rebuilds the whole panel without those originators, so it also moves the Model A features `top_cedente_share` and `n_cedentes`, not only the network. It is a whole-panel robustness check, not a network-only one.
+
+**Exploratory, computed after the result, not pre-registered and not produced by the committed script.** These cuts were run once by hand on the test panel. They support the reading below but no verdict rests on them.
 - Coverage: 45 % of test rows name at least 1 CNPJ originator; 21 % have at least 1 neighbour.
-- The raw signal exists. The test event rate is 34.5 % in the top third of the neighbours' mean Δ3 d, against 25.2 % in the bottom third, and 28.4 % for rows with a neighbour against 24.0 % without. The fund's own history already holds this information, so Model B gains nothing.
+- The raw univariate signal exists. The test event rate is 34.5 % in the top third of the neighbours' mean Δ3 d, against 25.2 % in the bottom third, and 28.4 % for rows with a neighbour against 24.0 % without. The fund's own history already holds this information, so Model B gains nothing.
 
 **Reading.** In this data, shared-originator stress is not a leading indicator of a fund's delinquency rise beyond what the fund's own aging already shows. The known limits above (partial network, last-version files) apply. They can hide a small effect. They do not explain a lift that is 0 to 3 decimal places with a tight interval.
 
