@@ -50,6 +50,8 @@ The LLM extraction needs `OPENAI_API_KEY` and costs money. The full run order is
 | `docs/IMPROVEMENTS.md` | The FX tests, their rules and reviews |
 | `docs/DEEP_STUDY.md` | The credit-event test |
 | `docs/FIDC_CONTAGION.md` | The FIDC fund test |
+| `docs/GOLD_DATA.md` | Index of the human-reviewed data (the benchmark gold set) |
+| `docs/EXTRACTION_HANDOFF.md` | How the extraction works, for reuse elsewhere |
 | `notebooks/stress_test_demo.ipynb` | Demo |
 
 ## Data sources
