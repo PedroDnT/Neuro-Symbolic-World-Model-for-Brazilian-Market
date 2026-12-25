@@ -13,13 +13,15 @@ import hashlib
 import json
 import re
 from datetime import date, datetime, timezone
-from decimal import Decimal
+from decimal import Context, Decimal
 from typing import Annotated, Any, ClassVar, Literal, Optional
 
 from pydantic import AfterValidator, BaseModel, BeforeValidator, ConfigDict, Field, model_validator
 from pydantic_core import PydanticCustomError
 
 MAX_INT = 2**31 - 1  # INTEGER in DuckDB
+# The default decimal context rounds at 28 digits, and an amount times 1,000,000,000 can have 30.
+EXACT = Context(prec=60)
 
 
 def _exact(value: Any) -> Any:
@@ -74,7 +76,8 @@ AmountBrl = Annotated[Decimal, BeforeValidator(_exact), Field(ge=0, max_digits=2
 AmountAsWritten = Annotated[Decimal, BeforeValidator(_exact), Field(ge=0, max_digits=20, decimal_places=6)]
 CostUsd = Annotated[Decimal, BeforeValidator(_exact), Field(ge=0, max_digits=12, decimal_places=6)]
 Level = Annotated[Decimal, BeforeValidator(_exact), Field(max_digits=18, decimal_places=6)]
-UnitFactor = Annotated[Literal[1, 1000, 1000000], BeforeValidator(_whole)]
+LimitAsWritten = Annotated[Decimal, BeforeValidator(_exact), Field(ge=0, max_digits=18, decimal_places=6)]
+UnitFactor = Annotated[Literal[1, 1000, 1000000, 1000000000], BeforeValidator(_whole)]
 UnitBasis = Literal["stated", "inferred"]
 
 
@@ -187,6 +190,10 @@ class FactRecord(Record):
         return {self.id_column: self.key(), **self.model_dump()}
 
 
+def _is_product(amount: Decimal, as_written: Decimal, unit_factor: int) -> bool:
+    return amount == EXACT.multiply(as_written, Decimal(unit_factor))
+
+
 def _check_amount(record: "DebtLineRecord | MaturityBucketRecord") -> None:
     """Raise unless the 4 amount fields are all null, or all given with amount_brl exactly the product."""
     parts = (record.amount_brl, record.amount_as_written, record.unit_factor, record.unit_basis)
@@ -196,8 +203,7 @@ def _check_amount(record: "DebtLineRecord | MaturityBucketRecord") -> None:
         raise PydanticCustomError(
             "amount_incomplete", "amount_brl, amount_as_written, unit_factor and unit_basis go together"
         )
-    # At most 20 digits times 7 digits: exact within the 28 digits of the default decimal context.
-    if record.amount_brl != record.amount_as_written * record.unit_factor:
+    if not _is_product(record.amount_brl, record.amount_as_written, record.unit_factor):
         raise PydanticCustomError("amount_mismatch", "amount_brl is not amount_as_written times unit_factor")
 
 
@@ -228,9 +234,18 @@ class DebtLineRecord(FactRecord):
 
 
 class MaturityBucketRecord(FactRecord):
+    """A part of the debt by due date.
+
+    The years of a relative period are calendar_years(document.reference_date, from_months, to_months) of
+    periods.py. The loader checks them, because this record does not hold the reference date.
+    """
+
     id_column = "maturity_bucket_id"
 
     period_label: Text
+    period_basis: Literal["calendar", "relative"]
+    from_months: Optional[Annotated[int, Field(ge=0, le=MAX_INT)]]
+    to_months: Optional[Positive]
     first_year: Year
     last_year: Optional[Year]
     amount_brl: AmountBrl
@@ -243,21 +258,62 @@ class MaturityBucketRecord(FactRecord):
         _check_amount(self)
         if self.last_year is not None and self.last_year < self.first_year:
             raise PydanticCustomError("years_reversed", "last_year is before first_year")
+        if self.period_basis == "calendar":
+            if self.from_months is not None or self.to_months is not None:
+                raise PydanticCustomError("months_on_calendar_period", "a calendar period has no months")
+        elif self.from_months is None:
+            raise PydanticCustomError("months_missing", "a relative period needs from_months")
+        elif self.to_months is not None and self.to_months <= self.from_months:
+            raise PydanticCustomError("months_reversed", "to_months is not after from_months")
         return self
 
 
 class CovenantRecord(FactRecord):
     id_column = "covenant_id"
 
-    metric: Literal["net_debt_to_ebitda", "ebitda_to_interest", "current_ratio", "debt_to_equity", "other"]
+    metric: Literal[
+        "net_debt_to_ebitda", "ebitda_to_interest", "current_ratio", "debt_to_equity", "equity", "cash", "other"
+    ]
     metric_as_written: Text
     comparator: Literal["<=", "<", ">=", ">"]
     threshold: Level
     current_level: Optional[Level]
-    level_unit: Literal["times", "percent"]
+    level_unit: Literal["times", "percent", "reais"]
+    threshold_as_written: Optional[LimitAsWritten]
+    current_level_as_written: Optional[Level]
+    unit_factor: Optional[UnitFactor]
+    unit_basis: Optional[UnitBasis]
     test_frequency: Literal["monthly", "quarterly", "semiannual", "annual", "other", "not_stated"]
     instrument: Optional[Text]
     compliance_status: Literal["complied", "breached", "waived", "not_stated"]
+
+    @model_validator(mode="after")
+    def _consistent(self) -> "CovenantRecord":
+        in_reais = self.level_unit == "reais"
+        parts = (self.threshold_as_written, self.unit_factor, self.unit_basis)
+        if not in_reais and any(part is not None for part in (*parts, self.current_level_as_written)):
+            raise PydanticCustomError("amount_not_in_reais", "only a limit in reais has an amount as written and unit")
+        if self.metric != "other" and in_reais != (self.metric in ("equity", "cash")):
+            raise PydanticCustomError("unit_mismatch", "level_unit does not agree with metric")
+        if not in_reais:
+            return self
+        if any(part is None for part in parts):
+            raise PydanticCustomError(
+                "amount_incomplete", "a limit in reais needs threshold_as_written, unit_factor and unit_basis"
+            )
+        if not _is_product(self.threshold, self.threshold_as_written, self.unit_factor):
+            raise PydanticCustomError("amount_mismatch", "threshold is not threshold_as_written times unit_factor")
+        if (self.current_level is None) != (self.current_level_as_written is None):
+            raise PydanticCustomError(
+                "current_level_incomplete", "current_level and current_level_as_written go together"
+            )
+        if self.current_level is not None and not _is_product(
+            self.current_level, self.current_level_as_written, self.unit_factor
+        ):
+            raise PydanticCustomError(
+                "current_level_mismatch", "current_level is not current_level_as_written times unit_factor"
+            )
+        return self
 
 
 # Table -> contract, parents first. The input file of a table is <table>.jsonl.

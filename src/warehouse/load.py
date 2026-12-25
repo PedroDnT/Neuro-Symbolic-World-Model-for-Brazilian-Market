@@ -1,7 +1,8 @@
 """Load JSONL records into an empty DuckDB database that has the tables of schema.sql.
 
 There are 2 kinds of bad input:
-- A record that breaks its own contract, or repeats a record already read, is dropped and counted.
+- A record that breaks its own contract, or repeats a record already read, is dropped and counted. So is a
+  relative maturity bucket whose years do not follow from the reference date of its document.
 - A valid record that points to a missing record, or that contradicts one, fails the whole load (LoadError),
   because the fault can be in the other record and a silent drop would hide it.
 """
@@ -17,6 +18,7 @@ from typing import Any, NamedTuple
 import duckdb
 from pydantic import ValidationError
 
+from src.warehouse.periods import calendar_years
 from src.warehouse.records import CONTRACTS, FACT_TABLES, Record
 
 SCHEMA = Path(__file__).with_name("schema.sql")
@@ -155,6 +157,33 @@ def _link_errors(item: _Item, links: list[ForeignKey], indexes: dict[str, dict[t
     return errors
 
 
+def _drop_wrong_years(indexes: dict[str, dict[tuple, _Item]], report: LoadReport) -> None:
+    """Drop each relative maturity bucket whose years are not those of its months from the reference date.
+
+    It runs after the links are checked, so each bucket has its document, and that document is of its company.
+    """
+    buckets = indexes["maturity_bucket"]
+    for key, item in list(buckets.items()):
+        row = item.row
+        if row["period_basis"] != "relative":
+            continue
+        reference_date = indexes["document"][(row["id_doc"],)].row["reference_date"]
+        if reference_date is None:
+            reason = detail = "no_reference_date"
+        else:
+            written = (row["first_year"], row["last_year"])
+            computed = calendar_years(reference_date, row["from_months"], row["to_months"])
+            if written == computed:
+                continue
+            reason = "years_mismatch"
+            detail = (
+                f"{reason} ({written[0]} to {written[1]} written, "
+                f"{computed[0]} to {computed[1]} from reference_date {reference_date})"
+            )
+        report.drops.append(Drop("maturity_bucket", item.line, reason, detail))
+        del buckets[key]
+
+
 def _insert(con: duckdb.DuckDBPyConnection, table: str, rows: list[dict[str, Any]]) -> None:
     for start in range(0, len(rows), ROWS_PER_INSERT):
         chunk = rows[start : start + ROWS_PER_INSERT]
@@ -203,6 +232,7 @@ def load(con: duckdb.DuckDBPyConnection, facts: Path) -> LoadReport:
         dropped = [drop.describe() for drop in report.drops[:ERRORS_SHOWN]]
         raise LoadError("\n".join(errors[:ERRORS_SHOWN] + more + dropped))
 
+    _drop_wrong_years(indexes, report)
     for table, index in indexes.items():
         _insert(con, table, [index[key].row for key in sorted(index)])
         report.loaded[table] = len(index)

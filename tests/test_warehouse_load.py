@@ -146,10 +146,10 @@ BAD = [
 ]
 
 
-@pytest.mark.parametrize("table, changes, reason", BAD, ids=[f"{table}-{reason}" for table, _, reason in BAD])
-def test_a_bad_record_is_dropped_and_counted_and_the_rest_is_unchanged(clean, facts, table, changes, reason):
+def check_drop(clean, facts, table, reason, changes, base=0):
+    """Add 1 bad record: it is dropped with this reason, and the tables stay those of the fixture files."""
     line = len(read(facts, table)) + 1
-    add(facts, table, **changes)
+    add(facts, table, base, **changes)
     with duckdb.connect() as con:
         report = load(con, facts)
         after = tables(con)
@@ -158,12 +158,17 @@ def test_a_bad_record_is_dropped_and_counted_and_the_rest_is_unchanged(clean, fa
     assert after == clean
 
 
+@pytest.mark.parametrize("table, changes, reason", BAD, ids=[f"{table}-{reason}" for table, _, reason in BAD])
+def test_a_bad_record_is_dropped_and_counted_and_the_rest_is_unchanged(clean, facts, table, changes, reason):
+    check_drop(clean, facts, table, reason, changes)
+
+
 def test_lines_that_are_not_records_are_counted(tmp_path, facts):
     with (facts / "covenant.jsonl").open("ab") as out:
         out.write(b'{"cd_cvm": 1\n\n[1]\n{"quote": "\xff"}\n')
     report = build(facts, tmp_path / "wh.duckdb")
     assert report.dropped("covenant") == {"invalid_json": 2, "model_type": 1}
-    assert report.loaded["covenant"] == 3
+    assert report.loaded["covenant"] == len(read(FIXTURES, "covenant"))
 
 
 def test_a_lone_surrogate_is_dropped_and_not_a_crash(tmp_path, facts):
@@ -179,6 +184,104 @@ def test_a_record_with_two_faults_counts_once_and_names_both(tmp_path, facts):
     report = build(facts, tmp_path / "wh.duckdb")
     assert report.dropped("debt_line").total() == 1
     assert "quote: missing" in report.drops[0].detail and "indexer: literal_error" in report.drops[0].detail
+
+
+# AC7: covenant limits in reais
+
+EQUITY = 3  # the position of the fixture covenant with a limit and a level in reais
+
+
+def test_limits_in_reais_are_stored_with_amount_as_written_factor_and_basis(tmp_path):
+    build(FIXTURES, tmp_path / "wh.duckdb")
+    rows = query(
+        tmp_path / "wh.duckdb",
+        "SELECT metric, threshold, threshold_as_written, current_level, current_level_as_written, unit_factor, "
+        "unit_basis FROM covenant WHERE level_unit = 'reais' ORDER BY threshold",
+    )
+    assert rows == [
+        ("equity", Decimal(50_000_000), Decimal(50), Decimal(812_500_000), Decimal("812.5"), 1_000_000, "stated"),
+        ("cash", Decimal(1_500_000_000), Decimal("1.5"), None, None, 1_000_000_000, "stated"),
+    ]
+
+
+def test_a_ratio_or_percent_limit_has_no_unit_factor(tmp_path):
+    build(FIXTURES, tmp_path / "wh.duckdb")
+    rows = query(
+        tmp_path / "wh.duckdb",
+        "SELECT DISTINCT level_unit, threshold_as_written, current_level_as_written, unit_factor, unit_basis "
+        "FROM covenant WHERE level_unit <> 'reais' ORDER BY 1",
+    )
+    assert rows == [("percent", None, None, None, None), ("times", None, None, None, None)]
+
+
+@pytest.mark.parametrize(
+    "base, changes, reason",
+    [
+        (EQUITY, {"threshold": 50_000_000.01}, "amount_mismatch"),
+        (EQUITY, {"threshold": 50}, "amount_mismatch"),
+        (EQUITY, {"unit_factor": 1000}, "amount_mismatch"),
+        (EQUITY, {"unit_factor": 100}, "unit_factor: literal_error"),
+        (EQUITY, {"current_level": 812_500}, "current_level_mismatch"),
+        (EQUITY, {"current_level_as_written": None}, "current_level_incomplete"),
+        (EQUITY, {"current_level": None}, "current_level_incomplete"),
+        (EQUITY, {"threshold_as_written": None}, "amount_incomplete"),
+        (EQUITY, {"unit_factor": None}, "amount_incomplete"),
+        (EQUITY, {"unit_basis": None}, "amount_incomplete"),
+        (EQUITY, {"unit_basis": ...}, "unit_basis: missing"),
+        (EQUITY, {"threshold": -50_000_000, "threshold_as_written": -50}, "threshold_as_written: greater_than_equal"),
+        (EQUITY, {"threshold": 10**12, "threshold_as_written": 10**6}, "threshold: decimal_whole_digits"),
+        (EQUITY, {"level_unit": "times"}, "amount_not_in_reais"),
+        (EQUITY, {"level_unit": "BRL"}, "level_unit: literal_error"),
+        (EQUITY, {"metric": "net_debt_to_ebitda"}, "unit_mismatch"),
+        (0, {"metric": "equity"}, "unit_mismatch"),
+        (0, {"unit_factor": 1}, "amount_not_in_reais"),
+        (0, {"unit_basis": "stated"}, "amount_not_in_reais"),
+        (0, {"threshold_as_written": 3.5}, "amount_not_in_reais"),
+        (0, {"current_level_as_written": -0.2}, "amount_not_in_reais"),
+        (0, {"level_unit": "reais", "metric": "other"}, "amount_incomplete"),
+    ],
+)
+def test_a_bad_limit_is_dropped_and_counted_and_the_rest_is_unchanged(clean, facts, base, changes, reason):
+    check_drop(clean, facts, "covenant", reason, changes, base)
+
+
+def test_large_and_negative_levels_in_reais_are_exact(tmp_path, facts):
+    # A limit of R$ 100 bn, and the largest that fits; equity can be negative.
+    add(facts, "covenant", EQUITY, threshold=10**11, threshold_as_written=100, unit_factor=10**9,
+        current_level="-123456789012.345678", current_level_as_written="-123.456789")
+    add(facts, "covenant", EQUITY, threshold=10**11, threshold_as_written=100, unit_factor=10**9,
+        current_level=-123456789000, current_level_as_written="-123.456789")
+    add(facts, "covenant", EQUITY, metric="other", threshold="999999999999.999999",
+        threshold_as_written="999999999999.999999", unit_factor=1, current_level=None, current_level_as_written=None)
+    report = build(facts, tmp_path / "wh.duckdb")
+    assert report.dropped("covenant") == {"current_level_mismatch": 1}
+    rows = query(tmp_path / "wh.duckdb", "SELECT threshold, current_level FROM covenant WHERE threshold > 2e9 ORDER BY 1")
+    assert rows == [
+        (Decimal(10**11), Decimal(-123456789000)),
+        (Decimal("999999999999.999999"), None),
+    ]
+
+
+@pytest.mark.parametrize("table", ["debt_line", "maturity_bucket"])
+def test_an_amount_in_billions_loads(tmp_path, facts, table):
+    add(facts, table, amount_brl=2_750_000_000, amount_as_written=2.75, unit_factor=10**9)
+    assert build(facts, tmp_path / "wh.duckdb").drops == []
+    rows = query(tmp_path / "wh.duckdb", f"SELECT amount_brl FROM {table} WHERE unit_factor = 1000000000")
+    assert rows == [(Decimal(2_750_000_000),)]
+
+
+@pytest.mark.parametrize(
+    "change",
+    [
+        "threshold = threshold + 1", "current_level = 1", "unit_factor = NULL", "current_level_as_written = NULL",
+        "level_unit = 'times'", "metric = 'current_ratio'", "threshold_as_written = NULL",
+    ],
+)
+def test_the_table_itself_refuses_an_inconsistent_limit(change):
+    with duckdb.connect() as con:
+        load(con, FIXTURES)
+        with pytest.raises(duckdb.ConstraintException, match="CHECK"):
+            con.execute(f"UPDATE covenant SET {change} WHERE metric = 'equity'")
 
 
 # AC4: a valid record that points to nothing fails the load
@@ -277,7 +380,7 @@ def test_two_equal_lines_that_the_page_prints_are_both_kept(tmp_path):
 
 def test_two_different_records_with_one_key_fail(tmp_path, facts):
     add(facts, "company", name="Outro Nome Inventado S.A.")
-    with pytest.raises(LoadError, match=r"company.jsonl line 3 \(cd_cvm=900001\) contradicts line 1"):
+    with pytest.raises(LoadError, match=r"company.jsonl line 4 \(cd_cvm=900001\) contradicts line 1"):
         build(facts, tmp_path / "wh.duckdb")
 
 
