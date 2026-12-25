@@ -3,7 +3,8 @@
 Every line of every .jsonl file is a page record: all fields with their type, a text that
 is not empty, a hash that matches it, the company of the file name, pages in order.
 With --universe: 1 file and 1 index row per company and no other file, the filing of the
-universe, a page count that matches the file, and a reason for each company with no page.
+universe, a page count that matches the file, picture pages that are stored pages, and a
+reason for each company with no page.
 
 Run: python -m src.pages.check store/pages [--universe store/universe_round1.csv]
 """
@@ -64,6 +65,9 @@ def check_universe(directory: Path, universe_csv: Path) -> list[str]:
             problems.append(f"company {code}: the filing is not the one of the universe")
         if row["pages_located"] != str(len(records)):
             problems.append(f"company {code}: {len(records)} pages, but {row['pages_located']} in {INDEX_NAME}")
+        unstored = set((row["picture_pages"] or "").split()) - {str(record.get("page")) for record in records}
+        if unstored:
+            problems.append(f"company {code}: picture pages that are not stored: {', '.join(sorted(unstored))}")
         if row["status"] not in STATUSES or (row["status"] == "ok") != bool(records):
             problems.append(f"company {code}: status {row['status']!r} with {len(records)} pages")
         if not records and not row["reason"].strip():

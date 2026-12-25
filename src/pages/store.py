@@ -17,6 +17,9 @@ each status that is not "ok":
     no_text          the notes PDF has no text layer
     no_notes_pdf     the package holds no notes PDF in group 412
     download_failed  the document server did not deliver the package; a later run asks again
+
+`picture_pages` of index.csv holds the numbers, separated by spaces, of the stored pages whose
+tables are pictures (rule: src/pages/pictures.py). The text of these pages lacks the numbers.
 """
 from __future__ import annotations
 
@@ -31,7 +34,7 @@ PAGE_FIELDS = {
 }
 INDEX_FIELDS = [
     "cd_cvm", "name", "id_doc", "version", "received", "status", "reason", "chosen_by", "notes_files", "notes_sha256",
-    "pages_total", "pages_without_text", "pages_located",
+    "pages_total", "pages_without_text", "pages_located", "picture_pages",
 ]
 STATUSES = {"ok", "no_located_page", "no_text", "no_notes_pdf", "download_failed"}
 INDEX_NAME = "index.csv"

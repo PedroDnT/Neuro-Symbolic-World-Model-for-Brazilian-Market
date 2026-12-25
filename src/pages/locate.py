@@ -20,13 +20,17 @@ the next numbered heading ("17. ...", or "5.5 ..." and "6. ..."). That last page
 because the end of the note can be above the heading. A page between 2 kept pages that is
 in no debt note and holds no debt word stays out.
 
+A number in parentheses is a heading only when the title is in capitals ("( 18 ) EMPRÉSTIMOS"),
+and only another one ends its note, because footnotes look like "(2) Debêntures: ...".
+
 The rule prefers 1 page too many: a page that is not stored cannot be read later. Its limits:
 - Content on a page with no text layer (a scan) is not found.
 - A note with no number, or with a title that does not start with a word of DEBT_HEADING
   (for example "Payable under the recovery plan"), has no known start. When the next heading
   is not found within MAX_NOTE_PAGES, the note has no known end. In both cases only the
   other rules apply. `python -m src.pages.locate` lists the debt notes of each company of the
-  universe with both headings, and the pages that the store lacks.
+  universe with both headings, and the pages that the store lacks. It reports a company that
+  has no debt note with a known end outside the table of contents.
 """
 from __future__ import annotations
 
@@ -42,11 +46,18 @@ DEBT = re.compile(
     r"empr[ée]stimos|financiamentos|deb[êe]ntures|notas\s+comerciais|\bbonds?\b|senior\s+notes", re.I
 )
 NUMBER_END = r"[ \t]*[.)–-]?[ \t]*"
+NOTE_WORD = r"^[ \t]*(?:(?i:nota)\s+)?"
+CAPITALS = r"(?=[^a-zß-ÿ\r\n]+(?![^\r\n]))"  # no small letter up to the end of the line
 DEBT_HEADING = re.compile(
-    r"^[ \t]*(?:nota\s+)?(\d{1,2}(?:\.\d{1,2})?)" + NUMBER_END
-    + r"(?:empr[ée]stimos|financiamentos|deb[êe]ntures|(?:instrumentos|t[íi]tulos)\s+de\s+d[íi]vida)[^\r\n]*",
-    re.I | re.M,
+    NOTE_WORD + r"(?:(?P<plain>\d{1,2}(?:\.\d{1,2})?)" + NUMBER_END
+    + r"|\([ \t]*(?P<parens>\d{1,2}(?:\.\d{1,2})?)[ \t]*\)" + NUMBER_END + CAPITALS + ")"
+    + r"(?i:empr[ée]stimos|financiamentos|deb[êe]ntures|(?:instrumentos|t[íi]tulos)\s+de\s+d[íi]vida)[^\r\n]*",
+    re.M,
 )
+# A line of a table of contents: it ends with dots or with a page number.
+CONTENTS_LINE = re.compile(r"(?:\.{3}[ .]*\d*|\s\d{1,3})\s*$")
+NUMBERED_LINE = re.compile(NOTE_WORD + r"\(?[ \t]*(\d{1,2})[ \t]*\)?" + NUMBER_END + r"(?<!\d)[A-ZÀ-Ý]", re.M)
+MIN_CONTENTS_LINES = 20
 INDEXER = re.compile(
     r"\bCDI\b|\bIPCA\b|\bSELIC\b|\bTJLP\b|\bTLP\b|\bSOFR\b|\bLIBOR\b|pr[ée][- ]?fixad|indexador|"
     r"%\s*a\.\s?a\.|juros\s+(?:fixos|vari[áa]veis)", re.I
@@ -88,27 +99,32 @@ class DebtNote(NamedTuple):
     last: Optional[int]  # the page of the next heading; None when it is not found
     heading: str
     next_heading: str
+    in_contents: bool  # a line of the table of contents, not the note
 
 
-def _next_heading(number: str) -> re.Pattern:
+def _next_heading(number: str, in_parentheses: bool) -> re.Pattern:
     """The heading after note `number`: 17 after 16; 5.5 or 6 after 5.4. The title starts with a capital letter."""
     major, _, minor = number.partition(".")
     numbers = [str(int(major) + 1)] + ([rf"{major}\.0?{int(minor) + 1}"] if minor else [])
-    return re.compile(rf"^[ \t]*(?:(?i:nota)\s+)?(?:{'|'.join(numbers)}){NUMBER_END}(?<!\d)[A-ZÀ-Ý][^\r\n]*", re.M)
+    pattern = f"(?:{'|'.join(numbers)})"
+    pattern = rf"\([ \t]*{pattern}[ \t]*\){NUMBER_END}{CAPITALS}" if in_parentheses else rf"{pattern}{NUMBER_END}(?<!\d)"
+    return re.compile(NOTE_WORD + pattern + r"[A-ZÀ-Ý][^\r\n]*", re.M)
 
 
 def debt_notes(pages: list[str]) -> list[DebtNote]:
     """Every numbered debt heading with the page where its note ends. A table of contents gives a short one."""
     notes = []
     for first, text in enumerate(pages, start=1):
+        contents_page = len(set(NUMBERED_LINE.findall(text))) >= MIN_CONTENTS_LINES
         for heading in DEBT_HEADING.finditer(text):
-            pattern, last, found = _next_heading(heading[1]), None, None
+            pattern, last, found = _next_heading(heading["plain"] or heading["parens"], bool(heading["parens"])), None, None
             for number in range(first, min(first + MAX_NOTE_PAGES, len(pages) + 1)):
                 found = pattern.search(pages[number - 1], heading.end() if number == first else 0)
                 if found:
                     last = number
                     break
-            notes.append(DebtNote(first, last, heading[0].strip(), found[0].strip() if found else ""))
+            in_contents = contents_page or bool(CONTENTS_LINE.search(heading[0]))
+            notes.append(DebtNote(first, last, heading[0].strip(), found[0].strip() if found else "", in_contents))
     return notes
 
 
@@ -136,7 +152,8 @@ def locate(pages: list[str], statement_year: int) -> dict[int, list[str]]:
 
 def main() -> int:
     """List the debt notes of each company of the universe. Exit 1 when the store lacks a page
-    of one, or when a company has no debt note or no notes PDF in the cache."""
+    of one, or when a company has no notes PDF in the cache, or no debt note with a known end
+    outside the table of contents."""
     from src.extraction.sources import _pdf_pages
     from src.pages.cache import PAGES_DIR
     from src.pages.collect import load_universe
@@ -155,13 +172,14 @@ def main() -> int:
         stored = {record["page"] for record in read_pages(pages_path(PAGES_DIR, cd_cvm))}
         print(f"{cd_cvm} {company['name']}: {len(stored)} of {len(pages)} pages")
         notes = debt_notes(pages)
-        if not notes:
-            print("    no debt note found: read the headings of this company")
+        if not any(note.last and not note.in_contents for note in notes):
+            print("    no debt note with a known end: read the headings of this company")
             lacking += 1
         for note in notes:
             missing = [n for n in range(note.first, (note.last or note.first) + 1) if n not in stored]
             lacking += len(missing)
             end = f"{note.last} {note.next_heading[:50]!r}" if note.last else "end not found"
+            end += " (contents)" if note.in_contents else ""
             print(f"    {note.first} {note.heading[:60]!r} -> {end}; missing: {missing or 'none'}")
     return 1 if lacking else 0
 

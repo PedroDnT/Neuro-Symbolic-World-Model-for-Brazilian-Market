@@ -1,7 +1,10 @@
 """A debt note is kept whole, from its heading to the next numbered heading. No download."""
 import pytest
 
-from src.pages.locate import MAX_NOTE_PAGES, debt_notes, locate, page_hits
+from src.pages import cache, collect
+from src.pages.locate import MAX_NOTE_PAGES, debt_notes, locate, main, page_hits
+from src.pages.packages import package_path
+from tests.fixtures.pages.make import package, pdf
 
 HIT, PROSE = "Vencimento antecipado", "Texto"
 DEBT = "16. Empréstimos, financiamentos e debêntures\nCDI + 1,5% a.a."
@@ -34,6 +37,8 @@ def test_a_gap_page_outside_a_debt_note_is_kept_only_when_it_holds_a_debt_word()
     ("16 EMPRÉSTIMOS E FINANCIAMENTOS", "17 FORNECEDORES"),
     ("NOTA 16 - EMPRÉSTIMOS", "NOTA 17 - FORNECEDORES"),
     ("NOTA 16. INSTRUMENTOS DE DÍVIDA", "NOTA 17. CONCESSÕES A PAGAR"),
+    ("( 16 ) EMPRÉSTIMOS E FINANCIAMENTOS", "( 17 ) FORNECEDORES"),
+    ("(16) DEBÊNTURES", "(17) FORNECEDORES"),
     ("5.4 Empréstimos", "5.5 Arrendamento"),
     ("5.4 Debêntures", "6. Fornecedores"),
 ])
@@ -57,3 +62,46 @@ def test_a_note_with_no_end_adds_no_page():
 
 def test_a_page_of_the_note_without_text_is_not_kept():
     assert set(locate([DEBT, PROSE, " \r\n", ROWS, "17. Fornecedores"], 2025)) == {1, 2, 4, 5}
+
+
+def test_a_footnote_with_a_number_in_parentheses_is_not_a_heading():
+    footnotes = "(2) Debêntures: emitidas pelas controladas\n(3) Empréstimos e contas a receber"
+    assert debt_notes([footnotes]) == []
+    # Neither a footnote nor a heading of the other style ends the note.
+    note, = debt_notes(["( 16 ) EMPRÉSTIMOS", "(17) Valor em reais\n17 FORNECEDORES", "( 17 ) FORNECEDORES"])
+    assert note.last == 3
+    note, = debt_notes(["16. Empréstimos", "(17) FORNECEDORES", "17. Fornecedores"])
+    assert note.last == 3
+
+
+@pytest.mark.parametrize("contents", [
+    "( 16 ) EMPRÉSTIMOS ............ 40\n( 17 ) FORNECEDORES ............ 45",
+    "16. Empréstimos 40\n17. Fornecedores 45",
+    "\n".join(f"{number}. {'Empréstimos' if number == 16 else 'Outra nota'}" for number in range(1, 25)),
+])
+def test_a_line_of_the_table_of_contents_is_marked(contents):
+    assert [(note.last, note.in_contents) for note in debt_notes([contents])] == [(1, True)]
+    assert debt_notes(["16. Empréstimos e financiamentos", "17. Fornecedores"])[0].in_contents is False
+
+
+CONTENTS = ["16. Empréstimos ........ 2", "17. Fornecedores ........ 9"]
+
+
+@pytest.mark.parametrize("pages, code", [
+    ([CONTENTS, ["16. Empréstimos"], ["Texto"], ["17. Fornecedores"]], 0),
+    ([CONTENTS, ["37.3 Empréstimos"], ["Texto"]], 1),  # the end is not found
+    ([CONTENTS, ["Texto"]], 1),
+    ([["Empréstimos com vencimento antecipado"]], 1),
+])
+def test_the_command_needs_a_debt_note_with_a_known_end(tmp_path, monkeypatch, capsys, pages, code):
+    monkeypatch.setenv("ROUND1_CACHE", str(tmp_path / "cache"))
+    monkeypatch.setattr(cache, "PAGES_DIR", tmp_path / "pages")
+    company = {
+        "cd_cvm": 1, "name": "TESTE", "id_doc": "77", "version": 1, "received": "2026-03-01",
+        "reference_date": "2025-12-31", "link": "",
+    }
+    monkeypatch.setattr(collect, "load_universe", lambda: [company])
+    package(package_path(1, "77"), [("412", "n.pdf", pdf(pages))])
+    collect.collect([company], tmp_path / "pages")
+    assert main() == code
+    assert ("no debt note with a known end" in capsys.readouterr().out) == bool(code)
