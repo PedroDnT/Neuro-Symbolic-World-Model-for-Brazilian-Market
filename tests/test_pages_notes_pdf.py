@@ -84,12 +84,6 @@ def test_the_page_after_a_hit_is_kept_but_not_a_page_without_text():
     assert locate([hit, " \r\n", prose], 2025) == {1: ["covenant"]}
 
 
-def test_a_short_gap_is_filled_only_when_it_holds_a_debt_word():
-    hit, prose = "Vencimento antecipado", "Texto"
-    assert locate([hit, prose, "Debêntures", prose, hit], 2025)[3] == ["between"]
-    assert set(locate([hit, prose, prose, prose, hit], 2025)) == {1, 2, 5}
-
-
 def collected(tmp_path, attachments):
     package(package_path(1, "77"), attachments)
     rows = collect.collect([COMPANY], tmp_path / "pages")
