@@ -20,7 +20,7 @@ STORE_DIR = ROOT / "store"
 PAGES_DIR = STORE_DIR / "pages"
 UNIVERSE_CSV = STORE_DIR / "universe_round1.csv"
 CVM_HOSTS = {"dados.cvm.gov.br", "www.rad.cvm.gov.br"}
-# The CVM document server refuses the default agent of `requests`.
+# A generic browser agent: the document server does not serve the agent of `requests`.
 HEADERS = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"}
 MAX_DOWNLOAD_BYTES = 1 << 30
 
@@ -37,7 +37,8 @@ def fetch(url: str, dest: Path, retries: int = 4, timeout: int = 300) -> Path:
     """Return `dest`; download it over https first when it is not in the cache.
 
     Only the CVM hosts are allowed. A cut or failed download raises ERR_DATA_FETCH and
-    leaves no file at `dest`.
+    leaves no file at `dest`. A refusal (HTTP 4xx, for example the block page of the server)
+    is not retried and not worked around: the caller records it, and a later run asks again.
     """
     if dest.exists() and dest.stat().st_size > 0:
         return dest
@@ -66,6 +67,8 @@ def fetch(url: str, dest: Path, retries: int = 4, timeout: int = 300) -> Path:
         except (requests.RequestException, ValueError, OSError) as exc:
             last_error = exc
             part.unlink(missing_ok=True)
+            if isinstance(exc, requests.HTTPError) and exc.response.status_code < 500:
+                break
             if attempt + 1 < retries:
                 time.sleep(2**attempt)
     raise data_fetch_error(MODULE, last_error) from last_error
