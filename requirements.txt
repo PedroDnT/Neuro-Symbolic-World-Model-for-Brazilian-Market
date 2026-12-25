@@ -26,3 +26,6 @@ ipykernel==7.4.0
 # FIDC contagion test (docs/FIDC_CONTAGION.md).
 lightgbm==4.7.0
 scikit-learn==1.9.1
+
+# Round 1 warehouse (docs/waves/specs/F2.md).
+duckdb==1.5.6

@@ -9,7 +9,7 @@
 
 ```yaml header
 design: none
-bootstrap: "test -x /home/user/.venvs/round1/bin/python || python3 -m venv /home/user/.venvs/round1; /home/user/.venvs/round1/bin/pip install -q -r requirements.txt; ln -sfn /home/user/.venvs/round1 .venv"
+bootstrap: "test -x /home/user/.venvs/round1/bin/python || python3.12 -m venv /home/user/.venvs/round1; /home/user/.venvs/round1/bin/pip install -q -r requirements.txt; ln -sfn /home/user/.venvs/round1 .venv"
 gates: {lint: "python3 -m compileall -q src tests", unit: ".venv/bin/pytest -q"}
 max_wave_width: 8
 ```
@@ -392,8 +392,8 @@ Manual gates the orchestrator must stop at:
 ```yaml status
 base_branch: main
 integration_branch: cclaude/magical-lovelace-0gx7qa
-integration_head: none
-W1: pending
+integration_head: 13b9c42
+W1: running
 W2: pending
 W3: pending
 W4: pending
@@ -403,8 +403,8 @@ W7: pending
 W8: pending
 W9: pending
 W10: pending
-P1: pending
-P2: pending
+P1: running
+P2: running
 P3a: pending
 P3b: pending
 P3c: pending
