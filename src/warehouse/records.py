@@ -105,8 +105,9 @@ class PageRecord(Record):
     """A line of the page store, or the same line with `text_length` in place of `text`.
 
     The warehouse keeps the hash and the length, not the text: auto-ontology samples column values, and a
-    page of free text would be noise there. `cd_cvm`, `version` and `received` are only compared with the
-    document.
+    page of free text would be noise there. It does not keep `located_by` either: these are the rules that
+    chose the page, and only the page store holds them. `cd_cvm`, `version` and `received` are only compared
+    with the document.
     """
 
     cd_cvm: Positive
@@ -114,6 +115,7 @@ class PageRecord(Record):
     version: Positive
     received: Date
     page: Positive
+    located_by: Optional[list[str]] = None
     text_sha256: Annotated[str, Field(pattern=r"^[0-9a-f]{64}$")]
     text: Optional[str] = None
     text_length: Optional[Annotated[int, Field(ge=0, le=MAX_INT)]] = None
