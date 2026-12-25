@@ -19,6 +19,7 @@ import pandas as pd
 from src.pages.cache import PAGES_DIR, UNIVERSE_CSV
 from src.pages.locate import locate
 from src.pages.packages import NoNotesPdf, download_package, notes_path, notes_pdf
+from src.pages.pictures import picture_pages
 from src.pages.store import read_index, text_hash, write_index, write_pages
 
 MAX_REQUESTS = 3
@@ -64,6 +65,7 @@ def company_pages(company: dict, package: Path) -> tuple[dict, list[dict]]:
         "pages_total": len(notes.pages),
         "pages_without_text": without_text,
         "pages_located": len(records),
+        "picture_pages": " ".join(map(str, picture_pages(notes.path, {r["page"]: r["text"] for r in records}))),
     }
     return values, records
 

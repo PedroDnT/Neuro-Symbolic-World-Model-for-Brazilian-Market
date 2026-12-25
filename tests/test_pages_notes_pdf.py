@@ -9,6 +9,7 @@ from defusedxml import DefusedXmlException
 from src.pages import cache, check, collect
 from src.pages.locate import locate, page_hits
 from src.pages.packages import NoNotesPdf, notes_pdf, package_path
+from src.pages.pictures import cover, is_picture_page
 from src.pages.store import read_index, read_pages
 from tests.fixtures.pages.make import COVENANTS, DEBT_PAGE, NOTES, PROSE, SCHEDULE, package, pdf
 
@@ -163,3 +164,40 @@ def test_only_cvm_hosts_are_asked_and_a_refusal_is_not_retried(tmp_path, monkeyp
     with pytest.raises(RuntimeError, match="ERR_DATA_FETCH"):
         cache.fetch("http://www.rad.cvm.gov.br/x", tmp_path / "a.zip")
     assert asked == ["https://www.rad.cvm.gov.br/x"] and not (tmp_path / "a.zip").exists()
+
+
+PAGE = (0, 0, 100, 100)
+
+
+def test_the_cover_counts_an_area_under_two_pictures_once_and_only_on_the_page():
+    assert cover([], PAGE) == 0
+    assert cover([(0, 0, 50, 50), (25, 25, 75, 75)], PAGE) == pytest.approx(0.4375)
+    assert cover([(0, 0, 10, 100), (0, 0, 10, 100), (90, 0, 200, 100)], PAGE) == pytest.approx(0.2)
+
+
+@pytest.mark.parametrize("text, boxes, expected", [
+    ("Consolidado", [(0, 0, 40, 50)], True),
+    ("Consolidado", [(0, 0, 40, 49)], False),
+    ("Consolidado", [(0, 0, 40, 30), (0, 60, 40, 90)], True),
+    ("1.234 1.234.567 10.000 2.000", [(0, 0, 40, 50)], True),
+    ("1.234 1.234.567 10.000 2.000 3.000", [(0, 0, 40, 50)], False),
+    ("a" * 1999, [(0, 0, 40, 50)], True),
+    ("a" * 2000, [(0, 0, 40, 50)], False),
+    ("a" * 500, [PAGE], False),  # a background under real text
+    ("a" * 500, [PAGE, (0, 0, 40, 50)], True),  # a background and a table
+    ("a" * 499, [PAGE], True),  # it can be a scan
+])
+def test_the_rule_for_a_picture_page(text, boxes, expected):
+    assert is_picture_page(text, boxes, PAGE) is expected
+
+
+def test_collect_records_the_stored_pages_whose_table_is_a_picture(tmp_path):
+    table = (20, 20, 200, 100)
+    pictures = {3: [table], 4: [(0, 0, 60, 60)], 5: [table], 7: [table]}  # page 7 is not stored
+    row, arguments = collected(tmp_path, [("412", "n.pdf", pdf(NOTES, pictures))])
+    assert row["picture_pages"] == "3 5"
+    assert read_index(tmp_path / "pages")[1]["picture_pages"] == "3 5"
+    assert check.main(arguments) == 0
+    index = tmp_path / "pages" / "index.csv"
+    index.write_text(index.read_text().replace("3 5", "3 7"))
+    assert check.main(arguments) == 1

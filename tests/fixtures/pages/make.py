@@ -12,8 +12,11 @@ COVENANTS = ["Cláusulas restritivas (covenants)", "Dívida líquida / EBITDA at
 NOTES = [PROSE, DEBT_PAGE, SCHEDULE, COVENANTS, PROSE, PROSE, PROSE]
 
 
-def pdf(pages: list[list[str]]) -> bytes:
-    """A PDF with 1 text line per string. A page with no line has no text layer."""
+def pdf(pages: list[list[str]], pictures: dict[int, list[tuple[int, int, int, int]]] | None = None) -> bytes:
+    """A PDF of 300 x 200 points per page, with 1 text line per string. A page with no line has no text layer.
+
+    `pictures`: page number from 1 -> the left, bottom, width and height of each embedded picture.
+    """
     kids = " ".join(f"{4 + 2 * i} 0 R" for i in range(len(pages)))
     objects = [
         b"<</Type/Catalog/Pages 2 0 R>>",
@@ -25,7 +28,11 @@ def pdf(pages: list[list[str]]) -> bytes:
             b"(" + line.encode("cp1252").replace(b"\\", b"\\\\").replace(b"(", b"\\(").replace(b")", b"\\)") + b") Tj T* "
             for line in lines
         )
-        stream = b"BT /F1 12 Tf 14 TL 20 180 Td " + shown + b"ET"
+        drawn = b"".join(
+            f"q {width} 0 0 {height} {left} {bottom} cm BI /W 1 /H 1 /CS /G /BPC 8 ID ".encode() + b"\x80 EI Q "
+            for left, bottom, width, height in (pictures or {}).get(i + 1, [])
+        )
+        stream = drawn + b"BT /F1 12 Tf 14 TL 20 180 Td " + shown + b"ET"
         objects.append(
             f"<</Type/Page/Parent 2 0 R/MediaBox[0 0 300 200]/Resources<</Font<</F1 3 0 R>>>>/Contents {5 + 2 * i} 0 R>>".encode()
         )
