@@ -403,8 +403,8 @@ W7: pending
 W8: pending
 W9: pending
 W10: pending
-P1: running
-P2: running
+P1: gated
+P2: gated
 P3a: pending
 P3b: pending
 P3c: pending
