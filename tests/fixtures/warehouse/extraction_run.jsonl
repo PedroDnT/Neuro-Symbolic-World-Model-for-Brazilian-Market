@@ -2,3 +2,4 @@
 {"run_id": "run-beta-vision", "cd_cvm": 900002, "id_doc": 9000021, "model": "invented-model", "reader": "vision", "prompt_version": "debt-v1", "started_at": "2026-01-05T12:05:00.250000Z", "status": "ok", "cost_usd": null}
 {"run_id": "run-alfa-v1", "cd_cvm": 900001, "id_doc": 9000011, "model": "invented-model", "reader": "text", "prompt_version": "debt-v1", "started_at": "2026-01-05T11:00:00Z", "status": "no_sections", "cost_usd": 0}
 {"run_id": "run-beta-none", "cd_cvm": 900002, "id_doc": null, "model": "invented-model", "reader": "text", "prompt_version": "debt-v1", "started_at": "2026-01-05T11:30:00Z", "status": "no_document", "cost_usd": 0}
+{"run_id": "run-gama-text", "cd_cvm": 900003, "id_doc": 9000031, "model": "invented-model", "reader": "text", "prompt_version": "debt-v2", "started_at": "2026-01-06T09:00:00Z", "status": "ok", "cost_usd": 0.02}
