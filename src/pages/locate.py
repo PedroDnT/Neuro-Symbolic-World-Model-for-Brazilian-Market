@@ -11,25 +11,41 @@ A page is a hit for each rule that it meets:
               financeiros"
 
 The page after each hit is kept too ("next"), because tables run over the page end, and so
-are 1 or 2 pages between 2 kept pages when they hold a debt word ("between"), because a
-debt note is continuous.
+are 1 or 2 pages between 2 kept pages when they hold a debt word ("between").
 
-The rule prefers 1 page too many: a page that is not stored cannot be read later. On the
-DFP 2025 it keeps 11 to 34 pages of notes that have 50 to 149. Its limit: content on a page
-with no text layer (a scan) is not found.
+A debt note is kept whole ("note"), also a page of it that meets no rule and holds no debt
+word, for example a table that names each debenture only as "7th issue". The note starts at
+its numbered heading ("16. Empréstimos, ...", "5.4 Empréstimos, ...") and ends on the page of
+the next numbered heading ("17. ...", or "5.5 ..." and "6. ..."). That last page is kept,
+because the end of the note can be above the heading. A page between 2 kept pages that is
+in no debt note and holds no debt word stays out.
+
+The rule prefers 1 page too many: a page that is not stored cannot be read later. Its limits:
+- Content on a page with no text layer (a scan) is not found.
+- A note with no number, or with a title that does not start with a word of DEBT_HEADING
+  (for example "Payable under the recovery plan"), has no known start. When the next heading
+  is not found within MAX_NOTE_PAGES, the note has no known end. In both cases only the
+  other rules apply. `python -m src.pages.locate` lists the debt notes of each company of the
+  universe with both headings, and the pages that the store lacks.
 """
 from __future__ import annotations
 
 import re
+import sys
+from typing import NamedTuple, Optional
 
 MIN_INDEXERS, DENSE_DEBT_WORDS, MIN_YEARS, MIN_YEAR_DEBT_WORDS, MIN_BANDS = 3, 6, 3, 3, 2
 MAX_GAP = 2
+MAX_NOTE_PAGES = 25
 
 DEBT = re.compile(
     r"empr[ée]stimos|financiamentos|deb[êe]ntures|notas\s+comerciais|\bbonds?\b|senior\s+notes", re.I
 )
+NUMBER_END = r"[ \t]*[.)–-]?[ \t]*"
 DEBT_HEADING = re.compile(
-    r"^[ \t]*(?:nota\s+)?\d{1,2}(?:\.\d{1,2})?[ \t]*[.)–-]?[ \t]*(?:empr[ée]stimos|financiamentos|deb[êe]ntures)", re.I | re.M
+    r"^[ \t]*(?:nota\s+)?(\d{1,2}(?:\.\d{1,2})?)" + NUMBER_END
+    + r"(?:empr[ée]stimos|financiamentos|deb[êe]ntures|(?:instrumentos|t[íi]tulos)\s+de\s+d[íi]vida)[^\r\n]*",
+    re.I | re.M,
 )
 INDEXER = re.compile(
     r"\bCDI\b|\bIPCA\b|\bSELIC\b|\bTJLP\b|\bTLP\b|\bSOFR\b|\bLIBOR\b|pr[ée][- ]?fixad|indexador|"
@@ -67,6 +83,35 @@ def page_hits(text: str, statement_year: int) -> list[str]:
     return hits
 
 
+class DebtNote(NamedTuple):
+    first: int  # the page of the heading
+    last: Optional[int]  # the page of the next heading; None when it is not found
+    heading: str
+    next_heading: str
+
+
+def _next_heading(number: str) -> re.Pattern:
+    """The heading after note `number`: 17 after 16; 5.5 or 6 after 5.4. The title starts with a capital letter."""
+    major, _, minor = number.partition(".")
+    numbers = [str(int(major) + 1)] + ([rf"{major}\.0?{int(minor) + 1}"] if minor else [])
+    return re.compile(rf"^[ \t]*(?:(?i:nota)\s+)?(?:{'|'.join(numbers)}){NUMBER_END}(?<!\d)[A-ZÀ-Ý][^\r\n]*", re.M)
+
+
+def debt_notes(pages: list[str]) -> list[DebtNote]:
+    """Every numbered debt heading with the page where its note ends. A table of contents gives a short one."""
+    notes = []
+    for first, text in enumerate(pages, start=1):
+        for heading in DEBT_HEADING.finditer(text):
+            pattern, last, found = _next_heading(heading[1]), None, None
+            for number in range(first, min(first + MAX_NOTE_PAGES, len(pages) + 1)):
+                found = pattern.search(pages[number - 1], heading.end() if number == first else 0)
+                if found:
+                    last = number
+                    break
+            notes.append(DebtNote(first, last, heading[0].strip(), found[0].strip() if found else ""))
+    return notes
+
+
 def locate(pages: list[str], statement_year: int) -> dict[int, list[str]]:
     """Page number (from 1) -> the rules that kept it. A page with no text is never kept."""
     located: dict[int, list[str]] = {}
@@ -82,4 +127,44 @@ def locate(pages: list[str], statement_year: int) -> dict[int, list[str]]:
         gap = range(before + 1, after)
         if len(gap) <= MAX_GAP and any(DEBT.search(pages[number - 1]) for number in gap):
             located.update({number: ["between"] for number in gap if pages[number - 1].strip()})
+    for note in debt_notes(pages):
+        for number in range(note.first, (note.last or note.first) + 1):
+            if pages[number - 1].strip():
+                located.setdefault(number, ["note"])
     return dict(sorted(located.items()))
+
+
+def main() -> int:
+    """List the debt notes of each company of the universe. Exit 1 when the store lacks a page
+    of one, or when a company has no debt note or no notes PDF in the cache."""
+    from src.extraction.sources import _pdf_pages
+    from src.pages.cache import PAGES_DIR
+    from src.pages.collect import load_universe
+    from src.pages.packages import notes_path
+    from src.pages.store import pages_path, read_pages
+
+    lacking = 0
+    for company in load_universe():
+        cd_cvm = int(company["cd_cvm"])
+        path = notes_path(cd_cvm, company["id_doc"])
+        if not path.exists():
+            print(f"{cd_cvm} {company['name']}: no notes PDF in the cache, not checked")
+            lacking += 1
+            continue
+        pages = _pdf_pages(path.read_bytes())
+        stored = {record["page"] for record in read_pages(pages_path(PAGES_DIR, cd_cvm))}
+        print(f"{cd_cvm} {company['name']}: {len(stored)} of {len(pages)} pages")
+        notes = debt_notes(pages)
+        if not notes:
+            print("    no debt note found: read the headings of this company")
+            lacking += 1
+        for note in notes:
+            missing = [n for n in range(note.first, (note.last or note.first) + 1) if n not in stored]
+            lacking += len(missing)
+            end = f"{note.last} {note.next_heading[:50]!r}" if note.last else "end not found"
+            print(f"    {note.first} {note.heading[:60]!r} -> {end}; missing: {missing or 'none'}")
+    return 1 if lacking else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -65,6 +65,27 @@ def test_debt_is_in_reais_and_counts_a_repeated_row_once(tmp_path):
     assert select(path, register).set_index("cd_cvm")["debt_brl"].to_dict() == {2: 6000, 1: 5000}
 
 
+def link(child, parent):
+    return {"child_cd_cvm": child, "child_name": f"C{child}", "parent_cd_cvm": parent, "parent_name": f"C{parent}"}
+
+
+def test_a_filer_controlled_by_a_filer_ranked_above_it_gives_its_place_to_the_next(tmp_path):
+    balance = [line for code, amount in ((1, 9), (2, 8), (3, 7), (4, 6), (5, 5)) for line in debt(code, 0, amount)]
+    path, register = build(tmp_path, balance, {1: "Alimentos", 2: "Alimentos", 3: "Alimentos", 4: "Bancos", 5: "Alimentos"})
+    # 3 is a child of 2, which is a child of 1. 5 is a child of a bank, which is not in the ranking.
+    links = [link(2, 1), link(3, 2), link(5, 4)]
+    assert list(select(path, register, top_n=2, links=[])["cd_cvm"]) == [1, 2]
+    assert list(select(path, register, top_n=2, links=links)["cd_cvm"]) == [1, 5]
+    reasons = rank_filers(path, register, links).set_index("cd_cvm")["excluded"]
+    assert (reasons[2], reasons[3], reasons[5]) == ("controlled by 1 C1", "controlled by 2 C2", "")
+
+
+def test_a_child_ranked_above_its_parent_raises(tmp_path):
+    path, register = build(tmp_path, debt(1, 9, 9) + debt(2, 9, 9), {1: "Alimentos", 2: "Alimentos"})
+    with pytest.raises(ValueError, match="1 C1 is controlled by 2 C2"):
+        select(path, register, links=[link(1, 2)])
+
+
 def test_two_values_for_one_account_raise(tmp_path):
     path, register = build(tmp_path, debt(1, 2, 3) + debt(1, 2, 4), {1: "Alimentos"})
     with pytest.raises(ValueError, match="2 different values"):
