@@ -2,7 +2,7 @@
 
 Each line of a .jsonl file is 1 located page of the notes:
 
-    cd_cvm, id_doc, version, received   the filing
+    cd_cvm, id_doc, version, received   the filing; the first 3 are JSON integers
     page                                page of the notes PDF, from 1 (not the printed number)
     located_by                          the rules of src/pages/locate.py that kept the page
     text                                the text layer exactly as PDFium gives it
@@ -26,7 +26,7 @@ import json
 from pathlib import Path
 
 PAGE_FIELDS = {
-    "cd_cvm": int, "id_doc": str, "version": int, "received": str, "page": int, "located_by": list, "text": str,
+    "cd_cvm": int, "id_doc": int, "version": int, "received": str, "page": int, "located_by": list, "text": str,
     "text_sha256": str,
 }
 INDEX_FIELDS = [

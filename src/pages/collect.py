@@ -39,7 +39,7 @@ def company_pages(company: dict, package: Path) -> tuple[dict, list[dict]]:
     records = [
         {
             "cd_cvm": cd_cvm,
-            "id_doc": id_doc,
+            "id_doc": int(id_doc),
             "version": int(company["version"]),
             "received": company["received"],
             "page": number,
