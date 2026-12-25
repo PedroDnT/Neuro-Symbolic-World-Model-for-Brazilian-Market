@@ -324,6 +324,19 @@ def test_the_structured_request(make):
                                 "max_price": {"prompt": 0.3, "completion": 1.2, "request": 0}}
 
 
+@pytest.mark.parametrize("size, prompt, completion, cache_write", [
+    (10, 8, 40, "0.00001"),
+    (600_000, 16, 60, "0.00002"),  # the bound of the text reaches the tier of 272,000 tokens
+])
+def test_the_provider_limit_is_the_plain_price_and_the_reservation_the_dearest(make, size, prompt, completion, cache_write):
+    seen = []
+    client, endpoint, ledger = make(lambda request: seen.append(ledger.reserved_usd) or body(), model="tiers", cap="50")
+    client.extract(Lines, "read", "t" * size)
+    assert endpoint.sent["provider"]["max_price"] == {"prompt": prompt, "completion": completion, "request": 0}
+    output = 1000 * Decimal(completion) / 1_000_000
+    assert seen[0] >= (OVERHEAD_TOKENS + size // 2) * Decimal(cache_write) + output
+
+
 def test_the_schema_is_strict_with_nested_and_nullable_fields(make):
     client, endpoint, _ = make()
     client.extract(Lines, "read", "text")
@@ -366,7 +379,7 @@ def test_a_page_image_becomes_markdown(make, tmp_path):
     assert part["type"] == "image_url"
     assert base64.b64decode(part["image_url"]["url"].removeprefix("data:image/png;base64,")) == page.read_bytes()
     assert "response_format" not in endpoint.sent
-    assert endpoint.sent["provider"]["max_price"] == {"prompt": 1, "completion": 5, "request": 0.01, "image": 0.000003}
+    assert endpoint.sent["provider"]["max_price"] == {"prompt": 1, "completion": 2, "request": 0.01, "image": 0.000003}
     assert seen[0] >= 50_000 * Decimal("0.000003") + 1000 * Decimal("0.000005") + Decimal("0.01")
     assert last(ledger)["method"] == "to_markdown"
 

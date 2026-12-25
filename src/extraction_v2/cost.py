@@ -111,13 +111,19 @@ CONDITIONS = ("min_prompt_tokens", "utc_start", "utc_end")
 @dataclass(frozen=True)
 class Rates:
     """The highest prices that a call can reach. `image` is for each image token.
-    `image_listed` is the image price as the list prints it, None when it prints none."""
+
+    `input` and `output` are for the reservation: they include cache writes and reasoning.
+    `prompt` and `completion` are the highest plain prices over the same tiers, for the limit
+    that goes to the provider. `image_listed` is the image price as the list prints it, None
+    when it prints none."""
 
     input: Decimal
     output: Decimal
     request: Decimal
     image: Decimal
     image_listed: Decimal | None
+    prompt: Decimal
+    completion: Decimal
 
     def worst(self, *, text_tokens: int, output_tokens: int, image_tokens: int = 0) -> Decimal:
         return (text_tokens * self.input + image_tokens * self.image
@@ -129,9 +135,14 @@ class Rates:
         return input_tokens * price + output_tokens * self.output + self.request
 
     def max_price(self, *, with_image: bool = False) -> dict[str, float]:
-        """The same prices as the limit for the provider: US$ for 1 million tokens, and the
-        request and image prices as listed."""
-        limit = {"prompt": float(self.input * MILLION), "completion": float(self.output * MILLION),
+        """The limit for the provider: US$ for 1 million tokens, and the request and image
+        prices as listed.
+
+        It can be below the prices of the reservation. The endpoint compares it with the plain
+        prompt and completion prices of a provider. With a dearer cache-write price as the limit,
+        a provider with a dearer prompt price could serve the call, and its own cache writes
+        could then cost more than the reservation."""
+        limit = {"prompt": float(self.prompt * MILLION), "completion": float(self.completion * MILLION),
                  "request": float(self.request)}
         if with_image and self.image_listed is not None:
             limit["image"] = float(self.image_listed)
@@ -230,6 +241,8 @@ class Prices:
             # model prints a price for 1 image, this is far above it, which is safe.
             image=max(dearest, *(highest.get(key, Decimal(0)) for key in IMAGE)),
             image_listed=highest.get("image"),
+            prompt=highest["prompt"],
+            completion=highest["completion"],
         )
 
     def check(self, model: str, *, structured: bool = False, image: bool = False) -> None:
