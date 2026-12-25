@@ -96,7 +96,7 @@ def test_closed_lists_are_the_same_in_the_database_the_contract_and_the_comment(
                 "SELECT comment FROM duckdb_columns() WHERE table_name = ? AND column_name = ?", [table, name]
             ).fetchone()[0]
             assert all(str(value) in comment for value in allowed), (table, name)
-    assert seen == 16
+    assert seen == 17
 
 
 def test_the_indexers_are_those_of_the_extraction():
@@ -122,7 +122,8 @@ def test_every_fact_contract_carries_its_provenance():
 
 def test_amounts_are_decimal(con):
     types = con.execute(
-        "SELECT DISTINCT data_type FROM duckdb_columns() WHERE NOT internal AND (column_name LIKE 'amount%' "
+        "SELECT DISTINCT data_type FROM duckdb_columns() WHERE NOT internal "
+        "AND column_name <> 'amount_basis' AND (column_name LIKE 'amount%' "  # amount_basis is a closed list of text
         "OR column_name LIKE 'threshold%' OR column_name LIKE 'current_level%' OR column_name = 'cost_usd')"
     ).fetchall()
     assert types and all(name.startswith("DECIMAL") for (name,) in types)

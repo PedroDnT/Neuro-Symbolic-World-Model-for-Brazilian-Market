@@ -128,6 +128,9 @@ BAD = [
     ("maturity_bucket", {"last_year": 2020}, "years_reversed"),
     ("maturity_bucket", {"amount_brl": None}, "amount_brl: not_exact_number"),
     ("maturity_bucket", {"amount_brl": 300000}, "amount_mismatch"),
+    ("maturity_bucket", {"amount_basis": ...}, "amount_basis: missing"),
+    ("maturity_bucket", {"amount_basis": None}, "amount_basis: literal_error"),
+    ("maturity_bucket", {"amount_basis": "nominal"}, "amount_basis: literal_error"),
     ("covenant", {"quote": ...}, "quote: missing"),
     ("covenant", {"comparator": "="}, "comparator: literal_error"),
     ("covenant", {"metric": "leverage"}, "metric: literal_error"),
@@ -418,6 +421,12 @@ def test_null_and_zero_stay_different(tmp_path):
     )
     assert rows == [("Finame", Decimal("0.00"), 1000), ("Notas promissórias", None, None)]
     assert query(tmp_path / "wh.duckdb", "SELECT last_year FROM maturity_bucket WHERE first_year = 2031") == [(None,)]
+
+
+def test_the_amount_basis_is_the_one_of_the_record(tmp_path):
+    build(FIXTURES, tmp_path / "wh.duckdb")
+    rows = query(tmp_path / "wh.duckdb", "SELECT amount_basis, count(*) FROM maturity_bucket GROUP BY 1 ORDER BY 1")
+    assert rows == [("carrying", 3), ("not_stated", 1), ("undiscounted", 4)]
 
 
 def test_a_quote_is_stored_exactly(tmp_path, facts):

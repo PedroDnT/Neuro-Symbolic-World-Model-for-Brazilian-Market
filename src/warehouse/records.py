@@ -248,6 +248,7 @@ class MaturityBucketRecord(FactRecord):
     to_months: Optional[Positive]
     first_year: Year
     last_year: Optional[Year]
+    amount_basis: Literal["carrying", "undiscounted", "not_stated"]
     amount_brl: AmountBrl
     amount_as_written: AmountAsWritten
     unit_factor: UnitFactor
