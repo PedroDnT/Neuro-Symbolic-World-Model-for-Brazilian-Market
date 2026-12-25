@@ -29,3 +29,6 @@ scikit-learn==1.9.1
 
 # Round 1 warehouse (docs/waves/specs/F2.md).
 duckdb==1.5.6
+
+# XML of the CVM filing packages, untrusted input (src/pages/packages.py).
+defusedxml==0.7.1
