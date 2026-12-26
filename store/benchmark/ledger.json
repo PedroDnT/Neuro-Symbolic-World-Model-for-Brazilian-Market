@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total_usd": "0.40403532114",
+ "total_usd": "0.41611410918",
  "calls": [
   {
    "time": "2026-12-26T16:51:31+00:00",
@@ -1300,6 +1300,16 @@
    "output_tokens": 4378,
    "cost_usd": "0.0045724932",
    "worst_usd": "0.022627500",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:22:08+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 53819,
+   "output_tokens": 32000,
+   "cost_usd": "0.01207878804",
+   "worst_usd": "0.016407684",
    "basis": "reported"
   }
  ],

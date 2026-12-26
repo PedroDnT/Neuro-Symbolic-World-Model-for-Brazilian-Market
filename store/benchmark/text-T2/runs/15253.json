@@ -1,5 +1,5 @@
 {
- "run_id": "15253-20261226T165737Z-2e2e0d10",
+ "run_id": "15253-20261226T171921Z-f264f4bd",
  "cd_cvm": 15253,
  "id_doc": 155361,
  "model": "mistralai/mistral-5-flash",
@@ -7,7 +7,7 @@
  "vision_model": null,
  "effort": "low",
  "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low",
- "started_at": "2026-12-26T16:57:37Z",
+ "started_at": "2026-12-26T17:19:21Z",
  "status": "failed",
  "error": "IncompleteReply: mistralai/mistral-5-flash: the limit of 32000 output tokens cut the reply",
  "retry_error": null,
