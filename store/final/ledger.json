@@ -1,0 +1,317 @@
+{
+ "version": 1,
+ "total_usd": "0.10587653604",
+ "calls": [
+  {
+   "time": "2026-12-26T17:11:16+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 24683,
+   "output_tokens": 4264,
+   "cost_usd": "0.0031880079",
+   "worst_usd": "0.01509935",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:11:17+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 19392,
+   "output_tokens": 4363,
+   "cost_usd": "0.0028556451",
+   "worst_usd": "0.01441734",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:11:22+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 16497,
+   "output_tokens": 3299,
+   "cost_usd": "0.00198555984",
+   "worst_usd": "0.01401659",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:11:30+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 16154,
+   "output_tokens": 5276,
+   "cost_usd": "0.00264682044",
+   "worst_usd": "0.01395541",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:11:32+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 19066,
+   "output_tokens": 7834,
+   "cost_usd": "0.0040357548",
+   "worst_usd": "0.01477189",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:11:36+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 16602,
+   "output_tokens": 3271,
+   "cost_usd": "0.0019917513",
+   "worst_usd": "0.01405474",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:11:38+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 14419,
+   "output_tokens": 3131,
+   "cost_usd": "0.00178334244",
+   "worst_usd": "0.01378986",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:11:45+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 27833,
+   "output_tokens": 6151,
+   "cost_usd": "0.00375936264",
+   "worst_usd": "0.01564836",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:11:55+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 19556,
+   "output_tokens": 8042,
+   "cost_usd": "0.003849615",
+   "worst_usd": "0.01445283",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:11:58+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 54176,
+   "output_tokens": 6737,
+   "cost_usd": "0.00578798154",
+   "worst_usd": "0.01847307",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:12:01+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 54542,
+   "output_tokens": 937,
+   "cost_usd": "0.00046026486",
+   "worst_usd": "0.01852844",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:12:02+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 23427,
+   "output_tokens": 3319,
+   "cost_usd": "0.0024813558",
+   "worst_usd": "0.01550290",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:12:09+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 16067,
+   "output_tokens": 2476,
+   "cost_usd": "0.0016792083",
+   "worst_usd": "0.01447733",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:12:24+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 28868,
+   "output_tokens": 17500,
+   "cost_usd": "0.00776351664",
+   "worst_usd": "0.01572725",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:12:26+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 29116,
+   "output_tokens": 657,
+   "cost_usd": "0.00030738114",
+   "worst_usd": "0.01576372",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:12:28+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 25201,
+   "output_tokens": 14271,
+   "cost_usd": "0.00639054504",
+   "worst_usd": "0.01500310",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:12:43+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 28836,
+   "output_tokens": 9504,
+   "cost_usd": "0.00499068504",
+   "worst_usd": "0.01588713",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:12:47+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 29008,
+   "output_tokens": 1877,
+   "cost_usd": "0.00072262674",
+   "worst_usd": "0.01591464",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:13:00+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 23087,
+   "output_tokens": 20039,
+   "cost_usd": "0.0082512738",
+   "worst_usd": "0.01488599",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:13:00+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 33565,
+   "output_tokens": 9056,
+   "cost_usd": "0.00516317274",
+   "worst_usd": "0.01657012",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:13:07+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 14756,
+   "output_tokens": 4020,
+   "cost_usd": "0.00211473504",
+   "worst_usd": "0.01415330",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:13:11+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 14989,
+   "output_tokens": 1768,
+   "cost_usd": "0.00066120714",
+   "worst_usd": "0.01418928",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:13:12+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 14608,
+   "output_tokens": 5294,
+   "cost_usd": "0.0025545366",
+   "worst_usd": "0.01371181",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:13:23+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 13811,
+   "output_tokens": 7654,
+   "cost_usd": "0.00330842754",
+   "worst_usd": "0.01362445",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:13:31+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 32967,
+   "output_tokens": 13076,
+   "cost_usd": "0.00651466134",
+   "worst_usd": "0.01631868",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:13:33+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 33385,
+   "output_tokens": 950,
+   "cost_usd": "0.00042900462",
+   "worst_usd": "0.01638049",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:13:40+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 21543,
+   "output_tokens": 11767,
+   "cost_usd": "0.00526940964",
+   "worst_usd": "0.01464904",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:13:42+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 27778,
+   "output_tokens": 6043,
+   "cost_usd": "0.00371812914",
+   "worst_usd": "0.01562442",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:13:49+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 23300,
+   "output_tokens": 5427,
+   "cost_usd": "0.0032029767",
+   "worst_usd": "0.01491140",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:14:03+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 49358,
+   "output_tokens": 11840,
+   "cost_usd": "0.00722228364",
+   "worst_usd": "0.01918252",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:14:07+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 49881,
+   "output_tokens": 1868,
+   "cost_usd": "0.00078729354",
+   "worst_usd": "0.01926379",
+   "basis": "reported"
+  }
+ ],
+ "reservations": {}
+}
