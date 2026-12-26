@@ -1,0 +1,44 @@
+[
+ {
+  "table": "debt_lines",
+  "page": 64,
+  "quote": "12 ª Emissão – Série 4 500.000 CDI + 0,55% 06.2026 06.2026 06.2026 606.276",
+  "why": "Balance of the parent company only. In consolidation it is eliminated: on page 59 the 12th issue is 1.444.441 consolidated against 1.944.184 for the parent (page 58), and on page 61 the CDI debentures are 1.014.232 consolidated against 1.620.765 for the parent; 1.014.232 fits series 4 and 5 of the 11th issue alone.",
+  "item": {
+   "page": 64,
+   "quote": "12 ª Emissão – Série 4 500.000 CDI + 0,55% 06.2026 06.2026 06.2026 606.276",
+   "instrument": "12 ª Emissão – Série 4",
+   "lender": null,
+   "stated_rate": "CDI + 0,55%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "606.276"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  }
+ },
+ {
+  "table": "covenants",
+  "page": 53,
+  "quote": "Companhia, calculados com base no Ebitda e no endividamento bruto, sendo a maior restrição estipulada nos \ncontratos 4,5 vezes a razão entre endividamento bruto e Ebitda.",
+  "why": "A sentence that repeats the limit of gross debt over Ebitda of the table on page 69; no debt is named. Given only from page 69.",
+  "item": {
+   "page": 53,
+   "quote": "Companhia, calculados com base no Ebitda e no endividamento bruto, sendo a maior restrição estipulada nos \ncontratos 4,5 vezes a razão entre endividamento bruto e Ebitda.",
+   "metric": "other",
+   "metric_as_written": "razão entre endividamento bruto e Ebitda",
+   "comparator": "<=",
+   "threshold": "4,5",
+   "current_level": null,
+   "level_unit": "times",
+   "unit": null,
+   "unit_as_written": null,
+   "test_frequency": "not_stated",
+   "instrument": null,
+   "compliance_status": "not_stated"
+  }
+ }
+]

@@ -1,0 +1,233 @@
+[
+ {
+  "table": "covenants",
+  "page": 68,
+  "quote": "relação Dívida Líquida /EBITDA, cujo limite contratual é de 4,25X. Na presente data, referidas \nobrigações encontram-se atendidas nos termos contratualmente previstos.",
+  "why": "No word gives the direction: 'cujo limite contratual é de 4,25X'. The comparator is not_stated and the record needs one.",
+  "item": {
+   "page": 68,
+   "quote": "relação Dívida Líquida /EBITDA, cujo limite contratual é de 4,25X. Na presente data, referidas \nobrigações encontram-se atendidas nos termos contratualmente previstos.",
+   "metric": "net_debt_to_ebitda",
+   "metric_as_written": "Dívida Líquida /EBITDA",
+   "comparator": "not_stated",
+   "threshold": "4,25",
+   "current_level": null,
+   "level_unit": "times",
+   "unit": null,
+   "unit_as_written": null,
+   "test_frequency": "not_stated",
+   "instrument": "contratos de financiamento e debêntures",
+   "compliance_status": "complied"
+  }
+ },
+ {
+  "table": "debt_lines",
+  "page": 105,
+  "quote": "montante de R$ 770.730 no âmbito do contrato de financiamento Syndicated Loan – Facility B, ",
+  "why": "Debt raised or drawn after the reference date (subsequent event), rule 11.",
+  "item": {
+   "page": 105,
+   "quote": "montante de R$ 770.730 no âmbito do contrato de financiamento Syndicated Loan – Facility B, ",
+   "instrument": "Syndicated Loan – Facility B",
+   "lender": null,
+   "stated_rate": "SOFR acrescida de spread de 3,40% ao ano",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "770.730"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "table": "debt_lines",
+  "page": 105,
+  "quote": "pública, sob o rito de registro automático de distribuição, no montante total de R$ 782.085 com ",
+  "why": "Debt raised or drawn after the reference date (subsequent event), rule 11.",
+  "item": {
+   "page": 105,
+   "quote": "pública, sob o rito de registro automático de distribuição, no montante total de R$ 782.085 com ",
+   "instrument": "26ª emissão de debêntures",
+   "lender": null,
+   "stated_rate": "14,9033%a.a.",
+   "indexer": "FIXED",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "782.085"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "table": "debt_lines",
+  "page": 106,
+  "quote": "pública, sob o rito de registro automático, no montante total de R$ 500.000, com vencimento final ",
+  "why": "Debt raised or drawn after the reference date (subsequent event), rule 11.",
+  "item": {
+   "page": 106,
+   "quote": "pública, sob o rito de registro automático, no montante total de R$ 500.000, com vencimento final ",
+   "instrument": "27ª emissão de debêntures",
+   "lender": null,
+   "stated_rate": "CDI + 0,76% a.a.",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "500.000"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "table": "debt_lines",
+  "page": 106,
+  "quote": "pública, sob o rito de registro automático, no montante total de R$ 225.000, com vencimento final ",
+  "why": "Debt raised or drawn after the reference date (subsequent event), rule 11.",
+  "item": {
+   "page": 106,
+   "quote": "pública, sob o rito de registro automático, no montante total de R$ 225.000, com vencimento final ",
+   "instrument": "28ª emissão de debêntures",
+   "lender": null,
+   "stated_rate": "9,00%a.a.",
+   "indexer": "FIXED",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "225.000"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "table": "debt_lines",
+  "page": 106,
+  "quote": "distribuição privada, no montante total de R$ 150.000, sendo R$ 46.795 referentes à primeira ",
+  "why": "Debt raised or drawn after the reference date (subsequent event), rule 11.",
+  "item": {
+   "page": 106,
+   "quote": "distribuição privada, no montante total de R$ 150.000, sendo R$ 46.795 referentes à primeira ",
+   "instrument": "Ambiental Cariacica 1ª Emissão de Debêntures Privada, primeira série",
+   "lender": null,
+   "stated_rate": "100% do CDI + 0,76% a.a.",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "46.795"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "table": "debt_lines",
+  "page": 106,
+  "quote": "103.205 referentes à segunda série com vencimento em março de 2033 e remuneração de 100% \ndo CDI + 2,25% a.a.",
+  "why": "Debt raised or drawn after the reference date (subsequent event), rule 11.",
+  "item": {
+   "page": 106,
+   "quote": "103.205 referentes à segunda série com vencimento em março de 2033 e remuneração de 100% \ndo CDI + 2,25% a.a.",
+   "instrument": "Ambiental Cariacica 1ª Emissão de Debêntures Privada, segunda série",
+   "lender": null,
+   "stated_rate": "100% \ndo CDI + 2,25% a.a.",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "103.205"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "table": "debt_lines",
+  "page": 106,
+  "quote": "quirografária, para distribuição privada, no montante total de R$ 300.000, com vencimento final ",
+  "why": "Debt raised or drawn after the reference date (subsequent event), rule 11.",
+  "item": {
+   "page": 106,
+   "quote": "quirografária, para distribuição privada, no montante total de R$ 300.000, com vencimento final ",
+   "instrument": "Regenera Rio 2ª Emissão de Debêntures Privada",
+   "lender": null,
+   "stated_rate": "100% do CDI acrescido de \num spread de 2,25% a.a.",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "300.000"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "table": "debt_lines",
+  "page": 106,
+  "quote": "Em março de 2026 houve a liberação de recursos no montante de R$ 28.857, referente ao ",
+  "why": "Debt raised or drawn after the reference date (subsequent event), rule 11.",
+  "item": {
+   "page": 106,
+   "quote": "Em março de 2026 houve a liberação de recursos no montante de R$ 28.857, referente ao ",
+   "instrument": "empréstimo",
+   "lender": "Banco BTG Pactual",
+   "stated_rate": null,
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "28.857"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "table": "debt_lines",
+  "page": 106,
+  "quote": "Em março de 2026, houve a liberação de recursos no montante de R$ 1.003.470, referente ao ",
+  "why": "Debt raised or drawn after the reference date (subsequent event), rule 11.",
+  "item": {
+   "page": 106,
+   "quote": "Em março de 2026, houve a liberação de recursos no montante de R$ 1.003.470, referente ao ",
+   "instrument": "contrato de empréstimo",
+   "lender": "Banco Nacional \nde Desenvolvimento Econômico e Social – BNDES",
+   "stated_rate": null,
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "1.003.470"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "table": "debt_lines",
+  "page": 107,
+  "quote": "Em 26 de março de 2026, a controlada indireta realizou o desembolso de R$ 120.000, referente à ",
+  "why": "Debt raised or drawn after the reference date (subsequent event), rule 11.",
+  "item": {
+   "page": 107,
+   "quote": "Em 26 de março de 2026, a controlada indireta realizou o desembolso de R$ 120.000, referente à ",
+   "instrument": "Padova 1ª Emissão de Debêntures, 2ª série",
+   "lender": null,
+   "stated_rate": "100% do CDI acrescido de 1,75% a.a.",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "120.000"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ }
+]

@@ -1,0 +1,48 @@
+[
+ {
+  "table": "covenants",
+  "page": 33,
+  "quote": "As debêntures 11ª, 12ª, 13ª e 14ª emissões possuem covenant contratual de alavancagem limitada a 3,0x.",
+  "why": "Footnote (v): the contractual 3,0x is not in force at the reference date, because a prior consent (waiver) raises it to 3,5x until 31 December 2027. The 3,5x is given as the item of the table (rule 23).",
+  "item": {
+   "page": 33,
+   "quote": "As debêntures 11ª, 12ª, 13ª e 14ª emissões possuem covenant contratual de alavancagem limitada a 3,0x.",
+   "metric": "net_debt_to_ebitda",
+   "metric_as_written": "covenant contratual de alavancagem",
+   "comparator": "<=",
+   "threshold": "3,0",
+   "current_level": null,
+   "level_unit": "times",
+   "unit": null,
+   "unit_as_written": null,
+   "test_frequency": "not_stated",
+   "instrument": "debêntures 11ª, 12ª, 13ª e 14ª emissões",
+   "compliance_status": "waived"
+  }
+ },
+ {
+  "table": "maturity_buckets",
+  "page": 40,
+  "quote": "Circulante 3.918.720 4.403.148",
+  "why": "The row splits the total of the table of debt lines. It is not a row of the schedule, which has only the non-current balance (rules 21 and 22).",
+  "item": {
+   "page": 40,
+   "quote": "Circulante 3.918.720 4.403.148",
+   "period_label": "Circulante",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "3.918.720"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ }
+]

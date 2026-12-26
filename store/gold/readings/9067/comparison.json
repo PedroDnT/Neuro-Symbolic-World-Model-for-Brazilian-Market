@@ -1,0 +1,1576 @@
+{
+ "A_sha256": "0b742144ccbfb72c487df6ae868e2fb93cbbccd444e2145044403a0c6f1990ec",
+ "B_sha256": "fd8b6f8a628b1a67c36b86ab02486e0409c39e0494d67a02ffbbaf3511888d81",
+ "cd_cvm": 9067,
+ "company": "SUZANO HOLDING S.A.",
+ "id_doc": 155470,
+ "agreed": [
+  {
+   "id": "9067-debt_line-ae7d6e8002d5",
+   "table": "debt_line",
+   "A": {
+    "index": 0,
+    "values": {
+     "amount": "43221442000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": "Table 18.1 (page 64) is the only one with the carrying balance and the indexer per type of debt; page 26 prints fair values and page 65 only the non-current part. The 6 amounts are current, non-current and total, each for 2025 and 2024; the rate column is an average ('Encargo médio % a.a.'), so stated_rate is null.",
+     "picture_only": false,
+     "page": 64,
+     "quote": "Bonds USD Fixo 5,00% 815.478 3.229.641 42.405.964 49.166.804 43.221.442 52.396.445",
+     "instrument": "Bonds",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "43.221.442"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 0,
+    "values": {
+     "amount": "43221442000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": "Table 18.1 (page 64), total column. The other table with each line is the fair value table on page 26. The page prints only an average rate ('Encargo médio'), so stated_rate is null.",
+     "picture_only": false,
+     "page": 64,
+     "quote": "Bonds USD Fixo 5,00% 815.478 3.229.641 42.405.964 49.166.804 43.221.442 52.396.445",
+     "instrument": "Bonds",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "43.221.442"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-debt_line-37f3e08aeddc",
+   "table": "debt_line",
+   "A": {
+    "index": 1,
+    "values": {
+     "amount": "2046726000",
+     "indexer": "OTHER_FX"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 64,
+     "quote": "Panda Bonds CNY Fixo 2,70% 6.785 4.224 2.039.941 1.016.331 2.046.726 1.020.555",
+     "instrument": "Panda Bonds",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER_FX",
+     "currency": "CNY",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.046.726"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 1,
+    "values": {
+     "amount": "2046726000",
+     "indexer": "OTHER_FX"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 64,
+     "quote": "Panda Bonds CNY Fixo 2,70% 6.785 4.224 2.039.941 1.016.331 2.046.726 1.020.555",
+     "instrument": "Panda Bonds",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER_FX",
+     "currency": "CNY",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.046.726"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-debt_line-a040b33bdd1d",
+   "table": "debt_line",
+   "A": {
+    "index": 2,
+    "values": {
+     "amount": "17825125000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 64,
+     "quote": "Créditos de exportação (“Pré-pagamento de exportação”) USD SOFR/Fixo 5,10% 923.820 6.236.806 16.901.305 16.283.736 17.825.125 22.520.542",
+     "instrument": "Créditos de exportação (“Pré-pagamento de exportação”)",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "17.825.125"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 2,
+    "values": {
+     "amount": "17825125000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 64,
+     "quote": "Créditos de exportação (“Pré-pagamento de exportação”) USD SOFR/Fixo 5,10% 923.820 6.236.806 16.901.305 16.283.736 17.825.125 22.520.542",
+     "instrument": "Créditos de exportação (“Pré-pagamento de exportação”)",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "17.825.125"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-debt_line-385ef02c5d55",
+   "table": "debt_line",
+   "A": {
+    "index": 3,
+    "values": {
+     "amount": "1795610000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 64,
+     "quote": "ECA - Export Credit Agency USD SOFR 5,70% 17.426 7.297 1.778.184 769.702 1.795.610 776.999",
+     "instrument": "ECA - Export Credit Agency",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.795.610"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 3,
+    "values": {
+     "amount": "1795610000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 64,
+     "quote": "ECA - Export Credit Agency USD SOFR 5,70% 17.426 7.297 1.778.184 769.702 1.795.610 776.999",
+     "instrument": "ECA - Export Credit Agency",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.795.610"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-debt_line-a3917908b7d1",
+   "table": "debt_line",
+   "A": {
+    "index": 4,
+    "values": {
+     "amount": "285685000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 64,
+     "quote": "Financiamento de ativos USD SOFR 2,90% 107.159 137.300 178.526 298.252 285.685 435.552",
+     "instrument": "Financiamento de ativos",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "285.685"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 4,
+    "values": {
+     "amount": "285685000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 64,
+     "quote": "Financiamento de ativos USD SOFR 2,90% 107.159 137.300 178.526 298.252 285.685 435.552",
+     "instrument": "Financiamento de ativos",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "285.685"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-debt_line-aa8db2d056f1",
+   "table": "debt_line",
+   "A": {
+    "index": 5,
+    "values": {
+     "amount": "5177252000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 64,
+     "quote": "IFC - International Finance Corporation (1) USD SOFR 5,20% (5.485) (12.051) 5.182.737 5.858.208 5.177.252 5.846.157",
+     "instrument": null,
+     "lender": "IFC - International Finance Corporation",
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "5.177.252"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 5,
+    "values": {
+     "amount": "5177252000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 64,
+     "quote": "IFC - International Finance Corporation (1) USD SOFR 5,20% (5.485) (12.051) 5.182.737 5.858.208 5.177.252 5.846.157",
+     "instrument": "IFC - International Finance Corporation",
+     "lender": "IFC - International Finance Corporation",
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "5.177.252"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-debt_line-be89e9d746f9",
+   "table": "debt_line",
+   "A": {
+    "index": 6,
+    "values": {
+     "amount": "5516000",
+     "indexer": "OTHER_FX"
+    },
+    "item": {
+     "note": "The line is in the block 'Em moeda estrangeira' and prints no currency and no indexer; it has 5 numbers because the non-current amount of 2025 is empty, and the block total 70.357.356 agrees with 5.516.",
+     "picture_only": false,
+     "page": 64,
+     "quote": "Outros 5.516 4.210 4.455 5.516 8.665",
+     "instrument": "Outros",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER_FX",
+     "currency": null,
+     "swapped_to_cdi": false,
+     "amounts": [
+      "5.516"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 6,
+    "values": {
+     "amount": "5516000",
+     "indexer": "OTHER_FX"
+    },
+    "item": {
+     "note": "Below the heading 'Em moeda estrangeira', with no currency and no indexer.",
+     "picture_only": false,
+     "page": 64,
+     "quote": "Outros 5.516 4.210 4.455 5.516 8.665",
+     "instrument": "Outros",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER_FX",
+     "currency": null,
+     "swapped_to_cdi": false,
+     "amounts": [
+      "5.516"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-debt_line-62981584ab08",
+   "table": "debt_line",
+   "A": {
+    "index": 7,
+    "values": {
+     "amount": "473819000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "UMBNDES is a currency unit, but the table prints the currency BRL and the block 'Em moeda nacional', so OTHER and BRL; page 65 calls the same non-current balance (468.025) 'BNDES – Fixo'.",
+     "picture_only": false,
+     "page": 64,
+     "quote": "BNDES BRL UMBNDES 6,60% 5.794 157 468.025 157.555 473.819 157.712",
+     "instrument": "BNDES",
+     "lender": "BNDES",
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "473.819"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 7,
+    "values": {
+     "amount": "473819000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "Indexer 'UMBNDES' with currency BRL below 'Em moeda nacional': not in the list, so OTHER. The schedule on page 65 calls this line 'BNDES – Fixo'.",
+     "picture_only": false,
+     "page": 64,
+     "quote": "BNDES BRL UMBNDES 6,60% 5.794 157 468.025 157.555 473.819 157.712",
+     "instrument": "BNDES",
+     "lender": "BNDES",
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "473.819"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-debt_line-e313b011fada",
+   "table": "debt_line",
+   "A": {
+    "index": 8,
+    "values": {
+     "amount": "100952000",
+     "indexer": "TJLP_TLP"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 64,
+     "quote": "BNDES BRL TJLP 8,60% 89.150 100.556 11.802 101.587 100.952 202.143",
+     "instrument": "BNDES",
+     "lender": "BNDES",
+     "stated_rate": null,
+     "indexer": "TJLP_TLP",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "100.952"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 8,
+    "values": {
+     "amount": "100952000",
+     "indexer": "TJLP_TLP"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 64,
+     "quote": "BNDES BRL TJLP 8,60% 89.150 100.556 11.802 101.587 100.952 202.143",
+     "instrument": "BNDES",
+     "lender": "BNDES",
+     "stated_rate": null,
+     "indexer": "TJLP_TLP",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "100.952"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-debt_line-6bd0724f023b",
+   "table": "debt_line",
+   "A": {
+    "index": 9,
+    "values": {
+     "amount": "5740737000",
+     "indexer": "TJLP_TLP"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 64,
+     "quote": "BNDES BRL TLP 13,50% 178.549 94.903 5.562.188 4.607.102 5.740.737 4.702.005",
+     "instrument": "BNDES",
+     "lender": "BNDES",
+     "stated_rate": null,
+     "indexer": "TJLP_TLP",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "5.740.737"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 9,
+    "values": {
+     "amount": "5740737000",
+     "indexer": "TJLP_TLP"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 64,
+     "quote": "BNDES BRL TLP 13,50% 178.549 94.903 5.562.188 4.607.102 5.740.737 4.702.005",
+     "instrument": "BNDES",
+     "lender": "BNDES",
+     "stated_rate": null,
+     "indexer": "TJLP_TLP",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "5.740.737"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-debt_line-25fc884c67fd",
+   "table": "debt_line",
+   "A": {
+    "index": 10,
+    "values": {
+     "amount": "796622000",
+     "indexer": "SELIC"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 64,
+     "quote": "BNDES BRL SELIC 16,10% 282.017 243.223 514.605 704.825 796.622 948.048",
+     "instrument": "BNDES",
+     "lender": "BNDES",
+     "stated_rate": null,
+     "indexer": "SELIC",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "796.622"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 10,
+    "values": {
+     "amount": "796622000",
+     "indexer": "SELIC"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 64,
+     "quote": "BNDES BRL SELIC 16,10% 282.017 243.223 514.605 704.825 796.622 948.048",
+     "instrument": "BNDES",
+     "lender": "BNDES",
+     "stated_rate": null,
+     "indexer": "SELIC",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "796.622"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-debt_line-75f16e4caab8",
+   "table": "debt_line",
+   "A": {
+    "index": 11,
+    "values": {
+     "amount": "163695000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 64,
+     "quote": "BNDES BRL TR 4,00% 9.933 84 153.762 70.015 163.695 70.099",
+     "instrument": "BNDES",
+     "lender": "BNDES",
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "163.695"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 11,
+    "values": {
+     "amount": "163695000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "Indexer 'TR'.",
+     "picture_only": false,
+     "page": 64,
+     "quote": "BNDES BRL TR 4,00% 9.933 84 153.762 70.015 163.695 70.099",
+     "instrument": "BNDES",
+     "lender": "BNDES",
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "163.695"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-debt_line-401b57bbdae3",
+   "table": "debt_line",
+   "A": {
+    "index": 12,
+    "values": {
+     "amount": "57013000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 64,
+     "quote": "Financiamento de ativos BRL CDI 15,50% 18.799 18.427 38.214 56.956 57.013 75.383",
+     "instrument": "Financiamento de ativos",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "57.013"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 12,
+    "values": {
+     "amount": "57013000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 64,
+     "quote": "Financiamento de ativos BRL CDI 15,50% 18.799 18.427 38.214 56.956 57.013 75.383",
+     "instrument": "Financiamento de ativos",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "57.013"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-debt_line-28575d83040d",
+   "table": "debt_line",
+   "A": {
+    "index": 13,
+    "values": {
+     "amount": "104157000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 64,
+     "quote": "NCE (“Nota de Crédito à Exportação”) BRL CDI 16,20% 4.157 3.027 100.000 100.000 104.157 103.027",
+     "instrument": "NCE (“Nota de Crédito à Exportação”)",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "104.157"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 13,
+    "values": {
+     "amount": "104157000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 64,
+     "quote": "NCE (“Nota de Crédito à Exportação”) BRL CDI 16,20% 4.157 3.027 100.000 100.000 104.157 103.027",
+     "instrument": "NCE (“Nota de Crédito à Exportação”)",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "104.157"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-debt_line-274b869c51a3",
+   "table": "debt_line",
+   "A": {
+    "index": 14,
+    "values": {
+     "amount": "5369572000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": "The table prints CDI for the whole line, but page 67 gives a fixed rate of 13,54% a.a. for R$3.000.000 of it.",
+     "picture_only": false,
+     "page": 64,
+     "quote": "NCR (“Nota de Crédito Rural”) BRL CDI 13,70% 369.572 312.652 5.000.000 2.000.000 5.369.572 2.312.652",
+     "instrument": "NCR (“Nota de Crédito Rural”)",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "5.369.572"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 14,
+    "values": {
+     "amount": "5369572000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": "The table says CDI. Page 67 says that the part of R$3.000.000 raised in May 2025 has a fixed rate of 13,54%.",
+     "picture_only": false,
+     "page": 64,
+     "quote": "NCR (“Nota de Crédito Rural”) BRL CDI 13,70% 369.572 312.652 5.000.000 2.000.000 5.369.572 2.312.652",
+     "instrument": "NCR (“Nota de Crédito Rural”)",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "5.369.572"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-debt_line-2438c9e8d14c",
+   "table": "debt_line",
+   "A": {
+    "index": 15,
+    "values": {
+     "amount": "334357000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 64,
+     "quote": "Ecoinvest BRL CDI 13,40% 7.094 327.263 334.357",
+     "instrument": "Ecoinvest",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "334.357"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 15,
+    "values": {
+     "amount": "334357000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 64,
+     "quote": "Ecoinvest BRL CDI 13,40% 7.094 327.263 334.357",
+     "instrument": "Ecoinvest",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "334.357"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-debt_line-f2b04bbbca46",
+   "table": "debt_line",
+   "A": {
+    "index": 16,
+    "values": {
+     "amount": "1996331000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "1 line with 2 indexers (CDI/IPCA), so OTHER.",
+     "picture_only": false,
+     "page": 64,
+     "quote": "CPR - Cédula de produto rural BRL CDI/IPCA 14,20% 41.894 1.954.437 1.996.331",
+     "instrument": "CPR - Cédula de produto rural",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.996.331"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 16,
+    "values": {
+     "amount": "1996331000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "Indexer 'CDI/IPCA': 2 indexers in 1 line.",
+     "picture_only": false,
+     "page": 64,
+     "quote": "CPR - Cédula de produto rural BRL CDI/IPCA 14,20% 41.894 1.954.437 1.996.331",
+     "instrument": "CPR - Cédula de produto rural",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.996.331"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-debt_line-ffbfdeefee94",
+   "table": "debt_line",
+   "A": {
+    "index": 17,
+    "values": {
+     "amount": "9306646000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "1 line with 2 indexers (CDI/IPCA), so OTHER.",
+     "picture_only": false,
+     "page": 64,
+     "quote": "Debêntures BRL CDI/IPCA 14,10% 127.247 120.931 9.179.399 9.738.616 9.306.646 9.859.547",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "9.306.646"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 17,
+    "values": {
+     "amount": "9306646000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "Indexer 'CDI/IPCA': 2 indexers in 1 line.",
+     "picture_only": false,
+     "page": 64,
+     "quote": "Debêntures BRL CDI/IPCA 14,10% 127.247 120.931 9.179.399 9.738.616 9.306.646 9.859.547",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "9.306.646"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-maturity_bucket-0e7050b8c359",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 6,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 0-12",
+     "amount": "5690098000"
+    },
+    "item": {
+     "note": "The text layer prints the date 31/12/2025 below this table and 31/12/2024 below the next one; the carrying amount 94.801.257 confirms 2025.",
+     "picture_only": false,
+     "page": 27,
+     "quote": "Empréstimo, financiamentos e debêntures 94.801.257 136.586.565 5.690.098 16.894.643 46.428.491 67.573.333",
+     "period_label": "Até 1 ano",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 0,
+     "to_months": 12,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "5.690.098"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 6,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 0-12",
+     "amount": "5690098000"
+    },
+    "item": {
+     "note": "Liquidity risk table on page 27: 'fluxos de caixa não descontados e incluem pagamentos de juros e variação cambial'.",
+     "picture_only": false,
+     "page": 27,
+     "quote": "Empréstimo, financiamentos e debêntures 94.801.257 136.586.565 5.690.098 16.894.643 46.428.491 67.573.333",
+     "period_label": "Até 1 ano",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 0,
+     "to_months": 12,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "5.690.098"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-maturity_bucket-c17a819cbea0",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 7,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 12-24",
+     "amount": "16894643000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 27,
+     "quote": "Empréstimo, financiamentos e debêntures 94.801.257 136.586.565 5.690.098 16.894.643 46.428.491 67.573.333",
+     "period_label": "1 - 2 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 12,
+     "to_months": 24,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "16.894.643"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 7,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 12-24",
+     "amount": "16894643000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 27,
+     "quote": "Empréstimo, financiamentos e debêntures 94.801.257 136.586.565 5.690.098 16.894.643 46.428.491 67.573.333",
+     "period_label": "1 - 2 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 12,
+     "to_months": 24,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "16.894.643"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-maturity_bucket-781d322df067",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 8,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 24-60",
+     "amount": "46428491000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 27,
+     "quote": "Empréstimo, financiamentos e debêntures 94.801.257 136.586.565 5.690.098 16.894.643 46.428.491 67.573.333",
+     "period_label": "2 - 5 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 24,
+     "to_months": 60,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "46.428.491"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 8,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 24-60",
+     "amount": "46428491000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 27,
+     "quote": "Empréstimo, financiamentos e debêntures 94.801.257 136.586.565 5.690.098 16.894.643 46.428.491 67.573.333",
+     "period_label": "2 - 5 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 24,
+     "to_months": 60,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "46.428.491"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-maturity_bucket-daaa29adf8ab",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 9,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 60-",
+     "amount": "67573333000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 27,
+     "quote": "Empréstimo, financiamentos e debêntures 94.801.257 136.586.565 5.690.098 16.894.643 46.428.491 67.573.333",
+     "period_label": "Mais que 5 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 60,
+     "to_months": null,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "67.573.333"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 9,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 60-",
+     "amount": "67573333000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 27,
+     "quote": "Empréstimo, financiamentos e debêntures 94.801.257 136.586.565 5.690.098 16.894.643 46.428.491 67.573.333",
+     "period_label": "Mais que 5 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 60,
+     "to_months": null,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "67.573.333"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-maturity_bucket-e10ce24f7197",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 0,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2027",
+     "amount": "4895123000"
+    },
+    "item": {
+     "note": "The quote is the total line of the schedule, which prints no name; the schedule covers the non-current part only and is in foreign and in national currency together.",
+     "picture_only": false,
+     "page": 65,
+     "quote": "4.895.123 8.936.975 16.006.496 15.169.457 12.556.350 34.231.951 91.796.352",
+     "period_label": "2027",
+     "period_basis": "calendar",
+     "first_year": "2027",
+     "starts_after_first_year": false,
+     "last_year": "2027",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "4.895.123"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 0,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2027",
+     "amount": "4895123000"
+    },
+    "item": {
+     "note": "Schedule 18.2 'Cronograma de vencimentos – não circulante' (page 65): it holds only the non-current part, so it has no period for 2026.",
+     "picture_only": false,
+     "page": 65,
+     "quote": "4.895.123 8.936.975 16.006.496 15.169.457 12.556.350 34.231.951 91.796.352",
+     "period_label": "2027",
+     "period_basis": "calendar",
+     "first_year": "2027",
+     "starts_after_first_year": false,
+     "last_year": "2027",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "4.895.123"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-maturity_bucket-ac82bfd4081d",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 1,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2028",
+     "amount": "8936975000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 65,
+     "quote": "4.895.123 8.936.975 16.006.496 15.169.457 12.556.350 34.231.951 91.796.352",
+     "period_label": "2028",
+     "period_basis": "calendar",
+     "first_year": "2028",
+     "starts_after_first_year": false,
+     "last_year": "2028",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "8.936.975"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 1,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2028",
+     "amount": "8936975000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 65,
+     "quote": "4.895.123 8.936.975 16.006.496 15.169.457 12.556.350 34.231.951 91.796.352",
+     "period_label": "2028",
+     "period_basis": "calendar",
+     "first_year": "2028",
+     "starts_after_first_year": false,
+     "last_year": "2028",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "8.936.975"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-maturity_bucket-856f7e249eda",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 2,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2029",
+     "amount": "16006496000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 65,
+     "quote": "4.895.123 8.936.975 16.006.496 15.169.457 12.556.350 34.231.951 91.796.352",
+     "period_label": "2029",
+     "period_basis": "calendar",
+     "first_year": "2029",
+     "starts_after_first_year": false,
+     "last_year": "2029",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "16.006.496"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 2,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2029",
+     "amount": "16006496000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 65,
+     "quote": "4.895.123 8.936.975 16.006.496 15.169.457 12.556.350 34.231.951 91.796.352",
+     "period_label": "2029",
+     "period_basis": "calendar",
+     "first_year": "2029",
+     "starts_after_first_year": false,
+     "last_year": "2029",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "16.006.496"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-maturity_bucket-c942bfd3ec25",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 3,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2030",
+     "amount": "15169457000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 65,
+     "quote": "4.895.123 8.936.975 16.006.496 15.169.457 12.556.350 34.231.951 91.796.352",
+     "period_label": "2030",
+     "period_basis": "calendar",
+     "first_year": "2030",
+     "starts_after_first_year": false,
+     "last_year": "2030",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "15.169.457"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 3,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2030",
+     "amount": "15169457000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 65,
+     "quote": "4.895.123 8.936.975 16.006.496 15.169.457 12.556.350 34.231.951 91.796.352",
+     "period_label": "2030",
+     "period_basis": "calendar",
+     "first_year": "2030",
+     "starts_after_first_year": false,
+     "last_year": "2030",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "15.169.457"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-maturity_bucket-f0841a1da673",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 4,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2031",
+     "amount": "12556350000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 65,
+     "quote": "4.895.123 8.936.975 16.006.496 15.169.457 12.556.350 34.231.951 91.796.352",
+     "period_label": "2031",
+     "period_basis": "calendar",
+     "first_year": "2031",
+     "starts_after_first_year": false,
+     "last_year": "2031",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "12.556.350"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 4,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2031",
+     "amount": "12556350000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 65,
+     "quote": "4.895.123 8.936.975 16.006.496 15.169.457 12.556.350 34.231.951 91.796.352",
+     "period_label": "2031",
+     "period_basis": "calendar",
+     "first_year": "2031",
+     "starts_after_first_year": false,
+     "last_year": "2031",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "12.556.350"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "9067-maturity_bucket-9aaf7069b622",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 5,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2032-",
+     "amount": "34231951000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 65,
+     "quote": "4.895.123 8.936.975 16.006.496 15.169.457 12.556.350 34.231.951 91.796.352",
+     "period_label": "2032 em \ndiante",
+     "period_basis": "calendar",
+     "first_year": "2032",
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "34.231.951"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 5,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2032-",
+     "amount": "34231951000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 65,
+     "quote": "4.895.123 8.936.975 16.006.496 15.169.457 12.556.350 34.231.951 91.796.352",
+     "period_label": "2032 em diante",
+     "period_basis": "calendar",
+     "first_year": "2032",
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "34.231.951"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  }
+ ],
+ "groups": [],
+ "disagreements": [],
+ "small_differences": [
+  {
+   "id": "9067-debt_line-aa8db2d056f1",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": null,
+   "B": "IFC - International Finance Corporation"
+  }
+ ]
+}

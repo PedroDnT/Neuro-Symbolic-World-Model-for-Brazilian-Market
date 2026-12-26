@@ -1,0 +1,23 @@
+[
+ {
+  "table": "covenants",
+  "page": 65,
+  "quote": "a relação entre a Dívida Líquida e o EBITDA LTM (dos últimos doze meses) tem o limite de 4,75x",
+  "why": "No word gives the direction: 'tem o limite de 4,75x' (rule 26, comparator not_stated). Page 65 reports the level 3,05x in another sentence and says 'não identificou nenhum evento de não conformidade em 31 de dezembro de 2025'.",
+  "item": {
+   "page": 65,
+   "quote": "a relação entre a Dívida Líquida e o EBITDA LTM (dos últimos doze meses) tem o limite de 4,75x",
+   "metric": "net_debt_to_ebitda",
+   "metric_as_written": "Dívida Líquida e o EBITDA LTM",
+   "comparator": "not_stated",
+   "threshold": "4,75",
+   "current_level": null,
+   "level_unit": "times",
+   "unit": null,
+   "unit_as_written": null,
+   "test_frequency": "not_stated",
+   "instrument": "contrato de empréstimo",
+   "compliance_status": "complied"
+  }
+ }
+]

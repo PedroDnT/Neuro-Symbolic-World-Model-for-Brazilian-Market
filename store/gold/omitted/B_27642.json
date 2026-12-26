@@ -1,0 +1,23 @@
+[
+ {
+  "table": "covenant",
+  "page": 68,
+  "quote": "relação Dívida Líquida /EBITDA, cujo limite contratual é de 4,25X. Na presente data, referidas",
+  "why": "No word of the page gives the direction of the limit (rule 26: 'o limite contratual é de 4,25x').",
+  "item": {
+   "page": 68,
+   "quote": "relação Dívida Líquida /EBITDA, cujo limite contratual é de 4,25X. Na presente data, referidas",
+   "metric": "net_debt_to_ebitda",
+   "metric_as_written": "Dívida Líquida /EBITDA",
+   "comparator": "not_stated",
+   "threshold": "4,25",
+   "current_level": null,
+   "level_unit": "times",
+   "unit": null,
+   "unit_as_written": null,
+   "test_frequency": "not_stated",
+   "instrument": "contratos de financiamento e debêntures",
+   "compliance_status": "complied"
+  }
+ }
+]

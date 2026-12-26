@@ -1,0 +1,4023 @@
+{
+ "A_sha256": "e5d81af4a2e662bca41c80003a758c4ee7e62b80061b28997fd846221762e75b",
+ "B_sha256": "f6f027fabdaaa3d9d14bafebc1dbd194487648f75fc8b9eeb58da4837002d7e8",
+ "cd_cvm": 18821,
+ "company": "MOTIVA INFRAESTRUTURA DE MOBILIDADE S.A.",
+ "id_doc": 154655,
+ "agreed": [
+  {
+   "id": "18821-debt_line-34ebb9f19f7d",
+   "table": "debt_line",
+   "A": {
+    "index": 0,
+    "values": {
+     "amount": "2566598000",
+     "indexer": "TJLP_TLP"
+    },
+    "item": {
+     "note": "The pages declare no unit for the amounts of the notes (R$ without a scale). Loans: table of note 16 on page 80. Debentures: table of note 17 on page 83. The page-94 table repeats 7 of these debentures at amortized cost and was not used.",
+     "picture_only": false,
+     "page": 80,
+     "quote": "Metrô Bahia BNDES - FINEM II (Subcrédito A e B) TJLP + 3,18% a.a. 3,4364% (b) Outubro de 2042 43.108 19.016 2.566.598 2.562.914",
+     "instrument": "FINEM II (Subcrédito A e B)",
+     "lender": "BNDES",
+     "stated_rate": "TJLP + 3,18% a.a.",
+     "indexer": "TJLP_TLP",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.566.598"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 0,
+    "values": {
+     "amount": "2566598000",
+     "indexer": "TJLP_TLP"
+    },
+    "item": {
+     "note": "The only table by line for the loans (page 80); page 81 only splits its total. No page read prints the unit of the amounts.",
+     "picture_only": false,
+     "page": 80,
+     "quote": "Metrô Bahia BNDES - FINEM II (Subcrédito A e B) TJLP + 3,18% a.a. 3,4364% (b) Outubro de 2042 43.108 19.016 2.566.598 2.562.914 (c) (e)",
+     "instrument": "FINEM II (Subcrédito A e B)",
+     "lender": "BNDES",
+     "stated_rate": "TJLP + 3,18% a.a.",
+     "indexer": "TJLP_TLP",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.566.598"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-f0d1bd9bd570",
+   "table": "debt_line",
+   "A": {
+    "index": 1,
+    "values": {
+     "amount": "3099000",
+     "indexer": "TJLP_TLP"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "Metrô Bahia BNDES (Subcrédito A) TJLP + 3,18% a.a. N/I Outubro de 2042 - - 3.099 3.124",
+     "instrument": "Subcrédito A",
+     "lender": "BNDES",
+     "stated_rate": "TJLP + 3,18% a.a.",
+     "indexer": "TJLP_TLP",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "3.099"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 1,
+    "values": {
+     "amount": "3099000",
+     "indexer": "TJLP_TLP"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "Metrô Bahia BNDES (Subcrédito A) TJLP + 3,18% a.a. N/I Outubro de 2042 - - 3.099 3.124 (c) (e)",
+     "instrument": "BNDES (Subcrédito A)",
+     "lender": "BNDES",
+     "stated_rate": "TJLP + 3,18% a.a.",
+     "indexer": "TJLP_TLP",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "3.099"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-bc446ce7fc82",
+   "table": "debt_line",
+   "A": {
+    "index": 2,
+    "values": {
+     "amount": "701770000",
+     "indexer": "TJLP_TLP"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "Metrô Bahia BNDES - FINEM II (Subcrédito E) TJLP + 4% a.a. 4,3450% (b) Outubro de 2042 13.085 6.641 701.770 699.264",
+     "instrument": "FINEM II (Subcrédito E)",
+     "lender": "BNDES",
+     "stated_rate": "TJLP + 4% a.a.",
+     "indexer": "TJLP_TLP",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "701.770"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 2,
+    "values": {
+     "amount": "701770000",
+     "indexer": "TJLP_TLP"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "Metrô Bahia BNDES - FINEM II (Subcrédito E) TJLP + 4% a.a. 4,3450% (b) Outubro de 2042 13.085 6.641 701.770 699.264 (c) (e)",
+     "instrument": "FINEM II (Subcrédito E)",
+     "lender": "BNDES",
+     "stated_rate": "TJLP + 4% a.a.",
+     "indexer": "TJLP_TLP",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "701.770"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-c2768df18030",
+   "table": "debt_line",
+   "A": {
+    "index": 3,
+    "values": {
+     "amount": "435472000",
+     "indexer": "TJLP_TLP"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "Metrô Bahia BNDES (Subcrédito C) TJLP + 3,4% a.a. 3,4979% (b) Outubro de 2042 8.871 7.955 435.472 434.775",
+     "instrument": "Subcrédito C",
+     "lender": "BNDES",
+     "stated_rate": "TJLP + 3,4% a.a.",
+     "indexer": "TJLP_TLP",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "435.472"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 3,
+    "values": {
+     "amount": "435472000",
+     "indexer": "TJLP_TLP"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "Metrô Bahia BNDES (Subcrédito C) TJLP + 3,4% a.a. 3,4979% (b) Outubro de 2042 8.871 7.955 435.472 434.775 (c) (e)",
+     "instrument": "BNDES (Subcrédito C)",
+     "lender": "BNDES",
+     "stated_rate": "TJLP + 3,4% a.a.",
+     "indexer": "TJLP_TLP",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "435.472"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-b9d702b33c49",
+   "table": "debt_line",
+   "A": {
+    "index": 4,
+    "values": {
+     "amount": "520139000",
+     "indexer": "TJLP_TLP"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "Pantanal BNDES - FINEM I (Subcrédito A e R1) TJLP + 2% a.a. 2,2338% (b) Março de 2039 17.013 6.327 520.139 544.761",
+     "instrument": "FINEM I (Subcrédito A e R1)",
+     "lender": "BNDES",
+     "stated_rate": "TJLP + 2% a.a.",
+     "indexer": "TJLP_TLP",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "520.139"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 4,
+    "values": {
+     "amount": "520139000",
+     "indexer": "TJLP_TLP"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "Pantanal BNDES - FINEM I (Subcrédito A e R1) TJLP + 2% a.a. 2,2338% (b) Março de 2039 17.013 6.327 520.139 544.761 (c) (e) (g)",
+     "instrument": "FINEM I (Subcrédito A e R1)",
+     "lender": "BNDES",
+     "stated_rate": "TJLP + 2% a.a.",
+     "indexer": "TJLP_TLP",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "520.139"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-b7dfd14218e9",
+   "table": "debt_line",
+   "A": {
+    "index": 5,
+    "values": {
+     "amount": "99126000",
+     "indexer": "TJLP_TLP"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "Pantanal Caixa Econômica Federal TJLP + 2% a.a. 2,1918% (b) Março de 2039 2.598 995 99.126 103.836",
+     "instrument": null,
+     "lender": "Caixa Econômica Federal",
+     "stated_rate": "TJLP + 2% a.a.",
+     "indexer": "TJLP_TLP",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "99.126"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 5,
+    "values": {
+     "amount": "99126000",
+     "indexer": "TJLP_TLP"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "Pantanal Caixa Econômica Federal TJLP + 2% a.a. 2,1918% (b) Março de 2039 2.598 995 99.126 103.836 (c) (e) (g)",
+     "instrument": null,
+     "lender": "Caixa Econômica Federal",
+     "stated_rate": "TJLP + 2% a.a.",
+     "indexer": "TJLP_TLP",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "99.126"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-348149871317",
+   "table": "debt_line",
+   "A": {
+    "index": 6,
+    "values": {
+     "amount": "40667000",
+     "indexer": "TJLP_TLP"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "Pantanal Caixa Econômica Federal TJLP + 2% a.a. 2,4844% (b) Março de 2039 2.671 1.034 40.667 42.541",
+     "instrument": null,
+     "lender": "Caixa Econômica Federal",
+     "stated_rate": "TJLP + 2% a.a.",
+     "indexer": "TJLP_TLP",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "40.667"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 6,
+    "values": {
+     "amount": "40667000",
+     "indexer": "TJLP_TLP"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "Pantanal Caixa Econômica Federal TJLP + 2% a.a. 2,4844% (b) Março de 2039 2.671 1.034 40.667 42.541 (c) (e) (g)",
+     "instrument": null,
+     "lender": "Caixa Econômica Federal",
+     "stated_rate": "TJLP + 2% a.a.",
+     "indexer": "TJLP_TLP",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "40.667"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-1b182c5cd9b5",
+   "table": "debt_line",
+   "A": {
+    "index": 7,
+    "values": {
+     "amount": "366263000",
+     "indexer": "FIXED"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "RioSP BNDES - FINEM I (Subcrédito A - 1º desembolso) 8,6848420% a.a. 9,2597% (b) Fevereiro de 2047 15.027 14.917 366.263 -",
+     "instrument": "FINEM I (Subcrédito A - 1º desembolso)",
+     "lender": "BNDES",
+     "stated_rate": "8,6848420% a.a.",
+     "indexer": "FIXED",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "366.263"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 7,
+    "values": {
+     "amount": "366263000",
+     "indexer": "FIXED"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "RioSP BNDES - FINEM I (Subcrédito A - 1º desembolso) 8,6848420% a.a. 9,2597% (b) Fevereiro de 2047 15.027 14.917 366.263 - (c) (e) (f) (j)",
+     "instrument": "FINEM I (Subcrédito A - 1º desembolso)",
+     "lender": "BNDES",
+     "stated_rate": "8,6848420% a.a.",
+     "indexer": "FIXED",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "366.263"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-e899043c93b5",
+   "table": "debt_line",
+   "A": {
+    "index": 8,
+    "values": {
+     "amount": "218314000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "ViaMobilidade - Linhas 8 e 9 BNDES - FINEM II (Subcrédito A) IPCA + 7,91% a.a. 8,3342% (b) Dezembro de 2048 6.286 5.601 218.314 208.119",
+     "instrument": "FINEM II (Subcrédito A)",
+     "lender": "BNDES",
+     "stated_rate": "IPCA + 7,91% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "218.314"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 8,
+    "values": {
+     "amount": "218314000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "ViaMobilidade - Linhas 8 e 9 BNDES - FINEM II (Subcrédito A) IPCA + 7,91% a.a. 8,3342% (b) Dezembro de 2048 6.286 5.601 218.314 208.119 (c) (e) (f) (j)",
+     "instrument": "FINEM II (Subcrédito A)",
+     "lender": "BNDES",
+     "stated_rate": "IPCA + 7,91% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "218.314"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-a45893f5f382",
+   "table": "debt_line",
+   "A": {
+    "index": 9,
+    "values": {
+     "amount": "708049000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "ViaMobilidade - Linhas 8 e 9 BNDES - FINEM II (Subcrédito A) IPCA + 7,91% a.a. 8,3297% (b) Dezembro de 2048 20.218 18.021 708.049 675.009",
+     "instrument": "FINEM II (Subcrédito A)",
+     "lender": "BNDES",
+     "stated_rate": "IPCA + 7,91% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "708.049"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 9,
+    "values": {
+     "amount": "708049000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "ViaMobilidade - Linhas 8 e 9 BNDES - FINEM II (Subcrédito A) IPCA + 7,91% a.a. 8,3297% (b) Dezembro de 2048 20.218 18.021 708.049 675.009 (c) (e) (f) (j)",
+     "instrument": "FINEM II (Subcrédito A)",
+     "lender": "BNDES",
+     "stated_rate": "IPCA + 7,91% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "708.049"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-622495cb07f1",
+   "table": "debt_line",
+   "A": {
+    "index": 10,
+    "values": {
+     "amount": "83084000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "ViaSul BNDES - FINEM (Subcrédito A - 1º desembolso) IPCA + 4,60% a.a. 5,4367% (b) Dezembro de 2044 4.725 3.564 83.084 78.044",
+     "instrument": "FINEM (Subcrédito A - 1º desembolso)",
+     "lender": "BNDES",
+     "stated_rate": "IPCA + 4,60% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "83.084"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 10,
+    "values": {
+     "amount": "83084000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "ViaSul BNDES - FINEM (Subcrédito A - 1º desembolso) IPCA + 4,60% a.a. 5,4367% (b) Dezembro de 2044 4.725 3.564 83.084 78.044 (c) (e) (g)",
+     "instrument": "FINEM (Subcrédito A - 1º desembolso)",
+     "lender": "BNDES",
+     "stated_rate": "IPCA + 4,60% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "83.084"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-b7beff6a371a",
+   "table": "debt_line",
+   "A": {
+    "index": 11,
+    "values": {
+     "amount": "112639000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "ViaSul BNDES - FINEM (Subcrédito B - 1º desembolso) IPCA + 4,60% a.a. 5,2196% (b) Dezembro de 2044 5.125 4.014 112.639 104.733",
+     "instrument": "FINEM (Subcrédito B - 1º desembolso)",
+     "lender": "BNDES",
+     "stated_rate": "IPCA + 4,60% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "112.639"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 11,
+    "values": {
+     "amount": "112639000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "ViaSul BNDES - FINEM (Subcrédito B - 1º desembolso) IPCA + 4,60% a.a. 5,2196% (b) Dezembro de 2044 5.125 4.014 112.639 104.733 (c) (e) (g)",
+     "instrument": "FINEM (Subcrédito B - 1º desembolso)",
+     "lender": "BNDES",
+     "stated_rate": "IPCA + 4,60% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "112.639"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-94fd3717d87e",
+   "table": "debt_line",
+   "A": {
+    "index": 12,
+    "values": {
+     "amount": "55352000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "ViaSul BNDES - FINEM (Subcrédito B - 2º desembolso) IPCA + 4,60% a.a. 5,9391% (b) Dezembro de 2044 5.336 4.312 55.352 51.112",
+     "instrument": "FINEM (Subcrédito B - 2º desembolso)",
+     "lender": "BNDES",
+     "stated_rate": "IPCA + 4,60% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "55.352"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 12,
+    "values": {
+     "amount": "55352000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "ViaSul BNDES - FINEM (Subcrédito B - 2º desembolso) IPCA + 4,60% a.a. 5,9391% (b) Dezembro de 2044 5.336 4.312 55.352 51.112 (c) (e) (g)",
+     "instrument": "FINEM (Subcrédito B - 2º desembolso)",
+     "lender": "BNDES",
+     "stated_rate": "IPCA + 4,60% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "55.352"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-7dc48386e62a",
+   "table": "debt_line",
+   "A": {
+    "index": 13,
+    "values": {
+     "amount": "120168000",
+     "indexer": "FIXED"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "ViaSul BNDES (Capital de giro) Pré 7,42% a.a. N/I Outubro de 2029 - - 120.168 127.021",
+     "instrument": "Capital de giro",
+     "lender": "BNDES",
+     "stated_rate": "Pré 7,42% a.a.",
+     "indexer": "FIXED",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "120.168"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 13,
+    "values": {
+     "amount": "120168000",
+     "indexer": "FIXED"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "ViaSul BNDES (Capital de giro) Pré 7,42% a.a. N/I Outubro de 2029 - - 120.168 127.021 (k)",
+     "instrument": "Capital de giro",
+     "lender": "BNDES",
+     "stated_rate": "Pré 7,42% a.a.",
+     "indexer": "FIXED",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "120.168"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-6d05f0fb3d2f",
+   "table": "debt_line",
+   "A": {
+    "index": 14,
+    "values": {
+     "amount": "32460000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "ViaSul BNDES - FINEM (Subcrédito B - 3º desembolso) IPCA + 4,598216% a.a. 5,0599% (b) Dezembro de 2044 1.113 1.067 32.460 -",
+     "instrument": "FINEM (Subcrédito B - 3º desembolso)",
+     "lender": "BNDES",
+     "stated_rate": "IPCA + 4,598216% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "32.460"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 14,
+    "values": {
+     "amount": "32460000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "ViaSul BNDES - FINEM (Subcrédito B - 3º desembolso) IPCA + 4,598216% a.a. 5,0599% (b) Dezembro de 2044 1.113 1.067 32.460 - (c) (e) (g)",
+     "instrument": "FINEM (Subcrédito B - 3º desembolso)",
+     "lender": "BNDES",
+     "stated_rate": "IPCA + 4,598216% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "32.460"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-91f3362bf516",
+   "table": "debt_line",
+   "A": {
+    "index": 15,
+    "values": {
+     "amount": "21652000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "ViaSul BNDES - FINEM (Subcrédito A - 1º desembolso) IPCA + 7,7788% a.a. 8,2846% (b) Dezembro de 2043 743 720 21.652 -",
+     "instrument": "FINEM (Subcrédito A - 1º desembolso)",
+     "lender": "BNDES",
+     "stated_rate": "IPCA + 7,7788% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "21.652"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 15,
+    "values": {
+     "amount": "21652000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "ViaSul BNDES - FINEM (Subcrédito A - 1º desembolso) IPCA + 7,7788% a.a. 8,2846% (b) Dezembro de 2043 743 720 21.652 - (c) (e) (g)",
+     "instrument": "FINEM (Subcrédito A - 1º desembolso)",
+     "lender": "BNDES",
+     "stated_rate": "IPCA + 7,7788% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "21.652"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-35b8688f8824",
+   "table": "debt_line",
+   "A": {
+    "index": 16,
+    "values": {
+     "amount": "130730000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "ViaSul BNDES - FINEM (Subcrédito B - 4º desembolso) IPCA + 4,598216% a.a. 5,0881% (b) Dezembro de 2044 4.522 4.419 130.730 -",
+     "instrument": "FINEM (Subcrédito B - 4º desembolso)",
+     "lender": "BNDES",
+     "stated_rate": "IPCA + 4,598216% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "130.730"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 16,
+    "values": {
+     "amount": "130730000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "ViaSul BNDES - FINEM (Subcrédito B - 4º desembolso) IPCA + 4,598216% a.a. 5,0881% (b) Dezembro de 2044 4.522 4.419 130.730 - (c) (e) (g)",
+     "instrument": "FINEM (Subcrédito B - 4º desembolso)",
+     "lender": "BNDES",
+     "stated_rate": "IPCA + 4,598216% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "130.730"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-f7308d6be38a",
+   "table": "debt_line",
+   "A": {
+    "index": 17,
+    "values": {
+     "amount": "85933000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "ViaSul BNDES - FINEM (Subcrédito A - 2º desembolso) IPCA + 7,7788% a.a. 8,2926% (b) Dezembro de 2043 2.969 2.922 85.933 -",
+     "instrument": "FINEM (Subcrédito A - 2º desembolso)",
+     "lender": "BNDES",
+     "stated_rate": "IPCA + 7,7788% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "85.933"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 17,
+    "values": {
+     "amount": "85933000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "ViaSul BNDES - FINEM (Subcrédito A - 2º desembolso) IPCA + 7,7788% a.a. 8,2926% (b) Dezembro de 2043 2.969 2.922 85.933 - (c) (e) (g)",
+     "instrument": "FINEM (Subcrédito A - 2º desembolso)",
+     "lender": "BNDES",
+     "stated_rate": "IPCA + 7,7788% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "85.933"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-cabcbcbb35f7",
+   "table": "debt_line",
+   "A": {
+    "index": 18,
+    "values": {
+     "amount": "775010000",
+     "indexer": "TJLP_TLP"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "VLT Carioca BNDES - FINEM I (Subcrédito A e C) TJLP + 3,44% a.a. 3,8659% (b) Novembro de 2035 18.490 5.214 775.010 799.994",
+     "instrument": "FINEM I (Subcrédito A e C)",
+     "lender": "BNDES",
+     "stated_rate": "TJLP + 3,44% a.a.",
+     "indexer": "TJLP_TLP",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "775.010"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 18,
+    "values": {
+     "amount": "775010000",
+     "indexer": "TJLP_TLP"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "VLT Carioca BNDES - FINEM I (Subcrédito A e C) TJLP + 3,44% a.a. 3,8659% (b) Novembro de 2035 18.490 5.214 775.010 799.994 (c) (d) (e) (f)",
+     "instrument": "FINEM I (Subcrédito A e C)",
+     "lender": "BNDES",
+     "stated_rate": "TJLP + 3,44% a.a.",
+     "indexer": "TJLP_TLP",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "775.010"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-8c59400d4521",
+   "table": "debt_line",
+   "A": {
+    "index": 19,
+    "values": {
+     "amount": "30900000",
+     "indexer": "FIXED"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "VLT Carioca BNDES - FINEM I (Subcrédito B) 6,14% a.a. N/I Novembro de 2035 - - 30.900 33.119",
+     "instrument": "FINEM I (Subcrédito B)",
+     "lender": "BNDES",
+     "stated_rate": "6,14% a.a.",
+     "indexer": "FIXED",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "30.900"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 19,
+    "values": {
+     "amount": "30900000",
+     "indexer": "FIXED"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 80,
+     "quote": "VLT Carioca BNDES - FINEM I (Subcrédito B) 6,14% a.a. N/I Novembro de 2035 - - 30.900 33.119 (c) (d) (e) (f)",
+     "instrument": "FINEM I (Subcrédito B)",
+     "lender": "BNDES",
+     "stated_rate": "6,14% a.a.",
+     "indexer": "FIXED",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "30.900"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-356e5e2f95e2",
+   "table": "debt_line",
+   "A": {
+    "index": 20,
+    "values": {
+     "amount": "350454000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": "Footnote (b) of the table and page 94: measured at fair value under hedge accounting, with a swap to CDI.",
+     "picture_only": false,
+     "page": 83,
+     "quote": "Motiva 14a Emissão - Série 2 IPCA + 4,25% a.a. (b) Dezembro de 2028 10.167 - 350.454 439.919",
+     "instrument": "14a Emissão - Série 2",
+     "lender": null,
+     "stated_rate": "IPCA + 4,25% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "350.454"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 20,
+    "values": {
+     "amount": "350454000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": "Page 94 also lists the debentures with a swap, but at amortised cost; page 83 has every line and adds up to the balance.",
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série 2 IPCA + 4,25% a.a. (b) Dezembro de 2028 10.167 - 350.454 439.919 (c)",
+     "instrument": "14ª Emissão - Série 2",
+     "lender": null,
+     "stated_rate": "IPCA + 4,25% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "350.454"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-d89c22e5c8b5",
+   "table": "debt_line",
+   "A": {
+    "index": 21,
+    "values": {
+     "amount": "449361000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": "Footnote (b) of the table and page 94: measured at fair value under hedge accounting, with a swap to CDI.",
+     "picture_only": false,
+     "page": 83,
+     "quote": "Motiva 15a Emissão - Série 1 IPCA + 4,88% a.a. (b) Novembro de 2033 18.180 - 449.361 441.202",
+     "instrument": "15a Emissão - Série 1",
+     "lender": null,
+     "stated_rate": "IPCA + 4,88% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "449.361"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 21,
+    "values": {
+     "amount": "449361000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série 1 IPCA + 4,88% a.a. (b) Novembro de 2033 18.180 - 449.361 441.202 (c)",
+     "instrument": "15ª Emissão - Série 1",
+     "lender": null,
+     "stated_rate": "IPCA + 4,88% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "449.361"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-27fba15679b5",
+   "table": "debt_line",
+   "A": {
+    "index": 22,
+    "values": {
+     "amount": "918908000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": "The page prints this issue in 2 lines: this one at amortized cost, the next one at fair value with swap.",
+     "picture_only": false,
+     "page": 83,
+     "quote": "Motiva 16a Emissão - Série 2 IPCA + 6,4370% a.a. 6,9460% (a) Janeiro de 2036 24.762 918.908 876.759",
+     "instrument": "16a Emissão - Série 2",
+     "lender": null,
+     "stated_rate": "IPCA + 6,4370% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "918.908"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 22,
+    "values": {
+     "amount": "918908000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série 2 IPCA + 6,4370% a.a. 6,9460% (a) Janeiro de 2036 24.762 918.908 876.759 (c) 33.785",
+     "instrument": "16ª Emissão - Série 2",
+     "lender": null,
+     "stated_rate": "IPCA + 6,4370% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "918.908"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-d2f31bef83dc",
+   "table": "debt_line",
+   "A": {
+    "index": 23,
+    "values": {
+     "amount": "1060972000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": "Footnote (b) of the table and page 94: measured at fair value under hedge accounting, with a swap to CDI. Page 95 says that 58,28% of the issue is hedged: this line is the hedged part.",
+     "picture_only": false,
+     "page": 83,
+     "quote": "Motiva 16a Emissão - Série 2 IPCA + 6,4370% a.a. (b) Janeiro de 2036 38.337 - 1.060.972 1.001.535",
+     "instrument": "16a Emissão - Série 2",
+     "lender": null,
+     "stated_rate": "IPCA + 6,4370% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "1.060.972"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 23,
+    "values": {
+     "amount": "1060972000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": "Line at fair value, mark (b): page 95 says that 58,28% of this series is swapped, and page 94 that the debentures at fair value are swapped to CDI. This line is taken as the swapped part.",
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série 2 IPCA + 6,4370% a.a. (b) Janeiro de 2036 38.337 - 1.060.972 1.001.535 (c)",
+     "instrument": "16ª Emissão - Série 2",
+     "lender": null,
+     "stated_rate": "IPCA + 6,4370% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "1.060.972"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-4d00dde5d32e",
+   "table": "debt_line",
+   "A": {
+    "index": 24,
+    "values": {
+     "amount": "2407796000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Motiva 17a Emissão - Série única CDI + 0,75% a.a. 0,8308% (a) Julho de 2029 7 4.617 2.407.796 2.361.551",
+     "instrument": "17a Emissão - Série única",
+     "lender": null,
+     "stated_rate": "CDI + 0,75% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.407.796"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 24,
+    "values": {
+     "amount": "2407796000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série única CDI + 0,75% a.a. 0,8308% (a) Julho de 2029 7 4.617 2.407.796 2.361.551 (c) .109",
+     "instrument": "17ª Emissão - Série única",
+     "lender": null,
+     "stated_rate": "CDI + 0,75% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.407.796"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-f86cf57f3731",
+   "table": "debt_line",
+   "A": {
+    "index": 25,
+    "values": {
+     "amount": "1339787000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Motiva 18a Emissão - Série única CDI + 0,57% a.a. 0,6270% (a) Maio de 2030 3. 3.129 1.339.787 -",
+     "instrument": "18a Emissão - Série única",
+     "lender": null,
+     "stated_rate": "CDI + 0,57% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.339.787"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 25,
+    "values": {
+     "amount": "1339787000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série única CDI + 0,57% a.a. 0,6270% (a) Maio de 2030 3. 3.129 1.339.787 - (c) 477",
+     "instrument": "18ª Emissão - Série única",
+     "lender": null,
+     "stated_rate": "CDI + 0,57% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.339.787"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-b9224802e767",
+   "table": "debt_line",
+   "A": {
+    "index": 26,
+    "values": {
+     "amount": "511588000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Motiva 19a Emissão - Série 1 CDI + 0,47% a.a 0,5150% (a) Outubro de 2032 1.43 1.397 511.588 -",
+     "instrument": "19a Emissão - Série 1",
+     "lender": null,
+     "stated_rate": "CDI + 0,47% a.a",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "511.588"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 26,
+    "values": {
+     "amount": "511588000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série 1 CDI + 0,47% a.a 0,5150% (a) Outubro de 2032 1.43 1.397 511.588 - (c) 3",
+     "instrument": "19ª Emissão - Série 1",
+     "lender": null,
+     "stated_rate": "CDI + 0,47% a.a",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "511.588"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-292a9fe31e24",
+   "table": "debt_line",
+   "A": {
+    "index": 27,
+    "values": {
+     "amount": "391948000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Motiva 19a Emissão - Série 2 IPCA + 6,6497% a.a. 7,1455% (a) Outubro de 2037 14.510 14.365 391.948 -",
+     "instrument": "19a Emissão - Série 2",
+     "lender": null,
+     "stated_rate": "IPCA + 6,6497% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "391.948"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 27,
+    "values": {
+     "amount": "391948000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série 2 IPCA + 6,6497% a.a. 7,1455% (a) Outubro de 2037 14.510 14.365 391.948 - (c)",
+     "instrument": "19ª Emissão - Série 2",
+     "lender": null,
+     "stated_rate": "IPCA + 6,6497% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "391.948"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-01071a50bff1",
+   "table": "debt_line",
+   "A": {
+    "index": 28,
+    "values": {
+     "amount": "963528000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": "Footnote (b) of the table and page 94: measured at fair value under hedge accounting, with a swap to CDI. Page 95 says that 69,23% of the issue is hedged: this line is the hedged part.",
+     "picture_only": false,
+     "page": 83,
+     "quote": "Motiva 19a Emissão - Série 2 IPCA + 6,6497% a.a. (b) Outubro de 2037 - - 963.528 -",
+     "instrument": "19a Emissão - Série 2",
+     "lender": null,
+     "stated_rate": "IPCA + 6,6497% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "963.528"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 28,
+    "values": {
+     "amount": "963528000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": "Line at fair value, mark (b): page 95 says that 69,23% of this series is swapped, and page 94 that the debentures at fair value are swapped to CDI. This line is taken as the swapped part.",
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série 2 IPCA + 6,6497% a.a. (b) Outubro de 2037 - - 963.528 - (c)",
+     "instrument": "19ª Emissão - Série 2",
+     "lender": null,
+     "stated_rate": "IPCA + 6,6497% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "963.528"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-121ed7b15f22",
+   "table": "debt_line",
+   "A": {
+    "index": 29,
+    "values": {
+     "amount": "2039258000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "AutoBAn 15a Emissão - Série única CDI + 0,44% a.a. 0,4903% (a) Novembro de 2030 5.402 4.424 2.039.258 2.009.002",
+     "instrument": "15a Emissão - Série única",
+     "lender": null,
+     "stated_rate": "CDI + 0,44% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.039.258"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 29,
+    "values": {
+     "amount": "2039258000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série única CDI + 0,44% a.a. 0,4903% (a) Novembro de 2030 5.402 4.424 2.039.258 2.009.002 (c)",
+     "instrument": "15ª Emissão - Série única",
+     "lender": null,
+     "stated_rate": "CDI + 0,44% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.039.258"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-4ac5eadee955",
+   "table": "debt_line",
+   "A": {
+    "index": 30,
+    "values": {
+     "amount": "1486291000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "AutoBAn 16a Emissão - Série 1 CDI + 0,50% a.a. 0,5534% (a) Julho de 2032 4.755 4.455 1.486.291 -",
+     "instrument": "16a Emissão - Série 1",
+     "lender": null,
+     "stated_rate": "CDI + 0,50% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.486.291"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 30,
+    "values": {
+     "amount": "1486291000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série 1 CDI + 0,50% a.a. 0,5534% (a) Julho de 2032 4.755 4.455 1.486.291 - (c)",
+     "instrument": "16ª Emissão - Série 1",
+     "lender": null,
+     "stated_rate": "CDI + 0,50% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.486.291"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-66216731ef71",
+   "table": "debt_line",
+   "A": {
+    "index": 31,
+    "values": {
+     "amount": "1181726000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": "Footnote (b) of the table and page 94: measured at fair value under hedge accounting, with a swap to CDI.",
+     "picture_only": false,
+     "page": 83,
+     "quote": "AutoBAn 16a Emissão - Série 2 IPCA + 7,0457% a.a. (b) Julho de 2037 - - 1.181.726 -",
+     "instrument": "16a Emissão - Série 2",
+     "lender": null,
+     "stated_rate": "IPCA + 7,0457% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "1.181.726"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 31,
+    "values": {
+     "amount": "1181726000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série 2 IPCA + 7,0457% a.a. (b) Julho de 2037 - - 1.181.726 - (c)",
+     "instrument": "16ª Emissão - Série 2",
+     "lender": null,
+     "stated_rate": "IPCA + 7,0457% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "1.181.726"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-d3794e4f5f24",
+   "table": "debt_line",
+   "A": {
+    "index": 32,
+    "values": {
+     "amount": "1097165000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": "Footnote (b) of the table and page 94: measured at fair value under hedge accounting, with a swap to CDI.",
+     "picture_only": false,
+     "page": 83,
+     "quote": "PRVias 1a Emissão - Série única IPCA + 7,60% a.a. (b) Fevereiro de 2030 - - 1.097.165 -",
+     "instrument": "1a Emissão - Série única",
+     "lender": null,
+     "stated_rate": "IPCA + 7,60% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "1.097.165"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 32,
+    "values": {
+     "amount": "1097165000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série única IPCA + 7,60% a.a. (b) Fevereiro de 2030 - - 1.097.165 - (d)",
+     "instrument": "1ª Emissão - Série única",
+     "lender": null,
+     "stated_rate": "IPCA + 7,60% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "1.097.165"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-eceb9c40d507",
+   "table": "debt_line",
+   "A": {
+    "index": 33,
+    "values": {
+     "amount": "530139000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "RioSP 2a Emissão - Série 1 IPCA + 6,90% a.a. 6,9791% (a) Junho de 2047 3.78 3.604 530.139 507.546",
+     "instrument": "2a Emissão - Série 1",
+     "lender": null,
+     "stated_rate": "IPCA + 6,90% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "530.139"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 33,
+    "values": {
+     "amount": "530139000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série 1 IPCA + 6,90% a.a. 6,9791% (a) Junho de 2047 3.78 3.604 530.139 507.546 (e) (f) (g) (h) (k) 3",
+     "instrument": "2ª Emissão - Série 1",
+     "lender": null,
+     "stated_rate": "IPCA + 6,90% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "530.139"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-8a808fda0851",
+   "table": "debt_line",
+   "A": {
+    "index": 34,
+    "values": {
+     "amount": "2120557000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "RioSP 2a Emissão - Série 2 IPCA + 6,90% a.a. 6,9791% (a) Junho de 2047 15.1 14.415 2.120.557 2.030.183",
+     "instrument": "2a Emissão - Série 2",
+     "lender": null,
+     "stated_rate": "IPCA + 6,90% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.120.557"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 34,
+    "values": {
+     "amount": "2120557000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série 2 IPCA + 6,90% a.a. 6,9791% (a) Junho de 2047 15.1 14.415 2.120.557 2.030.183 (e) (f) (g) (h) (k) 31",
+     "instrument": "2ª Emissão - Série 2",
+     "lender": null,
+     "stated_rate": "IPCA + 6,90% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.120.557"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-bd5dc8f9a73f",
+   "table": "debt_line",
+   "A": {
+    "index": 35,
+    "values": {
+     "amount": "1376310000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "RioSP 2a Emissão - Série 3 IPCA + 6,90% a.a. 6,9691% (a) Junho de 2047 8.72 8.670 1.376.310 -",
+     "instrument": "2a Emissão - Série 3",
+     "lender": null,
+     "stated_rate": "IPCA + 6,90% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.376.310"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 35,
+    "values": {
+     "amount": "1376310000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série 3 IPCA + 6,90% a.a. 6,9691% (a) Junho de 2047 8.72 8.670 1.376.310 - (e) (f) (g) (h) (k) 1",
+     "instrument": "2ª Emissão - Série 3",
+     "lender": null,
+     "stated_rate": "IPCA + 6,90% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.376.310"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-87f8db3fe180",
+   "table": "debt_line",
+   "A": {
+    "index": 36,
+    "values": {
+     "amount": "438819000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "RodoAnel Oeste 8ª Emissão - Série única IPCA + 5,95% a.a. 6,4342% (a) Abril de 2031 9.465 7.173 438.819 418.696",
+     "instrument": "8ª Emissão - Série única",
+     "lender": null,
+     "stated_rate": "IPCA + 5,95% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "438.819"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 36,
+    "values": {
+     "amount": "438819000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "RodoAnel Oeste 8ª Emissão - Série única IPCA + 5,95% a.a. 6,4342% (a) Abril de 2031 9.465 7.173 438.819 418.696 (c)",
+     "instrument": "8ª Emissão - Série única",
+     "lender": null,
+     "stated_rate": "IPCA + 5,95% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "438.819"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-ed9aaada832e",
+   "table": "debt_line",
+   "A": {
+    "index": 37,
+    "values": {
+     "amount": "132363000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "RodoAnel Oeste 9ª Emissão - Série única CDI + 0,50% a.a. 0,6058% (a) Novembro de 2028 407 261 132.363 131.617",
+     "instrument": "9ª Emissão - Série única",
+     "lender": null,
+     "stated_rate": "CDI + 0,50% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "132.363"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 37,
+    "values": {
+     "amount": "132363000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "RodoAnel Oeste 9ª Emissão - Série única CDI + 0,50% a.a. 0,6058% (a) Novembro de 2028 407 261 132.363 131.617 (c)",
+     "instrument": "9ª Emissão - Série única",
+     "lender": null,
+     "stated_rate": "CDI + 0,50% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "132.363"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-95dbe76c5e8b",
+   "table": "debt_line",
+   "A": {
+    "index": 38,
+    "values": {
+     "amount": "2253233000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": "Footnote (b) of the table and page 94: measured at fair value under hedge accounting, with a swap to CDI.",
+     "picture_only": false,
+     "page": 83,
+     "quote": "Rota Sorocabana 2a Emissão - Série única IPCA + 7,78% a.a. (b) Fevereiro de 2033 - - 2.253.233 -",
+     "instrument": "2a Emissão - Série única",
+     "lender": null,
+     "stated_rate": "IPCA + 7,78% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "2.253.233"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 38,
+    "values": {
+     "amount": "2253233000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série única IPCA + 7,78% a.a. (b) Fevereiro de 2033 - - 2.253.233 - (d)",
+     "instrument": "2ª Emissão - Série única",
+     "lender": null,
+     "stated_rate": "IPCA + 7,78% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "2.253.233"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-a3e4081618ce",
+   "table": "debt_line",
+   "A": {
+    "index": 39,
+    "values": {
+     "amount": "245331000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "SPVias 13ª Emissão - Série única CDI + 1,30% a.a. 1,5477% (a) Março 2028 1.022 531 245.331 242.321",
+     "instrument": "13ª Emissão - Série única",
+     "lender": null,
+     "stated_rate": "CDI + 1,30% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "245.331"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 39,
+    "values": {
+     "amount": "245331000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "SPVias 13ª Emissão - Série única CDI + 1,30% a.a. 1,5477% (a) Março 2028 1.022 531 245.331 242.321 (c)",
+     "instrument": "13ª Emissão - Série única",
+     "lender": null,
+     "stated_rate": "CDI + 1,30% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "245.331"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-99a798dfbd03",
+   "table": "debt_line",
+   "A": {
+    "index": 40,
+    "values": {
+     "amount": "549492000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "SPVias 14ª Emissão - Série única CDI + 0,47% a.a. 0,6142% (a) Maio de 2029 2.171 1.370 549.492 641.251",
+     "instrument": "14ª Emissão - Série única",
+     "lender": null,
+     "stated_rate": "CDI + 0,47% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "549.492"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 40,
+    "values": {
+     "amount": "549492000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "SPVias 14ª Emissão - Série única CDI + 0,47% a.a. 0,6142% (a) Maio de 2029 2.171 1.370 549.492 641.251 (c)",
+     "instrument": "14ª Emissão - Série única",
+     "lender": null,
+     "stated_rate": "CDI + 0,47% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "549.492"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-308948b3c193",
+   "table": "debt_line",
+   "A": {
+    "index": 41,
+    "values": {
+     "amount": "311959000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "ViaCosteira 1a Emissão - Série única CDI + 0,47% a.a. 0,5861% (a) Setembro de 2027 1.031 604 311.959 307.566",
+     "instrument": "1a Emissão - Série única",
+     "lender": null,
+     "stated_rate": "CDI + 0,47% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "311.959"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 41,
+    "values": {
+     "amount": "311959000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série única CDI + 0,47% a.a. 0,5861% (a) Setembro de 2027 1.031 604 311.959 307.566 (d)",
+     "instrument": "1ª Emissão - Série única",
+     "lender": null,
+     "stated_rate": "CDI + 0,47% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "311.959"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-5df1635c06d5",
+   "table": "debt_line",
+   "A": {
+    "index": 42,
+    "values": {
+     "amount": "386921000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "ViaCosteira 2a Emissão - Série única CDI + 0,38% a.a. 0,4458% (a) Setembro de 2028 723 663 386.921 -",
+     "instrument": "2a Emissão - Série única",
+     "lender": null,
+     "stated_rate": "CDI + 0,38% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "386.921"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 42,
+    "values": {
+     "amount": "386921000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série única CDI + 0,38% a.a. 0,4458% (a) Setembro de 2028 723 663 386.921 - (d)",
+     "instrument": "2ª Emissão - Série única",
+     "lender": null,
+     "stated_rate": "CDI + 0,38% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "386.921"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-1a1d0863a191",
+   "table": "debt_line",
+   "A": {
+    "index": 43,
+    "values": {
+     "amount": "200916000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "ViaLagos 7ª Emissão - Série única CDI + 0,60% a.a. 0,6895% (a) Dezembro de 2031 1.217 1.049 200.916 199.749",
+     "instrument": "7ª Emissão - Série única",
+     "lender": null,
+     "stated_rate": "CDI + 0,60% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "200.916"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 43,
+    "values": {
+     "amount": "200916000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "ViaLagos 7ª Emissão - Série única CDI + 0,60% a.a. 0,6895% (a) Dezembro de 2031 1.217 1.049 200.916 199.749 (c)",
+     "instrument": "7ª Emissão - Série única",
+     "lender": null,
+     "stated_rate": "CDI + 0,60% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "200.916"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-b6cbacf6e01a",
+   "table": "debt_line",
+   "A": {
+    "index": 44,
+    "values": {
+     "amount": "428597000",
+     "indexer": "FIXED"
+    },
+    "item": {
+     "note": "Footnote (b) of the table and page 94: measured at fair value under hedge accounting, with a swap to CDI.",
+     "picture_only": false,
+     "page": 83,
+     "quote": "ViaMobilidade - Linhas 5 e 17 2a Emissão - Série única 9,76% a.a. (b) Abril de 2030 20.919 - 428.597 425.673",
+     "instrument": "2a Emissão - Série única",
+     "lender": null,
+     "stated_rate": "9,76% a.a.",
+     "indexer": "FIXED",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "428.597"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 44,
+    "values": {
+     "amount": "428597000",
+     "indexer": "FIXED"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série única 9,76% a.a. (b) Abril de 2030 20.919 - 428.597 425.673 (e) (f) (g) (j)",
+     "instrument": "2ª Emissão - Série única",
+     "lender": null,
+     "stated_rate": "9,76% a.a.",
+     "indexer": "FIXED",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "428.597"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-face9be2b553",
+   "table": "debt_line",
+   "A": {
+    "index": 45,
+    "values": {
+     "amount": "2818850000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "ViaMobilidade - Linhas 8 e 9 3a Emissão - Série única IPCA + 6,4544% a.a. 6,5219% (a) Outubro de 2048 19.901 17.193 2.818.850 2.698.458",
+     "instrument": "3a Emissão - Série única",
+     "lender": null,
+     "stated_rate": "IPCA + 6,4544% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.818.850"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 45,
+    "values": {
+     "amount": "2818850000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série única IPCA + 6,4544% a.a. 6,5219% (a) Outubro de 2048 19.901 17.193 2.818.850 2.698.458 (e) (f) (g) (i) (h) (k)",
+     "instrument": "3ª Emissão - Série única",
+     "lender": null,
+     "stated_rate": "IPCA + 6,4544% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.818.850"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-2ee164b47661",
+   "table": "debt_line",
+   "A": {
+    "index": 46,
+    "values": {
+     "amount": "1345269000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "ViaMobilidade - Linhas 8 e 9 4a Emissão - Série única IPCA + 7,25% a.a. 7,9038% (a) Janeiro de 2042 53.672 46.872 1.345.269 1.282.646",
+     "instrument": "4a Emissão - Série única",
+     "lender": null,
+     "stated_rate": "IPCA + 7,25% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.345.269"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 46,
+    "values": {
+     "amount": "1345269000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série única IPCA + 7,25% a.a. 7,9038% (a) Janeiro de 2042 53.672 46.872 1.345.269 1.282.646 (e) (f) (g) (i) (h) (k)",
+     "instrument": "4ª Emissão - Série única",
+     "lender": null,
+     "stated_rate": "IPCA + 7,25% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.345.269"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-da836567c8b0",
+   "table": "debt_line",
+   "A": {
+    "index": 47,
+    "values": {
+     "amount": "325069000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "ViaQuatro 5a Emissão - Série 1 CDI + 2,30% a.a. 2,5373% (a) Março de 2028 10.07 815 325.069 429.440",
+     "instrument": "5a Emissão - Série 1",
+     "lender": null,
+     "stated_rate": "CDI + 2,30% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "325.069"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 47,
+    "values": {
+     "amount": "325069000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série 1 CDI + 2,30% a.a. 2,5373% (a) Março de 2028 10.07 815 325.069 429.440 (e) (f) (g) 2",
+     "instrument": "5ª Emissão - Série 1",
+     "lender": null,
+     "stated_rate": "CDI + 2,30% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "325.069"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-482178f3ac86",
+   "table": "debt_line",
+   "A": {
+    "index": 48,
+    "values": {
+     "amount": "299117000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "ViaQuatro 5a Emissão - Série 2 IPCA + 7,0737% a.a. 7,2943% (a) Março de 2028 5. 516 299.117 383.997",
+     "instrument": "5a Emissão - Série 2",
+     "lender": null,
+     "stated_rate": "IPCA + 7,0737% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "299.117"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 48,
+    "values": {
+     "amount": "299117000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série 2 IPCA + 7,0737% a.a. 7,2943% (a) Março de 2028 5. 516 299.117 383.997 (e) (f) (g) 534",
+     "instrument": "5ª Emissão - Série 2",
+     "lender": null,
+     "stated_rate": "IPCA + 7,0737% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "299.117"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-e1be566ed627",
+   "table": "debt_line",
+   "A": {
+    "index": 49,
+    "values": {
+     "amount": "944153000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "ViaQuatro 6a Emissão - Série única CDI + 1,10% a.a. 1,1493% (a) Junho de 2031 2 2.015 944.153 942.249",
+     "instrument": "6a Emissão - Série única",
+     "lender": null,
+     "stated_rate": "CDI + 1,10% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "944.153"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 49,
+    "values": {
+     "amount": "944153000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série única CDI + 1,10% a.a. 1,1493% (a) Junho de 2031 2 2.015 944.153 942.249 (c) .629",
+     "instrument": "6ª Emissão - Série única",
+     "lender": null,
+     "stated_rate": "CDI + 1,10% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "944.153"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-9b3c9c5ffd49",
+   "table": "debt_line",
+   "A": {
+    "index": 50,
+    "values": {
+     "amount": "1078216000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "ViaSul 1a Emissão - Série única IPCA + 6,70% a.a. 6,6699% (a) Fevereiro de 2045 6.286 4.628 1.078.216 1.003.268",
+     "instrument": "1a Emissão - Série única",
+     "lender": null,
+     "stated_rate": "IPCA + 6,70% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.078.216"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 50,
+    "values": {
+     "amount": "1078216000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série única IPCA + 6,70% a.a. 6,6699% (a) Fevereiro de 2045 6.286 4.628 1.078.216 1.003.268 (f) (g) (h)",
+     "instrument": "1ª Emissão - Série única",
+     "lender": null,
+     "stated_rate": "IPCA + 6,70% a.a.",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.078.216"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-4ead17079767",
+   "table": "debt_line",
+   "A": {
+    "index": 51,
+    "values": {
+     "amount": "65909000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "VLT Carioca 2a Emissão - Série única (Nota Comercial) CDI + 2,50% a.a. 3,4151% (a) Setembro de 2026 1.263 336 65.909 55.774",
+     "instrument": "2a Emissão - Série única (Nota Comercial)",
+     "lender": null,
+     "stated_rate": "CDI + 2,50% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "65.909"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 51,
+    "values": {
+     "amount": "65909000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série única (Nota Comercial) CDI + 2,50% a.a. 3,4151% (a) Setembro de 2026 1.263 336 65.909 55.774 (d)",
+     "instrument": "2ª Emissão - Série única (Nota Comercial)",
+     "lender": null,
+     "stated_rate": "CDI + 2,50% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "65.909"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-debt_line-9f5187f9c713",
+   "table": "debt_line",
+   "A": {
+    "index": 52,
+    "values": {
+     "amount": "83264000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "VLT Carioca 4a Emissão - Série única (Nota Comercial) CDI + 0,32% a.a. 0,5696% (a) Maio de 2026 188 79 83.264 -",
+     "instrument": "4a Emissão - Série única (Nota Comercial)",
+     "lender": null,
+     "stated_rate": "CDI + 0,32% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "83.264"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 52,
+    "values": {
+     "amount": "83264000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 83,
+     "quote": "Emissão - Série única (Nota Comercial) CDI + 0,32% a.a. 0,5696% (a) Maio de 2026 188 79 83.264 - (d)",
+     "instrument": "4ª Emissão - Série única (Nota Comercial)",
+     "lender": null,
+     "stated_rate": "CDI + 0,32% a.a.",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "83.264"
+     ],
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-maturity_bucket-f6e21c9badab",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 10,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 0-12",
+     "amount": "936195000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 41,
+     "quote": "Empréstimos e financiamentos (a) 936.195 860.171 844.016 834.499 9.979.367",
+     "period_label": "Menos de 1 ano",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 0,
+     "to_months": 12,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "936.195"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 10,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 0-12",
+     "amount": "936195000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 41,
+     "quote": "Empréstimos e financiamentos (a) 936.195 860.171 844.016 834.499 9.979.367",
+     "period_label": "Menos de 1 ano",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 0,
+     "to_months": 12,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "936.195"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-maturity_bucket-cb5f1e0562f6",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 11,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 12-24",
+     "amount": "860171000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 41,
+     "quote": "Empréstimos e financiamentos (a) 936.195 860.171 844.016 834.499 9.979.367",
+     "period_label": "Entre 1 e 2 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 12,
+     "to_months": 24,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "860.171"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 11,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 12-24",
+     "amount": "860171000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 41,
+     "quote": "Empréstimos e financiamentos (a) 936.195 860.171 844.016 834.499 9.979.367",
+     "period_label": "Entre 1 e 2 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 12,
+     "to_months": 24,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "860.171"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-maturity_bucket-bd6cf6cdda80",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 12,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 24-36",
+     "amount": "844016000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 41,
+     "quote": "Empréstimos e financiamentos (a) 936.195 860.171 844.016 834.499 9.979.367",
+     "period_label": "Entre 2 e 3 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 24,
+     "to_months": 36,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "844.016"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 12,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 24-36",
+     "amount": "844016000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 41,
+     "quote": "Empréstimos e financiamentos (a) 936.195 860.171 844.016 834.499 9.979.367",
+     "period_label": "Entre 2 e 3 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 24,
+     "to_months": 36,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "844.016"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-maturity_bucket-207416c3cc77",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 13,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 36-48",
+     "amount": "834499000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 41,
+     "quote": "Empréstimos e financiamentos (a) 936.195 860.171 844.016 834.499 9.979.367",
+     "period_label": "Entre 3 e 4 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 36,
+     "to_months": 48,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "834.499"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 13,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 36-48",
+     "amount": "834499000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 41,
+     "quote": "Empréstimos e financiamentos (a) 936.195 860.171 844.016 834.499 9.979.367",
+     "period_label": "Entre 3 e 4 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 36,
+     "to_months": 48,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "834.499"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-maturity_bucket-7bfdee66b994",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 14,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 48-",
+     "amount": "9979367000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 41,
+     "quote": "Empréstimos e financiamentos (a) 936.195 860.171 844.016 834.499 9.979.367",
+     "period_label": "Acima de 4 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 48,
+     "to_months": null,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "9.979.367"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 14,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 48-",
+     "amount": "9979367000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 41,
+     "quote": "Empréstimos e financiamentos (a) 936.195 860.171 844.016 834.499 9.979.367",
+     "period_label": "Acima de 4 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 48,
+     "to_months": null,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "9.979.367"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-maturity_bucket-6a999c66eb1a",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 15,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 0-12",
+     "amount": "3355540000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 41,
+     "quote": "Debêntures e notas comerciais (a) 3.355.540 4.818.968 4.595.951 4.974.073 31.149.859",
+     "period_label": "Menos de 1 ano",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 0,
+     "to_months": 12,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "3.355.540"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 15,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 0-12",
+     "amount": "3355540000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 41,
+     "quote": "Debêntures e notas comerciais (a) 3.355.540 4.818.968 4.595.951 4.974.073 31.149.859",
+     "period_label": "Menos de 1 ano",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 0,
+     "to_months": 12,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "3.355.540"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-maturity_bucket-2a6d712fdbf4",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 16,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 12-24",
+     "amount": "4818968000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 41,
+     "quote": "Debêntures e notas comerciais (a) 3.355.540 4.818.968 4.595.951 4.974.073 31.149.859",
+     "period_label": "Entre 1 e 2 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 12,
+     "to_months": 24,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "4.818.968"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 16,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 12-24",
+     "amount": "4818968000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 41,
+     "quote": "Debêntures e notas comerciais (a) 3.355.540 4.818.968 4.595.951 4.974.073 31.149.859",
+     "period_label": "Entre 1 e 2 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 12,
+     "to_months": 24,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "4.818.968"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-maturity_bucket-00335b496514",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 17,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 24-36",
+     "amount": "4595951000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 41,
+     "quote": "Debêntures e notas comerciais (a) 3.355.540 4.818.968 4.595.951 4.974.073 31.149.859",
+     "period_label": "Entre 2 e 3 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 24,
+     "to_months": 36,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "4.595.951"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 17,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 24-36",
+     "amount": "4595951000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 41,
+     "quote": "Debêntures e notas comerciais (a) 3.355.540 4.818.968 4.595.951 4.974.073 31.149.859",
+     "period_label": "Entre 2 e 3 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 24,
+     "to_months": 36,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "4.595.951"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-maturity_bucket-6ac50ffa6c32",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 18,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 36-48",
+     "amount": "4974073000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 41,
+     "quote": "Debêntures e notas comerciais (a) 3.355.540 4.818.968 4.595.951 4.974.073 31.149.859",
+     "period_label": "Entre 3 e 4 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 36,
+     "to_months": 48,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "4.974.073"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 18,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 36-48",
+     "amount": "4974073000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 41,
+     "quote": "Debêntures e notas comerciais (a) 3.355.540 4.818.968 4.595.951 4.974.073 31.149.859",
+     "period_label": "Entre 3 e 4 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 36,
+     "to_months": 48,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "4.974.073"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-maturity_bucket-5650fd4c61f6",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 19,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 48-",
+     "amount": "31149859000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 41,
+     "quote": "Debêntures e notas comerciais (a) 3.355.540 4.818.968 4.595.951 4.974.073 31.149.859",
+     "period_label": "Acima de 4 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 48,
+     "to_months": null,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "31.149.859"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 19,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 48-",
+     "amount": "31149859000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 41,
+     "quote": "Debêntures e notas comerciais (a) 3.355.540 4.818.968 4.595.951 4.974.073 31.149.859",
+     "period_label": "Acima de 4 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 48,
+     "to_months": null,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "31.149.859"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-maturity_bucket-1b53ece34f98",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 0,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2027",
+     "amount": "279891000"
+    },
+    "item": {
+     "note": "Loans and debentures have separate schedules. Carrying: pages 82 and 84 (non-current part only, no 2026 row). Undiscounted: page 41.",
+     "picture_only": false,
+     "page": 82,
+     "quote": "2027 279.891",
+     "period_label": "2027",
+     "period_basis": "calendar",
+     "first_year": "2027",
+     "starts_after_first_year": false,
+     "last_year": "2027",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "279.891"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 0,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2027",
+     "amount": "279891000"
+    },
+    "item": {
+     "note": "Non-current part only; the amounts are before transaction costs. The page does not print the current part as a period. Page 41 prints the undiscounted schedule of the same debt.",
+     "picture_only": false,
+     "page": 82,
+     "quote": "2027 279.891",
+     "period_label": "2027",
+     "period_basis": "calendar",
+     "first_year": "2027",
+     "starts_after_first_year": false,
+     "last_year": "2027",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "279.891"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-maturity_bucket-3e910aed9f22",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 1,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2028",
+     "amount": "298463000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 82,
+     "quote": "2028 298.463",
+     "period_label": "2028",
+     "period_basis": "calendar",
+     "first_year": "2028",
+     "starts_after_first_year": false,
+     "last_year": "2028",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "298.463"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 1,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2028",
+     "amount": "298463000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 82,
+     "quote": "2028 298.463",
+     "period_label": "2028",
+     "period_basis": "calendar",
+     "first_year": "2028",
+     "starts_after_first_year": false,
+     "last_year": "2028",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "298.463"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-maturity_bucket-f07c22b30dc4",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 2,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2029",
+     "amount": "315371000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 82,
+     "quote": "2029 315.371",
+     "period_label": "2029",
+     "period_basis": "calendar",
+     "first_year": "2029",
+     "starts_after_first_year": false,
+     "last_year": "2029",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "315.371"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 2,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2029",
+     "amount": "315371000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 82,
+     "quote": "2029 315.371",
+     "period_label": "2029",
+     "period_basis": "calendar",
+     "first_year": "2029",
+     "starts_after_first_year": false,
+     "last_year": "2029",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "315.371"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-maturity_bucket-5c8eb2a7f253",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 3,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2030",
+     "amount": "312062000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 82,
+     "quote": "2030 312.062",
+     "period_label": "2030",
+     "period_basis": "calendar",
+     "first_year": "2030",
+     "starts_after_first_year": false,
+     "last_year": "2030",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "312.062"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 3,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2030",
+     "amount": "312062000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 82,
+     "quote": "2030 312.062",
+     "period_label": "2030",
+     "period_basis": "calendar",
+     "first_year": "2030",
+     "starts_after_first_year": false,
+     "last_year": "2030",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "312.062"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-maturity_bucket-40621426a1db",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 4,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2031-",
+     "amount": "5725743000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 82,
+     "quote": "2031 em diante 5.725.743",
+     "period_label": "2031 em diante",
+     "period_basis": "calendar",
+     "first_year": "2031",
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "5.725.743"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 4,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2031-",
+     "amount": "5725743000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 82,
+     "quote": "2031 em diante 5.725.743",
+     "period_label": "2031 em diante",
+     "period_basis": "calendar",
+     "first_year": "2031",
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "5.725.743"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-maturity_bucket-a827dd5b3883",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 5,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2027",
+     "amount": "1885196000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 84,
+     "quote": "2027 896.567 1.885.196",
+     "period_label": "2027",
+     "period_basis": "calendar",
+     "first_year": "2027",
+     "starts_after_first_year": false,
+     "last_year": "2027",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "1.885.196"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 5,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2027",
+     "amount": "1885196000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 84,
+     "quote": "2027 896.567 1.885.196",
+     "period_label": "2027",
+     "period_basis": "calendar",
+     "first_year": "2027",
+     "starts_after_first_year": false,
+     "last_year": "2027",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "1.885.196"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-maturity_bucket-b6759d9240e1",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 6,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2028",
+     "amount": "2125040000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 84,
+     "quote": "2028 1.006.580 2.125.040",
+     "period_label": "2028",
+     "period_basis": "calendar",
+     "first_year": "2028",
+     "starts_after_first_year": false,
+     "last_year": "2028",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "2.125.040"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 6,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2028",
+     "amount": "2125040000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 84,
+     "quote": "2028 1.006.580 2.125.040",
+     "period_label": "2028",
+     "period_basis": "calendar",
+     "first_year": "2028",
+     "starts_after_first_year": false,
+     "last_year": "2028",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "2.125.040"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-maturity_bucket-d4b2747e51dd",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 7,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2029",
+     "amount": "2813371000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 84,
+     "quote": "2029 878.905 2.813.371",
+     "period_label": "2029",
+     "period_basis": "calendar",
+     "first_year": "2029",
+     "starts_after_first_year": false,
+     "last_year": "2029",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "2.813.371"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 7,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2029",
+     "amount": "2813371000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 84,
+     "quote": "2029 878.905 2.813.371",
+     "period_label": "2029",
+     "period_basis": "calendar",
+     "first_year": "2029",
+     "starts_after_first_year": false,
+     "last_year": "2029",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "2.813.371"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-maturity_bucket-66bb8014d59d",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 8,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2030",
+     "amount": "4523914000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 84,
+     "quote": "2030 1.454.502 4.523.914",
+     "period_label": "2030",
+     "period_basis": "calendar",
+     "first_year": "2030",
+     "starts_after_first_year": false,
+     "last_year": "2030",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "4.523.914"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 8,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2030",
+     "amount": "4523914000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 84,
+     "quote": "2030 1.454.502 4.523.914",
+     "period_label": "2030",
+     "period_basis": "calendar",
+     "first_year": "2030",
+     "starts_after_first_year": false,
+     "last_year": "2030",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "4.523.914"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  },
+  {
+   "id": "18821-maturity_bucket-17766643994e",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 9,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2031-",
+     "amount": "17773868000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 84,
+     "quote": "2031 em diante 3.994.333 17.773.868",
+     "period_label": "2031 em diante",
+     "period_basis": "calendar",
+     "first_year": "2031",
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "17.773.868"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   },
+   "B": {
+    "index": 9,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2031-",
+     "amount": "17773868000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 84,
+     "quote": "2031 em diante 3.994.333 17.773.868",
+     "period_label": "2031 em diante",
+     "period_basis": "calendar",
+     "first_year": "2031",
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "17.773.868"
+     ],
+     "printed_as_outflow": false,
+     "unit": "not_stated",
+     "unit_as_written": null
+    }
+   }
+  }
+ ],
+ "groups": [],
+ "disagreements": [],
+ "small_differences": [
+  {
+   "id": "18821-debt_line-f0d1bd9bd570",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Subcrédito A",
+   "B": "BNDES (Subcrédito A)"
+  },
+  {
+   "id": "18821-debt_line-c2768df18030",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Subcrédito C",
+   "B": "BNDES (Subcrédito C)"
+  }
+ ]
+}

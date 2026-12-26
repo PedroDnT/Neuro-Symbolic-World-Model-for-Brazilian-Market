@@ -1,0 +1,25 @@
+[
+ {
+  "table": "debt_lines",
+  "page": 72,
+  "quote": "Entidades sob o controle comum - - 4.412.650 - - - (41.657) -",
+  "why": "related-party loan that only another note shows: rule 11 of debt-v2.3, written after this pilot reading",
+  "item": {
+   "page": 72,
+   "quote": "Entidades sob o controle comum - - 4.412.650 - - - (41.657) -",
+   "instrument": "Contrato de mútuo",
+   "lender": "State Grid Europe Limited (SGEL)",
+   "stated_rate": "renminbi + 1,98%",
+   "indexer": "OTHER_FX",
+   "currency": "CNY",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "4.412.650"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "note": "Doubt: a loan from a related party (note 31), outside notes 18 and 19 and their totals. It is a consolidated liability at 31/12/2025, no rule excludes it and no other item holds it, so it is given; rate and swap ('CDI - 0,365%') are in the text above the table.",
+   "picture_only": true
+  }
+ }
+]

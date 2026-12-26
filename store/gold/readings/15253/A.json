@@ -1,0 +1,3582 @@
+{
+ "reader": "A",
+ "channel": "text",
+ "cd_cvm": 15253,
+ "id_doc": 155361,
+ "pages": [
+  18,
+  19,
+  27,
+  28,
+  41,
+  42,
+  48,
+  49,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  109,
+  110,
+  123,
+  124
+ ],
+ "debt_lines": [
+  {
+   "page": 68,
+   "quote": "BTG - FIDC (6) 375.637 322.192 CDI + 1.95%",
+   "instrument": "BTG - FIDC (6)",
+   "lender": "BTG - FIDC",
+   "stated_rate": "CDI + 1.95%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "375.637"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "note": "The tables by contract (pages 68 to 73 and 75 to 79) name rate, lender and type; the movement tables of pages 67 and 75 show the same debt by indexer only. No page declares a unit for all the notes; only a sensitivity table on page 109 prints \"R$ mil\", so the unit is not_stated."
+  },
+  {
+   "page": 68,
+   "quote": "CITIBANK - LOAN TRADE Nº 68118 250.060 - SOFR + 0.53% CDI + 0,50%",
+   "instrument": "CITIBANK - LOAN TRADE Nº 68118",
+   "lender": "CITIBANK",
+   "stated_rate": "SOFR + 0.53%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "250.060"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 68,
+   "quote": "ENERGISAPREV - Equac. de Déficit - Plano Sergipe Saldado 4.031 3.995 IPC FIPE + 5.41%",
+   "instrument": "ENERGISAPREV - Equac. de Déficit - Plano Sergipe Saldado",
+   "lender": "ENERGISAPREV",
+   "stated_rate": "IPC FIPE + 5.41%",
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "4.031"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 68,
+   "quote": "ENERGISAPREV - MIGRAÇÃO - Plano Sergipe CD 776 2.042 IPCA + 5.78%",
+   "instrument": "ENERGISAPREV - MIGRAÇÃO - Plano Sergipe CD",
+   "lender": "ENERGISAPREV",
+   "stated_rate": "IPCA + 5.78%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "776"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 68,
+   "quote": "BNDES - 20.2.0495-1 SUBCREDITO A 18.898 27.923 IPCA + 1.83% + 3.00%",
+   "instrument": "BNDES - 20.2.0495-1 SUBCREDITO A",
+   "lender": "BNDES",
+   "stated_rate": "IPCA + 1.83% + 3.00%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "18.898"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 68,
+   "quote": "BNDES - 20.2.0495-1 SUBCREDITO B 74.454 71.181 IPCA + 1.83% + 3.00% CDI + 0,02%",
+   "instrument": "BNDES - 20.2.0495-1 SUBCREDITO B",
+   "lender": "BNDES",
+   "stated_rate": "IPCA + 1.83% + 3.00%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "74.454"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 68,
+   "quote": "ENERGISAPREV - Equac. de Déficit - Plano Sergipe Saldado 7.244 7.260 IPC FIPE + 5.16%",
+   "instrument": "ENERGISAPREV - Equac. de Déficit - Plano Sergipe Saldado",
+   "lender": "ENERGISAPREV",
+   "stated_rate": "IPC FIPE + 5.16%",
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "7.244"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 68,
+   "quote": "ENERGISAPREV - Equac. de Déficit - Plano Sergipe Saldado 2.546 2.554 IPC FIPE + 5.16%",
+   "instrument": "ENERGISAPREV - Equac. de Déficit - Plano Sergipe Saldado",
+   "lender": "ENERGISAPREV",
+   "stated_rate": "IPC FIPE + 5.16%",
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "2.546"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 68,
+   "quote": "ENERGISAPREV - MIGRAÇÃO - Plano Energisa CD 11.866 35.061 IPCA + 5.78%",
+   "instrument": "ENERGISAPREV - MIGRAÇÃO - Plano Energisa CD",
+   "lender": "ENERGISAPREV",
+   "stated_rate": "IPCA + 5.78%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "11.866"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 68,
+   "quote": "ENERGISAPREV - MIGRAÇÃO - Plano Energisa CD 11.525 11.350 IPCA + 5.41%",
+   "instrument": "ENERGISAPREV - MIGRAÇÃO - Plano Energisa CD",
+   "lender": "ENERGISAPREV",
+   "stated_rate": "IPCA + 5.41%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "11.525"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 68,
+   "quote": "ENERGISAPREV - MIGRAÇÃO - Plano Energisa CD 5.084 6.574 IPCA + 4.96%",
+   "instrument": "ENERGISAPREV - MIGRAÇÃO - Plano Energisa CD",
+   "lender": "ENERGISAPREV",
+   "stated_rate": "IPCA + 4.96%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "5.084"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 68,
+   "quote": "BNDES - 23.2.0331-1 151.841 76.760 IPCA + 5.48% + 1.50%",
+   "instrument": "BNDES - 23.2.0331-1",
+   "lender": "BNDES",
+   "stated_rate": "IPCA + 5.48% + 1.50%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "151.841"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 68,
+   "quote": "ENERGISAPREV - EQUAC DE DEFICT - PLANO SERGIPE SOLDADO 217 - IPC FIPE + 4.96%",
+   "instrument": "ENERGISAPREV - EQUAC DE DEFICT - PLANO SERGIPE SOLDADO",
+   "lender": "ENERGISAPREV",
+   "stated_rate": "IPC FIPE + 4.96%",
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "217"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 68,
+   "quote": "CITIBANK - LOAN TRADE 66131 404.428 457.285 SOFR + 0.93% CDI 1,25%",
+   "instrument": "CITIBANK - LOAN TRADE 66131",
+   "lender": "CITIBANK",
+   "stated_rate": "SOFR + 0.93%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "404.428"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 68,
+   "quote": "ENERGISAPREV - Equac. de Déficit - Plano Funasa Saldado 1.659 1.923 INPC IBGE MENSAL (%) + 5.28%",
+   "instrument": "ENERGISAPREV - Equac. de Déficit - Plano Funasa Saldado",
+   "lender": "ENERGISAPREV",
+   "stated_rate": "INPC IBGE MENSAL (%) + 5.28%",
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "1.659"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 68,
+   "quote": "BTG PACTUAL - BNDES 3/20 - SUBCREDITO A 79.575 91.044 IPCA + 1.83% + 3.23%",
+   "instrument": "BTG PACTUAL - BNDES 3/20 - SUBCREDITO A",
+   "lender": "BTG PACTUAL - BNDES",
+   "stated_rate": "IPCA + 1.83% + 3.23%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "79.575"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 68,
+   "quote": "BTG PACTUAL - BNDES 3/20 - SUBCREDITO B 63.017 60.246 IPCA + 1.83% + 3.23% CDI + 0,25%",
+   "instrument": "BTG PACTUAL - BNDES 3/20 - SUBCREDITO B",
+   "lender": "BTG PACTUAL - BNDES",
+   "stated_rate": "IPCA + 1.83% + 3.23%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "63.017"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 68,
+   "quote": "ENERGISAPREV - MIGRAÇÃO - Plano Energisa CD 20.935 22.138 INPC IBGE MENSAL (%) + 5.28%",
+   "instrument": "ENERGISAPREV - MIGRAÇÃO - Plano Energisa CD",
+   "lender": "ENERGISAPREV",
+   "stated_rate": "INPC IBGE MENSAL (%) + 5.28%",
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "20.935"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 68,
+   "quote": "ENERGISAPREV - Equac. de Déficit - Plano Funasa BD I 63.469 66.626 INPC IBGE MENSAL (%) + 5.28%",
+   "instrument": "ENERGISAPREV - Equac. de Déficit - Plano Funasa BD I",
+   "lender": "ENERGISAPREV",
+   "stated_rate": "INPC IBGE MENSAL (%) + 5.28%",
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "63.469"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 68,
+   "quote": "ENERGISAPREV - Equac. de Déficit - Plano Funasa BD I 1.381 1.450 INPC IBGE MENSAL (%) + 5.28%",
+   "instrument": "ENERGISAPREV - Equac. de Déficit - Plano Funasa BD I",
+   "lender": "ENERGISAPREV",
+   "stated_rate": "INPC IBGE MENSAL (%) + 5.28%",
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "1.381"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 68,
+   "quote": "BNDES - 23.2.0334-1 220.244 110.770 IPCA + 5.48% + 1.50%",
+   "instrument": "BNDES - 23.2.0334-1",
+   "lender": "BNDES",
+   "stated_rate": "IPCA + 5.48% + 1.50%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "220.244"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 69,
+   "quote": "SCOTIABANK LOAN 4131 09032023 21.599 24.307 USD + 5.36% CDI + 1,57%",
+   "instrument": "SCOTIABANK LOAN 4131 09032023",
+   "lender": "SCOTIABANK",
+   "stated_rate": "USD + 5.36%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "21.599"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 69,
+   "quote": "CITIBANK LOAN TRADE 66133 127.388 144.037 SOFR + 0.93% CDI +1 ,25%",
+   "instrument": "CITIBANK LOAN TRADE 66133",
+   "lender": "CITIBANK",
+   "stated_rate": "SOFR + 0.93%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "127.388"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 69,
+   "quote": "SANTANDER LOAN CCB 1067308 171.933 193.491 USD + 5.37% CDI + 1,25%",
+   "instrument": "SANTANDER LOAN CCB 1067308",
+   "lender": "SANTANDER",
+   "stated_rate": "USD + 5.37%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "171.933"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 69,
+   "quote": "BAML - LOAN 4131 - 05092025 203.902 - USD + 4.46% CDI + 0,45%",
+   "instrument": "BAML - LOAN 4131 - 05092025",
+   "lender": "BAML",
+   "stated_rate": "USD + 4.46%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "203.902"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 69,
+   "quote": "BTG PACTUAL - BNDES 2/20 63.662 67.627 IPCA + 1.83% + 3.23%",
+   "instrument": "BTG PACTUAL - BNDES 2/20",
+   "lender": "BTG PACTUAL - BNDES",
+   "stated_rate": "IPCA + 1.83% + 3.23%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "63.662"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 69,
+   "quote": "1ª Nota comercial 53.976 105.916 CDI + 1.55%",
+   "instrument": "1ª Nota comercial",
+   "lender": null,
+   "stated_rate": "CDI + 1.55%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "53.976"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 69,
+   "quote": "BNDES - 23.2.0337-1 119.362 60.279 IPCA + 5.48% + 1.50%",
+   "instrument": "BNDES - 23.2.0337-1",
+   "lender": "BNDES",
+   "stated_rate": "IPCA + 5.48% + 1.50%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "119.362"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 69,
+   "quote": "BAML - LOAN 18122024 114.397 128.741 USD + 5.34% CDI + 1,58%",
+   "instrument": "BAML - LOAN 18122024",
+   "lender": "BAML",
+   "stated_rate": "USD + 5.34%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "114.397"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 69,
+   "quote": "SCOTIABANK - LOAN 4131 - 06122024 100.348 113.049 USD + 4.52% CDI + 1,10%",
+   "instrument": "SCOTIABANK - LOAN 4131 - 06122024",
+   "lender": "SCOTIABANK",
+   "stated_rate": "USD + 4.52%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "100.348"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 69,
+   "quote": "FIDC Grupo Energisa IV - 1ª Serie 354.116 353.690 TR + 7.00%",
+   "instrument": "FIDC Grupo Energisa IV - 1ª Serie",
+   "lender": "FIDC Grupo Energisa IV",
+   "stated_rate": "TR + 7.00%",
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "354.116"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 69,
+   "quote": "FIDC Grupo Energisa IV - 2ª Serie 296.237 328.116 CDI + 0.70%",
+   "instrument": "FIDC Grupo Energisa IV - 2ª Serie",
+   "lender": "FIDC Grupo Energisa IV",
+   "stated_rate": "CDI + 0.70%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "296.237"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 69,
+   "quote": "BNDES - 20.2.0494-1 SUBCREDITO A 58.260 86.034 IPCA + 1.83% + 3.00%",
+   "instrument": "BNDES - 20.2.0494-1 SUBCREDITO A",
+   "lender": "BNDES",
+   "stated_rate": "IPCA + 1.83% + 3.00%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "58.260"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 69,
+   "quote": "BNDES - 20.2.0494-1 SUBCREDITO B 229.530 219.438 IPCA + 1.83% + 3.00% CDI + 0,02 %",
+   "instrument": "BNDES - 20.2.0494-1 SUBCREDITO B",
+   "lender": "BNDES",
+   "stated_rate": "IPCA + 1.83% + 3.00%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "229.530"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 69,
+   "quote": "ENERGISAPREV - MIGRAÇÃO - Plano Energisa CD 10.143 11.018 INPC IBGE MENSAL (%) + 5.46%",
+   "instrument": "ENERGISAPREV - MIGRAÇÃO - Plano Energisa CD",
+   "lender": "ENERGISAPREV",
+   "stated_rate": "INPC IBGE MENSAL (%) + 5.46%",
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "10.143"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 69,
+   "quote": "ENERGISAPREV - Equac. de Déficit - Plano Risco 1.355 1.371 INPC IBGE MENSAL (%) + 5.17%",
+   "instrument": "ENERGISAPREV - Equac. de Déficit - Plano Risco",
+   "lender": "ENERGISAPREV",
+   "stated_rate": "INPC IBGE MENSAL (%) + 5.17%",
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "1.355"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 69,
+   "quote": "BNDES - 23-2-0330-1 404.700 203.445 IPCA + 5.48% + 1.50%",
+   "instrument": "BNDES - 23-2-0330-1",
+   "lender": "BNDES",
+   "stated_rate": "IPCA + 5.48% + 1.50%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "404.700"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 69,
+   "quote": "2ª EMISSÃO NOTA COMERCIAL SÉRIE UNICA 67.523 67.471 CDI + 1.20%",
+   "instrument": "2ª EMISSÃO NOTA COMERCIAL SÉRIE UNICA",
+   "lender": null,
+   "stated_rate": "CDI + 1.20%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "67.523"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 69,
+   "quote": "SANTANDER - FRN - CCB Nº 1071684 302.453 301.940 CDI + 1.04%",
+   "instrument": "SANTANDER - FRN - CCB Nº 1071684",
+   "lender": "SANTANDER",
+   "stated_rate": "CDI + 1.04%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "302.453"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 69,
+   "quote": "Scotiabank Loan 09032023 248.387 279.530 USD + 5.36% CDI + 1,57%",
+   "instrument": "Scotiabank Loan 09032023",
+   "lender": "Scotiabank",
+   "stated_rate": "USD + 5.36%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "248.387"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 69,
+   "quote": "CITIBANK NCE - TRADE 65874 324.450 365.181 SOFR + 1.50% CDI + 1,25%",
+   "instrument": "CITIBANK NCE - TRADE 65874",
+   "lender": "CITIBANK",
+   "stated_rate": "SOFR + 1.50%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "324.450"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 69,
+   "quote": "Scotiabank Loan 4131 30072024 277.039 311.874 USD + 5.03% CDI + 1,40%",
+   "instrument": "Scotiabank Loan 4131 30072024",
+   "lender": "Scotiabank",
+   "stated_rate": "USD + 5.03%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "277.039"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 69,
+   "quote": "FIDC Grupo Energisa IV - 1ª Serie 292.081 291.730 TR + 7.00%",
+   "instrument": "FIDC Grupo Energisa IV - 1ª Serie",
+   "lender": "FIDC Grupo Energisa IV",
+   "stated_rate": "TR + 7.00%",
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "292.081"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 69,
+   "quote": "FIDC Grupo Energisa IV - 2ª Serie 135.186 149.731 CDI + 0.70%",
+   "instrument": "FIDC Grupo Energisa IV - 2ª Serie",
+   "lender": "FIDC Grupo Energisa IV",
+   "stated_rate": "CDI + 0.70%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "135.186"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 69,
+   "quote": "BNDES 20.2.0493-1 SUBCREDITO A 47.561 70.275 IPCA + 1.83% + 3.00%",
+   "instrument": "BNDES 20.2.0493-1 SUBCREDITO A",
+   "lender": "BNDES",
+   "stated_rate": "IPCA + 1.83% + 3.00%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "47.561"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 69,
+   "quote": "BNDES 20.2.0493-1 SUBCREDITO B 187.381 179.142 IPCA + 1.83% + 3.00% CDI + 0,02 %",
+   "instrument": "BNDES 20.2.0493-1 SUBCREDITO B",
+   "lender": "BNDES",
+   "stated_rate": "IPCA + 1.83% + 3.00%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "187.381"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 69,
+   "quote": "1ª Nota comercial 2ª série 107.689 211.545 CDI + 1.55%",
+   "instrument": "1ª Nota comercial 2ª série",
+   "lender": null,
+   "stated_rate": "CDI + 1.55%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "107.689"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 70,
+   "quote": "BNDES - 23.2.0329-1 150.959 148.324 IPCA + 5.48% + 1.50%",
+   "instrument": "BNDES - 23.2.0329-1",
+   "lender": "BNDES",
+   "stated_rate": "IPCA + 5.48% + 1.50%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "150.959"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 70,
+   "quote": "3ª Nota comercial Série Única 53.455 53.414 CDI + 1.20%",
+   "instrument": "3ª Nota comercial Série Única",
+   "lender": null,
+   "stated_rate": "CDI + 1.20%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "53.455"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 70,
+   "quote": "CITIBANK NCE - TRADE 65873 259.727 292.332 SOFR + 1.50% CDI + 1,25%",
+   "instrument": "CITIBANK NCE - TRADE 65873",
+   "lender": "CITIBANK",
+   "stated_rate": "SOFR + 1.50%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "259.727"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 70,
+   "quote": "BAML - LOAN 4131 - 24042024 206.417 232.259 USD + 5.34% CDI + 1,25%",
+   "instrument": "BAML - LOAN 4131 - 24042024",
+   "lender": "BAML",
+   "stated_rate": "USD + 5.34%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "206.417"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 70,
+   "quote": "Scotiabank Loan 4131 161.851 182.202 USD + 5.03% CDI 1,40%",
+   "instrument": "Scotiabank Loan 4131",
+   "lender": "Scotiabank",
+   "stated_rate": "USD + 5.03%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "161.851"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 70,
+   "quote": "BNDES - 20.2.0496-1 154.921 164.571 IPCA + 1.83% + 3.00%",
+   "instrument": "BNDES - 20.2.0496-1",
+   "lender": "BNDES",
+   "stated_rate": "IPCA + 1.83% + 3.00%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "154.921"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 70,
+   "quote": "ENERGISAPREV - MIGRAÇÃO - Plano Energisa CD 2.428 2.764 INPC IBGE MENSAL (%) + 4.96%",
+   "instrument": "ENERGISAPREV - MIGRAÇÃO - Plano Energisa CD",
+   "lender": "ENERGISAPREV",
+   "stated_rate": "INPC IBGE MENSAL (%) + 4.96%",
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "2.428"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 70,
+   "quote": "ENERGISAPREV - Equac. de Déficit - Plano Risco 1.723 1.745 INPC IBGE MENSAL (%) + 5.17%",
+   "instrument": "ENERGISAPREV - Equac. de Déficit - Plano Risco",
+   "lender": "ENERGISAPREV",
+   "stated_rate": "INPC IBGE MENSAL (%) + 5.17%",
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "1.723"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 70,
+   "quote": "BNDES - 23-2-0332-1 235.972 118.932 IPCA + 5.48% + 1.50%",
+   "instrument": "BNDES - 23-2-0332-1",
+   "lender": "BNDES",
+   "stated_rate": "IPCA + 5.48% + 1.50%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "235.972"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 70,
+   "quote": "4ª NOTA COMERCIAL SÉRIE ÚNICA 9.847 9.839 CDI + 1.20%",
+   "instrument": "4ª NOTA COMERCIAL SÉRIE ÚNICA",
+   "lender": null,
+   "stated_rate": "CDI + 1.20%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "9.847"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 70,
+   "quote": "BAML - LOAN 4131 - 19032024 112.394 126.530 USD + 5.43% CDI + 1,35%",
+   "instrument": "BAML - LOAN 4131 - 19032024",
+   "lender": "BAML",
+   "stated_rate": "USD + 5.43%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "112.394"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 70,
+   "quote": "SCOTIABANK - LOAN 4131 - 12082024 174.540 196.483 USD + 4.74% CDI + 1,40%",
+   "instrument": "SCOTIABANK - LOAN 4131 - 12082024",
+   "lender": "SCOTIABANK",
+   "stated_rate": "USD + 4.74%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "174.540"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 70,
+   "quote": "SCOTIABANK - LOAN 4131 - 09122024 118.372 133.355 USD + 4.42% CDI + 1,10%",
+   "instrument": "SCOTIABANK - LOAN 4131 - 09122024",
+   "lender": "SCOTIABANK",
+   "stated_rate": "USD + 4.42%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "118.372"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 70,
+   "quote": "BNDES - 20.2.0497-1 119.265 126.693 IPCA + 2.10% + 3.00%",
+   "instrument": "BNDES - 20.2.0497-1",
+   "lender": "BNDES",
+   "stated_rate": "IPCA + 2.10% + 3.00%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "119.265"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 70,
+   "quote": "ENERGISAPREV - MIGRAÇÃO - Plano Energisa CD 9.480 10.867 INPC IBGE MENSAL (%) + 4.91%",
+   "instrument": "ENERGISAPREV - MIGRAÇÃO - Plano Energisa CD",
+   "lender": "ENERGISAPREV",
+   "stated_rate": "INPC IBGE MENSAL (%) + 4.91%",
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "9.480"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 70,
+   "quote": "ENERGISAPREV - Equac. de Déficit - Plano Elétricas BD I 2.109 2.170 INPC IBGE MENSAL (%) + 4.75%",
+   "instrument": "ENERGISAPREV - Equac. de Déficit - Plano Elétricas BD I",
+   "lender": "ENERGISAPREV",
+   "stated_rate": "INPC IBGE MENSAL (%) + 4.75%",
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "2.109"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 70,
+   "quote": "1ª EMISSÃO NOTA COMERCIAL 80.965 158.875 CDI + 1.55%",
+   "instrument": "1ª EMISSÃO NOTA COMERCIAL",
+   "lender": null,
+   "stated_rate": "CDI + 1.55%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "80.965"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 70,
+   "quote": "ENERGISAPREV - Equac. de Déficit - Plano Elétricas OP 487 519 INPC IBGE MENSAL (%) + 5.04%",
+   "instrument": "ENERGISAPREV - Equac. de Déficit - Plano Elétricas OP",
+   "lender": "ENERGISAPREV",
+   "stated_rate": "INPC IBGE MENSAL (%) + 5.04%",
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "487"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 70,
+   "quote": "BNDES - 23.2.0333-1 174.645 88.013 IPCA + 5.48% + 1.50%",
+   "instrument": "BNDES - 23.2.0333-1",
+   "lender": "BNDES",
+   "stated_rate": "IPCA + 5.48% + 1.50%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "174.645"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 70,
+   "quote": "3ª EMISSÃO NOTA COMERCIAL SÉRIE UNICA 9.847 9.839 CDI + 1.20%",
+   "instrument": "3ª EMISSÃO NOTA COMERCIAL SÉRIE UNICA",
+   "lender": null,
+   "stated_rate": "CDI + 1.20%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "9.847"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 70,
+   "quote": "SANTANDER Loan - CCB 101.880 114.654 USD + 5.40% CDI + 1,25%",
+   "instrument": "SANTANDER Loan - CCB",
+   "lender": "SANTANDER",
+   "stated_rate": "USD + 5.40%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "101.880"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 70,
+   "quote": "Scotiabank Loan - 4131 257.802 290.219 USD + 5.03% CDI + 1,40%",
+   "instrument": "Scotiabank Loan - 4131",
+   "lender": "Scotiabank",
+   "stated_rate": "USD + 5.03%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "257.802"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 70,
+   "quote": "Scotiabank Loan - 4131 - 06122024 45.613 51.386 USD + 4.52% CDI + 1,10%",
+   "instrument": "Scotiabank Loan - 4131 - 06122024",
+   "lender": "Scotiabank",
+   "stated_rate": "USD + 4.52%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "45.613"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 70,
+   "quote": "CCEE - Eletrobrás 138.807 142.036 PRÉ + 5.00%",
+   "instrument": "CCEE - Eletrobrás",
+   "lender": "CCEE - Eletrobrás",
+   "stated_rate": "PRÉ + 5.00%",
+   "indexer": "FIXED",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "138.807"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 70,
+   "quote": "BTG PACTUAL - BNDES 4/200 180.766 192.025 IPCA + 1.83% + 3.23%",
+   "instrument": "BTG PACTUAL - BNDES 4/200",
+   "lender": "BTG PACTUAL - BNDES",
+   "stated_rate": "IPCA + 1.83% + 3.23%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "180.766"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 70,
+   "quote": "BNDES - 23-2-0335-1 76.802 38.614 IPCA + 5.48% + 1.50%",
+   "instrument": "BNDES - 23-2-0335-1",
+   "lender": "BNDES",
+   "stated_rate": "IPCA + 5.48% + 1.50%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "76.802"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 71,
+   "quote": "CITIBNAK NCE - TRADE 65875 228.210 256.859 SOFR + 1.47% CDI + 1,10%",
+   "instrument": "CITIBNAK NCE - TRADE 65875",
+   "lender": "CITIBNAK",
+   "stated_rate": "SOFR + 1.47%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "228.210"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 71,
+   "quote": "SANTANDER LOAN CCB 1067306 303.412 341.454 USD + 5.37% CDI + 1,25%",
+   "instrument": "SANTANDER LOAN CCB 1067306",
+   "lender": "SANTANDER",
+   "stated_rate": "USD + 5.37%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "303.412"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 71,
+   "quote": "SCOTIABANK LOAN 4131 - 30072024 69.259 77.967 USD + 5.03% CDI + 1,40%",
+   "instrument": "SCOTIABANK LOAN 4131 - 30072024",
+   "lender": "SCOTIABANK",
+   "stated_rate": "USD + 5.03%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "69.259"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 71,
+   "quote": "CITIBANK - LOAN TRADE Nº 68709 220.832 - SOFR + 0.58% CDI + 0,45%",
+   "instrument": "CITIBANK - LOAN TRADE Nº 68709",
+   "lender": "CITIBANK",
+   "stated_rate": "SOFR + 0.58%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "220.832"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 71,
+   "quote": "CCEE - Eletrobrás 66.035 67.553 PRÉ + 5.00%",
+   "instrument": "CCEE - Eletrobrás",
+   "lender": "CCEE - Eletrobrás",
+   "stated_rate": "PRÉ + 5.00%",
+   "indexer": "FIXED",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "66.035"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 71,
+   "quote": "BTG PACTUAL - BNDES 1/20 90.323 95.945 IPCA + 1.83% + 3.23%",
+   "instrument": "BTG PACTUAL - BNDES 1/20",
+   "lender": "BTG PACTUAL - BNDES",
+   "stated_rate": "IPCA + 1.83% + 3.23%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "90.323"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 71,
+   "quote": "China Construction Bank CCB nº 1303950 90.722 90.467 CDI + 1.50%",
+   "instrument": "China Construction Bank CCB nº 1303950",
+   "lender": "China Construction Bank",
+   "stated_rate": "CDI + 1.50%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "90.722"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 71,
+   "quote": "BNDES - 23.2.0336-1 127.188 64.096 IPCA + 5.48% + 1.50%",
+   "instrument": "BNDES - 23.2.0336-1",
+   "lender": "BNDES",
+   "stated_rate": "IPCA + 5.48% + 1.50%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "127.188"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 71,
+   "quote": "BAML LOAN 4131 - 24122024 (3) 86.464 97.221 USD + 5.26% CDI + 0,69%",
+   "instrument": "BAML LOAN 4131 - 24122024 (3)",
+   "lender": "BAML",
+   "stated_rate": "USD + 5.26%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "86.464"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 71,
+   "quote": "BASA - CCB 048-19/0002-0 (5) 174.981 187.337 IPCA + 1.89% CDI - 3,88%",
+   "instrument": "BASA - CCB 048-19/0002-0 (5)",
+   "lender": "BASA",
+   "stated_rate": "IPCA + 1.89%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "174.981"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 71,
+   "quote": "BASA - CCB 128-20/0050-8 (5) 221.181 236.385 IPCA + 1.68% CDI - 4,07%",
+   "instrument": "BASA - CCB 128-20/0050-8 (5)",
+   "lender": "BASA",
+   "stated_rate": "IPCA + 1.68%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "221.181"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 71,
+   "quote": "BOCOM BBM LOAN Nº 58172 43.271 48.688 USD + 5.06% CDI + 1,42%",
+   "instrument": "BOCOM BBM LOAN Nº 58172",
+   "lender": "BOCOM BBM",
+   "stated_rate": "USD + 5.06%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "43.271"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 71,
+   "quote": "BOCOM BBM - LOAN N°58846 50.793 - USD + 3.80% CDI + 1,15%",
+   "instrument": "BOCOM BBM - LOAN N°58846",
+   "lender": "BOCOM BBM",
+   "stated_rate": "USD + 3.80%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "50.793"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 71,
+   "quote": "BOCOM BBM - LOAN Nº 59035 35.387 - USD + 3.45% CDI + 0,60%",
+   "instrument": "BOCOM BBM - LOAN Nº 59035",
+   "lender": "BOCOM BBM",
+   "stated_rate": "USD + 3.45%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "35.387"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 71,
+   "quote": "BNDES - 23.9.0040-1 SUBCREDITO A 55.413 55.411 IPCA + 1.50% + 5.31%",
+   "instrument": "BNDES - 23.9.0040-1 SUBCREDITO A",
+   "lender": "BNDES",
+   "stated_rate": "IPCA + 1.50% + 5.31%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "55.413"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 71,
+   "quote": "BNDES - 23.9.0040-1 SUBCREDITO B 55.413 55.411 IPCA + 1.50% + 5.31%",
+   "instrument": "BNDES - 23.9.0040-1 SUBCREDITO B",
+   "lender": "BNDES",
+   "stated_rate": "IPCA + 1.50% + 5.31%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "55.413"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 71,
+   "quote": "BASA - CCB 128-21/0008-1 (5) 309.753 325.904 IPCA + 2.46%",
+   "instrument": "BASA - CCB 128-21/0008-1 (5)",
+   "lender": "BASA",
+   "stated_rate": "IPCA + 2.46%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "309.753"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 72,
+   "quote": "BNDES - 21.02.0247-1 (5) 207.243 202.076 IPCA + 3.03% + 1.81%",
+   "instrument": "BNDES - 21.02.0247-1 (5)",
+   "lender": "BNDES",
+   "stated_rate": "IPCA + 3.03% + 1.81%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "207.243"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 72,
+   "quote": "BNDES - 21.9.0069 -2 SUBCREDITO A 20.161 21.862 PRÉ + 4.55%",
+   "instrument": "BNDES - 21.9.0069 -2 SUBCREDITO A",
+   "lender": "BNDES",
+   "stated_rate": "PRÉ + 4.55%",
+   "indexer": "FIXED",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "20.161"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 72,
+   "quote": "BNDES - 21.9.0069 -2 SUBCREDITO B 23.652 24.522 IPCA + 3.28% + 3.51%",
+   "instrument": "BNDES - 21.9.0069 -2 SUBCREDITO B",
+   "lender": "BNDES",
+   "stated_rate": "IPCA + 3.28% + 3.51%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "23.652"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 72,
+   "quote": "BNDES - 22.2.0405-1 SUBREDITO A 597.756 571.453 IPCA + 5.23% + 1.50%",
+   "instrument": "BNDES - 22.2.0405-1 SUBREDITO A",
+   "lender": "BNDES",
+   "stated_rate": "IPCA + 5.23% + 1.50%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "597.756"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 72,
+   "quote": "BNDES - 22.2.0405-1 SUBREDITO B 68.647 68.643 PRÉ + 2.52%",
+   "instrument": "BNDES - 22.2.0405-1 SUBREDITO B",
+   "lender": "BNDES",
+   "stated_rate": "PRÉ + 2.52%",
+   "indexer": "FIXED",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "68.647"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 72,
+   "quote": "BNDES - 23.2.0405-1 325.370 82.509 IPCA + 5.48% + 1.50%",
+   "instrument": "BNDES - 23.2.0405-1",
+   "lender": "BNDES",
+   "stated_rate": "IPCA + 5.48% + 1.50%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "325.370"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 72,
+   "quote": "3ª EMISSÃO NOTA COMERCIAL SÉRIE ÚNICA 772.212 - CDI + 0.57%",
+   "instrument": "3ª EMISSÃO NOTA COMERCIAL SÉRIE ÚNICA",
+   "lender": null,
+   "stated_rate": "CDI + 0.57%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "772.212"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 72,
+   "quote": "SCOTIABANK - LOAN 4131 16012025 186.528 - USD + 4.56% CDI + 0,95%",
+   "instrument": "SCOTIABANK - LOAN 4131 16012025",
+   "lender": "SCOTIABANK",
+   "stated_rate": "USD + 4.56%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "186.528"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 72,
+   "quote": "CITIBANK LOAN TRADE 67520 172.769 - SOFR + 0.52% CDI + 0,55%%",
+   "instrument": "CITIBANK LOAN TRADE 67520",
+   "lender": "CITIBANK",
+   "stated_rate": "SOFR + 0.52%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "172.769"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 72,
+   "quote": "Credores \"RJ\" - Bicbanco 10.463 9.386 1,0% (Pré)",
+   "instrument": "Credores \"RJ\" - Bicbanco",
+   "lender": "Bicbanco",
+   "stated_rate": "1,0% (Pré)",
+   "indexer": "FIXED",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "10.463"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 72,
+   "quote": "Credores \"RJ\" - BNB 23.052 20.680 1,0% (Pré)",
+   "instrument": "Credores \"RJ\" - BNB",
+   "lender": "BNB",
+   "stated_rate": "1,0% (Pré)",
+   "indexer": "FIXED",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "23.052"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 72,
+   "quote": "FI-FGTS (Reestruturado) 403.010 369.792 TR + 4,00%",
+   "instrument": "FI-FGTS (Reestruturado)",
+   "lender": "FI-FGTS",
+   "stated_rate": "TR + 4,00%",
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "403.010"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 72,
+   "quote": "LXTE X BASA - CCB 007-10/0061- 5 (7) 94.754 110.998 PRÉ + 10.00%",
+   "instrument": "LXTE X BASA - CCB 007-10/0061- 5 (7)",
+   "lender": "BASA",
+   "stated_rate": "PRÉ + 10.00%",
+   "indexer": "FIXED",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "94.754"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 72,
+   "quote": "BOCOM BBM - LOAN Nº 58870 51.980 - USD + 3.54% CDI + 0,73%",
+   "instrument": "BOCOM BBM - LOAN Nº 58870",
+   "lender": "BOCOM BBM",
+   "stated_rate": "USD + 3.54%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "51.980"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 72,
+   "quote": "LMTE X BASA - CCB 007- 10/0062-3 (7) 117.993 133.056 PRÉ + 10.00%",
+   "instrument": "LMTE X BASA - CCB 007- 10/0062-3 (7)",
+   "lender": "BASA",
+   "stated_rate": "PRÉ + 10.00%",
+   "indexer": "FIXED",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "117.993"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 72,
+   "quote": "BOCOM BBM - LOAN Nº 58871 89.406 - USD + 3.54% CDI + 0,73",
+   "instrument": "BOCOM BBM - LOAN Nº 58871",
+   "lender": "BOCOM BBM",
+   "stated_rate": "USD + 3.54%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "89.406"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 72,
+   "quote": "BASA - CCB 128-22/0001-9 (5) 150.443 150.567 IPCA + 4.70%",
+   "instrument": "BASA - CCB 128-22/0001-9 (5)",
+   "lender": "BASA",
+   "stated_rate": "IPCA + 4.70%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "150.443"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 72,
+   "quote": "BANESTES - CCB Nº 22.036559-0 10.693 17.550 CDI + 3.91%",
+   "instrument": "BANESTES - CCB Nº 22.036559-0",
+   "lender": "BANESTES",
+   "stated_rate": "CDI + 3.91%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "10.693"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 72,
+   "quote": "BANESTES CCB Nº 23.0269-0 16.222 21.634 CDI + 3.91%",
+   "instrument": "BANESTES CCB Nº 23.0269-0",
+   "lender": "BANESTES",
+   "stated_rate": "CDI + 3.91%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "16.222"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 73,
+   "quote": "SCOTIABANK LOAN 30072024 466.549 525.215 USD + 5.03% CDI + 1,40%",
+   "instrument": "SCOTIABANK LOAN 30072024",
+   "lender": "SCOTIABANK",
+   "stated_rate": "USD + 5.03%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "466.549"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 73,
+   "quote": "JP MORGAN LOAN 4131 - 17062025 154.168 - USD + 4.53% CDI + 0,50%",
+   "instrument": "JP MORGAN LOAN 4131 - 17062025",
+   "lender": "JP MORGAN",
+   "stated_rate": "USD + 4.53%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "154.168"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 73,
+   "quote": "BNDES - 22.9.0108-1 SUBCREDITO A 10.563 11.369 PRÉ + 2.52%",
+   "instrument": "BNDES - 22.9.0108-1 SUBCREDITO A",
+   "lender": "BNDES",
+   "stated_rate": "PRÉ + 2.52%",
+   "indexer": "FIXED",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "10.563"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 73,
+   "quote": "BNDES - 22.9.0108-1 SUBCREDITO B 11.952 12.299 IPCA + 5.23% + 1.50%",
+   "instrument": "BNDES - 22.9.0108-1 SUBCREDITO B",
+   "lender": "BNDES",
+   "stated_rate": "IPCA + 5.23% + 1.50%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "11.952"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 73,
+   "quote": "BNDES - CONTRATO 24.9.0146-1 50.451 - PRÉ + 7.53%",
+   "instrument": "BNDES - CONTRATO 24.9.0146-1",
+   "lender": "BNDES",
+   "stated_rate": "PRÉ + 7.53%",
+   "indexer": "FIXED",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "50.451"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 73,
+   "quote": "CITIBANK LOAN TRADE 68465 25.768 - SOFR + 0.53% CDI + 0,55%",
+   "instrument": "CITIBANK LOAN TRADE 68465",
+   "lender": "CITIBANK",
+   "stated_rate": "SOFR + 0.53%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "25.768"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 73,
+   "quote": "1ª EMISSÃO NOTA COMERCIAL SÉRIE ÚNICA 1.156.027 - CDI + 0.75%",
+   "instrument": "1ª EMISSÃO NOTA COMERCIAL SÉRIE ÚNICA",
+   "lender": null,
+   "stated_rate": "CDI + 0.75%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "1.156.027"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 73,
+   "quote": "BRDE - CCB Nº67337 2.320 - TR + 4,24%",
+   "instrument": "BRDE - CCB Nº67337",
+   "lender": "BRDE",
+   "stated_rate": "TR + 4,24%",
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "2.320"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 75,
+   "quote": "Debêntures 9ª Emissão 3ª Série 32.847 31.469 15/10/2017 2.472 / 2.472 IPCA + 5.11%",
+   "instrument": "Debêntures 9ª Emissão 3ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 5.11%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "32.847"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 75,
+   "quote": "Debêntures 11ª Emissão 734.175 703.649 15/04/2019 500.000 / 500.000 IPCA + 4.62%",
+   "instrument": "Debêntures 11ª Emissão",
+   "lender": null,
+   "stated_rate": "IPCA + 4.62%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "734.175"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 75,
+   "quote": "Debêntures 14ª Emissão 1ª Série 75.753 72.579 15/10/2020 55.000 / 55.000 IPCA + 4.23%",
+   "instrument": "Debêntures 14ª Emissão 1ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 4.23%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "75.753"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 75,
+   "quote": "Debêntures 14ª Emissão 2ª Série 585.656 561.107 15/10/2020 425.000 / 425.000 IPCA + 4.47% CDI - 1,54%",
+   "instrument": "Debêntures 14ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 4.47%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "585.656"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 75,
+   "quote": "Debêntures 15ª Emissão 1ª Série 412.594 395.275 15/10/2021 330.000 / 330.000 IPCA + 6.09%",
+   "instrument": "Debêntures 15ª Emissão 1ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 6.09%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "412.594"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 75,
+   "quote": "Debêntures 15ª Emissão 2ª Série 57.104 56.687 15/10/2021 700.000 / 700.000 CDI + 1.64%",
+   "instrument": "Debêntures 15ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "CDI + 1.64%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "57.104"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 75,
+   "quote": "Debêntures 15ª Emissão 3ª Série (6) 85.435 307.784 15/10/2021 300.000 / 82.665 CDI + 1.80%",
+   "instrument": "Debêntures 15ª Emissão 3ª Série (6)",
+   "lender": null,
+   "stated_rate": "CDI + 1.80%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "85.435"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 16ª Emissão 1ª Série 363.332 348.081 15/04/2022 309.383 / 309.383 IPCA + 6.16%",
+   "instrument": "Debêntures 16ª Emissão 1ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 6.16%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "363.332"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 16ª Emissão 2ª Série 223.910 214.509 15/04/2022 190.617 / 190.617 IPCA + 6.28%",
+   "instrument": "Debêntures 16ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 6.28%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "223.910"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 16ª Emissão 3ª Série(6) 68.373 256.331 15/04/2022 250.000 / 66.197 CDI + 1.50%",
+   "instrument": "Debêntures 16ª Emissão 3ª Série(6)",
+   "lender": null,
+   "stated_rate": "CDI + 1.50%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "68.373"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 17ª Emissão 1ª Série(6) 18.974 562.890 20/10/2022 550.000 / 18404 CDI + 1.50%",
+   "instrument": "Debêntures 17ª Emissão 1ª Série(6)",
+   "lender": null,
+   "stated_rate": "CDI + 1.50%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "18.974"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 17ª Emissão 2ª Série(6) 103.128 204.745 20/10/2022 200.000 / 100.000 CDI + 1.65%",
+   "instrument": "Debêntures 17ª Emissão 2ª Série(6)",
+   "lender": null,
+   "stated_rate": "CDI + 1.65%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "103.128"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 18ª Emissão 1ª Série(6) 95.287 1.364.298 20/06/2023 1.130.000 / 67.954 CDI + 1.60%",
+   "instrument": "Debêntures 18ª Emissão 1ª Série(6)",
+   "lender": null,
+   "stated_rate": "CDI + 1.60%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "95.287"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 18ª Emissão 2ª Série(6) 134.284 401.292 20/06/2023 400.000 / 133.774 CDI + 2.10%",
+   "instrument": "Debêntures 18ª Emissão 2ª Série(6)",
+   "lender": null,
+   "stated_rate": "CDI + 2.10%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "134.284"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 19ª Emissão 1ª Série 206.726 198.001 15/09/2023 184.299 / 184.299 IPCA + 6.17% CDI + 0,65%",
+   "instrument": "Debêntures 19ª Emissão 1ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 6.17%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "206.726"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 19ª Emissão 2ª Série 1.294.005 1.239.364 15/09/2023 1.152.701 / 1.152.701 IPCA + 6.45% CDI + 0,90 / CDI 0,88 / CDI + 0,891",
+   "instrument": "Debêntures 19ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 6.45%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "1.294.005"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 19ª Emissão 3ª Série(6) 115.916 517.557 15/09/2023 500.000 / 110.747 CDI + 1.45%",
+   "instrument": "Debêntures 19ª Emissão 3ª Série(6)",
+   "lender": null,
+   "stated_rate": "CDI + 1.45%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "115.916"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 20ª Emissão 1ª Série 702.210 672.733 15/04/2024 646.556 / 646.556 IPCA + 6.16% CDI + 0,15%",
+   "instrument": "Debêntures 20ª Emissão 1ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 6.16%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "702.210"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 20ª Emissão 2ª Série 862.163 825.963 15/04/2024 793.444 / 793.444 IPCA + 6.40% CDI + 0,44",
+   "instrument": "Debêntures 20ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 6.40%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "862.163"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 21ª Emissão 2ª Série 919.470 906.810 04/09/2024 876.564 / 876 -564 CDI + 0.80%",
+   "instrument": "Debêntures 21ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "CDI + 0.80%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "919.470"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 22ª Emissão 2ª Série 785.488 748.977 15/09/2024 730.000 / 730.000 IPCA + 6.44% CDI + 0,04%",
+   "instrument": "Debêntures 22ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 6.44%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "785.488"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 23ª Emissão 1ª Série 610.663 - 25/02/2025 579.459 / 579.459 CDI + 0.80%",
+   "instrument": "Debêntures 23ª Emissão 1ª Série",
+   "lender": null,
+   "stated_rate": "CDI + 0.80%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "610.663"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 23ª Emissão 2ª Série 337.982 - 25/02/2025 320.541 / 320.541 CDI + 0.95%",
+   "instrument": "Debêntures 23ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "CDI + 0.95%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "337.982"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 23ª Emissão 2ª Série 3.805.519 - 15/09/2025 3.649.661 / 3.649.661 CDI + 0.75%",
+   "instrument": "Debêntures 23ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "CDI + 0.75%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "3.805.519"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 11ª Emissão 83.846 80.327 15/01/2022 68.000 / 68.000 IPCA + 5.74% CDI + 0,509%",
+   "instrument": "Debêntures 11ª Emissão",
+   "lender": null,
+   "stated_rate": "IPCA + 5.74%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "83.846"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 14ª Emissão 1ª Série 359.941 - 15/09/2025 350.000 / 350.000 IPCA + 7.15% CDI - 0,15%",
+   "instrument": "Debêntures 14ª Emissão 1ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 7.15%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "359.941"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 14ª Emissão 2ª Série 246.679 - 15/09/2025 240.000 / 240.000 IPCA + 6.95% CDI - 0,15%",
+   "instrument": "Debêntures 14ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 6.95%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "246.679"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 6ª Emissão 2ª Série 48.394 48.326 10/06/2019 48.000 / 48.000 CDI + 0.83%",
+   "instrument": "Debêntures 6ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "CDI + 0.83%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "48.394"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 11ª Emissão 77.776 74.512 15/01/2022 63.000 / 63.000 IPCA + 6.01% CDI + 0,755%",
+   "instrument": "Debêntures 11ª Emissão",
+   "lender": null,
+   "stated_rate": "IPCA + 6.01%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "77.776"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 13ª Emissão 1ª Série 136.571 130.838 15/04/2024 125.747 / 125.747 IPCA + 6.16% CDI + 0,15%",
+   "instrument": "Debêntures 13ª Emissão 1ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 6.16%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "136.571"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 13ª Emissão 2ª Série 189.345 181.395 15/04/2024 174.253 / 174.253 IPCA + 6.40% CDI + 0,44%",
+   "instrument": "Debêntures 13ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 6.40%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "189.345"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 14ª Emissão 38.564 38.033 04/09/2024 36.764 / 36.764 CDI + 0.80%",
+   "instrument": "Debêntures 14ª Emissão",
+   "lender": null,
+   "stated_rate": "CDI + 0.80%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "38.564"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 16ª Emissão 1ª Série 103.982 - 25/03/2025 100.000 / 100.000 CDI + 0.80%",
+   "instrument": "Debêntures 16ª Emissão 1ª Série",
+   "lender": null,
+   "stated_rate": "CDI + 0.80%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "103.982"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 16ª Emissão 2ª Série 104.023 - 25/03/2025 100.000 / 100.000 CDI + 0.95%",
+   "instrument": "Debêntures 16ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "CDI + 0.95%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "104.023"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 17ª Emissão 1ª Série 300.966 - 15/10/2025 297.000 / 297.000 IPCA + 7.23% CDI - 0,25%",
+   "instrument": "Debêntures 17ª Emissão 1ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 7.23%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "300.966"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 76,
+   "quote": "Debêntures 17ª Emissão 2ª Série 200.612 - 15/10/2025 198.000 / 198.000 IPCA + 7.11% CDI - 0,19%",
+   "instrument": "Debêntures 17ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 7.11%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "200.612"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 4ª Emissão 100.279 89.964 22/12/09 370.000 / 300.000 1,00%",
+   "instrument": "Debêntures 4ª Emissão",
+   "lender": null,
+   "stated_rate": "1,00%",
+   "indexer": "FIXED",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "100.279"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 16ª Emissão 400.091 383.297 15/10/2021 320.000 / 320.000 IPCA + 6.09% CDI + 0,835%",
+   "instrument": "Debêntures 16ª Emissão",
+   "lender": null,
+   "stated_rate": "IPCA + 6.09%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "400.091"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 17ª Emissão 158.622 156.541 22/08/2022 150.000 / 150.000 CDI + 1.60%",
+   "instrument": "Debêntures 17ª Emissão",
+   "lender": null,
+   "stated_rate": "CDI + 1.60%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "158.622"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 19ª Emissão 348.564 - 04/07/2023 250.000 / 250.000 CDI + 1.60%",
+   "instrument": "Debêntures 19ª Emissão",
+   "lender": null,
+   "stated_rate": "CDI + 1.60%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "348.564"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 21ª Emissão 444.631 425.967 07/02/2024 400.000 / 400.000 IPCA + 6.11% CDI + 0,72%",
+   "instrument": "Debêntures 21ª Emissão",
+   "lender": null,
+   "stated_rate": "IPCA + 6.11%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "444.631"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 23ª Emissão 262.714 259.097 04/09/2024 250.455 / 250.455 CDI + 0.80%",
+   "instrument": "Debêntures 23ª Emissão",
+   "lender": null,
+   "stated_rate": "CDI + 0.80%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "262.714"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 24ª Emissão 290.523 277.019 15/09/2024 270.000 / 270.000 IPCA + 6.44% CDI + 0,04%",
+   "instrument": "Debêntures 24ª Emissão",
+   "lender": null,
+   "stated_rate": "IPCA + 6.44%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "290.523"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 25ª Emissão 191.222 190.556 15/12/2024 190.000 / 190.000 CDI + 0.80%",
+   "instrument": "Debêntures 25ª Emissão",
+   "lender": null,
+   "stated_rate": "CDI + 0.80%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "191.222"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 26ª Emissão 416.315 - 15/05/2025 410.000 / 410.000 PRÉ + 13.70% CDI - 0,16%",
+   "instrument": "Debêntures 26ª Emissão",
+   "lender": null,
+   "stated_rate": "PRÉ + 13.70%",
+   "indexer": "FIXED",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "416.315"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 27ª Emissão 1ª Série 555.177 - 15/09/2025 540.000 / 540.000 IPCA + 7.05% CDI - 031%",
+   "instrument": "Debêntures 27ª Emissão 1ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 7.05%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "555.177"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 27ª Emissão 2ª Série 370.018 - 15/09/2025 360.000 / 360.000 IPCA + 6.95% CDI - 0,16%",
+   "instrument": "Debêntures 27ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 6.95%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "370.018"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 10ª Emissão 2ª Série 32.771 32.724 10/06/2019 32.500 / 32.500 CDI + 1.05%",
+   "instrument": "Debêntures 10ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "CDI + 1.05%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "32.771"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 13ª Emissão 1ª Série 82.778 79.309 15/10/2020 60.100 / 60.100 IPCA + 4.23%",
+   "instrument": "Debêntures 13ª Emissão 1ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 4.23%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "82.778"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 13ª Emissão 2ª Série 96.323 92.286 15/10/2020 69.900 / 69.900 IPCA + 4.47% CDI - 1,54%",
+   "instrument": "Debêntures 13ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 4.47%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "96.323"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 14ª Emissão 437.600 419.231 15/10/2021 350.000 / 350.000 IPCA + 6.09% CDI + 0,705%",
+   "instrument": "Debêntures 14ª Emissão",
+   "lender": null,
+   "stated_rate": "IPCA + 6.09%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "437.600"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 15ª Emissão 1ª Série 193.111 185.005 15/04/2022 164.437 / 164.437 IPCA + 6.16% CDI + 0,717%",
+   "instrument": "Debêntures 15ª Emissão 1ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 6.16%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "193.111"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 15ª Emissão 2ª Série 112.254 107.541 15/04/2022 95.563 / 95.563 IPCA + 6.28% CDI + 0,880%",
+   "instrument": "Debêntures 15ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 6.28%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "112.254"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 17ª Emissão 444.631 425.967 07/02/2024 400.000 / 400.000 IPCA + 6.11% CDI + 0,7275%",
+   "instrument": "Debêntures 17ª Emissão",
+   "lender": null,
+   "stated_rate": "IPCA + 6.11%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "444.631"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 18ª Emissão 474.380 470.927 15/04/2024 460.000 / 460.000 CDI + 0.75%",
+   "instrument": "Debêntures 18ª Emissão",
+   "lender": null,
+   "stated_rate": "CDI + 0.75%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "474.380"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 20ª Emissão 122.102 120.421 04/09/2024 116.404 / 116.404 CDI + 0.80%",
+   "instrument": "Debêntures 20ª Emissão",
+   "lender": null,
+   "stated_rate": "CDI + 0.80%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "122.102"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 22ª Emissão 1ª Série 722.618 720.801 15/12/2024 718.000 / 718.000 CDI + 0.80%",
+   "instrument": "Debêntures 22ª Emissão 1ª Série",
+   "lender": null,
+   "stated_rate": "CDI + 0.80%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "722.618"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 22ª Emissão 2ª Série 263.702 263.034 15/12/2024 262.000 / 262.000 CDI + 0.95%",
+   "instrument": "Debêntures 22ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "CDI + 0.95%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "263.702"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 22ª Emissão 3ª Série 209.633 200.729 15/12/2024 200.000 / 200.000 IPCA + 7.03% CDI - 0,67%",
+   "instrument": "Debêntures 22ª Emissão 3ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 7.03%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "209.633"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 23ª Emissão Série Única 831.745 - 25/03/2025 800.000 / 800.000 CDI + 0.75%",
+   "instrument": "Debêntures 23ª Emissão Série Única",
+   "lender": null,
+   "stated_rate": "CDI + 0.75%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "831.745"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 24ª Emissão Série Única 365.545 - 15/05/2025 360.000 / 360.000 PRÉ + 13.70% CDI - 0,16%",
+   "instrument": "Debêntures 24ª Emissão Série Única",
+   "lender": null,
+   "stated_rate": "PRÉ + 13.70%",
+   "indexer": "FIXED",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "365.545"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 25ª Emissão 1ª Série 565.540 - 15/09/2025 550.000 / 550.000 IPCA + 7.10% CDI - 0,22%",
+   "instrument": "Debêntures 25ª Emissão 1ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 7.10%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "565.540"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 25ª Emissão 2ª Série 462.523 - 15/09/2025 450.000 / 450.000 IPCA + 6.95% CDI - 0,16%",
+   "instrument": "Debêntures 25ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 6.95%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "462.523"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 26ª Emissão 1ª Série 200.644 - 15/10/2025 198.000 / 198.000 IPCA + 7.23% CDI - 0,25%",
+   "instrument": "Debêntures 26ª Emissão 1ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 7.23%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "200.644"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 77,
+   "quote": "Debêntures 26ª Emissão 2ª Série 133.741 - 15/10/2025 132.000 / 132.000 IPCA + 7.11% CDI - 0,19%",
+   "instrument": "Debêntures 26ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 7.11%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "133.741"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 78,
+   "quote": "Debêntures 11ª Emissão 2ª Série 36.296 36.244 10/06/2019 36.000 / 36.000 CDI + 0.83%",
+   "instrument": "Debêntures 11ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "CDI + 0.83%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "36.296"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 78,
+   "quote": "Debêntures 14ª Emissão 63.449 62.617 22/08/2022 60.000 / 60.000 CDI + 1.60%",
+   "instrument": "Debêntures 14ª Emissão",
+   "lender": null,
+   "stated_rate": "CDI + 1.60%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "63.449"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 78,
+   "quote": "Debêntures 18ª Emissão Única 191.222 190.556 15/12/2024 190.000 / 190.000 CDI + 0.80%",
+   "instrument": "Debêntures 18ª Emissão Única",
+   "lender": null,
+   "stated_rate": "CDI + 0.80%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "191.222"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 78,
+   "quote": "Debêntures 19ª Emissão 1ª Série 161.123 - 15/10/2025 159.000 / 159.000 IPCA + 7.23% CDI - 0,25%",
+   "instrument": "Debêntures 19ª Emissão 1ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 7.23%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "161.123"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 78,
+   "quote": "Debêntures 19ª Emissão 2ª Série 107.398 - 15/10/2025 106.000 / 106.000 IPCA + 7.11% CDI - 0,19%",
+   "instrument": "Debêntures 19ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 7.11%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "107.398"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 78,
+   "quote": "Debêntures 5ª Emissão 2ª Série 163.766 163.534 10/06/2019 162.404 / 162.404 CDI + 1.15%",
+   "instrument": "Debêntures 5ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "CDI + 1.15%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "163.766"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 78,
+   "quote": "Debêntures 12ª Emissão Série Única 337.471 - 25/02/2025 320.000 / 320.000 CDI + 1.00%",
+   "instrument": "Debêntures 12ª Emissão Série Única",
+   "lender": null,
+   "stated_rate": "CDI + 1.00%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "337.471"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 78,
+   "quote": "Debêntures 13ª Emissão Série Única 408.707 - 15/05/2025 400.000 / 400.000 IPCA + 7.30% CDI + 0,078%",
+   "instrument": "Debêntures 13ª Emissão Série Única",
+   "lender": null,
+   "stated_rate": "IPCA + 7.30%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "408.707"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 78,
+   "quote": "Debêntures 7ª Emissão 100.037 95.838 15/01/2022 81.000 / 81.000 IPCA + 6.10% CDI + 0,814%",
+   "instrument": "Debêntures 7ª Emissão",
+   "lender": null,
+   "stated_rate": "IPCA + 6.10%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "100.037"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 78,
+   "quote": "Debêntures 8ª Emissão 126.897 125.233 22/08/2022 120.000 / 120.000 CDI + 1.60%",
+   "instrument": "Debêntures 8ª Emissão",
+   "lender": null,
+   "stated_rate": "CDI + 1.60%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "126.897"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 78,
+   "quote": "Debêntures 12ª Emissão 173.076 170.693 04/09/2024 165.000 / 165.000 CDI + 0.80%",
+   "instrument": "Debêntures 12ª Emissão",
+   "lender": null,
+   "stated_rate": "CDI + 0.80%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "173.076"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 78,
+   "quote": "Debêntures 14ª Emissão 204.354 - 15/05/2025 200.000 / 200.000 IPCA + 7.30% CDI + 0,055%",
+   "instrument": "Debêntures 14ª Emissão",
+   "lender": null,
+   "stated_rate": "IPCA + 7.30%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "204.354"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 78,
+   "quote": "Debêntures 15ª Emissão 1ª Série 145.923 - 15/10/2025 144.000 / 144.000 IPCA + 7.23% CDI - 0,25%",
+   "instrument": "Debêntures 15ª Emissão 1ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 7.23%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "145.923"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 78,
+   "quote": "Debêntures 15ª Emissão 2ª Série 97.266 - 15/10/2025 96.000 / 96.000 IPCA + 7.11% CDI - 0,19%",
+   "instrument": "Debêntures 15ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 7.11%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "97.266"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 78,
+   "quote": "Debêntures 1ª Emissão 2ª Série 74.753 71.618 15/12/2018 51.462 / 51.462 IPCA + 5.14% 105,15% CDI",
+   "instrument": "Debêntures 1ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 5.14%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "74.753"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 78,
+   "quote": "Debêntures 2ª Emissão 1ª Série 79.059 75.746 15/10/20 57.400 / 57.400 IPCA + 4.23%",
+   "instrument": "Debêntures 2ª Emissão 1ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 4.23%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "79.059"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 78,
+   "quote": "Debêntures 2ª Emissão 2ª Série 113.824 109.053 15/10/2020 82.600 / 82.600 IPCA + 4.47% CDI - 1,54%",
+   "instrument": "Debêntures 2ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 4.47%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "113.824"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 78,
+   "quote": "Debêntures 9ª Emissão 288.813 286.710 15/04/2024 280.000 / 280.000 CDI + 0.85%",
+   "instrument": "Debêntures 9ª Emissão",
+   "lender": null,
+   "stated_rate": "CDI + 0.85%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "288.813"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 78,
+   "quote": "Debêntures 12ª Emissão 1ª Série 350.764 349.359 15/12/2024 348.500 / 348.500 CDI + 0.95%",
+   "instrument": "Debêntures 12ª Emissão 1ª Série",
+   "lender": null,
+   "stated_rate": "CDI + 0.95%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "350.764"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 78,
+   "quote": "Debêntures 12ª Emissão 2ª Série 51.838 51.629 15/12/2024 51.500 / 51.500 CDI + 1.10%",
+   "instrument": "Debêntures 12ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "CDI + 1.10%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "51.838"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 78,
+   "quote": "Debêntures 13ª Emissão 294.467 - 15/05/2025 290.000 / 290.000 PRÉ + 13.70% CDI - 0,16%",
+   "instrument": "Debêntures 13ª Emissão",
+   "lender": null,
+   "stated_rate": "PRÉ + 13.70%",
+   "indexer": "FIXED",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "294.467"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 79,
+   "quote": "Debêntures 14ª Emissão 1ª Série 267.545 - 15/10/2025 264.000 / 264.000 IPCA + 7.29% CDI - 0,20",
+   "instrument": "Debêntures 14ª Emissão 1ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 7.29%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "267.545"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 79,
+   "quote": "Debêntures 14ª Emissão 2ª Série 178.335 - 15/10/2025 176.000 / 176.000 IPCA + 7.17% CDI - 0,16%",
+   "instrument": "Debêntures 14ª Emissão 2ª Série",
+   "lender": null,
+   "stated_rate": "IPCA + 7.17%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": true,
+   "amounts": [
+    "178.335"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 79,
+   "quote": "Debêntures 6ª Emissão 140.910 140.553 15/12/2024 140.000 / 140.000 CDI + 0.95%",
+   "instrument": "Debêntures 6ª Emissão",
+   "lender": null,
+   "stated_rate": "CDI + 0.95%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "140.910"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 79,
+   "quote": "Debêntures 5ª Emissão 483.072 489.540 15/10/2020 410.000 / 410.000 IPCA + 5.09%",
+   "instrument": "Debêntures 5ª Emissão",
+   "lender": null,
+   "stated_rate": "IPCA + 5.09%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "483.072"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 79,
+   "quote": "Debêntures 1ª Emissão (7) 422.701 466.274 27/01/12 602.447.753 / 602.447.753 TJLP + 1.00%",
+   "instrument": "Debêntures 1ª Emissão (7)",
+   "lender": null,
+   "stated_rate": "TJLP + 1.00%",
+   "indexer": "TJLP_TLP",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "422.701"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 79,
+   "quote": "Debêntures 2ª Emissão 160.277 159.432 15/03/2021 120.000 / 120.000 IPCA + 5.83%",
+   "instrument": "Debêntures 2ª Emissão",
+   "lender": null,
+   "stated_rate": "IPCA + 5.83%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "160.277"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 79,
+   "quote": "Debêntures 1ª Emissão (7) 397.693 438.687 27/01/12 569.568.025 / 569.568.025 TJLP + 6.00%",
+   "instrument": "Debêntures 1ª Emissão (7)",
+   "lender": null,
+   "stated_rate": "TJLP + 6.00%",
+   "indexer": "TJLP_TLP",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "397.693"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  }
+ ],
+ "maturity_buckets": [
+  {
+   "page": 74,
+   "quote": "2027 199.939 5.460.975",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "5.460.975"
+   ],
+   "printed_as_outflow": false,
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "note": "Schedule of the non-current loans; the second number is the consolidated one and the current part is not a row of the schedule. Page 80 has the schedule of the debentures and page 102 the undiscounted flows."
+  },
+  {
+   "page": 74,
+   "quote": "2028 - 1.073.867",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "1.073.867"
+   ],
+   "printed_as_outflow": false,
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 74,
+   "quote": "2029 - 560.696",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "560.696"
+   ],
+   "printed_as_outflow": false,
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 74,
+   "quote": "2030 - 671.238",
+   "period_label": "2030",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": false,
+   "last_year": "2030",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "671.238"
+   ],
+   "printed_as_outflow": false,
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 74,
+   "quote": "Após 2030 - 4.524.306",
+   "period_label": "Após 2030",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": true,
+   "last_year": null,
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "4.524.306"
+   ],
+   "printed_as_outflow": false,
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 80,
+   "quote": "2027 284.354 940.545",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "940.545"
+   ],
+   "printed_as_outflow": false,
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "note": "Schedule of the non-current debentures; the second number is the consolidated one."
+  },
+  {
+   "page": 80,
+   "quote": "2028 615.970 925.975",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "925.975"
+   ],
+   "printed_as_outflow": false,
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 80,
+   "quote": "2029 1.503.279 4.983.425",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "4.983.425"
+   ],
+   "printed_as_outflow": false,
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 80,
+   "quote": "2030 1.064.038 3.430.359",
+   "period_label": "2030",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": false,
+   "last_year": "2030",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "3.430.359"
+   ],
+   "printed_as_outflow": false,
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 80,
+   "quote": "Após 2030 7.599.556 15.797.680",
+   "period_label": "Após 2030",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": true,
+   "last_year": null,
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "15.797.680"
+   ],
+   "printed_as_outflow": false,
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 102,
+   "quote": "Empréstimos e financiamentos, \nencargos de dívidas e debêntures. 14,10% 5.418.682 4.997.529 16.450.316 25.613.627 31.025.350 83.505.504",
+   "period_label": "Até 6 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 6,
+   "amount_basis": "undiscounted",
+   "includes_leases": false,
+   "amounts": [
+    "5.418.682"
+   ],
+   "printed_as_outflow": false,
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "note": "Consolidated table; the text above it says that the amounts include estimated interest payments, and 1 row holds loans and debentures together."
+  },
+  {
+   "page": 102,
+   "quote": "Empréstimos e financiamentos, \nencargos de dívidas e debêntures. 14,10% 5.418.682 4.997.529 16.450.316 25.613.627 31.025.350 83.505.504",
+   "period_label": "De 6 a 12 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 6,
+   "to_months": 12,
+   "amount_basis": "undiscounted",
+   "includes_leases": false,
+   "amounts": [
+    "4.997.529"
+   ],
+   "printed_as_outflow": false,
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 102,
+   "quote": "Empréstimos e financiamentos, \nencargos de dívidas e debêntures. 14,10% 5.418.682 4.997.529 16.450.316 25.613.627 31.025.350 83.505.504",
+   "period_label": "De 1 a 3 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 36,
+   "amount_basis": "undiscounted",
+   "includes_leases": false,
+   "amounts": [
+    "16.450.316"
+   ],
+   "printed_as_outflow": false,
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 102,
+   "quote": "Empréstimos e financiamentos, \nencargos de dívidas e debêntures. 14,10% 5.418.682 4.997.529 16.450.316 25.613.627 31.025.350 83.505.504",
+   "period_label": "De 3 a 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 36,
+   "to_months": 60,
+   "amount_basis": "undiscounted",
+   "includes_leases": false,
+   "amounts": [
+    "25.613.627"
+   ],
+   "printed_as_outflow": false,
+   "unit": "not_stated",
+   "unit_as_written": null
+  },
+  {
+   "page": 102,
+   "quote": "Empréstimos e financiamentos, \nencargos de dívidas e debêntures. 14,10% 5.418.682 4.997.529 16.450.316 25.613.627 31.025.350 83.505.504",
+   "period_label": "Mais de 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": false,
+   "amounts": [
+    "31.025.350"
+   ],
+   "printed_as_outflow": false,
+   "unit": "not_stated",
+   "unit_as_written": null
+  }
+ ],
+ "covenants": [
+  {
+   "page": 73,
+   "quote": "Dívida líquida / EBITDA Ajustado Covenants (*)\n(*) EBITDA + Receitas de acréscimos moratórios.\nMenor ou igual a 4,25x até o vencimento Trimestral e Anual",
+   "metric": "net_debt_to_ebitda",
+   "metric_as_written": "Dívida líquida / EBITDA Ajustado Covenants",
+   "comparator": "<=",
+   "threshold": "4,25",
+   "current_level": null,
+   "level_unit": "times",
+   "unit": null,
+   "unit_as_written": null,
+   "test_frequency": "other",
+   "instrument": "Empréstimos, financiamentos",
+   "compliance_status": "complied",
+   "note": "Loans note; the page tests it \"Trimestral e Anual\", 2 frequencies."
+  },
+  {
+   "page": 73,
+   "quote": "Índice de Cobertura do Serviço da Dívida (ICSD), maior ou igual a 1,3%, apurado anualmente",
+   "metric": "other",
+   "metric_as_written": "Índice de Cobertura do Serviço da Dívida (ICSD)",
+   "comparator": ">=",
+   "threshold": "1,3",
+   "current_level": null,
+   "level_unit": "percent",
+   "unit": null,
+   "unit_as_written": null,
+   "test_frequency": "annual",
+   "instrument": "financiamento junto ao Banco da Amazônia e a ETT com o BNDES",
+   "compliance_status": "not_stated",
+   "note": "The page prints \"1,3%\", perhaps a slip for 1,3x as on page 74; it is copied as printed. Loans of EPA I, EPA II, ETT and EAM."
+  },
+  {
+   "page": 74,
+   "quote": "Indice de Cobertura do Serviço da Dívida (ICSD), maior ou igual a 1,3x, apurado anualmente",
+   "metric": "other",
+   "metric_as_written": "Indice de Cobertura do Serviço da Dívida (ICSD)",
+   "comparator": ">=",
+   "threshold": "1,3",
+   "current_level": null,
+   "level_unit": "times",
+   "unit": null,
+   "unit_as_written": null,
+   "test_frequency": "annual",
+   "instrument": null,
+   "compliance_status": "complied",
+   "note": "Loans of LMTE and LXTE (note 7), whose instrument the note does not name."
+  },
+  {
+   "page": 79,
+   "quote": "Menor ou igual a 4,0x de março de 2021 para emissões até \nmarço de 2021",
+   "metric": "net_debt_to_ebitda",
+   "metric_as_written": "Dívida líquida / EBITDA Ajustado Covenants",
+   "comparator": "<=",
+   "threshold": "4,0",
+   "current_level": null,
+   "level_unit": "times",
+   "unit": null,
+   "unit_as_written": null,
+   "test_frequency": "other",
+   "instrument": "emissões até março de 2021",
+   "compliance_status": "complied",
+   "note": "Debentures note; 2 limits by date of issue, both in force, tested \"Trimestral e Anual\"."
+  },
+  {
+   "page": 79,
+   "quote": "Menor ou igual a 4,25x até o vencimento para as demais \nemissões",
+   "metric": "net_debt_to_ebitda",
+   "metric_as_written": "Dívida líquida / EBITDA Ajustado Covenants",
+   "comparator": "<=",
+   "threshold": "4,25",
+   "current_level": null,
+   "level_unit": "times",
+   "unit": null,
+   "unit_as_written": null,
+   "test_frequency": "other",
+   "instrument": "demais emissões",
+   "compliance_status": "complied",
+   "note": "Debentures note; the loans note on page 73 prints the same limit."
+  },
+  {
+   "page": 80,
+   "quote": "Índice de Cobertura do \nServiço da Dívida (ICSD), maior ou igual a 1,20, apurado anualmente",
+   "metric": "other",
+   "metric_as_written": "Índice de Cobertura do Serviço da Dívida (ICSD)",
+   "comparator": ">=",
+   "threshold": "1,20",
+   "current_level": null,
+   "level_unit": "times",
+   "unit": null,
+   "unit_as_written": null,
+   "test_frequency": "annual",
+   "instrument": "debêntures da LTTE e LXTE",
+   "compliance_status": "complied"
+  }
+ ]
+}

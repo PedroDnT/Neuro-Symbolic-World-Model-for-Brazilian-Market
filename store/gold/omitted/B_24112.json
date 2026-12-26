@@ -1,0 +1,23 @@
+[
+ {
+  "table": "covenant",
+  "page": 32,
+  "quote": "DIP Quinzenal Liquidez superior a US$90 milhões a cada quinzena, a partir de 13 de junho",
+  "why": "The limit is US$ 90 milhões, a foreign currency. Rule 24 gives no item for it. The unit fields of the item cannot hold US$.",
+  "item": {
+   "page": 32,
+   "quote": "DIP Quinzenal Liquidez superior a US$90 milhões a cada quinzena, a partir de 13 de junho",
+   "metric": "cash",
+   "metric_as_written": "Liquidez",
+   "comparator": ">",
+   "threshold": "90",
+   "current_level": null,
+   "level_unit": "reais",
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "test_frequency": "other",
+   "instrument": "DIP",
+   "compliance_status": "complied"
+  }
+ }
+]

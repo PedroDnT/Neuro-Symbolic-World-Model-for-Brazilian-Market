@@ -1,0 +1,1982 @@
+{
+ "A_sha256": "826fd664aa7108d7bc4f99a8d663c5b2dd46e1c0e2383ae01348b364e7c787be",
+ "B_sha256": "e1464722b1a49af4fa53c3a8598f255a0742af5196eac213505a30dd1f14decc",
+ "cd_cvm": 25917,
+ "company": "RAÍZEN S.A.",
+ "id_doc": 147552,
+ "agreed": [
+  {
+   "id": "25917-debt_line-b9c99bab3236",
+   "table": "debt_line",
+   "A": {
+    "index": 0,
+    "values": {
+     "amount": "1238676000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": "Page 94 is the only table with the balance per type of debt; it starts with a split of the same total by currency, not used; the rates are average effective rates ('Taxa média anual efetiva de juros'), so stated_rate is null.",
+     "picture_only": false,
+     "page": 94,
+     "quote": "Adiantamentos de Contratos de Câmbio (“ACC”) Jan/28 US$ + Pré-fixado 5,59% 6,81% 659.139 - 1.238.676 1.670.970",
+     "instrument": "Adiantamentos de Contratos de Câmbio (“ACC”)",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.238.676"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 0,
+    "values": {
+     "amount": "1238676000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": "Table 18.2 'Composição', block 'Modalidade das dívidas', page 94, consolidated 2025 column. The same table first splits the same total by currency (Denominadas em Reais / em moedas estrangeiras); that split has no instrument or indexer, so I did not use it. Notes 18.4 (pages 96 to 100) print only principal or new issues. The rate column is an average effective rate ('Taxa média anual efetiva de juros'), so stated_rate is null in all lines. Pages 26, 29 and 102 speak of swaps for 'determinados empréstimos' in general and name no line swapped to CDI, so swapped_to_cdi is false in all lines.",
+     "picture_only": false,
+     "page": 94,
+     "quote": "Adiantamentos de Contratos de Câmbio (“ACC”) Jan/28 US$ + Pré-fixado 5,59% 6,81% 659.139 - 1.238.676 1.670.970",
+     "instrument": "Adiantamentos de Contratos de Câmbio (“ACC”)",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.238.676"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-debt_line-d535352b71ca",
+   "table": "debt_line",
+   "A": {
+    "index": 1,
+    "values": {
+     "amount": "38474000",
+     "indexer": "FIXED"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "BNDES Dez/30 Pré-fixado 4,15% 4,14% - - 38.474 46.153",
+     "instrument": "BNDES",
+     "lender": "BNDES",
+     "stated_rate": null,
+     "indexer": "FIXED",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "38.474"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 1,
+    "values": {
+     "amount": "38474000",
+     "indexer": "FIXED"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "BNDES Dez/30 Pré-fixado 4,15% 4,14% - - 38.474 46.153",
+     "instrument": "BNDES",
+     "lender": "BNDES",
+     "stated_rate": null,
+     "indexer": "FIXED",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "38.474"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-debt_line-8edf4cf1bdec",
+   "table": "debt_line",
+   "A": {
+    "index": 2,
+    "values": {
+     "amount": "131816000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "BNDES Dez/38 IPCA 10,03% 8,50% - - 131.816 141.052",
+     "instrument": "BNDES",
+     "lender": "BNDES",
+     "stated_rate": null,
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "131.816"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 2,
+    "values": {
+     "amount": "131816000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "BNDES Dez/38 IPCA 10,03% 8,50% - - 131.816 141.052",
+     "instrument": "BNDES",
+     "lender": "BNDES",
+     "stated_rate": null,
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "131.816"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-debt_line-cbbce3d57af7",
+   "table": "debt_line",
+   "A": {
+    "index": 3,
+    "values": {
+     "amount": "1047146000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "Cédula de Produto Rural Financeira (“CPR-F”) Nov/29 CDI 16,32% 11,94% - - 1.047.146 1.465.750",
+     "instrument": "Cédula de Produto Rural Financeira (“CPR-F”)",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.047.146"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 3,
+    "values": {
+     "amount": "1047146000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "Cédula de Produto Rural Financeira (“CPR-F”) Nov/29 CDI 16,32% 11,94% - - 1.047.146 1.465.750",
+     "instrument": "Cédula de Produto Rural Financeira (“CPR-F”)",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.047.146"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-debt_line-aa1f8cb42ae2",
+   "table": "debt_line",
+   "A": {
+    "index": 4,
+    "values": {
+     "amount": "233901000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "Certificado de Recebíveis do Agronegócio (\"CRA\") Jul/29 CDI 14,15% 10,40% - - 233.901 534.248",
+     "instrument": "Certificado de Recebíveis do Agronegócio (\"CRA\")",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "233.901"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 4,
+    "values": {
+     "amount": "233901000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "Certificado de Recebíveis do Agronegócio (\"CRA\") Jul/29 CDI 14,15% 10,40% - - 233.901 534.248",
+     "instrument": "Certificado de Recebíveis do Agronegócio (\"CRA\")",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "233.901"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-debt_line-18c21356ddd8",
+   "table": "debt_line",
+   "A": {
+    "index": 5,
+    "values": {
+     "amount": "490402000",
+     "indexer": "FIXED"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "CRA Out/33 Pré-fixado 12,29% 12,29% - - 490.402 593.716",
+     "instrument": "CRA",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "FIXED",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "490.402"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 5,
+    "values": {
+     "amount": "490402000",
+     "indexer": "FIXED"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "CRA Out/33 Pré-fixado 12,29% 12,29% - - 490.402 593.716",
+     "instrument": "CRA",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "FIXED",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "490.402"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-debt_line-9417e9ea8de4",
+   "table": "debt_line",
+   "A": {
+    "index": 6,
+    "values": {
+     "amount": "5655016000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "CRA Ago/37 IPCA 11,26% 9,64% - 286.007 5.655.016 6.451.078",
+     "instrument": "CRA",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "5.655.016"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 6,
+    "values": {
+     "amount": "5655016000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "CRA Ago/37 IPCA 11,26% 9,64% - 286.007 5.655.016 6.451.078",
+     "instrument": "CRA",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "5.655.016"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-debt_line-1c545ca28428",
+   "table": "debt_line",
+   "A": {
+    "index": 7,
+    "values": {
+     "amount": "1085621000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "Debêntures Jun/31 CDI 15,10% - 1.085.621 - 1.085.621 -",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.085.621"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 7,
+    "values": {
+     "amount": "1085621000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "Debêntures Jun/31 CDI 15,10% - 1.085.621 - 1.085.621 -",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.085.621"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-debt_line-cad3519a4254",
+   "table": "debt_line",
+   "A": {
+    "index": 8,
+    "values": {
+     "amount": "3990356000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "Debêntures Set/39 IPCA 11,21% 9,07% 1.451.820 - 3.990.356 2.587.487",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "3.990.356"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 8,
+    "values": {
+     "amount": "3990356000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "Debêntures Set/39 IPCA 11,21% 9,07% 1.451.820 - 3.990.356 2.587.487",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "3.990.356"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-debt_line-df2e995bef93",
+   "table": "debt_line",
+   "A": {
+    "index": 9,
+    "values": {
+     "amount": "5840306000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "Green Notes Due 2034 Mar/34 US$ + Pré-fixado 6,45% 6,45% - - 5.840.306 5.008.660",
+     "instrument": "Green Notes Due 2034",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "5.840.306"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 9,
+    "values": {
+     "amount": "5840306000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "Green Notes Due 2034 Mar/34 US$ + Pré-fixado 6,45% 6,45% - - 5.840.306 5.008.660",
+     "instrument": "Green Notes Due 2034",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "5.840.306"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-debt_line-a0f3ec6a30dc",
+   "table": "debt_line",
+   "A": {
+    "index": 10,
+    "values": {
+     "amount": "5561035000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "Green Notes Due 2035 Jan/35 US$ + Pré-fixado 5,70% - - - 5.561.035 -",
+     "instrument": "Green Notes Due 2035",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "5.561.035"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 10,
+    "values": {
+     "amount": "5561035000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "Green Notes Due 2035 Jan/35 US$ + Pré-fixado 5,70% - - - 5.561.035 -",
+     "instrument": "Green Notes Due 2035",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "5.561.035"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-debt_line-8a8a4877fe35",
+   "table": "debt_line",
+   "A": {
+    "index": 11,
+    "values": {
+     "amount": "5672304000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "Senior Notes Due 2037 Fev/37 US$ + Pré-fixado 6,70% - - - 5.672.304 -",
+     "instrument": "Senior Notes Due 2037",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "5.672.304"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 11,
+    "values": {
+     "amount": "5672304000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "Senior Notes Due 2037 Fev/37 US$ + Pré-fixado 6,70% - - - 5.672.304 -",
+     "instrument": "Senior Notes Due 2037",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "5.672.304"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-debt_line-1565a4c92590",
+   "table": "debt_line",
+   "A": {
+    "index": 12,
+    "values": {
+     "amount": "7212394000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "Green Notes Due 2054 Mar/54 US$ + Pré-fixado 6,95% 6,95% - - 7.212.394 2.510.157",
+     "instrument": "Green Notes Due 2054",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "7.212.394"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 12,
+    "values": {
+     "amount": "7212394000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "Green Notes Due 2054 Mar/54 US$ + Pré-fixado 6,95% 6,95% - - 7.212.394 2.510.157",
+     "instrument": "Green Notes Due 2054",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "7.212.394"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-debt_line-b71912fa30ed",
+   "table": "debt_line",
+   "A": {
+    "index": 13,
+    "values": {
+     "amount": "577877000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "Nota de Crédito à Exportação (\"NCE\") Fev/30 US$ + SOFR 5,59% - - - 577.877 -",
+     "instrument": "Nota de Crédito à Exportação (\"NCE\")",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "577.877"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 13,
+    "values": {
+     "amount": "577877000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "Nota de Crédito à Exportação (\"NCE\") Fev/30 US$ + SOFR 5,59% - - - 577.877 -",
+     "instrument": "Nota de Crédito à Exportação (\"NCE\")",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "577.877"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-debt_line-2d757c8a6328",
+   "table": "debt_line",
+   "A": {
+    "index": 14,
+    "values": {
+     "amount": "1651865000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "NCE Jul/30 CDI 16,25% 12,35% - - 1.651.865 1.645.361",
+     "instrument": "NCE",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.651.865"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 14,
+    "values": {
+     "amount": "1651865000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "NCE Jul/30 CDI 16,25% 12,35% - - 1.651.865 1.645.361",
+     "instrument": "NCE",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.651.865"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-debt_line-f781b8f570db",
+   "table": "debt_line",
+   "A": {
+    "index": 15,
+    "values": {
+     "amount": "6573635000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "PPE Fev/30 US$ + SOFR 6,17% 7,16% 3.066.126 2.067.206 6.573.635 4.277.959",
+     "instrument": "PPE",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "6.573.635"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 15,
+    "values": {
+     "amount": "6573635000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "PPE Fev/30 US$ + SOFR 6,17% 7,16% 3.066.126 2.067.206 6.573.635 4.277.959",
+     "instrument": "PPE",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "6.573.635"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-debt_line-5fdbdafab845",
+   "table": "debt_line",
+   "A": {
+    "index": 16,
+    "values": {
+     "amount": "6231292000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "PPE Mar/30 US$ + Pré-fixado 4,18% 3,98% 2.195.298 1.862.306 6.231.292 5.214.542",
+     "instrument": "PPE",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "6.231.292"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 16,
+    "values": {
+     "amount": "6231292000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "PPE Mar/30 US$ + Pré-fixado 4,18% 3,98% 2.195.298 1.862.306 6.231.292 5.214.542",
+     "instrument": "PPE",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "6.231.292"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-debt_line-dda6d0b5fa66",
+   "table": "debt_line",
+   "A": {
+    "index": 17,
+    "values": {
+     "amount": "949253000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "Senior Notes Due 2027 Jan/27 US$ + Pré-fixado 5,30% 5,30% - - 949.253 1.499.190",
+     "instrument": "Senior Notes Due 2027",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "949.253"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 17,
+    "values": {
+     "amount": "949253000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "Senior Notes Due 2027 Jan/27 US$ + Pré-fixado 5,30% 5,30% - - 949.253 1.499.190",
+     "instrument": "Senior Notes Due 2027",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "949.253"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-debt_line-7e6b36c3014e",
+   "table": "debt_line",
+   "A": {
+    "index": 18,
+    "values": {
+     "amount": "3127654000",
+     "indexer": "EUR"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "Term Loan Agreement Jul/36 Euribor + Pré-fixado 3,53% 5,01% - - 3.127.654 1.621.369",
+     "instrument": "Term Loan Agreement",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "EUR",
+     "currency": "EUR",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "3.127.654"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 18,
+    "values": {
+     "amount": "3127654000",
+     "indexer": "EUR"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 94,
+     "quote": "Term Loan Agreement Jul/36 Euribor + Pré-fixado 3,53% 5,01% - - 3.127.654 1.621.369",
+     "instrument": "Term Loan Agreement",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "EUR",
+     "currency": "EUR",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "3.127.654"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-debt_line-065198dffc89",
+   "table": "debt_line",
+   "A": {
+    "index": 19,
+    "values": {
+     "amount": "1387680000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": "The indexer column prints 'US$ + Pré-fixado e outros'; the only named currency is US$, so USD, but 'e outros' could also be read as several indexers (OTHER).",
+     "picture_only": false,
+     "page": 94,
+     "quote": "Capital de giro e outros Nov/46 US$ + Pré-fixado e outros 7,14% 29,37% - - 1.387.680 384.883",
+     "instrument": "Capital de giro e outros",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.387.680"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 19,
+    "values": {
+     "amount": "1387680000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": "The indexer cell is 'US$ + Pré-fixado e outros'. US$ is the only one it names, so I give USD. The currency split of the table shows that a part of the line (301.131) is in reais; OTHER is the other possible reading.",
+     "picture_only": false,
+     "page": 94,
+     "quote": "Capital de giro e outros Nov/46 US$ + Pré-fixado e outros 7,14% 29,37% - - 1.387.680 384.883",
+     "instrument": "Capital de giro e outros",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.387.680"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-maturity_bucket-e292478dd758",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 11,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 0-12",
+     "amount": "5130998000"
+    },
+    "item": {
+     "note": "The page has no heading for the table (its introduction is on a page that is not stored); undiscounted because the total 92.805.090 is above the balance 57.970.371 and the lease row 16.122.175 is the 'Valor futuro' of page 92.",
+     "picture_only": false,
+     "page": 34,
+     "quote": "Empréstimos e financiamentos 5.130.998 4.403.827 23.466.480 59.803.785 92.805.090",
+     "period_label": "Até 1 ano",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 0,
+     "to_months": 12,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "5.130.998"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 11,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 0-12",
+     "amount": "5130998000"
+    },
+    "item": {
+     "note": "Liquidity table at the top of page 34 (2025). Its introduction is on page 33, which is not stored, and page 34 does not name the basis. I give undiscounted from the numbers of the pages: the total 92.805.090 is far above the balance 57.970.371, and the lease row of the same table (16.122.175) equals the 'Valor futuro' column of the lease schedule on page 92. The strict other reading is not_stated.",
+     "picture_only": false,
+     "page": 34,
+     "quote": "Empréstimos e financiamentos 5.130.998 4.403.827 23.466.480 59.803.785 92.805.090",
+     "period_label": "Até 1 ano",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 0,
+     "to_months": 12,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "5.130.998"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-maturity_bucket-363830607b5e",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 12,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 12-24",
+     "amount": "4403827000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 34,
+     "quote": "Empréstimos e financiamentos 5.130.998 4.403.827 23.466.480 59.803.785 92.805.090",
+     "period_label": "Até a 2 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 12,
+     "to_months": 24,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "4.403.827"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 12,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 12-24",
+     "amount": "4403827000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 34,
+     "quote": "Empréstimos e financiamentos 5.130.998 4.403.827 23.466.480 59.803.785 92.805.090",
+     "period_label": "Até a 2 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 12,
+     "to_months": 24,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "4.403.827"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-maturity_bucket-cd653b2e49f7",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 13,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 24-60",
+     "amount": "23466480000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 34,
+     "quote": "Empréstimos e financiamentos 5.130.998 4.403.827 23.466.480 59.803.785 92.805.090",
+     "period_label": "De 3 a 5 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 24,
+     "to_months": 60,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "23.466.480"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 13,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 24-60",
+     "amount": "23466480000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 34,
+     "quote": "Empréstimos e financiamentos 5.130.998 4.403.827 23.466.480 59.803.785 92.805.090",
+     "period_label": "De 3 a 5 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 24,
+     "to_months": 60,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "23.466.480"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-maturity_bucket-eb90f7544b66",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 14,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 60-",
+     "amount": "59803785000"
+    },
+    "item": {
+     "note": "The heading 'Acima de 5 anos' is broken over 2 text lines.",
+     "picture_only": false,
+     "page": 34,
+     "quote": "Empréstimos e financiamentos 5.130.998 4.403.827 23.466.480 59.803.785 92.805.090",
+     "period_label": "Acima de 5 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 60,
+     "to_months": null,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "59.803.785"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 14,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 60-",
+     "amount": "59803785000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 34,
+     "quote": "Empréstimos e financiamentos 5.130.998 4.403.827 23.466.480 59.803.785 92.805.090",
+     "period_label": "Acima de 5 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 60,
+     "to_months": null,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "59.803.785"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-maturity_bucket-7ca72b90f5a4",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 0,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2027",
+     "amount": "3810107000"
+    },
+    "item": {
+     "note": "Schedule of the non-current part only, net of borrowing costs; it prints no row for the current part (4.772.603 on page 94).",
+     "picture_only": false,
+     "page": 95,
+     "quote": "2027 2.185.212 3.810.107",
+     "period_label": "2027",
+     "period_basis": "calendar",
+     "first_year": "2027",
+     "starts_after_first_year": false,
+     "last_year": "2027",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "3.810.107"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 0,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2027",
+     "amount": "3810107000"
+    },
+    "item": {
+     "note": "Table 18.3 'Calendarização dos vencimentos', page 95, consolidated column. It splits only the non-current balance (53.197.768), net of issue costs. The current part (4.772.603) stands only in table 18.2 and is no period of the schedule.",
+     "picture_only": false,
+     "page": 95,
+     "quote": "2027 2.185.212 3.810.107",
+     "period_label": "2027",
+     "period_basis": "calendar",
+     "first_year": "2027",
+     "starts_after_first_year": false,
+     "last_year": "2027",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "3.810.107"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-maturity_bucket-cecc970989a6",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 1,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2028",
+     "amount": "7180914000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 95,
+     "quote": "2028 520.105 7.180.914",
+     "period_label": "2028",
+     "period_basis": "calendar",
+     "first_year": "2028",
+     "starts_after_first_year": false,
+     "last_year": "2028",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "7.180.914"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 1,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2028",
+     "amount": "7180914000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 95,
+     "quote": "2028 520.105 7.180.914",
+     "period_label": "2028",
+     "period_basis": "calendar",
+     "first_year": "2028",
+     "starts_after_first_year": false,
+     "last_year": "2028",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "7.180.914"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-maturity_bucket-01cfbd00d4cf",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 2,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2029",
+     "amount": "5108120000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 95,
+     "quote": "2029 530.696 5.108.120",
+     "period_label": "2029",
+     "period_basis": "calendar",
+     "first_year": "2029",
+     "starts_after_first_year": false,
+     "last_year": "2029",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "5.108.120"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 2,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2029",
+     "amount": "5108120000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 95,
+     "quote": "2029 530.696 5.108.120",
+     "period_label": "2029",
+     "period_basis": "calendar",
+     "first_year": "2029",
+     "starts_after_first_year": false,
+     "last_year": "2029",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "5.108.120"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-maturity_bucket-d03345cd9391",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 3,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2030",
+     "amount": "5374505000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 95,
+     "quote": "2030 1.273.864 5.374.505",
+     "period_label": "2030",
+     "period_basis": "calendar",
+     "first_year": "2030",
+     "starts_after_first_year": false,
+     "last_year": "2030",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "5.374.505"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 3,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2030",
+     "amount": "5374505000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 95,
+     "quote": "2030 1.273.864 5.374.505",
+     "period_label": "2030",
+     "period_basis": "calendar",
+     "first_year": "2030",
+     "starts_after_first_year": false,
+     "last_year": "2030",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "5.374.505"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-maturity_bucket-00136ec9d511",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 4,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2031",
+     "amount": "1347422000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 95,
+     "quote": "2031 12.260 1.347.422",
+     "period_label": "2031",
+     "period_basis": "calendar",
+     "first_year": "2031",
+     "starts_after_first_year": false,
+     "last_year": "2031",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "1.347.422"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 4,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2031",
+     "amount": "1347422000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 95,
+     "quote": "2031 12.260 1.347.422",
+     "period_label": "2031",
+     "period_basis": "calendar",
+     "first_year": "2031",
+     "starts_after_first_year": false,
+     "last_year": "2031",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "1.347.422"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-maturity_bucket-b75c715344c8",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 5,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2032",
+     "amount": "1899202000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 95,
+     "quote": "2032 1.048.177 1.899.202",
+     "period_label": "2032",
+     "period_basis": "calendar",
+     "first_year": "2032",
+     "starts_after_first_year": false,
+     "last_year": "2032",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "1.899.202"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 5,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2032",
+     "amount": "1899202000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 95,
+     "quote": "2032 1.048.177 1.899.202",
+     "period_label": "2032",
+     "period_basis": "calendar",
+     "first_year": "2032",
+     "starts_after_first_year": false,
+     "last_year": "2032",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "1.899.202"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-maturity_bucket-e3fe7e73b21d",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 6,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2033",
+     "amount": "528522000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 95,
+     "quote": "2033 - 528.522",
+     "period_label": "2033",
+     "period_basis": "calendar",
+     "first_year": "2033",
+     "starts_after_first_year": false,
+     "last_year": "2033",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "528.522"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 6,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2033",
+     "amount": "528522000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 95,
+     "quote": "2033 - 528.522",
+     "period_label": "2033",
+     "period_basis": "calendar",
+     "first_year": "2033",
+     "starts_after_first_year": false,
+     "last_year": "2033",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "528.522"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-maturity_bucket-28884ad0231b",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 7,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2034",
+     "amount": "6749416000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 95,
+     "quote": "2034 - 6.749.416",
+     "period_label": "2034",
+     "period_basis": "calendar",
+     "first_year": "2034",
+     "starts_after_first_year": false,
+     "last_year": "2034",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "6.749.416"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 7,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2034",
+     "amount": "6749416000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 95,
+     "quote": "2034 - 6.749.416",
+     "period_label": "2034",
+     "period_basis": "calendar",
+     "first_year": "2034",
+     "starts_after_first_year": false,
+     "last_year": "2034",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "6.749.416"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-maturity_bucket-15fcc23d3464",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 8,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2035",
+     "amount": "6886843000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 95,
+     "quote": "2035 839.554 6.886.843",
+     "period_label": "2035",
+     "period_basis": "calendar",
+     "first_year": "2035",
+     "starts_after_first_year": false,
+     "last_year": "2035",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "6.886.843"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 8,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2035",
+     "amount": "6886843000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 95,
+     "quote": "2035 839.554 6.886.843",
+     "period_label": "2035",
+     "period_basis": "calendar",
+     "first_year": "2035",
+     "starts_after_first_year": false,
+     "last_year": "2035",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "6.886.843"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-maturity_bucket-351bfd04f9d2",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 9,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2036",
+     "amount": "569222000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 95,
+     "quote": "2036 - 569.222",
+     "period_label": "2036",
+     "period_basis": "calendar",
+     "first_year": "2036",
+     "starts_after_first_year": false,
+     "last_year": "2036",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "569.222"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 9,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2036",
+     "amount": "569222000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 95,
+     "quote": "2036 - 569.222",
+     "period_label": "2036",
+     "period_basis": "calendar",
+     "first_year": "2036",
+     "starts_after_first_year": false,
+     "last_year": "2036",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "569.222"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  },
+  {
+   "id": "25917-maturity_bucket-0f41739afc20",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 10,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2037-",
+     "amount": "13743495000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 95,
+     "quote": "Após 2036 600.137 13.743.495",
+     "period_label": "Após 2036",
+     "period_basis": "calendar",
+     "first_year": "2036",
+     "starts_after_first_year": true,
+     "last_year": null,
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "13.743.495"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   },
+   "B": {
+    "index": 10,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2037-",
+     "amount": "13743495000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 95,
+     "quote": "Após 2036 600.137 13.743.495",
+     "period_label": "Após 2036",
+     "period_basis": "calendar",
+     "first_year": "2036",
+     "starts_after_first_year": true,
+     "last_year": null,
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "13.743.495"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de Reais"
+    }
+   }
+  }
+ ],
+ "groups": [],
+ "disagreements": [],
+ "small_differences": []
+}
