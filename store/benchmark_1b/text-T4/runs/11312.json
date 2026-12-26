@@ -1,0 +1,263 @@
+{
+ "run_id": "11312-20261226T214711Z-662eb339",
+ "cd_cvm": 11312,
+ "id_doc": 161606,
+ "model": "openai/gpt-6-luna",
+ "reader": "text",
+ "vision_model": null,
+ "effort": "low",
+ "prompt_version": "debt-v2.5+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T21:47:11Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "8": "90a46e30f60929b0d1ec17a700f9d3fbd36829752262923cc766545c6f9d6e50",
+  "9": "ea543678adc927ca6046360ff6faa65d74e13d6ce5a23d6f278a6e13833d9409",
+  "22": "fe1b4ce7779d78800907c252e290f9f08e17014e66d87c573b8ce9177475d1be",
+  "23": "1738cdc7d054c072c7ab3a7f277beb53e6816f20129dbaf890e46392a6464e16",
+  "33": "6148f023e41c304cdde25bb0645e518d65692a0d9dbef61a4e835364169f976e",
+  "34": "900ea0a96cb23b581628b4989fbe1046ba6548e5b160166178abb0c784c6878a",
+  "35": "df2bea50695fcbbc7a7c32ed10d1971772c051064fe5ae3060c27c33d16ec491",
+  "55": "740de43f69c56371e645a1fdf4f052ef58758ac57112dfa56afb568804da16bf",
+  "56": "506e6315d929cb33bd6c4fccbbcdb839c13414fa757a309b2f7df7085fd283ae",
+  "57": "0aff065141673b93c2cd8a96ac5f3edf1cc056aaa691d2f4d175c34d44685f6f",
+  "58": "aab86b2d5491fa0c5a19741b6b5bd6b7e5ab99a5c3148ba834483be58433f6c2",
+  "59": "1fe51e270b4a568ea81bdbfef92138c97f8011eaceac1b9481a124f9cd8eac1d"
+ },
+ "calls": [
+  {
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "model_reported": "openai/gpt-6-luna",
+   "provider": "OpenAI",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 55,
+      "quote": "Dívida Subordinada “Notes” (i) 8.442.730 8.679.623 8.442.730 8.679.623 Dez/2028 e Dez/2030 Parcela Única",
+      "instrument": "Dívida Subordinada “Notes”",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "8.442.730"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 55,
+      "quote": "Novo Financiamento – “Notes” 4.004.373 3.923.292 4.004.373 3.923.292 Jun/2027 Trimestral",
+      "instrument": "Novo Financiamento – “Notes”",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "4.004.373"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 55,
+      "quote": "“Senior Notes” moeda estrangeira 48.679 54.920 48.679 54.920 Jul/2026 Semestral",
+      "instrument": "“Senior Notes” moeda estrangeira",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER_FX",
+      "currency": null,
+      "swapped_to_cdi": false,
+      "amounts": [
+       "48.679"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 55,
+      "quote": " Moeda nacional 11.155.074 10.939.156 11.155.074 10.939.156 Fev/2038 a Dez/2052 Parcela Única",
+      "instrument": "Modalidade Geral – Moeda nacional",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "11.155.074"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 55,
+      "quote": " Moeda estrangeira 6.682.392 7.485.853 11.140.249 12.032.541 Fev/2038 a Dez/2052 Parcela Única",
+      "instrument": "Modalidade Geral – Moeda estrangeira",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER_FX",
+      "currency": null,
+      "swapped_to_cdi": false,
+      "amounts": [
+       "11.140.249"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 55,
+      "quote": "Debêntures 782.787 972.802 782.787 972.802 Jun/2027 Trimestral",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "782.787"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 55,
+      "quote": " Moeda nacional 51.284 64.590 51.284 64.590 Jan/2025 a Dez/2050 Vários",
+      "instrument": "Financiamento Multilateral – Moeda nacional",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "51.284"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 55,
+      "quote": " Moeda estrangeira 760.687 856.063 760.687 856.063 Dez/2044 e Dez/2050 Parcela Única",
+      "instrument": "Financiamento Multilateral – Moeda estrangeira",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER_FX",
+      "currency": null,
+      "swapped_to_cdi": false,
+      "amounts": [
+       "760.687"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     }
+    ],
+    "maturity_buckets": [
+     {
+      "page": 56,
+      "quote": "2027 4.638.691 4.633.328 886 886",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "4.633.328"
+      ],
+      "printed_as_outflow": false,
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 56,
+      "quote": "2028 5.408.781 5.402.527 266 266",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "5.402.527"
+      ],
+      "printed_as_outflow": false,
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 56,
+      "quote": "2029 136 136",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "136"
+      ],
+      "printed_as_outflow": false,
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 56,
+      "quote": "2030 2.704.390 2.701.264 136 136",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "2.701.264"
+      ],
+      "printed_as_outflow": false,
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 56,
+      "quote": "2031 e exercícios seguintes 18.602.819 23.004.614 1.513 1.513",
+      "period_label": "2031 e exercícios seguintes",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "23.004.614"
+      ],
+      "printed_as_outflow": false,
+      "unit": "not_stated",
+      "unit_as_written": null
+     }
+    ],
+    "covenants": []
+   },
+   "cost_usd": "0.00220374495",
+   "cost_basis": "reported",
+   "input_tokens": 14720,
+   "output_tokens": 1855
+  }
+ ]
+}

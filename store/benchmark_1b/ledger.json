@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total_usd": "0.15928949916",
+ "total_usd": "0.38631458745",
  "calls": [
   {
    "time": "2026-12-26T21:22:08+00:00",
@@ -741,22 +741,612 @@
    "cost_usd": "0.00465861132",
    "worst_usd": "0.020723736",
    "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:40:55+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 23564,
+   "output_tokens": 13561,
+   "cost_usd": "0.00488160288",
+   "worst_usd": "0.019868112",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:43:17+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 48350,
+   "output_tokens": 35396,
+   "cost_usd": "0.0124308756",
+   "worst_usd": "0.024993456",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:43:32+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 24977,
+   "output_tokens": 4749,
+   "cost_usd": "0.0033764346",
+   "worst_usd": "0.02634471",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:43:32+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 19686,
+   "output_tokens": 4858,
+   "cost_usd": "0.0030475368",
+   "worst_usd": "0.02566270",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:43:38+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 16791,
+   "output_tokens": 3202,
+   "cost_usd": "0.0022731093",
+   "worst_usd": "0.02526195",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:43:47+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 16448,
+   "output_tokens": 5808,
+   "cost_usd": "0.00287738352",
+   "worst_usd": "0.02520077",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:43:47+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 19360,
+   "output_tokens": 7580,
+   "cost_usd": "0.003968118",
+   "worst_usd": "0.02601725",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:43:53+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 14713,
+   "output_tokens": 3254,
+   "cost_usd": "0.00182910222",
+   "worst_usd": "0.02503522",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:43:53+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 16896,
+   "output_tokens": 2974,
+   "cost_usd": "0.00188336412",
+   "worst_usd": "0.02530010",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:44:02+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 28127,
+   "output_tokens": 6001,
+   "cost_usd": "0.00371052792",
+   "worst_usd": "0.02689372",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:44:12+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 19850,
+   "output_tokens": 8971,
+   "cost_usd": "0.00416603682",
+   "worst_usd": "0.02569819",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:44:17+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 21014,
+   "output_tokens": 1990,
+   "cost_usd": "0.00081098424",
+   "worst_usd": "0.02586668",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:44:19+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 54470,
+   "output_tokens": 11303,
+   "cost_usd": "0.00737324082",
+   "worst_usd": "0.02971843",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:44:21+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 54730,
+   "output_tokens": 502,
+   "cost_usd": "0.00030533184",
+   "worst_usd": "0.02975651",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:44:26+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 23721,
+   "output_tokens": 3291,
+   "cost_usd": "0.00246617712",
+   "worst_usd": "0.02674826",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:44:32+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 16361,
+   "output_tokens": 2415,
+   "cost_usd": "0.00165259512",
+   "worst_usd": "0.02572269",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:44:35+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 16604,
+   "output_tokens": 684,
+   "cost_usd": "0.00029411712",
+   "worst_usd": "0.02576154",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:44:47+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 29112,
+   "output_tokens": 15229,
+   "cost_usd": "0.00697629042",
+   "worst_usd": "0.02697261",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:44:57+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 25495,
+   "output_tokens": 16181,
+   "cost_usd": "0.00705550032",
+   "worst_usd": "0.02624846",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:44:58+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 34394,
+   "output_tokens": 6898,
+   "cost_usd": "0.00281841912",
+   "worst_usd": "0.02771734",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:45:13+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 29130,
+   "output_tokens": 10364,
+   "cost_usd": "0.00529181532",
+   "worst_usd": "0.02713249",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:45:29+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 33809,
+   "output_tokens": 8779,
+   "cost_usd": "0.00506686752",
+   "worst_usd": "0.02781548",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:45:36+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 15050,
+   "output_tokens": 4026,
+   "cost_usd": "0.00211995432",
+   "worst_usd": "0.02539866",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:45:36+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 23381,
+   "output_tokens": 18990,
+   "cost_usd": "0.00788231862",
+   "worst_usd": "0.02613135",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:45:39+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 15300,
+   "output_tokens": 1213,
+   "cost_usd": "0.00047321802",
+   "worst_usd": "0.02543814",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:45:46+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 14902,
+   "output_tokens": 4947,
+   "cost_usd": "0.00242882442",
+   "worst_usd": "0.02495717",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:45:53+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 14055,
+   "output_tokens": 7366,
+   "cost_usd": "0.00320831082",
+   "worst_usd": "0.02486981",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:46:02+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 33261,
+   "output_tokens": 12129,
+   "cost_usd": "0.00618966612",
+   "worst_usd": "0.02756404",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:46:09+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 21837,
+   "output_tokens": 11567,
+   "cost_usd": "0.00520324992",
+   "worst_usd": "0.02589440",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:46:10+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 28072,
+   "output_tokens": 5920,
+   "cost_usd": "0.00367864992",
+   "worst_usd": "0.02686978",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:46:22+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 23594,
+   "output_tokens": 6583,
+   "cost_usd": "0.00359805402",
+   "worst_usd": "0.02615676",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:46:26+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 49652,
+   "output_tokens": 9327,
+   "cost_usd": "0.00635466942",
+   "worst_usd": "0.03042788",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:46:43+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 25099,
+   "output_tokens": 2534,
+   "cost_usd": "0.004360257",
+   "worst_usd": "0.039044125",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:46:45+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 19784,
+   "output_tokens": 2587,
+   "cost_usd": "0.00319275495",
+   "worst_usd": "0.037826250",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:46:54+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 16760,
+   "output_tokens": 1945,
+   "cost_usd": "0.00250074495",
+   "worst_usd": "0.037110625",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:47:08+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 19502,
+   "output_tokens": 4995,
+   "cost_usd": "0.00434981745",
+   "worst_usd": "0.038459375",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:47:11+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 16493,
+   "output_tokens": 3401,
+   "cost_usd": "0.0031884237",
+   "worst_usd": "0.037001375",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:47:21+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 14720,
+   "output_tokens": 1855,
+   "cost_usd": "0.00220374495",
+   "worst_usd": "0.036705750",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:47:23+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 17056,
+   "output_tokens": 2702,
+   "cost_usd": "0.00291208995",
+   "worst_usd": "0.037178750",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:47:29+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 18128,
+   "output_tokens": 1314,
+   "cost_usd": "0.00235768995",
+   "worst_usd": "0.037487375",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:47:35+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 28272,
+   "output_tokens": 2691,
+   "cost_usd": "0.00429462495",
+   "worst_usd": "0.040024500",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:47:44+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 19962,
+   "output_tokens": 3125,
+   "cost_usd": "0.00348109245",
+   "worst_usd": "0.037889625",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:47:46+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 20170,
+   "output_tokens": 120,
+   "cost_usd": "0.00201935745",
+   "worst_usd": "0.037946625",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:47:50+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 54555,
+   "output_tokens": 2982,
+   "cost_usd": "0.0076911912",
+   "worst_usd": "0.045068625",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:47:52+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 54828,
+   "output_tokens": 366,
+   "cost_usd": "0.00643005495",
+   "worst_usd": "0.045145875",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:47:57+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 23976,
+   "output_tokens": 2110,
+   "cost_usd": "0.00347539995",
+   "worst_usd": "0.039764750",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:48:05+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 16584,
+   "output_tokens": 1239,
+   "cost_usd": "0.00212949495",
+   "worst_usd": "0.037933375",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:48:31+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 25530,
+   "output_tokens": 5747,
+   "cost_usd": "0.00546802245",
+   "worst_usd": "0.038872250",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:48:38+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 29300,
+   "output_tokens": 10213,
+   "cost_usd": "0.00814522995",
+   "worst_usd": "0.040165375",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:48:42+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 29783,
+   "output_tokens": 638,
+   "cost_usd": "0.0034653762",
+   "worst_usd": "0.040296375",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:48:56+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 23447,
+   "output_tokens": 4967,
+   "cost_usd": "0.0048241512",
+   "worst_usd": "0.038663125",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:49:03+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 24861,
+   "output_tokens": 1643,
+   "cost_usd": "0.0033537537",
+   "worst_usd": "0.039051500",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:49:11+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 29290,
+   "output_tokens": 6224,
+   "cost_usd": "0.00616943745",
+   "worst_usd": "0.040450875",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:49:22+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 15126,
+   "output_tokens": 2124,
+   "cost_usd": "0.00238714245",
+   "worst_usd": "0.037354750",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:49:22+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 34055,
+   "output_tokens": 4138,
+   "cost_usd": "0.0057265362",
+   "worst_usd": "0.041670500",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:49:25+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 15446,
+   "output_tokens": 567,
+   "cost_usd": "0.00165602745",
+   "worst_usd": "0.037438750",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:49:29+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 14950,
+   "output_tokens": 1228,
+   "cost_usd": "0.00192184245",
+   "worst_usd": "0.036566375",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:49:31+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 15214,
+   "output_tokens": 270,
+   "cost_usd": "0.00148030245",
+   "worst_usd": "0.036642125",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:49:34+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 14131,
+   "output_tokens": 1890,
+   "cost_usd": "0.0021481812",
+   "worst_usd": "0.036410375",
+   "basis": "reported"
   }
  ],
  "reservations": {
-  "1b9a71ec880648c487511606bfd1ffc6": {
-   "time": "2026-12-26T21:39:37+00:00",
-   "process": 14249,
+  "c2be4abf2b044492a98d0861e49b680c": {
+   "time": "2026-12-26T21:49:31+00:00",
+   "process": 14593,
    "method": "extract",
-   "model": "mistralai/mistral-5-flash",
-   "worst_usd": "0.019868112"
+   "model": "openai/gpt-6-luna",
+   "worst_usd": "0.041221500"
   },
-  "6af739a715dc40679ee8f344b13f897b": {
-   "time": "2026-12-26T21:39:52+00:00",
-   "process": 14249,
+  "37faac6ab467488a8c11a32f45d755a0": {
+   "time": "2026-12-26T21:49:34+00:00",
+   "process": 14593,
    "method": "extract",
-   "model": "mistralai/mistral-5-flash",
-   "worst_usd": "0.024993456"
+   "model": "openai/gpt-6-luna",
+   "worst_usd": "0.038240000"
   }
  }
 }

@@ -1,0 +1,910 @@
+{
+ "run_id": "19836-20261226T214458Z-67634dde",
+ "cd_cvm": 19836,
+ "id_doc": 155203,
+ "model": "meta/muse-ember-1.1",
+ "reader": "text",
+ "vision_model": null,
+ "effort": "low",
+ "prompt_version": "debt-v2.5+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T21:44:58Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "16": "3e1817ecc362ea39e5405d815785c7be4b60cc314f6fd041ecb628e8ad98950c",
+  "17": "d51e6a0da78fc8fb61cb7d8bd58b049778b519e25d648dbf53862b2a23df45e3",
+  "18": "a2a68379dd31e2d1564367a68e4a5e6966aaa9896c4f23f23ceb91f2c6b5da30",
+  "19": "037cdf7d922ea79acba4c0aa9b1b91a052602bd823295fd7446406ca70fb0d04",
+  "32": "c94b9e4e216784341789f54963ab6d2b288dcd54b4c8f46f3edae9157f6ec771",
+  "33": "8f6b99235564ae1a1483c4cc66cc73734196e851366d1748ca0cc0d1bd26e9dd",
+  "34": "b66d434fe37634f53262214954146e64d39dc5bbe5cea826097ec186b324865c",
+  "35": "49273ee706c339d03d7532a731dd023080501b1ca83f27f4832a15b7960435c6",
+  "36": "ccc9bc940b4436cd48c96a28ad9373a81f2a20cd93137868def98d14db11b654",
+  "38": "5ed2014a443ac21a658a7067acbca20455b4faf5f50f4f2c32c393c31aa1c2ca",
+  "39": "07ffc7d02fc26adf1271f0146a064ea12431f1c41e18e267eaa108700cc850fc",
+  "40": "469b35b06c6024ac88c408f0426b590dec139101e0b5efaf14b9fe7d9b472c8b",
+  "41": "3db9ce48151ba3f15fff7829fcea64d411d45c0505d35c1670409eceb53851bc",
+  "42": "fe4d60c3eda758ec1de6f3440d8d4fa86e66664b1d28c6be4a96332e25118f27",
+  "48": "ee2544c007c51768bfdd1ac5d23a538a24b754aa79c8c99431b5cf03ba1a18b8",
+  "49": "e848b4b4b36d89260fdb3d3e08cfde34852b8f29d6d37e0b2fdbb228dc17816d",
+  "50": "db362546ce046c325121892c06b49afe42fdf5131775eb38a27f1a03b453bd08",
+  "51": "9c600fe2f19bf5b22cc2312a8fe01834f1e2622fb6365e3e260280dbbf9191a2",
+  "62": "8552f88c0e57ec46c7615e94809015a49b22cb4922c6d36835d3e4d592c2265b",
+  "63": "276319282c1298ea4fb8938e949a62c72c61ee778eed5e56443a6db7b7ca94af",
+  "64": "f655d937aa9022efc0a7729ef9ee100229246dbfbf3a426131ffc76c6c81fd15",
+  "65": "050267b5b9caf4f0e2a9ceee9752dee4ad6ec7dd091125afa6c6e993cb0c017e",
+  "66": "049c6943735a7957f5f1ff8f52584d494b9263047b68b075d1978872609ee79b",
+  "68": "b372270292a6784704571e713f8f3ed0d1c6cdc4511ea9ef3f1a78f3a7f2c232",
+  "69": "9e302b58388fc6a5e5875247926e1ea97b6f007b14399271770265ec324a0098",
+  "70": "a5b32f02a9aff20f390076bc2944cc241d6eb8d8c2145a2f9756185d2fac1a71",
+  "95": "4d57f2926129d7842200673d292c983125873ef79d6542e9982b5ecdb72e52ec",
+  "96": "a8ebcc8c53ac0b8f03b1a6f9238de353a4234975ba21d5bdd6216ef768dc3d87",
+  "115": "40d16332123366fbdf542ffdc2930710c83c7b9901292f613cda3d3b28f29cf8",
+  "116": "90b65a65c6efffc4988cfc200da371c4e9ec1b405d6841119b37bd45c068211f"
+ },
+ "calls": [
+  {
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 39,
+      "quote": "Debêntures CDI + 1,28% 16,37% 11.548.920 10.554.301",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "11.548.920"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "Debêntures IPCA + 5,75% 10,27% 452.845 433.499",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "452.845"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "Notas Comerciais CDI + 1,77% 16,94% 1.028.621 1.020.037",
+      "instrument": "Notas Comerciais",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.028.621"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "Perpetual Notes Pré-fixado 8,25% 2.785.877 3.135.174",
+      "instrument": "Perpetual Notes",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER_FX",
+      "currency": null,
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.785.877"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "Senior Notes Pré-fixado 6,48% 5.924.649 14.181.589",
+      "instrument": "Senior Notes",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "5.924.649"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "BNDES IPCA + 4,69% 9,16% 2.794.449 3.034.743",
+      "instrument": "BNDES",
+      "lender": "BNDES",
+      "stated_rate": null,
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.794.449"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "BNDES Pré-fixado 7,89% 216.351 —",
+      "instrument": "BNDES",
+      "lender": "BNDES",
+      "stated_rate": null,
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "216.351"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "Debêntures CDI + 0,74% 15,54% 5.551.081 5.378.989",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "5.551.081"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "Loan 4.131 VC + 4,04% 4,04% 828.619 2.695.565",
+      "instrument": "Loan 4.131",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER_FX",
+      "currency": null,
+      "swapped_to_cdi": false,
+      "amounts": [
+       "828.619"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "Loan 4.131 CDI + 0,78% 15,80% 392.139 —",
+      "instrument": "Loan 4.131",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "392.139"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "Nota comercial CDI+ 1,20% 16,28% 54.680 —",
+      "instrument": "Nota comercial",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "54.680"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "Debêntures (Lei 12.431) IPCA + 6,42% 10,96% 5.102.678 2.956.899",
+      "instrument": "Debêntures (Lei 12.431)",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "5.102.678"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "Debêntures IGPM + 6,10% 6,10% 380.797 382.837",
+      "instrument": "Debêntures IGPM",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "380.797"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "Loan 4.131 CDI + 0,50% 14,89% 571.160 —",
+      "instrument": "Loan 4.131",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "571.160"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "Acquisition Finance SOFR + 1,50% 5,74% 2.104.141 2.346.950",
+      "instrument": "Acquisition Finance",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.104.141"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "Capital de giro SONIA + 1,30% 5,52% 259.908 272.318",
+      "instrument": "Capital de giro",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER_FX",
+      "currency": null,
+      "swapped_to_cdi": false,
+      "amounts": [
+       "259.908"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "Nota de Crédito de Exportação SOFR + 1,30% 5,54% 282.516 316.442",
+      "instrument": "Nota de Crédito de Exportação",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "282.516"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "Nota de Crédito de Exportação Pré-fixado 4,52% 274.252 —",
+      "instrument": "Nota de Crédito de Exportação",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER_FX",
+      "currency": null,
+      "swapped_to_cdi": false,
+      "amounts": [
+       "274.252"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "Pré-Pagamento de Exportação SOFR + 1,40% 5,64% 549.611 607.136",
+      "instrument": "Pré-Pagamento de Exportação",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "549.611"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "ACF IPCA + 6,48% 11,03% 494.225 299.706",
+      "instrument": "ACF",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "494.225"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "BNDES (Finem) URTJLP + 2,06% 11,21% 1.428.087 1.861.658",
+      "instrument": "BNDES (Finem)",
+      "lender": "BNDES",
+      "stated_rate": null,
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.428.087"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "BNDES (Finem) IPCA 4,12% 27.050 —",
+      "instrument": "BNDES (Finem)",
+      "lender": "BNDES",
+      "stated_rate": null,
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "27.050"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "BNDES (Finem) TR 1,21% 27.005 —",
+      "instrument": "BNDES (Finem)",
+      "lender": "BNDES",
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "27.005"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "CCB (Cédula de Crédito Bancário) IPCA + 0,94% 5,25% 814.423 874.513",
+      "instrument": "CCB (Cédula de Crédito Bancário)",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "814.423"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "Debêntures CDI + 0,70% 15,70% 261.172 —",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "261.172"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "Debêntures (Lei 12.431) IPCA + 5,71% 10,23% 14.906.454 10.722.182",
+      "instrument": "Debêntures (Lei 12.431)",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "14.906.454"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "Export Credit Agency (\"ECA\") Euribor + 0,58% 2,69% 19.543 38.525",
+      "instrument": "Export Credit Agency (\"ECA\")",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "EUR",
+      "currency": "EUR",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "19.543"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "Senior Notes Pré-fixado 4,73% 5.145.878 5.049.973",
+      "instrument": "Senior Notes",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "5.145.878"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "maturity_buckets": [
+     {
+      "page": 40,
+      "quote": "1 a 2 anos 93.375 — 5.447.990 2.552.535",
+      "period_label": "1 a 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "5.447.990"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 40,
+      "quote": "2 a 3 anos 3.637.693 350.462 10.633.687 7.551.156",
+      "period_label": "2 a 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 36,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "10.633.687"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 40,
+      "quote": "3 a 4 anos 5.765.819 5.178.676 9.318.837 10.000.615",
+      "period_label": "3 a 4 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": 48,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "9.318.837"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 40,
+      "quote": "4 a 5 anos 2.659.260 4.501.383 8.465.402 12.429.311",
+      "period_label": "4 a 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 48,
+      "to_months": 60,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "8.465.402"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 40,
+      "quote": "5 a 6 anos 1.661.134 4.011.417 4.706.090 7.948.395",
+      "period_label": "5 a 6 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": 72,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "4.706.090"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 40,
+      "quote": "6 a 7 anos 1.107.222 5.371.352 4.533.240 6.100.666",
+      "period_label": "6 a 7 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 72,
+      "to_months": 84,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "4.533.240"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 40,
+      "quote": "7 a 8 anos 241.190 607.712 2.469.320 6.421.275",
+      "period_label": "7 a 8 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 84,
+      "to_months": 96,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "2.469.320"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 40,
+      "quote": "Acima de 8 anos 741.331 982.521 14.733.845 9.048.325",
+      "period_label": "Acima de 8 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 96,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "14.733.845"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 68,
+      "quote": "Empréstimos, financiamentos e debêntures (7.374.410) (9.748.954) (43.246.192) (58.220.334) (118.589.890) (64.570.345)",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "(7.374.410)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 68,
+      "quote": "Empréstimos, financiamentos e debêntures (7.374.410) (9.748.954) (43.246.192) (58.220.334) (118.589.890) (64.570.345)",
+      "period_label": "De 1 a 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "(9.748.954)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 68,
+      "quote": "Empréstimos, financiamentos e debêntures (7.374.410) (9.748.954) (43.246.192) (58.220.334) (118.589.890) (64.570.345)",
+      "period_label": "De 2 a 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "(43.246.192)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 68,
+      "quote": "Empréstimos, financiamentos e debêntures (7.374.410) (9.748.954) (43.246.192) (58.220.334) (118.589.890) (64.570.345)",
+      "period_label": "Acima de 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "(58.220.334)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "covenants": [
+     {
+      "page": 33,
+      "quote": "* Senior Notes due 2029 Dívida líquida pro forma (xiv)/ EBITDA pro forma (iii) não poderá ser superior a 3,5x 3,03",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida pro forma (xiv)/ EBITDA pro forma (iii)",
+      "comparator": "<=",
+      "threshold": "3,5",
+      "current_level": "3,03",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": "Senior Notes due 2029",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 33,
+      "quote": "* Senior Notes due 2030 Dívida líquida pro forma (iii)/ EBITDA pro forma (iii) não poderá ser superior a 3,5x 2,85 * Senior Notes due 2031",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida pro forma (iii)/ EBITDA pro forma (iii)",
+      "comparator": "<=",
+      "threshold": "3,5",
+      "current_level": "2,85",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": "Senior Notes due 2030, Senior Notes due 2031",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 33,
+      "quote": "Comgás * Debênture 14ª emissão Dívida líquida (ix) (ex-arrendamentos) / EBITDA (ii) não poderá ser superior a 4,00 1,88",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida (ix) (ex-arrendamentos) / EBITDA (ii)",
+      "comparator": "<=",
+      "threshold": "4,00",
+      "current_level": "1,88",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": "Debênture 14ª emissão",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 33,
+      "quote": "Comgás * Debênture 7° a 13° Dívida líquida (viii) / EBITDA (ii) não poderá ser superior a 4,0x * BNDES 1,89 *Loan 4131",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida (viii) / EBITDA (ii)",
+      "comparator": "<=",
+      "threshold": "4,0",
+      "current_level": "1,89",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": "Debênture 7° a 13°, BNDES, Loan 4131",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 33,
+      "quote": "Compagas * Debênture 5ª emissão Dívida Líquida(viii) / EBITDA (ii) não poderá ser superior à 4,0x 2,26",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida Líquida(viii) / EBITDA (ii)",
+      "comparator": "<=",
+      "threshold": "4,0",
+      "current_level": "2,26",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": "Debênture 5ª emissão",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 33,
+      "quote": "Sulgás * BNDES Dívida Líquida(ix) / EBITDA (ii) não poderá ser superior à 3,5x 0,42",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida Líquida(ix) / EBITDA (ii)",
+      "comparator": "<=",
+      "threshold": "3,5",
+      "current_level": "0,42",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": "BNDES",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 33,
+      "quote": "Índice de endividamento geral (Exigível total (x)/ Passivo total (xi) anual não poderá ser superior a 0,8 0,73",
+      "metric": "other",
+      "metric_as_written": "Índice de endividamento geral (Exigível total (x)/ Passivo total (xi)",
+      "comparator": "<=",
+      "threshold": "0,8",
+      "current_level": "0,73",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "annual",
+      "instrument": "BNDES",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 33,
+      "quote": "* Debênture 1ª emissão Dívida líquida(ix) / EBITDA (ii) não poderá ser superior a 4,0x 0,42",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida(ix) / EBITDA (ii)",
+      "comparator": "<=",
+      "threshold": "4,0",
+      "current_level": "0,42",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": "Debênture 1ª emissão",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 33,
+      "quote": "Necta * Debênture 1ª emissão Dívida líquida(ix) / EBITDA (ii) não poderá ser superior a 4,0x n/m (xii)",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida(ix) / EBITDA (ii)",
+      "comparator": "<=",
+      "threshold": "4,0",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": "Debênture 1ª emissão",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 33,
+      "quote": "MLH *Syndicated Loan Dívida líquida (i)/EBITDA (ii) não poderá ser superior a 3,5x ao fim de cada trimestre 1,63",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida (i)/EBITDA (ii)",
+      "comparator": "<=",
+      "threshold": "3,5",
+      "current_level": "1,63",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "Syndicated Loan",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 33,
+      "quote": "ICSD (vii) não poderá ser inferior a 2,5x ao fim de cada trimestre 4,19",
+      "metric": "other",
+      "metric_as_written": "ICSD (vii)",
+      "comparator": ">=",
+      "threshold": "2,5",
+      "current_level": "4,19",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "Syndicated Loan",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 33,
+      "quote": "Rumo S.A. * Debênture (11ª, 12ª, 13ª e 14ª) (v) ICJ (vi) = EBITDA (ii)/Resultado financeiro (iv) não poderá ser inferior a 2,0x 3,52 * ECA",
+      "metric": "ebitda_to_interest",
+      "metric_as_written": "ICJ (vi) = EBITDA (ii)/Resultado financeiro (iv)",
+      "comparator": ">=",
+      "threshold": "2,0",
+      "current_level": "3,52",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": "Debênture (11ª, 12ª, 13ª e 14ª), ECA",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 33,
+      "quote": "Rumo S.A. Dívida líquida (xiii)/EBITDA (ii) não poderá ser superior a 3,5x 1,94 * ECA * Senior Notes due 2028 * Senior Notes due 2032 * Debêntures (v)",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida (xiii)/EBITDA (ii)",
+      "comparator": "<=",
+      "threshold": "3,5",
+      "current_level": "1,94",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": "ECA, Senior Notes due 2028, Senior Notes due 2032, Debêntures",
+      "compliance_status": "complied"
+     }
+    ]
+   },
+   "cost_usd": "0.00529181532",
+   "cost_basis": "reported",
+   "input_tokens": 29130,
+   "output_tokens": 10364
+  }
+ ]
+}
