@@ -90,7 +90,7 @@ result is information. **A vision run cannot win.**
 - The **set-aside list** holds what is not scored. An item in it gives no point and costs no point:
   - **Unclear items**: the owner could not decide. Each form that a reader gave is 1 entry.
   - **Picture facts**: the text layer does not have the number or the quote.
-  - **Items that no record can hold**, for example a covenant limit with no printed direction.
+  - **Items that no record can hold**, for example a covenant limit in another currency.
 
 ### 4. How a model record is paired with a gold item
 
