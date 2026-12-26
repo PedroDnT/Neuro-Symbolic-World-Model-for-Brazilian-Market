@@ -1,0 +1,100 @@
+{
+ "cd_cvm": 900101,
+ "company": "EMPRESA INVENTADA UM S.A.",
+ "debt_lines": [
+  {
+   "pairing": {
+    "amount_brl": "100",
+    "indexer": "CDI"
+   },
+   "item": {}
+  },
+  {
+   "pairing": {
+    "amount_brl": "100",
+    "indexer": "CDI"
+   },
+   "item": {}
+  },
+  {
+   "pairing": {
+    "amount_brl": "50",
+    "indexer": "USD"
+   },
+   "item": {}
+  }
+ ],
+ "maturity_buckets": [
+  {
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2026,
+    "last_year": 2026,
+    "amount_brl": "1000"
+   },
+   "item": {
+    "period_label": "Circulante"
+   }
+  },
+  {
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2027,
+    "last_year": 2027,
+    "amount_brl": "2000"
+   },
+   "item": {
+    "period_label": "2027"
+   }
+  },
+  {
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2028,
+    "last_year": null,
+    "amount_brl": "500"
+   },
+   "item": {
+    "period_label": "2028 em diante"
+   }
+  }
+ ],
+ "covenants": [
+  {
+   "pairing": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<=",
+    "threshold": "3.5",
+    "level_unit": "times"
+   },
+   "item": {}
+  },
+  {
+   "pairing": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<=",
+    "threshold": "3.50",
+    "level_unit": "times"
+   },
+   "item": {}
+  },
+  {
+   "pairing": {
+    "metric": "other",
+    "comparator": "not_stated",
+    "threshold": "60",
+    "level_unit": "percent"
+   },
+   "item": {}
+  }
+ ]
+}

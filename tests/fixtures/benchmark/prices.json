@@ -1,0 +1,11 @@
+{
+ "source": "invented",
+ "data": [
+  {"id": "invented/one", "canonical_slug": "invented/one-0101", "pricing": {"prompt": "0.0000001", "completion": "0.0000004"},
+   "supported_parameters": ["structured_outputs"], "architecture": {"input_modalities": ["text", "image"]}},
+  {"id": "invented/two", "canonical_slug": "invented/two-0101", "pricing": {"prompt": "0.0000001", "completion": "0.0000004"},
+   "supported_parameters": ["structured_outputs"], "architecture": {"input_modalities": ["text", "image"]}},
+  {"id": "invented/three", "canonical_slug": "invented/three-0101", "pricing": {"prompt": "0.0000002", "completion": "0.0000008"},
+   "supported_parameters": ["structured_outputs"], "architecture": {"input_modalities": ["text", "image"]}}
+ ]
+}
