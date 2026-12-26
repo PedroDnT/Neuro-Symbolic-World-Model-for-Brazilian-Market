@@ -4,9 +4,9 @@
   "reader": "text",
   "vision_model": null,
   "effort": null,
-  "prompt_version": "debt-v2.3+retry-41813221+reader-1-e9c028c2"
+  "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2"
  },
- "check_version": "2",
+ "check_version": "3",
  "total": {
   "companies": 2,
   "status": {
@@ -16,7 +16,7 @@
   "kept": {
    "debt_line": 4,
    "maturity_bucket": 7,
-   "covenant": 3
+   "covenant": 4
   },
   "dropped": 4,
   "cost_usd": "0.014000"
@@ -31,12 +31,12 @@
    "kept": {
     "debt_line": 4,
     "maturity_bucket": 7,
-    "covenant": 3
+    "covenant": 4
    },
    "dropped": {
     "first_reply": {
      "amount_not_in_quote": 1,
-     "comparator_not_stated": 1,
+     "no_amount": 1,
      "quote_not_on_page": 1
     },
     "retry": {

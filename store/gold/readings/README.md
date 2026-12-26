@@ -78,7 +78,8 @@ a reading with a problem. A line that starts with `warning` is only a sign to lo
 - **Reader B:** the text layer can order the cells of a row in another way than the image. Run `find` with
   the numbers of the row, and copy the line that it prints into `quote`. When it prints no such row, and the
   image shows the number clearly, set `picture_only` to true. Then `quote` is the row as the image shows
-  it. For a covenant it must also hold the words that give the direction.
+  it. For a covenant it must also hold the words that give the direction. When the page prints a limit and no
+  direction, `comparator` is `not_stated`.
 - **Never change an answer only to pass the check.** When the page proves an item and the check still
   refuses it, leave the item out and report it. A model cannot give this item either, because its answer
   goes through the same check.

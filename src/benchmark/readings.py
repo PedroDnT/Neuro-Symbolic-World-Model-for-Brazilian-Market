@@ -46,7 +46,9 @@ from pydantic import BaseModel, ConfigDict, ValidationError
 from src.extraction.validate import normalize
 from src.extraction_v2.check import LISTS, PageText, check, declared_units, read_numbers
 from src.extraction_v2.readers import NoPages, Page, StoreError, model_input, read_text
-from src.extraction_v2.schemas import CovenantItem, DebtLineItem, Extraction, MaturityBucketItem, parse_number
+from src.extraction_v2.schemas import (
+    CovenantItem, DebtLineItem, Extraction, MaturityBucketItem, parse_level, parse_number,
+)
 from src.extraction_v2.writer import Company, Store, write_json
 from src.pages.cache import STORE_DIR
 from src.pages.images import image_path
@@ -196,7 +198,8 @@ HINTS = {
                     "the filed debt shows it when the reading has all the debt",
     "label_not_on_page": "copy period_label as the page prints it",
     "comparator_not_stated": "the quote must hold the word or sign that gives the direction. When the page prints none, "
-                             "leave the covenant out: it cannot be stored",
+                             "write not_stated",
+    "limit_not_stated": "the quote must hold the word that shows the limit, such as \"limite\"",
     "prior_year_table": "use the table of the reference date",
 }
 QUOTE_PROBLEMS = ("quote_not_on_page", "amount_not_in_quote", "threshold_not_in_quote", "level_not_in_quote")
@@ -269,10 +272,11 @@ def _is_record_of(record: FactRecord, table: str, item: Any) -> bool:
         return False
     if table == "covenant":
         names = ("metric", "metric_as_written", "comparator", "level_unit", "test_frequency", "compliance_status")
-        level = None if item.current_level is None else parse_number(item.current_level)
+        level = None if item.current_level is None else parse_level(item.current_level)
         in_reais = item.level_unit == "reais"
         limits = (record.threshold_as_written, record.current_level_as_written) if in_reais else (record.threshold, record.current_level)
-        return all(getattr(record, name) == getattr(item, name) for name in names) and limits == (parse_number(item.threshold), level)
+        same = all(getattr(record, name) == getattr(item, name) for name in names)
+        return same and limits == (parse_level(item.threshold), level)
     amount = sum(_values(item.amounts), Decimal(0)) if item.amounts else None
     if record.amount_as_written not in (amount, None):
         return False

@@ -15,7 +15,7 @@ from pydantic import ValidationError
 from src.extraction_v2 import schemas
 from src.extraction_v2.schemas import (
     INSTRUCTIONS, PROMPT_VERSION, UNIT_FACTORS, CovenantItem, DebtLineItem, Extraction, MaturityBucketItem,
-    parse_number,
+    parse_level, parse_number,
 )
 from src.warehouse.periods import calendar_years
 from src.warehouse.records import CovenantRecord, DebtLineRecord, MaturityBucketRecord
@@ -26,6 +26,7 @@ PINNED = {
     "debt-v2.1": "28431efe1d007796d5d9f044c9af43e6ec00a757d1c8932cd0085a2f3b324e7f",
     "debt-v2.2": "121ff9cd5852fbfdab5235d72fb1d69b82aa3dff89030cc2dbd7fa2aa36d6a1f",
     "debt-v2.3": "7ac94442093b13edc8f71ef0bfc9466031185820415d30cbb68d9aa0c6cc93ad",
+    "debt-v2.4": "a7b4868bf78507b61c5175cefaadf76d635ec7eb5a0818b39a3a02b6a42aed23",
 }
 
 SOURCE = {"cd_cvm": 1, "id_doc": 1, "run_id": "run"}
@@ -100,16 +101,11 @@ def test_empty_lists_are_a_valid_answer_and_an_extra_key_is_not():
 @pytest.mark.parametrize("item, record, fields", [
     (DebtLineItem, DebtLineRecord, ["indexer"]),
     (MaturityBucketItem, MaturityBucketRecord, ["period_basis", "amount_basis"]),
-    (CovenantItem, CovenantRecord, ["metric", "level_unit", "test_frequency", "compliance_status"]),
+    (CovenantItem, CovenantRecord, ["metric", "comparator", "level_unit", "test_frequency", "compliance_status"]),
 ])
 def test_closed_lists_are_those_of_the_warehouse(item, record, fields):
     for name in fields:
         assert get_args(item.model_fields[name].annotation) == get_args(record.model_fields[name].annotation) != ()
-
-
-def test_comparator_adds_only_not_stated():
-    warehouse = get_args(CovenantRecord.model_fields["comparator"].annotation)
-    assert get_args(schemas.Comparator) == (*warehouse, "not_stated")
 
 
 def test_units_are_the_factors_of_the_warehouse():
@@ -245,11 +241,13 @@ def test_covenant_limit_in_reais():
     assert (record.threshold, record.threshold_as_written) == (350_000_000, 350)
 
 
-def test_covenant_with_no_direction_can_be_said_but_not_stored():
+def test_covenant_with_no_direction_is_stored_as_not_stated():
     fields = dict(quote="relação Dívida Líquida /EBITDA, cujo limite contratual é de 4,25X", threshold="4,25",
                   metric="net_debt_to_ebitda", metric_as_written="Dívida Líquida /EBITDA", level_unit="times")
+    record = covenant_record(comparator="not_stated", **fields)
+    assert (record.comparator, record.threshold) == ("not_stated", Decimal("4.25"))
     with pytest.raises(ValidationError, match="comparator"):
-        covenant_record(comparator="not_stated", **fields)
+        covenant_record(comparator=None, **fields)
 
 
 # The instructions
@@ -303,3 +301,17 @@ def test_parse_number(text, value):
 def test_parse_number_refuses_anything_unclear(text):
     with pytest.raises(ValueError):
         parse_number(text)
+
+
+@pytest.mark.parametrize("text, value", [
+    ("4.75", "4.75"), ("4.75x", "4.75"), ("4.7 X", "4.7"), ("0.5%", "0.5"), ("4,75", "4.75"),
+    ("3", "3"), ("1.234", "1234"),
+])
+def test_a_level_can_have_a_decimal_point(text, value):
+    assert parse_level(text) == Decimal(value)
+
+
+@pytest.mark.parametrize("text", ["4.755.1", "04.75", "1234.56", "R$ 4.75", "4.75 milhões", "-4.75", "4,755", "", None])
+def test_a_level_with_an_unclear_point_is_refused(text):
+    with pytest.raises(ValueError):
+        parse_level(text)

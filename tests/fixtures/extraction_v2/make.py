@@ -45,6 +45,7 @@ PAGES = {
         "15.3 Cláusulas restritivas\r\nÍndice Limite 2025\r\nDívida líquida / EBITDA ≤ 3,50 2,10\r\n"
         "Capital de terceiros sobre o ativo ≤ 60% 48%\r\n"
         "A Companhia deve manter patrimônio líquido não inferior a R$ 500 milhões, apurado anualmente.\r\n"
+        "A dívida bruta sobre o patrimônio líquido tem o limite contratual de 0,80x.\r\n"
         "Os índices foram cumpridos em 31 de dezembro de 2025.\r\n"
     ),
 }
@@ -98,6 +99,7 @@ FIRST = {
         bucket(ROW, "Até 1 ano", "610.000", from_months=0, to_months=12, **RELATIVE),
         bucket(ROW, "De 1 a 3 anos", "1.050.000", from_months=12, to_months=36, **RELATIVE),
         bucket(ROW, "Acima de 3 anos", "1.900.000", from_months=36, **RELATIVE),
+        bucket("Total 2.000.000", "2027", "", first_year="2027", last_year="2027", amounts=[]),  # not for the retry
     ],
     "covenants": [
         covenant("Dívida líquida / EBITDA ≤ 3,50 2,10", "net_debt_to_ebitda", "Dívida líquida / EBITDA", "<=", "3,50", "2,10"),
@@ -105,8 +107,8 @@ FIRST = {
                  "48", level_unit="percent"),
         covenant("patrimônio líquido não inferior a R$ 500 milhões, apurado anualmente", "equity", "patrimônio líquido",
                  ">=", "500", None, level_unit="reais", unit="million", unit_as_written="milhões", test_frequency="annual"),
-        covenant("A Companhia deve manter patrimônio líquido", "equity", "patrimônio líquido", "not_stated", "500", None,
-                 level_unit="reais", unit="million", unit_as_written="milhões"),
+        covenant("A dívida bruta sobre o patrimônio líquido tem o limite contratual de 0,80x", "debt_to_equity",
+                 "dívida bruta sobre o patrimônio líquido", "not_stated", "0,80", None),
     ],
 }
 # The retry corrects 1 item, still invents another one, and repeats an item that was accepted.

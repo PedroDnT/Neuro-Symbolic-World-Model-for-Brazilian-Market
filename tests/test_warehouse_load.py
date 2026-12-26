@@ -192,6 +192,12 @@ def test_a_record_with_two_faults_counts_once_and_names_both(tmp_path, facts):
     assert "quote: missing" in report.drops[0].detail and "indexer: literal_error" in report.drops[0].detail
 
 
+def test_a_covenant_with_no_printed_direction_is_stored_as_not_stated(tmp_path, facts):
+    add(facts, "covenant", comparator="not_stated")
+    assert build(facts, tmp_path / "wh.duckdb").drops == []
+    assert query(tmp_path / "wh.duckdb", "SELECT count(*) FROM covenant WHERE comparator = 'not_stated'") == [(1,)]
+
+
 # AC7: covenant limits in reais
 
 EQUITY = 3  # the position of the fixture covenant with a limit and a level in reais

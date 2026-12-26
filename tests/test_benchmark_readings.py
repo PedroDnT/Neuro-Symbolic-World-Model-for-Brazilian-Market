@@ -197,7 +197,8 @@ def test_a_period_that_cannot_be_read(root, item, reason):
 
 
 @pytest.mark.parametrize("change, reason", [
-    ({"comparator": "not_stated"}, "comparator_not_stated"), ({"comparator": ">="}, "comparator_mismatch"), ({"threshold": "4,00"}, "threshold_not_in_quote")])
+    ({"comparator": "not_stated"}, "comparator_mismatch"), ({"comparator": ">="}, "comparator_mismatch"),
+    ({"threshold": "4,00"}, "threshold_not_in_quote")])
 def test_a_covenant_that_the_page_does_not_prove(root, change, reason):
     assert [f": {reason}: " in problem for problem in problems(root, "A", [], [], [ratio("1ª", **change)])] == [True]
 
