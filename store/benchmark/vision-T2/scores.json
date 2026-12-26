@@ -1,0 +1,254 @@
+{
+ "configuration": "vision-T2",
+ "model": "mistralai/mistral-5-flash",
+ "companies": 5,
+ "score": "0.891",
+ "tables": {
+  "debt_line": {
+   "precision": "0.995",
+   "recall": "0.898",
+   "f1": "0.938"
+  },
+  "maturity_bucket": {
+   "precision": "0.800",
+   "recall": "0.800",
+   "f1": "0.800"
+  },
+  "covenant": {
+   "precision": "0.950",
+   "recall": "0.920",
+   "f1": "0.933"
+  }
+ },
+ "cost_usd": "0.09025006716",
+ "failures": {
+  "failed_attempts": 0,
+  "calls_not_billed": 0,
+  "refusals": 0,
+  "cut_replies": 0,
+  "failed_second_calls": 0
+ },
+ "hosts": [
+  {
+   "host": "Mistral",
+   "model": "mistralai/mistral-5-flash",
+   "replies": 85
+  }
+ ],
+ "check_stopped": [],
+ "all_items": {
+  "debt_line": {
+   "tp": 83,
+   "fp": 1,
+   "fn": 24,
+   "precision": "0.988",
+   "recall": "0.776",
+   "f1": "0.869"
+  },
+  "maturity_bucket": {
+   "tp": 25,
+   "fp": 4,
+   "fn": 4,
+   "precision": "0.862",
+   "recall": "0.862",
+   "f1": "0.862"
+  },
+  "covenant": {
+   "tp": 14,
+   "fp": 1,
+   "fn": 2,
+   "precision": "0.933",
+   "recall": "0.875",
+   "f1": "0.903"
+  }
+ },
+ "without_empty_companies": {
+  "debt_line": {
+   "companies": 4,
+   "f1": "0.923"
+  },
+  "maturity_bucket": {
+   "companies": 4,
+   "f1": "0.750"
+  },
+  "covenant": {
+   "companies": 4,
+   "f1": "0.917"
+  }
+ },
+ "before_check": {
+  "debt_line": {
+   "pairs": 102,
+   "items": 106,
+   "precision": "0.962"
+  },
+  "maturity_bucket": {
+   "pairs": 25,
+   "items": 29,
+   "precision": "0.862"
+  },
+  "covenant": {
+   "pairs": 15,
+   "items": 16,
+   "precision": "0.938"
+  }
+ },
+ "dropped": {
+  "label_not_on_page": 32,
+  "quote_not_on_page": 72
+ },
+ "wrong_records": {
+  "debt_line": {
+   "wrong_column": 0,
+   "wrong_field": 1
+  },
+  "maturity_bucket": {
+   "wrong_column": 0,
+   "wrong_field": 4
+  }
+ },
+ "strict_sign": 0,
+ "debt_coverage": {
+  "by_company": {
+   "18660": null,
+   "24112": "0.998",
+   "9067": "1.000",
+   "25003": "0.547",
+   "22187": "0.633"
+  },
+  "probably_another_table": []
+ },
+ "by_company": {
+  "18660": {
+   "status": "done",
+   "debt_line": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "maturity_bucket": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "covenant": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "24112": {
+   "status": "done",
+   "debt_line": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 1
+   },
+   "maturity_bucket": {
+    "tp": 12,
+    "fp": 0,
+    "fn": 0
+   },
+   "covenant": {
+    "tp": 3,
+    "fp": 1,
+    "fn": 2
+   }
+  },
+  "9067": {
+   "status": "done",
+   "debt_line": {
+    "tp": 18,
+    "fp": 0,
+    "fn": 0
+   },
+   "maturity_bucket": {
+    "tp": 10,
+    "fp": 0,
+    "fn": 0
+   },
+   "covenant": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "25003": {
+   "status": "done",
+   "debt_line": {
+    "tp": 36,
+    "fp": 1,
+    "fn": 22
+   },
+   "maturity_bucket": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 0
+   },
+   "covenant": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "22187": {
+   "status": "done",
+   "debt_line": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 1
+   },
+   "maturity_bucket": {
+    "tp": 0,
+    "fp": 4,
+    "fn": 4
+   },
+   "covenant": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0
+   }
+  }
+ },
+ "not_finished": null,
+ "text_on_the_same_companies": {
+  "score": "0.997",
+  "tables": {
+   "debt_line": {
+    "precision": "1.000",
+    "recall": "0.984",
+    "f1": "0.992"
+   },
+   "maturity_bucket": {
+    "precision": "1.000",
+    "recall": "1.000",
+    "f1": "1.000"
+   },
+   "covenant": {
+    "precision": "1.000",
+    "recall": "1.000",
+    "f1": "1.000"
+   }
+  }
+ },
+ "picture_facts": {
+  "18660": {
+   "debt_line": {
+    "tp": 13,
+    "fp": 0,
+    "fn": 0,
+    "precision": "1.000",
+    "recall": "1.000",
+    "f1": "1.000"
+   },
+   "maturity_bucket": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": "1.000",
+    "recall": "1.000",
+    "f1": "1.000"
+   }
+  }
+ }
+}

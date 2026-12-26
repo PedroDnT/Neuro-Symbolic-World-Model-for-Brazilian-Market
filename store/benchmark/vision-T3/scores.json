@@ -1,0 +1,259 @@
+{
+ "configuration": "vision-T3",
+ "model": "meta/muse-ember-1.1",
+ "companies": 5,
+ "score": "0.984",
+ "tables": {
+  "debt_line": {
+   "precision": "0.996",
+   "recall": "0.953",
+   "f1": "0.973"
+  },
+  "maturity_bucket": {
+   "precision": "1.000",
+   "recall": "1.000",
+   "f1": "1.000"
+  },
+  "covenant": {
+   "precision": "1.000",
+   "recall": "0.960",
+   "f1": "0.978"
+  }
+ },
+ "cost_usd": "0.09442746918",
+ "failures": {
+  "failed_attempts": 0,
+  "calls_not_billed": 0,
+  "refusals": 0,
+  "cut_replies": 0,
+  "failed_second_calls": 0
+ },
+ "hosts": [
+  {
+   "host": "Google",
+   "model": "meta/muse-ember-1.1",
+   "replies": 59
+  },
+  {
+   "host": "Meta",
+   "model": "meta/muse-ember-1.1",
+   "replies": 26
+  }
+ ],
+ "check_stopped": [],
+ "all_items": {
+  "debt_line": {
+   "tp": 96,
+   "fp": 1,
+   "fn": 11,
+   "precision": "0.990",
+   "recall": "0.897",
+   "f1": "0.941"
+  },
+  "maturity_bucket": {
+   "tp": 29,
+   "fp": 0,
+   "fn": 0,
+   "precision": "1.000",
+   "recall": "1.000",
+   "f1": "1.000"
+  },
+  "covenant": {
+   "tp": 15,
+   "fp": 0,
+   "fn": 1,
+   "precision": "1.000",
+   "recall": "0.938",
+   "f1": "0.968"
+  }
+ },
+ "without_empty_companies": {
+  "debt_line": {
+   "companies": 4,
+   "f1": "0.966"
+  },
+  "maturity_bucket": {
+   "companies": 4,
+   "f1": "1.000"
+  },
+  "covenant": {
+   "companies": 4,
+   "f1": "0.972"
+  }
+ },
+ "before_check": {
+  "debt_line": {
+   "pairs": 105,
+   "items": 106,
+   "precision": "0.991"
+  },
+  "maturity_bucket": {
+   "pairs": 29,
+   "items": 29,
+   "precision": "1.000"
+  },
+  "covenant": {
+   "pairs": 16,
+   "items": 16,
+   "precision": "1.000"
+  }
+ },
+ "dropped": {
+  "label_not_on_page": 30,
+  "quote_not_on_page": 49
+ },
+ "wrong_records": {
+  "debt_line": {
+   "wrong_column": 0,
+   "wrong_field": 1
+  },
+  "maturity_bucket": {
+   "wrong_column": 0,
+   "wrong_field": 0
+  }
+ },
+ "strict_sign": 0,
+ "debt_coverage": {
+  "by_company": {
+   "18660": null,
+   "24112": "0.998",
+   "9067": "1.000",
+   "25003": "0.796",
+   "22187": "1.000"
+  },
+  "probably_another_table": []
+ },
+ "by_company": {
+  "18660": {
+   "status": "done",
+   "debt_line": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "maturity_bucket": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "covenant": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "24112": {
+   "status": "done",
+   "debt_line": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 1
+   },
+   "maturity_bucket": {
+    "tp": 12,
+    "fp": 0,
+    "fn": 0
+   },
+   "covenant": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 1
+   }
+  },
+  "9067": {
+   "status": "done",
+   "debt_line": {
+    "tp": 18,
+    "fp": 0,
+    "fn": 0
+   },
+   "maturity_bucket": {
+    "tp": 10,
+    "fp": 0,
+    "fn": 0
+   },
+   "covenant": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "25003": {
+   "status": "done",
+   "debt_line": {
+    "tp": 48,
+    "fp": 1,
+    "fn": 10
+   },
+   "maturity_bucket": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 0
+   },
+   "covenant": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "22187": {
+   "status": "done",
+   "debt_line": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0
+   },
+   "maturity_bucket": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 0
+   },
+   "covenant": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0
+   }
+  }
+ },
+ "not_finished": null,
+ "text_on_the_same_companies": {
+  "score": "0.995",
+  "tables": {
+   "debt_line": {
+    "precision": "1.000",
+    "recall": "0.972",
+    "f1": "0.985"
+   },
+   "maturity_bucket": {
+    "precision": "1.000",
+    "recall": "1.000",
+    "f1": "1.000"
+   },
+   "covenant": {
+    "precision": "1.000",
+    "recall": "1.000",
+    "f1": "1.000"
+   }
+  }
+ },
+ "picture_facts": {
+  "18660": {
+   "debt_line": {
+    "tp": 13,
+    "fp": 0,
+    "fn": 0,
+    "precision": "1.000",
+    "recall": "1.000",
+    "f1": "1.000"
+   },
+   "maturity_bucket": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": "1.000",
+    "recall": "1.000",
+    "f1": "1.000"
+   }
+  }
+ }
+}
