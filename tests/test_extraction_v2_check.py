@@ -373,6 +373,24 @@ def test_declared_units_and_words():
         "thousand", None, "million", "reais", None, None]
 
 
+@pytest.mark.parametrize("words, unit", [
+    ("Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado", "thousand"),
+    ("As cifras foram arredondadas para o \r\nmilhar mais próximo", "thousand"),
+    ("Os valores são arredondados para o milhão mais próximo", "million"),
+])
+def test_a_page_can_declare_its_unit_as_a_rounding(words, unit):
+    assert declared_units(words) == {unit} and unit_named(words) == unit
+    line = "Banco Alfa 5.000 no ano"
+    record = kept([page(line), page(words, 2)], debt(line, "5.000", unit=unit, unit_as_written=words))
+    assert (record.unit_factor, record.unit_basis) == ({"thousand": 1000, "million": 10**6}[unit], "stated")
+    other = "million" if unit == "thousand" else "thousand"
+    refused([page(line), page(words, 2)], debt(line, "5.000", unit=other, unit_as_written=words), "unit_conflict")
+
+
+def test_a_rounding_of_something_else_declares_no_unit():
+    assert declared_units("arredondados para o inteiro mais próximo. Um milhar de clientes, o mais próximo") == set()
+
+
 UNSTATED = {"unit": "not_stated", "unit_as_written": None}
 LINES = "Banco Alfa 500.000 fim\r\nBanco Beta 300.000 fim\r\nBanco Gama 250.000 fim\r\n"
 THREE = [debt(f"Banco {name} {amount} fim", amount, **UNSTATED) for name, amount in (("Alfa", "500.000"), ("Beta", "300.000"), ("Gama", "250.000"))]
@@ -469,6 +487,35 @@ def test_the_indexer_that_the_quote_names_decides(line, amount, wrong, right):
 def test_an_indexer_that_the_quote_does_not_contradict_passes(line, indexer, more):
     currency = "USD" if indexer == "USD" else "BRL"
     assert kept(HEAD + line, debt(line, "2.785.877", indexer=indexer, currency=currency, **more)).indexer == indexer
+
+
+@pytest.mark.parametrize("line, indexer, currency", [
+    ("Outros PRE/IPCA - mar/28 2.785.877", "OTHER", "BRL"),
+    ("FINEP TJLP/PRÉ 0,5% 2.785.877", "OTHER", "BRL"),
+    ("Certificados de Depósitos Interbancários - CDI 16,02% Pós-fixada 2.785.877", "OTHER", "BRL"),
+    ("Cesta de moedas e títulos em US$ indexados a SOFR 2.785.877", "OTHER_FX", None),
+    ("Cesta de moedas e títulos em US$ indexados a SOFR 2.785.877", "USD", "USD"),
+])
+def test_a_line_with_several_indexers_or_a_name_that_looks_like_one(line, indexer, currency):
+    assert kept(HEAD + line, debt(line, "2.785.877", indexer=indexer, currency=currency)).indexer == indexer
+
+
+@pytest.mark.parametrize("line, indexer, currency, swapped", [
+    ("Outros PRE/IPCA - mar/28 2.785.877", "CDI", "BRL", False),
+    ("Empréstimo PRE 4,93% US$ 900.000 2.785.877", "FIXED", "BRL", False),
+    ("Certificados de Depósitos Interbancários - CDI 16,02% 2.785.877", "IPCA", "BRL", False),
+    ("Certificados de Depósitos Interbancários - CDI, 99% do CDI 2.785.877", "OTHER", "BRL", False),
+    ("Certificados de Recebíveis CDI + 1% 2.785.877", "OTHER", "BRL", False),
+    ("Cesta de moedas e títulos em US$ indexados a SOFR 2.785.877", "OTHER_FX", "JPY", False),
+    ("Títulos em US$ indexados a SOFR 2.785.877", "OTHER_FX", None, False),
+    # The indexer is the one that the line prints, also when another page tells the contract before the swap.
+    ("Debêntures 99,48% CDI 2.785.877", "IPCA", "BRL", False),
+    ("Debêntures 99,48% CDI 2.785.877", "IPCA", "BRL", True),
+    ("Debêntures USD + 5,40% 2.785.877", "CDI", "BRL", True),
+])
+def test_an_indexer_that_the_line_contradicts_is_still_refused(line, indexer, currency, swapped):
+    item = debt(line, "2.785.877", indexer=indexer, currency=currency, swapped_to_cdi=swapped)
+    refused(HEAD + line, item, "indexer_mismatch")
 
 
 def test_a_rate_that_the_quote_does_not_print_is_null_and_the_amount_stays():
@@ -644,6 +691,48 @@ def test_a_label_of_another_table_is_refused():
     kept(text, bucket(quote, "2027", "8.000"))
 
 
+BROKEN = HEAD + (
+    "Controladora – 2025\r\nAté Entre um e Acima de\r\num ano dois anos dois anos Total\r\n"
+    "Empréstimos 510 950 1.800 3.260\r\n"
+    "Consolidado – 2025\r\nAté Entre um e Acima de\r\nTotal dos\r\npassivos\r\n"
+    "um ano dois anos dois anos Financeiros\r\n"
+    "Empréstimos 610 1.050 1.900 3.560\r\nBonds 20 - 2.890 2.910\r\nNotas 710 2.050 2.760\r\n"
+)
+
+
+def broken_columns(*amounts, quote=LINE):
+    labels = (("Até um ano", (0, 12)), ("Entre um e dois anos", (12, 24)), ("Acima de dois anos", (24, None)))
+    return [bucket(quote, label, amount, months=months) for (label, months), amount in zip(labels, amounts) if amount]
+
+
+def test_column_headings_that_break_over_2_lines():
+    bonds = broken_columns("20", None, "2.890", quote="Bonds 20 - 2.890 2.910")
+    result = run(BROKEN, broken_columns("610", "1.050", "1.900") + bonds)
+    assert result.drops == []
+    assert sorted((one.period_label, int(one.amount_as_written)) for one in result.records["maturity_bucket"]) == [
+        ("Acima de dois anos", 1900), ("Acima de dois anos", 2890), ("Até um ano", 20), ("Até um ano", 610),
+        ("Entre um e dois anos", 1050)]
+
+
+@pytest.mark.parametrize("items, reason", [
+    (broken_columns("1.050", "1.900", "3.560"), "amount_not_in_quote"),  # shifted by 1 column
+    (broken_columns(None, "610", "1.050"), "amount_not_in_quote"),
+    (broken_columns(None, None, "2.910", quote="Bonds 20 - 2.890 2.910"), "amount_not_in_quote"),  # the total
+    (broken_columns("710", "2.050", quote="Notas 710 2.050 2.760"), "label_mismatch"),  # an empty cell with no dash
+    (broken_columns("510", "950", "1.800", quote="Empréstimos 510 950 1.800 3.260"), "parent_company_line"),
+    ([bucket(LINE, "Entre dois e três anos", "1.050", months=(24, 36))], "label_not_on_page"),
+    ([bucket(LINE, "Acima de um ano", "1.050", months=(12, None))], "label_mismatch"),  # parts that do not go together
+])
+def test_a_wrong_period_below_a_broken_heading_is_refused(items, reason):
+    result = run(BROKEN, items)
+    assert result.records["maturity_bucket"] == [] and set(reasons(result)) == {reason}
+
+
+def test_a_broken_heading_with_other_parts_proves_no_label():
+    for heading in ("Até Acima de\r\num ano dois anos dois anos Total", "Até Entre um e Total\r\num ano dois anos"):
+        refused(f"{HEAD}{heading}\r\n{LINE}", broken_columns(None, "1.050")[0], "label_not_on_page")
+
+
 def test_a_table_of_the_prior_year_is_refused():
     text = COLUMNS + "Até 1 ano De 1 a 3 anos 2024\r\nDebêntures 7.000 8.000 15.000\r\n"
     refused(text, bucket("Debêntures 7.000 8.000 15.000", "Até 1 ano", "7.000", months=(0, 12)), "prior_year_table")
@@ -754,7 +843,7 @@ def test_a_ratio_a_percentage_and_an_amount():
     (covenant("Dívida líquida / EBITDA ≤ 3,50 2,10", "3,50", "3,50"), "level_not_in_quote"),
     (covenant("Dívida líquida / EBITDA ≤ 3,50 2,10", "3,50", comparator=">="), "comparator_mismatch"),
     (covenant("Dívida líquida / EBITDA ≤ 3,50 2,10", "3,50", comparator="<"), "comparator_mismatch"),
-    (covenant("Dívida líquida / EBITDA ≤ 3,50 2,10", "3,50", comparator="not_stated"), "comparator_not_stated"),
+    (covenant("Dívida líquida / EBITDA ≤ 3,50 2,10", "3,50", comparator="not_stated"), "comparator_mismatch"),
     (covenant("Dívida líquida / EBITDA ≤ 3,50 2,10", "3,50", level_unit="percent"), "level_unit_mismatch"),
     (covenant("ICSD ≥ 1,20 0,844", "1,20", "0,84", comparator=">="), "level_not_in_quote"),
     (covenant("ICSD ≥ 1,20 0,844", "1,20", "0,844", comparator=">="), "level_not_a_number"),
@@ -828,6 +917,54 @@ def test_a_direction_that_no_word_gives_is_refused():
 def test_words_that_tell_a_breach_do_not_refuse_the_limit():
     line = "vencimento antecipado caso o índice Dívida líquida/EBITDA seja superior a 3,5x"
     assert kept(line, covenant(line, "3,5")).comparator == "<="
+    refused(line, covenant(line, "3,5", comparator="not_stated"), "comparator_mismatch")
+
+
+@pytest.mark.parametrize("text, quote, level", [
+    ("o índice, cujo limite contratual é de 4,25X. Na data", "índice, cujo limite contratual é de 4,25X", None),
+    ("Cobertura não inferior a 2,0x\r\ntem o limite (nota 15) de 4,25x", "tem o limite (nota 15) de 4,25x", None),
+    ("Índice Limite 2025\r\nCobertura 1,50 2,00\r\nAlavancagem 4,25 3,10\r\n", "Alavancagem 4,25 3,10", "3,10"),
+])
+def test_a_limit_with_no_direction_is_kept_as_not_stated(text, quote, level):
+    record = kept(text, covenant(quote, "4,25", level, comparator="not_stated"))
+    assert (record.comparator, record.threshold) == ("not_stated", Decimal("4.25"))
+    for guess in ("<=", ">="):
+        refused(text, covenant(quote, "4,25", level, comparator=guess), "comparator_not_stated")
+
+
+@pytest.mark.parametrize("text, quote, limit, reason", [
+    ("o limite não deve superar 4,25x", "o limite não deve superar 4,25x", "4,25", "comparator_mismatch"),
+    ("o limite não poderá ser superior a 4,25x do EBITDA", "4,25x do EBITDA", "4,25", "comparator_mismatch"),  # cut
+    ("o limite do índice é de 4,25x no máximo", "o limite do índice é de 4,25x", "4,25", "comparator_mismatch"),
+    ("Índice Limite máximo\r\nAlavancagem 4,25 3,10", "Alavancagem 4,25 3,10", "4,25", "comparator_mismatch"),
+    ("caso exceda o limite de 4,25x", "caso exceda o limite de 4,25x", "4,25", "comparator_mismatch"),
+    ("o índice é de 3,10x e o limite de 4,25x", "o índice é de 3,10x e o limite de 4,25x", "3,10", "limit_not_stated"),
+    ("tem o limite de 4,25x. O descumprimento desse limite importa\r\nO índice é de 3,10x", "O índice é de 3,10x",
+     "3,10", "limit_not_stated"),
+    ("Limite: 4,25x\r\nA alavancagem é de 3,10x", "A alavancagem é de 3,10x", "3,10", "limit_not_stated"),
+])
+def test_a_false_not_stated_is_refused(text, quote, limit, reason):
+    refused(text, covenant(quote, limit, comparator="not_stated"), reason)
+
+
+def test_a_limit_with_a_decimal_point():
+    text = ("Alavancagem Limite: Até 4.75x\r\nCapital de terceiros ≤ 60.5% 48,2%\r\nCobertura ≥ 1.25 no ano\r\n"
+            "Saldo ≤ 7.123x\r\n")
+    assert kept(text, covenant("Alavancagem Limite: Até 4.75x", "4.75")).threshold == Decimal("4.75")
+    percent = kept(text, covenant("Capital de terceiros ≤ 60.5% 48,2%", "60.5", "48,2", level_unit="percent"))
+    assert (percent.threshold, percent.current_level) == (Decimal("60.5"), Decimal("48.2"))
+    for item, reason in (
+        (covenant("Alavancagem Limite: Até 4.75x", "4.75", comparator=">="), "comparator_mismatch"),
+        (covenant("Alavancagem Limite: Até 4.75x", "4.75", comparator="not_stated"), "comparator_mismatch"),
+        (covenant("Alavancagem Limite: Até 4.75x", "4.7"), "threshold_not_in_quote"),
+        (covenant("Alavancagem Limite: Até 4.75x", "4,75"), "threshold_not_in_quote"),
+        (covenant("Alavancagem Limite: Até 4.75x", "4.75", level_unit="percent"), "level_unit_mismatch"),
+        (covenant("Capital de terceiros ≤ 60.5% 48,2%", "60.5", "48.2", level_unit="percent"), "level_not_in_quote"),
+        (covenant("Cobertura ≥ 1.25 no ano", "1.25", comparator=">="), "threshold_not_in_quote"),  # no "x" and no "%"
+        (covenant("Saldo ≤ 7.123x", "7.12"), "threshold_not_in_quote"),
+    ):
+        refused(text, item, reason)
+    refused(HEAD + "Banco Alfa CDI 4.75x", debt("Banco Alfa CDI 4.75x", "4.75"), "amount_not_a_number")
 
 
 def test_a_limit_and_a_level_that_change_places_are_refused():
@@ -866,9 +1003,10 @@ def test_only_reasons_that_the_model_can_fix_go_back():
     text = LIMITS + "relação Dívida Líquida /EBITDA, cujo limite contratual é de 4,25X.\r\n"
     quote = "relação Dívida Líquida /EBITDA, cujo limite contratual é de 4,25X"
     honest, invented = covenant(quote, "4,25", comparator="not_stated"), covenant(quote, "4,25")
-    result = run(text, [honest, invented, bucket("2027 420 310", "2027")])
-    assert reasons(result) == ["no_amount", "comparator_not_stated", "comparator_not_stated"]
-    assert [drop.item["comparator"] for drop in result.fixable(1)] == ["<="]
+    result = run(text, [invented, bucket("2027 420 310", "2027")], [honest])
+    assert reasons(result) == ["no_amount", "comparator_not_stated"]
+    assert [drop.reason for drop in result.fixable(1)] == ["comparator_not_stated"]
+    assert [record.comparator for record in result.records["covenant"]] == ["not_stated"]  # the retry is right
     assert REASONS["no_amount"] is False
 
 

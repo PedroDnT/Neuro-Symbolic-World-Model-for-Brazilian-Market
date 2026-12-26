@@ -150,7 +150,7 @@ def test_the_retry_gets_the_reasons_and_adds_the_corrected_item(work):
     first, retry = (body["messages"][1]["content"] for body in endpoint.requests)
     assert retry.startswith(first)
     assert "amount_not_in_quote" in retry and "305.000" in retry and "quote_not_on_page" in retry
-    assert "comparator_not_stated" not in retry  # the model cannot fix it
+    assert "no_amount" not in retry  # the model cannot fix it
     raw = work.raw()
     assert [call["cost_usd"] for call in raw["calls"]] == ["0.01", "0.004"]
     run = next(one for one in work.lines("extraction_run") if one["cd_cvm"] == make.COMPANY)
@@ -172,7 +172,7 @@ def test_a_retry_that_fails_keeps_the_facts_of_the_first_reply(work, answer):
     endpoint = Endpoint(lambda body, number: answer() if is_retry(body) else make.completion(make.FIRST))
     assert work.run(endpoint=endpoint) == 0
     report = work.report()
-    assert report["status"] == "ok" and report["kept"] == {"debt_line": 3, "maturity_bucket": 7, "covenant": 3}
+    assert report["status"] == "ok" and report["kept"] == {"debt_line": 3, "maturity_bucket": 7, "covenant": 4}
     assert report["calls"] == 2
 
 

@@ -280,7 +280,8 @@ class CovenantRecord(FactRecord):
         "net_debt_to_ebitda", "ebitda_to_interest", "current_ratio", "debt_to_equity", "equity", "cash", "other"
     ]
     metric_as_written: Text
-    comparator: Literal["<=", "<", ">=", ">"]
+    # not_stated: the note prints a limit and no word that says which side complies. Never assume a direction.
+    comparator: Literal["<=", "<", ">=", ">", "not_stated"]
     threshold: Level
     current_level: Optional[Level]
     level_unit: Literal["times", "percent", "reais"]

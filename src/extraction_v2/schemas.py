@@ -34,13 +34,16 @@ Amounts (debt line, maturity bucket)
 DebtLineItem -> DebtLineRecord
     indexer, currency, swapped_to_cdi, lender, instrument    the same field. The record refuses a currency that
                           does not agree with the indexer: drop. When the quote names exactly 1 indexer, another one
-                          is dropped, except a foreign currency beside "pré-fixado" or beside the CDI after a swap.
+                          is dropped, except a foreign currency beside "pré-fixado" or beside the CDI after a swap,
+                          an indexer in reais when the quote also prints the swap, OTHER for "PRE/IPCA" and for a
+                          certificate named "CDI", and OTHER_FX with no currency for a "cesta de moedas".
     stated_rate           the same field when the quote prints it as 1 piece. Else null, with a warning: a rate that
                           only a footnote or a heading prints does not cost the line its amount.
     a negative amount     drop: it is a deduction, not a debt.
 
 MaturityBucketItem -> MaturityBucketRecord
-    period_label, period_basis, amount_basis    the same field. The label must be on the page.
+    period_label, period_basis, amount_basis    the same field. The label must be on the page, in 1
+                          piece or as a column heading over 2 lines (PageText.broken_headings in check.py).
     first_year, last_year    calendar only: int of the 4 digits, which must be in the label. For a label such as
                           "Após 2029", starts_after_first_year is true and the record's first_year is the printed
                           year + 1. No first_year: drop.
@@ -58,10 +61,11 @@ MaturityBucketItem -> MaturityBucketRecord
 
 CovenantItem -> CovenantRecord
     metric, metric_as_written, level_unit, test_frequency, instrument, compliance_status    the same field.
-    comparator            the same field. "not_stated": drop, because the record needs a direction. Drop also when
-                          neither the quote nor the lines above it print a direction word or sign, and when they say
-                          the other direction. A printed sign must be the same one; words do not tell < from <=.
-    threshold             parse_number, and it must be a number of the quote.
+    comparator            the same field. Drop when neither the quote nor the lines above it print a direction word or
+                          sign, and when they say the other direction. A printed sign must be the same one; words do
+                          not tell < from <=. "not_stated" is kept when the page prints the limit and no direction. It
+                          is dropped when the page prints one, and when no word such as "limite" shows the limit.
+    threshold             parse_level, and it must be a number of the quote.
     current_level         the same, or null.
     times, percent        threshold and current_level are the parsed numbers (60 for "60%"). unit is null, and so
                           are threshold_as_written, current_level_as_written, unit_factor and unit_basis.
@@ -73,14 +77,14 @@ from __future__ import annotations
 
 import re
 from decimal import Decimal
-from typing import Literal, Optional, get_args
+from typing import Literal, Optional
 
 from pydantic import BaseModel, ConfigDict, Field
 
 from src.warehouse.records import CovenantRecord, DebtLineRecord, MaturityBucketRecord
 
 # Change it with every change of INSTRUCTIONS or of the schema. A test pins the hash of both.
-PROMPT_VERSION = "debt-v2.3"
+PROMPT_VERSION = "debt-v2.4"
 
 # The closed lists of the warehouse, taken from its contracts so that they cannot drift.
 Indexer = DebtLineRecord.model_fields["indexer"].annotation
@@ -90,7 +94,7 @@ Metric = CovenantRecord.model_fields["metric"].annotation
 LevelUnit = CovenantRecord.model_fields["level_unit"].annotation
 TestFrequency = CovenantRecord.model_fields["test_frequency"].annotation
 ComplianceStatus = CovenantRecord.model_fields["compliance_status"].annotation
-Comparator = Literal[(*get_args(CovenantRecord.model_fields["comparator"].annotation), "not_stated")]
+Comparator = CovenantRecord.model_fields["comparator"].annotation
 
 Unit = Literal["reais", "thousand", "million", "billion", "not_stated"]
 UNIT_FACTORS = {"reais": 1, "thousand": 1_000, "million": 1_000_000, "billion": 1_000_000_000}
@@ -120,7 +124,7 @@ class DebtLineItem(Item):
         description="Interest rate of this line exactly as printed. Null when not given, or when the page prints "
         "only an average rate"
     )
-    indexer: Indexer = Field(description="What moves the cost of the debt before any swap")
+    indexer: Indexer = Field(description="What moves the cost of the debt, as the line prints it")
     currency: Optional[str] = Field(
         description="ISO code of the currency of the debt: BRL, USD, EUR, JPY. Null only for OTHER_FX with no "
         "named currency"
@@ -222,7 +226,8 @@ Debt lines (loans, financing, debentures, notes, bonds: "empréstimos, financiam
     year; guarantees; derivatives and effects of hedge; deductions such as "custo de captação" or
     "ajuste a valor presente"; loans with related parties ("mútuo") that only another note shows; and a debt
     that only a sentence names, with no line in a table.
-12. indexer is the contract indexer, before any swap. Take it from the line or from the heading above it.
+12. indexer is the one printed in the line or in the heading above it, before any swap. When a note says that the
+    printed rates already include the swaps, still give the printed one, and swapped_to_cdi is false.
     For debt in reais: CDI (also "DI", "99% do CDI"), SELIC, IPCA, TJLP_TLP ("TJLP", "TLP", "URTJLP"),
     FIXED ("pré-fixado", or only a rate in percent), OTHER ("TR", "IGP-M", several indexers in 1 line, or
     an indexer that the pages do not give). For debt in a foreign currency use the currency and never the
@@ -282,7 +287,7 @@ Financial covenants ("covenants", "cláusulas restritivas", "índices financeiro
 26. comparator comes only from words or signs of the note: "não superior a", "menor ou igual a", "limite
     máximo" and "≤" are <=; "não inferior a", "igual ou superior a", "limite mínimo" and "≥" are >=;
     "inferior a" is <; "superior a" is >. When no word gives the direction, as in "o limite contratual é de
-    4,25x", use not_stated. Never deduce it from the type of the ratio. The quote holds these words or
+    4,25x", give the item with not_stated. Never deduce it from the type of the ratio. The quote holds these words or
     signs too, unless only a heading prints them.
 27. threshold and current_level are copied without "x", "%" or "R$". level_unit is times ("3,5x", or a ratio
     with no sign), percent ("%") or reais. For "3,0:1,0" copy "3,0". For reais, unit and unit_as_written
@@ -301,6 +306,7 @@ Financial covenants ("covenants", "cláusulas restritivas", "índices financeiro
 MINUS_SIGNS = "-\u2212\u2010\u2011\u2012\u2013\u2014"
 # 1.234.567 or 1234567, with an optional decimal part that does not have exactly 3 digits.
 BRAZILIAN_NUMBER = re.compile(r"(?:[1-9][0-9]{0,2}(?:\.[0-9]{3})+|0|[1-9][0-9]*)(?:,(?![0-9]{3}\Z)[0-9]+)?")
+POINT_LEVEL = re.compile(r"(?:0|[1-9][0-9]{0,2})\.[0-9]{1,2}")  # "4.75", but not "1.234"
 
 
 def parse_number(text: str) -> Decimal:
@@ -334,3 +340,16 @@ def parse_number(text: str) -> Decimal:
         raise ValueError(f"not a clear number in Brazilian format: {text!r}")
     value = Decimal(body.replace(".", "").replace(",", "."))
     return -value if negative and value else value
+
+
+def has_point(text: str) -> bool:
+    """True for a level printed with a decimal point: "4.75", also with "x" or "%" after it."""
+    return isinstance(text, str) and bool(POINT_LEVEL.fullmatch(re.sub(r"\s*[xX%]$", "", text.strip())))
+
+
+def parse_level(text: str) -> Decimal:
+    """parse_number for the limit or the level of a covenant, which can have a decimal point: "4.75" is 4.75.
+
+    check.py accepts a point only when the page prints "x" or "%" after the number.
+    """
+    return Decimal(re.sub(r"\s*[xX%]$", "", text.strip())) if has_point(text) else parse_number(text)

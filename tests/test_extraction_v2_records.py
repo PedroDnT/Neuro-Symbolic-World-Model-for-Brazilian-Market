@@ -65,7 +65,7 @@ def test_the_page_records_name_the_text_that_was_read():
 
 def test_the_dropped_items_are_named_and_not_written():
     dropped = json.loads((FIXTURES / "dropped.json").read_text(encoding="utf-8"))
-    assert {one["reason"] for one in dropped} == {"amount_not_in_quote", "quote_not_on_page", "comparator_not_stated"}
+    assert {one["reason"] for one in dropped} == {"amount_not_in_quote", "quote_not_on_page", "no_amount"}
     assert all(one["reason"] in REASONS and one["detail"] and one["item"]["quote"] for one in dropped)
     assert not any("Gama" in record["quote"] or record.get("amount_as_written") == "305000" for _, record in FACTS)
 

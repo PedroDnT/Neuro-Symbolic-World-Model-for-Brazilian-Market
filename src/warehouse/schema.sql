@@ -98,7 +98,7 @@ COMMENT ON COLUMN debt_line.id_doc IS 'The CVM identifier of the document that r
 COMMENT ON COLUMN debt_line.page IS 'The page of the document where the quote was read, where 1 is the first page of the file.';
 COMMENT ON COLUMN debt_line.run_id IS 'The extraction run that read the line.';
 COMMENT ON COLUMN debt_line.occurrence IS '1 for almost every line. 2 or more when the same page really prints the same line again, so that two equal lines both count.';
-COMMENT ON COLUMN debt_line.indexer IS 'What moves the cost or the balance of the debt: CDI, SELIC, IPCA, TJLP_TLP, FIXED or OTHER for debt in reais; USD, EUR or OTHER_FX for debt in a foreign currency, whatever its rate. The line is FX debt when the indexer is USD, EUR or OTHER_FX and swapped_to_cdi is false.';
+COMMENT ON COLUMN debt_line.indexer IS 'What moves the cost or the balance of the debt: CDI, SELIC, IPCA, TJLP_TLP, FIXED or OTHER for debt in reais; USD, EUR or OTHER_FX for debt in a foreign currency, whatever its rate. It is the indexer that the document prints in the line, also when a note says that the printed rates already include swaps. The line is FX debt when the indexer is USD, EUR or OTHER_FX and swapped_to_cdi is false.';
 COMMENT ON COLUMN debt_line.currency IS 'The currency in which the debt is owed, as an ISO 4217 code such as BRL, USD, EUR or JPY; amounts are in reais in every case. Null only when the indexer is OTHER_FX and the document does not name the currency.';
 COMMENT ON COLUMN debt_line.amount_brl IS 'The balance of the line in reais (R$ 1, not thousands), equal to amount_as_written times unit_factor. 0 is a reported balance of zero; null means that the document gives no amount for the line.';
 COMMENT ON COLUMN debt_line.amount_as_written IS 'The number that the document prints for the balance, before the unit factor. Null when the document gives no amount.';
@@ -169,7 +169,7 @@ CREATE TABLE covenant (
         CHECK (metric IN ('net_debt_to_ebitda', 'ebitda_to_interest', 'current_ratio', 'debt_to_equity', 'equity',
                           'cash', 'other')),
     metric_as_written VARCHAR NOT NULL,
-    comparator VARCHAR NOT NULL CHECK (comparator IN ('<=', '<', '>=', '>')),
+    comparator VARCHAR NOT NULL CHECK (comparator IN ('<=', '<', '>=', '>', 'not_stated')),
     threshold DECIMAL(18, 6) NOT NULL,
     current_level DECIMAL(18, 6),
     level_unit VARCHAR NOT NULL CHECK (level_unit IN ('times', 'percent', 'reais')),
@@ -201,7 +201,7 @@ COMMENT ON COLUMN covenant.run_id IS 'The extraction run that read the covenant.
 COMMENT ON COLUMN covenant.occurrence IS '1 for almost every covenant. 2 or more when the same page really prints the same line again, so that two equal lines both count.';
 COMMENT ON COLUMN covenant.metric IS 'What is tested: a ratio (net_debt_to_ebitda, ebitda_to_interest, current_ratio, debt_to_equity), an amount in reais (equity, which is patrimônio líquido, or cash, which is caixa e equivalentes), or other for any different ratio or amount, which metric_as_written then names. A minimum equity is equity with the comparator >=.';
 COMMENT ON COLUMN covenant.metric_as_written IS 'The name of the ratio or amount exactly as the document writes it, for example Dívida Líquida/EBITDA Ajustado. Definitions differ between contracts.';
-COMMENT ON COLUMN covenant.comparator IS 'How the ratio or amount must stand against the threshold for the company to comply: <=, <, >= or >. For example <= with a threshold of 3.5 means at most 3.5.';
+COMMENT ON COLUMN covenant.comparator IS 'How the ratio or amount must stand against the threshold for the company to comply: <=, <, >=, > or not_stated. For example <= with a threshold of 3.5 means at most 3.5. not_stated means that the document prints a limit and no word that says which side complies: never assume a direction, and leave such a row out of any test of current_level against threshold.';
 COMMENT ON COLUMN covenant.threshold IS 'The limit of the ratio or amount, in the unit that level_unit gives. A limit in reais is in R$ 1, not thousands, equal to threshold_as_written times unit_factor.';
 COMMENT ON COLUMN covenant.current_level IS 'The level of the ratio or amount that the company reports in the document, in the unit that level_unit gives; it can be negative, for example with net cash. Null when the document does not state it, or states it in another unit than the limit.';
 COMMENT ON COLUMN covenant.level_unit IS 'The unit of threshold and current_level: times (3.5 means 3.5 to 1), percent (60 means 60 %) or reais (50000000 means R$ 50 million). Never compare or average levels of different units.';
