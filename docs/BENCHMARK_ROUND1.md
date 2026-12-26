@@ -162,7 +162,10 @@ The score of a model is the average of its 3 table values: debt lines, maturity 
 Averages use exact fractions. Only the score and the covenant F1 are rounded, at the end, to 3
 decimals (half goes up).
 
-**The winner is the text configuration with the highest score.** When 2 scores are equal after the
+**The winner is the text configuration with the highest score, when this score is at least 0.800.**
+The owner accepted this minimum on 2026-12-26, before any run. When no finished configuration reaches
+0.800, there is no winner: the owner decides, for example to test a larger model under a new rule.
+The minimum does not change the order, the best 2 for the vision runs, or the report. When 2 scores are equal after the
 rounding:
 
 1. the higher covenant F1 (3 decimals) wins,
@@ -250,7 +253,7 @@ does not change the winner. A new rule needs a new document and a new directory.
 | The request accepts only hosts at or under the list price | A model can have no host for some time |
 | An empty table counts 1 when the model gives nothing | A table with many empty companies has high values for all models. Section 6 shows the scores without them |
 | `other` covenants are compared without their name | 2 different covenants with the same limit look the same |
-| The rule finds the best of 4 | It does not say that the best one is good enough |
+| The minimum score of 0.800 is a choice of the owner, with no earlier run to set it | A winner is good enough by this choice, not by a measured need of the next steps |
 
 ## Result
 
