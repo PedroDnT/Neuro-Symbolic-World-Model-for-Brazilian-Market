@@ -1,18 +1,18 @@
 {
- "A_sha256": "3e4ba636bb3fac7eaea8cf1d1c2f75448e3f95773aa7cb3a40ee9121da77bfc6",
- "B_sha256": "b65bfa5da1eb6430b9a5bab8f8e06de70e04b02375e8c27cf358f5569cfd8ed7",
+ "A_sha256": "a471c9b7d8238679b1d0077d58f66551c356bc9e30630c899651a71bbaadfb73",
+ "B_sha256": "b0e2c44b529e11216b76b5b1c71af45e9fe822afdb0808dd401e6ec19c4bedc3",
  "cd_cvm": 12653,
  "company": "KLABIN S.A.",
  "id_doc": 154693,
  "agreed": [
   {
-   "id": "12653-debt_line-7b3f2220bd93",
+   "id": "12653-debt_line-8393fc676f24",
    "table": "debt_line",
    "A": {
     "index": 0,
     "values": {
      "amount": "2825207000",
-     "indexer": "IPCA"
+     "indexer": "CDI"
     },
     "item": {
      "note": "Table 18.1 is the only one with a balance by line; its rates are after swaps (footnote (i)). IPCA is my reading of the contract indexer: only this line has the mark (ii) for fair value, and note 28.4.1 (page 99) says that the debt of the IPCA to CDI swap program is at fair value. No page prints IPCA beside this line; the line prints CDI.",
@@ -22,9 +22,9 @@
      "instrument": "BNDES - Projeto Puma II",
      "lender": "BNDES",
      "stated_rate": "74,91% CDI",
-     "indexer": "IPCA",
+     "indexer": "CDI",
      "currency": "BRL",
-     "swapped_to_cdi": true,
+     "swapped_to_cdi": false,
      "amounts": [
       "2.825.207"
      ],
@@ -36,7 +36,7 @@
     "index": 0,
     "values": {
      "amount": "2825207000",
-     "indexer": "IPCA"
+     "indexer": "CDI"
     },
     "item": {
      "note": "The row prints 74,91% CDI, but footnote (i) says that the printed rates include the swaps, and page 91 shows the same 2.825.207 as 'Swap taxa de juros', CDI. IPCA is read from page 99 (IPCA debt swapped to CDI and moved to fair value in note 18.1) with footnote (ii) of this row, 'Mensurado a valor justo'; no sentence names the contract indexer of this row, so CDI is the other possible reading.",
@@ -46,9 +46,9 @@
      "instrument": "BNDES - Projeto Puma II",
      "lender": "BNDES",
      "stated_rate": "74,91% CDI",
-     "indexer": "IPCA",
+     "indexer": "CDI",
      "currency": "BRL",
-     "swapped_to_cdi": true,
+     "swapped_to_cdi": false,
      "amounts": [
       "2.825.207"
      ],
@@ -162,13 +162,13 @@
    }
   },
   {
-   "id": "12653-debt_line-511738559ee9",
+   "id": "12653-debt_line-d7de63e8c622",
    "table": "debt_line",
    "A": {
     "index": 3,
     "values": {
      "amount": "1624537000",
-     "indexer": "IPCA"
+     "indexer": "CDI"
     },
     "item": {
      "note": "The line prints the rate after the swap (footnote (i)). Page 60: the 15ª emissão is contracted at IPCA + 6,05% and swapped to 99,48% do CDI.",
@@ -178,9 +178,9 @@
      "instrument": "Debêntures",
      "lender": null,
      "stated_rate": "99,48% CDI",
-     "indexer": "IPCA",
+     "indexer": "CDI",
      "currency": "BRL",
-     "swapped_to_cdi": true,
+     "swapped_to_cdi": false,
      "amounts": [
       "1.624.537"
      ],
@@ -192,7 +192,7 @@
     "index": 3,
     "values": {
      "amount": "1624537000",
-     "indexer": "IPCA"
+     "indexer": "CDI"
     },
     "item": {
      "note": "The row prints the rate after the swap (footnote (i)). Page 60 gives the contract of this 15th issue: IPCA + 6,05%, swapped to 99,48% of CDI.",
@@ -202,11 +202,63 @@
      "instrument": "Debêntures",
      "lender": null,
      "stated_rate": "99,48% CDI",
-     "indexer": "IPCA",
+     "indexer": "CDI",
      "currency": "BRL",
-     "swapped_to_cdi": true,
+     "swapped_to_cdi": false,
      "amounts": [
       "1.624.537"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "12653-debt_line-be7ee1a87908",
+   "table": "debt_line",
+   "A": {
+    "index": 11,
+    "values": {
+     "amount": "1543157000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": "The check refuses the contract indexer (rule 12: before any swap). Page 61: the 1st series is 95,50% CDI and the 2nd is contracted at IPCA + 7,1596% and swapped to 93,86% CDI. So the line holds 2 contract indexers. The indexer after the swap would pass, but it would be a changed answer.",
+     "picture_only": false,
+     "page": 57,
+     "quote": "CPR 95,5% CDI e 93,86% CDI 38.974 1.504.183 1.543.157 - - -",
+     "instrument": "CPR",
+     "lender": null,
+     "stated_rate": "95,5% CDI e 93,86% CDI",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.543.157"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 10,
+    "values": {
+     "amount": "1543157000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": "Page 61: the 1st series (R$ 300.000) is 95,50% CDI and the 2nd (R$ 1.200.000) is IPCA + 7,1596%, swapped to 93,86% CDI. So the line has 2 contract indexers (OTHER), and the swap covers only a part of it. By the printed row alone the answer would be CDI. Footnote (i) of the table says that the printed rates include the swaps, and rule 12 asks for the contract indexer before any swap. The check refuses it (indexer_mismatch, the quote names 1 other indexer).",
+     "picture_only": false,
+     "page": 57,
+     "quote": "CPR 95,5% CDI e 93,86% CDI 38.974 1.504.183 1.543.157",
+     "instrument": "CPR",
+     "lender": null,
+     "stated_rate": "95,5% CDI e 93,86% CDI",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.543.157"
      ],
      "unit": "thousand",
      "unit_as_written": "em milhares de reais"
@@ -259,6 +311,110 @@
      "swapped_to_cdi": false,
      "amounts": [
       "2.348.279"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "12653-debt_line-749b1fdf5173",
+   "table": "debt_line",
+   "A": {
+    "index": 10,
+    "values": {
+     "amount": "2208067000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": "The check refuses the contract indexer (rule 12: before any swap). Page 61: a contract of R$ 2.000.000 with a swap to dollar; the cost of US$ + 5,13% is after the swap, and no page gives the contract indexer, so it is OTHER in BRL. The indexer after the swap would pass, but it would be a changed answer.",
+     "picture_only": false,
+     "page": 57,
+     "quote": "CCB Rural USD + 5,13% 208.067 2.000.000 2.208.067 - - -",
+     "instrument": "CCB Rural",
+     "lender": null,
+     "stated_rate": "USD + 5,13%",
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.208.067"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 11,
+    "values": {
+     "amount": "2208067000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": "Page 61: the CCB is a contract of R$ 2.000.000 with a swap to dollars; USD + 5,13% is the cost after the swap. The pages do not give the contract indexer in reais (OTHER). By the printed row alone the answer would be USD. Footnote (i) of the table says that the printed rates include the swaps, and rule 12 asks for the contract indexer before any swap. The check refuses it (indexer_mismatch, the quote names 1 other indexer).",
+     "picture_only": false,
+     "page": 57,
+     "quote": "CCB Rural USD + 5,13% 208.067 2.000.000 2.208.067",
+     "instrument": "CCB Rural",
+     "lender": null,
+     "stated_rate": "USD + 5,13%",
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.208.067"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "12653-debt_line-bfda98109782",
+   "table": "debt_line",
+   "A": {
+    "index": 12,
+    "values": {
+     "amount": "1045885000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": "The check refuses the contract indexer (rule 12: before any swap). Page 60: the 12ª emissão is contracted in reais at 114,65% do CDI and swapped to US$ + 5,40%. The line prints the rate after the swap. The indexer after the swap would pass, but it would be a changed answer.",
+     "picture_only": false,
+     "page": 57,
+     "quote": "Debêntures USD + 5,40% 45.885 1.000.000 1.045.885 34.994 1.000.000 1.034.994",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "USD + 5,40%",
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.045.885"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 12,
+    "values": {
+     "amount": "1045885000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": "Page 60: the 12th issue, R$ 1.000.000, pays 114,65% of CDI; the swap turns it into US$ + 5,40%. The contract indexer is CDI, in reais. By the printed row alone the answer would be USD. Footnote (i) of the table says that the printed rates include the swaps, and rule 12 asks for the contract indexer before any swap. The check refuses it (indexer_mismatch, the quote names 1 other indexer).",
+     "picture_only": false,
+     "page": 57,
+     "quote": "Debêntures USD + 5,40% 45.885 1.000.000 1.045.885",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "USD + 5,40%",
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.045.885"
      ],
      "unit": "thousand",
      "unit_as_written": "em milhares de reais"
@@ -363,6 +519,58 @@
      "swapped_to_cdi": false,
      "amounts": [
       "2.318.867"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "12653-debt_line-e7f3bca55ef9",
+   "table": "debt_line",
+   "A": {
+    "index": 13,
+    "values": {
+     "amount": "5450119000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": "The check refuses the contract indexer (rule 12: before any swap). Page 59: these CRA are contracted at IPCA + a spread and swapped from IPCA to US$. The line prints the rate after the swap. The indexer after the swap would pass, but it would be a changed answer.",
+     "picture_only": false,
+     "page": 57,
+     "quote": "CRA vinculado a debêntures USD + 2,45% a USD + 5,20% 90.129 5.359.989 5.450.119 101.329 5.146.926 5.248.255",
+     "instrument": "CRA vinculado a debêntures",
+     "lender": null,
+     "stated_rate": "USD + 2,45% a USD + 5,20%",
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "5.450.119"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 13,
+    "values": {
+     "amount": "5450119000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": "Page 59: these CRA pay IPCA + 3,5% to 6,7694% and the swaps replace IPCA by US$. The contract indexer is IPCA, in reais. By the printed row alone the answer would be USD. Footnote (i) of the table says that the printed rates include the swaps, and rule 12 asks for the contract indexer before any swap. The check refuses it (indexer_mismatch, the quote names 1 other indexer).",
+     "picture_only": false,
+     "page": 57,
+     "quote": "CRA vinculado a debêntures USD + 2,45% a USD + 5,20% 90.129 5.359.989 5.450.119",
+     "instrument": "CRA vinculado a debêntures",
+     "lender": null,
+     "stated_rate": "USD + 2,45% a USD + 5,20%",
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "5.450.119"
      ],
      "unit": "thousand",
      "unit_as_written": "em milhares de reais"

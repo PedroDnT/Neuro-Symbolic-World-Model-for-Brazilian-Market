@@ -1,6 +1,6 @@
 {
- "A_sha256": "e428c3a3727e8d31051b09717cca17c36f152d2e2905d48dd1bb67db98691e0d",
- "B_sha256": "22b9684ec8ba575549b08bccec28248ef0d75960f09199a8bd13e117af3dfa8b",
+ "A_sha256": "c057259cf3231484fb5802af0a6418956e194827287b7f050eedfbdb44277ff7",
+ "B_sha256": "c6d4b769f60f746cb2d5d91a6394b41e852704d08993fb2febed350ed8580b82",
  "cd_cvm": 4820,
  "company": "BRASKEM S.A.",
  "id_doc": 155756,
@@ -1938,6 +1938,502 @@
      "includes_leases": false,
      "amounts": [
       "1.732"
+     ],
+     "printed_as_outflow": false,
+     "unit": "million",
+     "unit_as_written": "Valores expressos em milhões de Reais"
+    }
+   }
+  },
+  {
+   "id": "4820-maturity_bucket-1b1376f5525b",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 12,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 0-12",
+     "amount": "13677000000"
+    },
+    "item": {
+     "note": "The check refuses it (label_not_on_page): the text layer mixes the 2 lines of the column headings (\"Até Entre um e Entre dois e Acima de / um ano dois anos cinco anos cinco anos\"), so no label is printed in 1 piece. The amounts, periods and basis are right: first table of page 68, the contractual maturities.",
+     "picture_only": false,
+     "page": 68,
+     "quote": "Financiamentos e debêntures 13.677 2.876 26.295 32.989 75.837",
+     "period_label": "Até um ano",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 0,
+     "to_months": 12,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "13.677"
+     ],
+     "printed_as_outflow": false,
+     "unit": "million",
+     "unit_as_written": "Valores expressos em milhões de Reais"
+    }
+   },
+   "B": {
+    "index": 12,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 0-12",
+     "amount": "13677000000"
+    },
+    "item": {
+     "note": "The page prints this row in 2 tables with the same amounts. Interest is deducted below ('Juros descontados para valor presente'), so the amounts are undiscounted.",
+     "picture_only": false,
+     "page": 68,
+     "quote": "Financiamentos e debêntures 13.677 2.876 26.295 32.989 75.837",
+     "period_label": "Até um ano",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 0,
+     "to_months": 12,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "13.677"
+     ],
+     "printed_as_outflow": false,
+     "unit": "million",
+     "unit_as_written": "Valores expressos em milhões de Reais"
+    }
+   }
+  },
+  {
+   "id": "4820-maturity_bucket-0f05a5da466d",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 13,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 12-24",
+     "amount": "2876000000"
+    },
+    "item": {
+     "note": "The check refuses it (label_not_on_page): the text layer mixes the 2 lines of the column headings (\"Até Entre um e Entre dois e Acima de / um ano dois anos cinco anos cinco anos\"), so no label is printed in 1 piece. The amounts, periods and basis are right: first table of page 68, the contractual maturities.",
+     "picture_only": false,
+     "page": 68,
+     "quote": "Financiamentos e debêntures 13.677 2.876 26.295 32.989 75.837",
+     "period_label": "Entre um e dois anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 12,
+     "to_months": 24,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "2.876"
+     ],
+     "printed_as_outflow": false,
+     "unit": "million",
+     "unit_as_written": "Valores expressos em milhões de Reais"
+    }
+   },
+   "B": {
+    "index": 13,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 12-24",
+     "amount": "2876000000"
+    },
+    "item": {
+     "note": "The page proves the item (first table of note 18.5), but check refuses it (label_not_on_page): the column heading is broken over 2 lines, so the text layer does not print the label in 1 piece.",
+     "picture_only": false,
+     "page": 68,
+     "quote": "Financiamentos e debêntures 13.677 2.876 26.295 32.989 75.837",
+     "period_label": "Entre um e dois anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 12,
+     "to_months": 24,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "2.876"
+     ],
+     "printed_as_outflow": false,
+     "unit": "million",
+     "unit_as_written": "Valores expressos em milhões de Reais"
+    }
+   }
+  },
+  {
+   "id": "4820-maturity_bucket-1df1b783dd45",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 14,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 24-60",
+     "amount": "26295000000"
+    },
+    "item": {
+     "note": "The check refuses it (label_not_on_page): the text layer mixes the 2 lines of the column headings (\"Até Entre um e Entre dois e Acima de / um ano dois anos cinco anos cinco anos\"), so no label is printed in 1 piece. The amounts, periods and basis are right: first table of page 68, the contractual maturities.",
+     "picture_only": false,
+     "page": 68,
+     "quote": "Financiamentos e debêntures 13.677 2.876 26.295 32.989 75.837",
+     "period_label": "Entre dois e cinco anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 24,
+     "to_months": 60,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "26.295"
+     ],
+     "printed_as_outflow": false,
+     "unit": "million",
+     "unit_as_written": "Valores expressos em milhões de Reais"
+    }
+   },
+   "B": {
+    "index": 14,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 24-60",
+     "amount": "26295000000"
+    },
+    "item": {
+     "note": "The page proves the item (first table of note 18.5), but check refuses it (label_not_on_page): the column heading is broken over 2 lines, so the text layer does not print the label in 1 piece.",
+     "picture_only": false,
+     "page": 68,
+     "quote": "Financiamentos e debêntures 13.677 2.876 26.295 32.989 75.837",
+     "period_label": "Entre dois e cinco anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 24,
+     "to_months": 60,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "26.295"
+     ],
+     "printed_as_outflow": false,
+     "unit": "million",
+     "unit_as_written": "Valores expressos em milhões de Reais"
+    }
+   }
+  },
+  {
+   "id": "4820-maturity_bucket-f4853b3f5a58",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 15,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 60-",
+     "amount": "32989000000"
+    },
+    "item": {
+     "note": "The check refuses it (label_not_on_page): the text layer mixes the 2 lines of the column headings (\"Até Entre um e Entre dois e Acima de / um ano dois anos cinco anos cinco anos\"), so no label is printed in 1 piece. The amounts, periods and basis are right: first table of page 68, the contractual maturities.",
+     "picture_only": false,
+     "page": 68,
+     "quote": "Financiamentos e debêntures 13.677 2.876 26.295 32.989 75.837",
+     "period_label": "Acima de cinco anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 60,
+     "to_months": null,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "32.989"
+     ],
+     "printed_as_outflow": false,
+     "unit": "million",
+     "unit_as_written": "Valores expressos em milhões de Reais"
+    }
+   },
+   "B": {
+    "index": 15,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 60-",
+     "amount": "32989000000"
+    },
+    "item": {
+     "note": "The page proves the item (first table of note 18.5), but check refuses it (label_not_on_page): the column heading is broken over 2 lines, so the text layer does not print the label in 1 piece.",
+     "picture_only": false,
+     "page": 68,
+     "quote": "Financiamentos e debêntures 13.677 2.876 26.295 32.989 75.837",
+     "period_label": "Acima de cinco anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 60,
+     "to_months": null,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "32.989"
+     ],
+     "printed_as_outflow": false,
+     "unit": "million",
+     "unit_as_written": "Valores expressos em milhões de Reais"
+    }
+   }
+  },
+  {
+   "id": "4820-maturity_bucket-ca1372d7bd86",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 16,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 0-12",
+     "amount": "972000000"
+    },
+    "item": {
+     "note": "The check refuses it (label_not_on_page): the text layer mixes the 2 lines of the column headings (\"Até Entre um e Entre dois e Acima de / um ano dois anos cinco anos cinco anos\"), so no label is printed in 1 piece. The amounts, periods and basis are right: first table of page 68, the contractual maturities.",
+     "picture_only": false,
+     "page": 68,
+     "quote": "Financiamentos Braskem Idesa 972 187 11.495 10.416 23.070",
+     "period_label": "Até um ano",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 0,
+     "to_months": 12,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "972"
+     ],
+     "printed_as_outflow": false,
+     "unit": "million",
+     "unit_as_written": "Valores expressos em milhões de Reais"
+    }
+   },
+   "B": {
+    "index": 16,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 0-12",
+     "amount": "972000000"
+    },
+    "item": {
+     "note": "A second table on the page, for the hypothesis that the holders ask for early payment, prints 20.024 / 208 / 2.890; the first table is used.",
+     "picture_only": false,
+     "page": 68,
+     "quote": "Financiamentos Braskem Idesa 972 187 11.495 10.416 23.070",
+     "period_label": "Até um ano",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 0,
+     "to_months": 12,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "972"
+     ],
+     "printed_as_outflow": false,
+     "unit": "million",
+     "unit_as_written": "Valores expressos em milhões de Reais"
+    }
+   }
+  },
+  {
+   "id": "4820-maturity_bucket-09ba59947a07",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 17,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 12-24",
+     "amount": "187000000"
+    },
+    "item": {
+     "note": "The check refuses it (label_not_on_page): the text layer mixes the 2 lines of the column headings (\"Até Entre um e Entre dois e Acima de / um ano dois anos cinco anos cinco anos\"), so no label is printed in 1 piece. The amounts, periods and basis are right: first table of page 68, the contractual maturities.",
+     "picture_only": false,
+     "page": 68,
+     "quote": "Financiamentos Braskem Idesa 972 187 11.495 10.416 23.070",
+     "period_label": "Entre um e dois anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 12,
+     "to_months": 24,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "187"
+     ],
+     "printed_as_outflow": false,
+     "unit": "million",
+     "unit_as_written": "Valores expressos em milhões de Reais"
+    }
+   },
+   "B": {
+    "index": 17,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 12-24",
+     "amount": "187000000"
+    },
+    "item": {
+     "note": "The page proves the item (first table of note 18.5), but check refuses it (label_not_on_page): the column heading is broken over 2 lines, so the text layer does not print the label in 1 piece.",
+     "picture_only": false,
+     "page": 68,
+     "quote": "Financiamentos Braskem Idesa 972 187 11.495 10.416 23.070",
+     "period_label": "Entre um e dois anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 12,
+     "to_months": 24,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "187"
+     ],
+     "printed_as_outflow": false,
+     "unit": "million",
+     "unit_as_written": "Valores expressos em milhões de Reais"
+    }
+   }
+  },
+  {
+   "id": "4820-maturity_bucket-0bd7508eabd9",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 18,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 24-60",
+     "amount": "11495000000"
+    },
+    "item": {
+     "note": "The check refuses it (label_not_on_page): the text layer mixes the 2 lines of the column headings (\"Até Entre um e Entre dois e Acima de / um ano dois anos cinco anos cinco anos\"), so no label is printed in 1 piece. The amounts, periods and basis are right: first table of page 68, the contractual maturities.",
+     "picture_only": false,
+     "page": 68,
+     "quote": "Financiamentos Braskem Idesa 972 187 11.495 10.416 23.070",
+     "period_label": "Entre dois e cinco anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 24,
+     "to_months": 60,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "11.495"
+     ],
+     "printed_as_outflow": false,
+     "unit": "million",
+     "unit_as_written": "Valores expressos em milhões de Reais"
+    }
+   },
+   "B": {
+    "index": 18,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 24-60",
+     "amount": "11495000000"
+    },
+    "item": {
+     "note": "The page proves the item (first table of note 18.5), but check refuses it (label_not_on_page): the column heading is broken over 2 lines, so the text layer does not print the label in 1 piece.",
+     "picture_only": false,
+     "page": 68,
+     "quote": "Financiamentos Braskem Idesa 972 187 11.495 10.416 23.070",
+     "period_label": "Entre dois e cinco anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 24,
+     "to_months": 60,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "11.495"
+     ],
+     "printed_as_outflow": false,
+     "unit": "million",
+     "unit_as_written": "Valores expressos em milhões de Reais"
+    }
+   }
+  },
+  {
+   "id": "4820-maturity_bucket-5c5baf4e036f",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 19,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 60-",
+     "amount": "10416000000"
+    },
+    "item": {
+     "note": "The check refuses it (label_not_on_page): the text layer mixes the 2 lines of the column headings (\"Até Entre um e Entre dois e Acima de / um ano dois anos cinco anos cinco anos\"), so no label is printed in 1 piece. The amounts, periods and basis are right: first table of page 68, the contractual maturities.",
+     "picture_only": false,
+     "page": 68,
+     "quote": "Financiamentos Braskem Idesa 972 187 11.495 10.416 23.070",
+     "period_label": "Acima de cinco anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 60,
+     "to_months": null,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "10.416"
+     ],
+     "printed_as_outflow": false,
+     "unit": "million",
+     "unit_as_written": "Valores expressos em milhões de Reais"
+    }
+   },
+   "B": {
+    "index": 19,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 60-",
+     "amount": "10416000000"
+    },
+    "item": {
+     "note": "The page proves the item (first table of note 18.5), but check refuses it (label_not_on_page): the column heading is broken over 2 lines, so the text layer does not print the label in 1 piece.",
+     "picture_only": false,
+     "page": 68,
+     "quote": "Financiamentos Braskem Idesa 972 187 11.495 10.416 23.070",
+     "period_label": "Acima de cinco anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 60,
+     "to_months": null,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "10.416"
      ],
      "printed_as_outflow": false,
      "unit": "million",

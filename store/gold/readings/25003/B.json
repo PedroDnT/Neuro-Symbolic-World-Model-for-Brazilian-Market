@@ -890,6 +890,23 @@
    ],
    "unit": "thousand",
    "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 42,
+   "quote": "Certificados de Depósitos Interbancários - CDI 16,02% Pós-fixada abr/26 Real - - 96.969 77.932",
+   "instrument": "Certificados de Depósitos Interbancários - CDI",
+   "lender": null,
+   "stated_rate": null,
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "96.969"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "note": "The page says only 'Pós-fixada', without the indexer. 'CDI' in this row is the name of the certificate.",
+   "picture_only": false
   }
  ],
  "maturity_buckets": [

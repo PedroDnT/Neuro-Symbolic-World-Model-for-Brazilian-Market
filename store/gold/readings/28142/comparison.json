@@ -1,6 +1,6 @@
 {
- "A_sha256": "9f5bc0ee8a04859c66115a55bac5a6e1f78cf9fe36216036959e36e591097f2c",
- "B_sha256": "ec46bdf11dcf418365cf87d44ed9a1553c5eb6cf9c6567837211c48af9ca0715",
+ "A_sha256": "3cfefa1c29e594cc6569bb341342bc03e8b8e41df8690e1885332dde875ae329",
+ "B_sha256": "ba42a4c5ef1b19ba39c3c586bdae77592b162f9c2a3af5cc070717b2d84c25ba",
  "cd_cvm": 28142,
  "company": "J&F S.A.",
  "id_doc": 161303,
@@ -1606,6 +1606,60 @@
      "unit_as_written": "Em milhares de reais"
     }
    }
+  },
+  {
+   "id": "28142-covenant-ef2f25e116a6",
+   "table": "covenant",
+   "A": {
+    "index": 4,
+    "values": {
+     "metric": "net_debt_to_ebitda",
+     "comparator": "<=",
+     "threshold": "4.75 times"
+    },
+    "item": {
+     "note": "The page prints the limit with a dot ('4.75x'), and the number parser refuses it. The item is proved by the page.",
+     "picture_only": false,
+     "page": 25,
+     "quote": "Parâmetro: Dívida líquida(1) / EBITDA Ajustado(2) Limite: Até 4.75x",
+     "metric": "net_debt_to_ebitda",
+     "metric_as_written": "Dívida líquida(1) / EBITDA Ajustado(2)",
+     "comparator": "<=",
+     "threshold": "4.75",
+     "current_level": null,
+     "level_unit": "times",
+     "unit": null,
+     "unit_as_written": null,
+     "test_frequency": "quarterly",
+     "instrument": "A controlada Eldorado (the text layer does not tie the clause to 1 debt)",
+     "compliance_status": "complied"
+    }
+   },
+   "B": {
+    "index": 4,
+    "values": {
+     "metric": "net_debt_to_ebitda",
+     "comparator": "<=",
+     "threshold": "4.75 times"
+    },
+    "item": {
+     "note": "The page prints 4.75 with a dot.",
+     "picture_only": false,
+     "page": 25,
+     "quote": "Parâmetro: Dívida líquida(1) / EBITDA Ajustado(2) Limite: Até 4.75x",
+     "metric": "net_debt_to_ebitda",
+     "metric_as_written": "Dívida líquida / EBITDA Ajustado",
+     "comparator": "<=",
+     "threshold": "4.75",
+     "current_level": null,
+     "level_unit": "times",
+     "unit": null,
+     "unit_as_written": null,
+     "test_frequency": "quarterly",
+     "instrument": "CRA - Certificado de recebíveis do agronegócio Debêntures BOND",
+     "compliance_status": "complied"
+    }
+   }
   }
  ],
  "groups": [
@@ -2330,6 +2384,20 @@
    "field": "currency",
    "A": "BRL",
    "B": null
+  },
+  {
+   "id": "28142-covenant-ef2f25e116a6",
+   "table": "covenant",
+   "field": "metric_as_written",
+   "A": "Dívida líquida(1) / EBITDA Ajustado(2)",
+   "B": "Dívida líquida / EBITDA Ajustado"
+  },
+  {
+   "id": "28142-covenant-ef2f25e116a6",
+   "table": "covenant",
+   "field": "instrument",
+   "A": "A controlada Eldorado (the text layer does not tie the clause to 1 debt)",
+   "B": "CRA - Certificado de recebíveis do agronegócio Debêntures BOND"
   }
  ]
 }

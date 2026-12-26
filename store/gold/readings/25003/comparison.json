@@ -1,6 +1,6 @@
 {
- "A_sha256": "a7fb23400baff23b032a0e815f6c6b6c6e1656b1dab109978d406e4e610809ce",
- "B_sha256": "9b34a1dfe0f91658a5b5df28b9b58176235c36575c6edc94b123f9b5a69657e5",
+ "A_sha256": "e6eb8392b200cced8ea1ae60d4961a572de4920737b4a305df7577e7ade7ab62",
+ "B_sha256": "6c274231ea644ac1413dd87d4d65ff3d84a043bbdf293ff7cf2849566e767782",
  "cd_cvm": 25003,
  "company": "SIMPAR S.A.",
  "id_doc": 155854,
@@ -519,6 +519,58 @@
      "swapped_to_cdi": false,
      "amounts": [
       "25.997"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-11dc7ec78ea7",
+   "table": "debt_line",
+   "A": {
+    "index": 57,
+    "values": {
+     "amount": "96969000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "The line says only 'Pós-fixada' and names no index, so the indexer is OTHER (rule 12). 'CDI' in the line is the short name of the instrument (Certificado de Depósito Interbancário). The check reads it as the indexer and refuses OTHER with indexer_mismatch.",
+     "picture_only": false,
+     "page": 42,
+     "quote": "Certificados de Depósitos Interbancários - CDI 16,02% Pós-fixada abr/26 Real - - 96.969 77.932",
+     "instrument": "Certificados de Depósitos Interbancários - CDI",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "96.969"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 57,
+    "values": {
+     "amount": "96969000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "The page says only 'Pós-fixada', without the indexer. 'CDI' in this row is the name of the certificate.",
+     "picture_only": false,
+     "page": 42,
+     "quote": "Certificados de Depósitos Interbancários - CDI 16,02% Pós-fixada abr/26 Real - - 96.969 77.932",
+     "instrument": "Certificados de Depósitos Interbancários - CDI",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "96.969"
      ],
      "unit": "thousand",
      "unit_as_written": "Em milhares de reais"

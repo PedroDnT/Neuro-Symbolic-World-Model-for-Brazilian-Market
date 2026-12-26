@@ -1,6 +1,6 @@
 {
- "A_sha256": "c627067f5fe5c509d3d3a6328111cf6c4e596e44c47a37c01dc429ec7e88f601",
- "B_sha256": "588ee4d59ddf14cc78d61340f83c458ecbc3c0ea9524d7690d3e9e0ac72f28da",
+ "A_sha256": "5e208523fd94b03ee6513e633b86ec4cbfb7f4c415b7e8b091392d0eca4311a0",
+ "B_sha256": "72682011f8a8fb9fe02929204ad51982e7c742a0d406d1bc7d8652d717835765",
  "cd_cvm": 4170,
  "company": "VALE S.A.",
  "id_doc": 155313,
@@ -159,6 +159,58 @@
      "amounts": [
       "240",
       "490"
+     ],
+     "unit": "million",
+     "unit_as_written": "Em milhões de reais"
+    }
+   }
+  },
+  {
+   "id": "4170-debt_line-d266b38d7cc3",
+   "table": "debt_line",
+   "A": {
+    "index": 8,
+    "values": {
+     "amount": "825000000",
+     "indexer": "OTHER_FX"
+    },
+    "item": {
+     "note": "The line joins a basket of currencies, which the page does not name, and securities in US$ indexed to SOFR.",
+     "picture_only": false,
+     "page": 50,
+     "quote": "Cesta de moedas e títulos em US$ indexados a SOFR 5,72% – – 825 929",
+     "instrument": "Cesta de moedas e títulos em US$",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER_FX",
+     "currency": null,
+     "swapped_to_cdi": false,
+     "amounts": [
+      "825"
+     ],
+     "unit": "million",
+     "unit_as_written": "Em milhões de reais"
+    }
+   },
+   "B": {
+    "index": 8,
+    "values": {
+     "amount": "825000000",
+     "indexer": "OTHER_FX"
+    },
+    "item": {
+     "note": "The check refuses OTHER_FX (indexer_mismatch: the quote names USD). The line of table 21(a), page 50, mixes a basket of currencies ('cesta de moedas': OTHER_FX and null, rule 13) with US$ debt at SOFR (USD, rule 12), and the page does not split it. My reading is OTHER_FX; USD is the other possible answer, for the owner to decide.",
+     "picture_only": false,
+     "page": 50,
+     "quote": "Cesta de moedas e títulos em US$ indexados a SOFR 5,72% – – 825 929",
+     "instrument": "Cesta de moedas e títulos em US$ indexados a SOFR",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER_FX",
+     "currency": null,
+     "swapped_to_cdi": false,
+     "amounts": [
+      "825"
      ],
      "unit": "million",
      "unit_as_written": "Em milhões de reais"
@@ -923,6 +975,13 @@
    "field": "instrument",
    "A": "Contratos de dívida no Brasil",
    "B": "R$, indexados à TJLP, TR, IPCA, IGP-M e CDI"
+  },
+  {
+   "id": "4170-debt_line-d266b38d7cc3",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Cesta de moedas e títulos em US$",
+   "B": "Cesta de moedas e títulos em US$ indexados a SOFR"
   },
   {
    "id": "4170-debt_line-dbb0c87b4a74",

@@ -2,28 +2,6 @@
  {
   "table": "debt_lines",
   "page": 42,
-  "quote": "Certificados de Depósitos Interbancários - CDI 16,02% Pós-fixada abr/26 Real - - 96.969 77.932",
-  "why": "The check refuses it (indexer_mismatch: the quote names CDI, not OTHER). In this row 'CDI' is only the name of the certificate; the rate column says 'Pós-fixada' and gives no indexer. Page 42, table 17.1.",
-  "item": {
-   "page": 42,
-   "quote": "Certificados de Depósitos Interbancários - CDI 16,02% Pós-fixada abr/26 Real - - 96.969 77.932",
-   "instrument": "Certificados de Depósitos Interbancários - CDI",
-   "lender": null,
-   "stated_rate": null,
-   "indexer": "OTHER",
-   "currency": "BRL",
-   "swapped_to_cdi": false,
-   "amounts": [
-    "96.969"
-   ],
-   "unit": "thousand",
-   "unit_as_written": "Em milhares de reais",
-   "note": "The page says only 'Pós-fixada', without the indexer. 'CDI' in this row is the name of the certificate."
-  }
- },
- {
-  "table": "debt_lines",
-  "page": 42,
   "quote": "de 180 dias. O saldo a pagar apresentado no balanço em 31 de dezembro de 2025 é de R$ 1.233.019 (R$",
   "why": "Note 16 'Floor plan' (inventory credit of vehicle makers): only a sentence gives the balance, with no line in a table, and it is outside note 17 (rule 11).",
   "item": {

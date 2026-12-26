@@ -18,6 +18,8 @@ go to SILO.
 | `docs/deep_study/validation_2015_2020/event_readings.json` | 2 readers (A, B) | Credit-event readings of CVM notices and statements after the 2015 and 2020 dollar shocks | 2 readers without the flags; the author settled 1 disagreement from the source |
 | `docs/deep_study/validation_2015_2020/events.csv` | 63 rows | The settled event list: event or not, first date, categories, FX cited | Settled from the 2 readings |
 | `docs/deep_study/backtest_2008/*.json` | 12 files (6 companies x 2 readers) | Equity, FX rate, debt and quotes from documents filed before 2008-09-01 (Aracruz, Braskem, Embraer, Gol, Perdigão, VCP) | 2 readers per company; the author read the source where they disagreed |
+| `store/gold/readings/<cd_cvm>/A.json`, `B.json` | 25 companies x 2 readers | Debt lines, maturity buckets and covenants of the DFP 2025 notes, with quote and page | Reader A read the text layer and reader B the page images, without seeing each other. They agree on 98 % of the items. Open cases are in `disagreements.json`; the changes made after the readings are in `CHANGES.md` |
+| `store/gold/omitted/<reader>_<cd_cvm>.json` | 25 companies x 2 readers | What a reader left out on purpose, with the reason | Same readers |
 
 ## What is not here
 

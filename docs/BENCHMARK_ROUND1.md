@@ -29,9 +29,9 @@ example, the worst case of 1 text run of `openai/gpt-6-sol` is US$ 24, above the
 | Vision runs | `--reader vision`, the 5 companies of section 2, only for the best 2 models of the text runs. The same model reads the images and extracts |
 | Effort | `--effort low`. The task is to copy, and the reasoning shares the limit of 32,000 output tokens with the answer |
 | Other options | The values of the code: 32,000 output tokens, 300 seconds for a call, 2 workers, no temperature and no seed |
-| Instructions | `debt-v2.3+retry-41813221+reader-1-e9c028c2+effort-low` (the vision runs add the name of the vision model) |
-| Code | `src/extraction_v2` is git tree `f3f59ff91aa5`, with check version 2. `src/warehouse` is git tree `5811d018b9e0` |
-| Pages | `store/pages` is git tree `62fcda2960cd` |
+| Instructions | `debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low` (the vision runs add the name of the vision model) |
+| Code | `src/extraction_v2` is git tree `ed79daf1b92a`, with check version 3. `src/warehouse` is git tree `2faa5c6b15c6` |
+| Pages | `store/pages` is git tree `b71ad6023a87` |
 | Output | `store/benchmark/text-T1` to `text-T4`, and `store/benchmark/vision-T<n>` |
 
 Worst case in US$, from `--dry-run` with the price list of 2026-12-25. It counts the most tokens that
@@ -39,13 +39,13 @@ each call can have, and the second call of each company.
 
 | Name | Text, 25 companies | Vision, 5 companies |
 |---|---|---|
-| T1 | 0.2243 | 0.3694 |
-| T2 | 0.6539 | 1.0621 |
-| T3 | 0.7849 | 1.2931 |
-| T4 | 1.2016 | 1.9690 |
-| All 4 text runs | 2.8647 | |
-| The 2 most expensive vision runs (T3 and T4) | | 3.2621 |
-| **Total** | **6.1268** | |
+| T1 | 0.2246 | 0.3737 |
+| T2 | 0.6555 | 1.0744 |
+| T3 | 0.7863 | 1.3081 |
+| T4 | 1.2040 | 1.9919 |
+| All 4 text runs | 2.8704 | |
+| The 2 most expensive vision runs (T3 and T4) | | 3.3000 |
+| **Total** | **6.1704** | |
 
 The best 2 models are not known before the text runs, so the total takes the 2 most expensive. The
 vision numbers assume that the markdown of a page has 3 times the length of its text layer.
@@ -127,6 +127,7 @@ person takes part, and no text is compared.
   covenant, and it does not matter if a model gives 1 record or 3.
 - `<` and `<=` are different, and so are `>` and `>=`. Rule 26 of the instructions tells them apart.
 - 60 percent and 0.6 times are different, because `level_unit` is different.
+- `not_stated` is equal only to `not_stated`: the note prints a limit and no word that gives its direction.
 - With metric `other`, the printed name is not compared, because it is free text. So 2 different
   `other` covenants with the same comparator, limit and unit count as 1.
 
@@ -223,7 +224,7 @@ attempts. A finished one can win, also with failed companies, because these coun
 configuration that is not finished cannot win**, and its scores are not shown as a result. With
 fewer than 2 finished text configurations there is no winner, and the owner decides.
 
-The first and the second attempts of all text runs cost at most US$ 5.7294 at the prices above, so
+The first and the second attempts of all text runs cost at most US$ 5.7408 at the prices above, so
 the cap cannot stop a text run. If many text companies need a second attempt, the cap can stop a
 vision run. This does not touch the winner. The companies that are done are then reported.
 

@@ -396,7 +396,7 @@ integration_head: b7c46f3
 W1: done
 W2: done
 W3: done
-W4: running
+W4: done
 W5: pending
 W6: pending
 W7: pending
@@ -410,7 +410,7 @@ P3b: done
 P3c: done
 P3d: done
 P4a: done
-P4b: running
+P4b: done
 P4c: pending
 P4d: pending
 P5a: pending

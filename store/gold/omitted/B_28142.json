@@ -1,27 +1,5 @@
 [
  {
-  "table": "covenant",
-  "page": 25,
-  "quote": "Parâmetro: Dívida líquida(1) / EBITDA Ajustado(2) Limite: Até 4.75x",
-  "why": "The image and the text layer print the limit as 4.75x, with a dot. The check refuses it (threshold_not_a_number), and the brief forbids a change to 4,75. The covenant itself is right.",
-  "item": {
-   "page": 25,
-   "quote": "Parâmetro: Dívida líquida(1) / EBITDA Ajustado(2) Limite: Até 4.75x",
-   "metric": "net_debt_to_ebitda",
-   "metric_as_written": "Dívida líquida / EBITDA Ajustado",
-   "comparator": "<=",
-   "threshold": "4.75",
-   "current_level": null,
-   "level_unit": "times",
-   "unit": null,
-   "unit_as_written": null,
-   "test_frequency": "quarterly",
-   "instrument": "CRA - Certificado de recebíveis do agronegócio Debêntures BOND",
-   "compliance_status": "complied",
-   "note": "The page prints 4.75 with a dot."
-  }
- },
- {
   "table": "maturity_bucket",
   "page": 50,
   "quote": "Menos de 1 ano Entre 2 e 3 anos Entre 4 e 5 anos Mais de 5 anos Total\n- - - 36.705.057 36.705.057\n- - - 6.307.236 6.307.236\n8.961.033 16.832.281 14.407.402 115.222.410 155.423.126",

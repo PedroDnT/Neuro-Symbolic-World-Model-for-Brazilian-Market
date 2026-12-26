@@ -150,6 +150,23 @@
    "unit": "million",
    "unit_as_written": "Em milhões de reais",
    "note": "Subordinated notes of US$750 million: in the table of note 23 (page 54), outside the table of note 21. Note 24 (page 56) adds their 4.101 to the loans of 99.779 in its total of 103.880."
+  },
+  {
+   "page": 50,
+   "quote": "Cesta de moedas e títulos em US$ indexados a SOFR 5,72% – – 825 929",
+   "instrument": "Cesta de moedas e títulos em US$ indexados a SOFR",
+   "lender": null,
+   "stated_rate": null,
+   "indexer": "OTHER_FX",
+   "currency": null,
+   "swapped_to_cdi": false,
+   "amounts": [
+    "825"
+   ],
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais",
+   "note": "The check refuses OTHER_FX (indexer_mismatch: the quote names USD). The line of table 21(a), page 50, mixes a basket of currencies ('cesta de moedas': OTHER_FX and null, rule 13) with US$ debt at SOFR (USD, rule 12), and the page does not split it. My reading is OTHER_FX; USD is the other possible answer, for the owner to decide.",
+   "picture_only": false
   }
  ],
  "maturity_buckets": [

@@ -150,6 +150,23 @@
    "unit": "million",
    "unit_as_written": "Em milhões de reais",
    "note": "Bond of US$750 million that the company presents in note 23, 'Outros passivos financeiros', page 54, outside the loans total of note 21. Page 56 adds it to the loans as financing debt (103.880). Given because it is a bond with a line in a table."
+  },
+  {
+   "page": 50,
+   "quote": "Cesta de moedas e títulos em US$ indexados a SOFR 5,72% – – 825 929",
+   "instrument": "Cesta de moedas e títulos em US$",
+   "lender": null,
+   "stated_rate": null,
+   "indexer": "OTHER_FX",
+   "currency": null,
+   "swapped_to_cdi": false,
+   "amounts": [
+    "825"
+   ],
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais",
+   "note": "The line joins a basket of currencies, which the page does not name, and securities in US$ indexed to SOFR.",
+   "picture_only": false
   }
  ],
  "maturity_buckets": [

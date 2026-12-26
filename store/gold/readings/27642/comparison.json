@@ -1,6 +1,6 @@
 {
- "A_sha256": "623779cbe7b58d069e28111b5fb92f8b15af6bd1b7f506f81f5a2d38a44927b0",
- "B_sha256": "4d157d334a9e10cbf0bffb491a9139c981af5257c81858291c844c571f974f85",
+ "A_sha256": "7a5d0903b02466528e7a226baead2497b6eb525f7d7f692776a4fdf178c5295e",
+ "B_sha256": "194618bf6dc5774da8f3cd50f26447f64d3b773eacc7a7883c44196aea92ae64",
  "cd_cvm": 27642,
  "company": "EQUIPAV SANEAMENTO S.A.",
  "id_doc": 156305,
@@ -1764,6 +1764,60 @@
      "printed_as_outflow": false,
      "unit": "thousand",
      "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "27642-covenant-4a5736bacbd6",
+   "table": "covenant",
+   "A": {
+    "index": 0,
+    "values": {
+     "metric": "net_debt_to_ebitda",
+     "comparator": "not_stated",
+     "threshold": "4.25 times"
+    },
+    "item": {
+     "note": "No word gives the direction: 'cujo limite contratual é de 4,25X'. The comparator is not_stated and the record needs one.",
+     "picture_only": false,
+     "page": 68,
+     "quote": "relação Dívida Líquida /EBITDA, cujo limite contratual é de 4,25X. Na presente data, referidas \nobrigações encontram-se atendidas nos termos contratualmente previstos.",
+     "metric": "net_debt_to_ebitda",
+     "metric_as_written": "Dívida Líquida /EBITDA",
+     "comparator": "not_stated",
+     "threshold": "4,25",
+     "current_level": null,
+     "level_unit": "times",
+     "unit": null,
+     "unit_as_written": null,
+     "test_frequency": "not_stated",
+     "instrument": "contratos de financiamento e debêntures",
+     "compliance_status": "complied"
+    }
+   },
+   "B": {
+    "index": 0,
+    "values": {
+     "metric": "net_debt_to_ebitda",
+     "comparator": "not_stated",
+     "threshold": "4.25 times"
+    },
+    "item": {
+     "note": "No word of the page gives the direction of the limit (rule 26: 'o limite contratual é de 4,25x').",
+     "picture_only": false,
+     "page": 68,
+     "quote": "relação Dívida Líquida /EBITDA, cujo limite contratual é de 4,25X. Na presente data, referidas",
+     "metric": "net_debt_to_ebitda",
+     "metric_as_written": "Dívida Líquida /EBITDA",
+     "comparator": "not_stated",
+     "threshold": "4,25",
+     "current_level": null,
+     "level_unit": "times",
+     "unit": null,
+     "unit_as_written": null,
+     "test_frequency": "not_stated",
+     "instrument": "contratos de financiamento e debêntures",
+     "compliance_status": "complied"
     }
    }
   }

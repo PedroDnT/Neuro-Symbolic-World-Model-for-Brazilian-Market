@@ -1,28 +1,6 @@
 [
  {
   "table": "debt_line",
-  "page": 50,
-  "quote": "Cesta de moedas e títulos em US$ indexados a SOFR 5,72% – – 825 929",
-  "why": "Rule 13 names 'cesta de moedas' as OTHER_FX with a null currency, and the line joins it with securities in US$ in 1 balance. The check sees only US$ and SOFR in the line and refuses OTHER_FX with indexer_mismatch.",
-  "item": {
-   "page": 50,
-   "quote": "Cesta de moedas e títulos em US$ indexados a SOFR 5,72% – – 825 929",
-   "instrument": "Cesta de moedas e títulos em US$",
-   "lender": null,
-   "stated_rate": null,
-   "indexer": "OTHER_FX",
-   "currency": null,
-   "swapped_to_cdi": false,
-   "amounts": [
-    "825"
-   ],
-   "unit": "million",
-   "unit_as_written": "Em milhões de reais",
-   "note": "The line joins a basket of currencies, which the page does not name, and securities in US$ indexed to SOFR."
-  }
- },
- {
-  "table": "debt_line",
   "page": 54,
   "quote": "Debêntures participativas 23(b) – – 12.403 13.727",
   "why": "The page calls it a debenture, but it has no principal to repay and no interest: the holders get a share of the revenue of mineral resources until they are exhausted, and it is measured at the market price (pages 54 and 55). The company presents it in 'Outros passivos financeiros' and leaves it out of the loans (note 21) and of the financing liabilities (note 24).",

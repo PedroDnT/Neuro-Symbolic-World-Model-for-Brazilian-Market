@@ -1,6 +1,6 @@
 {
- "A_sha256": "78abc666013638774da3b383a7b76151093eb53bf8d2509f0f28f98f82d330bb",
- "B_sha256": "c32def49e23e42b0b92c3df7d3e3b6ff010ce49cbb0fc9fdea4656a4c5a78882",
+ "A_sha256": "a06df92b54a125a280a36b2c2467bbf752853d1ccdcb550bb627da687ed532fb",
+ "B_sha256": "0a6d4cf64dad8d8bc82f288c753d6ea40d5ce4589e96aae7d1696ebbc436878c",
  "cd_cvm": 20788,
  "company": "MARFRIG GLOBAL FOODS S.A.",
  "id_doc": 155455,
@@ -834,6 +834,60 @@
      "unit_as_written": "Valores expressos em milhares de Reais"
     }
    }
+  },
+  {
+   "id": "20788-covenant-63edc041b0e0",
+   "table": "covenant",
+   "A": {
+    "index": 0,
+    "values": {
+     "metric": "net_debt_to_ebitda",
+     "comparator": "not_stated",
+     "threshold": "4.75 times"
+    },
+    "item": {
+     "note": "The page says only 'tem o limite de 4,75x': no word gives the direction, so the comparator is not_stated (rule 26) and the check refuses the item. The level at 31/12/2025, in another sentence of the same page, is 3,05x.",
+     "picture_only": false,
+     "page": 65,
+     "quote": "A Companhia possui contrato de empréstimo com covenants, isto é, a relação entre a Dívida Líquida e o EBITDA LTM (dos últimos doze meses) tem o limite de 4,75x. O não cumprimento desse limite contratual, pode resultar em",
+     "metric": "net_debt_to_ebitda",
+     "metric_as_written": "relação entre a Dívida Líquida e o EBITDA LTM",
+     "comparator": "not_stated",
+     "threshold": "4,75",
+     "current_level": null,
+     "level_unit": "times",
+     "unit": null,
+     "unit_as_written": null,
+     "test_frequency": "not_stated",
+     "instrument": "contrato de empréstimo",
+     "compliance_status": "complied"
+    }
+   },
+   "B": {
+    "index": 0,
+    "values": {
+     "metric": "net_debt_to_ebitda",
+     "comparator": "not_stated",
+     "threshold": "4.75 times"
+    },
+    "item": {
+     "note": "No word gives the direction: 'tem o limite de 4,75x' (rule 26, comparator not_stated). Page 65 reports the level 3,05x in another sentence and says 'não identificou nenhum evento de não conformidade em 31 de dezembro de 2025'.",
+     "picture_only": false,
+     "page": 65,
+     "quote": "a relação entre a Dívida Líquida e o EBITDA LTM (dos últimos doze meses) tem o limite de 4,75x",
+     "metric": "net_debt_to_ebitda",
+     "metric_as_written": "Dívida Líquida e o EBITDA LTM",
+     "comparator": "not_stated",
+     "threshold": "4,75",
+     "current_level": null,
+     "level_unit": "times",
+     "unit": null,
+     "unit_as_written": null,
+     "test_frequency": "not_stated",
+     "instrument": "contrato de empréstimo",
+     "compliance_status": "complied"
+    }
+   }
   }
  ],
  "groups": [
@@ -919,5 +973,13 @@
    }
   }
  ],
- "small_differences": []
+ "small_differences": [
+  {
+   "id": "20788-covenant-63edc041b0e0",
+   "table": "covenant",
+   "field": "metric_as_written",
+   "A": "relação entre a Dívida Líquida e o EBITDA LTM",
+   "B": "Dívida Líquida e o EBITDA LTM"
+  }
+ ]
 }

@@ -1,27 +1,6 @@
 [
  {
   "table": "debt_lines",
-  "page": 50,
-  "quote": "Cesta de moedas e títulos em US$ indexados a SOFR 5,72% – – 825 929",
-  "why": "The check refuses OTHER_FX (indexer_mismatch: the quote names USD). The line of table 21(a), page 50, mixes a basket of currencies ('cesta de moedas': OTHER_FX and null, rule 13) with US$ debt at SOFR (USD, rule 12), and the page does not split it. My reading is OTHER_FX; USD is the other possible answer, for the owner to decide.",
-  "item": {
-   "page": 50,
-   "quote": "Cesta de moedas e títulos em US$ indexados a SOFR 5,72% – – 825 929",
-   "instrument": "Cesta de moedas e títulos em US$ indexados a SOFR",
-   "lender": null,
-   "stated_rate": null,
-   "indexer": "OTHER_FX",
-   "currency": null,
-   "swapped_to_cdi": false,
-   "amounts": [
-    "825"
-   ],
-   "unit": "million",
-   "unit_as_written": "Em milhões de reais"
-  }
- },
- {
-  "table": "debt_lines",
   "page": 54,
   "quote": "Debêntures participativas 23(b) – – 12.403 13.727",
   "why": "Participating debentures of note 23(b), at fair value: they pay a part of the revenue of mineral resources, have no rate, indexer or maturity, and are outside the loans of note 21 and the financing liabilities of note 24 (page 56). Doubt: the name is 'debêntures', and no rule excludes them by name.",

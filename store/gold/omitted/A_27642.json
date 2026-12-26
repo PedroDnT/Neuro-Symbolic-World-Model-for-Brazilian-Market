@@ -1,26 +1,5 @@
 [
  {
-  "table": "covenants",
-  "page": 68,
-  "quote": "relação Dívida Líquida /EBITDA, cujo limite contratual é de 4,25X. Na presente data, referidas \nobrigações encontram-se atendidas nos termos contratualmente previstos.",
-  "why": "No word gives the direction: 'cujo limite contratual é de 4,25X'. The comparator is not_stated and the record needs one.",
-  "item": {
-   "page": 68,
-   "quote": "relação Dívida Líquida /EBITDA, cujo limite contratual é de 4,25X. Na presente data, referidas \nobrigações encontram-se atendidas nos termos contratualmente previstos.",
-   "metric": "net_debt_to_ebitda",
-   "metric_as_written": "Dívida Líquida /EBITDA",
-   "comparator": "not_stated",
-   "threshold": "4,25",
-   "current_level": null,
-   "level_unit": "times",
-   "unit": null,
-   "unit_as_written": null,
-   "test_frequency": "not_stated",
-   "instrument": "contratos de financiamento e debêntures",
-   "compliance_status": "complied"
-  }
- },
- {
   "table": "debt_lines",
   "page": 105,
   "quote": "montante de R$ 770.730 no âmbito do contrato de financiamento Syndicated Loan – Facility B, ",

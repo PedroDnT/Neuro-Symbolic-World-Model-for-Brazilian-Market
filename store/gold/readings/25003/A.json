@@ -887,6 +887,23 @@
    ],
    "unit": "thousand",
    "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 42,
+   "quote": "Certificados de Depósitos Interbancários - CDI 16,02% Pós-fixada abr/26 Real - - 96.969 77.932",
+   "instrument": "Certificados de Depósitos Interbancários - CDI",
+   "lender": null,
+   "stated_rate": null,
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "96.969"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "note": "The line says only 'Pós-fixada' and names no index, so the indexer is OTHER (rule 12). 'CDI' in the line is the short name of the instrument (Certificado de Depósito Interbancário). The check reads it as the indexer and refuses OTHER with indexer_mismatch.",
+   "picture_only": false
   }
  ],
  "maturity_buckets": [
