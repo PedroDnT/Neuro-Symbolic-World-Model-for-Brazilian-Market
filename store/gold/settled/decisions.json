@@ -1,0 +1,169 @@
+{
+ "date": "2026-12-26",
+ "decided_by": "owner",
+ "how": "The session gave the owner each case with its evidence and a recommendation (decisions D1 to D8). The owner then told the session to proceed with wave 5, and the session recorded each recommendation as accepted. A decision with \"decided_by\": \"session\" was made by the session under the same rules and reported to the owner after. Every decision can change until the first paid model run. After it the gold does not change.",
+ "agreed_items": "An item on which the 2 readers agree in all scored fields is taken (docs/BENCHMARK_ROUND1.md, section 3). A field that is not scored takes the value of reader A, and the value of reader B is kept beside it.",
+ "left_out_items": "An item of store/gold/omitted/ that no decision names was left out by a rule of the instructions (a lease, a debt raised after the reference date, a related-party loan, a parent-company balance, a limit in another currency). It is not gold and it is not set aside: a model that gives it is wrong.",
+ "decisions": [
+  {
+   "id": "D1",
+   "action": "picture_fact",
+   "groups": [
+    "18660-group-3272a571ca44",
+    "18660-group-d0ae412d538f",
+    "18660-group-33dbcaa71f61",
+    "18660-group-572db096ee36"
+   ],
+   "title": "CPFL: 13 debt lines and 15 maturity buckets that only pictures print (pages 49 and 52)",
+   "reason": "Reader B read them from the page images. The session looked at both images again: every amount, indexer and period is the same. The text layer does not print them, so they are picture facts and are not scored."
+  },
+  {
+   "id": "D2",
+   "action": "set_aside",
+   "groups": [
+    "12653-group-79fe3f67ad8f"
+   ],
+   "omitted": [
+    {
+     "cd_cvm": 12653,
+     "table": "maturity_bucket",
+     "page": 87
+    },
+    {
+     "cd_cvm": 28142,
+     "table": "maturity_bucket",
+     "page": 50
+    }
+   ],
+   "agreed": [
+    {
+     "cd_cvm": 4030,
+     "table": "maturity_bucket",
+     "page": 63
+    }
+   ],
+   "title": "Klabin p87, CSN p63, J&F p50: a schedule that the note calls flows with future interest, but whose total is equal to the debt balance",
+   "reason": "The words of the note say undiscounted and the numbers say carrying. The source does not settle it, so every form that a reader gave is set aside."
+  },
+  {
+   "id": "D3",
+   "action": "set_aside",
+   "groups": [
+    "28142-group-6d969e2f058f",
+    "28142-group-f870391fdd79",
+    "28142-group-6d235a2d1205",
+    "28142-group-a9c79aec6f68"
+   ],
+   "title": "J&F p21: 4 lines in reais with a dash as indexer, whose rate is in a column that the page image does not show",
+   "reason": "The text layer of the PDF holds a column 'Taxa Média Anual' that the page does not show. FIXED needs this hidden rate, and without it the line is OTHER. A text reader and an image reader see different pages, so both forms are set aside."
+  },
+  {
+   "id": "D4",
+   "action": "take_B",
+   "groups": [
+    "28142-group-d0b467958d41",
+    "28142-group-c7ee29245094",
+    "28142-group-05bc398b2576"
+   ],
+   "title": "J&F p23 and p24: 'índice de cobertura de juros' (3) and 'índice de alavancagem' (1), which the pages do not define",
+   "reason": "The metric is 'other'. The pages do not say what is divided by what, and to name EBITDA or net debt would be a guess."
+  },
+  {
+   "id": "D5",
+   "action": "take_A",
+   "groups": [
+    "24112-group-81511296536c"
+   ],
+   "title": "Azul p32: 'Liquidez Imediata superior a R$ 500 milhões', which the page does not define",
+   "reason": "The metric is 'other', for the same reason as D4: the page does not say that it is an amount of cash."
+  },
+  {
+   "id": "D6",
+   "action": "take_A",
+   "groups": [
+    "19739-group-2dc2785d458f"
+   ],
+   "title": "Localiza p48: loan of LLMX, 291.198, at T.I.I.E + 1,65%",
+   "reason": "OTHER_FX with currency MXN. T.I.I.E is the Mexican interbank rate and page 51 gives the covenant of LLMX in Mexican pesos. The heading 'moeda nacional' of page 45 is for the whole group of working capital."
+  },
+  {
+   "id": "D7",
+   "action": "take_A",
+   "groups": [
+    "20788-group-3beff8731e49",
+    "28142-group-a85334f9a230"
+   ],
+   "title": "Marfrig p63 'NCE / Capital de Giro' (CDI + Taxa Fixa + Pré Fixado) and J&F p21 'Outros' in national currency (Diversos)",
+   "reason": "OTHER. Rule 12: several indexers in 1 line are OTHER. The J&F line is below 'Em moeda nacional', so it is not OTHER_FX."
+  },
+  {
+   "id": "D8",
+   "action": "take_B",
+   "groups": [
+    "11312-group-f6fe32ec267e"
+   ],
+   "title": "Oi p55: 'Financiamento Multilateral', foreign currency, 760.687",
+   "reason": "USD. Page 57 gives these debts as US$ 11,0 milhões (due December 2044) and US$ 127 milhões (due December 2050): 138 million dollars at about R$ 5,51 are the 760.687 of the line, and the 2 maturities are those of the line."
+  },
+  {
+   "id": "S1",
+   "action": "set_aside",
+   "decided_by": "session",
+   "omitted": [
+    {
+     "cd_cvm": 14443,
+     "table": "maturity_bucket",
+     "page": 11
+    },
+    {
+     "cd_cvm": 4170,
+     "table": "maturity_bucket",
+     "page": 50
+    },
+    {
+     "cd_cvm": 4820,
+     "table": "maturity_bucket",
+     "page": 60
+    },
+    {
+     "cd_cvm": 20010,
+     "table": "debt_line",
+     "page": 88
+    },
+    {
+     "cd_cvm": 20010,
+     "table": "maturity_bucket",
+     "page": 88
+    },
+    {
+     "cd_cvm": 20010,
+     "table": "maturity_bucket",
+     "page": 124
+    },
+    {
+     "cd_cvm": 4170,
+     "table": "debt_line",
+     "page": 54
+    }
+   ],
+   "title": "Items that the readers left out because of a doubt, not because of a rule",
+   "reason": "Sabesp p11 and Vale p50 print principal and future interest with no total of both. Braskem p60 prints a second column of the same schedule. Equatorial p88 and p124 hold the debt of a judicial recovery plan in its own note. Vale p54 holds participating debentures with no principal to repay. The instructions do not settle these cases, so a model that gives them gets no point and loses no point. The session classified them by the rule of D2. The owner did not see this list before it was written."
+  },
+  {
+   "id": "U1",
+   "action": "take_B",
+   "decided_by": "session",
+   "unscored": [
+    {
+     "cd_cvm": 17329,
+     "table": "covenant",
+     "field": "compliance_status",
+     "A": "waived",
+     "B": "not_stated"
+    }
+   ],
+   "title": "Engie p69: compliance status of the 4 ICSD limits of the BNDES line (a field that is not scored)",
+   "reason": "not_stated. The page says that 3 subsidiaries missed the ICSD and got a waiver, but it does not say which of the 4 limits is theirs."
+  }
+ ]
+}
