@@ -1,4 +1,6 @@
-"""The scores of the benchmark: docs/BENCHMARK_ROUND1.md, sections 4 to 6, and the states of section 7.
+"""The scores of the benchmark: sections 4 to 6 of the rule of its round, and the states of section 7.
+
+The rule file is docs/BENCHMARK_ROUND1.md for store/benchmark. check_order.RULES has the one of each other round.
 
 A configuration is 1 output directory of src/extraction_v2, store/benchmark/text-T1 for example. build() reads these
 directories, the settled gold and the Rule section, and gives the content of every scores.json and of winner.json.
@@ -20,7 +22,7 @@ from pathlib import Path
 from typing import Iterable, Optional
 
 from src.benchmark.check_gold import PAIRED
-from src.benchmark.check_order import RULE_FILE, rule_section
+from src.benchmark.check_order import RULES, RUNS_DIR, rule_section, runs_dir
 from src.extraction.validate import normalize
 from src.extraction_v2.check import LISTS
 from src.extraction_v2.cost import Prices
@@ -47,23 +49,34 @@ class ScoreError(ValueError):
 @dataclass(frozen=True)
 class Rule:
     models: dict[str, str]  # T1 -> model id
-    vision: list[int]  # the companies of the vision runs
+    vision: list[int]  # the companies of the vision runs. Empty when the rule says that there are none
     trees: dict[str, str]  # path -> the start of its git tree
     instructions: str
     check_version: str
+    development: list[int]  # the companies whose errors were read to write the instructions. Can be empty
 
 
-def read_rule(root: Path) -> Rule:
-    text = rule_section((root / RULE_FILE).read_text(encoding="utf-8")) or ""
+def read_rule(root: Path, runs: str = RUNS_DIR) -> Rule:
+    """The rule of a round. 2 rows of its tables are optional:
+
+    | Vision runs | none |                      the round has no vision runs, and no table of vision companies
+    | Development companies | 1234, 5678 |      CVM codes. The report then shows them apart from the others
+    """
+    text = rule_section((root / RULES[runs]).read_text(encoding="utf-8")) or ""
     instructions = re.search(r"^\| Instructions \| `([^`]+)`", text, re.M)
     version = re.search(r"with check version (\w+)", text)
+    no_vision = re.search(r"^\| Vision runs \| none \|", text, re.M)
+    row = re.search(r"^\| Development companies \|(.*)", text, re.M)
+    codes = re.fullmatch(r" (\d+(?:, \d+)*) \|\s*", row[1]) if row else None
     rule = Rule(
         models=dict(re.findall(r"^\| (T\d+) \| `([^`]+)` \|", text, re.M)),
         vision=[int(code) for code in re.findall(r"^\| [^|]+\((\d+)\) \| \d+ \|", text, re.M)],
         trees=dict(re.findall(r"`([^`]+)` is git tree `([0-9a-f]{7,40})`", text)),
-        instructions=instructions[1] if instructions else "", check_version=version[1] if version else "")
-    if not all((rule.models, rule.vision, rule.trees, rule.instructions, rule.check_version)):
-        raise ScoreError(f"the Rule section of {RULE_FILE} cannot be read: {rule}")
+        instructions=instructions[1] if instructions else "", check_version=version[1] if version else "",
+        development=[int(code) for code in codes[1].split(", ")] if codes else [])
+    if (not all((rule.models, rule.trees, rule.instructions, rule.check_version))
+            or bool(rule.vision) == bool(no_vision) or bool(row) != bool(codes)):
+        raise ScoreError(f"the Rule section of {RULES[runs]} cannot be read: {rule}")
     return rule
 
 
@@ -491,12 +504,15 @@ def choose(scores: dict[str, dict]) -> dict:
 
 
 class Benchmark:
-    """store/benchmark with the rule and the gold of the same repository."""
+    """The runs directory of a round, with the rule and the gold of the same repository."""
 
     def __init__(self, directory: Path, prices: Optional[Prices] = None) -> None:
         self.directory = directory.resolve()
         self.root = self.directory.parents[1]
-        self.rule, self.gold = read_rule(self.root), Gold(self.directory.parent / "gold")
+        self.rule = read_rule(self.root, runs_dir(self.directory))
+        self.gold = Gold(self.directory.parent / "gold")
+        if unknown := set(self.rule.development) - self.gold.companies.keys():
+            raise ScoreError(f"development companies with no gold: {sorted(unknown)}")
         self.prices = prices or Prices.load(self.directory / PRICES)
         self.out = models_out(self.rule, self.prices)
 
@@ -518,20 +534,23 @@ class Benchmark:
             scores[name] = files[f"text-{name}/{SCORES}"] = score(run, self.gold, run.companies)
             inputs[f"text-{name}"] = self._hashes(run.directory.rglob("*.json*"), run.directory)
         chosen = choose(scores)
+        if not self.rule.vision:
+            chosen["vision"] = []
         for name in chosen["vision"] if vision else ():
             run = self.run(name, "vision")
             # When the run is not finished, the companies that have an end are reported.
             if done := [code for code in run.companies if run.outcome(code) not in (*OPEN, "no_host")]:
                 files[f"vision-{name}/{SCORES}"] = {
                     **score(run, self.gold, done), "not_finished": run.unfinished(),
-                    "text_on_the_same_companies": self._beside(name, done),
+                    "text_on_the_same_companies": self.text_scores(name, done),
                     "picture_facts": _pictures(Records(run), self.gold, done)}
         files[WINNER] = {**chosen, "not_finished": missing,
                          "gold_sha256": self._hashes(self.gold.files, self.gold.files[0].parent),
                          "run_sha256": inputs}
         return files
 
-    def _beside(self, name: str, companies: list[int]) -> dict:
+    def text_scores(self, name: str, companies: list[int]) -> dict:
+        """The scores of a text run over some of its companies."""
         return _score(_tables(_parts(Records(self.run(name)), self.gold, companies), companies))
 
     @staticmethod

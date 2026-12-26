@@ -134,6 +134,23 @@ def test_a_changed_fact_also_changes_the_warehouse(built, capsys):
     assert "warehouse.duckdb: not the bytes" in error and "facts/debt_line.jsonl: not what" in error
 
 
+def test_the_final_directory_can_follow_another_round(store, capsys):
+    (store / "benchmark").rename(store / "benchmark_1b")
+    docs = store.parent / "docs"
+    (docs / "BENCHMARK_ROUND1.md").rename(docs / "BENCHMARK_ROUND1B.md")
+    out = store / "final"
+    assert final([str(store / "benchmark_1b"), str(out)]) == 0
+    assert check_rebuild([str(out)]) == 0
+    readme = out / "README.md"
+    text = readme.read_text(encoding="utf-8")
+    assert text.startswith("# Final facts and warehouse of round 1b\n") and "BENCHMARK_ROUND1.md" not in text
+    readme.write_text(text.replace("store/benchmark_1b", "store/benchmark"), encoding="utf-8")
+    assert check_rebuild([str(out)]) == 1  # round 1 is not there
+    readme.write_text("mine", encoding="utf-8")
+    assert check_rebuild([str(out)]) == 1
+    assert "README.md does not name the benchmark directory" in capsys.readouterr().err
+
+
 def test_a_file_that_should_not_be_there(store, built, capsys):
     (built / "notes.txt").write_text("mine")
     assert check_rebuild([str(built)]) == 1

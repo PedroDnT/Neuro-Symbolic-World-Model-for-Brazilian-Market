@@ -4,7 +4,8 @@
 
 1. The warehouse is built from the facts of this directory with the command of src.warehouse.build. The file must have
    the same bytes as warehouse.duckdb.
-2. Every other file must be what src.evalset.final builds now from the benchmark beside it, store/benchmark.
+2. Every other file must be what src.evalset.final builds now from the benchmark directory that README.md names,
+   which is beside this one.
 
 Exit code: 0 the same, 1 any difference, 2 wrong arguments.
 """
@@ -16,7 +17,7 @@ import tempfile
 from pathlib import Path
 from typing import Optional
 
-from src.evalset.final import FACTS, WAREHOUSE, Refused, files, make
+from src.evalset.final import FACTS, README, WAREHOUSE, Refused, files, make, source
 from src.warehouse import build as warehouse
 
 
@@ -30,8 +31,10 @@ def check(directory: Path) -> list[str]:
             problems.append(f"{WAREHOUSE}: no such file")
         elif rebuilt.read_bytes() != (directory / WAREHOUSE).read_bytes():
             problems.append(f"{WAREHOUSE}: not the bytes that {FACTS}/ gives")
+        if not (directory / README).is_file():
+            return [*problems, f"{README}: no such file, and it names the benchmark directory"]
         fresh.mkdir()
-        make(directory.resolve().parent / "benchmark", fresh)
+        make(directory.resolve().parent / source((directory / README).read_text(encoding="utf-8")), fresh)
         saved, now = files(directory), files(fresh)
         problems += [f"{name}: no such file" for name in sorted(now.keys() - saved.keys() - {WAREHOUSE})]
         problems += [f"{name}: should not be there" for name in sorted(saved.keys() - now.keys())]
@@ -42,7 +45,7 @@ def check(directory: Path) -> list[str]:
 
 def main(arguments: Optional[list[str]] = None) -> int:
     parser = argparse.ArgumentParser(prog="python -m src.evalset.check_rebuild", description=__doc__.split("\n")[0])
-    parser.add_argument("directory", type=Path, help="the directory store/final, beside benchmark/")
+    parser.add_argument("directory", type=Path, help="the directory store/final, beside the directory of its round")
     given = parser.parse_args(arguments)
     try:
         problems = check(given.directory)

@@ -16,9 +16,10 @@ Every item
 
 Amounts (debt line, maturity bucket)
     amounts               1 printed number, or the 2 that make up the line when the page prints no total (current
-                          and non-current). Each must be a number of the quote, and 2 strings must be 2 separate
-                          numbers of it. amount_as_written = the exact sum of parse_number over the strings, so
-                          for 2 parts it is a number that the page does not print as such; the quote shows both.
+                          and non-current, or principal and interest of a bucket). Each must be a number of the
+                          quote, and 2 strings must be 2 separate numbers of it. amount_as_written = the exact sum
+                          of parse_number over the strings, so for 2 parts it is a number that the page does not
+                          print as such; the quote shows both.
     unit                  unit_factor = UNIT_FACTORS[unit], and amount_brl = amount_as_written * unit_factor.
     unit_as_written       proves the unit: it must be in the pages that the model read and name the same unit. Then
                           unit_basis is "stated".
@@ -84,7 +85,7 @@ from pydantic import BaseModel, ConfigDict, Field
 from src.warehouse.records import CovenantRecord, DebtLineRecord, MaturityBucketRecord
 
 # Change it with every change of INSTRUCTIONS or of the schema. A test pins the hash of both.
-PROMPT_VERSION = "debt-v2.4"
+PROMPT_VERSION = "debt-v2.5"
 
 # The closed lists of the warehouse, taken from its contracts so that they cannot drift.
 Indexer = DebtLineRecord.model_fields["indexer"].annotation
@@ -208,8 +209,10 @@ General rules:
 5. Each real of debt is in 1 item only. Never give a total or a subtotal together with its parts. When 2
    tables show the same debt, use 1 table. A dash means zero: give no item for a line or a period whose
    amount at the reference date is a dash, and leave a dash out of amounts.
-6. amounts holds the printed total of the line. Only when the line prints a current ("circulante") and a
-   non-current ("não circulante") amount and no total, it holds these 2 numbers.
+6. amounts holds the printed total of the line at the reference date. Only when the line prints a current
+   ("circulante") and a non-current ("não circulante") amount and no total of the 2, it holds these 2 numbers,
+   both of the reference date, and never only 1 of them. For the line "120 95 3.400 3.100" under the headings
+   circulante 2025 and 2024, não circulante 2025 and 2024, amounts is ["120", "3.400"].
 7. unit is the unit of the amounts of this item: reais, thousand ("em milhares de reais", "R$ mil"),
    million ("em milhões de reais"), billion ("bilhões") or not_stated. Pages mix units, so look first at
    the sentence or the table of the item and then at the heading of its page. unit_as_written copies the
@@ -218,9 +221,15 @@ General rules:
 9. Return an empty list when the pages do not give the item.
 
 Debt lines (loans, financing, debentures, notes, bonds: "empréstimos, financiamentos e debêntures"):
-10. Use the table that prints the balance of each line with its rate or indexer. When more than 1 table does,
-    use the one that also names the lender or the type of debt. Give 1 item for each line with a balance.
-    When the table prints lines and also their subtotals, give the lines and not the subtotals.
+10. Use the tables of the note on loans, financing and debentures before a table of the risk note ("risco",
+    "exposição", "sensibilidade"), and never a table of the changes in the year ("movimentação"). In that note,
+    use the table that prints the balance of each line with its rate or indexer. When more than 1 table does,
+    use the most detailed one: the table that names each contract, lender or issue comes before a table whose
+    lines are only indexers or currencies. When no table of the note prints a rate or an indexer, use its table
+    of balances by lender or type, and take the indexer of each line from the text of the note. Give 1 item for
+    each line with a balance, also when the table runs over many pages and has hundreds of lines.
+    A row that adds up other rows (a heading with a total, "Subtotal", "Total moeda nacional") is a subtotal:
+    give the lines and not the subtotals.
 11. These are not debt lines: lease liabilities ("arrendamentos"); debt raised after the reference date
     ("eventos subsequentes"); credit lines not used; the amount of a new issue or of a payment during the
     year; guarantees; derivatives and effects of hedge; deductions such as "custo de captação" or
@@ -229,10 +238,11 @@ Debt lines (loans, financing, debentures, notes, bonds: "empréstimos, financiam
 12. indexer is the one printed in the line or in the heading above it, before any swap. When a note says that the
     printed rates already include the swaps, still give the printed one, and swapped_to_cdi is false.
     For debt in reais: CDI (also "DI", "99% do CDI"), SELIC, IPCA, TJLP_TLP ("TJLP", "TLP", "URTJLP"),
-    FIXED ("pré-fixado", or only a rate in percent), OTHER ("TR", "IGP-M", several indexers in 1 line, or
-    an indexer that the pages do not give). For debt in a foreign currency use the currency and never the
-    rate: USD, EUR or OTHER_FX, also when the rate is fixed. SOFR means USD and Euribor means EUR, unless
-    the page names another currency.
+    FIXED ("pré-fixado", or a rate in percent of this line with no indexer), OTHER ("TR", "IGP-M", several
+    indexers in 1 line, or an indexer that the pages do not give). An average rate of several contracts ("taxa
+    média") is not the rate of the line: a line with only an average rate and no indexer is OTHER. For debt in
+    a foreign currency use the currency and never the rate: USD, EUR or OTHER_FX, also when the rate is fixed.
+    SOFR means USD and Euribor means EUR, unless the page names another currency.
 13. currency is BRL for debt in reais, USD, EUR, or the ISO code of the other currency (JPY for "iene", GBP
     for "libra"). For foreign debt whose currency the pages do not name ("VC", "variação cambial", "cesta
     de moedas"), use OTHER_FX and null.
@@ -251,7 +261,8 @@ Maturity schedule ("cronograma de vencimento", "cronograma de amortização", "r
     the note does not make it clear. When the pages print a carrying schedule and an undiscounted schedule
     of the same debt, give both, each with its own amount_basis; this is the only exception to rule 5.
     Give at most 1 schedule of each basis for the same debt. When 1 table splits both the balance and the
-    principal, use the balance.
+    principal, use the balance. When a schedule prints principal and interest apart, with no total of only
+    these 2, amounts holds the 2 numbers.
 18. When the periods are column headings, period_label is the heading and the quote is the table line with
     the amounts.
 19. period_basis is calendar when the label prints years. first_year and last_year copy the printed years:
