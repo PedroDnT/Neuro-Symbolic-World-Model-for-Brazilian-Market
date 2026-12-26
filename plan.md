@@ -412,7 +412,7 @@ P3d: done
 P4a: done
 P4b: done
 P4c: done
-P4d: running
+P4d: done
 P5a: pending
 P5b: pending
 P6a: pending

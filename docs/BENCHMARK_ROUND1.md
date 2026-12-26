@@ -257,4 +257,144 @@ does not change the winner. A new rule needs a new document and a new directory.
 
 ## Result
 
-Not run yet.
+Run on 2026-12-26 with `python -m src.benchmark.run store/benchmark`, 1 step at a time, in the order of section 7.
+The tables below are the output of `--step report`. Every number comes from the files in `store/benchmark/`.
+
+**Winner: T3** (`meta/muse-ember-1.1`). the highest score by the rule, 0.897, and at least 0.800.
+
+### Scores
+
+| Name | Model | Score | F1 debt line | F1 maturity bucket | F1 covenant | Cost in US$ |
+| --- | --- | --- | --- | --- | --- | --- |
+| T3 | `meta/muse-ember-1.1` | 0.897 | 0.789 | 0.943 | 0.960 | 0.10587653604 |
+| T2 | `mistralai/mistral-5-flash` | 0.880 | 0.842 | 0.859 | 0.940 | 0.15577062732 |
+| T4 | `openai/gpt-6-luna` | 0.806 | 0.652 | 0.813 | 0.954 | 0.12809030850 |
+| T1 | `deepseek/deepseek-v4.1-flash-1214` | 0.534 | 0.512 | 0.485 | 0.605 | 0.02637663732 |
+
+### Precision / recall / F1
+
+| Run | How | debt line | maturity bucket | covenant |
+| --- | --- | --- | --- | --- |
+| text-T3 | average of the companies | 0.800 / 0.784 / 0.789 | 0.926 / 0.972 / 0.943 | 0.960 / 0.960 / 0.960 |
+| text-T3 | all items together | 0.863 / 0.628 / 0.727 | 0.934 / 0.979 / 0.956 | 0.944 / 0.944 / 0.944 |
+| text-T2 | average of the companies | 0.861 / 0.831 / 0.842 | 0.862 / 0.862 / 0.859 | 0.940 / 0.940 / 0.940 |
+| text-T2 | all items together | 0.967 / 0.642 / 0.771 | 0.958 / 0.855 / 0.903 | 0.959 / 0.870 / 0.913 |
+| text-T4 | average of the companies | 0.696 / 0.637 / 0.652 | 0.885 / 0.777 / 0.813 | 0.960 / 0.949 / 0.954 |
+| text-T4 | all items together | 0.928 / 0.479 / 0.632 | 0.948 / 0.752 / 0.838 | 0.942 / 0.907 / 0.925 |
+| text-T1 | average of the companies | 0.601 / 0.489 / 0.512 | 0.530 / 0.461 / 0.485 | 0.610 / 0.601 / 0.605 |
+| text-T1 | all items together | 0.782 / 0.354 / 0.488 | 0.948 / 0.379 / 0.542 | 0.864 / 0.352 / 0.500 |
+| vision-T2 | average of the companies | 0.995 / 0.898 / 0.938 | 0.800 / 0.800 / 0.800 | 0.950 / 0.920 / 0.933 |
+| vision-T2 | all items together | 0.988 / 0.776 / 0.869 | 0.862 / 0.862 / 0.862 | 0.933 / 0.875 / 0.903 |
+| vision-T3 | average of the companies | 0.996 / 0.953 / 0.973 | 1.000 / 1.000 / 1.000 | 1.000 / 0.960 / 0.978 |
+| vision-T3 | all items together | 0.990 / 0.897 / 0.941 | 1.000 / 1.000 / 1.000 | 1.000 / 0.938 / 0.968 |
+
+### F1 without empty companies, and precision before the check
+
+| Run | F1 debt line (companies) | F1 maturity bucket (companies) | F1 covenant (companies) | before the check, debt line | before the check, maturity bucket | before the check, covenant |
+| --- | --- | --- | --- | --- | --- | --- |
+| text-T3 | 0.780 (24) | 0.941 (24) | 0.933 (15) | 0.848 (452 of 533) | 0.921 (280 of 304) | 0.943 (50 of 53) |
+| text-T2 | 0.835 (24) | 0.853 (24) | 0.900 (15) | 0.966 (489 of 506) | 0.886 (248 of 280) | 0.959 (47 of 49) |
+| text-T4 | 0.637 (24) | 0.805 (24) | 0.923 (15) | 0.929 (351 of 378) | 0.884 (198 of 224) | 0.811 (43 of 53) |
+| text-T1 | 0.491 (24) | 0.464 (24) | 0.342 (15) | 0.717 (248 of 346) | 0.881 (111 of 126) | 0.870 (20 of 23) |
+| vision-T2 | 0.923 (4) | 0.750 (4) | 0.917 (4) | 0.962 (102 of 106) | 0.862 (25 of 29) | 0.938 (15 of 16) |
+| vision-T3 | 0.966 (4) | 1.000 (4) | 0.972 (4) | 0.991 (105 of 106) | 1.000 (29 of 29) | 1.000 (16 of 16) |
+
+### Errors
+
+| Run | Wrong column (debt, buckets) | Right number, wrong field (debt, buckets) | Strict sign | Probably another table | Check stopped | Dropped items |
+| --- | --- | --- | --- | --- | --- | --- |
+| text-T3 | 57, 10 | 16, 10 | 0 | 2437, 14443 | none | amount_not_in_quote 2, column_order 4, contract 1, level_not_in_quote 1, level_unit_mismatch 1, not_an_amount 1, quote_not_on_page 1 |
+| text-T2 | 9, 7 | 7, 4 | 0 | 2437, 11312, 14443 | none | column_order 4, contract 1, period_given_twice 16, quote_not_on_page 2, unit_not_copied 89 |
+| text-T4 | 6, 6 | 21, 6 | 0 | none | none | comparator_mismatch 11, contract 4, label_not_on_page 2, level_not_a_number 2, quote_not_on_page 6, threshold_not_a_number 2 |
+| text-T1 | 33, 6 | 39, 0 | 0 | none | none | comparator_not_stated 1, contract 29, duplicate 1, indexer_mismatch 9, label_months_mismatch 2, label_not_on_page 2, label_years_mismatch 5, level_not_a_number 1, level_not_in_quote 1, number_already_used 1, quote_not_on_page 11, too_many_amounts 16, unit_unknown 1 |
+| vision-T2 | 0, 0 | 1, 4 | 0 | none | none | label_not_on_page 32, quote_not_on_page 72 |
+| vision-T3 | 0, 0 | 1, 0 | 0 | none | none | label_not_on_page 30, quote_not_on_page 49 |
+
+### Debt coverage: debt lines of the model divided by those of the gold
+
+| Company | text-T3 | text-T2 | text-T4 | text-T1 | vision-T2 | vision-T3 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2437 | 1.000 | 1.000 | 1.000 | 0.000 |  |  |
+| 4030 | 1.000 | 1.000 | 1.180 | 0.016 |  |  |
+| 4170 | 0.950 | 1.119 | 0.950 | 0.950 |  |  |
+| 4820 | 1.000 | 1.000 | 0.984 | 1.000 |  |  |
+| 9067 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
+| 9512 | 1.000 | 1.000 | 0.000 | 0.305 |  |  |
+| 11312 | 1.000 | 1.000 | 0.000 | 0.000 |  |  |
+| 12653 | 1.000 | 1.000 | 1.000 | 1.000 |  |  |
+| 14443 | 0.972 | 1.001 | 0.971 | 1.000 |  |  |
+| 15253 | 0.872 | 0.000 | 0.747 | 0.000 |  |  |
+| 15539 | 1.000 | 1.000 | 0.000 | 0.000 |  |  |
+| 17329 | 1.021 | 1.004 | 0.000 | 0.547 |  |  |
+| 18660 | n/a | n/a | n/a | n/a | n/a | n/a |
+| 18821 | 1.000 | 1.000 | 0.000 | 1.019 |  |  |
+| 19739 | 1.160 | 1.000 | 1.000 | 0.000 |  |  |
+| 19836 | 1.004 | 1.000 | 1.000 | 1.004 |  |  |
+| 20010 | 1.000 | 1.000 | 1.000 | 0.115 |  |  |
+| 20788 | 1.000 | 1.000 | 1.000 | 0.978 |  |  |
+| 22187 | 1.000 | 1.000 | 0.633 | 1.000 | 0.633 | 1.000 |
+| 24112 | 0.998 | 0.998 | 0.894 | 0.000 | 0.998 | 0.998 |
+| 24821 | 1.016 | 0.829 | 1.000 | 0.624 |  |  |
+| 25003 | 1.000 | 1.000 | 1.009 | 0.551 | 0.547 | 0.796 |
+| 25917 | 1.000 | 1.000 | 1.000 | 1.000 |  |  |
+| 27642 | 1.000 | 1.000 | 1.000 | 1.000 |  |  |
+| 28142 | 0.893 | 0.999 | 0.000 | 0.872 |  |  |
+
+### Cost, time and failures
+
+| Run | Cost in US$ | Time | Failures | Hosts |
+| --- | --- | --- | --- | --- |
+| text-T1 | 0.02637663732 | 2.6 min | failed attempts 0, calls not billed 0, refusals 0, cut replies 0, failed second calls 0 | PrimaLabs (deepseek/deepseek-v4.1-flash-1214): 37 |
+| text-T2 | 0.15577062732 | 19.9 min | failed attempts 2, calls not billed 0, refusals 0, cut replies 2, failed second calls 0 | Mistral (mistralai/mistral-5-flash): 31 |
+| text-T3 | 0.10587653604 | 3.1 min | failed attempts 0, calls not billed 0, refusals 0, cut replies 0, failed second calls 0 | Google (meta/muse-ember-1.1): 21; Meta (meta/muse-ember-1.1): 10 |
+| text-T4 | 0.12809030850 | 4.4 min | failed attempts 0, calls not billed 0, refusals 0, cut replies 0, failed second calls 0 | OpenAI (openai/gpt-6-luna): 30 |
+| vision-T2 | 0.09025006716 | 5.4 min | failed attempts 0, calls not billed 0, refusals 0, cut replies 0, failed second calls 0 | Mistral (mistralai/mistral-5-flash): 85 |
+| vision-T3 | 0.09442746918 | 1.6 min | failed attempts 0, calls not billed 0, refusals 0, cut replies 0, failed second calls 0 | Google (meta/muse-ember-1.1): 59; Meta (meta/muse-ember-1.1): 26 |
+
+All runs together: US$ 0.60079164552.
+
+### Vision beside text, on the same companies
+
+| Run | Companies | Score | P / R / F1 debt line | P / R / F1 maturity bucket | P / R / F1 covenant | State |
+| --- | --- | --- | --- | --- | --- | --- |
+| vision-T2 | 5 | 0.891 | 0.995 / 0.898 / 0.938 | 0.800 / 0.800 / 0.800 | 0.950 / 0.920 / 0.933 | finished |
+| text-T2 | 5 | 0.997 | 1.000 / 0.984 / 0.992 | 1.000 / 1.000 / 1.000 | 1.000 / 1.000 / 1.000 |  |
+| vision-T3 | 5 | 0.984 | 0.996 / 0.953 / 0.973 | 1.000 / 1.000 / 1.000 | 1.000 / 0.960 / 0.978 | finished |
+| text-T3 | 5 | 0.995 | 1.000 / 0.972 / 0.985 | 1.000 / 1.000 / 1.000 | 1.000 / 1.000 / 1.000 |  |
+
+### The first reply of the vision runs against the picture facts
+
+| Run | Company | Table | TP | FP | FN | P / R / F1 |
+| --- | --- | --- | --- | --- | --- | --- |
+| vision-T2 | 18660 | debt line | 13 | 0 | 0 | 1.000 / 1.000 / 1.000 |
+| vision-T2 | 18660 | maturity bucket | 15 | 0 | 0 | 1.000 / 1.000 / 1.000 |
+| vision-T3 | 18660 | debt line | 13 | 0 | 0 | 1.000 / 1.000 / 1.000 |
+| vision-T3 | 18660 | maturity bucket | 15 | 0 | 0 | 1.000 / 1.000 / 1.000 |
+
+### What the result says
+
+- **T3 wins with 0.897**, above the minimum of 0.800. T2 has 0.880. Each model ran once on 25 companies, so this
+  difference of 0.017 can be chance (section 8). T4 has 0.806 and T1 has 0.534.
+- **Covenants and maturity buckets are read well** by the winner: F1 0.960 and 0.943.
+- **Debt lines are the weak table**: F1 0.789. The check proved every number on the page, and 57 wrong debt lines of the
+  winner still hold a number that no gold item has. This is the error that the check cannot see: a real number from
+  another column, row or table.
+- 2 companies give most of this loss. For Energisa (15253) the gold uses the tables by contract, with 210 lines; T3
+  gave 10 lines of another table and no pair. T2 failed on it twice, because the limit of 32,000 output tokens cut
+  the reply. For J&F (28142) T3 gave 26 lines and none is a pair.
+- For Axia (2437) and Sabesp (14443) the lines of T3 add up to the gold debt, but they do not pair: probably another
+  table of the same debt.
+- **Vision works on the 5 companies**: T3 has 0.984 there, and text has 0.995 on the same 5. For CPFL, both vision
+  models read all 13 debt lines and all 15 buckets of the pictures right in the first reply. The check then drops
+  them, because the text layer does not print them.
+- All runs cost US$ 0.60 of the cap of US$ 8. The worst case of the rule was US$ 6.17.
+
+### Notes
+
+- Before the first run, 1 invented company (`tests/fixtures/extraction_v2/store`, no real data) was sent once to each
+  model to test the connection and the output format. This cost US$ 0.0055. It is not in the ledger and no real
+  company was read.
+- The rule prints a worst case of US$ 6.1704 and the runner printed US$ 6.1705: the rule added rounded numbers.
+- The saved replies of the runs in progress were committed several times during the text step, so that a lost
+  machine could not lose paid replies. No reply was changed or deleted.
+- A minimum score and the choice of the next step are the owner's. This document does not change after this section.
