@@ -1,0 +1,437 @@
+{
+ "run_id": "25003-20261226T165313Z-12a79a3f",
+ "cd_cvm": 25003,
+ "id_doc": 155854,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "reader": "text",
+ "vision_model": null,
+ "effort": "low",
+ "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T16:53:13Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "21": "6b4e99c137813caf78749a4f44d6990af52c51cfc5b27fe5e953c4d38fee7763",
+  "22": "5c28b82eb75b72d9a26aad25f25ae62a08b3725711c55d20d05d51d3be8706ec",
+  "23": "975b65556bbcb743cc1f4bc4317543808313cb4b983ca12e24cf04d3ab5226a6",
+  "24": "d160453c126c2be4caaceb9b9ac0a8ec8b43c6671ca34fe12bd5d0c665013938",
+  "25": "4bf870363f4b8d20e874dceeb3b8ea72b23aa174f789ecea1069a5b5f44dfd63",
+  "26": "8c3f7873ddc33b63d5bf8f2cf5e24a87f96cfc4b0b7d89bcbdf926c5b5bb6def",
+  "27": "8b3c9d9ba73cbf025666e6c5cd22329fc63baf74a3161a3502176e16266c105b",
+  "28": "826cac48653abf309e64de5cc59aa5e2edbafc8697ff91e72b53fdc294aa8a7d",
+  "42": "653913afa093ae8459f9e7b3edd74066e96e3b0b18d79078819ae00657002d58",
+  "43": "ab6fdc94a9079358c98894f695561ffc6e3d74288a21881203cbdd43aa78a9c4",
+  "44": "795ae6d1fd6df849e48dd80815131a27a8a90af0076e4a0ee735aa93af0b2cde",
+  "45": "8f28924061aa5cfeca43af82a289e3c5858036eedaa7b00331d5bc6e3a43bc5e",
+  "46": "1e047f0a325d2f3de7695cf04aacb9d109853dc96aca57d64dede288bd70ef51",
+  "59": "45cc03add77c62b943c117a967aafb03b7ed0a5b063cab8526f792b6e7a5e804",
+  "60": "4126cf0ac23e6b72fa3694993c823f6708f5ada5f23fd5b89d7ab45a486eb0e6"
+ },
+ "calls": [
+  {
+   "method": "extract",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "model_reported": "deepseek/deepseek-v4.1-flash-1214",
+   "provider": "PrimaLabs",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 42,
+      "quote": "Certificados de Recebíveis do Agronegócio - CRA 16,80% CDI + spread mai-37 Real - - 5.287.623 6.040.273",
+      "instrument": "Certificados de Recebíveis do Agronegócio - CRA",
+      "lender": null,
+      "stated_rate": "16,80%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "5.287.623"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "FINAME Direto 11,86% IPCA + spread / Selic + spread dez-29 Real - - 3.583.560 3.237.551",
+      "instrument": "FINAME Direto",
+      "lender": null,
+      "stated_rate": "11,86%",
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "3.583.560"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "Certificados de Recebíveis Imobiliários - CRI 14,30% IPCA + spread / Selic + spread out-33 Real - - 2.382.532 2.308.940",
+      "instrument": "Certificados de Recebíveis Imobiliários - CRI",
+      "lender": null,
+      "stated_rate": "14,30%",
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.382.532"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "Notas comerciais 17,96% CDI + spread dez-30 Real - - 2.082.869 2.275.358",
+      "instrument": "Notas comerciais",
+      "lender": null,
+      "stated_rate": "17,96%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.082.869"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "Certificados de Depósitos Bancários - CDB 14,24% Pré-fixada out/28 Real - - 2.009.284 1.756.203",
+      "instrument": "Certificados de Depósitos Bancários - CDB",
+      "lender": null,
+      "stated_rate": "14,24%",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.009.284"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "Nota de Créditos à Exportação - NCE 17,35% CDI + spread set-30 Real - - 581.335 757.486",
+      "instrument": "Nota de Créditos à Exportação - NCE",
+      "lender": null,
+      "stated_rate": "17,35%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "581.335"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "Cédulas de Crédito Bancário - CCB 14,21% CDI + spread mar-30 Real 414.146 - 908.191 355.839",
+      "instrument": "Cédulas de Crédito Bancário - CCB",
+      "lender": null,
+      "stated_rate": "14,21%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "908.191"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "Fundo de Desenvolvimento do Nordeste - FNE 7,12% IPCA + spread mar-42 Real - - 705.236 684.507",
+      "instrument": "Fundo de Desenvolvimento do Nordeste - FNE",
+      "lender": null,
+      "stated_rate": "7,12%",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "705.236"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "Fundo de Desenvolvimento do Norte - FNO 7,67% IPCA + spread out-31 Real - - 175.624 180.611",
+      "instrument": "Fundo de Desenvolvimento do Norte - FNO",
+      "lender": null,
+      "stated_rate": "7,67%",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "175.624"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "Credíto Direto ao Consumidor - CDC 16,35% CDI + spread fev-28 Real - - 25.997 34.466",
+      "instrument": "Credíto Direto ao Consumidor - CDC",
+      "lender": null,
+      "stated_rate": "16,35%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "25.997"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "Certificados de Depósitos Interbancários - CDI 16,02% Pós-fixada abr/26 Real - - 96.969 77.932",
+      "instrument": "Certificados de Depósitos Interbancários - CDI",
+      "lender": null,
+      "stated_rate": "16,02%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "96.969"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "Financiadora de Estudos e Projetos - FINEP 13,87% TJLP + spread jul-30 Real - - 18.057 21.447",
+      "instrument": "Financiadora de Estudos e Projetos - FINEP",
+      "lender": null,
+      "stated_rate": "13,87%",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "18.057"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "Certificados de Direitos Creditórios do Agronegócio - CDCA 13,14% Pré-fixada / CDI + spread set-31 Real - - 906.337 859.228",
+      "instrument": "Certificados de Direitos Creditórios do Agronegócio - CDCA",
+      "lender": null,
+      "stated_rate": "13,14%",
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "906.337"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "Fundo Constitucional do Centro-Oeste - FCO 6,21% IPCA + spread set-39 Real - - 51.320 23.348",
+      "instrument": "Fundo Constitucional do Centro-Oeste - FCO",
+      "lender": null,
+      "stated_rate": "6,21%",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "51.320"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "CCB Cambial Dolar 5,54% Pré-fixada jan-31 Dólar e Euro 1.502.505 2.938.939 - 3.356",
+      "instrument": "CCB Cambial Dolar",
+      "lender": null,
+      "stated_rate": "5,54%",
+      "indexer": "OTHER_FX",
+      "currency": null,
+      "swapped_to_cdi": false,
+      "amounts": [],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "Senior Notes - BOND 9,50% Pré=fixada fev-31 Dólar - - 6.303.403 8.057.300",
+      "instrument": "Senior Notes - BOND",
+      "lender": null,
+      "stated_rate": "9,50%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "6.303.403"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "Crédito internacional 15,91% CDI + spread out-28 Dólar - - 5.264.336 2.715.339",
+      "instrument": "Crédito internacional",
+      "lender": null,
+      "stated_rate": "15,91%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "5.264.336"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "Banco Interamericano de Desenvolvimento - BID 9,29% CDI + spread dez-31 Dólar e Euro - - 669.172 706.941",
+      "instrument": "Banco Interamericano de Desenvolvimento - BID",
+      "lender": "Banco Interamericano de Desenvolvimento - BID",
+      "stated_rate": "9,29%",
+      "indexer": "OTHER_FX",
+      "currency": null,
+      "swapped_to_cdi": false,
+      "amounts": [
+       "669.172"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "Outros 15,94% \"Pré-fixada\" ago-28 Dólar e Real - - 176.805 24.426",
+      "instrument": "Outros",
+      "lender": null,
+      "stated_rate": "15,94%",
+      "indexer": "OTHER_FX",
+      "currency": null,
+      "swapped_to_cdi": false,
+      "amounts": [
+       "176.805"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "maturity_buckets": [
+     {
+      "page": 25,
+      "quote": "Empréstimos, financiamentos e debêntures 56.668.673 90.505.660 13.951.998 19.513.151 57.040.511",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "13.951.998"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 25,
+      "quote": "Empréstimos, financiamentos e debêntures 56.668.673 90.505.660 13.951.998 19.513.151 57.040.511",
+      "period_label": "Até 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "19.513.151"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 25,
+      "quote": "Empréstimos, financiamentos e debêntures 56.668.673 90.505.660 13.951.998 19.513.151 57.040.511",
+      "period_label": "Acima de 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "57.040.511"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "covenants": [
+     {
+      "page": 45,
+      "quote": "Dívida Líquida / EBITDA Adicionado (Locais) Menor igual a 3,5 2,0 2,5",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida Líquida / EBITDA Adicionado (Locais)",
+      "comparator": "<=",
+      "threshold": "3,5",
+      "current_level": "2,0",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "annual",
+      "instrument": null,
+      "compliance_status": "complied"
+     },
+     {
+      "page": 45,
+      "quote": "Dívida Líquida / EBITDA (Bonds) Menor igual a 4,0 3,0 3,7",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida Líquida / EBITDA (Bonds)",
+      "comparator": "<=",
+      "threshold": "4,0",
+      "current_level": "3,0",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "annual",
+      "instrument": "Bonds",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 45,
+      "quote": "EBITDA Adicionado / Despesas Financeiras Líquidas Maior igual que 2,0 3,1 2,9",
+      "metric": "ebitda_to_interest",
+      "metric_as_written": "EBITDA Adicionado / Despesas Financeiras Líquidas",
+      "comparator": ">=",
+      "threshold": "2,0",
+      "current_level": "3,1",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "annual",
+      "instrument": null,
+      "compliance_status": "complied"
+     }
+    ]
+   },
+   "cost_usd": "0.0007675074",
+   "cost_basis": "reported",
+   "input_tokens": 23910,
+   "output_tokens": 3073
+  }
+ ]
+}

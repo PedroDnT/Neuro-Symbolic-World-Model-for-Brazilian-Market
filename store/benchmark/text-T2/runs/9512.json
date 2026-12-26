@@ -1,0 +1,383 @@
+{
+ "run_id": "9512-20261226T165622Z-20a23151",
+ "cd_cvm": 9512,
+ "id_doc": 155122,
+ "model": "mistralai/mistral-5-flash",
+ "reader": "text",
+ "vision_model": null,
+ "effort": "low",
+ "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T16:56:22Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "41": "392ae7cf53eb7823babb1514698758b6560a409debad1a93614c7df2f5f74ae3",
+  "42": "91f535a936453a1055884bb8feb81dfa8d30c08f648c1643ff61640aaa6476b0",
+  "92": "756b12d72b2c0bded8dc8f2a0736fa0719aaaecbb0a61a2a8ad9ce005786ba17",
+  "93": "ab28ae18cb86239ab3ab9ce6d8af2afce03fa82d7c155ad54da7f00a22db056f",
+  "94": "82735c6a5c85800ca1fa76639dfc8aab818849a6b4a653e753ff2d5ca6a16621",
+  "95": "a85ce415abd78725cddd7c8b90ef1722f958f3c329f66012a002f3a370c2be91",
+  "96": "86fa5f9f11e7d3503d85dbf9dd4046a4dc7a9ea83fe08184dabc29f24a44cd96",
+  "97": "e128efcb8a8def596026d4a173b9affcd46d89820b7f5388e709922859fe5307",
+  "98": "90f377cc476fb0f43071c7ba2464d93edc3a12f41b7a71940988445158b08adf",
+  "110": "5afeebacada9ecf4536fc20790cfc2385429316711f8648dff0f9a1fe52cfa18",
+  "111": "9318161d490d8ec9ec48672e82aa3b6316d1420946bb3041d833b8e6d9fa9aeb",
+  "116": "6d5a8b6dd6d64075f9b3d5408f933ae6d9bb76106d20e930b8d5ae7be4748778",
+  "117": "c66f7d0d52b8f3c71543e4a1f5fcdbb093bdb02e9fb347c2f1ff13cea7046598",
+  "118": "0af0a1e1c29f07730189ecdbc6a18e2442b929eaba9677a495d2edfc447e33cb"
+ },
+ "calls": [
+  {
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 94,
+      "quote": "Indexados a taxas flutuantes (2) 6.409 7.270 2.880 792 3.845 1.222 22.418",
+      "instrument": "Financiamentos em Dólares",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "22.418"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 94,
+      "quote": "Indexados a taxas fixas 1.551 3.735 5.725 3.107 7.359 47.616 69.093",
+      "instrument": "Financiamentos em Dólares",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "69.093"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 94,
+      "quote": "Indexados a taxas flutuantes (3) 1.570 188 188 188 2.905 26.157 31.196",
+      "instrument": "Financiamentos em Reais",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "31.196"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 94,
+      "quote": "Indexados a taxas fixas 2.122 623 570 5.104 589 2.472 11.480",
+      "instrument": "Financiamentos em Reais",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "11.480"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 94,
+      "quote": "Indexados a taxas fixas 117 − 576 142 285 1.988 3.108",
+      "instrument": "Financiamentos em Euro",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "EUR",
+      "currency": "EUR",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "3.108"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 94,
+      "quote": "Indexados a taxas fixas 225 − − 2.179 − 3.058 5.462",
+      "instrument": "Financiamentos em Libras",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER_FX",
+      "currency": "GBP",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "5.462"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 94,
+      "quote": "Indexados a taxas flutuantes 32 25 25 25 2.625 − 2.732",
+      "instrument": "Financiamentos em Renminbi",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER_FX",
+      "currency": "CNY",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.732"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     }
+    ],
+    "maturity_buckets": [
+     {
+      "page": 94,
+      "quote": "Total em 31 de dezembro de 2025 12.026 11.841 9.964 11.537 17.608 82.513 145.489 142.557",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "12.026"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 94,
+      "quote": "Total em 31 de dezembro de 2025 12.026 11.841 9.964 11.537 17.608 82.513 145.489 142.557",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "11.841"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 94,
+      "quote": "Total em 31 de dezembro de 2025 12.026 11.841 9.964 11.537 17.608 82.513 145.489 142.557",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "9.964"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 94,
+      "quote": "Total em 31 de dezembro de 2025 12.026 11.841 9.964 11.537 17.608 82.513 145.489 142.557",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "11.537"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 94,
+      "quote": "Total em 31 de dezembro de 2025 12.026 11.841 9.964 11.537 17.608 82.513 145.489 142.557",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "17.608"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 94,
+      "quote": "Total em 31 de dezembro de 2025 12.026 11.841 9.964 11.537 17.608 82.513 145.489 142.557",
+      "period_label": "2031 em diante",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "82.513"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 94,
+      "quote": "Total (1) 19.890 21.885 19.407 20.455 25.775 163.635 271.047 271.600",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "19.890"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 94,
+      "quote": "Total (1) 19.890 21.885 19.407 20.455 25.775 163.635 271.047 271.600",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "21.885"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 94,
+      "quote": "Total (1) 19.890 21.885 19.407 20.455 25.775 163.635 271.047 271.600",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "19.407"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 94,
+      "quote": "Total (1) 19.890 21.885 19.407 20.455 25.775 163.635 271.047 271.600",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "20.455"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 94,
+      "quote": "Total (1) 19.890 21.885 19.407 20.455 25.775 163.635 271.047 271.600",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "25.775"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 94,
+      "quote": "Total (1) 19.890 21.885 19.407 20.455 25.775 163.635 271.047 271.600",
+      "period_label": "2031 em diante",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "163.635"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     }
+    ],
+    "covenants": []
+   },
+   "cost_usd": "0.00270342468",
+   "cost_basis": "reported",
+   "input_tokens": 16743,
+   "output_tokens": 5518
+  }
+ ]
+}

@@ -1,0 +1,557 @@
+{
+ "run_id": "24821-20261226T165303Z-68055acb",
+ "cd_cvm": 24821,
+ "id_doc": 154910,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "reader": "text",
+ "vision_model": null,
+ "effort": "low",
+ "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T16:53:03Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "9": "274de044d5e70e210d0d00bf125c5c30982edc6e3a0e55a343b14ea927f3feda",
+  "10": "f8faa2e22e8f916761e4f84e4d5de6c1c65e69ddbc6908f803dea31426bc56f2",
+  "45": "ae638d8619c70a667ba8ba1f01769ed802deab2b137104459def1bb46304059e",
+  "46": "531b98c04b33d9e5e8cacc6594f2984000177aa291e208f40b4696dfbe55cf03",
+  "52": "8116949f6c6fe5ed2d8757e9c388520ad72b70cabc6eb12ad5b80af704c4c56d",
+  "53": "a45375249ecada4966322db046f8c8185c15cfe124f868ee55d58b0d1fca7979",
+  "54": "56e9f75f5ed44334e44e98c9146b056c71de5841a25f43aa0bfd247b0270954f",
+  "55": "40e426df32d2c5db14c3c38befb713d38b072b80519fe596e8a9c45c976cc668",
+  "56": "c59482d5b2d84bc45e9e73874ac66f814ade5c73dd11acd96096de43e51fd67d",
+  "57": "dabb1a2503d4c5467a0f0e831dbffa961c3ed3b8ba453f700fa1bcada84dbb15",
+  "58": "9a8dff312c598fcf451e53eeeb3f24984f75ae149eb196036ffaa384c9e45889",
+  "59": "1364c68ba53bd592d9d2d7139996373e1f06435d4f6afa1119f9cb1eafc25960",
+  "60": "b48d1a807889b1493269e24002ba5f820ea58a80dcb08fee299483062bbb8687",
+  "61": "6b497b842dd78bc37cb1ceaeb01c4ad0c815314b32f13d06928c7ed55a066753",
+  "97": "a80e392317ce878bec6a533aea05ca60f70e23d6501882a10005b07b545557ab",
+  "98": "25315a494674417f8e154b72061b070ec7a1f91fa769fe7db02b10b6c5c7bf00",
+  "99": "08b85bb75bc6204c379948159562b70ec68a2f4fd526b7bd1fcd51b93fde849a",
+  "100": "5107d1f4dae10ed9a428224caa9ecacd4be2c1b1a47b8814b2d0b804ad1f6993",
+  "101": "d727fda325b580a6b22cffff927b6669342fde016bdcf201e260683e0eda9377",
+  "129": "2b0e9a00132dcc1e1e0b5ba659e72b4068d1bea4d6da0d668bd6d976266f022a",
+  "130": "c33d0321449ba7b45a2b2f735da9158b34d5191fccff69acfdabcb99dd0646f6",
+  "131": "d885da9f1e1e331209129ad329b10c1b607892978c6a260137f0dd6bf2c609db",
+  "132": "d0c51406593ff1c51ca2e27a80567d6718a05f3e61fb877f6639f55f2a746000",
+  "133": "5548258536a52400a14d3710f3f94393dbf20a995fd58537cdceff79f8dbceb0",
+  "139": "9a737850801033161c2c8a23118c88eb79bf0bece3ba9bc81c6cf58b94cd2d9f",
+  "140": "51e857befee1859e1ef1aec752375fbe03a9c6519c2791cafe01420964c006c6"
+ },
+ "calls": [
+  {
+   "method": "extract",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "model_reported": "deepseek/deepseek-v4.1-flash-1214",
+   "provider": "PrimaLabs",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 97,
+      "quote": "FINEP TJLP/PRE 0,5%/4,0% R$ 170.252 fev/15 set/24 Mensal Seguro Garantia - - 17.925 - - 17.925",
+      "instrument": "FINEP",
+      "lender": "FINEP",
+      "stated_rate": "TJLP/PRE 0,5%/4,0%",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Citibank III (a) SOFR 0,99% US$ 304.158 abr/23 abr/27 Anual n/a 333.372 371.948 299.144 333.372 371.948 299.144",
+      "instrument": null,
+      "lender": "Citibank",
+      "stated_rate": "SOFR + 0,99%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "333.372"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "BofA II (a) PRE 0,88% EUR€ 400.520 jun/21 jun/25 Bullet n/a - 425.221 341.912 - 425.221 341.912",
+      "instrument": null,
+      "lender": "BofA",
+      "stated_rate": "0,88%",
+      "indexer": "EUR",
+      "currency": "EUR",
+      "swapped_to_cdi": false,
+      "amounts": [],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "BofA III (b) / (d) PRE 4,93% US$ 900.000 jan/25 fev/28 Bullet n/a - - - 862.383 - -",
+      "instrument": null,
+      "lender": "BofA",
+      "stated_rate": "4,93%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "862.383"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "JP Morgan II (a) PRE 1,58% US$ 520.000 jul/20 jul/25 Bullet n/a - 606.665 455.269 - 606.665 455.269",
+      "instrument": null,
+      "lender": "JP Morgan",
+      "stated_rate": "1,58%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "CCB Bank of China 100% do DI 1,20% R$ 85.000 mai/20 mai/26 Bullet n/a 86.763 86.096 86.492 86.763 86.096 86.492",
+      "instrument": "CCB",
+      "lender": "Bank of China",
+      "stated_rate": "100% do DI + 1,20%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "86.763"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Outros (f) PRE/IPCA - R$ n/a n/a mar/28 Mensal Fiança - - - 972 30.809 3.577",
+      "instrument": "Outros",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "972"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Debêntures - 4ª emissão - Esperança 100% do DI 1,27%/1,50% R$ 1.000.000 fev/18 dez/27 Anual n/a - - - - - 992.073",
+      "instrument": "Debêntures - 4ª emissão - Esperança",
+      "lender": null,
+      "stated_rate": "100% do DI + 1,27%/1,50%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Debêntures - 5ª emissão - Esperança 100% do DI 1,35% R$ 1.100.000 dez/24 nov/34 Bullet n/a - - - 1.112.251 1.105.033 -",
+      "instrument": "Debêntures - 5ª emissão - Esperança",
+      "lender": null,
+      "stated_rate": "100% do DI + 1,35%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.112.251"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Debêntures - 10ª emissão (a) PRE 11,82% R$ 1.628.100 jan/18 jan/28 Bullet n/a 1.617.996 1.476.975 1.723.193 33.397 33.397 33.407",
+      "instrument": "Debêntures - 10ª emissão",
+      "lender": null,
+      "stated_rate": "11,82%",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "33.397"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Debêntures - 13ª emissão 100% do DI 1,02% R$ 1.400.000 set/18 set/24 Anual n/a - - 725.575 - - 725.575",
+      "instrument": "Debêntures - 13ª emissão",
+      "lender": null,
+      "stated_rate": "100% do DI + 1,02%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Nota Comercial (b) / (g) 104,52% do DI - R$ 900.000 ago/25 set/28 Bullet Aplic. Financeira - - - 945.391 - -",
+      "instrument": "Nota Comercial",
+      "lender": null,
+      "stated_rate": "104,52% do DI",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "945.391"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Debêntures - 14ª emissão (b) 106% do DI - R$ 500.000 out/18 out/26 Anual Imóvel 128.369 254.145 380.509 128.369 254.145 380.509",
+      "instrument": "Debêntures - 14ª emissão",
+      "lender": null,
+      "stated_rate": "106% do DI",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "128.369"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Debêntures - 17ª emissão 3ª série (b) 100% do DI 0,79% R$ 1.000.000 jun/19 jun/29 Anual n/a 999.530 998.592 995.788 999.530 998.592 995.788",
+      "instrument": "Debêntures - 17ª emissão 3ª série",
+      "lender": null,
+      "stated_rate": "100% do DI + 0,79%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "999.530"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Debêntures - 17ª emissão 2ª série (c) 100% do DI 1,25% R$ 2.500.000 dez/19 dez/26 Anual n/a - 1.747.726 2.489.661 - 1.747.726 2.489.661",
+      "instrument": "Debêntures - 17ª emissão 2ª série",
+      "lender": null,
+      "stated_rate": "100% do DI + 1,25%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.747.726"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Debêntures - 17ª emissão 1ª série (a) PRE 8,75% R$ 3.198.350 abr/20 jan/30 Bullet n/a 2.579.328 2.229.774 2.773.950 - - -",
+      "instrument": "Debêntures - 17ª emissão 1ª série",
+      "lender": null,
+      "stated_rate": "8,75%",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.579.328"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Debêntures - 19ª emissão 2ª série 100% do DI 1,90% R$ 2.500.000 ago/21 ago/31 Anual n/a 2.639.343 2.602.930 2.605.127 2.639.343 2.602.930 2.605.127",
+      "instrument": "Debêntures - 19ª emissão 2ª série",
+      "lender": null,
+      "stated_rate": "100% do DI + 1,90%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.639.343"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Debêntures - 19ª emissão 3ª série 100% do DI 1,90% R$ 1.500.000 set/21 ago/31 Anual n/a 1.583.606 1.561.758 1.563.076 1.583.606 1.561.758 1.563.076",
+      "instrument": "Debêntures - 19ª emissão 3ª série",
+      "lender": null,
+      "stated_rate": "100% do DI + 1,90%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.583.606"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Debêntures - 23ª emissão 1ª série 100% do DI 1,40% R$ 900.000 mai/22 mai/28 Bullet n/a - - 907.338 - - 907.338",
+      "instrument": "Debêntures - 23ª emissão 1ª série",
+      "lender": null,
+      "stated_rate": "100% do DI + 1,40%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Debêntures - 23ª emissão 2ª série 100% do DI 1,90% R$ 850.000 mai/22 mai/32 Anual n/a 862.683 858.913 857.449 862.683 858.913 857.449",
+      "instrument": "Debêntures - 23ª emissão 2ª série",
+      "lender": null,
+      "stated_rate": "100% do DI + 1,90%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "862.683"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Debêntures - 23ª emissão 3ª série 100% do DI 1,90% R$ 625.000 mai/22 mai/32 Anual n/a 634.326 631.554 630.477 634.326 631.554 630.477",
+      "instrument": "Debêntures - 23ª emissão 3ª série",
+      "lender": null,
+      "stated_rate": "100% do DI + 1,90%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "634.326"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Debêntures - 25ª emissão 1ª série 100% do DI 2,00% R$ 450.000 out/22 out/32 Bullet n/a 463.432 459.870 459.220 463.432 459.870 459.220",
+      "instrument": "Debêntures - 25ª emissão 1ª série",
+      "lender": null,
+      "stated_rate": "100% do DI + 2,00%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "463.432"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Debêntures - 25ª emissão 2ª série 100% do DI 1,95% R$ 150.000 out/22 out/32 Anual n/a 154.461 153.274 153.058 154.461 153.274 153.058",
+      "instrument": "Debêntures - 25ª emissão 2ª série",
+      "lender": null,
+      "stated_rate": "100% do DI + 1,95%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "154.461"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Debêntures - 27ª emissão 100% do DI 1,70% R$ 1.100.000 fev/23 fev/30 Anual n/a 1.160.469 1.144.468 1.145.537 1.160.469 1.144.468 1.145.537",
+      "instrument": "Debêntures - 27ª emissão",
+      "lender": null,
+      "stated_rate": "100% do DI + 1,70%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.160.469"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Debêntures - 28ª emissão 100% do DI 1,90% R$ 490.000 jun/23 mai/28 Bullet n/a - - 526.848 - - 526.848",
+      "instrument": "Debêntures - 28ª emissão",
+      "lender": null,
+      "stated_rate": "100% do DI + 1,90%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Debêntures - 29ª emissão 100% do DI 2,25% R$ 1.000.000 ago/23 jul/31 Anual n/a 1.069.311 1.051.540 1.050.067 1.069.311 1.051.540 1.050.067",
+      "instrument": "Debêntures - 29ª emissão",
+      "lender": null,
+      "stated_rate": "100% do DI + 2,25%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.069.311"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Debêntures - 31ª emissão (l) 100% do DI 2,00% R$ 500.000 out/23 out/31 Anual n/a - 512.441 510.525 - 512.441 510.525",
+      "instrument": "Debêntures - 31ª emissão",
+      "lender": null,
+      "stated_rate": "100% do DI + 2,00%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "512.441"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Debêntures - 33ª emissão 100% do DI 1,70% R$ 2.000.000 mai/24 mai/34 Bullet n/a 2.039.426 2.028.319 - 2.039.426 2.028.319 -",
+      "instrument": "Debêntures - 33ª emissão",
+      "lender": null,
+      "stated_rate": "100% do DI + 1,70%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.039.426"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Debêntures - 34ª emissão 1ª série 100% do DI 0,65% R$ 2.750.000 out/24 set/27 Bullet n/a 2.860.228 2.804.995 - 2.860.228 2.804.995 -",
+      "instrument": "Debêntures - 34ª emissão 1ª série",
+      "lender": null,
+      "stated_rate": "100% do DI + 0,65%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.860.228"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Debêntures - 34ª emissão 2ª série 100% do DI 1,10% R$ 1.500.000 out/24 set/31 Bullet n/a 1.562.197 1.531.460 - 1.562.197 1.531.460 -",
+      "instrument": "Debêntures - 34ª emissão 2ª série",
+      "lender": null,
+      "stated_rate": "100% do DI + 1,10%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.562.197"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Debêntures - 34ª emissão 3ª série 100% do DI 1,30% R$ 1.650.000 out/24 set/34 Bullet n/a 1.719.428 1.685.320 - 1.719.428 1.685.320 -",
+      "instrument": "Debêntures - 34ª emissão 3ª série",
+      "lender": null,
+      "stated_rate": "100% do DI + 1,30%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.719.428"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Debêntures - 35ª emissão (e) 100% do DI 0,90% R$ 1.000.000 jun/25 jun/33 Anual n/a 1.004.258 - - 1.004.258 - -",
+      "instrument": "Debêntures - 35ª emissão",
+      "lender": null,
+      "stated_rate": "100% do DI + 0,90%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.004.258"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Debêntures - 36ª emissão 1ª Série (h) 100% do DI 1,00% R$ 1.155.520 ago/25 ago/32 Bullet n/a 1.213.785 - - 1.213.785 - -",
+      "instrument": "Debêntures - 36ª emissão 1ª Série",
+      "lender": null,
+      "stated_rate": "100% do DI + 1,00%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.213.785"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 97,
+      "quote": "Debêntures - 36ª emissão 2ª Série (h) 100% do DI 1,15% R$ 531.419 ago/25 ago/35 Anual n/a 558.511 - - 558.511 - -",
+      "instrument": "Debêntures - 36ª emissão 2ª Série",
+      "lender": null,
+      "stated_rate": "100% do DI + 1,15%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "558.511"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     }
+    ],
+    "maturity_buckets": [],
+    "covenants": []
+   },
+   "cost_usd": "0.0012106512",
+   "cost_basis": "reported",
+   "input_tokens": 36629,
+   "output_tokens": 4903
+  }
+ ]
+}
