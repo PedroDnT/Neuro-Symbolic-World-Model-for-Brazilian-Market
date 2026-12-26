@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total_usd": "0.08106767064",
+ "total_usd": "0.17006847660",
  "calls": [
   {
    "time": "2026-12-26T16:51:31+00:00",
@@ -521,22 +521,177 @@
    "cost_usd": "0.00193476888",
    "worst_usd": "0.011612796",
    "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:02:15+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 25133,
+   "output_tokens": 21583,
+   "cost_usd": "0.00721818108",
+   "worst_usd": "0.012243720",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:02:21+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 28579,
+   "output_tokens": 31963,
+   "cost_usd": "0.00997103844",
+   "worst_usd": "0.013112700",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:02:27+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 30333,
+   "output_tokens": 1728,
+   "cost_usd": "0.00087006348",
+   "worst_usd": "0.013433580",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:04:11+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 23066,
+   "output_tokens": 25773,
+   "cost_usd": "0.00804183336",
+   "worst_usd": "0.012103188",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:04:23+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 28437,
+   "output_tokens": 23485,
+   "cost_usd": "0.00794485692",
+   "worst_usd": "0.013304556",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:04:33+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 28686,
+   "output_tokens": 1219,
+   "cost_usd": "0.00061216056",
+   "worst_usd": "0.013349496",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:05:05+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 14977,
+   "output_tokens": 7266,
+   "cost_usd": "0.00297188892",
+   "worst_usd": "0.011223960",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:05:13+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 32937,
+   "output_tokens": 14286,
+   "cost_usd": "0.00613339452",
+   "worst_usd": "0.014124144",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:06:04+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 14836,
+   "output_tokens": 11085,
+   "cost_usd": "0.00386755776",
+   "worst_usd": "0.010694172",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:06:11+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 14051,
+   "output_tokens": 11864,
+   "cost_usd": "0.00398736756",
+   "worst_usd": "0.010589340",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:07:10+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 32355,
+   "output_tokens": 14324,
+   "cost_usd": "0.0060940242",
+   "worst_usd": "0.013822416",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:07:38+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 36970,
+   "output_tokens": 6957,
+   "cost_usd": "0.00236433384",
+   "worst_usd": "0.014642508",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:07:42+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 21578,
+   "output_tokens": 19590,
+   "cost_usd": "0.00644901048",
+   "worst_usd": "0.011818848",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:08:36+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 27543,
+   "output_tokens": 11086,
+   "cost_usd": "0.00492450948",
+   "worst_usd": "0.012989304",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:09:26+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 23270,
+   "output_tokens": 19816,
+   "cost_usd": "0.0066434148",
+   "worst_usd": "0.012133680",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:10:52+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 48056,
+   "output_tokens": 25221,
+   "cost_usd": "0.00998884656",
+   "worst_usd": "0.017259024",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T17:11:02+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 48596,
+   "output_tokens": 1538,
+   "cost_usd": "0.000918324",
+   "worst_usd": "0.017356548",
+   "basis": "reported"
   }
  ],
- "reservations": {
-  "119f4b65008c46ce87c04c16cbdd65b0": {
-   "time": "2026-12-26T16:59:50+00:00",
-   "process": 25951,
-   "method": "extract",
-   "model": "mistralai/mistral-5-flash",
-   "worst_usd": "0.013112700"
-  },
-  "a887b8b9d6234589bde32fb29975b6ba": {
-   "time": "2026-12-26T17:00:32+00:00",
-   "process": 25951,
-   "method": "extract",
-   "model": "mistralai/mistral-5-flash",
-   "worst_usd": "0.012243720"
-  }
- }
+ "reservations": {}
 }
