@@ -398,7 +398,7 @@ W2: done
 W3: done
 W4: done
 W5: done
-W6: running
+W6: done
 W7: pending
 W8: pending
 W9: pending

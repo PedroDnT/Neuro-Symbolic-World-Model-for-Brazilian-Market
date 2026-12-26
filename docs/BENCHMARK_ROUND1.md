@@ -397,4 +397,9 @@ All runs together: US$ 0.60079164552.
 - The rule prints a worst case of US$ 6.1704 and the runner printed US$ 6.1705: the rule added rounded numbers.
 - The saved replies of the runs in progress were committed several times during the text step, so that a lost
   machine could not lose paid replies. No reply was changed or deleted.
+- 30 of the 56 set-aside entries were set aside by the session and not by the owner (decision S1 in
+  `store/gold/settled/decisions.json`), and reported to the owner after. The validator of this wave scored again
+  without them, with its own script: T3 0.897, T2 0.878, T4 0.806, T1 0.534. The order and the winner are the same.
+- An independent validator recomputed the pairs of all 110 company-runs, the scores and the ledger total with its
+  own script, and found no difference.
 - A minimum score and the choice of the next step are the owner's. This document does not change after this section.
