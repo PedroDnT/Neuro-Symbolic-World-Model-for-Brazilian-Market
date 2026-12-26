@@ -1,0 +1,50 @@
+{
+ "run_id": "19739-20261226T165234Z-e54a2bce",
+ "cd_cvm": 19739,
+ "id_doc": 154953,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "reader": "text",
+ "vision_model": null,
+ "effort": "low",
+ "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T16:52:34Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "18": "e317dae099e93917583bf7408c8db2b822222743d88327ff9be839eabacdefce",
+  "19": "2e9e76726d62073adbf07a6b249eac9c6f28792b26a628c4f94754ec77df321c",
+  "20": "e2ffa9703a1038b182896ebfada71657cb40dcb5e3f0830bd00b81b02e67bf4c",
+  "21": "bf38e8a27e59ed0e26794dfc183379431c6f532726fe85b47700132d6891a15a",
+  "22": "41cb9deaa236a444b43b23d52e770b2e8bbb89a5c7f63ec3908533909d9cdf82",
+  "23": "c15b23e3f64ad940d8a57df369511e518e1028c93afbc7b2d04adbd277bd2a63",
+  "24": "ba70cf1c89a8b1063c02e4b4a953fc7c349d1243f025eaea7af073a60dc574e2",
+  "25": "4da0001caccb39d25d518d90b7cc3db1ada432bfe644789f00b9cd5f8a99b5bc",
+  "45": "9817467c284f4810298fab2f302f6950b17aa64237520209dc9553d3b1ec5b03",
+  "46": "5d240dc82ae7127b8746eeebe5b059de5d43a2d6d0773358aee807ea7bdb48c0",
+  "47": "faf17eb3453f200026e45b4d1f1f7f04f80d71b12a812b666dd5d80b6c341f10",
+  "48": "82dbe9f80b8d6777875886ae5fdad737a2e9868e873a415f884bea5d27aac8fd",
+  "49": "e3ea20e3e212fd8991f084563d73157c877226539031199d8c36b421c936fb24",
+  "50": "a2a08afed1e5fb6d968c27c4709786818fc73fe0fc773605a585765bb6ffbd42",
+  "51": "64c4e79943f013bc9d5f14eee21cb76321dd288991174349268225cd3dede76a",
+  "52": "3f4661ade8bc383c611b48911a3cd3e6211170f07edd61c0ca0db1322bfebd7c"
+ },
+ "calls": [
+  {
+   "method": "extract",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "model_reported": "deepseek/deepseek-v4.1-flash-1214",
+   "provider": "PrimaLabs",
+   "error": null,
+   "value": {
+    "debt_lines": [],
+    "maturity_buckets": [],
+    "covenants": []
+   },
+   "cost_usd": "0.0005025834",
+   "cost_basis": "reported",
+   "input_tokens": 25785,
+   "output_tokens": 22
+  }
+ ]
+}
