@@ -3,8 +3,9 @@
 Nothing here corrects an item. A drop has a reason code (REASONS) and a short detail.
 
 The quote
-    It only finds the place. It is looked for in the text layer of the item's page, never in `model_text`, with
-    normalize() of src/extraction/validate.py: case, white space, hyphens and dashes are ignored, a word is not.
+    It only finds the place, and it needs text beside the numbers. It is looked for in the text layer of the item's
+    page, never in `model_text`, with normalize() of src/extraction/validate.py: case, white space, hyphens and dashes
+    are ignored, a word is not.
     With the vision reader, table pipes, `*`, `_` and separator rows of markdown are also ignored in the quote.
     The span found is copied from the text layer. It is the quote of the record, and the numbers are read from it.
     A match that starts or ends inside a number is no match. With several good matches the first one is used; they
@@ -13,10 +14,11 @@ The quote
 
 The numbers (read_numbers)
     A number is a whole run of digits, dots and commas, read by schemas.parse_number, with its sign from the
-    parentheses or the minus sign around it on the page. Never a number: a part of a date, a code or a word (so a
-    footnote mark stuck to a number makes it unreadable, or is not read when it is stuck to a word); a run broken
-    by a space ("3. 733.660"); 4 digits from 1990 to 2200 without a dot, which are a year ("2.027" is an amount);
-    4 or more digits without a dot on a page that prints dots; a count of years, months or instalments.
+    parentheses or the minus sign around it on the page. Never a number: a part of a date ("mai-37"); the number of
+    a note or a law ("Nota 15", "Lei 12.431", "Loan 4.131"); a part of a code or a word (so a footnote mark stuck to
+    a number makes it unreadable, or is not read when it is stuck to a word); a run broken by a space ("3. 733.660");
+    4 digits from 1990 to 2200 without a dot, which are a year ("2.027" is an amount); 4 or more digits without a dot
+    on a page that prints dots; a count of years, months or instalments.
     An amount is also not a percentage, not a rate, not a ratio ("4,5x") and not in another currency. A dash is no
     amount: an empty cell is not a fact. A printed 0 is one.
     1 printed number serves 1 debt line or 1 bucket only. When 2 different items of a reply claim it, both go.
@@ -24,19 +26,34 @@ The numbers (read_numbers)
 The unit
     The nearest printed unit counts: the word after the number ("R$ 500 milhões"), else what the page declares
     ("em milhares de reais"), else what the other pages declare. An item that says another unit is dropped, and so
-    is one that does not copy the printed words. 2 declared units on the page: the unit is not known.
-    "inferred" is only for an item that says not_stated (or whose words prove nothing) when no page prints a unit.
-    The factor is the one that puts the sum of at least 3 such amounts between 0.5 and 2 times the filed debt. The
-    bounds are wide because filed debt holds leases for some companies and a schedule can hold interest. The debt
-    lines and each schedule are tried apart, and all that give a factor must give the same one.
+    is one that claims the printed unit and does not copy its words. 2 declared units on the page: the unit is not
+    known. An item that says not_stated gets the declared unit when all pages declare the same one; its unit_basis is
+    "inferred", because code and not the item ties the words to the amount. When no page prints a unit, the filed debt
+    can show it, also as "inferred", for an item that says not_stated or whose words prove nothing. The factor is the
+    one that puts the sum of at least 3 such amounts between 0.5 and 2 times the filed debt. The bounds are wide
+    because filed debt holds leases for some companies and a schedule can hold interest. The debt lines and each
+    schedule are tried apart, and all that give a factor must give the same one. A declared unit that this test
+    contradicts is not known.
     With no known unit a debt line keeps null amounts, and a bucket or a limit in reais is dropped.
+
+The other fields
+    Indexer: a quote that names exactly 1 indexer decides. With none or several, nothing is checked. A debt in foreign
+    currency may print "pré-fixado", or the CDI that it pays after the swap.
+    Rate: written only when the quote prints it as 1 piece; else it is null, with a warning. The amount stays.
+    Table: a line below a heading whose nearest balance date is only a date before the reference date is dropped.
+    Comparator: the nearest direction words before the limit decide, with their negation, in the quote or, when it
+    has none, just above it. They must be there, and must not say the other direction. Words do not tell < from <=
+    ("menor que" may come as <=), a printed sign does. "Caso ... superior a" tells a breach: it proves no direction and
+    refuses none.
 
 A retry
     check() takes the replies in order. What passed in the first reply stays, whatever the second one says: an
     item of the second reply is only added when it uses numbers that no kept item uses.
 
-What this check cannot see: a number of the right row but of the wrong column (parent company, prior year), a
-wrong indexer or lender for a real amount, a footnote mark stuck after a decimal ("4,51" for 4,5 and note 1).
+What this check cannot see: a number of the right row but of the wrong column (parent company, prior year, another
+period), a row that is no debt, a wrong indexer when the quote names none or several, a wrong lender (only a warning
+when no page names it), a wrong metric or compliance status, a footnote mark stuck after a decimal ("4,51" for 4,5
+and note 1).
 """
 from __future__ import annotations
 
@@ -59,9 +76,9 @@ from src.warehouse.periods import calendar_years
 from src.warehouse.records import EXACT, CovenantRecord, DebtLineRecord, FactRecord, MaturityBucketRecord
 
 # Raise it when a change of this file can change what is kept.
-CHECK_VERSION = "1"
+CHECK_VERSION = "2"
 
-MIN_QUOTE_CHARS = 10  # normalized. "2027 98.881" has 10
+MIN_TEXT_CHARS = 2  # letters or digits of the quote beside the numbers of the item, such as "XP" or "2032"
 MAX_QUOTE_CHARS = 500  # normalized. The instructions ask for 300 characters; a longer span proves less
 INFER_BOUNDS = (Decimal("0.5"), Decimal(2))
 INFER_MIN_AMOUNTS = 3
@@ -73,7 +90,7 @@ LISTS = {"debt_line": "debt_lines", "maturity_bucket": "maturity_buckets", "cove
 # Reason code -> can a second reading by the model fix it? Only these go back to the model.
 REASONS = {
     "page_not_read": True,  # the page number is not 1 of the pages given
-    "quote_too_short": True,  # too few characters, or nothing beside the numbers of the item
+    "quote_too_short": True,  # nothing beside the numbers of the item
     "quote_too_long": True,
     "quote_not_on_page": True,
     "quote_cuts_number": True,
@@ -94,7 +111,7 @@ REASONS = {
     "unit_not_copied": True,  # the page prints the unit and the item does not prove it
     "unit_unknown": False,
     "amount_above_filed_debt": False,
-    "rate_not_in_quote": True,
+    "indexer_mismatch": True,  # the quote names 1 indexer, and the item gives another one
     "name_number_not_on_page": True,  # a digit of the lender, instrument or metric name is not on the page
     "label_not_on_page": True,
     "label_mismatch": True,  # the amount belongs to another period, or the label to another table
@@ -102,11 +119,12 @@ REASONS = {
     "label_months_mismatch": True,
     "no_first_year": False,
     "period_before_reference": True,
-    "prior_year_table": True,  # the column headings give only a year before the reference date
+    "prior_year_table": True,  # the headings above the line give only a balance date before the reference date
     "period_given_twice": True,
     "column_order": True,  # periods and amounts of 1 table line do not run in the same order
-    "comparator_not_stated": False,
-    "comparator_mismatch": True,  # the sign printed before the limit is another one
+    "comparator_not_stated": True,  # no word or sign of the page gives the direction
+    "comparator_mismatch": True,  # the words or the sign of the page give the other direction
+    "limit_and_level_swapped": True,
     "threshold_not_a_number": True,
     "threshold_not_in_quote": True,
     "level_not_a_number": True,
@@ -142,7 +160,9 @@ class CheckResult:
     inferred_factor: Optional[int] = None
 
     def fixable(self, attempt: int) -> list[Drop]:
-        return [drop for drop in self.drops if drop.attempt == attempt and REASONS[drop.reason]]
+        """An item that itself says not_stated is right about its page: a second reading cannot add the words."""
+        return [drop for drop in self.drops if drop.attempt == attempt and REASONS[drop.reason]
+                and not (drop.reason == "comparator_not_stated" and drop.item["comparator"] == "not_stated")]
 
 
 # --- the text layer of 1 page ----------------------------------------------------------------
@@ -182,6 +202,12 @@ _COUNT = rf"(?:[0-9]+|{'|'.join(_NUMBER_WORDS)})"
 _DISTANCE = re.compile(rf"\b{_COUNT}\s*(?:(?:a|e|at[ée]|-|\u2013)\s*{_COUNT}\s*)?(?:anos?|m[eê]s(?:es)?)\b", re.I)
 
 
+_DATE_PART = re.compile(r"\b(?:jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)\.?[\s\u2013-]?[0-9]{2}$", re.I)
+_DAY_AFTER = re.compile(rf"\s+de\s+(?:{_MONTHS})\b", re.I)
+# "Nota 15", "Lei 12.431", and the loans under Lei 4.131 that tables call "Loan 4.131"
+_REFERENCE = re.compile(r"\b(?:notas?\s+(?:explicativas?\s+)?[0-9]{1,2}|(?:lei|resolu[çc][ãa]o)\s+(?:n\S{0,2}\s*)?[0-9.]+|loan\s+4\.?131)$", re.I)
+
+
 def _unit_of_word(word: str) -> str:
     word = word.casefold()
     return "billion" if word.startswith("b") else "million" if word.startswith("milh") and word != "milhares" else "thousand"
@@ -217,6 +243,10 @@ def _fault(text: str, start: int, end: int, raw: str, dotted: bool) -> Optional[
     if after and (after[0] in "ªº°/" + glued or (after[0].isalpha() and not _RATIO_AFTER.match(after))
                   or (after[0] in MINUS_SIGNS and after[1:2].isdigit())):
         return "a part of a date, a code or a word"
+    if _DATE_PART.search(text[max(0, start - 6):end]) or _DAY_AFTER.match(after):
+        return "a part of a date"
+    if _REFERENCE.search(text[max(0, start - 24):end]):
+        return "the number of a note or a law"
     if _BROKEN_BEFORE.search(before) or _BROKEN_AFTER.match(after):
         return "a part of a number that a space breaks"
     if re.fullmatch("[0-9]{4}", raw) and 1990 <= int(raw) <= 2200:
@@ -276,6 +306,32 @@ def unit_named(words: str) -> Optional[str]:
         return "reais"
     return found.pop() if len(found) == 1 else None
 
+
+# The words that say on which side of a limit the level must be.
+_THAN = r"(?:es)?\s+(?:(?:ou\s+)?igual\s+)?(?:(?:a|à|ao|de|que|do\s+que)\b|(?=[0-9]))"
+_DIRECTION = re.compile(
+    rf"\b(?P<less>menor|inferior|abaixo){_THAN}|\b(?P<more>maior|superior|acima){_THAN}"
+    r"|(?P<most>[<≤]|\bm[áa]xim[oa]s?\b|\blimitad[oa]s?\s+a\b|\bexced\w+|\bultrapass\w+"
+    r"|\bat[ée]\s+(?:o\s+limite\s+de\s+)?(?=(?:R\$\s*)?[0-9]{1,3}(?![0-9]|[/.][0-9]|\s+de\s+[a-zç]{3})))"
+    r"|(?P<least>[>≥]|\bm[íi]nim[oa]s?\b|\bpelo\s+menos\b)", re.I)
+# "não superior a", "não poderá ser superior a"; not "Não atingido" of the row above, "passivo não circulante"
+_NOT = re.compile(r"\bn[ãa]o\s+(?:$|(?:pod|dev|sej|ser|est|fic)\w*\s[^.;:]{0,40}$)", re.I)
+_WHEN = re.compile(r"\b(?:caso|quando|hip[óo]tese)\b[^.;:]*$", re.I)
+_TO_NUMBER = re.compile(r"[\s=]*(?:[A-Z]{0,3}\$\s*)?(?=[0-9])")
+HEADING_CHARS = 400  # how far above a quote without such words they are looked for
+
+_FOREIGN = ("USD", "EUR", "OTHER_FX")
+_INDEXERS = {name: re.compile(words) for name, words in {
+    "CDI": r"\b(?:CDI|DI)\b",
+    "SELIC": r"\b(?i:selic)\b",
+    "IPCA": r"\bIPCA",
+    "TJLP_TLP": r"TJLP|\bTLP\b",
+    "FIXED": r"(?i:\bpr[ée][\s=-]*fixad|\b(?:juros|taxas?) fix[oa]s?\b)",
+    "USD": r"\bUSD\b|US\$|\bSOFR\b|(?i:\bd[óo]lar(?:es)?\b)",
+    "EUR": r"\bEUR\b|€|(?i:\beuribor\b|\beuros?\b)",
+    "OTHER_FX": r"\b(?:JPY|GBP|CNY|CHF|SONIA)\b|[£¥]|(?i:\b(?:ienes?|libras?|renminbi)\b)",
+    "OTHER": r"\bTR\b|\bIGP-?M\b|\bINPC\b",
+}.items()}
 
 Span = tuple[int, int]
 
@@ -353,6 +409,41 @@ class PageText:
         """The periods in years or months of a span, such as "2 a 3 anos"."""
         return [match.span() for match in _DISTANCE.finditer(self.text, span[0], span[1])]
 
+    def balance_years_above(self, at: int, reference: date) -> list[int]:
+        """The years of the nearest balance dates ("31/12/2024") above a position, in lines with no amount.
+
+        Only the day and month of the reference date count, so an issue date is none. A heading can break over lines:
+        up to 3 lines above the nearest date count too, as far as the table above.
+        """
+        day = re.compile(rf"(?<![0-9]){reference.day}(?:([/.]){reference.month:02d}\1|\s+de\s+{_MONTHS.split('|')[reference.month - 1]}\s+de\s+)"
+                         r"(20[0-9]{2}|[0-9]{2})(?![0-9])", re.I)
+        lines = self.text[:self.text.rfind("\n", 0, at) + 1].split("\n")
+        for number in range(len(lines) - 1, -1, -1):
+            if day.search(lines[number]) and not _GROUPED.search(lines[number]):
+                first = number
+                while first > max(0, number - 3) and not _GROUPED.search(lines[first - 1]):
+                    first -= 1
+                return [int(found[2]) % 100 + 2000 for found in day.finditer("\n".join(lines[first:number + 1]))]
+        return []
+
+    def directions(self, start: int, end: int) -> list[tuple[Span, str]]:
+        """The direction words of a stretch: (place, "<" or ">"), or "?" when they tell when the limit is broken."""
+        found: list[tuple[Span, str]] = []
+        for match in _DIRECTION.finditer(self.text, max(0, start - 100), end + 20):  # a word before can hold the negation
+            if match.start() >= end:
+                break
+            sign = "<" if match.lastgroup in ("less", "most") else ">"
+            before = self.text[max(found[-1][0][1] if found else 0, match.start() - 80):match.start()]
+            if match.lastgroup in ("less", "more"):
+                sign = "?" if _WHEN.search(before) else sign if not _NOT.search(before) else "<>"[sign == "<"]
+            found.append((match.span(), sign))
+        return [(place, sign) for place, sign in found if place[0] >= start]
+
+    def number_after(self, at: int) -> Optional[int]:
+        """Where the number starts that stands right after a position. A year is none."""
+        gap = _TO_NUMBER.match(self.text, at)
+        return next((number.start for number in self.numbers if gap and number.start == gap.end() and not number.fault), None)
+
     def heading_above(self, at: int, after_year: int) -> Optional[Span]:
         """The nearest block of lines above a position that prints periods and no amount: the column headings."""
         lines = [0, *(position + 1 for position in self._breaks), len(self.text) + 1]
@@ -387,7 +478,7 @@ class _Fact:
     places: list[tuple[Span, list[list[Number]]]]
     values: list[Decimal]
     factor: Optional[int]
-    unit_basis: Optional[str]  # "stated", "pending" (no page prints a unit) or None (no unit is known or needed)
+    unit_basis: Optional[str]  # "stated", "pending" (the filed debt must agree) or None (no unit is known or needed)
     fields: dict[str, Any]
     order: tuple[int, float] = (0, 0)  # where the period of a bucket starts and ends, in months
     warnings: list[tuple[str, str]] = field(default_factory=list)
@@ -440,7 +531,7 @@ class _Checker:
         rest = forms[-1]
         for number in numbers:
             rest = rest.replace(normalize(number), "", 1)
-        if len(forms[-1]) < MIN_QUOTE_CHARS or sum(char.isalnum() for char in rest) < 2:
+        if sum(char.isalnum() for char in rest) < MIN_TEXT_CHARS:
             raise Rejected("quote_too_short", "the quote needs the text of the line beside the numbers")
         if len(forms[-1]) > MAX_QUOTE_CHARS:
             raise Rejected("quote_too_long", f"{len(forms[-1])} characters without spaces")
@@ -500,12 +591,14 @@ class _Checker:
         printed = next(iter(declared))
         if claimed not in ("not_stated", printed):
             raise Rejected("unit_conflict", f"the item says {claimed}, the text nearest to it says {printed}")
-        if claimed != printed or not copied or unit_named(words) != printed:
-            raise Rejected("unit_not_copied", f"the pages print the unit ({printed}), and unit_as_written does not prove it")
         if not near and printed != "reais" and any(
             re.search(r"\..*,[0-9]{2}$", number.raw) for _, usable in places for numbers in usable for number in numbers
         ):
             raise Rejected("unit_conflict", f"an amount printed with cents on a page in {printed}")
+        if claimed == "not_stated" and not near and set().union(*(other.units for other in self.pages.values())) == {printed}:
+            return UNIT_FACTORS[printed], "pending"
+        if claimed != printed or not copied or unit_named(words) != printed:
+            raise Rejected("unit_not_copied", f"the pages print the unit ({printed}), and unit_as_written does not prove it")
         return UNIT_FACTORS[printed], "stated"
 
     def _amounts(self, item: Any, outflow: bool = False, narrow=None):
@@ -523,6 +616,8 @@ class _Checker:
             try:
                 if _PARENT_LINE.match(page.text[slice(*span)]):
                     raise Rejected("parent_company_line", "the line is of the parent company, not consolidated")
+                if (years := page.balance_years_above(span[0], self.reference)) and max(years) < self.reference.year:
+                    raise Rejected("prior_year_table", f"the heading above the line is of {max(years)}")
                 numbers = page.numbers_in(span)
                 if narrow is not None:
                     numbers = narrow(page, span, numbers)
@@ -562,16 +657,24 @@ class _Checker:
     def debt_line(self, item: Any, attempt: int, index: int) -> _Fact:
         page, places, values, factor, basis = self._amounts(item)
         spans = [span for span, _ in places]
-        rates = [run[0] for run in _RUN.finditer(item.stated_rate or "") if not (item.stated_rate[run.end():run.end() + 1].isalpha())]
-        printed = {number.raw for number in page.numbers_in(spans[0])}
-        if missing := [rate for rate in rates if rate not in printed]:
-            raise Rejected("rate_not_in_quote", f"{missing[0]} of the rate is not a number of the quote")
+        self._check_indexer(item, page.text[slice(*spans[0])])
         warnings = self._names(item, page, lender=item.lender, instrument=item.instrument)
-        if item.stated_rate and not any(normalize(item.stated_rate) in other.plain for other in self.pages.values()):
-            warnings.append(("name_not_on_pages", f"page {item.page}, stated_rate: {item.stated_rate[:80]}"))
-        names = ("indexer", "currency", "swapped_to_cdi", "lender", "instrument", "stated_rate")
-        fields = {name: getattr(item, name) or None if name != "swapped_to_cdi" else item.swapped_to_cdi for name in names}
+        rate = item.stated_rate or None
+        if rate and not any(_inside(place, spans[0]) for place in page.places(normalize(rate))):
+            warnings.append(("rate_not_in_quote", f"page {item.page}, written as null: {rate[:80]}"))
+            rate = None
+        fields = {"indexer": item.indexer, "currency": item.currency or None, "swapped_to_cdi": item.swapped_to_cdi,
+                  "lender": item.lender or None, "instrument": item.instrument or None, "stated_rate": rate}
         return self._accept(_Fact("debt_line", attempt, index, item, page, places, values, factor, basis, fields, warnings=warnings))
+
+    @staticmethod
+    def _check_indexer(item: Any, quote: str) -> None:
+        """A quote that names exactly 1 indexer decides. A foreign debt can print a fixed rate, or its CDI after the swap."""
+        words = _WORD_BREAK.sub("", quote)
+        named = [name for name, pattern in _INDEXERS.items() if pattern.search(words)]
+        after_swap = named == ["CDI"] and (item.swapped_to_cdi or item.indexer in _FOREIGN)
+        if len(named) == 1 and named[0] != item.indexer and not after_swap and not (named == ["FIXED"] and item.indexer in _FOREIGN):
+            raise Rejected("indexer_mismatch", f"the quote names {named[0]}, not {item.indexer}")
 
     def maturity_bucket(self, item: Any, attempt: int, index: int, ends: set[int]) -> _Fact:
         if not item.amounts:
@@ -723,9 +826,14 @@ class _Checker:
                 numbers = page.numbers_in(span)
                 usable = [self._find(numbers, [value], missing, "level_unit_mismatch", refuse)[0]
                           for value, missing in zip(values, ("threshold_not_in_quote", "level_not_in_quote"))]
-                usable[0] = [number for number in usable[0] if self._sign_agrees(page, number, item.comparator)]
+                limits = {page.number_after(place[1]) for place, _ in page.directions(*span)}
+                if len(usable) == 2 and all(number.start in limits for number in usable[1]) and not any(
+                        number.start in limits for number in usable[0]):
+                    raise Rejected("limit_and_level_swapped", f"the direction stands beside {item.current_level}")
+                faults = [self._comparator_fault(page, span, number, item.comparator) for number in usable[0]]
+                usable[0] = [number for number, fault in zip(usable[0], faults) if fault is None]
                 if not usable[0]:
-                    raise Rejected("comparator_mismatch", f"the page prints another sign than {item.comparator}")
+                    raise faults[0]
                 if len(usable) == 2 and len({number.start for numbers in usable for number in numbers}) < 2:
                     raise Rejected("level_not_in_quote", "the limit and the level are the same printed number")
             except Rejected as rejected:
@@ -737,20 +845,33 @@ class _Checker:
         factor = basis = None
         if item.level_unit == "reais":
             factor, basis = self._unit(item, page, places)
-            if factor is None:
-                raise Rejected("unit_unknown", "a limit in reais needs a printed unit")
+            if basis != "stated":
+                raise Rejected("unit_unknown", "a limit in reais needs a printed unit that the item copies")
         warnings = self._names(item, page, metric_as_written=item.metric_as_written, instrument=item.instrument)
         names = ("metric", "metric_as_written", "comparator", "level_unit", "test_frequency", "compliance_status")
         fields = {**{name: getattr(item, name) for name in names}, "instrument": item.instrument or None}
         return self._accept(_Fact("covenant", attempt, index, item, page, places, values, factor, basis, fields, warnings=warnings))
 
     @staticmethod
-    def _sign_agrees(page: PageText, number: Number, comparator: str) -> bool:
+    def _comparator_fault(page: PageText, span: Span, number: Number, comparator: str) -> Optional[Rejected]:
+        """The nearest words before the limit decide, in the quote or, when it has none, just above it.
+
+        A printed sign must be the same one. Words only decide the direction: "menor que" may come as <=.
+        """
         before = re.search(r"([<>=≤≥]+)\s*(?:R\$\s*)?$", page.text[max(0, number.start - 12):number.start])
-        if before is None:
-            return True
-        sign = {"≤": "<=", "=<": "<=", "≥": ">=", "=>": ">="}.get(before[1], before[1])
-        return sign == comparator or sign == "="
+        sign = {"≤": "<=", "=<": "<=", "≥": ">=", "=>": ">="}.get(before[1], before[1]) if before else "="
+        if sign not in ("=", comparator):
+            return Rejected("comparator_mismatch", f"the page prints {sign}, not {comparator}")
+        found = page.directions(span[0], number.start)
+        if not found:  # "3,5x (máximo)", or a heading. A word with its own number is of another limit
+            above = page.directions(max(0, span[0] - HEADING_CHARS), span[0])
+            after = page.directions(number.end, min(span[1], number.end + 20))[:1]
+            found = [(place, side) for place, side in above + after if page.number_after(place[1]) is None]
+        if not found:
+            return Rejected("comparator_not_stated", "no word or sign of the quote gives the direction")
+        if found[-1][1] not in ("?", comparator[0]):
+            return Rejected("comparator_mismatch", f"the page prints {' '.join(page.text[slice(*found[-1][0])].split())}")
+        return None
 
     # Items together
 
@@ -1045,9 +1166,9 @@ class _Checker:
             for fact in list(facts):
                 factor, basis = fact.factor, "stated"
                 if fact.unit_basis == "pending":
-                    factor, basis = self.result.inferred_factor, "inferred"
-                    if UNIT_FACTORS.get(fact.item.unit, factor) != factor:
-                        factor = None  # the item says another unit, with no proof
+                    # The declaration of the pages, the item and the filed debt must agree, as far as each says a unit.
+                    said = {factor, self.result.inferred_factor, UNIT_FACTORS.get(fact.item.unit)} - {None}
+                    factor, basis = said.pop() if len(said) == 1 and (factor or self.result.inferred_factor) else None, "inferred"
                 try:
                     if factor and fact.values:
                         self._check_size(fact, factor)

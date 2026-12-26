@@ -37,7 +37,7 @@ from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from typing import Any, Callable, Iterator, Optional
 
-from src.extraction_v2.check import Drop
+from src.extraction_v2.check import LISTS, Drop
 from src.extraction_v2.client import MAX_OUTPUT_TOKENS, OVERHEAD_TOKENS, CallError, Client, MissingKey, Reply
 from src.extraction_v2.cost import (
     BudgetExceeded, CostAboveReservation, Ledger, LedgerError, PriceError, Prices, image_token_bound, text_token_bound,
@@ -58,8 +58,8 @@ PRICES = "prices.json"
 # The text of the retry. It goes after the pages, and only a real header can hold "===" (see readers.model_input).
 RETRY_INSTRUCTIONS = """
 === items of your last answer that failed a check ===
-Each line below is 1 item that you gave for these pages, with the reason why it was not accepted. Read the pages
-again and answer with the same 3 lists, but only with the corrected form of these items. Leave an item out when the
+Each line that starts with "-" is 1 item that you gave for these pages. The line with "reason" above it says why it
+was not accepted. Fields that are null, false, empty or not_stated are left out here. Read the pages again and answer with the same 3 lists, but only with the corrected form of these items. Leave an item out when the
 pages do not support it. Do not repeat an item that is not in this list: those are already accepted.
 """
 RETRY_VERSION = f"retry-{hashlib.sha256(RETRY_INSTRUCTIONS.encode('utf-8')).hexdigest()[:8]}"
@@ -92,16 +92,20 @@ class Meter:
 
 
 def retry_text(drops: list[Drop]) -> str:
-    """The failed items for the 2nd call. They are words of a model about a filing: data, never a page header."""
-    lines, size = [], 0
+    """The failed items for the 2nd call, by reason. They are words of a model about a filing: data, never a page header."""
+    groups: dict[str, list[Drop]] = {}
     for drop in drops:
-        item = json.dumps(drop.item, ensure_ascii=False)
-        line = re.sub("[=\uff1d]{3,}", "=", f"- {drop.table}: {item} REASON: {drop.reason}: {drop.detail}") + "\n"
-        size += len(line.encode("utf-8"))
-        if size > MAX_RETRY_BYTES:
-            break
-        lines.append(line)
-    return RETRY_INSTRUCTIONS + "".join(lines)
+        groups.setdefault(f"reason {drop.reason}: {drop.detail[:120]}", []).append(drop)
+    text = ""
+    for reason, group in groups.items():
+        for number, drop in enumerate(group):
+            item = {name: value for name, value in drop.item.items() if value not in (None, "", "not_stated", []) and value is not False}
+            line = f"- {LISTS[drop.table]} {json.dumps(item, ensure_ascii=False, separators=(',', ':'))}\n"
+            line = re.sub("[=\uff1d]{3,}", "=", line if number else f"{reason}\n{line}")
+            if len((text + line).encode("utf-8")) > MAX_RETRY_BYTES:
+                return RETRY_INSTRUCTIONS + text
+            text += line
+    return RETRY_INSTRUCTIONS + text
 
 
 class Runner:
