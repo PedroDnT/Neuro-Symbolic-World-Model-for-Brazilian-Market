@@ -23,6 +23,10 @@ in no debt note and holds no debt word stays out.
 A number in parentheses is a heading only when the title is in capitals ("( 18 ) EMPRÉSTIMOS"),
 and only another one ends its note, because footnotes look like "(2) Debêntures: ...".
 
+When no kept page says the unit of the amounts, the first page that does is kept too ("unit"). Many
+companies say it once for all the notes ("em milhares de reais", or "arredondados para o milhar mais
+próximo") on a page that is not about debt.
+
 The rule prefers 1 page too many: a page that is not stored cannot be read later. Its limits:
 - Content on a page with no text layer (a scan) is not found.
 - A note with no number, or with a title that does not start with a word of DEBT_HEADING
@@ -73,6 +77,10 @@ COVENANT = re.compile(
 )
 COVENANT_WITH_DEBT = re.compile(r"cl[áa]usulas\s+contratuais|compromissos\s+financeiros", re.I)
 YEAR = re.compile(r"\b20\d\d\b")
+
+
+# "R$ 5 milhões de reais" is an amount, and "R$ mil" is the heading of 1 column: neither is about all the notes.
+UNIT = re.compile(r"\bem\s+milh(?:ares|ões)\s+de\s+(?:reais|R\$)|\bpara\s+o\s+milh(?:ar|ão)\s+mais\s+próximo", re.I)
 
 
 def page_hits(text: str, statement_year: int) -> list[str]:
@@ -147,6 +155,10 @@ def locate(pages: list[str], statement_year: int) -> dict[int, list[str]]:
         for number in range(note.first, (note.last or note.first) + 1):
             if pages[number - 1].strip():
                 located.setdefault(number, ["note"])
+    if not any(UNIT.search(pages[number - 1]) for number in located):
+        unit_page = next((number for number, text in enumerate(pages, start=1) if UNIT.search(text)), None)
+        if located and unit_page:
+            located[unit_page] = ["unit"]
     return dict(sorted(located.items()))
 
 

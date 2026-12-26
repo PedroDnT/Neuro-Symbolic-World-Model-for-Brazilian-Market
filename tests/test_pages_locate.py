@@ -105,3 +105,16 @@ def test_the_command_needs_a_debt_note_with_a_known_end(tmp_path, monkeypatch, c
     collect.collect([company], tmp_path / "pages")
     assert main() == code
     assert ("no debt note with a known end" in capsys.readouterr().out) == bool(code)
+
+
+def test_the_page_that_says_the_unit_of_the_notes_is_kept_when_no_other_kept_page_says_it():
+    for says in ("(Em milhares de\nreais, exceto quando indicado)", "arredondados para o milhar mais próximo"):
+        assert locate([PROSE, says, says, PROSE, HIT], 2025) == {2: ["unit"], 5: ["covenant"]}
+    assert set(locate([PROSE, "Em milhões de reais", PROSE, PROSE, HIT + " em milhares de reais"], 2025)) == {5}
+    # No page about debt: nothing to give a unit to.
+    assert locate([PROSE, "Em milhares de reais"], 2025) == {}
+
+
+def test_an_amount_and_1_column_do_not_say_the_unit_of_the_notes():
+    pages = ["captou R$ 5 milhões de reais", "Quantidade em milhares de ações", "Exposição (R$ mil)", PROSE, PROSE, HIT]
+    assert set(locate(pages, 2025)) == {6}
