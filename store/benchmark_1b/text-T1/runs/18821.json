@@ -1,0 +1,634 @@
+{
+ "run_id": "18821-20261226T212250Z-b1d9fcce",
+ "cd_cvm": 18821,
+ "id_doc": 154655,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "reader": "text",
+ "vision_model": null,
+ "effort": "low",
+ "prompt_version": "debt-v2.5+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T21:22:50Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "11": "65cb0e09e4281657bb8dbd64c09ceb4bbf061be0349acae648a1c8f4f8f96862",
+  "39": "721dcdbc4ee67b15e15a8f125c4c1886090768226371b4cd5db84c2768e8636d",
+  "40": "73f7c6483f0cbef7e8dadc9886b90a22384be1a96683dfbece441ca669181108",
+  "41": "1b8d8a9667dbab29163688be2bc6cd2d633c89fe66a0bc60a2133fcc1f2b29f0",
+  "42": "8a368e065183b7533d7eba69fca7a17b2ebe76b9bc59a9268e4709cf858625c9",
+  "43": "dc5e761b34d837741823e03d6cd0fb73d58f295565cc76b6969ce91244f1397d",
+  "76": "31e9c59371964a3afbd679294e3c9314e30ab0fd0f3ed407b9e8ade86b9327b5",
+  "77": "cecc430f0fe200738bfe4b7e83ad2d91f1fe20b11bac3f787674f4863d4712c6",
+  "79": "5ff8f13acb2ef3abd22db0ffa7675083e76ba2c79fe928c07bfba83bdfbb42de",
+  "80": "1d45f4631a1e7bfa0a172d1fd11f396cb1a43bb4b3a79e42035b842d17766f93",
+  "81": "91c5585efa1b0e573fd1e1122bfbc529c557316552748acc2947e3638db782e9",
+  "82": "aa100099052c4194ee38c929fd57404b2f1743e4e094a23dd385808f5563d216",
+  "83": "5256ed7fb3778455f8e4d6d9bb18f0aaade8af07103fec27b84986b49d1a2175",
+  "84": "d2460a691fa7e1398b5f27ae686bc66fba4fbf1a92abc650bec8204d9bf0f832",
+  "85": "99b9fece66fa8395b41ced7200488b85972f35ccc854fd25bcc4c09e6162f7ca",
+  "86": "fd45a10e090a68c12110e980d5e16dadd7babc0b1d8a7adfa0a9d7936f44de84",
+  "93": "e8f05c09a0843f99f4918331a16a9b8c78b7d8c9660f0b8e6783f64731e8fe87",
+  "94": "7936719f45d02e9d43cfa387f05ffc89a9cbe8d3a0fcf7e9c921ea34f16f7d54",
+  "95": "3da7ca21ca9207cdad9a751aa81ee6d709a0d3e0d159090648f156812a155a13",
+  "96": "fbd875dd8de16ff5cb8283ec3476ca88e52797160eb888348b7bb53cbec77c5b",
+  "97": "2bf74bf9de2ae2454c931dce2c5e9b775e6b36abb20b398173aa34e00fdf6a2c",
+  "98": "c082c02074b7e07da2fc7560546a1d4fe935b50a10b9a906d75b78b0a77daf59"
+ },
+ "calls": [
+  {
+   "method": "extract",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "model_reported": "deepseek/deepseek-v4.1-flash-1214",
+   "provider": "PrimaLabs",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 80,
+      "quote": "RioSP BNDES - FINEM I (Subcrédito A - 1º desembolso) 8,6848420% a.a. 9,2597% (b) Fevereiro de 2047 15.027 14.917 366.263 - (c) (e) (f) (j)",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "8,6848420% a.a.",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "366.263"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "ViaSul BNDES (Capital de giro) Pré 7,42% a.a. N/I Outubro de 2029 - - 120.168 127.021 (k)",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "7,42% a.a.",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "120.168"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "VLT Carioca BNDES - FINEM I (Subcrédito B) 6,14% a.a. N/I Novembro de 2035 - - 30.900 33.119 (c) (d) (e) (f)",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "6,14% a.a.",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "30.900"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "Metrô Bahia BNDES - FINEM II (Subcrédito A e B) TJLP + 3,18% a.a. 3,4364% (b) Outubro de 2042 43.108 19.016 2.566.598 2.562.914 (c) (e)",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "TJLP + 3,18% a.a.",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.566.598"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "Metrô Bahia BNDES (Subcrédito A) TJLP + 3,18% a.a. N/I Outubro de 2042 - - 3.099 3.124 (c) (e)",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "TJLP + 3,18% a.a.",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "3.099"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "Metrô Bahia BNDES - FINEM II (Subcrédito E) TJLP + 4% a.a. 4,3450% (b) Outubro de 2042 13.085 6.641 701.770 699.264 (c) (e)",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "TJLP + 4% a.a.",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "701.770"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "Metrô Bahia BNDES (Subcrédito C) TJLP + 3,4% a.a. 3,4979% (b) Outubro de 2042 8.871 7.955 435.472 434.775 (c) (e)",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "TJLP + 3,4% a.a.",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "435.472"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "Pantanal BNDES - FINEM I (Subcrédito A e R1) TJLP + 2% a.a. 2,2338% (b) Março de 2039 17.013 6.327 520.139 544.761 (c) (e) (g)",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "TJLP + 2% a.a.",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "520.139"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "Pantanal Caixa Econômica Federal TJLP + 2% a.a. 2,1918% (b) Março de 2039 2.598 995 99.126 103.836 (c) (e) (g)",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "Caixa Econômica Federal",
+      "stated_rate": "TJLP + 2% a.a.",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "99.126"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "Pantanal Caixa Econômica Federal TJLP + 2% a.a. 2,4844% (b) Março de 2039 2.671 1.034 40.667 42.541 (c) (e) (g)",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "Caixa Econômica Federal",
+      "stated_rate": "TJLP + 2% a.a.",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "40.667"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "ViaMobilidade - Linhas 8 e 9 BNDES - FINEM II (Subcrédito A) IPCA + 7,91% a.a. 8,3342% (b) Dezembro de 2048 6.286 5.601 218.314 208.119 (c) (e) (f) (j)",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 7,91% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "218.314"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "ViaMobilidade - Linhas 8 e 9 BNDES - FINEM II (Subcrédito A) IPCA + 7,91% a.a. 8,3297% (b) Dezembro de 2048 20.218 18.021 708.049 675.009 (c) (e) (f) (j)",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 7,91% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "708.049"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "ViaSul BNDES - FINEM (Subcrédito A - 1º desembolso) IPCA + 4,60% a.a. 5,4367% (b) Dezembro de 2044 4.725 3.564 83.084 78.044 (c) (e) (g)",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 4,60% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "83.084"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "ViaSul BNDES - FINEM (Subcrédito B - 1º desembolso) IPCA + 4,60% a.a. 5,2196% (b) Dezembro de 2044 5.125 4.014 112.639 104.733 (c) (e) (g)",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 4,60% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "112.639"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "ViaSul BNDES - FINEM (Subcrédito B - 2º desembolso) IPCA + 4,60% a.a. 5,9391% (b) Dezembro de 2044 5.336 4.312 55.352 51.112 (c) (e) (g)",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 4,60% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "55.352"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "ViaSul BNDES - FINEM (Subcrédito B - 3º desembolso) IPCA + 4,598216% a.a. 5,0599% (b) Dezembro de 2044 1.113 1.067 32.460 - (c) (e) (g)",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 4,598216% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "32.460"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "ViaSul BNDES - FINEM (Subcrédito A - 1º desembolso) IPCA + 7,7788% a.a. 8,2846% (b) Dezembro de 2043 743 720 21.652 - (c) (e) (g)",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 7,7788% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "21.652"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "ViaSul BNDES - FINEM (Subcrédito B - 4º desembolso) IPCA + 4,598216% a.a. 5,0881% (b) Dezembro de 2044 4.522 4.419 130.730 - (c) (e) (g)",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 4,598216% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "130.730"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "ViaSul BNDES - FINEM (Subcrédito A - 2º desembolso) IPCA + 7,7788% a.a. 8,2926% (b) Dezembro de 2043 2.969 2.922 85.933 - (c) (e) (g)",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 7,7788% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "85.933"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "VLT Carioca BNDES - FINEM I (Subcrédito A e C) TJLP + 3,44% a.a. 3,8659% (b) Novembro de 2035 18.490 5.214 775.010 799.994 (c) (d) (e) (f)",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "TJLP + 3,44% a.a.",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "775.010"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "Bloco Central (*) BNDES - FINEM I (Subcrédito A - 1º desembolso) IPCA + 8,052378% a.a. 8,4241% (b) Outubro de 2047 1.698 - - 68.690 (d) (e) (j)",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 8,052378% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [],
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "Bloco Central (*) BNB - 1º, 2º e 3º desembolsos 6,0323% a.a. 6,4131% (b) Julho de 2045 230 - - 8.143 (k)",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNB",
+      "stated_rate": "6,0323% a.a.",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [],
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "Bloco Sul (*) BNDES - FINEM I (Subcrédito C - 1º desembolso) IPCA + 8,252144% a.a. 8,7324% (b) Outubro de 2047 4.899 - - 146.685 (d) (e) (j)",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 8,252144% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [],
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     }
+    ],
+    "maturity_buckets": [
+     {
+      "page": 82,
+      "quote": "2027 279.891",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "279.891"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 82,
+      "quote": "2028 298.463",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "298.463"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 82,
+      "quote": "2029 315.371",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "315.371"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 82,
+      "quote": "2030 312.062",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "312.062"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 82,
+      "quote": "2031 em diante 5.725.743",
+      "period_label": "2031 em diante",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "5.725.743"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 84,
+      "quote": "2027 896.567 1.885.196",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "1.885.196"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 84,
+      "quote": "2028 1.006.580 2.125.040",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "2.125.040"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 84,
+      "quote": "2029 878.905 2.813.371",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "2.813.371"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 84,
+      "quote": "2030 1.454.502 4.523.914",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "4.523.914"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     },
+     {
+      "page": 84,
+      "quote": "2031 em diante 3.994.333 17.773.868",
+      "period_label": "2031 em diante",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "17.773.868"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhar mais próximo"
+     }
+    ],
+    "covenants": [
+     {
+      "page": 82,
+      "quote": "Não há quebra de covenants relacionados aos empréstimos e financiamentos.",
+      "metric": "other",
+      "metric_as_written": "covenants",
+      "comparator": "not_stated",
+      "threshold": "",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": "empréstimos e financiamentos",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 85,
+      "quote": "Não há quebra de covenants relacionados às debêntures e notas comerciais.",
+      "metric": "other",
+      "metric_as_written": "covenants",
+      "comparator": "not_stated",
+      "threshold": "",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": "debêntures e notas comerciais",
+      "compliance_status": "complied"
+     }
+    ]
+   },
+   "cost_usd": "0.00101630232",
+   "cost_basis": "reported",
+   "input_tokens": 28046,
+   "output_tokens": 4764
+  },
+  {
+   "method": "extract",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "model_reported": "deepseek/deepseek-v4.1-flash-1214",
+   "provider": "PrimaLabs",
+   "error": null,
+   "value": {
+    "debt_lines": [],
+    "maturity_buckets": [],
+    "covenants": []
+   },
+   "cost_usd": "0.00050705424",
+   "cost_basis": "reported",
+   "input_tokens": 28302,
+   "output_tokens": 22
+  }
+ ]
+}

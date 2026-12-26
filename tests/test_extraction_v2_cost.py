@@ -409,6 +409,11 @@ def test_no_personal_data_from_the_environment_in_the_headers(make, monkeypatch)
     assert "secret" not in str(headers.raw)
 
 
+def test_the_default_limits_leave_room_for_hundreds_of_debt_lines(tmp_path):
+    client = Client("plain", Ledger(tmp_path / "l.json", 1), Prices(MODELS))
+    assert (client.max_output_tokens, client._sdk("k").timeout) == (64_000, 600)
+
+
 def test_the_default_http_client_sends_1_request_only(tmp_path):
     sdk = Client("plain", Ledger(tmp_path / "l.json", 1), Prices(MODELS))._sdk("k")
     assert sdk.max_retries == 0 and sdk._client.follow_redirects is False

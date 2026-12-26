@@ -1,0 +1,1233 @@
+{
+ "run_id": "18821-20261226T214435Z-a49032ad",
+ "cd_cvm": 18821,
+ "id_doc": 154655,
+ "model": "meta/muse-ember-1.1",
+ "reader": "text",
+ "vision_model": null,
+ "effort": "low",
+ "prompt_version": "debt-v2.5+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T21:44:35Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "11": "65cb0e09e4281657bb8dbd64c09ceb4bbf061be0349acae648a1c8f4f8f96862",
+  "39": "721dcdbc4ee67b15e15a8f125c4c1886090768226371b4cd5db84c2768e8636d",
+  "40": "73f7c6483f0cbef7e8dadc9886b90a22384be1a96683dfbece441ca669181108",
+  "41": "1b8d8a9667dbab29163688be2bc6cd2d633c89fe66a0bc60a2133fcc1f2b29f0",
+  "42": "8a368e065183b7533d7eba69fca7a17b2ebe76b9bc59a9268e4709cf858625c9",
+  "43": "dc5e761b34d837741823e03d6cd0fb73d58f295565cc76b6969ce91244f1397d",
+  "76": "31e9c59371964a3afbd679294e3c9314e30ab0fd0f3ed407b9e8ade86b9327b5",
+  "77": "cecc430f0fe200738bfe4b7e83ad2d91f1fe20b11bac3f787674f4863d4712c6",
+  "79": "5ff8f13acb2ef3abd22db0ffa7675083e76ba2c79fe928c07bfba83bdfbb42de",
+  "80": "1d45f4631a1e7bfa0a172d1fd11f396cb1a43bb4b3a79e42035b842d17766f93",
+  "81": "91c5585efa1b0e573fd1e1122bfbc529c557316552748acc2947e3638db782e9",
+  "82": "aa100099052c4194ee38c929fd57404b2f1743e4e094a23dd385808f5563d216",
+  "83": "5256ed7fb3778455f8e4d6d9bb18f0aaade8af07103fec27b84986b49d1a2175",
+  "84": "d2460a691fa7e1398b5f27ae686bc66fba4fbf1a92abc650bec8204d9bf0f832",
+  "85": "99b9fece66fa8395b41ced7200488b85972f35ccc854fd25bcc4c09e6162f7ca",
+  "86": "fd45a10e090a68c12110e980d5e16dadd7babc0b1d8a7adfa0a9d7936f44de84",
+  "93": "e8f05c09a0843f99f4918331a16a9b8c78b7d8c9660f0b8e6783f64731e8fe87",
+  "94": "7936719f45d02e9d43cfa387f05ffc89a9cbe8d3a0fcf7e9c921ea34f16f7d54",
+  "95": "3da7ca21ca9207cdad9a751aa81ee6d709a0d3e0d159090648f156812a155a13",
+  "96": "fbd875dd8de16ff5cb8283ec3476ca88e52797160eb888348b7bb53cbec77c5b",
+  "97": "2bf74bf9de2ae2454c931dce2c5e9b775e6b36abb20b398173aa34e00fdf6a2c",
+  "98": "c082c02074b7e07da2fc7560546a1d4fe935b50a10b9a906d75b78b0a77daf59"
+ },
+ "calls": [
+  {
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 80,
+      "quote": "Metrô Bahia BNDES - FINEM II (Subcrédito A e B) TJLP + 3,18% a.a. 3,4364% (b) Outubro de 2042 43.108 19.016 2.566.598 2.562.914 (c) (e)",
+      "instrument": "BNDES - FINEM II (Subcrédito A e B)",
+      "lender": "BNDES",
+      "stated_rate": "TJLP + 3,18% a.a.",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.566.598"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "Metrô Bahia BNDES (Subcrédito A) TJLP + 3,18% a.a. N/I Outubro de 2042 - - 3.099 3.124 (c) (e)",
+      "instrument": "BNDES (Subcrédito A)",
+      "lender": "BNDES",
+      "stated_rate": "TJLP + 3,18% a.a.",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "3.099"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "Metrô Bahia BNDES - FINEM II (Subcrédito E) TJLP + 4% a.a. 4,3450% (b) Outubro de 2042 13.085 6.641 701.770 699.264 (c) (e)",
+      "instrument": "BNDES - FINEM II (Subcrédito E)",
+      "lender": "BNDES",
+      "stated_rate": "TJLP + 4% a.a.",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "701.770"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "Metrô Bahia BNDES (Subcrédito C) TJLP + 3,4% a.a. 3,4979% (b) Outubro de 2042 8.871 7.955 435.472 434.775 (c) (e)",
+      "instrument": "BNDES (Subcrédito C)",
+      "lender": "BNDES",
+      "stated_rate": "TJLP + 3,4% a.a.",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "435.472"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "Pantanal BNDES - FINEM I (Subcrédito A e R1) TJLP + 2% a.a. 2,2338% (b) Março de 2039 17.013 6.327 520.139 544.761 (c) (e) (g)",
+      "instrument": "BNDES - FINEM I (Subcrédito A e R1)",
+      "lender": "BNDES",
+      "stated_rate": "TJLP + 2% a.a.",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "520.139"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "Pantanal Caixa Econômica Federal TJLP + 2% a.a. 2,1918% (b) Março de 2039 2.598 995 99.126 103.836 (c) (e) (g)",
+      "instrument": "Caixa Econômica Federal",
+      "lender": "Caixa Econômica Federal",
+      "stated_rate": "TJLP + 2% a.a.",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "99.126"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "Pantanal Caixa Econômica Federal TJLP + 2% a.a. 2,4844% (b) Março de 2039 2.671 1.034 40.667 42.541 (c) (e) (g)",
+      "instrument": "Caixa Econômica Federal",
+      "lender": "Caixa Econômica Federal",
+      "stated_rate": "TJLP + 2% a.a.",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "40.667"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "RioSP BNDES - FINEM I (Subcrédito A - 1º desembolso) 8,6848420% a.a. 9,2597% (b) Fevereiro de 2047 15.027 14.917 366.263 - (c) (e) (f) (j)",
+      "instrument": "BNDES - FINEM I (Subcrédito A - 1º desembolso)",
+      "lender": "BNDES",
+      "stated_rate": "8,6848420% a.a.",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "366.263"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "ViaMobilidade - Linhas 8 e 9 BNDES - FINEM II (Subcrédito A) IPCA + 7,91% a.a. 8,3342% (b) Dezembro de 2048 6.286 5.601 218.314 208.119 (c) (e) (f) (j)",
+      "instrument": "BNDES - FINEM II (Subcrédito A)",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 7,91% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "218.314"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "ViaMobilidade - Linhas 8 e 9 BNDES - FINEM II (Subcrédito A) IPCA + 7,91% a.a. 8,3297% (b) Dezembro de 2048 20.218 18.021 708.049 675.009 (c) (e) (f) (j)",
+      "instrument": "BNDES - FINEM II (Subcrédito A)",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 7,91% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "708.049"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "ViaSul BNDES - FINEM (Subcrédito A - 1º desembolso) IPCA + 4,60% a.a. 5,4367% (b) Dezembro de 2044 4.725 3.564 83.084 78.044 (c) (e) (g)",
+      "instrument": "BNDES - FINEM (Subcrédito A - 1º desembolso)",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 4,60% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "83.084"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "ViaSul BNDES - FINEM (Subcrédito B - 1º desembolso) IPCA + 4,60% a.a. 5,2196% (b) Dezembro de 2044 5.125 4.014 112.639 104.733 (c) (e) (g)",
+      "instrument": "BNDES - FINEM (Subcrédito B - 1º desembolso)",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 4,60% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "112.639"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "ViaSul BNDES - FINEM (Subcrédito B - 2º desembolso) IPCA + 4,60% a.a. 5,9391% (b) Dezembro de 2044 5.336 4.312 55.352 51.112 (c) (e) (g)",
+      "instrument": "BNDES - FINEM (Subcrédito B - 2º desembolso)",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 4,60% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "55.352"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "ViaSul BNDES (Capital de giro) Pré 7,42% a.a. N/I Outubro de 2029 - - 120.168 127.021 (k)",
+      "instrument": "BNDES (Capital de giro)",
+      "lender": "BNDES",
+      "stated_rate": "Pré 7,42% a.a.",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "120.168"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "ViaSul BNDES - FINEM (Subcrédito B - 3º desembolso) IPCA + 4,598216% a.a. 5,0599% (b) Dezembro de 2044 1.113 1.067 32.460 - (c) (e) (g)",
+      "instrument": "BNDES - FINEM (Subcrédito B - 3º desembolso)",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 4,598216% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "32.460"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "ViaSul BNDES - FINEM (Subcrédito A - 1º desembolso) IPCA + 7,7788% a.a. 8,2846% (b) Dezembro de 2043 743 720 21.652 - (c) (e) (g)",
+      "instrument": "BNDES - FINEM (Subcrédito A - 1º desembolso)",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 7,7788% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "21.652"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "ViaSul BNDES - FINEM (Subcrédito B - 4º desembolso) IPCA + 4,598216% a.a. 5,0881% (b) Dezembro de 2044 4.522 4.419 130.730 - (c) (e) (g)",
+      "instrument": "BNDES - FINEM (Subcrédito B - 4º desembolso)",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 4,598216% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "130.730"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "ViaSul BNDES - FINEM (Subcrédito A - 2º desembolso) IPCA + 7,7788% a.a. 8,2926% (b) Dezembro de 2043 2.969 2.922 85.933 - (c) (e) (g)",
+      "instrument": "BNDES - FINEM (Subcrédito A - 2º desembolso)",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 7,7788% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "85.933"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "VLT Carioca BNDES - FINEM I (Subcrédito A e C) TJLP + 3,44% a.a. 3,8659% (b) Novembro de 2035 18.490 5.214 775.010 799.994 (c) (d) (e) (f)",
+      "instrument": "BNDES - FINEM I (Subcrédito A e C)",
+      "lender": "BNDES",
+      "stated_rate": "TJLP + 3,44% a.a.",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "775.010"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 80,
+      "quote": "VLT Carioca BNDES - FINEM I (Subcrédito B) 6,14% a.a. N/I Novembro de 2035 - - 30.900 33.119 (c) (d) (e) (f)",
+      "instrument": "BNDES - FINEM I (Subcrédito B)",
+      "lender": "BNDES",
+      "stated_rate": "6,14% a.a.",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "30.900"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "Motiva 14a Emissão - Série 2 IPCA + 4,25% a.a. (b) Dezembro de 2028 10.167 - 350.454 439.919 (c)",
+      "instrument": "14a Emissão - Série 2",
+      "lender": null,
+      "stated_rate": "IPCA + 4,25% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": true,
+      "amounts": [
+       "350.454"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "Motiva 15a Emissão - Série 1 IPCA + 4,88% a.a. (b) Novembro de 2033 18.180 - 449.361 441.202 (c)",
+      "instrument": "15a Emissão - Série 1",
+      "lender": null,
+      "stated_rate": "IPCA + 4,88% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": true,
+      "amounts": [
+       "449.361"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "Motiva 16a Emissão - Série 2 IPCA + 6,4370% a.a. 6,9460% (a) Janeiro de 2036 24.762 918.908 876.759 (c) 33.785",
+      "instrument": "16a Emissão - Série 2",
+      "lender": null,
+      "stated_rate": "IPCA + 6,4370% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "918.908"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "Motiva 16a Emissão - Série 2 IPCA + 6,4370% a.a. (b) Janeiro de 2036 38.337 - 1.060.972 1.001.535 (c)",
+      "instrument": "16a Emissão - Série 2",
+      "lender": null,
+      "stated_rate": "IPCA + 6,4370% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.060.972"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "Motiva 17a Emissão - Série única CDI + 0,75% a.a. 0,8308% (a) Julho de 2029 7 4.617 2.407.796 2.361.551 (c) .109",
+      "instrument": "17a Emissão - Série única",
+      "lender": null,
+      "stated_rate": "CDI + 0,75% a.a.",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.407.796"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "Motiva 18a Emissão - Série única CDI + 0,57% a.a. 0,6270% (a) Maio de 2030 3. 3.129 1.339.787 - (c) 477",
+      "instrument": "18a Emissão - Série única",
+      "lender": null,
+      "stated_rate": "CDI + 0,57% a.a.",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.339.787"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "Motiva 19a Emissão - Série 1 CDI + 0,47% a.a 0,5150% (a) Outubro de 2032 1.43 1.397 511.588 - (c) 3",
+      "instrument": "19a Emissão - Série 1",
+      "lender": null,
+      "stated_rate": "CDI + 0,47% a.a",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "511.588"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "Motiva 19a Emissão - Série 2 IPCA + 6,6497% a.a. 7,1455% (a) Outubro de 2037 14.510 14.365 391.948 - (c)",
+      "instrument": "19a Emissão - Série 2",
+      "lender": null,
+      "stated_rate": "IPCA + 6,6497% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "391.948"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "Motiva 19a Emissão - Série 2 IPCA + 6,6497% a.a. (b) Outubro de 2037 - - 963.528 - (c)",
+      "instrument": "19a Emissão - Série 2",
+      "lender": null,
+      "stated_rate": "IPCA + 6,6497% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "963.528"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "AutoBAn 15a Emissão - Série única CDI + 0,44% a.a. 0,4903% (a) Novembro de 2030 5.402 4.424 2.039.258 2.009.002 (c)",
+      "instrument": "15a Emissão - Série única",
+      "lender": null,
+      "stated_rate": "CDI + 0,44% a.a.",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.039.258"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "AutoBAn 16a Emissão - Série 1 CDI + 0,50% a.a. 0,5534% (a) Julho de 2032 4.755 4.455 1.486.291 - (c)",
+      "instrument": "16a Emissão - Série 1",
+      "lender": null,
+      "stated_rate": "CDI + 0,50% a.a.",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.486.291"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "AutoBAn 16a Emissão - Série 2 IPCA + 7,0457% a.a. (b) Julho de 2037 - - 1.181.726 - (c)",
+      "instrument": "16a Emissão - Série 2",
+      "lender": null,
+      "stated_rate": "IPCA + 7,0457% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": true,
+      "amounts": [
+       "1.181.726"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "PRVias 1a Emissão - Série única IPCA + 7,60% a.a. (b) Fevereiro de 2030 - - 1.097.165 - (d)",
+      "instrument": "1a Emissão - Série única",
+      "lender": null,
+      "stated_rate": "IPCA + 7,60% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": true,
+      "amounts": [
+       "1.097.165"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "RioSP 2a Emissão - Série 1 IPCA + 6,90% a.a. 6,9791% (a) Junho de 2047 3.78 3.604 530.139 507.546 (e) (f) (g) (h) (k) 3",
+      "instrument": "2a Emissão - Série 1",
+      "lender": null,
+      "stated_rate": "IPCA + 6,90% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "530.139"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "RioSP 2a Emissão - Série 2 IPCA + 6,90% a.a. 6,9791% (a) Junho de 2047 15.1 14.415 2.120.557 2.030.183 (e) (f) (g) (h) (k) 31",
+      "instrument": "2a Emissão - Série 2",
+      "lender": null,
+      "stated_rate": "IPCA + 6,90% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.120.557"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "RioSP 2a Emissão - Série 3 IPCA + 6,90% a.a. 6,9691% (a) Junho de 2047 8.72 8.670 1.376.310 - (e) (f) (g) (h) (k) 1",
+      "instrument": "2a Emissão - Série 3",
+      "lender": null,
+      "stated_rate": "IPCA + 6,90% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.376.310"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "RodoAnel Oeste 8ª Emissão - Série única IPCA + 5,95% a.a. 6,4342% (a) Abril de 2031 9.465 7.173 438.819 418.696 (c)",
+      "instrument": "8ª Emissão - Série única",
+      "lender": null,
+      "stated_rate": "IPCA + 5,95% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "438.819"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "RodoAnel Oeste 9ª Emissão - Série única CDI + 0,50% a.a. 0,6058% (a) Novembro de 2028 407 261 132.363 131.617 (c)",
+      "instrument": "9ª Emissão - Série única",
+      "lender": null,
+      "stated_rate": "CDI + 0,50% a.a.",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "132.363"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "Rota Sorocabana 2a Emissão - Série única IPCA + 7,78% a.a. (b) Fevereiro de 2033 - - 2.253.233 - (d)",
+      "instrument": "2a Emissão - Série única",
+      "lender": null,
+      "stated_rate": "IPCA + 7,78% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": true,
+      "amounts": [
+       "2.253.233"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "SPVias 13ª Emissão - Série única CDI + 1,30% a.a. 1,5477% (a) Março 2028 1.022 531 245.331 242.321 (c)",
+      "instrument": "13ª Emissão - Série única",
+      "lender": null,
+      "stated_rate": "CDI + 1,30% a.a.",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "245.331"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "SPVias 14ª Emissão - Série única CDI + 0,47% a.a. 0,6142% (a) Maio de 2029 2.171 1.370 549.492 641.251 (c)",
+      "instrument": "14ª Emissão - Série única",
+      "lender": null,
+      "stated_rate": "CDI + 0,47% a.a.",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "549.492"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "ViaCosteira 1a Emissão - Série única CDI + 0,47% a.a. 0,5861% (a) Setembro de 2027 1.031 604 311.959 307.566 (d)",
+      "instrument": "1a Emissão - Série única",
+      "lender": null,
+      "stated_rate": "CDI + 0,47% a.a.",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "311.959"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "ViaCosteira 2a Emissão - Série única CDI + 0,38% a.a. 0,4458% (a) Setembro de 2028 723 663 386.921 - (d)",
+      "instrument": "2a Emissão - Série única",
+      "lender": null,
+      "stated_rate": "CDI + 0,38% a.a.",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "386.921"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "ViaLagos 7ª Emissão - Série única CDI + 0,60% a.a. 0,6895% (a) Dezembro de 2031 1.217 1.049 200.916 199.749 (c)",
+      "instrument": "7ª Emissão - Série única",
+      "lender": null,
+      "stated_rate": "CDI + 0,60% a.a.",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "200.916"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "ViaMobilidade - Linhas 5 e 17 2a Emissão - Série única 9,76% a.a. (b) Abril de 2030 20.919 - 428.597 425.673 (e) (f) (g) (j)",
+      "instrument": "2a Emissão - Série única",
+      "lender": null,
+      "stated_rate": "9,76% a.a.",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": true,
+      "amounts": [
+       "428.597"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "ViaMobilidade - Linhas 8 e 9 3a Emissão - Série única IPCA + 6,4544% a.a. 6,5219% (a) Outubro de 2048 19.901 17.193 2.818.850 2.698.458 (e) (f) (g) (i) (h) (k)",
+      "instrument": "3a Emissão - Série única",
+      "lender": null,
+      "stated_rate": "IPCA + 6,4544% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.818.850"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "ViaMobilidade - Linhas 8 e 9 4a Emissão - Série única IPCA + 7,25% a.a. 7,9038% (a) Janeiro de 2042 53.672 46.872 1.345.269 1.282.646 (e) (f) (g) (i) (h) (k)",
+      "instrument": "4a Emissão - Série única",
+      "lender": null,
+      "stated_rate": "IPCA + 7,25% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.345.269"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "ViaQuatro 5a Emissão - Série 1 CDI + 2,30% a.a. 2,5373% (a) Março de 2028 10.07 815 325.069 429.440 (e) (f) (g) 2",
+      "instrument": "5a Emissão - Série 1",
+      "lender": null,
+      "stated_rate": "CDI + 2,30% a.a.",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "325.069"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "ViaQuatro 5a Emissão - Série 2 IPCA + 7,0737% a.a. 7,2943% (a) Março de 2028 5. 516 299.117 383.997 (e) (f) (g) 534",
+      "instrument": "5a Emissão - Série 2",
+      "lender": null,
+      "stated_rate": "IPCA + 7,0737% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "299.117"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "ViaQuatro 6a Emissão - Série única CDI + 1,10% a.a. 1,1493% (a) Junho de 2031 2 2.015 944.153 942.249 (c) .629",
+      "instrument": "6a Emissão - Série única",
+      "lender": null,
+      "stated_rate": "CDI + 1,10% a.a.",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "944.153"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "ViaSul 1a Emissão - Série única IPCA + 6,70% a.a. 6,6699% (a) Fevereiro de 2045 6.286 4.628 1.078.216 1.003.268 (f) (g) (h)",
+      "instrument": "1a Emissão - Série única",
+      "lender": null,
+      "stated_rate": "IPCA + 6,70% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.078.216"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "VLT Carioca 2a Emissão - Série única (Nota Comercial) CDI + 2,50% a.a. 3,4151% (a) Setembro de 2026 1.263 336 65.909 55.774 (d)",
+      "instrument": "2a Emissão - Série única (Nota Comercial)",
+      "lender": null,
+      "stated_rate": "CDI + 2,50% a.a.",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "65.909"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 83,
+      "quote": "VLT Carioca 4a Emissão - Série única (Nota Comercial) CDI + 0,32% a.a. 0,5696% (a) Maio de 2026 188 79 83.264 - (d)",
+      "instrument": "4a Emissão - Série única (Nota Comercial)",
+      "lender": null,
+      "stated_rate": "CDI + 0,32% a.a.",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "83.264"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     }
+    ],
+    "maturity_buckets": [
+     {
+      "page": 41,
+      "quote": "Empréstimos e financiamentos (a) 936.195 860.171 844.016 834.499 9.979.367",
+      "period_label": "Menos de 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "936.195"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 41,
+      "quote": "Empréstimos e financiamentos (a) 936.195 860.171 844.016 834.499 9.979.367",
+      "period_label": "Entre 1 e 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "860.171"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 41,
+      "quote": "Empréstimos e financiamentos (a) 936.195 860.171 844.016 834.499 9.979.367",
+      "period_label": "Entre 2 e 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "844.016"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 41,
+      "quote": "Empréstimos e financiamentos (a) 936.195 860.171 844.016 834.499 9.979.367",
+      "period_label": "Entre 3 e 4 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": 48,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "834.499"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 41,
+      "quote": "Empréstimos e financiamentos (a) 936.195 860.171 844.016 834.499 9.979.367",
+      "period_label": "Acima de 4 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 48,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "9.979.367"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 41,
+      "quote": "Debêntures e notas comerciais (a) 3.355.540 4.818.968 4.595.951 4.974.073 31.149.859",
+      "period_label": "Menos de 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "3.355.540"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 41,
+      "quote": "Debêntures e notas comerciais (a) 3.355.540 4.818.968 4.595.951 4.974.073 31.149.859",
+      "period_label": "Entre 1 e 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "4.818.968"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 41,
+      "quote": "Debêntures e notas comerciais (a) 3.355.540 4.818.968 4.595.951 4.974.073 31.149.859",
+      "period_label": "Entre 2 e 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "4.595.951"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 41,
+      "quote": "Debêntures e notas comerciais (a) 3.355.540 4.818.968 4.595.951 4.974.073 31.149.859",
+      "period_label": "Entre 3 e 4 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": 48,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "4.974.073"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 41,
+      "quote": "Debêntures e notas comerciais (a) 3.355.540 4.818.968 4.595.951 4.974.073 31.149.859",
+      "period_label": "Acima de 4 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 48,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "31.149.859"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 82,
+      "quote": "2027 279.891",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "279.891"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 82,
+      "quote": "2028 298.463",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "298.463"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 82,
+      "quote": "2029 315.371",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "315.371"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 82,
+      "quote": "2030 312.062",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "312.062"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 82,
+      "quote": "2031 em diante 5.725.743",
+      "period_label": "2031 em diante",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "5.725.743"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 84,
+      "quote": "2027 896.567 1.885.196",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "1.885.196"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 84,
+      "quote": "2028 1.006.580 2.125.040",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "2.125.040"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 84,
+      "quote": "2029 878.905 2.813.371",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "2.813.371"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 84,
+      "quote": "2030 1.454.502 4.523.914",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "4.523.914"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     },
+     {
+      "page": 84,
+      "quote": "2031 em diante 3.994.333 17.773.868",
+      "period_label": "2031 em diante",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "17.773.868"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "arredondados para o milhar mais próximo"
+     }
+    ],
+    "covenants": []
+   },
+   "cost_usd": "0.00705550032",
+   "cost_basis": "reported",
+   "input_tokens": 25495,
+   "output_tokens": 16181
+  }
+ ]
+}

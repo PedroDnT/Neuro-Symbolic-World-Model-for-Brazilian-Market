@@ -1,0 +1,1105 @@
+{
+ "settings": {
+  "model": "mistralai/mistral-5-flash",
+  "reader": "text",
+  "vision_model": null,
+  "effort": "low",
+  "prompt_version": "debt-v2.5+retry-41813221+reader-1-e9c028c2+effort-low"
+ },
+ "check_version": "3",
+ "total": {
+  "companies": 25,
+  "status": {
+   "ok": 25
+  },
+  "kept": {
+   "debt_line": 700,
+   "maturity_bucket": 292,
+   "covenant": 100
+  },
+  "dropped": 67,
+  "cost_usd": "0.145049"
+ },
+ "companies": [
+  {
+   "cd_cvm": 2437,
+   "name": "AXIA ENERGIA S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 7,
+    "maturity_bucket": 10,
+    "covenant": 0
+   },
+   "dropped": {
+    "first_reply": {
+     "quote_not_on_page": 1
+    },
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "74295764000",
+   "filed_debt_brl": "74295765000",
+   "calls": 2,
+   "cost_usd": "0.004104",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 21,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 4030,
+   "name": "CIA SIDERURGICA NACIONAL",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 4,
+    "maturity_bucket": 11,
+    "covenant": 0
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "53592620000",
+   "filed_debt_brl": "52924547000",
+   "calls": 1,
+   "cost_usd": "0.002924",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 17,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 4170,
+   "name": "VALE S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 7,
+    "maturity_bucket": 6,
+    "covenant": 2
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "98706000000",
+   "filed_debt_brl": "103457000000",
+   "calls": 1,
+   "cost_usd": "0.002973",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 14,
+   "picture_pages": [
+    59
+   ]
+  },
+  {
+   "cd_cvm": 4820,
+   "name": "BRASKEM S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 23,
+    "maturity_bucket": 20,
+    "covenant": 0
+   },
+   "dropped": {
+    "first_reply": {
+     "unit_not_copied": 43
+    },
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "debt_lines_against_filed_debt": 1,
+    "schedule_gap": 1
+   },
+   "warning_details": [
+    "debt_lines_against_filed_debt: the lines add up to 1.29 of the filed debt",
+    "schedule_gap: page 58, carrying: 2034 / 2037 em diante"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "66872000000",
+   "filed_debt_brl": "51821000000",
+   "calls": 2,
+   "cost_usd": "0.007479",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 23,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 9067,
+   "name": "SUZANO HOLDING S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 18,
+    "maturity_bucket": 10,
+    "covenant": 0
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 1
+   },
+   "warning_details": [
+    "name_not_on_pages: page 64, instrument: Créditos de exportación (“Pré-pagamento de exportação”)"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "94801257000",
+   "filed_debt_brl": "94801257000",
+   "calls": 1,
+   "cost_usd": "0.003900",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 15,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 9512,
+   "name": "PETROLEO BRASILEIRO S.A. PETROBRAS",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 7,
+    "maturity_bucket": 12,
+    "covenant": 0
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "debt_lines_against_filed_debt": 1,
+    "name_not_on_pages": 7
+   },
+   "warning_details": [
+    "debt_lines_against_filed_debt: the lines add up to 0.38 of the filed debt",
+    "name_not_on_pages: page 94, instrument: Financiamentos em Dólares - Indexados a taxas fixas",
+    "name_not_on_pages: page 94, instrument: Financiamentos em Dólares - Indexados a taxas flutuantes",
+    "name_not_on_pages: page 94, instrument: Financiamentos em Euro - Indexados a taxas fixas",
+    "name_not_on_pages: page 94, instrument: Financiamentos em Libras - Indexados a taxas fixas",
+    "name_not_on_pages: page 94, instrument: Financiamentos em Reais - Indexados a taxas fixas",
+    "name_not_on_pages: page 94, instrument: Financiamentos em Reais - Indexados a taxas flutuantes",
+    "name_not_on_pages: page 94, instrument: Financiamentos em Renminbi - Indexados a taxas flutuantes"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "145489000000",
+   "filed_debt_brl": "384025000000",
+   "calls": 1,
+   "cost_usd": "0.002246",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 14,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 11312,
+   "name": "OI S.A. - EM RECUPERAÇÃO JUDICIAL",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 8,
+    "maturity_bucket": 4,
+    "covenant": 0
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 2,
+    "schedule_gap": 1
+   },
+   "warning_details": [
+    "name_not_on_pages: page 55, instrument: Financiamento Multilateral – Moeda estrangeira",
+    "name_not_on_pages: page 55, instrument: Modalidade Geral – Moeda estrangeira",
+    "schedule_gap: page 56, carrying: 2028 / 2030"
+   ],
+   "inferred_unit_factor": 1000,
+   "debt_lines_brl": "36385863000",
+   "filed_debt_brl": "36381688000",
+   "calls": 1,
+   "cost_usd": "0.003882",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 12,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 12653,
+   "name": "KLABIN S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 14,
+    "maturity_bucket": 19,
+    "covenant": 0
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "37251532000",
+   "filed_debt_brl": "36721042000",
+   "calls": 1,
+   "cost_usd": "0.005078",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 28,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 14443,
+   "name": "CIA SANEAMENTO BASICO EST SAO PAULO",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 11,
+    "maturity_bucket": 8,
+    "covenant": 13
+   },
+   "dropped": {
+    "first_reply": {
+     "column_order": 6
+    },
+    "retry": {
+     "amount_not_in_quote": 5
+    }
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "schedule_gap": 1
+   },
+   "warning_details": [
+    "schedule_gap: page 43, carrying: 2031 / 2031 até 2048"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "38701108000",
+   "filed_debt_brl": "40142347000",
+   "calls": 2,
+   "cost_usd": "0.007158",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 21,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 15253,
+   "name": "ENERGISA S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 210,
+    "maturity_bucket": 15,
+    "covenant": 6
+   },
+   "dropped": {
+    "first_reply": {
+     "quote_not_on_page": 1
+    },
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 182
+   },
+   "warning_details": [
+    "name_not_on_pages: page 68, instrument: EPB - BNDES - 23.2.0334-1",
+    "name_not_on_pages: page 68, instrument: EPB - BTG PACTUAL - BNDES 3/20 - SUBCREDITO A",
+    "name_not_on_pages: page 68, instrument: EPB - BTG PACTUAL - BNDES 3/20 - SUBCREDITO B",
+    "name_not_on_pages: page 68, instrument: EPB - ENERGISAPREV - Equac. de Déficit - Plano Funasa BD I (1.381)",
+    "name_not_on_pages: page 68, instrument: EPB - ENERGISAPREV - Equac. de Déficit - Plano Funasa BD I (63.469)",
+    "name_not_on_pages: page 68, instrument: EPB - ENERGISAPREV - MIGRAÇÃO - Plano Energisa CD",
+    "name_not_on_pages: page 68, instrument: ESA - BTG - FIDC (6)",
+    "name_not_on_pages: page 68, instrument: ESA - CITIBANK - LOAN TRADE Nº 68118",
+    "name_not_on_pages: page 68, instrument: ESE - BNDES - 20.2.0495-1 SUBCREDITO A",
+    "name_not_on_pages: page 68, instrument: ESE - BNDES - 20.2.0495-1 SUBCREDITO B",
+    "name_not_on_pages: page 68, instrument: ESE - BNDES - 23.2.0331-1",
+    "name_not_on_pages: page 68, instrument: ESE - CITIBANK - LOAN TRADE 66131",
+    "name_not_on_pages: page 68, instrument: ESE - ENERGISAPREV - EQUAC DE DEFICT - PLANO SERGIPE SOLDADO",
+    "name_not_on_pages: page 68, instrument: ESE - ENERGISAPREV - Equac. de Déficit - Plano Sergipe Saldado (dez/40)",
+    "name_not_on_pages: page 68, instrument: ESE - ENERGISAPREV - Equac. de Déficit - Plano Sergipe Saldado (fev/41)",
+    "name_not_on_pages: page 68, instrument: ESE - ENERGISAPREV - MIGRAÇÃO - Plano Energisa CD (abr/28)",
+    "name_not_on_pages: page 68, instrument: ESE - ENERGISAPREV - MIGRAÇÃO - Plano Energisa CD (jun/44)",
+    "name_not_on_pages: page 68, instrument: ESE - ENERGISAPREV - MIGRAÇÃO - Plano Energisa CD (mai/26)",
+    "name_not_on_pages: page 68, instrument: ESE - ENERGISAPREV - MIGRAÇÃO - Plano Sergipe CD",
+    "name_not_on_pages: page 69, instrument: EMR - 1ª Nota comercial",
+    "name_not_on_pages: page 69, instrument: EMR - BAML - LOAN 18122024",
+    "name_not_on_pages: page 69, instrument: EMR - BNDES - 23.2.0337-1",
+    "name_not_on_pages: page 69, instrument: EMR - SCOTIABANK - LOAN 4131 - 06122024",
+    "name_not_on_pages: page 69, instrument: EMS - 1ª Nota comercial 2ª série",
+    "name_not_on_pages: page 69, instrument: EMS - BNDES 20.2.0493-1 SUBCREDITO A",
+    "name_not_on_pages: page 69, instrument: EMS - BNDES 20.2.0493-1 SUBCREDITO B",
+    "name_not_on_pages: page 69, instrument: EMS - FIDC Grupo Energisa IV - 2ª Serie",
+    "name_not_on_pages: page 69, instrument: EMT - 2ª EMISSÃO NOTA COMERCIAL SÉRIE UNICA",
+    "name_not_on_pages: page 69, instrument: EMT - BNDES - 20.2.0494-1 SUBCREDITO A",
+    "name_not_on_pages: page 69, instrument: EMT - BNDES - 20.2.0494-1 SUBCREDITO B",
+    "name_not_on_pages: page 69, instrument: EMT - BNDES - 23-2-0330-1",
+    "name_not_on_pages: page 69, instrument: EMT - CITIBANK NCE - TRADE 65874",
+    "name_not_on_pages: page 69, instrument: EMT - ENERGISAPREV - Equac. de Déficit - Plano Risco",
+    "name_not_on_pages: page 69, instrument: EMT - ENERGISAPREV - MIGRAÇÃO - Plano Energisa CD",
+    "name_not_on_pages: page 69, instrument: EMT - FIDC Grupo Energisa IV - 2ª Serie",
+    "name_not_on_pages: page 69, instrument: EMT - SANTANDER - FRN - CCB Nº 1071684",
+    "name_not_on_pages: page 69, instrument: EMT - Scotiabank Loan 09032023",
+    "name_not_on_pages: page 69, instrument: EMT - Scotiabank Loan 4131 30072024",
+    "name_not_on_pages: page 69, instrument: EPB - BAML - LOAN 4131 - 05092025",
+    "name_not_on_pages: page 69, instrument: EPB - CITIBANK LOAN TRADE 66133",
+    "name_not_on_pages: page 69, instrument: EPB - SANTANDER LOAN CCB 1067308",
+    "name_not_on_pages: page 69, instrument: EPB - SCOTIABANK LOAN 4131 09032023",
+    "name_not_on_pages: page 70, instrument: EMS - 3ª Nota comercial Série Única",
+    "name_not_on_pages: page 70, instrument: EMS - BAML - LOAN 4131 - 24042024",
+    "name_not_on_pages: page 70, instrument: EMS - BNDES - 23.2.0329-1",
+    "name_not_on_pages: page 70, instrument: EMS - CITIBANK NCE - TRADE 65873",
+    "name_not_on_pages: page 70, instrument: EMS - Scotiabank Loan 4131",
+    "name_not_on_pages: page 70, instrument: ERO - BNDES - 23-2-0335-1",
+    "name_not_on_pages: page 70, instrument: ERO - BTG PACTUAL - BNDES 4/200",
+    "name_not_on_pages: page 70, instrument: ESS - 1ª EMISSÃO NOTA COMERCIAL",
+    "name_not_on_pages: page 70, instrument: ESS - 3ª EMISSÃO NOTA COMERCIAL SÉRIE UNICA",
+    "name_not_on_pages: page 70, instrument: ESS - BNDES - 23.2.0333-1",
+    "name_not_on_pages: page 70, instrument: ESS - ENERGISAPREV - Equac. de Déficit - Plano Elétricas BD I",
+    "name_not_on_pages: page 70, instrument: ESS - ENERGISAPREV - Equac. de Déficit - Plano Elétricas OP",
+    "name_not_on_pages: page 70, instrument: ESS - ENERGISAPREV - MIGRAÇÃO - Plano Energisa CD",
+    "name_not_on_pages: page 70, instrument: ESS - SANTANDER Loan - CCB",
+    "name_not_on_pages: page 70, instrument: ESS - Scotiabank Loan - 4131",
+    "name_not_on_pages: page 70, instrument: ESS - Scotiabank Loan - 4131 - 06122024",
+    "name_not_on_pages: page 70, instrument: ETO - 4ª NOTA COMERCIAL SÉRIE ÚNICA",
+    "name_not_on_pages: page 70, instrument: ETO - BAML - LOAN 4131 - 19032024",
+    "name_not_on_pages: page 70, instrument: ETO - BNDES - 23-2-0332-1",
+    "name_not_on_pages: page 70, instrument: ETO - ENERGISAPREV - Equac. de Déficit - Plano Risco",
+    "name_not_on_pages: page 70, instrument: ETO - ENERGISAPREV - MIGRAÇÃO - Plano Energisa CD",
+    "name_not_on_pages: page 70, instrument: ETO - SCOTIABANK - LOAN 4131 - 09122024",
+    "name_not_on_pages: page 70, instrument: ETO - SCOTIABANK - LOAN 4131 - 12082024",
+    "name_not_on_pages: page 71, instrument: EAC - BNDES - 23.2.0336-1",
+    "name_not_on_pages: page 71, instrument: EAC - BTG PACTUAL - BNDES 1/20",
+    "name_not_on_pages: page 71, instrument: EAC - China Construction Bank CCB nº 1303950",
+    "name_not_on_pages: page 71, instrument: ECOM - BOCOM BBM - LOAN N°58846",
+    "name_not_on_pages: page 71, instrument: ECOM - BOCOM BBM - LOAN Nº 59035",
+    "name_not_on_pages: page 71, instrument: ECOM - BOCOM BBM LOAN Nº 58172",
+    "name_not_on_pages: page 71, instrument: ERO - CITIBANK - LOAN TRADE Nº 68709",
+    "name_not_on_pages: page 71, instrument: ERO - CITIBNAK NCE - TRADE 65875",
+    "name_not_on_pages: page 71, instrument: ERO - SANTANDER LOAN CCB 1067306",
+    "name_not_on_pages: page 71, instrument: ERO - SCOTIABANK LOAN 4131 - 30072024",
+    "name_not_on_pages: page 71, instrument: ETE - BAML LOAN 4131 - 24122024 (3)",
+    "name_not_on_pages: page 72, instrument: ALSOL - 3ª EMISSÃO NOTA COMERCIAL SÉRIE ÚNICA",
+    "name_not_on_pages: page 72, instrument: ALSOL - BNDES - 21.9.0069 -2 SUBCREDITO B",
+    "name_not_on_pages: page 72, instrument: ALSOL - BNDES - 22.2.0405-1 SUBREDITO A",
+    "name_not_on_pages: page 72, instrument: ALSOL - BNDES - 22.2.0405-1 SUBREDITO B",
+    "name_not_on_pages: page 72, instrument: ALSOL - BNDES - 23.2.0405-1",
+    "name_not_on_pages: page 72, instrument: ALSOL - CITIBANK LOAN TRADE 67520",
+    "name_not_on_pages: page 72, instrument: ALSOL - SCOTIABANK - LOAN 4131 16012025",
+    "name_not_on_pages: page 72, instrument: ESGAS - BANESTES CCB Nº 23.0269-0",
+    "name_not_on_pages: page 72, instrument: ETT - BNDES - 21.02.0247-1 (5)",
+    "name_not_on_pages: page 72, instrument: LMTE - BOCOM BBM - LOAN Nº 58871",
+    "name_not_on_pages: page 72, instrument: LXTE - BOCOM BBM - LOAN Nº 58870",
+    "name_not_on_pages: page 72, instrument: REDE ENERGIA - Credores \"RJ\" - BNB",
+    "name_not_on_pages: page 73, instrument: AGRIC - CITIBANK LOAN TRADE 68465",
+    "name_not_on_pages: page 73, instrument: EPA I, EPA II, ETT e EAM",
+    "name_not_on_pages: page 73, instrument: ESGAS - JP MORGAN LOAN 4131 - 17062025",
+    "name_not_on_pages: page 73, instrument: ESGAS - SCOTIABANK LOAN 30072024",
+    "name_not_on_pages: page 73, instrument: ÂNGULO EMPREENDIMENTO - BNDES - 22.9.0108-1 SUBCREDITO B",
+    "name_not_on_pages: page 75, instrument: ESA - Debêntures 11ª Emissão",
+    "name_not_on_pages: page 75, instrument: ESA - Debêntures 14ª Emissão 1ª Série",
+    "name_not_on_pages: page 75, instrument: ESA - Debêntures 14ª Emissão 2ª Série",
+    "name_not_on_pages: page 75, instrument: ESA - Debêntures 15ª Emissão 1ª Série",
+    "name_not_on_pages: page 75, instrument: ESA - Debêntures 15ª Emissão 2ª Série",
+    "name_not_on_pages: page 75, instrument: ESA - Debêntures 15ª Emissão 3ª Série (6)",
+    "name_not_on_pages: page 76, instrument: EPB - Debêntures 11ª Emissão",
+    "name_not_on_pages: page 76, instrument: EPB - Debêntures 13ª Emissão 1ª Série",
+    "name_not_on_pages: page 76, instrument: EPB - Debêntures 13ª Emissão 2ª Série",
+    "name_not_on_pages: page 76, instrument: EPB - Debêntures 14ª Emissão",
+    "name_not_on_pages: page 76, instrument: EPB - Debêntures 16ª Emissão 1ª Série",
+    "name_not_on_pages: page 76, instrument: EPB - Debêntures 16ª Emissão 2ª Série",
+    "name_not_on_pages: page 76, instrument: EPB - Debêntures 17ª Emissão 1ª Série",
+    "name_not_on_pages: page 76, instrument: EPB - Debêntures 17ª Emissão 2ª Série",
+    "name_not_on_pages: page 76, instrument: EPB - Debêntures 6ª Emissão 2ª Série",
+    "name_not_on_pages: page 76, instrument: ESA - Debêntures 16ª Emissão 1ª Série",
+    "name_not_on_pages: page 76, instrument: ESA - Debêntures 16ª Emissão 2ª Série",
+    "name_not_on_pages: page 76, instrument: ESA - Debêntures 16ª Emissão 3ª Série(6)",
+    "name_not_on_pages: page 76, instrument: ESA - Debêntures 17ª Emissão 1ª Série(6)",
+    "name_not_on_pages: page 76, instrument: ESA - Debêntures 17ª Emissão 2ª Série(6)",
+    "name_not_on_pages: page 76, instrument: ESA - Debêntures 18ª Emissão 1ª Série(6)",
+    "name_not_on_pages: page 76, instrument: ESA - Debêntures 18ª Emissão 2ª Série(6)",
+    "name_not_on_pages: page 76, instrument: ESA - Debêntures 19ª Emissão 1ª Série",
+    "name_not_on_pages: page 76, instrument: ESA - Debêntures 19ª Emissão 2ª Série",
+    "name_not_on_pages: page 76, instrument: ESA - Debêntures 19ª Emissão 3ª Série(6)",
+    "name_not_on_pages: page 76, instrument: ESA - Debêntures 20ª Emissão 1ª Série",
+    "name_not_on_pages: page 76, instrument: ESA - Debêntures 20ª Emissão 2ª Série",
+    "name_not_on_pages: page 76, instrument: ESA - Debêntures 21ª Emissão 2ª Série",
+    "name_not_on_pages: page 76, instrument: ESA - Debêntures 22ª Emissão 2ª Série",
+    "name_not_on_pages: page 76, instrument: ESA - Debêntures 23ª Emissão 1ª Série",
+    "name_not_on_pages: page 76, instrument: ESA - Debêntures 23ª Emissão 2ª Série (15/09/2025)",
+    "name_not_on_pages: page 76, instrument: ESA - Debêntures 23ª Emissão 2ª Série (25/02/2025)",
+    "name_not_on_pages: page 76, instrument: ESE - Debêntures 11ª Emissão",
+    "name_not_on_pages: page 76, instrument: ESE - Debêntures 14ª Emissão 1ª Série",
+    "name_not_on_pages: page 76, instrument: ESE - Debêntures 14ª Emissão 2ª Série",
+    "name_not_on_pages: page 77, instrument: EMS - Debêntures 16ª Emissão",
+    "name_not_on_pages: page 77, instrument: EMS - Debêntures 17ª Emissão",
+    "name_not_on_pages: page 77, instrument: EMS - Debêntures 19ª Emissão",
+    "name_not_on_pages: page 77, instrument: EMS - Debêntures 21ª Emissão",
+    "name_not_on_pages: page 77, instrument: EMS - Debêntures 23ª Emissão",
+    "name_not_on_pages: page 77, instrument: EMS - Debêntures 24ª Emissão",
+    "name_not_on_pages: page 77, instrument: EMS - Debêntures 25ª Emissão",
+    "name_not_on_pages: page 77, instrument: EMS - Debêntures 26ª Emissão",
+    "name_not_on_pages: page 77, instrument: EMS - Debêntures 27ª Emissão 1ª Série",
+    "name_not_on_pages: page 77, instrument: EMS - Debêntures 27ª Emissão 2ª Série",
+    "name_not_on_pages: page 77, instrument: EMT - Debêntures 10ª Emissão 2ª Série",
+    "name_not_on_pages: page 77, instrument: EMT - Debêntures 13ª Emissão 1ª Série",
+    "name_not_on_pages: page 77, instrument: EMT - Debêntures 13ª Emissão 2ª Série",
+    "name_not_on_pages: page 77, instrument: EMT - Debêntures 14ª Emissão",
+    "name_not_on_pages: page 77, instrument: EMT - Debêntures 15ª Emissão 1ª Série",
+    "name_not_on_pages: page 77, instrument: EMT - Debêntures 15ª Emissão 2ª Série",
+    "name_not_on_pages: page 77, instrument: EMT - Debêntures 17ª Emissão",
+    "name_not_on_pages: page 77, instrument: EMT - Debêntures 18ª Emissão",
+    "name_not_on_pages: page 77, instrument: EMT - Debêntures 20ª Emissão",
+    "name_not_on_pages: page 77, instrument: EMT - Debêntures 22ª Emissão 1ª Série",
+    "name_not_on_pages: page 77, instrument: EMT - Debêntures 22ª Emissão 2ª Série",
+    "name_not_on_pages: page 77, instrument: EMT - Debêntures 22ª Emissão 3ª Série",
+    "name_not_on_pages: page 77, instrument: EMT - Debêntures 23ª Emissão Série Única",
+    "name_not_on_pages: page 77, instrument: EMT - Debêntures 24ª Emissão Série Única",
+    "name_not_on_pages: page 77, instrument: EMT - Debêntures 25ª Emissão 1ª Série",
+    "name_not_on_pages: page 77, instrument: EMT - Debêntures 25ª Emissão 2ª Série",
+    "name_not_on_pages: page 77, instrument: EMT - Debêntures 26ª Emissão 1ª Série",
+    "name_not_on_pages: page 77, instrument: EMT - Debêntures 26ª Emissão 2ª Série",
+    "name_not_on_pages: page 77, instrument: REDE ENERGIA - Debêntures 4ª Emissão",
+    "name_not_on_pages: page 78, instrument: EMR - Debêntures 11ª Emissão 2ª Série",
+    "name_not_on_pages: page 78, instrument: EMR - Debêntures 14ª Emissão",
+    "name_not_on_pages: page 78, instrument: EMR - Debêntures 18ª Emissão Única",
+    "name_not_on_pages: page 78, instrument: EMR - Debêntures 19ª Emissão 1ª Série",
+    "name_not_on_pages: page 78, instrument: EMR - Debêntures 19ª Emissão 2ª Série",
+    "name_not_on_pages: page 78, instrument: ERO - Debêntures 12ª Emissão 1ª Série",
+    "name_not_on_pages: page 78, instrument: ERO - Debêntures 12ª Emissão 2ª Série",
+    "name_not_on_pages: page 78, instrument: ERO - Debêntures 13ª Emissão",
+    "name_not_on_pages: page 78, instrument: ESS - Debêntures 12ª Emissão",
+    "name_not_on_pages: page 78, instrument: ESS - Debêntures 14ª Emissão",
+    "name_not_on_pages: page 78, instrument: ESS - Debêntures 15ª Emissão 1ª Série",
+    "name_not_on_pages: page 78, instrument: ESS - Debêntures 15ª Emissão 2ª Série",
+    "name_not_on_pages: page 78, instrument: ESS - Debêntures 7ª Emissão",
+    "name_not_on_pages: page 78, instrument: ESS - Debêntures 8ª Emissão",
+    "name_not_on_pages: page 78, instrument: ETE - Debêntures 1ª Emissão 2ª Série",
+    "name_not_on_pages: page 78, instrument: ETE - Debêntures 2ª Emissão 1ª Série",
+    "name_not_on_pages: page 78, instrument: ETE - Debêntures 2ª Emissão 2ª Série",
+    "name_not_on_pages: page 78, instrument: ETO - Debêntures 12ª Emissão Série Única",
+    "name_not_on_pages: page 78, instrument: ETO - Debêntures 13ª Emissão Série Única",
+    "name_not_on_pages: page 78, instrument: ETO - Debêntures 5ª Emissão 2ª Série",
+    "name_not_on_pages: page 79, instrument: Debêntures - demais emissões",
+    "name_not_on_pages: page 79, instrument: Debêntures - emissões até março de 2021",
+    "name_not_on_pages: page 79, instrument: ERO - Debêntures 14ª Emissão 1ª Série",
+    "name_not_on_pages: page 79, instrument: ERO - Debêntures 14ª Emissão 2ª Série",
+    "name_not_on_pages: page 79, instrument: LXTE - Debêntures 2ª Emissão"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "45811934000",
+   "filed_debt_brl": "44562717000",
+   "calls": 2,
+   "cost_usd": "0.015995",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 35,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 15539,
+   "name": "NEOENERGIA S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 6,
+    "maturity_bucket": 8,
+    "covenant": 2
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "58581000000",
+   "filed_debt_brl": "57727000000",
+   "calls": 1,
+   "cost_usd": "0.003091",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 26,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 17329,
+   "name": "ENGIE BRASIL ENERGIA S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 56,
+    "maturity_bucket": 9,
+    "covenant": 18
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 45
+   },
+   "warning_details": [
+    "name_not_on_pages: page 63, instrument: Debêntures - 10ª Emissão – Série única",
+    "name_not_on_pages: page 63, instrument: Debêntures - 6ª Emissão – Série 2",
+    "name_not_on_pages: page 63, instrument: Debêntures - 7ª Emissão - Série 2",
+    "name_not_on_pages: page 63, instrument: Debêntures - 9ª Emissão – Série 1",
+    "name_not_on_pages: page 63, instrument: Debêntures - 9ª Emissão – Série 2",
+    "name_not_on_pages: page 63, instrument: Debêntures - 9ª Emissão – Série 3",
+    "name_not_on_pages: page 63, instrument: Debêntures - 9ª Emissão – Série 4",
+    "name_not_on_pages: page 63, instrument: Empréstimos e financiamentos - BNDES - Assuruá",
+    "name_not_on_pages: page 63, instrument: Empréstimos e financiamentos - BNDES - Assú Sol",
+    "name_not_on_pages: page 63, instrument: Empréstimos e financiamentos - BNDES - Assú Sol",
+    "name_not_on_pages: page 63, instrument: Empréstimos e financiamentos - Scotiabank IV",
+    "name_not_on_pages: page 64, instrument: Debêntures - 11ª Emissão – Série 1",
+    "name_not_on_pages: page 64, instrument: Debêntures - 11ª Emissão – Série 2",
+    "name_not_on_pages: page 64, instrument: Debêntures - 11ª Emissão – Série 4",
+    "name_not_on_pages: page 64, instrument: Debêntures - 11ª Emissão – Série 5",
+    "name_not_on_pages: page 64, instrument: Debêntures - 12ª Emissão – Série 4",
+    "name_not_on_pages: page 65, instrument: Empréstimos e financiamentos - Assú V - BNB",
+    "name_not_on_pages: page 65, instrument: Empréstimos e financiamentos - Assú V - BNB Aplicação",
+    "name_not_on_pages: page 65, instrument: Empréstimos e financiamentos - Conjunto Eólico Campo Largo - BNDES",
+    "name_not_on_pages: page 65, instrument: Empréstimos e financiamentos - Conjunto Eólico Campo Largo - BNDES",
+    "name_not_on_pages: page 65, instrument: Empréstimos e financiamentos - Conjunto Eólico Campo Largo II - BNDES",
+    "name_not_on_pages: page 65, instrument: Empréstimos e financiamentos - Conjunto Eólico Umburanas - Fase I - BNDES",
+    "name_not_on_pages: page 65, instrument: Empréstimos e financiamentos - Floresta - BNDES",
+    "name_not_on_pages: page 65, instrument: Empréstimos e financiamentos - Gralha Azul - BNDES",
+    "name_not_on_pages: page 65, instrument: Empréstimos e financiamentos - Novo Estado - BASA",
+    "name_not_on_pages: page 65, instrument: Empréstimos e financiamentos - Novo Estado - BNDES",
+    "name_not_on_pages: page 65, instrument: Empréstimos e financiamentos - Paracatu - BNDES",
+    "name_not_on_pages: page 66, instrument: Empréstimos e financiamentos - Assú Sol 1 e 2 - BNB - AFD",
+    "name_not_on_pages: page 66, instrument: Empréstimos e financiamentos - Assú Sol 1 e 2 - BNB - FNE",
+    "name_not_on_pages: page 66, instrument: Empréstimos e financiamentos - Assú Sol 3 e 5 - BNB - AFD",
+    "name_not_on_pages: page 66, instrument: Empréstimos e financiamentos - Assú Sol 3 e 5 - BNB - FNE",
+    "name_not_on_pages: page 66, instrument: Empréstimos e financiamentos - Gavião Real - BASA",
+    "name_not_on_pages: page 66, instrument: Empréstimos e financiamentos - Juazeiro I, II, III e IV - BNB",
+    "name_not_on_pages: page 66, instrument: Empréstimos e financiamentos - Lar do Sol I, II, III - BNB",
+    "name_not_on_pages: page 66, instrument: Empréstimos e financiamentos - Santo Agostinho - BNDES",
+    "name_not_on_pages: page 66, instrument: Empréstimos e financiamentos - Sertão Solar Barreiras I, II, III e IV - BNB",
+    "name_not_on_pages: page 66, instrument: Empréstimos e financiamentos - Sol do Futuro I, II e III - BNB",
+    "name_not_on_pages: page 67, instrument: Debêntures - Miranda - 1ª Emissão - Série 2",
+    "name_not_on_pages: page 67, instrument: Debêntures - São Pedro II - 1ª Emissão - Série 1",
+    "name_not_on_pages: page 67, instrument: Debêntures - São Pedro IV - 1ª Emissão - Série 1",
+    "name_not_on_pages: page 67, instrument: Debêntures - UHE Cachoeira Caldeirão - 3ª Emissão - Série 1",
+    "name_not_on_pages: page 67, instrument: Empréstimos e financiamentos - Assú Sol 8 - BNB - AFD",
+    "name_not_on_pages: page 67, instrument: Empréstimos e financiamentos - Assú Sol 8 - BNB - FNE",
+    "name_not_on_pages: page 67, instrument: Empréstimos e financiamentos - UHE Cachoeira Caldeirão - BNDES",
+    "name_not_on_pages: page 67, instrument: Empréstimos e financiamentos - UHE Santo Antônio do Jari - BNDES"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "29755137000",
+   "filed_debt_brl": "28659356000",
+   "calls": 1,
+   "cost_usd": "0.010270",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 25,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 18660,
+   "name": "CPFL ENERGIA S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 0,
+    "maturity_bucket": 0,
+    "covenant": 9
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 3
+   },
+   "warning_details": [
+    "name_not_on_pages: page 50, instrument: Empréstimos e financiamentos das empresas do Grupo",
+    "name_not_on_pages: page 50, instrument: Empréstimos e financiamentos das empresas do Grupo",
+    "name_not_on_pages: page 50, instrument: Empréstimos e financiamentos das empresas do Grupo"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "0",
+   "filed_debt_brl": "29055727000",
+   "calls": 1,
+   "cost_usd": "0.001944",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 22,
+   "picture_pages": [
+    2,
+    9,
+    29,
+    47,
+    49,
+    50,
+    52
+   ]
+  },
+  {
+   "cd_cvm": 18821,
+   "name": "MOTIVA INFRAESTRUTURA DE MOBILIDADE S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 53,
+    "maturity_bucket": 20,
+    "covenant": 0
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "37240691000",
+   "filed_debt_brl": "37240691000",
+   "calls": 1,
+   "cost_usd": "0.007295",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 22,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 19739,
+   "name": "LOCALIZA RENT A CAR S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 57,
+    "maturity_bucket": 33,
+    "covenant": 6
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "43595338000",
+   "filed_debt_brl": "43595338000",
+   "calls": 1,
+   "cost_usd": "0.008398",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 16,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 19836,
+   "name": "COSAN S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 28,
+    "maturity_bucket": 12,
+    "covenant": 13
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 3
+   },
+   "warning_details": [
+    "name_not_on_pages: page 33, instrument: Debênture 7° a 13°; BNDES; Loan 4131",
+    "name_not_on_pages: page 33, instrument: ECA; Senior Notes due 2028; Senior Notes due 2032; Debêntures (v)",
+    "name_not_on_pages: page 33, instrument: Senior Notes due 2030; Senior Notes due 2031"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "64227131000",
+   "filed_debt_brl": "70639931000",
+   "calls": 1,
+   "cost_usd": "0.008072",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 30,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 20010,
+   "name": "EQUATORIAL S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 7,
+    "maturity_bucket": 22,
+    "covenant": 14
+   },
+   "dropped": {
+    "first_reply": {
+     "unit_not_copied": 1
+    },
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 14
+   },
+   "warning_details": [
+    "name_not_on_pages: page 77, instrument: CEA - Empréstimos Scotiabank e Citibank (apuração consolidada)",
+    "name_not_on_pages: page 77, instrument: CEEE-D - Empréstimos BofA, Citibank e Santander (apuração consolidada)",
+    "name_not_on_pages: page 77, instrument: Equatorial Alagoas - Empréstimos Santander NCE, Santander, BofA e Scotiabank",
+    "name_not_on_pages: page 77, instrument: Equatorial Goiás - Empréstimos BofA, Santander, Scotiabank e 1ª emissão NC (apur",
+    "name_not_on_pages: page 77, instrument: Equatorial Maranhão - Empréstimos Scotiabank",
+    "name_not_on_pages: page 77, instrument: Equatorial Pará - Empréstimos BofA",
+    "name_not_on_pages: page 77, instrument: Equatorial Piauí - Empréstimos Santander, Scotiabank e BofA",
+    "name_not_on_pages: page 77, instrument: Equatorial Piauí - Empréstimos Scotiabank (apuração consolidada)",
+    "name_not_on_pages: page 81, instrument: CEEE-D (1ª, 2º, 3ª, 5ª, 6ª, 7ª, 8ª, 9ª e 10ª debêntures); CEA (2ª, 4ª, 5ª, 6ª, 7",
+    "name_not_on_pages: page 81, instrument: Equatorial Alagoas - 1ª e 2ª debêntures",
+    "name_not_on_pages: page 81, instrument: Equatorial Maranhão - 10ª, 11ª e 12ª debêntures",
+    "name_not_on_pages: page 81, instrument: Equatorial Pará - 7ª, 8ª, 9ª e 10ª debêntures",
+    "name_not_on_pages: page 81, instrument: Equatorial Piauí - 3ª, 4ª e 5ª debêntures",
+    "name_not_on_pages: page 81, instrument: Equatorial S.A. - 7ª debêntures"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "55585715000",
+   "filed_debt_brl": "54471763000",
+   "calls": 2,
+   "cost_usd": "0.005719",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 29,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 20788,
+   "name": "MARFRIG GLOBAL FOODS S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 11,
+    "maturity_bucket": 5,
+    "covenant": 1
+   },
+   "dropped": {
+    "first_reply": {
+     "unit_not_copied": 5
+    },
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "68649465000",
+   "filed_debt_brl": "74562689000",
+   "calls": 2,
+   "cost_usd": "0.003128",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 11,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 22187,
+   "name": "PRIO S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 0,
+    "maturity_bucket": 4,
+    "covenant": 2
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "0",
+   "filed_debt_brl": "28438286000",
+   "calls": 1,
+   "cost_usd": "0.003202",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 11,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 24112,
+   "name": "AZUL S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 0,
+    "maturity_bucket": 12,
+    "covenant": 5
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 1,
+    "schedule_gap": 1
+   },
+   "warning_details": [
+    "name_not_on_pages: page 32, metric_as_written: Alavancagem: dívida líquida / EBITDA",
+    "schedule_gap: page 39, carrying: 2026 / 2028"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "0",
+   "filed_debt_brl": "35859663000",
+   "calls": 1,
+   "cost_usd": "0.002519",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 13,
+   "picture_pages": [
+    29
+   ]
+  },
+  {
+   "cd_cvm": 24821,
+   "name": "REDE D'OR SÃO LUIZ S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 51,
+    "maturity_bucket": 10,
+    "covenant": 0
+   },
+   "dropped": {
+    "first_reply": {
+     "quote_not_on_page": 4
+    },
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "46234131000",
+   "filed_debt_brl": "46234131000",
+   "calls": 2,
+   "cost_usd": "0.006827",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 26,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 25003,
+   "name": "SIMPAR S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 58,
+    "maturity_bucket": 3,
+    "covenant": 3
+   },
+   "dropped": {
+    "first_reply": {
+     "quote_not_on_page": 1
+    },
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 34,
+    "rate_not_in_quote": 7
+   },
+   "warning_details": [
+    "name_not_on_pages: page 43, instrument: Automob 1ª Emissão da Original Veículos",
+    "name_not_on_pages: page 43, instrument: Automob 1ª Emissão da Ponto Veículos",
+    "name_not_on_pages: page 43, instrument: Automob 1° Emissão (Automob S.A.)",
+    "name_not_on_pages: page 43, instrument: JSL 11ª Emissão",
+    "name_not_on_pages: page 43, instrument: JSL 12ª Emissão",
+    "name_not_on_pages: page 43, instrument: JSL 15ª Emissão",
+    "name_not_on_pages: page 43, instrument: JSL 17ª Emissão",
+    "name_not_on_pages: page 43, instrument: JSL 18ª Emissão",
+    "name_not_on_pages: page 43, instrument: JSL 19ª Emissão",
+    "name_not_on_pages: page 43, instrument: Movida Participações 12ª Emissão",
+    "name_not_on_pages: page 43, instrument: Movida Participações 13ª Emissão",
+    "name_not_on_pages: page 43, instrument: Movida Participações 14ª Emissão",
+    "name_not_on_pages: page 43, instrument: Movida Participações 15ª Emissão",
+    "name_not_on_pages: page 43, instrument: Movida Participações 16ª Emissão",
+    "name_not_on_pages: page 43, instrument: Movida Participações 17° Emissão (antiga 6ª Emissão RAC)",
+    "name_not_on_pages: page 43, instrument: Movida Participações 18° Emissão (antiga 9ª Emissão RAC)",
+    "name_not_on_pages: page 43, instrument: Movida Participações 19° Emissão (antiga 11ª Emissão RAC)",
+    "name_not_on_pages: page 43, instrument: Movida Participações 20° Emissão (antiga 12ª Emissão RAC)",
+    "name_not_on_pages: page 43, instrument: Movida Participações 21° Emissão (antiga 13ª Emissão RAC)",
+    "name_not_on_pages: page 43, instrument: Movida Participações 22º Emissão",
+    "name_not_on_pages: page 43, instrument: Movida Participações 23ª Emissão",
+    "name_not_on_pages: page 43, instrument: Movida Participações 24ª Emissão",
+    "name_not_on_pages: page 43, instrument: Movida Participações 7ª Emissão",
+    "name_not_on_pages: page 43, instrument: Movida Participações 8ª Emissão",
+    "name_not_on_pages: page 43, instrument: Simpar 3ª Emissão",
+    "name_not_on_pages: page 43, instrument: Simpar 5ª emissão",
+    "name_not_on_pages: page 43, instrument: Simpar 6ª emissão",
+    "name_not_on_pages: page 43, instrument: Vamos 10ª Emissão",
+    "name_not_on_pages: page 43, instrument: Vamos 11ª Emissão",
+    "name_not_on_pages: page 43, instrument: Vamos 13ª Emissão",
+    "name_not_on_pages: page 43, instrument: Vamos 3ª Emissão",
+    "name_not_on_pages: page 43, instrument: Vamos 4ª Emissão",
+    "name_not_on_pages: page 43, instrument: Vamos 7ª Emissão",
+    "name_not_on_pages: page 43, instrument: Vamos 9ª Emissão",
+    "rate_not_in_quote: page 43, written as null: CDI + 2,30% CDI + 2,70%",
+    "rate_not_in_quote: page 43, written as null: CDI + 2,30% CDI + 2,75% IPCA + 6,36%",
+    "rate_not_in_quote: page 43, written as null: CDI + 2,40% CDI + 2,80% IPCA + 7,69%",
+    "rate_not_in_quote: page 43, written as null: CDI + 2,70% CDI + 2,90% IPCA + 7,63%",
+    "rate_not_in_quote: page 43, written as null: CDI+3,50% IPCA+7,97%",
+    "rate_not_in_quote: page 43, written as null: IPCA + 7,17% IPCA + 7,24%",
+    "rate_not_in_quote: page 43, written as null: IPCA+ 8,05% IPCA + 8,34%"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "56668673000",
+   "filed_debt_brl": "59073427000",
+   "calls": 2,
+   "cost_usd": "0.006873",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 15,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 25917,
+   "name": "RAÍZEN S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 20,
+    "maturity_bucket": 15,
+    "covenant": 0
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "58696703000",
+   "filed_debt_brl": "68416269000",
+   "calls": 1,
+   "cost_usd": "0.004659",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 30,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 27642,
+   "name": "EQUIPAV SANEAMENTO S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 16,
+    "maturity_bucket": 15,
+    "covenant": 1
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "41667417000",
+   "filed_debt_brl": "41667417000",
+   "calls": 1,
+   "cost_usd": "0.004882",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 25,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 28142,
+   "name": "J&F S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 28,
+    "maturity_bucket": 9,
+    "covenant": 5
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 1
+   },
+   "warning_details": [
+    "name_not_on_pages: page 25, instrument: 8°, 9°, 10° e 11° emissão de debêntures CRA; 1°, 2° e 3° emissão de cédula de pr"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "155084320000",
+   "filed_debt_brl": "155423126000",
+   "calls": 1,
+   "cost_usd": "0.012431",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 25,
+   "picture_pages": []
+  }
+ ]
+}

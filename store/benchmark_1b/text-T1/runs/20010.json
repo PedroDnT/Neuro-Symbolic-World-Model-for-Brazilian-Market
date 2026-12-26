@@ -1,0 +1,641 @@
+{
+ "run_id": "20010-20261226T212324Z-66d3f540",
+ "cd_cvm": 20010,
+ "id_doc": 156081,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "reader": "text",
+ "vision_model": null,
+ "effort": "low",
+ "prompt_version": "debt-v2.5+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T21:23:24Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "2": "0357f21ff0f7eceba0a5ca08b2c4bc1e83f6ee6fc80d03f495959d7ae78771f8",
+  "41": "e5256b65618c730f677c9cfc23dc8a4b9b9a437bb320f95be805ecff41b40f7f",
+  "42": "38761a5165e03e5d3f6c82efe2ccf4d9ea879a6b7043a9c25b0b74d10adb4290",
+  "73": "0be0d7f08a704b6d05792c5b708123299fef99238abc9ba2a90a0522e43f07c9",
+  "74": "9b66ad1fa9c77ae177eba852b343442601591d2c1115069afc0c2b4dde32ee60",
+  "75": "c5b1968707f62cfbccb1e24c66fe663c0b8e17a804d379011e892682e0f2d48c",
+  "76": "f5f82360ef3b8713e900a2f0686857548e1de93ffddd690a17fa53d26dacf4c0",
+  "77": "96624a3e40dde9bf32fde977554933ddc273ba6dd2a6266895e68ae5443bca40",
+  "78": "77ef1b986094bed12d8a1bc61dd8cf38ff0b89fbe1719cfa765f89a107bcf190",
+  "79": "3c4f8d67add600297083a4985f8ea9a355a0ffae51071795c3caa87510a43ee6",
+  "80": "cb8379ff305d1fe95ebd4b3a054cee4f8849b85208e0348e8241c0a1b61eab0a",
+  "81": "223e90a088ec511e81431805e687349507c4918005c02b771dc4c966ebb2fcc8",
+  "82": "14312f5983e86105ca020266994692c54820f68b094cf40597d69ed15c4ef5c4",
+  "88": "19fb23ac79482197dd5d6df92843b9b809dccea393ddf202b9dbfb307451d9ef",
+  "89": "24b814fed85f19b3c33bd894e3e835e38840ee8e12a8297a4c63542062c80d58",
+  "112": "1fa25d050c5c92a39468370c18ae0a4307e80b2e69d37230c18376a898de94d6",
+  "113": "ada7a54aed46ad953dc7da022092a5594969796b389ddb0371dc354d1a0ad44d",
+  "114": "3481a3108dd73ec6f2cd91e461a0c71828fcebada34fbf4ed34d11c51049dd89",
+  "115": "a7906ae20b1587cfc5a563fbe5b1313b8e30c991f69273d72f0221760e54a1f9",
+  "118": "14025a5ee6d52b7ebc5c0be5b6f7127eeb7462c480b4bbafe260e2a0f97dbde0",
+  "119": "ca2f358f60cd7ccc849cfb88eac97329631275a2f0df53083ffcae487d7b7178",
+  "123": "5115d46590fa0f26953a7ccc765bce401224a86d9e53a321f012584ef66481a4",
+  "124": "00d71129e5687d6b3c0813e1de7715e46e0e2281023bccfae2dacb685a466cf6",
+  "125": "244cce21283556a9b23249d456257afb735c058ab649d49ae21255dc0208df84",
+  "126": "77ab4c2fae603f62de78646b280850c37eb1bf121cd9bfcebfdebf577ffecb62",
+  "127": "abd8d10f4cbd7a4dd7434f7c02a40402c85e399d68c70e4d093eb908152c4430",
+  "128": "3198cac7f74675161b00300885d214d985788340d931e4508bd961d4a972e229",
+  "140": "2a4cbad431feeaed410f7584ff8804ca052b6d3cdb78e0111907ee0ebea07f36",
+  "141": "030fdc0f7ac4d4d65d540bf7145f34ff43b4134afdb1170b54f61b94420ed14b"
+ },
+ "calls": [
+  {
+   "method": "extract",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "model_reported": "deepseek/deepseek-v4.1-flash-1214",
+   "provider": "PrimaLabs",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 74,
+      "quote": "CDI de 0,80% a.a. até 1,85% a.a. 1.264.769 5.149.958 6.414.727 de 0,98% a.a. até 1,85% a.a. 3.969.399 4.655.660 8.625.059",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": null,
+      "stated_rate": "CDI de 0,80% a.a. até 1,85% a.a.",
+      "indexer": "CDI",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "6.414.727"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 74,
+      "quote": "PRÉ-FIXADO de 2,35% a.a. até 6,80% a.a. 69.637 1.568.739 1.638.376 de 2,50% a.a. até 7,57% a.a. 79.407 1.576.684 1.656.091",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": null,
+      "stated_rate": "de 2,35% a.a. até 6,80% a.a.",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.638.376"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 74,
+      "quote": "IPCA de 0,96% a.a. até 11,00% a.a. 876.761 7.386.592 8.263.353 de 0,96% a.a. até 11,00% a.a. 976.891 10.616.771 11.593.662",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": null,
+      "stated_rate": "de 0,96% a.a. até 11,00% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "8.263.353"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 74,
+      "quote": "CDI de -0,05% a.a. até 1,62% a.a. 1.191.004 3.233.726 4.424.730 de -0,17% a.a. até 1,62% a.a. 39.577 4.702.244 4.741.821",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": null,
+      "stated_rate": "de -0,05% a.a. até 1,62% a.a.",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "4.424.730"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 74,
+      "quote": "TJLP de 0,00% a.a. até 2,88% a.a. 108.493 743.972 852.465 de 0,00% a.a. até 2,88% a.a. 102.399 827.154 929.553",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": null,
+      "stated_rate": "de 0,00% a.a. até 2,88% a.a.",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "852.465"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 78,
+      "quote": "CDI 0,72% a.a. 66.646 1.500.000 1.566.646 1,70% a.a. 1.570 300.000 301.570",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "CDI 0,72% a.a.",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.566.646"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 78,
+      "quote": "IPCA de 4,65% a.a. até 9,00% a.a. 55.779 4.986.190 5.041.969 de 4,65% a.a. até 9,00% a.a. 388.478 7.959.287 8.347.765",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "de 4,65% a.a. até 9,00% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "5.041.969"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 78,
+      "quote": "CDI de -0,19% a.a. até 1,20% a.a. 915.906 28.034.189 28.950.095 de 0,24% a.a. até 1,80% a.a. 873.618 20.150.716 21.024.334",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "de -0,19% a.a. até 1,20% a.a.",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "28.950.095"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "maturity_buckets": [
+     {
+      "page": 75,
+      "quote": "Circulante 3.499.540 17%",
+      "period_label": "Circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "3.499.540"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 75,
+      "quote": "2027 4.960.990 24%",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "4.960.990"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 75,
+      "quote": "2028 2.389.824 11%",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "2.389.824"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 75,
+      "quote": "2029 1.122.648 5%",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "1.122.648"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 75,
+      "quote": "2030 1.087.750 5%",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "1.087.750"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 75,
+      "quote": "De 2031 a 2048 8.519.017 41%",
+      "period_label": "De 2031 a 2048",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": "2048",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "8.519.017"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 80,
+      "quote": "Circulante 913.945 3%",
+      "period_label": "Circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "913.945"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 80,
+      "quote": "2027 794.032 2%",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "794.032"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 80,
+      "quote": "2028 3.636.159 11%",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "3.636.159"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 80,
+      "quote": "2029 5.698.000 17%",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "5.698.000"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 80,
+      "quote": "2030 5.271.709 16%",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "5.271.709"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 80,
+      "quote": "Até 2031 até 2052 17.620.481 52%",
+      "period_label": "Até 2031 até 2052",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": "2052",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "17.620.481"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "covenants": [
+     {
+      "page": 77,
+      "quote": "1ª Dívida líquida/EBITDA: <= 4,5 2,1",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida/EBITDA",
+      "comparator": "<=",
+      "threshold": "4,5",
+      "current_level": "2,1",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "Empréstimos Scotiabank",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 77,
+      "quote": "1ª Dívida líquida/EBITDA: <=4,5 1,8",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida/EBITDA",
+      "comparator": "<=",
+      "threshold": "4,5",
+      "current_level": "1,8",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "Empréstimos BofA",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 77,
+      "quote": "1ª Dívida líquida/EBITDA: <= 4,5 2,8 2,8 2,8 2,8",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida/EBITDA",
+      "comparator": "<=",
+      "threshold": "4,5",
+      "current_level": "2,8",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "Empréstimos Santander NCE Santander BofA Scotiabank",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 77,
+      "quote": "1ª Dívida líquida/EBITDA: <= 4,5 2,5 2,5 2,5",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida/EBITDA",
+      "comparator": "<=",
+      "threshold": "4,5",
+      "current_level": "2,5",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "Empréstimos Santander Scotiabank BofA",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 77,
+      "quote": "1ª Dívida líquida/EBITDA: <= 4,5 2,6 2,6 2,6",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida/EBITDA",
+      "comparator": "<=",
+      "threshold": "4,5",
+      "current_level": "2,6",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "Empréstimos BofA Citibank Santander",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 77,
+      "quote": "1ª Dívida líquida/EBITDA: <= 4,5 2,6 2,6",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida/EBITDA",
+      "comparator": "<=",
+      "threshold": "4,5",
+      "current_level": "2,6",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "Empréstimos Scotiabank Citibank",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 77,
+      "quote": "1ª Dívida líquida/EBITDA: <= 4,5 2,6 2,6 2,6 2,6",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida/EBITDA",
+      "comparator": "<=",
+      "threshold": "4,5",
+      "current_level": "2,6",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "Empréstimos BofA Santander Scotiabank 1ª emissão NC",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 81,
+      "quote": "1ª Dívida líquida/EBITDA: <=4,5 2,6",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida/EBITDA",
+      "comparator": "<=",
+      "threshold": "4,5",
+      "current_level": "2,6",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "debêntures 7ª debêntures",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 81,
+      "quote": "1ª Dívida líquida/EBITDA: <= 4,5 1,8 1,8 1,8 1,8",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida/EBITDA",
+      "comparator": "<=",
+      "threshold": "4,5",
+      "current_level": "1,8",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "debêntures 7ª debêntures 8ª debêntures 9ª debêntures 10ª debêntures",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 81,
+      "quote": "1ª Dívida líquida/EBITDA: <=4,5 2,1 2,1 2,1",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida/EBITDA",
+      "comparator": "<=",
+      "threshold": "4,5",
+      "current_level": "2,1",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "debêntures 10ª debêntures 11ª debêntures 12ª debêntures",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 81,
+      "quote": "1ª Dívida líquida/EBITDA: <= 4,5 2,5 2,5 2,5",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida/EBITDA",
+      "comparator": "<=",
+      "threshold": "4,5",
+      "current_level": "2,5",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "debêntures 3ª debêntures 4ª debêntures 5ª debêntures",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 81,
+      "quote": "1ª Dívida líquida/EBITDA: <= 4,5 2,8 2,8",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida/EBITDA",
+      "comparator": "<=",
+      "threshold": "4,5",
+      "current_level": "2,8",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "debêntures 1ª debêntures 2ª debêntures",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 81,
+      "quote": "1ª Dívida líquida/EBITDA: <=4,5 2,6 2,6 2,6 2,6 2,6",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida/EBITDA",
+      "comparator": "<=",
+      "threshold": "4,5",
+      "current_level": "2,6",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "CEEE-D (1ª, 2º, 3ª, 5ª, 6ª, 7ª, 8ª, 9ª e 10ª debêntures); CEA (2ª, 4ª, 5ª, 6ª, 7ª, 8ª e 9ª debêntures); CSA (2ª debêntures); EQTL GO (3ª, 4ª, 5ª, 6ª,7ª, 8ª, 9ª, 10ª e 11ª debêntures); BARREIRAS (1ª debêntures)",
+      "compliance_status": "complied"
+     }
+    ]
+   },
+   "cost_usd": "0.00116933652",
+   "cost_basis": "reported",
+   "input_tokens": 37365,
+   "output_tokens": 4446
+  },
+  {
+   "method": "extract",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "model_reported": "deepseek/deepseek-v4.1-flash-1214",
+   "provider": "PrimaLabs",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 74,
+      "quote": "CDI de 0,80% a.a. até 1,85% a.a. 1.264.769 5.149.958 6.414.727 de 0,98% a.a. até 1,85% a.a. 3.969.399 4.655.660 8.625.059",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": null,
+      "stated_rate": "CDI de 0,80% a.a. até 1,85% a.a.",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "6.414.727"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "maturity_buckets": [],
+    "covenants": []
+   },
+   "cost_usd": "0.00069403356",
+   "cost_basis": "reported",
+   "input_tokens": 37647,
+   "output_tokens": 226
+  }
+ ]
+}

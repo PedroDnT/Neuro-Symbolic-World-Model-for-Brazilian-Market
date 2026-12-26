@@ -585,6 +585,12 @@ def test_a_match_that_cuts_a_number_gives_way_to_a_whole_one():
 # Maturity buckets
 
 
+def test_a_bucket_adds_principal_and_interest_that_are_printed_apart():
+    text = HEAD + "Vencimento Principal Juros Derivativos Total\r\n2027 700 300 (50) 950\r\n"
+    record = kept(text, bucket("2027 700 300 (50) 950", "2027", "700", "300", amount_basis="undiscounted"))
+    assert (record.amount_as_written, record.amount_brl) == (1000, 1_000_000)
+
+
 ROWS = HEAD + "Vencimento 2025 2024\r\nCirculante 380 300\r\n2027 420 310\r\n2028 a 2030 700 320\r\n2031 em diante 500 330\r\nNão circulante 1.620 960\r\n"
 
 

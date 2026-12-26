@@ -30,7 +30,7 @@ def differences(directory: Path) -> tuple[list[str], dict]:
 
 def main(arguments: Optional[list[str]] = None) -> int:
     parser = argparse.ArgumentParser(prog="python -m src.benchmark.check_winner", description=__doc__.split("\n")[0])
-    parser.add_argument("directory", type=Path, help="the directory store/benchmark, beside gold/")
+    parser.add_argument("directory", type=Path, help="the directory of a round, beside gold/")
     given = parser.parse_args(arguments)
     try:
         problems, winner = differences(given.directory)

@@ -1,0 +1,478 @@
+{
+ "run_id": "15253-20261226T214735Z-ad06627b",
+ "cd_cvm": 15253,
+ "id_doc": 155361,
+ "model": "openai/gpt-6-luna",
+ "reader": "text",
+ "vision_model": null,
+ "effort": "low",
+ "prompt_version": "debt-v2.5+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T21:47:35Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "1": "b9a0cbdc60677c81a731ab5b688241ba4c4591b4c8ed790e2a33b23f2d0dcbd6",
+  "18": "dc4a0e278a5af30cc3a7bf538552e8be5dbb321e2e69f8be7e6a6f7d4b5e0dce",
+  "19": "67a0d7ca94444df84bc447561b3efbf6005ef45cd0a7342829b5b4d0a02c5dfc",
+  "27": "64f4e4b93d1f7143b1840e836450e383e6343aa14328c388a515ddd207e72923",
+  "28": "838a95cd763d70f8777c239c9082c8e22491ac8146ed5158fb551c6425d1f2d1",
+  "41": "c4a16f041388a628ebdfe0530d6390766d5955cb9e85654879d6320b8eba50d6",
+  "42": "857b27a0bad5ad1452d79f822ad8de3c21b0c693067c84870c3739c0a338531b",
+  "48": "4e20d0cc7b1a8789436e21c3ef3ef79a92ba42dc1e86e66e30ff01cc07ea2af6",
+  "49": "7171915efb258c58de03988cd92597a6a3ed5b343514d0807933c4c82fd91f22",
+  "66": "3ce8a27a01c035c90e60a992efa5eb685d1a6be27e799440da803561b2b711de",
+  "67": "4f3e6532b311fb66fb377db6aead8062144bfb7ff36c02b1825116fc7cb26507",
+  "68": "d70e547802be91a672fa27214549d2e14b6eacdbad200fa0fb90ee4589a8f728",
+  "69": "3eeb047b0e9b0e56efec1b5c286f7dce8eb0409fae9496ea71902146b62f52a5",
+  "70": "88e19e4fdf9b3e97905ec379c11b2a5afd2d56ffca5a02e68f8bb68b06620dfe",
+  "71": "d06e6d2a1c7a0ac8153665f5cd9f87965c5c11f0882a9be90958feda0abc00a5",
+  "72": "cc008f672db582d508a42a63fa6561ee818eb7299a069e2e2e815565b4ea0564",
+  "73": "5238a905890816ba469ca56551ed324e61d4876d98d826a154a382688cbf0b6c",
+  "74": "3a97044de13a12bc024c13546cc8f7eb3467838b08dd827e4bff2fb0ee4d0adc",
+  "75": "b1833ded40921dfe867b0d9ae9de621cfe3ba1c1cb1665caf00d0bdb57fd6eb3",
+  "76": "9ffd4634b26915486d2acae027f153717507d7101b4567c3ecb6b468d03e34a2",
+  "77": "a091669f43d081d42cafdfb97ceab4da54a1597c8d6b46201944f4b7b16f0585",
+  "78": "3a5d4fcade12f7ee954e36d7aadde6d647fd14b57c0f6a114eff14f3a7f147b9",
+  "79": "410dcc1f0c95511e22d15878dd7d3e8214d2dadde2dca6b896d79c334b99de6c",
+  "80": "6d82b82db39973f8f5405eace7d10f94c9429646125aa3675018b70d2c303b84",
+  "81": "a0112f7d5a17ad54f9e2d6762c879d03e532c7514e10c94d9f5c406e25ae58e4",
+  "102": "ed3db34489963e159bc95197ac3f690ca7eb0c738a01ffd366fb95934b6a8b9c",
+  "103": "b10ae128bac5083a0142e929d529f9113eec4d35fa31e29e4f24d16a7ca7a590",
+  "104": "8bebea44668a7793ee2b8c9163453300ba85b6c9b39c03349f5306bb47636be7",
+  "105": "16accc285298c1c69a5afa23d3057d9f543373145ad417c57d5bbc8daeeaaa12",
+  "106": "cc075cba6a2a86d115b329f001c50a55b510a55cfa25d71a94a810a5061ed634",
+  "107": "baaa26e99664eaa08ebf753091e1992577a8d1d4b7b9f2669858f902428ad640",
+  "109": "afe08be451e43cefe8fb8c4d24c46f2cd916c62eb688bf06b085be3c152ecc92",
+  "110": "e81b3cd895a8738885cc03ce76492831bd68767eb6d413392721d6b646e38098",
+  "123": "49b5fadb719f42955f3caefc80398d69a35967126897740996baeb5478d59313",
+  "124": "a1b4d17d8ef214dad764fb68b174ee6adb1033663521079bc0d576c4f1e69f97"
+ },
+ "calls": [
+  {
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "model_reported": "openai/gpt-6-luna",
+   "provider": "OpenAI",
+   "error": null,
+   "value": {
+    "debt_lines": [],
+    "maturity_buckets": [
+     {
+      "page": 74,
+      "quote": "2027 199.939 5.460.975",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "5.460.975"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 74,
+      "quote": "2028 - 1.073.867",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "1.073.867"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 74,
+      "quote": "2029 - 560.696",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "560.696"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 74,
+      "quote": "2030 - 671.238",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "671.238"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 74,
+      "quote": "Após 2030 - 4.524.306",
+      "period_label": "Após 2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": true,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "4.524.306"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 80,
+      "quote": "2027 284.354 940.545",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "940.545"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 80,
+      "quote": "2028 615.970 925.975",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "925.975"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 80,
+      "quote": "2029 1.503.279 4.983.425",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "4.983.425"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 80,
+      "quote": "2030 1.064.038 3.430.359",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "3.430.359"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 80,
+      "quote": "Após 2030 7.599.556 15.797.680",
+      "period_label": "Após 2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": true,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "15.797.680"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 102,
+      "quote": "Empréstimos e financiamentos, encargos de dívidas e debêntures. 14,10% 5.418.682 4.997.529 16.450.316 25.613.627 31.025.350 83.505.504",
+      "period_label": "Até 6 meses",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 6,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "5.418.682"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 102,
+      "quote": "Empréstimos e financiamentos, encargos de dívidas e debêntures. 14,10% 5.418.682 4.997.529 16.450.316 25.613.627 31.025.350 83.505.504",
+      "period_label": "De 6 a 12 meses",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 6,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "4.997.529"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 102,
+      "quote": "Empréstimos e financiamentos, encargos de dívidas e debêntures. 14,10% 5.418.682 4.997.529 16.450.316 25.613.627 31.025.350 83.505.504",
+      "period_label": "De 1 a 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "16.450.316"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 102,
+      "quote": "Empréstimos e financiamentos, encargos de dívidas e debêntures. 14,10% 5.418.682 4.997.529 16.450.316 25.613.627 31.025.350 83.505.504",
+      "period_label": "De 3 a 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "25.613.627"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 102,
+      "quote": "Empréstimos e financiamentos, encargos de dívidas e debêntures. 14,10% 5.418.682 4.997.529 16.450.316 25.613.627 31.025.350 83.505.504",
+      "period_label": "Mais de 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "31.025.350"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "covenants": [
+     {
+      "page": 73,
+      "quote": "Menor ou igual a 4,25x até o vencimento Trimestral e Anual",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida / EBITDA Ajustado Covenants (*)",
+      "comparator": "<=",
+      "threshold": "4,25",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "other",
+      "instrument": "Empréstimos, financiamentos",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 79,
+      "quote": "Menor ou igual a 4,0x de março de 2021 para emissões até março de 2021",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida / EBITDA Ajustado Covenants (*)",
+      "comparator": "<=",
+      "threshold": "4,0",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "other",
+      "instrument": "Debêntures emitidas até março de 2021",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 79,
+      "quote": "Menor ou igual a 4,25x até o vencimento para as demais emissões",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida / EBITDA Ajustado Covenants (*)",
+      "comparator": "<=",
+      "threshold": "4,25",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "other",
+      "instrument": "Demais debêntures",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 73,
+      "quote": "Índice de Cobertura do Serviço da Dívida (ICSD), maior ou igual a 1,3%, apurado anualmente, após 12 (doze) meses de pagamento do principal, até a data do vencimento do contrato.",
+      "metric": "other",
+      "metric_as_written": "Índice de Cobertura do Serviço da Dívida (ICSD)",
+      "comparator": ">=",
+      "threshold": "1,3",
+      "current_level": null,
+      "level_unit": "percent",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "annual",
+      "instrument": "Financiamentos contratados pelas controladas EPA I, EPA II, ETT e EAM",
+      "compliance_status": "not_stated"
+     },
+     {
+      "page": 74,
+      "quote": "Índice de Cobertura do Serviço da Dívida (ICSD), maior ou igual a 1,3x, apurado anualmente, após (12) meses de pagamento do principal, até a data do vencimento do contrato. Em 2025 as exigências contratuais foram cumpridas.",
+      "metric": "other",
+      "metric_as_written": "Índice de Cobertura do Serviço da Dívida (ICSD)",
+      "comparator": ">=",
+      "threshold": "1,3",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "annual",
+      "instrument": "Debêntures da 1ª emissão das controladas indiretas LMTE e LXTE",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 80,
+      "quote": "Índice de Cobertura do Serviço da Dívida (ICSD), maior ou igual a 1,20, apurado anualmente, com base nas demonstrações contábeis regulatórias auditadas. Na última data de mensuração, em 31 de dezembro de 2025, as exigências contratuais foram cumpridas.",
+      "metric": "other",
+      "metric_as_written": "Índice de Cobertura do Serviço da Dívida (ICSD)",
+      "comparator": ">=",
+      "threshold": "1,20",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "annual",
+      "instrument": "Debêntures da LTTE e LXTE",
+      "compliance_status": "complied"
+     }
+    ]
+   },
+   "cost_usd": "0.0076911912",
+   "cost_basis": "reported",
+   "input_tokens": 54555,
+   "output_tokens": 2982
+  },
+  {
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "model_reported": "openai/gpt-6-luna",
+   "provider": "OpenAI",
+   "error": null,
+   "value": {
+    "debt_lines": [],
+    "maturity_buckets": [],
+    "covenants": [
+     {
+      "page": 74,
+      "quote": "Indice de Cobertura do Serviço da Dívida (ICSD), maior ou igual a 1,3x, apurado anualmente, após (12) meses de pagamento do principal, até a data do vencimento do contrato. Em 2025 as exigências contratuais foram cumpridas.",
+      "metric": "other",
+      "metric_as_written": "Indice de Cobertura do Serviço da Dívida (ICSD)",
+      "comparator": ">=",
+      "threshold": "1,3",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "annual",
+      "instrument": "Debêntures da 1ª emissão das controladas indiretas LMTE e LXTE",
+      "compliance_status": "complied"
+     }
+    ]
+   },
+   "cost_usd": "0.00643005495",
+   "cost_basis": "reported",
+   "input_tokens": 54828,
+   "output_tokens": 366
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-"""The benchmark in the order of work of its rule: docs/BENCHMARK_ROUND1.md, section 7.
+"""The benchmark in the order of work of its rule, section 7. The rule of store/benchmark is docs/BENCHMARK_ROUND1.md.
 
     python -m src.benchmark.run store/benchmark --step prices         read the price list, save it when runs can start
     python -m src.benchmark.run store/benchmark --step text           the first attempts of all companies
@@ -8,7 +8,9 @@
     python -m src.benchmark.run store/benchmark --step vision-retry
     python -m src.benchmark.run store/benchmark --step report         the tables of the section "Result", as markdown
 
-Commit store/benchmark after each step: a paid step starts only when check_order.py passes, and that needs everything
+Another round has its own directory and rule file: check_order.RULES. A rule can say that its round has no vision runs.
+
+Commit the directory after each step: a paid step starts only when check_order.py passes, and that needs everything
 committed. A step that stopped can run again. It asks only the companies that have no end yet, and it reads their state
 from the saved runs. After the vision runs, run the step score again: it adds their scores and cannot change the winner.
 
@@ -38,7 +40,7 @@ from typing import Any, Callable, Optional
 
 from src.benchmark import check_gold, check_order
 from src.benchmark.check_cost import LEDGER
-from src.benchmark.check_order import GitError, History
+from src.benchmark.check_order import RULES, GitError, History, runs_dir
 from src.benchmark.check_winner import differences
 from src.benchmark.score import (
     PRICES, SCORES, WINNER, Benchmark, Rule, Run, as_text, kind, models_out, operations, read_rule,
@@ -49,7 +51,8 @@ from src.extraction_v2.cost import Prices
 from src.extraction_v2.writer import RUNS, SETTINGS, Store, read_json, run_path, write_json, write_text
 from src.pages.images import image_path
 
-CAP = "8"
+# US$ for all the runs of a round, as its rule says
+CAPS = {"store/benchmark": "8", "store/benchmark_1b": "5"}
 EFFORT = "low"
 WAIT_SECONDS = 60
 KEY = "OPENROUTER_API_KEY"
@@ -87,9 +90,9 @@ def start(arguments: list[str], must_stop: Callable[[], bool]) -> int:
             interrupted = told = True
 
 
-def problems(root: Path, rule: Rule, paid: bool) -> list[str]:
+def problems(root: Path, runs: str, rule: Rule, paid: bool) -> list[str]:
     """What is not as the rule says. Empty when a step can start."""
-    found = check_order.check(root)[0] if paid else []
+    found = check_order.check(root, runs)[0] if paid else []
     if check_gold.main([str(root / GOLD)]):
         found.append(f"check_gold does not pass on {GOLD}")
     history = History(root)
@@ -112,7 +115,8 @@ class Runner:
     def __init__(self, directory: Path, options: argparse.Namespace, start: Start, sleep: Callable[[float], Any]):
         self.directory, self.root = directory, directory.parents[1]
         self.options, self.start, self.sleep = options, start, sleep
-        self.rule, self.store = read_rule(self.root), Store(self.root / "store")
+        self.runs = runs_dir(directory)
+        self.rule, self.store = read_rule(self.root, self.runs), Store(self.root / "store")
 
     # --- prices ---
 
@@ -128,13 +132,15 @@ class Runner:
                  for reader, codes in (("text", list(self.store.companies)), ("vision", self.rule.vision))}
         total = sum(worst["text"].values()) + sum(sorted(worst["vision"].values())[-2:])
         for name, model in self.rule.models.items():
-            print(f"{name} {model}: " + (out[name] if name in out else "worst case of text US$ {:.4f}, of vision US$ "
-                                         "{:.4f}".format(worst["text"][name], worst["vision"][name])))
-        print(f"worst case of all text runs and the 2 most expensive vision runs: US$ {total:.4f}, cap US$ {CAP}")
+            vision = f", of vision US$ {worst['vision'][name]:.4f}" if self.rule.vision and name not in out else ""
+            print(f"{name} {model}: "
+                  + (out[name] if name in out else f"worst case of text US$ {worst['text'][name]:.4f}{vision}"))
+        more = " and the 2 most expensive vision runs" if self.rule.vision else ""
+        print(f"worst case of all text runs{more}: US$ {total:.4f}, cap US$ {CAPS[self.runs]}")
         # Nothing is saved then: a file here would be "the first run", and a changed rule must come before it.
         if len(out) > 1:
             raise Refused(f"{len(out)} models are out: no run starts, and the owner decides")
-        if total > Decimal(CAP):
+        if total > Decimal(CAPS[self.runs]):
             raise Refused("the worst case is above the cap: no run starts, and the owner decides")
         if not dry:
             prices.save(self.directory / PRICES)
@@ -246,7 +252,7 @@ class Runner:
         try:
             code = self.start([*map(str, codes), "--model", run.model, "--reader", reader, "--effort", EFFORT,
                                "--out", str(run.directory), "--store", str(self.store.directory),
-                               "--ledger", str(self.directory / LEDGER), "--cap", CAP], must_stop)
+                               "--ledger", str(self.directory / LEDGER), "--cap", CAPS[self.runs]], must_stop)
         finally:
             self.clear_lock()
         log[-1] |= {"ended_at": _now(), "exit_code": code}
@@ -379,6 +385,16 @@ def report(bench: Benchmark) -> str:
                 for run in runs for done in [operations(run)]]),
         f"All runs together: US$ {sum((run.cost() for run in runs), Decimal(0))}.",
     ]
+    if development := bench.rule.development:
+        others = [code for code in sorted(bench.gold.companies) if code not in development]
+        parts += [
+            "### The development companies apart from the others",
+            _table(["Run", "Companies", "Score", *(f"P / R / F1 {word}" for word in words)],
+                   [[f"text-{name}", f"{title} ({len(codes)})", found["score"],
+                     *(_triple(found["tables"][table]) for table in tables)]
+                    for name in order for title, codes in (("development", development), ("others", others)) if codes
+                    for found in [bench.text_scores(name, codes)]]),
+        ]
     if vision:
         parts += [
             "### Vision beside text, on the same companies",
@@ -405,7 +421,7 @@ def report(bench: Benchmark) -> str:
 
 def _parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="python -m src.benchmark.run", description=__doc__.split("\n")[0])
-    parser.add_argument("directory", type=Path, help="the directory store/benchmark, beside gold/")
+    parser.add_argument("directory", type=Path, help=f"{' or '.join(RULES)}, beside gold/")
     parser.add_argument("--step", required=True, choices=STEPS)
     parser.add_argument("--only", nargs="+", metavar="T1", help="only these configurations")
     parser.add_argument("--dry-run", action="store_true", help="print what would be asked and its worst-case cost")
@@ -426,23 +442,27 @@ def main(arguments: Optional[list[str]] = None, *, start: Start = start,
     if options.only and not paid:
         parser.error(f"--only is not for the step {step}")
     directory = options.directory.resolve()
-    if directory.parts[-2:] != ("store", "benchmark"):
-        parser.error(f"{options.directory} is not a directory store/benchmark")
+    try:
+        runs_dir(directory)
+    except ValueError as error:
+        parser.error(str(error))
     try:
         runner = Runner(directory, options, start, sleep)
+        if step.startswith("vision") and not runner.rule.vision:
+            raise Refused(f"{RULES[runner.runs]} says that this round has no vision runs")
         do = {"prices": runner.prices, "score": runner.score, "report": runner.report}.get(
             step, lambda: runner.ask(step))
         if step == "report":
             do()
         elif options.dry_run:
-            for problem in problems(runner.root, runner.rule, paid):
+            for problem in problems(runner.root, runner.runs, runner.rule, paid):
                 print(f"not ready: {problem}")
             do()
         else:
             directory.mkdir(parents=True, exist_ok=True)
             with _only_writer(directory):
                 runner.clear_lock()
-                if found := problems(runner.root, runner.rule, paid):
+                if found := problems(runner.root, runner.runs, runner.rule, paid):
                     raise Refused("\n".join(found))
                 do()
     except (Refused, GitError, OSError, ValueError) as error:  # those of the store and the prices are ValueErrors

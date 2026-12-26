@@ -17,8 +17,9 @@ import pytest
 
 from src.benchmark import run as runner
 from src.benchmark.check_cost import main as check_cost
+from src.benchmark.check_order import RULES
 from src.benchmark.check_winner import main as check_winner
-from src.benchmark.score import Benchmark, choose, compare, make_keys, outcome, rates, read_rule, rounded
+from src.benchmark.score import Benchmark, ScoreError, choose, compare, make_keys, outcome, rates, read_rule, rounded
 from src.extraction_v2 import cli
 from src.extraction_v2.cost import Prices
 from src.pages.images import image_path
@@ -217,8 +218,8 @@ def git(root, *arguments):
 class World:
     """A repository with the invented rule, gold and pages, and a fake of src.extraction_v2."""
 
-    def __init__(self, root):
-        self.root, self.out = root, root / "store" / "benchmark"
+    def __init__(self, root, runs="store/benchmark", change=lambda rule: rule):
+        self.root, self.out = root, root / runs
         shutil.copytree(make.HERE / "store", root / "store")
         shutil.copytree(FIXTURES / "gold", root / "store" / "gold")
         for name in ("src/extraction_v2/a.py", "src/warehouse/b.py"):
@@ -231,7 +232,7 @@ class World:
         for mark, path in zip(("TREE_A", "TREE_B", "TREE_C"), runner.PINNED):
             rule = rule.replace(mark, git(root, "rev-parse", f"HEAD:{path}")[:12])
         (root / "docs").mkdir()
-        (root / "docs" / "BENCHMARK_ROUND1.md").write_text(rule)
+        (root / RULES[runs]).write_text(change(rule))
         self.commit()
         self.events = {}  # (directory, company) -> what happens in each attempt. "ok" when nothing is left
         self.facts = {}  # (directory, company, table) -> records. The gold when there is no entry
@@ -309,12 +310,28 @@ class World:
 
 
 @pytest.fixture
-def world(tmp_path, monkeypatch):
+def offline(tmp_path, monkeypatch):
     # The gold here has no readings, so its own check cannot run on it. test_benchmark_gold.py tests that check.
     monkeypatch.setattr(runner.check_gold, "main", lambda arguments: 0)
     monkeypatch.setattr(runner.Prices, "fetch", lambda **_: Prices.load(FIXTURES / "prices.json"))
     monkeypatch.setenv("ROUND1_CACHE", str(tmp_path / "cache"))
+
+
+@pytest.fixture
+def world(offline, tmp_path):
     return World(tmp_path / "repo")
+
+
+VISION_ROW = "| Empresa Inventada Um (900101) | 3 | It has pages |"
+NO_VISION = "| Vision runs | none |"
+
+
+@pytest.fixture
+def second(offline, tmp_path):
+    """Round 1b: another directory and rule file, no vision runs, and company ONE is a development company."""
+    rows = f"| Option | Value |\n|---|---|\n{NO_VISION}\n| Development companies | {ONE} |"
+    return World(tmp_path / "repo", "store/benchmark_1b", lambda rule: rule.replace(VISION_ROW, "").replace(
+        "| Option | Value |\n|---|---|", rows))
 
 
 @pytest.fixture
@@ -625,6 +642,65 @@ def test_the_text_runs_and_the_prices_are_closed_after_later_steps(scored, capsy
     assert "the text runs are closed" in capsys.readouterr().err
 
 
+# --- a second round beside the first -------------------------------------------------------------
+
+
+def test_a_round_with_no_vision_and_2_groups_of_companies(second, capsys):
+    second.facts["text-T2", ONE, "debt_line"] = []
+    assert second.step("prices") == 0
+    shown = capsys.readouterr().out
+    assert "worst case of all text runs: US$" in shown and "of vision" not in shown
+    assert [second.step(step) for step in ("text", "retry", "score")] == [0] * 3
+    assert second.read("winner.json")["vision"] == []
+    assert check_winner([str(second.out)]) == check_cost([str(second.out), "--cap", "8"]) == 0
+    capsys.readouterr()
+    for step in ("vision", "vision-retry"):
+        assert second.step(step) == 1
+        assert "docs/BENCHMARK_ROUND1B.md says that this round has no vision runs" in capsys.readouterr().err
+    assert second.step("report") == 0
+    shown = capsys.readouterr().out
+    assert "vision" not in shown.lower()
+    # Company ONE has no debt line of T2: 0, 1 and 1 in the 3 tables. Company TWO is right in all of them.
+    assert "| text-T2 | development (1) | 0.667 | 0.000 / 0.000 / 0.000 |" in shown
+    assert "| text-T2 | others (1) | 1.000 | 1.000 / 1.000 / 1.000 |" in shown
+
+
+def test_a_rule_without_development_companies_has_no_table_of_them(scored, capsys):
+    capsys.readouterr()
+    assert scored.step("report") == 0
+    assert "development" not in capsys.readouterr().out
+
+
+def test_the_preflight_uses_the_rule_of_its_round(second, capsys):
+    """Round 1 has the old trees in its rule, so it refuses. Round 1b names the new ones, so it starts."""
+    rule = (second.root / RULES["store/benchmark_1b"]).read_text()
+    (second.root / RULES["store/benchmark"]).write_text(rule.replace("git tree `", "git tree `0000000"))
+    second.commit()
+    first, fresh = second.root / "store" / "benchmark", second.out
+    second.out = first
+    assert second.step("prices") == 1
+    assert "src/extraction_v2 is git tree" in capsys.readouterr().err
+    second.out = fresh
+    assert second.step("prices") == second.step("text") == 0
+    assert not (first / "prices.json").exists()
+
+
+@pytest.mark.parametrize("change", [
+    lambda rule: rule.replace(NO_VISION, ""),  # no word about vision
+    lambda rule: rule.replace(NO_VISION, f"{NO_VISION}\n\n{VISION_ROW}"),  # both
+    lambda rule: rule.replace(f"companies | {ONE} |", "companies | the first one |"),
+    lambda rule: rule.replace(f"companies | {ONE} |", "companies | 5 |"),  # not in the gold
+])
+def test_an_unclear_rule_is_refused(second, change):
+    assert second.step("prices") == 0
+    path = second.root / RULES["store/benchmark_1b"]
+    text = path.read_text()
+    assert change(text) != text
+    path.write_text(change(text))
+    with pytest.raises(ScoreError):
+        Benchmark(second.out)
+
+
 def test_the_real_command_with_a_mocked_endpoint(world, monkeypatch):
     """The arguments fit src.extraction_v2, and its files can be scored and counted."""
     monkeypatch.setenv("OPENROUTER_API_KEY", "invented-key")
@@ -634,7 +710,7 @@ def test_the_real_command_with_a_mocked_endpoint(world, monkeypatch):
         if request.method == "GET":
             return httpx2.Response(200, content=listed)
         body = json.loads(request.content)
-        assert (body["reasoning"], body["max_tokens"]) == ({"effort": "low"}, 32_000)
+        assert (body["reasoning"], body["max_tokens"]) == ({"effort": "low"}, 64_000)
         name = "retry" if "=== items of your last answer" in body["messages"][1]["content"] else "first"
         return make.completion((make.HERE / "mock" / f"{name}.json").read_text(), model=body["model"])
 

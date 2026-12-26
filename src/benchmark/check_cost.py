@@ -51,7 +51,7 @@ def check(directory: Path, cap: Decimal) -> tuple[list[str], str]:
 
 def main(arguments: Optional[list[str]] = None) -> int:
     parser = argparse.ArgumentParser(prog="python -m src.benchmark.check_cost", description=__doc__.split("\n")[0])
-    parser.add_argument("directory", type=Path, help="the directory store/benchmark")
+    parser.add_argument("directory", type=Path, help="the directory of a round, for example store/benchmark")
     parser.add_argument("--cap", required=True, metavar="USD")
     given = parser.parse_args(arguments)
     try:
