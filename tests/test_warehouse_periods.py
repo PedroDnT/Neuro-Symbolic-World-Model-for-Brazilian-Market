@@ -93,6 +93,20 @@ def test_a_relative_period_of_a_december_year_loads(tmp_path, facts):
     assert build(facts, tmp_path / "wh.duckdb").drops == []
 
 
+def test_the_label_circulante_can_be_a_calendar_year_or_months(tmp_path, facts):
+    """The label prints no year; the 2 forms give the same years for a company that closes in December."""
+    calendar_year = {**RELATIVE, "period_label": "Circulante", "period_basis": "calendar", "from_months": None,
+                     "to_months": None, "first_year": 2025, "last_year": 2025}
+    add(facts, "maturity_bucket", **calendar_year)
+    add(facts, "maturity_bucket", **{**calendar_year, "period_basis": "relative", "from_months": 0, "to_months": 12})
+    assert build(facts, tmp_path / "wh.duckdb").drops == []
+    rows = query(
+        tmp_path / "wh.duckdb",
+        "SELECT period_basis, first_year, last_year FROM maturity_bucket WHERE period_label = 'Circulante' ORDER BY 1",
+    )
+    assert rows == [("calendar", 2025, 2025), ("relative", 2025, 2025)]
+
+
 def test_a_calendar_period_has_no_months(tmp_path):
     build(FIXTURES, tmp_path / "wh.duckdb")
     rows = query(

@@ -238,6 +238,9 @@ class MaturityBucketRecord(FactRecord):
 
     The years of a relative period are calendar_years(document.reference_date, from_months, to_months) of
     periods.py. The loader checks them, because this record does not hold the reference date.
+
+    A row "Circulante" prints no year. In a schedule of calendar years it is stored as calendar, with the year after
+    a reference date of 31 December in both year fields; in every other case it is relative, months 0 to 12.
     """
 
     id_column = "maturity_bucket_id"
@@ -249,6 +252,7 @@ class MaturityBucketRecord(FactRecord):
     first_year: Year
     last_year: Optional[Year]
     amount_basis: Literal["carrying", "undiscounted", "not_stated"]
+    includes_leases: bool
     amount_brl: AmountBrl
     amount_as_written: AmountAsWritten
     unit_factor: UnitFactor
