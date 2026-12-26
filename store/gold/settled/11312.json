@@ -1,0 +1,485 @@
+{
+ "cd_cvm": 11312,
+ "company": "OI S.A. - EM RECUPERAÇÃO JUDICIAL",
+ "id_doc": 161606,
+ "A_sha256": "6354c1140ad7670ab96c1fffae52b6ff2dcc95700cc2583e24f6d2a03f995de5",
+ "B_sha256": "036583bd4dc17741017cec9d6b5ec476d650f20b008fe27e68c64f7bae9128c0",
+ "debt_lines": [
+  {
+   "id": "11312-debt_line-124cc20c9a79",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "8442730000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "8442730000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "Table by type of debt, page 55 (consolidated 2025). Page 56 also splits the debt by indexer (4 lines) and by currency (3 lines); not used, because they name no type of debt and the line 'Taxa pré-fixada' mixes reais and dollars. Page 57: US$ 1.334 million at 8,5%. No page prints a unit.",
+    "picture_only": false,
+    "page": 55,
+    "quote": "Dívida Subordinada “Notes” (i) 8.442.730 8.679.623 8.442.730 8.679.623 Dez/2028 e Dez/2030 Parcela Única",
+    "instrument": "Dívida Subordinada “Notes”",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "8.442.730"
+    ],
+    "unit": "not_stated",
+    "unit_as_written": null
+   },
+   "unscored": {
+    "note": {
+     "A": "Table by type of debt, page 55 (consolidated 2025). Page 56 also splits the debt by indexer (4 lines) and by currency (3 lines); not used, because they name no type of debt and the line 'Taxa pré-fixada' mixes reais and dollars. Page 57: US$ 1.334 million at 8,5%. No page prints a unit.",
+     "B": "Table 'Empréstimos e financiamentos por natureza' (page 55), consolidated 2025. Page 56 splits the same total by currency and by indexer in 2 other tables; this one names the instruments. The lines are before 'Custo de transação incorrido' (4.174). No located page prints a unit for the tables. Page 57 gives 8,5% a.a. and US$.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "11312-debt_line-470f61909990",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "4004373000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "4004373000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "Page 57: US$ 601 million.",
+    "picture_only": false,
+    "page": 55,
+    "quote": "Novo Financiamento – “Notes” 4.004.373 3.923.292 4.004.373 3.923.292 Jun/2027 Trimestral",
+    "instrument": "Novo Financiamento – “Notes”",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "4.004.373"
+    ],
+    "unit": "not_stated",
+    "unit_as_written": null
+   },
+   "unscored": {
+    "note": {
+     "A": "Page 57: US$ 601 million.",
+     "B": "Page 57: US$, 10% a.a. cash or 13,5% a.a.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "11312-debt_line-a1ad909a51b4",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "48679000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "48679000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "Page 58: issued in US$, 8,750%.",
+    "picture_only": false,
+    "page": 55,
+    "quote": "“Senior Notes” moeda estrangeira 48.679 54.920 48.679 54.920 Jul/2026 Semestral",
+    "instrument": "“Senior Notes” moeda estrangeira",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "48.679"
+    ],
+    "unit": "not_stated",
+    "unit_as_written": null
+   },
+   "unscored": {
+    "note": {
+     "A": "Page 58: issued in US$, 8,750%.",
+     "B": "Page 58: 8,750% Senior Secured Notes, US$.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "11312-debt_line-6e88bca66cea",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "11155074000",
+    "indexer": "OTHER"
+   },
+   "pairing": {
+    "amount_brl": "11155074000",
+    "indexer": "OTHER"
+   },
+   "item": {
+    "note": "Indexer TR: page 58, and page 56 prints the same amount for TR.",
+    "picture_only": false,
+    "page": 55,
+    "quote": "Moeda nacional 11.155.074 10.939.156 11.155.074 10.939.156 Fev/2038 a Dez/2052 Parcela Única",
+    "instrument": "Modalidade Geral",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "OTHER",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "11.155.074"
+    ],
+    "unit": "not_stated",
+    "unit_as_written": null
+   },
+   "unscored": {
+    "note": {
+     "A": "Indexer TR: page 58, and page 56 prints the same amount for TR.",
+     "B": "Row 'Moeda nacional' of the heading 'Modalidade Geral'. Page 58 says TR; page 56 prints the same 11.155.074 under TR.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "11312-debt_line-523c71de17f5",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "11140249000",
+    "indexer": "OTHER_FX"
+   },
+   "pairing": {
+    "amount_brl": "11140249000",
+    "indexer": "OTHER_FX"
+   },
+   "item": {
+    "note": "Page 58 says 'em Dólares ou em Euros', so 2 currencies with 1 balance.",
+    "picture_only": false,
+    "page": 55,
+    "quote": "Moeda estrangeira 6.682.392 7.485.853 11.140.249 12.032.541 Fev/2038 a Dez/2052 Parcela Única",
+    "instrument": "Modalidade Geral",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "OTHER_FX",
+    "currency": null,
+    "swapped_to_cdi": false,
+    "amounts": [
+     "11.140.249"
+    ],
+    "unit": "not_stated",
+    "unit_as_written": null
+   },
+   "unscored": {
+    "note": {
+     "A": "Page 58 says 'em Dólares ou em Euros', so 2 currencies with 1 balance.",
+     "B": "Row 'Moeda estrangeira' of the heading 'Modalidade Geral'. Page 58 says that it is in dollars or in euros, and the line is not split.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "11312-debt_line-f3a3990e22a4",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "782787000",
+    "indexer": "FIXED"
+   },
+   "pairing": {
+    "amount_brl": "782787000",
+    "indexer": "FIXED"
+   },
+   "item": {
+    "note": "Page 57 gives fixed rates for this issue, 15,99% or 20,06% a year. But the table by indexer of page 56 has 787.225 in the line '50% CDI', which seems to hold these debentures.",
+    "picture_only": false,
+    "page": 55,
+    "quote": "Debêntures 782.787 972.802 782.787 972.802 Jun/2027 Trimestral",
+    "instrument": "Debêntures",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "FIXED",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "782.787"
+    ],
+    "unit": "not_stated",
+    "unit_as_written": null
+   },
+   "unscored": {
+    "note": {
+     "A": "Page 57 gives fixed rates for this issue, 15,99% or 20,06% a year. But the table by indexer of page 56 has 787.225 in the line '50% CDI', which seems to hold these debentures.",
+     "B": "Page 57 says that the debentures (Novo Financiamento – Terceiros) pay 15,99% a.a. cash or 20,06% a.a., so FIXED. Doubt: the indexer table of page 56 prints 787.225 under 'CDI, 50% CDI', and that is this balance plus 4.438, so that table seems to put the debentures under CDI.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "11312-debt_line-0b123fbaa019",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "51284000",
+    "indexer": "OTHER"
+   },
+   "pairing": {
+    "amount_brl": "51284000",
+    "indexer": "OTHER"
+   },
+   "item": {
+    "note": "The pages do not tie an indexer to this line.",
+    "picture_only": false,
+    "page": 55,
+    "quote": "Moeda nacional 51.284 64.590 51.284 64.590 Jan/2025 a Dez/2050 Vários",
+    "instrument": "Financiamento Multilateral",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "OTHER",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "51.284"
+    ],
+    "unit": "not_stated",
+    "unit_as_written": null
+   },
+   "unscored": {
+    "note": {
+     "A": "The pages do not tie an indexer to this line.",
+     "B": "Row 'Moeda nacional' of the heading 'Financiamento Multilateral'. By the maturities (Dec/2044 and Dec/2050) this holds the debts of page 57: R$ 4,0 milhões at 50% of CDI and R$ 46 milhões at 0,5% a year. 2 rates in 1 line, so OTHER.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "11312-debt_line-18c01ace7020",
+   "decision": {
+    "kind": "owner",
+    "id": "D8",
+    "took": "B"
+   },
+   "values": {
+    "amount": "760687000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "760687000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "Row 'Moeda estrangeira' of the heading 'Financiamento Multilateral'. The line does not name the currency. The maturities (Dec/2044 and Dec/2050) are those of the debts in US$ of page 57 (US$ 11,0 milhões and US$ 127 milhões).",
+    "picture_only": false,
+    "page": 55,
+    "quote": "Moeda estrangeira 760.687 856.063 760.687 856.063 Dez/2044 e Dez/2050 Parcela Única",
+    "instrument": "Financiamento Multilateral",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "760.687"
+    ],
+    "unit": "not_stated",
+    "unit_as_written": null
+   }
+  }
+ ],
+ "maturity_buckets": [
+  {
+   "id": "11312-maturity_bucket-34ae03f0d6cc",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2027",
+    "amount": "4633328000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2027,
+    "last_year": 2027,
+    "amount_brl": "4633328000"
+   },
+   "item": {
+    "note": "Schedule of the long-term debt, page 56; the first number is the parent company, the second is consolidated. The year 2029 has only transaction cost, and the current part (642.893, page 55) is not a row of the schedule.",
+    "picture_only": false,
+    "page": 56,
+    "quote": "2027 4.638.691 4.633.328 886 886",
+    "period_label": "2027",
+    "period_basis": "calendar",
+    "first_year": "2027",
+    "starts_after_first_year": false,
+    "last_year": "2027",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "4.633.328"
+    ],
+    "printed_as_outflow": false,
+    "unit": "not_stated",
+    "unit_as_written": null
+   },
+   "unscored": {
+    "note": {
+     "A": "Schedule of the long-term debt, page 56; the first number is the parent company, the second is consolidated. The year 2029 has only transaction cost, and the current part (642.893, page 55) is not a row of the schedule.",
+     "B": "Schedule 'Dívida de longo prazo', consolidated (page 56). Only the non-current part, before the cost of transaction. The cell of 2029 is empty, so it has no item. Page 35 prints no table of liquidity risk.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "11312-maturity_bucket-0197ef7f93f9",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2028",
+    "amount": "5402527000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2028,
+    "last_year": 2028,
+    "amount_brl": "5402527000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 56,
+    "quote": "2028 5.408.781 5.402.527 266 266",
+    "period_label": "2028",
+    "period_basis": "calendar",
+    "first_year": "2028",
+    "starts_after_first_year": false,
+    "last_year": "2028",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "5.402.527"
+    ],
+    "printed_as_outflow": false,
+    "unit": "not_stated",
+    "unit_as_written": null
+   },
+   "unscored": {}
+  },
+  {
+   "id": "11312-maturity_bucket-a23e44962d24",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2030",
+    "amount": "2701264000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2030,
+    "last_year": 2030,
+    "amount_brl": "2701264000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 56,
+    "quote": "2030 2.704.390 2.701.264 136 136",
+    "period_label": "2030",
+    "period_basis": "calendar",
+    "first_year": "2030",
+    "starts_after_first_year": false,
+    "last_year": "2030",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "2.701.264"
+    ],
+    "printed_as_outflow": false,
+    "unit": "not_stated",
+    "unit_as_written": null
+   },
+   "unscored": {}
+  },
+  {
+   "id": "11312-maturity_bucket-70a2ef10e912",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2031-",
+    "amount": "23004614000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2031,
+    "last_year": null,
+    "amount_brl": "23004614000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 56,
+    "quote": "2031 e exercícios seguintes 18.602.819 23.004.614 1.513 1.513",
+    "period_label": "2031 e exercícios seguintes",
+    "period_basis": "calendar",
+    "first_year": "2031",
+    "starts_after_first_year": false,
+    "last_year": null,
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "23.004.614"
+    ],
+    "printed_as_outflow": false,
+    "unit": "not_stated",
+    "unit_as_written": null
+   },
+   "unscored": {}
+  }
+ ],
+ "covenants": []
+}

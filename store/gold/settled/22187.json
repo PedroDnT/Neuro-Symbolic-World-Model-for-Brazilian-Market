@@ -1,0 +1,935 @@
+{
+ "cd_cvm": 22187,
+ "company": "PRIO S.A.",
+ "id_doc": 155241,
+ "A_sha256": "20ebf0fbe1f61ebfc2dae3368d7531abd7eb7eeea99cba4ae9021cb24fc26bb0",
+ "B_sha256": "873d709f4b64b4ce83305110ac10c34d250374b6844dd45dd43de515fc4c650c",
+ "debt_lines": [
+  {
+   "id": "22187-debt_line-080c2f56e731",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1677509000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "1677509000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "Movement table of page 31, the only table with the balance of each line; the rates are in the footnotes on pages 31 to 35. stated_rate is null when the contracts of the bank have different rates.",
+    "picture_only": false,
+    "page": 31,
+    "quote": "Citibank (i) 1.567.921 283.305 102.112 (43.020) (50.633) - - (182.176) 1.677.509 -",
+    "instrument": "NCE",
+    "lender": "Citibank",
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "1.677.509"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Movement table of page 31, the only table with the balance of each line; the rates are in the footnotes on pages 31 to 35. stated_rate is null when the contracts of the bank have different rates.",
+     "B": "The movement table of note 13 is the only table with the balance of each line. It prints no rate. The notes (i) to (xiv) on pages 31 to 35 give the currency and the rates of the contracts of each line, so the indexer comes from there.",
+     "took": "A"
+    },
+    "instrument": {
+     "A": "NCE",
+     "B": "Empréstimos e financiamentos",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "22187-debt_line-2c7d5ad5efc0",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "2221792000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "2221792000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "The rate is in footnote (ii), page 32.",
+    "picture_only": false,
+    "page": 31,
+    "quote": "BTG (ii) 1.878.843 566.610 130.419 (27.939) (101.069) - - (225.072) 2.221.792 -",
+    "instrument": "ACC",
+    "lender": "BTG",
+    "stated_rate": "6,31% a.a.",
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "2.221.792"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "The rate is in footnote (ii), page 32.",
+     "B": null,
+     "took": "A"
+    },
+    "instrument": {
+     "A": "ACC",
+     "B": "Empréstimos e financiamentos",
+     "took": "A"
+    },
+    "stated_rate": {
+     "A": "6,31% a.a.",
+     "B": null,
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "22187-debt_line-5f305ccbbb05",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1795199000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "1795199000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 31,
+    "quote": "Itaú (iii) 1.260.040 1.547.313 93.460 (902.161) (54.494) - - (148.959) 1.795.199 -",
+    "instrument": "PPE",
+    "lender": "Itaú",
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "1.795.199"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "PPE",
+     "B": "Empréstimos e financiamentos",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "22187-debt_line-63742ca129ce",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "423652000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "423652000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "Footnote (iv), page 33, names both PPE and ACC.",
+    "picture_only": false,
+    "page": 31,
+    "quote": "Safra (iv) 317.299 141.653 23.343 - (19.702) - - (38.941) 423.652 -",
+    "instrument": null,
+    "lender": "Safra",
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "423.652"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Footnote (iv), page 33, names both PPE and ACC.",
+     "B": null,
+     "took": "A"
+    },
+    "instrument": {
+     "A": null,
+     "B": "Empréstimos e financiamentos",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "22187-debt_line-2d0700aaccf4",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1660659000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "1660659000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 31,
+    "quote": "Santander (v) 943.552 1.678.100 71.626 (890.559) (35.081) - - (106.979) 1.660.659 -",
+    "instrument": "PPE",
+    "lender": "Santander",
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "1.660.659"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "PPE",
+     "B": "Empréstimos e financiamentos",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "22187-debt_line-fc7e75fac8a1",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "276831000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "276831000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 31,
+    "quote": "Bank of China (vi) 218.435 84.992 14.502 (2.925) (11.428) - - (26.745) 276.831 -",
+    "instrument": "PPE",
+    "lender": "Bank of China",
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "276.831"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "PPE",
+     "B": "Empréstimos e financiamentos",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "22187-debt_line-447454f5c8fc",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1401109000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "1401109000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 31,
+    "quote": "HSBC (vii) 1.264.967 283.305 80.362 - (77.344) - - (150.181) 1.401.109 -",
+    "instrument": "PPE",
+    "lender": "HSBC",
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "1.401.109"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "PPE",
+     "B": "Empréstimos e financiamentos",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "22187-debt_line-47925a2703a3",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "552899000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "552899000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "The rate is in footnote (viii), page 34.",
+    "picture_only": false,
+    "page": 31,
+    "quote": "Bradesco (viii) 622.223 - 34.007 (8.405) (25.617) - - (69.309) 552.899 -",
+    "instrument": "PPE",
+    "lender": "Bradesco",
+    "stated_rate": "6,00% a.a.",
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "552.899"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "The rate is in footnote (viii), page 34.",
+     "B": null,
+     "took": "A"
+    },
+    "instrument": {
+     "A": "PPE",
+     "B": "Empréstimos e financiamentos",
+     "took": "A"
+    },
+    "stated_rate": {
+     "A": "6,00% a.a.",
+     "B": null,
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "22187-debt_line-99be447e1847",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "562993000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "562993000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 31,
+    "quote": "JP Morgan (ix) 155.010 411.428 12.656 - - - - (16.101) 562.993 -",
+    "instrument": "ACC",
+    "lender": "JP Morgan",
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "562.993"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "ACC",
+     "B": "Empréstimos e financiamentos",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "22187-debt_line-0a21684e594e",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "278038000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "278038000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "The rate is in footnote (x), page 34.",
+    "picture_only": false,
+    "page": 31,
+    "quote": "Morgan Stanley (x) - 283.305 11.594 - (8.583) - - (8.278) 278.038 -",
+    "instrument": "PPE",
+    "lender": "Morgan Stanley",
+    "stated_rate": "SOFRRATE+1,90% a.a.",
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "278.038"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "The rate is in footnote (x), page 34.",
+     "B": null,
+     "took": "A"
+    },
+    "instrument": {
+     "A": "PPE",
+     "B": "Empréstimos e financiamentos",
+     "took": "A"
+    },
+    "stated_rate": {
+     "A": "SOFRRATE+1,90% a.a.",
+     "B": null,
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "22187-debt_line-632fb2b6da4c",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "165445000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "165445000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "The rate is in footnote (xi), page 34.",
+    "picture_only": false,
+    "page": 31,
+    "quote": "ABC (xi) - 169.983 5.941 - (5.558) - - (4.921) 165.445 -",
+    "instrument": "ACC",
+    "lender": "ABC",
+    "stated_rate": "TERM SOFR+2,55% a.a.",
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "165.445"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "The rate is in footnote (xi), page 34.",
+     "B": null,
+     "took": "A"
+    },
+    "instrument": {
+     "A": "ACC",
+     "B": "Empréstimos e financiamentos",
+     "took": "A"
+    },
+    "stated_rate": {
+     "A": "TERM SOFR+2,55% a.a.",
+     "B": null,
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "22187-debt_line-1bc33e942001",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "849312000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "849312000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "The rate is in footnote (xii), page 34.",
+    "picture_only": false,
+    "page": 31,
+    "quote": "Sumitomo Mitsui (xii) - 817.320 23.582 - - - - 8.410 849.312 -",
+    "instrument": "PPE",
+    "lender": "Sumitomo Mitsui",
+    "stated_rate": "TERM SOFR+2,50% a.a",
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "849.312"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "The rate is in footnote (xii), page 34.",
+     "B": null,
+     "took": "A"
+    },
+    "instrument": {
+     "A": "PPE",
+     "B": "Empréstimos e financiamentos",
+     "took": "A"
+    },
+    "stated_rate": {
+     "A": "TERM SOFR+2,50% a.a",
+     "B": null,
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "22187-debt_line-f1e062f35820",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "4837598000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "4837598000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "2 bonds in US$ (6,125% and 6,75% a.a.), footnote (xiv), page 35.",
+    "picture_only": false,
+    "page": 31,
+    "quote": "Bond (xiv) 3.728.655 3.733.660 228.525 (2.373.004) (180.006) - - (300.232) 4.837.598 -",
+    "instrument": "Bond",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "4.837.598"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "2 bonds in US$ (6,125% and 6,75% a.a.), footnote (xiv), page 35.",
+     "B": "Amount before the row \"Gastos com captação - Bond\" (95.174).",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "22187-debt_line-d648c304aee4",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "531004000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "531004000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": "Debt in reais at CDI, swapped to US$ (footnote (xiii), page 34); the 2 legs of the swap are separate rows and were not given.",
+    "picture_only": false,
+    "page": 31,
+    "quote": "XP S/A (xiii) - 530.100 21.775 - - - (20.871) - 531.004 -",
+    "instrument": "NCE",
+    "lender": "XP S/A",
+    "stated_rate": "CDI+0,85% a.a.",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "531.004"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Debt in reais at CDI, swapped to US$ (footnote (xiii), page 34); the 2 legs of the swap are separate rows and were not given.",
+     "B": "Note (xiii), page 34: contract in reais at CDI+0,85%, swapped to dollars. The amount is the one before the 2 swap rows.",
+     "took": "A"
+    },
+    "instrument": {
+     "A": "NCE",
+     "B": "Empréstimos e financiamentos",
+     "took": "A"
+    },
+    "stated_rate": {
+     "A": "CDI+0,85% a.a.",
+     "B": null,
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "22187-debt_line-0b5459742db7",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "9974975000",
+    "indexer": "OTHER"
+   },
+   "pairing": {
+    "amount_brl": "9974975000",
+    "indexer": "OTHER"
+   },
+   "item": {
+    "note": "1 line for all issues, before the swap to US$: series at IPCA, at CDI and at a fixed rate (pages 36 and 37), so OTHER. The swap legs and \"Gastos com captação\" were not given.",
+    "picture_only": false,
+    "page": 38,
+    "quote": "Debêntures 5.680.732 4.200.000 969.178 (555.306) - (319.629) - 9.974.975 - 9.974.975",
+    "instrument": "Debêntures",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "OTHER",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "9.974.975"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "1 line for all issues, before the swap to US$: series at IPCA, at CDI and at a fixed rate (pages 36 and 37), so OTHER. The swap legs and \"Gastos com captação\" were not given.",
+     "B": "1 line for all the issues. Pages 36 and 37 give IPCA, CDI and fixed rates for the series, so several indexers. The swap to dollars and the borrowing costs are other rows.",
+     "took": "A"
+    }
+   }
+  }
+ ],
+ "maturity_buckets": [
+  {
+   "id": "22187-maturity_bucket-90df58dab6fa",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "months 0-12",
+    "amount": "2406529000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "relative",
+    "from_months": 0,
+    "to_months": 12,
+    "first_year": 2026,
+    "last_year": 2026,
+    "amount_brl": "2406529000"
+   },
+   "item": {
+    "note": "The table prints no word for the basis. \"undiscounted\" because it is a liquidity-risk table that prints the \"Valor Contábil\" in another column, and the total of the periods is higher (23.719.349 against 17.167.620). not_stated is the other possible answer.",
+    "picture_only": false,
+    "page": 53,
+    "quote": "Empréstimos e financiamentos (17.167.620) (2.406.529) (21.312.820) (23.719.349)",
+    "period_label": "até 12 meses",
+    "period_basis": "relative",
+    "first_year": null,
+    "starts_after_first_year": false,
+    "last_year": null,
+    "from_months": 0,
+    "to_months": 12,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "(2.406.529)"
+    ],
+    "printed_as_outflow": true,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "The table prints no word for the basis. \"undiscounted\" because it is a liquidity-risk table that prints the \"Valor Contábil\" in another column, and the total of the periods is higher (23.719.349 against 17.167.620). not_stated is the other possible answer.",
+     "B": "The page does not say \"não descontado\". The total (23.719.349) is higher than the \"Valor Contábil\" (17.167.620) of the same row, so the periods are cash flows with future interest. The book value of the row holds the swap of the XP loan; the table has no row before the hedge.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "22187-maturity_bucket-8fdb13ece21b",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "months 12-",
+    "amount": "21312820000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "relative",
+    "from_months": 12,
+    "to_months": null,
+    "first_year": 2027,
+    "last_year": null,
+    "amount_brl": "21312820000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 53,
+    "quote": "Empréstimos e financiamentos (17.167.620) (2.406.529) (21.312.820) (23.719.349)",
+    "period_label": "acima de 12 meses",
+    "period_basis": "relative",
+    "first_year": null,
+    "starts_after_first_year": false,
+    "last_year": null,
+    "from_months": 12,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "(21.312.820)"
+    ],
+    "printed_as_outflow": true,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "22187-maturity_bucket-ac60b37911c9",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "months 0-12",
+    "amount": "647290000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "relative",
+    "from_months": 0,
+    "to_months": 12,
+    "first_year": 2026,
+    "last_year": 2026,
+    "amount_brl": "647290000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 53,
+    "quote": "Debêntures locais (9.943.197) (647.290) (16.983.327) (17.630.617)",
+    "period_label": "até 12 meses",
+    "period_basis": "relative",
+    "first_year": null,
+    "starts_after_first_year": false,
+    "last_year": null,
+    "from_months": 0,
+    "to_months": 12,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "(647.290)"
+    ],
+    "printed_as_outflow": true,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": null,
+     "B": "The total (17.630.617) is higher than the \"Valor Contábil\" (9.943.197). The book value of the row holds the swaps of the debentures; the table has no row before the hedge.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "22187-maturity_bucket-71d5387ff250",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "months 12-",
+    "amount": "16983327000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "relative",
+    "from_months": 12,
+    "to_months": null,
+    "first_year": 2027,
+    "last_year": null,
+    "amount_brl": "16983327000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 53,
+    "quote": "Debêntures locais (9.943.197) (647.290) (16.983.327) (17.630.617)",
+    "period_label": "acima de 12 meses",
+    "period_basis": "relative",
+    "first_year": null,
+    "starts_after_first_year": false,
+    "last_year": null,
+    "from_months": 12,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "(16.983.327)"
+    ],
+    "printed_as_outflow": true,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  }
+ ],
+ "covenants": [
+  {
+   "id": "22187-covenant-c0a2d6e6b166",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<=",
+    "threshold": "2.5 times"
+   },
+   "pairing": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<=",
+    "threshold": "2.5",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": "The debentures note prints the same limit on page 38: 1 item for each.",
+    "picture_only": false,
+    "page": 35,
+    "quote": "O limite máximo do índice é 2,5x e eventual descumprimento deste índice resulta em restrição na tomada de novas dívidas.",
+    "metric": "net_debt_to_ebitda",
+    "metric_as_written": "índice de alavancagem",
+    "comparator": "<=",
+    "threshold": "2,5",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "quarterly",
+    "instrument": "Os contratos firmados com os bancos Citibank (i), BTG (ii), Itaú (iii), Safra (iv), Santander (v), Banco da China (vi), HSBC (vii), JP Morgan (ix), ABC (xi), Morgan Stanley (x), Sumitomo Mitsui (xii) e a dívida emitida no mercado de capitais internacional (xiv)",
+    "compliance_status": "complied"
+   },
+   "unscored": {
+    "note": {
+     "A": "The debentures note prints the same limit on page 38: 1 item for each.",
+     "B": "The page names no level, only that it is below the limit. A breach only restricts new debt.",
+     "took": "A"
+    },
+    "metric_as_written": {
+     "A": "índice de alavancagem",
+     "B": "divisão da dívida líquida do período pelo EBITDA Ajustado dos últimos 12 meses",
+     "took": "A"
+    },
+    "instrument": {
+     "A": "Os contratos firmados com os bancos Citibank (i), BTG (ii), Itaú (iii), Safra (iv), Santander (v), Banco da China (vi), HSBC (vii), JP Morgan (ix), ABC (xi), Morgan Stanley (x), Sumitomo Mitsui (xii) e a dívida emitida no mercado de capitais internacional (xiv)",
+     "B": "Citibank (i), BTG (ii), Itaú (iii), Safra (iv), Santander (v), Banco da China (vi), HSBC (vii), JP Morgan (ix), ABC (xi), Morgan Stanley (x), Sumitomo Mitsui (xii) e a dívida emitida no mercado de capitais internacional (xiv)",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "22187-covenant-c2de0236a082",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<=",
+    "threshold": "2.5 times"
+   },
+   "pairing": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<=",
+    "threshold": "2.5",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 38,
+    "quote": "O limite máximo do índice é 2,5x, entretanto, eventual descumprimento deste índice resulta em restrição na tomada de novas dívidas.",
+    "metric": "net_debt_to_ebitda",
+    "metric_as_written": "índice de alavancagem",
+    "comparator": "<=",
+    "threshold": "2,5",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "quarterly",
+    "instrument": "As debêntures",
+    "compliance_status": "complied"
+   },
+   "unscored": {
+    "note": {
+     "A": null,
+     "B": "The same limit as on page 35, printed again in the debentures note. The page prints \"EBTIDA\".",
+     "took": "A"
+    },
+    "metric_as_written": {
+     "A": "índice de alavancagem",
+     "B": "divisão da dívida líquida do período pelo EBTIDA Ajustado dos últimos 12 meses",
+     "took": "A"
+    },
+    "instrument": {
+     "A": "As debêntures",
+     "B": "debêntures",
+     "took": "A"
+    }
+   }
+  }
+ ]
+}

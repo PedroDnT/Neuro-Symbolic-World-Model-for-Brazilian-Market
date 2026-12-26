@@ -1,0 +1,3724 @@
+{
+ "cd_cvm": 19739,
+ "company": "LOCALIZA RENT A CAR S.A.",
+ "id_doc": 154953,
+ "A_sha256": "4f1f9fea3de365d836f7e394c33b10801cdf94b60d3b9e71d81c51c503944c7a",
+ "B_sha256": "0b70827adf969f8b5a1edbb0b67e6dd4327a0d7b24cc85be0c454a5b6615b6d5",
+ "debt_lines": [
+  {
+   "id": "19739-debt_line-99f1b71a22b3",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "2424000",
+    "indexer": "OTHER"
+   },
+   "pairing": {
+    "amount_brl": "2424000",
+    "indexer": "OTHER"
+   },
+   "item": {
+    "note": "Only the composition table of page 45 prints this debt, with no rate; it has no line in the detail tables.",
+    "picture_only": false,
+    "page": 45,
+    "quote": "Consórcio - 885 2.424 885",
+    "instrument": "Consórcio",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "OTHER",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "2.424"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Only the composition table of page 45 prints this debt, with no rate; it has no line in the detail tables.",
+     "B": "No rate: page 49 prints it as not applicable.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-8998917a7fa8",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1306460000",
+    "indexer": "IPCA"
+   },
+   "pairing": {
+    "amount_brl": "1306460000",
+    "indexer": "IPCA"
+   },
+   "item": {
+    "note": "Footnote (a) on page 47 and page 25: swapped from IPCA to CDI. Detail tables (a) to (e) of note 17 (pages 46 to 49) were used; the table on page 45 only prints totals by type.",
+    "picture_only": false,
+    "page": 46,
+    "quote": "Localiza Debêntures - 17ª emissão 03/2031 IPCA + 5,47% (a) 1.200.000 2030 e 2031 Localiza Fleet 1.306.460 1.200.374 1.306.460 1.200.374",
+    "instrument": "Debêntures - 17ª emissão",
+    "lender": null,
+    "stated_rate": "IPCA + 5,47%",
+    "indexer": "IPCA",
+    "currency": "BRL",
+    "swapped_to_cdi": true,
+    "amounts": [
+     "1.306.460"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Footnote (a) on page 47 and page 25: swapped from IPCA to CDI. Detail tables (a) to (e) of note 17 (pages 46 to 49) were used; the table on page 45 only prints totals by type.",
+     "B": "Page 45 prints only totals by type; the detail tables 17(a) to 17(e) of pages 46 to 49 print each contract with its rate and add to those totals. Footnote (a) of page 47 and page 25: this IPCA debt has a swap to CDI.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-7bab24e0559e",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1636280000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "1636280000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 46,
+    "quote": "Localiza Debêntures - 19ª emissão (2ª série) 02/2029 CDI + 2% 1.550.000 2029 Localiza Fleet 1.636.280 1.612.939 1.636.280 1.612.939",
+    "instrument": "Debêntures - 19ª emissão (2ª série)",
+    "lender": null,
+    "stated_rate": "CDI + 2%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "1.636.280"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-debt_line-cdcb572a5917",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "766665000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "766665000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 46,
+    "quote": "Localiza Debêntures - 21ª emissão 07/2027 CDI + 1,6% 1.450.000 2027 Localiza Fleet 766.665 749.277 766.665 749.277",
+    "instrument": "Debêntures - 21ª emissão",
+    "lender": null,
+    "stated_rate": "CDI + 1,6%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "766.665"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-debt_line-b020caac8831",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "2465410000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "2465410000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 46,
+    "quote": "Localiza Debêntures - 22ª emissão 12/2028 CDI + 1,87% 2.450.000 2028 Localiza Fleet 2.465.410 2.457.345 2.465.410 2.457.345",
+    "instrument": "Debêntures - 22ª emissão",
+    "lender": null,
+    "stated_rate": "CDI + 1,87%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "2.465.410"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-debt_line-67a314d1c731",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1582665000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "1582665000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 46,
+    "quote": "Localiza Debêntures - 25ª emissão 08/2033 CDI + 2,35% 1.500.000 2031, 2032 e 2033 Localiza Fleet 1.582.665 1.556.407 1.582.665 1.556.407",
+    "instrument": "Debêntures - 25ª emissão",
+    "lender": null,
+    "stated_rate": "CDI + 2,35%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "1.582.665"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-debt_line-cdaaf1907cb8",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "404445000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "404445000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 46,
+    "quote": "Localiza Debêntures - 27ª emissão (2ª série) 05/2031 CDI + 2,4% 400.000 2029, 2030 e 3031 Localiza Fleet 404.445 402.697 404.445 402.697",
+    "instrument": "Debêntures - 27ª emissão (2ª série)",
+    "lender": null,
+    "stated_rate": "CDI + 2,4%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "404.445"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-debt_line-2f94e0525a71",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "103193000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "103193000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 46,
+    "quote": "Localiza Debêntures - 31ª emissão (3ª série) 04/2029 112% do CDI 100.000 2028 e 2029 Localiza Fleet 103.193 102.204 103.193 102.204",
+    "instrument": "Debêntures - 31ª emissão (3ª série)",
+    "lender": null,
+    "stated_rate": "112% do CDI",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "103.193"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-debt_line-3cd475db6d91",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1917562000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "1917562000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 46,
+    "quote": "Localiza Debêntures - 34ª emissão 11/2028 CDI + 1,85% 1.900.000 2028 Localiza Fleet 1.917.562 1.906.874 1.917.562 1.906.874",
+    "instrument": "Debêntures - 34ª emissão",
+    "lender": null,
+    "stated_rate": "CDI + 1,85%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "1.917.562"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-debt_line-50857d269b55",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "560893000",
+    "indexer": "IPCA"
+   },
+   "pairing": {
+    "amount_brl": "560893000",
+    "indexer": "IPCA"
+   },
+   "item": {
+    "note": "Footnote (a) on page 47 and page 25: swapped from IPCA to CDI.",
+    "picture_only": false,
+    "page": 46,
+    "quote": "Localiza Debêntures - 36ª Emissão (2ª série) 04/2029 IPCA + 7,2101% a.a (a) 515.000 2029 Localiza Fleet 560.893 523.381 560.893 523.381",
+    "instrument": "Debêntures - 36ª Emissão (2ª série)",
+    "lender": null,
+    "stated_rate": "IPCA + 7,2101% a.a",
+    "indexer": "IPCA",
+    "currency": "BRL",
+    "swapped_to_cdi": true,
+    "amounts": [
+     "560.893"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Footnote (a) on page 47 and page 25: swapped from IPCA to CDI.",
+     "B": "Footnote (a) of page 47 and page 25: this IPCA debt has a swap to CDI.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-a1a0c3e91b0b",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1224845000",
+    "indexer": "IPCA"
+   },
+   "pairing": {
+    "amount_brl": "1224845000",
+    "indexer": "IPCA"
+   },
+   "item": {
+    "note": "Footnote (a) on page 47 and page 25: swapped from IPCA to CDI.",
+    "picture_only": false,
+    "page": 46,
+    "quote": "Localiza Debêntures - 37ª Emissão 09/2031 IPCA + 6,5119% a.a. (a) 1.100.000 2029, 2030 e 2031 Localiza Fleet 1.224.845 1.140.762 1.224.845 1.140.762",
+    "instrument": "Debêntures - 37ª Emissão",
+    "lender": null,
+    "stated_rate": "IPCA + 6,5119% a.a.",
+    "indexer": "IPCA",
+    "currency": "BRL",
+    "swapped_to_cdi": true,
+    "amounts": [
+     "1.224.845"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Footnote (a) on page 47 and page 25: swapped from IPCA to CDI.",
+     "B": "Footnote (a) of page 47 and page 25: this IPCA debt has a swap to CDI.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-4bc22e311ed3",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "2203521000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "2203521000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 46,
+    "quote": "Localiza Debêntures - 38ª Emissão 02/2029 CDI + 1,85% 2.100.000 2029 Localiza Fleet 2.203.521 2.170.709 2.203.521 2.170.709",
+    "instrument": "Debêntures - 38ª Emissão",
+    "lender": null,
+    "stated_rate": "CDI + 1,85%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "2.203.521"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-debt_line-c213106f9715",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "2150166000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "2150166000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 46,
+    "quote": "Localiza Debêntures - 39ª Emissão (1ª série) 04/2030 CDI + 1,70% 2.100.000 2027, 2028, 2029 e 2030 Localiza Fleet 2.150.166 2.130.372 2.150.166 2.130.372",
+    "instrument": "Debêntures - 39ª Emissão (1ª série)",
+    "lender": null,
+    "stated_rate": "CDI + 1,70%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "2.150.166"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-debt_line-951e2f337992",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "921782000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "921782000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 46,
+    "quote": "Localiza Debêntures - 39ª Emissão (2ª série) 04/2030 CDI + 1,85% 900.000 2030 Localiza Fleet 921.782 913.292 921.782 913.292",
+    "instrument": "Debêntures - 39ª Emissão (2ª série)",
+    "lender": null,
+    "stated_rate": "CDI + 1,85%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "921.782"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-debt_line-872a0882da13",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "255870000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "255870000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 46,
+    "quote": "Localiza Debêntures - 39ª Emissão (3ª série) 04/2034 CDI + 2,15% 250.000 2032, 2033 e 2034 Localiza Fleet 255.870 253.710 255.870 253.710",
+    "instrument": "Debêntures - 39ª Emissão (3ª série)",
+    "lender": null,
+    "stated_rate": "CDI + 2,15%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "255.870"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-debt_line-9e4bcab7c2e2",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1006039000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "1006039000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 46,
+    "quote": "Localiza Debêntures - 40ª Emissão 12/2030 CDI + 1,55% 1.000.000 2029 e 2030 Localiza Fleet 1.006.039 1.003.613 1.006.039 1.003.613",
+    "instrument": "Debêntures - 40ª Emissão",
+    "lender": null,
+    "stated_rate": "CDI + 1,55%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "1.006.039"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-debt_line-ef7af07c9bd1",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "768324000",
+    "indexer": "IPCA"
+   },
+   "pairing": {
+    "amount_brl": "768324000",
+    "indexer": "IPCA"
+   },
+   "item": {
+    "note": "Footnote (a) on page 47 and page 25: swapped from IPCA to CDI.",
+    "picture_only": false,
+    "page": 46,
+    "quote": "Localiza Debêntures - 41ª Emissão 12/2031 IPCA + 8,8670% (a) 700.000 2031 Localiza Fleet 768.324 664.233 768.324 664.233",
+    "instrument": "Debêntures - 41ª Emissão",
+    "lender": null,
+    "stated_rate": "IPCA + 8,8670%",
+    "indexer": "IPCA",
+    "currency": "BRL",
+    "swapped_to_cdi": true,
+    "amounts": [
+     "768.324"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Footnote (a) on page 47 and page 25: swapped from IPCA to CDI.",
+     "B": "Footnote (a) of page 47 and page 25: this IPCA debt has a swap to CDI.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-18aaad6a7876",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1158328000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "1158328000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 46,
+    "quote": "Localiza Debêntures - 42ª Emissão (1ª série) 05/2030 CDI + 1,20% 1.143.916 2030 Localiza Fleet 1.158.328 - 1.158.328 -",
+    "instrument": "Debêntures - 42ª Emissão (1ª série)",
+    "lender": null,
+    "stated_rate": "CDI + 1,20%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "1.158.328"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-debt_line-a96b25b05a78",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "375904000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "375904000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 46,
+    "quote": "Localiza Debêntures - 42ª Emissão (2ª série) 05/2032 CDI + 1,40% 371.304 2032 Localiza Fleet 375.904 - 375.904 -",
+    "instrument": "Debêntures - 42ª Emissão (2ª série)",
+    "lender": null,
+    "stated_rate": "CDI + 1,40%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "375.904"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-debt_line-d5a171473275",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "853674000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "853674000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 46,
+    "quote": "Localiza Debêntures - 43ª Emissão 07/2031 CDI + 1,20% 800.000 2029, 2030 e 2031 Localiza Fleet 853.674 - 853.674 -",
+    "instrument": "Debêntures - 43ª Emissão",
+    "lender": null,
+    "stated_rate": "CDI + 1,20%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "853.674"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-debt_line-e6ee32950b54",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1913735000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "1913735000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 47,
+    "quote": "Localiza Debêntures - 44ª Emissão 08/2032 CDI + 1,30% 1.800.000 2030, 2031 e 2032 Localiza Fleet 1.913.735 - 1.913.735 -",
+    "instrument": "Debêntures - 44ª Emissão",
+    "lender": null,
+    "stated_rate": "CDI + 1,30%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "1.913.735"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-debt_line-bbb711f0d1f6",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "524400000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "524400000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 47,
+    "quote": "Localiza Debêntures - 45ª Emissão (1ª série) 08/2031 CDI + 1,18% 500.000 2030 e 2031 Localiza Fleet 524.400 - 524.400 -",
+    "instrument": "Debêntures - 45ª Emissão (1ª série)",
+    "lender": null,
+    "stated_rate": "CDI + 1,18%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "524.400"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-debt_line-11ee858915df",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "104882000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "104882000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 47,
+    "quote": "Localiza Debêntures - 45ª Emissão (2ª série) 08/2032 CDI + 1,28% 100.000 2031 e 2032 Localiza Fleet 104.882 - 104.882 -",
+    "instrument": "Debêntures - 45ª Emissão (2ª série)",
+    "lender": null,
+    "stated_rate": "CDI + 1,28%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "104.882"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-debt_line-e3c09184a320",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "502014000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "502014000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 47,
+    "quote": "Localiza Fleet Debêntures - 9ª emissão 05/2030 CDI + 1,30% 500.000 2030 Localiza - - 502.014 513.159",
+    "instrument": "Debêntures - 9ª emissão",
+    "lender": null,
+    "stated_rate": "CDI + 1,30%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "502.014"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Debêntures - 9ª emissão",
+     "B": "Localiza Fleet Debêntures - 9ª emissão",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-b50024f63136",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "697958000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "697958000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 47,
+    "quote": "Localiza Fleet Debêntures - 13ª emissão 12/2028 CDI + 1,85% 700.000 2028 Localiza - - 697.958 695.997",
+    "instrument": "Debêntures - 13ª emissão",
+    "lender": null,
+    "stated_rate": "CDI + 1,85%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "697.958"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Debêntures - 13ª emissão",
+     "B": "Localiza Fleet Debêntures - 13ª emissão",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-d460fff5376c",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1277002000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "1277002000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 47,
+    "quote": "Localiza Fleet Debêntures - 14ª emissão 01/2029 CDI + 1,85% 1.200.000 2029 Localiza - - 1.277.002 1.253.645",
+    "instrument": "Debêntures - 14ª emissão",
+    "lender": null,
+    "stated_rate": "CDI + 1,85%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "1.277.002"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Debêntures - 14ª emissão",
+     "B": "Localiza Fleet Debêntures - 14ª emissão",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-56fb59482a2c",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "716826000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "716826000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 47,
+    "quote": "Localiza Fleet Debêntures - 15ª emissão (1ª série) 11/2030 CDI + 1,50% 750.000 2028, 2029 e 2030 Localiza - - 716.826 699.009",
+    "instrument": "Debêntures - 15ª emissão (1ª série)",
+    "lender": null,
+    "stated_rate": "CDI + 1,50%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "716.826"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Debêntures - 15ª emissão (1ª série)",
+     "B": "Localiza Fleet Debêntures - 15ª emissão (1ª série)",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-15663fa7aa28",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1021125000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "1021125000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 47,
+    "quote": "Localiza Fleet Debêntures - 15ª emissão (2ª série) 11/2030 CDI + 1,50% 1.000.000 2028, 2029 e 2030 Localiza - - 1.021.125 1.013.763",
+    "instrument": "Debêntures - 15ª emissão (2ª série)",
+    "lender": null,
+    "stated_rate": "CDI + 1,50%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "1.021.125"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Debêntures - 15ª emissão (2ª série)",
+     "B": "Localiza Fleet Debêntures - 15ª emissão (2ª série)",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-95772e9d10a7",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1000171000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "1000171000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 47,
+    "quote": "Localiza Fleet Debêntures - 16ª emissão 12/2031 CDI + 1,45% 1.000.000 2029, 2030 e 2031 Localiza - - 1.000.171 992.474",
+    "instrument": "Debêntures - 16ª emissão",
+    "lender": null,
+    "stated_rate": "CDI + 1,45%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "1.000.171"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Debêntures - 16ª emissão",
+     "B": "Localiza Fleet Debêntures - 16ª emissão",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-0813033d9b8d",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "529655000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "529655000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 47,
+    "quote": "Localiza Fleet Debêntures - 17ª emissão 02/2031 CDI + 1,40% 500.000 2029, 2030, 2031 Localiza - - 529.655 -",
+    "instrument": "Debêntures - 17ª emissão",
+    "lender": null,
+    "stated_rate": "CDI + 1,40%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "529.655"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Debêntures - 17ª emissão",
+     "B": "Localiza Fleet Debêntures - 17ª emissão",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-fbb630508dca",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "999492000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "999492000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 47,
+    "quote": "Localiza Fleet Debêntures - 18ª emissão 06/2030 CDI + 1,20% 1.000.000 2030 Localiza - - 999.492 -",
+    "instrument": "Debêntures - 18ª emissão",
+    "lender": null,
+    "stated_rate": "CDI + 1,20%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "999.492"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Debêntures - 18ª emissão",
+     "B": "Localiza Fleet Debêntures - 18ª emissão",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-deb4b2e5fac0",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1567534000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "1567534000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 47,
+    "quote": "Localiza Fleet Debêntures - 19ª emissão 09/2032 CDI + 1,24% 1.500.000 2030, 2031 e 2032 Localiza - - 1.567.534 -",
+    "instrument": "Debêntures - 19ª emissão",
+    "lender": null,
+    "stated_rate": "CDI + 1,24%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "1.567.534"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Debêntures - 19ª emissão",
+     "B": "Localiza Fleet Debêntures - 19ª emissão",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-117ef6c109f6",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "622629000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "622629000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 47,
+    "quote": "Localiza Fleet Debêntures - 20ª emissão (1ª série) 09/2030 CDI + 0,91% 600.000 2029 e 2030 Localiza - - 622.629 -",
+    "instrument": "Debêntures - 20ª emissão (1ª série)",
+    "lender": null,
+    "stated_rate": "CDI + 0,91%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "622.629"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Debêntures - 20ª emissão (1ª série)",
+     "B": "Localiza Fleet Debêntures - 20ª emissão (1ª série)",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-ee9d1e382b9e",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "415335000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "415335000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 47,
+    "quote": "Localiza Fleet Debêntures - 20ª emissão (2ª série) 09/2032 CDI + 1,15% 400.000 2031 e 2032 Localiza - - 415.335 -",
+    "instrument": "Debêntures - 20ª emissão (2ª série)",
+    "lender": null,
+    "stated_rate": "CDI + 1,15%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "415.335"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Debêntures - 20ª emissão (2ª série)",
+     "B": "Localiza Fleet Debêntures - 20ª emissão (2ª série)",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-84e7f404992c",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "100742000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "100742000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 48,
+    "quote": "Localiza 21/06/2027 CDI + 1,51% 100.000 2027 Não possui 100.742 100.468",
+    "instrument": "Capital de giro",
+    "lender": null,
+    "stated_rate": "CDI + 1,51%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "100.742"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-debt_line-59bf4b168312",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "243716000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "243716000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 48,
+    "quote": "Localiza 09/12/2027 CDI + 1,30% 242.252 2027 Localiza Fleet 243.716 243.481",
+    "instrument": "Capital de giro",
+    "lender": null,
+    "stated_rate": "CDI + 1,30%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "243.716"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-debt_line-abc2161a598c",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "946206000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "946206000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 48,
+    "quote": "Localiza 15/10/2031 CDI + 1,85% 1.000.000 2025 a 2031 Localiza Fleet 946.206 1.016.132",
+    "instrument": "Capital de giro",
+    "lender": null,
+    "stated_rate": "CDI + 1,85%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "946.206"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-debt_line-c7b1c58a03f1",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "127160000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "127160000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 48,
+    "quote": "Localiza Fleet 15/02/2027 117,50% do CDI 125.000 2027 Localiza 127.160 126.321",
+    "instrument": "Capital de giro",
+    "lender": null,
+    "stated_rate": "117,50% do CDI",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "127.160"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-debt_line-f9c511c123a6",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1159924000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "1159924000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 48,
+    "quote": "Localiza Fleet 16/12/2026 CDI + 1,10% 1.000.000 2026 Localiza 1.159.924 1.001.881",
+    "instrument": "Capital de giro",
+    "lender": null,
+    "stated_rate": "CDI + 1,10%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "1.159.924"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-debt_line-65fe15c9aa3a",
+   "decision": {
+    "kind": "owner",
+    "id": "D6",
+    "took": "A"
+   },
+   "values": {
+    "amount": "291198000",
+    "indexer": "OTHER_FX"
+   },
+   "pairing": {
+    "amount_brl": "291198000",
+    "indexer": "OTHER_FX"
+   },
+   "item": {
+    "note": "Doubt: OTHER_FX (MXN) or OTHER (BRL). The page does not name the currency and page 45 puts \"Capital de giro\" under \"Em moeda nacional\"; page 51 gives the covenant of LLMX in \"pesos mexicanos\", and T.I.I.E is no Brazilian rate.",
+    "picture_only": false,
+    "page": 48,
+    "quote": "LLMX 07/05/2026 T.I.I.E + 1,65% 63.734 2026 Localiza 291.198 -",
+    "instrument": "Capital de giro",
+    "lender": null,
+    "stated_rate": "T.I.I.E + 1,65%",
+    "indexer": "OTHER_FX",
+    "currency": "MXN",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "291.198"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   }
+  },
+  {
+   "id": "19739-debt_line-138dedb2b5c7",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "300878000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "300878000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 48,
+    "quote": "Localiza 07/06/27 CDI + 0,95% 300.000 2027 Localiza Fleet 300.878 298.903",
+    "instrument": "Certificado de Recebíveis Imobiliários (“CRI”)",
+    "lender": null,
+    "stated_rate": "CDI + 0,95%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "300.878"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Certificado de Recebíveis Imobiliários (“CRI”)",
+     "B": "CRI",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-e77fec16df5c",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "216724000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "216724000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 48,
+    "quote": "Localiza 10/03/28 CDI + 1,25% 210.000 2028 Localiza Fleet 216.724 212.802",
+    "instrument": "Certificado de Recebíveis Imobiliários (“CRI”)",
+    "lender": null,
+    "stated_rate": "CDI + 1,25%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "216.724"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Certificado de Recebíveis Imobiliários (“CRI”)",
+     "B": "CRI",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-f949f5e3ec1e",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "503198000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "503198000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 48,
+    "quote": "Localiza 11/03/30 CDI + 1,40% 490.000 2030 Localiza Fleet 503.198 495.032",
+    "instrument": "Certificado de Recebíveis Imobiliários (“CRI”)",
+    "lender": null,
+    "stated_rate": "CDI + 1,40%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "503.198"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Certificado de Recebíveis Imobiliários (“CRI”)",
+     "B": "CRI",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-3bc9d5e4735b",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "207966000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "207966000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 48,
+    "quote": "Rental Brasil 21/11/32 99,00% do CDI 370.000 2024 a 2032 Localiza 207.966 221.607",
+    "instrument": "Certificado de Recebíveis Imobiliários (“CRI”)",
+    "lender": null,
+    "stated_rate": "99,00% do CDI",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "207.966"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Certificado de Recebíveis Imobiliários (“CRI”)",
+     "B": "CRI",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-fcf52201b6fc",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "132181000",
+    "indexer": "IPCA"
+   },
+   "pairing": {
+    "amount_brl": "132181000",
+    "indexer": "IPCA"
+   },
+   "item": {
+    "note": "Page 25 lists the swap from IPCA to CDI of this issue (same rate and maturity month).",
+    "picture_only": false,
+    "page": 49,
+    "quote": "Localiza 14/07/2031 IPCA + 4,825% a.a. 200.000 2029, 2030, 2031 Não possui 132.181 202.815",
+    "instrument": "Certificado de Recebíveis do Agronegócio (“CRA”)",
+    "lender": null,
+    "stated_rate": "IPCA + 4,825% a.a.",
+    "indexer": "IPCA",
+    "currency": "BRL",
+    "swapped_to_cdi": true,
+    "amounts": [
+     "132.181"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Page 25 lists the swap from IPCA to CDI of this issue (same rate and maturity month).",
+     "B": "Page 25 lists the swap of this contract to CDI.",
+     "took": "A"
+    },
+    "instrument": {
+     "A": "Certificado de Recebíveis do Agronegócio (“CRA”)",
+     "B": "CRA",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-eafde5fee51e",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "136351000",
+    "indexer": "IPCA"
+   },
+   "pairing": {
+    "amount_brl": "136351000",
+    "indexer": "IPCA"
+   },
+   "item": {
+    "note": "Page 25 lists the swap from IPCA to CDI of this issue (same rate and maturity month).",
+    "picture_only": false,
+    "page": 49,
+    "quote": "Localiza 14/09/2028 IPCA + 6,6018% a.a. 167.200 2028 Não possui 136.351 172.587",
+    "instrument": "Certificado de Recebíveis do Agronegócio (“CRA”)",
+    "lender": null,
+    "stated_rate": "IPCA + 6,6018% a.a.",
+    "indexer": "IPCA",
+    "currency": "BRL",
+    "swapped_to_cdi": true,
+    "amounts": [
+     "136.351"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Page 25 lists the swap from IPCA to CDI of this issue (same rate and maturity month).",
+     "B": "Page 25 lists the swap of this contract to CDI.",
+     "took": "A"
+    },
+    "instrument": {
+     "A": "Certificado de Recebíveis do Agronegócio (“CRA”)",
+     "B": "CRA",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-8115b9beab17",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "256086000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "256086000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 49,
+    "quote": "Localiza 14/09/2028 CDI + 1,00% 250.800 2028 Não possui 256.086 255.097",
+    "instrument": "Certificado de Recebíveis do Agronegócio (“CRA”)",
+    "lender": null,
+    "stated_rate": "CDI + 1,00%",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "256.086"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Certificado de Recebíveis do Agronegócio (“CRA”)",
+     "B": "CRA",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-f2b4fa0b28f2",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "420790000",
+    "indexer": "OTHER_FX"
+   },
+   "pairing": {
+    "amount_brl": "420790000",
+    "indexer": "OTHER_FX"
+   },
+   "item": {
+    "note": "Page 24 lists the swap of this loan to CDI.",
+    "picture_only": false,
+    "page": 49,
+    "quote": "Localiza 04/02/2027 JPY + 2,02% JPY 12.004.000 mil Fair Value Option Localiza Fleet 420.790 464.660",
+    "instrument": "Empréstimos em moeda estrangeira",
+    "lender": null,
+    "stated_rate": "JPY + 2,02%",
+    "indexer": "OTHER_FX",
+    "currency": "JPY",
+    "swapped_to_cdi": true,
+    "amounts": [
+     "420.790"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Page 24 lists the swap of this loan to CDI.",
+     "B": "Page 24 lists the swap of this contract to CDI.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-73344e76867e",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "281695000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "281695000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "Page 24 lists the swap of this loan to CDI.",
+    "picture_only": false,
+    "page": 49,
+    "quote": "Localiza 29/11/2027 USD + 4,8926% USD 50.000 mil Fair Value Option Localiza Fleet 281.695 308.455",
+    "instrument": "Empréstimos em moeda estrangeira",
+    "lender": null,
+    "stated_rate": "USD + 4,8926%",
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": true,
+    "amounts": [
+     "281.695"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Page 24 lists the swap of this loan to CDI.",
+     "B": "Page 24 lists the swap of this contract to CDI. The rate there is USD + 5,756%, with the same maturity and notional.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-c7b4556166ed",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "722238000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "722238000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "Page 24 lists the swap of this loan to CDI.",
+    "picture_only": false,
+    "page": 49,
+    "quote": "Localiza 27/01/2026 SOFR + 0,88% USD 125.000 mil Fair Value Option Não possui 722.238 -",
+    "instrument": "Empréstimos em moeda estrangeira",
+    "lender": null,
+    "stated_rate": "SOFR + 0,88%",
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": true,
+    "amounts": [
+     "722.238"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Page 24 lists the swap of this loan to CDI.",
+     "B": "Page 24 lists the swap of this contract to CDI.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-dd708d096161",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "297199000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "297199000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "Page 24 lists the swap of this loan to CDI.",
+    "picture_only": false,
+    "page": 49,
+    "quote": "Localiza 04/01/2027 USD +3,44% USD 54.163 mil Fair Value Option Não possui 297.199 -",
+    "instrument": "Empréstimos em moeda estrangeira",
+    "lender": null,
+    "stated_rate": "USD +3,44%",
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": true,
+    "amounts": [
+     "297.199"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Page 24 lists the swap of this loan to CDI.",
+     "B": "Page 24 lists the swap of this contract to CDI.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-9a0629910ad9",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "578600000",
+    "indexer": "EUR"
+   },
+   "pairing": {
+    "amount_brl": "578600000",
+    "indexer": "EUR"
+   },
+   "item": {
+    "note": "Page 24 lists the swap of this loan to CDI.",
+    "picture_only": false,
+    "page": 49,
+    "quote": "Localiza 15/10/2029 Euribor 6M + 1,75% EUR 89.386 mil Fair Value Hedge Localiza Fleet 578.600 570.154",
+    "instrument": "Empréstimos em moeda estrangeira",
+    "lender": null,
+    "stated_rate": "Euribor 6M + 1,75%",
+    "indexer": "EUR",
+    "currency": "EUR",
+    "swapped_to_cdi": true,
+    "amounts": [
+     "578.600"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Page 24 lists the swap of this loan to CDI.",
+     "B": "Page 24 lists the swap of this contract to CDI.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-6fe525fd8fa0",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "951032000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "951032000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "Page 24 lists the swap of this loan to CDI.",
+    "picture_only": false,
+    "page": 49,
+    "quote": "Localiza 15/10/2029 SOFR 6M + 1,90% USD 172.000 mil Fair Value Hedge Localiza Fleet 951.032 1.059.649",
+    "instrument": "Empréstimos em moeda estrangeira",
+    "lender": null,
+    "stated_rate": "SOFR 6M + 1,90%",
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": true,
+    "amounts": [
+     "951.032"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Page 24 lists the swap of this loan to CDI.",
+     "B": "Page 24 lists the swap of this contract to CDI.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-e3c36c405831",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1092133000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "1092133000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "Page 24 lists the swap of this loan to CDI.",
+    "picture_only": false,
+    "page": 49,
+    "quote": "Localiza 15/10/2029 SOFR 6M + 1,90% USD 200.000 mil Fair Value Hedge Localiza Fleet 1.092.133 -",
+    "instrument": "Empréstimos em moeda estrangeira",
+    "lender": null,
+    "stated_rate": "SOFR 6M + 1,90%",
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": true,
+    "amounts": [
+     "1.092.133"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Page 24 lists the swap of this loan to CDI.",
+     "B": "Page 24 lists the swap of this contract to CDI.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-cbde4ae300fd",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "568110000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "568110000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "Page 24 lists the swap of this loan to CDI.",
+    "picture_only": false,
+    "page": 49,
+    "quote": "Localiza Fleet 13/01/2026 USD + 5,67% USD 100.000 mil Fair Value Option Localiza 568.110 645.872",
+    "instrument": "Empréstimos em moeda estrangeira",
+    "lender": null,
+    "stated_rate": "USD + 5,67%",
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": true,
+    "amounts": [
+     "568.110"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Page 24 lists the swap of this loan to CDI.",
+     "B": "Page 24 lists the swap of this contract to CDI.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-07e382ade650",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "282497000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "282497000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "Page 24 lists the swap of this loan to CDI.",
+    "picture_only": false,
+    "page": 49,
+    "quote": "Localiza Fleet 23/02/2026 USD + 6,7412% USD 50.000 mil Fair Value Option Localiza 282.497 317.329",
+    "instrument": "Empréstimos em moeda estrangeira",
+    "lender": null,
+    "stated_rate": "USD + 6,7412%",
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": true,
+    "amounts": [
+     "282.497"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Page 24 lists the swap of this loan to CDI.",
+     "B": "Page 24 lists the swap of this contract to CDI.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-debt_line-4e45eb1e3a87",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "221506000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "221506000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "Page 24 lists the swap of this loan to CDI.",
+    "picture_only": false,
+    "page": 49,
+    "quote": "Localiza Fleet 29/06/2026 USD + 6,8353% USD 40.000 mil Fair Value Option Localiza 221.506 247.367",
+    "instrument": "Empréstimos em moeda estrangeira",
+    "lender": null,
+    "stated_rate": "USD + 6,8353%",
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": true,
+    "amounts": [
+     "221.506"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Page 24 lists the swap of this loan to CDI.",
+     "B": "Page 24 lists the swap of this contract to CDI.",
+     "took": "A"
+    }
+   }
+  }
+ ],
+ "maturity_buckets": [
+  {
+   "id": "19739-maturity_bucket-85e4c2ec123b",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2026",
+    "amount": "5068418000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2026,
+    "last_year": 2026,
+    "amount_brl": "5068418000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Debêntures 5.068.418 7.607.591 10.883.860 11.738.487 11.651.796 10.317.881 57.268.033",
+    "period_label": "2026",
+    "period_basis": "calendar",
+    "first_year": "2026",
+    "starts_after_first_year": false,
+    "last_year": "2026",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "5.068.418"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-0a20c0ace9eb",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2027",
+    "amount": "7607591000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2027,
+    "last_year": 2027,
+    "amount_brl": "7607591000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Debêntures 5.068.418 7.607.591 10.883.860 11.738.487 11.651.796 10.317.881 57.268.033",
+    "period_label": "2027",
+    "period_basis": "calendar",
+    "first_year": "2027",
+    "starts_after_first_year": false,
+    "last_year": "2027",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "7.607.591"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-946529967f41",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2028",
+    "amount": "10883860000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2028,
+    "last_year": 2028,
+    "amount_brl": "10883860000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Debêntures 5.068.418 7.607.591 10.883.860 11.738.487 11.651.796 10.317.881 57.268.033",
+    "period_label": "2028",
+    "period_basis": "calendar",
+    "first_year": "2028",
+    "starts_after_first_year": false,
+    "last_year": "2028",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "10.883.860"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-b56cd16b32dc",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2029",
+    "amount": "11738487000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2029,
+    "last_year": 2029,
+    "amount_brl": "11738487000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Debêntures 5.068.418 7.607.591 10.883.860 11.738.487 11.651.796 10.317.881 57.268.033",
+    "period_label": "2029",
+    "period_basis": "calendar",
+    "first_year": "2029",
+    "starts_after_first_year": false,
+    "last_year": "2029",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "11.738.487"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-1c6f63167341",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2030",
+    "amount": "11651796000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2030,
+    "last_year": 2030,
+    "amount_brl": "11651796000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Debêntures 5.068.418 7.607.591 10.883.860 11.738.487 11.651.796 10.317.881 57.268.033",
+    "period_label": "2030",
+    "period_basis": "calendar",
+    "first_year": "2030",
+    "starts_after_first_year": false,
+    "last_year": "2030",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "11.651.796"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-8fcfb5083626",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2031-",
+    "amount": "10317881000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2031,
+    "last_year": null,
+    "amount_brl": "10317881000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Debêntures 5.068.418 7.607.591 10.883.860 11.738.487 11.651.796 10.317.881 57.268.033",
+    "period_label": "A partir de 2031",
+    "period_basis": "calendar",
+    "first_year": "2031",
+    "starts_after_first_year": false,
+    "last_year": null,
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "10.317.881"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-d748c7772888",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2026",
+    "amount": "2000995000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2026,
+    "last_year": 2026,
+    "amount_brl": "2000995000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Capital de giro 2.000.995 790.036 247.771 221.994 197.510 172.965 3.631.271",
+    "period_label": "2026",
+    "period_basis": "calendar",
+    "first_year": "2026",
+    "starts_after_first_year": false,
+    "last_year": "2026",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "2.000.995"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-42ef139a7df9",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2027",
+    "amount": "790036000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2027,
+    "last_year": 2027,
+    "amount_brl": "790036000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Capital de giro 2.000.995 790.036 247.771 221.994 197.510 172.965 3.631.271",
+    "period_label": "2027",
+    "period_basis": "calendar",
+    "first_year": "2027",
+    "starts_after_first_year": false,
+    "last_year": "2027",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "790.036"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-862133caa2dc",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2028",
+    "amount": "247771000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2028,
+    "last_year": 2028,
+    "amount_brl": "247771000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Capital de giro 2.000.995 790.036 247.771 221.994 197.510 172.965 3.631.271",
+    "period_label": "2028",
+    "period_basis": "calendar",
+    "first_year": "2028",
+    "starts_after_first_year": false,
+    "last_year": "2028",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "247.771"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-6d33d45106b6",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2029",
+    "amount": "221994000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2029,
+    "last_year": 2029,
+    "amount_brl": "221994000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Capital de giro 2.000.995 790.036 247.771 221.994 197.510 172.965 3.631.271",
+    "period_label": "2029",
+    "period_basis": "calendar",
+    "first_year": "2029",
+    "starts_after_first_year": false,
+    "last_year": "2029",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "221.994"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-7f8496d491a4",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2030",
+    "amount": "197510000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2030,
+    "last_year": 2030,
+    "amount_brl": "197510000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Capital de giro 2.000.995 790.036 247.771 221.994 197.510 172.965 3.631.271",
+    "period_label": "2030",
+    "period_basis": "calendar",
+    "first_year": "2030",
+    "starts_after_first_year": false,
+    "last_year": "2030",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "197.510"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-30747d58c413",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2031-",
+    "amount": "172965000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2031,
+    "last_year": null,
+    "amount_brl": "172965000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Capital de giro 2.000.995 790.036 247.771 221.994 197.510 172.965 3.631.271",
+    "period_label": "A partir de 2031",
+    "period_basis": "calendar",
+    "first_year": "2031",
+    "starts_after_first_year": false,
+    "last_year": null,
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "172.965"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-094a963687c8",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2026",
+    "amount": "205151000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2026,
+    "last_year": 2026,
+    "amount_brl": "205151000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Certificado de recebíveis imobiliários (“CRI”) 205.151 482.983 356.291 130.482 583.006 81.015 1.838.928",
+    "period_label": "2026",
+    "period_basis": "calendar",
+    "first_year": "2026",
+    "starts_after_first_year": false,
+    "last_year": "2026",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "205.151"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-b7c3db6a3f11",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2027",
+    "amount": "482983000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2027,
+    "last_year": 2027,
+    "amount_brl": "482983000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Certificado de recebíveis imobiliários (“CRI”) 205.151 482.983 356.291 130.482 583.006 81.015 1.838.928",
+    "period_label": "2027",
+    "period_basis": "calendar",
+    "first_year": "2027",
+    "starts_after_first_year": false,
+    "last_year": "2027",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "482.983"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-8cf9b0543ce9",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2028",
+    "amount": "356291000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2028,
+    "last_year": 2028,
+    "amount_brl": "356291000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Certificado de recebíveis imobiliários (“CRI”) 205.151 482.983 356.291 130.482 583.006 81.015 1.838.928",
+    "period_label": "2028",
+    "period_basis": "calendar",
+    "first_year": "2028",
+    "starts_after_first_year": false,
+    "last_year": "2028",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "356.291"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-8c1e7965f849",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2029",
+    "amount": "130482000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2029,
+    "last_year": 2029,
+    "amount_brl": "130482000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Certificado de recebíveis imobiliários (“CRI”) 205.151 482.983 356.291 130.482 583.006 81.015 1.838.928",
+    "period_label": "2029",
+    "period_basis": "calendar",
+    "first_year": "2029",
+    "starts_after_first_year": false,
+    "last_year": "2029",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "130.482"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-12688d5c0a27",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2030",
+    "amount": "583006000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2030,
+    "last_year": 2030,
+    "amount_brl": "583006000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Certificado de recebíveis imobiliários (“CRI”) 205.151 482.983 356.291 130.482 583.006 81.015 1.838.928",
+    "period_label": "2030",
+    "period_basis": "calendar",
+    "first_year": "2030",
+    "starts_after_first_year": false,
+    "last_year": "2030",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "583.006"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-0f509e0ab1ee",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2031-",
+    "amount": "81015000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2031,
+    "last_year": null,
+    "amount_brl": "81015000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Certificado de recebíveis imobiliários (“CRI”) 205.151 482.983 356.291 130.482 583.006 81.015 1.838.928",
+    "period_label": "A partir de 2031",
+    "period_basis": "calendar",
+    "first_year": "2031",
+    "starts_after_first_year": false,
+    "last_year": null,
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "81.015"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-e169dc2f0ec2",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2026",
+    "amount": "54993000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2026,
+    "last_year": 2026,
+    "amount_brl": "54993000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Certificado de recebíveis do agronegócio (“CRA”) 54.993 55.108 427.854 48.490 71.402 68.926 726.773",
+    "period_label": "2026",
+    "period_basis": "calendar",
+    "first_year": "2026",
+    "starts_after_first_year": false,
+    "last_year": "2026",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "54.993"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-6c7733dadf45",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2027",
+    "amount": "55108000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2027,
+    "last_year": 2027,
+    "amount_brl": "55108000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Certificado de recebíveis do agronegócio (“CRA”) 54.993 55.108 427.854 48.490 71.402 68.926 726.773",
+    "period_label": "2027",
+    "period_basis": "calendar",
+    "first_year": "2027",
+    "starts_after_first_year": false,
+    "last_year": "2027",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "55.108"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-a7cf7808a344",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2028",
+    "amount": "427854000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2028,
+    "last_year": 2028,
+    "amount_brl": "427854000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Certificado de recebíveis do agronegócio (“CRA”) 54.993 55.108 427.854 48.490 71.402 68.926 726.773",
+    "period_label": "2028",
+    "period_basis": "calendar",
+    "first_year": "2028",
+    "starts_after_first_year": false,
+    "last_year": "2028",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "427.854"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-9fa379d9cb36",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2029",
+    "amount": "48490000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2029,
+    "last_year": 2029,
+    "amount_brl": "48490000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Certificado de recebíveis do agronegócio (“CRA”) 54.993 55.108 427.854 48.490 71.402 68.926 726.773",
+    "period_label": "2029",
+    "period_basis": "calendar",
+    "first_year": "2029",
+    "starts_after_first_year": false,
+    "last_year": "2029",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "48.490"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-feeced3e378e",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2030",
+    "amount": "71402000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2030,
+    "last_year": 2030,
+    "amount_brl": "71402000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Certificado de recebíveis do agronegócio (“CRA”) 54.993 55.108 427.854 48.490 71.402 68.926 726.773",
+    "period_label": "2030",
+    "period_basis": "calendar",
+    "first_year": "2030",
+    "starts_after_first_year": false,
+    "last_year": "2030",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "71.402"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-31e05964bcb5",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2031-",
+    "amount": "68926000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2031,
+    "last_year": null,
+    "amount_brl": "68926000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Certificado de recebíveis do agronegócio (“CRA”) 54.993 55.108 427.854 48.490 71.402 68.926 726.773",
+    "period_label": "A partir de 2031",
+    "period_basis": "calendar",
+    "first_year": "2031",
+    "starts_after_first_year": false,
+    "last_year": null,
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "68.926"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-f272eee601f9",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2029",
+    "amount": "2424000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2029,
+    "last_year": 2029,
+    "amount_brl": "2424000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Consórcio - - - 2.424 - - 2.424",
+    "period_label": "2029",
+    "period_basis": "calendar",
+    "first_year": "2029",
+    "starts_after_first_year": false,
+    "last_year": "2029",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "2.424"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-b1215a648881",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2026",
+    "amount": "1972338000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2026,
+    "last_year": 2026,
+    "amount_brl": "1972338000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Empréstimos em moeda estrangeira 1.972.338 1.668.290 1.142.854 1.091.083 - 5.874.565",
+    "period_label": "2026",
+    "period_basis": "calendar",
+    "first_year": "2026",
+    "starts_after_first_year": false,
+    "last_year": "2026",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "1.972.338"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-b32ec613ab05",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2027",
+    "amount": "1668290000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2027,
+    "last_year": 2027,
+    "amount_brl": "1668290000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Empréstimos em moeda estrangeira 1.972.338 1.668.290 1.142.854 1.091.083 - 5.874.565",
+    "period_label": "2027",
+    "period_basis": "calendar",
+    "first_year": "2027",
+    "starts_after_first_year": false,
+    "last_year": "2027",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "1.668.290"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-4b83bafdcb69",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2028",
+    "amount": "1142854000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2028,
+    "last_year": 2028,
+    "amount_brl": "1142854000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Empréstimos em moeda estrangeira 1.972.338 1.668.290 1.142.854 1.091.083 - 5.874.565",
+    "period_label": "2028",
+    "period_basis": "calendar",
+    "first_year": "2028",
+    "starts_after_first_year": false,
+    "last_year": "2028",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "1.142.854"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-d4d279f99336",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2029",
+    "amount": "1091083000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2029,
+    "last_year": 2029,
+    "amount_brl": "1091083000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 21,
+    "quote": "Empréstimos em moeda estrangeira 1.972.338 1.668.290 1.142.854 1.091.083 - 5.874.565",
+    "period_label": "2029",
+    "period_basis": "calendar",
+    "first_year": "2029",
+    "starts_after_first_year": false,
+    "last_year": "2029",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "1.091.083"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-3e307ce427ba",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2026",
+    "amount": "4585163000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2026,
+    "last_year": 2026,
+    "amount_brl": "4585163000"
+   },
+   "item": {
+    "note": "Carrying schedule: total by year, page 45. Undiscounted schedule: page 21, which prints no total of these debts, so its 6 debt rows are given.",
+    "picture_only": false,
+    "page": 45,
+    "quote": "2026 1.769.853 3.142.755 4.585.163 5.817.456",
+    "period_label": "2026",
+    "period_basis": "calendar",
+    "first_year": "2026",
+    "starts_after_first_year": false,
+    "last_year": "2026",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "4.585.163"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Carrying schedule: total by year, page 45. Undiscounted schedule: page 21, which prints no total of these debts, so its 6 debt rows are given.",
+     "B": null,
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-maturity_bucket-4bb2c6297155",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2027",
+    "amount": "3633403000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2027,
+    "last_year": 2027,
+    "amount_brl": "3633403000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 45,
+    "quote": "2027 3.508.680 5.375.146 3.633.403 7.446.524",
+    "period_label": "2027",
+    "period_basis": "calendar",
+    "first_year": "2027",
+    "starts_after_first_year": false,
+    "last_year": "2027",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "3.633.403"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-abea6abd9c81",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2028",
+    "amount": "7977422000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2028,
+    "last_year": 2028,
+    "amount_brl": "7977422000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 45,
+    "quote": "2028 6.688.918 5.414.817 7.977.422 7.876.386",
+    "period_label": "2028",
+    "period_basis": "calendar",
+    "first_year": "2028",
+    "starts_after_first_year": false,
+    "last_year": "2028",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "7.977.422"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "19739-maturity_bucket-0c44f475dc22",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2029-2034",
+    "amount": "27399350000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2029,
+    "last_year": 2034,
+    "amount_brl": "27399350000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 45,
+    "quote": "2029 a 2034 19.417.361 14.891.580 27.399.350 18.330.243",
+    "period_label": "2029 a 2034",
+    "period_basis": "calendar",
+    "first_year": "2029",
+    "starts_after_first_year": false,
+    "last_year": "2034",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "27.399.350"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  }
+ ],
+ "covenants": [
+  {
+   "id": "19739-covenant-7e454ae627d0",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<",
+    "threshold": "4 times"
+   },
+   "pairing": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<",
+    "threshold": "4",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": "Covenant table of Localiza.",
+    "picture_only": false,
+    "page": 50,
+    "quote": "Dívida líquida ajustada (a) / EBITDA ajustado (b) Menor que 4,00 2,25 2,45",
+    "metric": "net_debt_to_ebitda",
+    "metric_as_written": "Dívida líquida ajustada (a) / EBITDA ajustado (b)",
+    "comparator": "<",
+    "threshold": "4,00",
+    "current_level": "2,25",
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "quarterly",
+    "instrument": null,
+    "compliance_status": "complied"
+   },
+   "unscored": {
+    "note": {
+     "A": "Covenant table of Localiza.",
+     "B": "Table of the issuer Localiza.",
+     "took": "A"
+    },
+    "instrument": {
+     "A": null,
+     "B": "empréstimos e financiamentos",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-covenant-b74cecedf37b",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<",
+    "threshold": "4 times"
+   },
+   "pairing": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<",
+    "threshold": "4",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": "Covenant table of Localiza.",
+    "picture_only": false,
+    "page": 50,
+    "quote": "Dívida líquida descontada do saldo de cartão de crédito (c) / EBITDA ajustado (b) Menor que 4,00 2,13 2,36",
+    "metric": "net_debt_to_ebitda",
+    "metric_as_written": "Dívida líquida descontada do saldo de cartão de crédito (c) / EBITDA ajustado (b)",
+    "comparator": "<",
+    "threshold": "4,00",
+    "current_level": "2,13",
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "quarterly",
+    "instrument": null,
+    "compliance_status": "complied"
+   },
+   "unscored": {
+    "note": {
+     "A": "Covenant table of Localiza.",
+     "B": "Table of the issuer Localiza. The name is broken over 2 lines; the quote holds the second one, which has the numbers. Note (c) of page 51 gives this definition to the debentures.",
+     "took": "A"
+    },
+    "quote": {
+     "A": "Dívida líquida descontada do saldo de cartão de crédito (c) / EBITDA ajustado (b) Menor que 4,00 2,13 2,36",
+     "B": "EBITDA ajustado (b) Menor que 4,00 2,13 2,36",
+     "took": "A"
+    },
+    "instrument": {
+     "A": null,
+     "B": "emissões de debêntures da Companhia",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-covenant-cb92cb8a83ad",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "ebitda_to_interest",
+    "comparator": ">",
+    "threshold": "1.5 times"
+   },
+   "pairing": {
+    "metric": "ebitda_to_interest",
+    "comparator": ">",
+    "threshold": "1.5",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": "Covenant table of Localiza.",
+    "picture_only": false,
+    "page": 50,
+    "quote": "EBITDA ajustado (b) / Despesas financeiras líquidas Maior que 1,50 3,04 3,15",
+    "metric": "ebitda_to_interest",
+    "metric_as_written": "EBITDA ajustado (b) / Despesas financeiras líquidas",
+    "comparator": ">",
+    "threshold": "1,50",
+    "current_level": "3,04",
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "quarterly",
+    "instrument": null,
+    "compliance_status": "complied"
+   },
+   "unscored": {
+    "note": {
+     "A": "Covenant table of Localiza.",
+     "B": "Table of the issuer Localiza.",
+     "took": "A"
+    },
+    "instrument": {
+     "A": null,
+     "B": "empréstimos e financiamentos",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-covenant-33848441231b",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<",
+    "threshold": "4 times"
+   },
+   "pairing": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<",
+    "threshold": "4",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": "Covenant table of Localiza Fleet.",
+    "picture_only": false,
+    "page": 51,
+    "quote": "Dívida líquida ajustada (a) / EBITDA ajustado (b) Menor que 4,00 2,10 2,47",
+    "metric": "net_debt_to_ebitda",
+    "metric_as_written": "Dívida líquida ajustada (a) / EBITDA ajustado (b)",
+    "comparator": "<",
+    "threshold": "4,00",
+    "current_level": "2,10",
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "quarterly",
+    "instrument": null,
+    "compliance_status": "complied"
+   },
+   "unscored": {
+    "note": {
+     "A": "Covenant table of Localiza Fleet.",
+     "B": "Table of the issuer Localiza Fleet.",
+     "took": "A"
+    },
+    "instrument": {
+     "A": null,
+     "B": "empréstimos e financiamentos",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-covenant-451c1facd4d8",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<",
+    "threshold": "4 times"
+   },
+   "pairing": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<",
+    "threshold": "4",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": "Covenant table of Localiza Fleet.",
+    "picture_only": false,
+    "page": 51,
+    "quote": "Dívida líquida descontada do saldo de cartão de crédito (c) / EBITDA ajustado (b) Menor que 4,00 2,01 2,43",
+    "metric": "net_debt_to_ebitda",
+    "metric_as_written": "Dívida líquida descontada do saldo de cartão de crédito (c) / EBITDA ajustado (b)",
+    "comparator": "<",
+    "threshold": "4,00",
+    "current_level": "2,01",
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "quarterly",
+    "instrument": null,
+    "compliance_status": "complied"
+   },
+   "unscored": {
+    "note": {
+     "A": "Covenant table of Localiza Fleet.",
+     "B": "Table of the issuer Localiza Fleet. The name is broken over 2 lines; the quote holds the second one, which has the numbers. Note (c) of page 51 gives this definition to the debentures.",
+     "took": "A"
+    },
+    "quote": {
+     "A": "Dívida líquida descontada do saldo de cartão de crédito (c) / EBITDA ajustado (b) Menor que 4,00 2,01 2,43",
+     "B": "EBITDA ajustado (b) Menor que 4,00 2,01 2,43",
+     "took": "A"
+    },
+    "instrument": {
+     "A": null,
+     "B": "emissões de debêntures da Localiza Fleet",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "19739-covenant-d12670befa93",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "ebitda_to_interest",
+    "comparator": ">",
+    "threshold": "1.5 times"
+   },
+   "pairing": {
+    "metric": "ebitda_to_interest",
+    "comparator": ">",
+    "threshold": "1.5",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": "Covenant table of Localiza Fleet.",
+    "picture_only": false,
+    "page": 51,
+    "quote": "EBITDA ajustado (b) / Despesas financeiras líquidas Maior que 1,50 3,20 3,37",
+    "metric": "ebitda_to_interest",
+    "metric_as_written": "EBITDA ajustado (b) / Despesas financeiras líquidas",
+    "comparator": ">",
+    "threshold": "1,50",
+    "current_level": "3,20",
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "quarterly",
+    "instrument": null,
+    "compliance_status": "complied"
+   },
+   "unscored": {
+    "note": {
+     "A": "Covenant table of Localiza Fleet.",
+     "B": "Table of the issuer Localiza Fleet.",
+     "took": "A"
+    },
+    "instrument": {
+     "A": null,
+     "B": "empréstimos e financiamentos",
+     "took": "A"
+    }
+   }
+  }
+ ]
+}
