@@ -133,25 +133,25 @@ def make_readme(winner: dict, scores: dict, ledger: dict, rows: list[dict], fact
         "Written by `python -m src.evalset.final store/benchmark store/final`. Do not edit these files by hand.", "",
         f"The facts are the text run of the winner of the benchmark, {winner['winner']} (`{winner['model']}`): the run",
         "that was scored, built again from its saved replies. No new call was made, because a new run gives other",
-        f"answers. `{LEDGER}` holds the {len(ledger['calls'])} entries of the benchmark ledger that paid these replies,",
-        f"US$ {ledger['total_usd']}. This is not a new spend: do not add it to the cost of the benchmark.", "",
+        f"answers. `{LEDGER}` holds the {len(ledger['calls'])} entries of the benchmark ledger that paid these",
+        f"replies, US$ {ledger['total_usd']}. This is not a new spend: do not add it to the cost of the benchmark.", "",
         "| File | What it is |", "| --- | --- |",
-        f"| `{FACTS}/` | the saved replies (`{RUNS}/`), and the records that the check accepted, 1 file for each table |",
+        f"| `{FACTS}/` | the saved replies (`{RUNS}/`), and the records that the check accepted, 1 file per table |",
         f"| `{WAREHOUSE}` | the DuckDB file, built from `{FACTS}/` |",
         f"| `{QUALITY}` | for each company and table: how good the data is, and when not to trust it |",
         f"| `{LEDGER}` | what the replies cost |", "",
         "Rows: " + ", ".join(f"{table} {count}" for table, count in counts.items()) + ".", "",
         f"## Quality: score {scores['score']}, averages of {scores['companies']} companies", "",
         "| Table | Precision | Recall | F1 |", "| --- | --- | --- | --- |", *measured, "",
-        f"Look at `{QUALITY}` before you use a company. `records` can be more than `pairs` plus `wrong`: a record on the",
-        "set-aside list of the gold is not scored, and a covenant that is printed twice counts once.", "",
+        f"Look at `{QUALITY}` before you use a company. `records` can be more than `pairs` plus `wrong`: a record on",
+        "the set-aside list of the gold is not scored, and a covenant that is printed twice counts once.", "",
         "Do not trust these tables (F1 at or under 0.5, or no gold):", "", *(weak or ["- none"]), "",
         "## Build again", "",
         "`python -m src.evalset.check_rebuild store/final` builds everything again and compares the bytes. Use the",
         "DuckDB version of `requirements.txt`: another version can write other bytes.",
-        "`src/warehouse` changed after the benchmark (the storage setting only), so its git tree is not the one that the",
-        "rule of `docs/BENCHMARK_ROUND1.md` names, and the paid steps of `src.benchmark.run` refuse to start. The scores",
-        "do not read the warehouse, and `check_winner` and `check_cost` still pass.", ""])
+        "`src/warehouse` changed after the benchmark (the storage setting only), so its git tree is not the one that",
+        "the rule of `docs/BENCHMARK_ROUND1.md` names, and the paid steps of `src.benchmark.run` refuse to start. The",
+        "scores do not read the warehouse, and `check_winner` and `check_cost` still pass.", ""])
 
 
 def make(benchmark: Path, out: Path) -> None:

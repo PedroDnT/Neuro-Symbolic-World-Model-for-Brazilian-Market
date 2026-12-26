@@ -4,12 +4,12 @@ Written by `python -m src.evalset.final store/benchmark store/final`. Do not edi
 
 The facts are the text run of the winner of the benchmark, T3 (`meta/muse-ember-1.1`): the run
 that was scored, built again from its saved replies. No new call was made, because a new run gives other
-answers. `ledger.json` holds the 31 entries of the benchmark ledger that paid these replies,
-US$ 0.10587653604. This is not a new spend: do not add it to the cost of the benchmark.
+answers. `ledger.json` holds the 31 entries of the benchmark ledger that paid these
+replies, US$ 0.10587653604. This is not a new spend: do not add it to the cost of the benchmark.
 
 | File | What it is |
 | --- | --- |
-| `facts/` | the saved replies (`runs/`), and the records that the check accepted, 1 file for each table |
+| `facts/` | the saved replies (`runs/`), and the records that the check accepted, 1 file per table |
 | `warehouse.duckdb` | the DuckDB file, built from `facts/` |
 | `quality.csv` | for each company and table: how good the data is, and when not to trust it |
 | `ledger.json` | what the replies cost |
@@ -24,8 +24,8 @@ Rows: company 25, covenant 98, debt_line 532, document 25, extraction_run 25, ma
 | maturity_bucket | 0.926 | 0.972 | 0.943 |
 | covenant | 0.960 | 0.960 | 0.960 |
 
-Look at `quality.csv` before you use a company. `records` can be more than `pairs` plus `wrong`: a record on the
-set-aside list of the gold is not scored, and a covenant that is printed twice counts once.
+Look at `quality.csv` before you use a company. `records` can be more than `pairs` plus `wrong`: a record on
+the set-aside list of the gold is not scored, and a covenant that is printed twice counts once.
 
 Do not trust these tables (F1 at or under 0.5, or no gold):
 
@@ -44,6 +44,6 @@ Do not trust these tables (F1 at or under 0.5, or no gold):
 
 `python -m src.evalset.check_rebuild store/final` builds everything again and compares the bytes. Use the
 DuckDB version of `requirements.txt`: another version can write other bytes.
-`src/warehouse` changed after the benchmark (the storage setting only), so its git tree is not the one that the
-rule of `docs/BENCHMARK_ROUND1.md` names, and the paid steps of `src.benchmark.run` refuse to start. The scores
-do not read the warehouse, and `check_winner` and `check_cost` still pass.
+`src/warehouse` changed after the benchmark (the storage setting only), so its git tree is not the one that
+the rule of `docs/BENCHMARK_ROUND1.md` names, and the paid steps of `src.benchmark.run` refuse to start. The
+scores do not read the warehouse, and `check_winner` and `check_cost` still pass.
