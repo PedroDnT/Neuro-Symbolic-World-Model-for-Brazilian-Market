@@ -1,0 +1,554 @@
+{
+ "run_id": "22187-20261226T172800Z-1e45a2e4",
+ "cd_cvm": 22187,
+ "id_doc": 155241,
+ "model": "mistralai/mistral-5-flash",
+ "reader": "vision",
+ "vision_model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+vision-mistralai/mistral-5-flash+effort-low",
+ "started_at": "2026-12-26T17:28:00Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "31": "89c7a5f50527ee9e3ffaf427c0237f5df212e8148ebc7baa5546d2ecc7ccee7c",
+  "32": "86a59cb59bf0605133f5f1471202379ffec6e0fb30ad303527f1185031f1da8e",
+  "33": "d42360fede4ac217de7c88cff44ca50d780d836bfc83d5884242df619d2800d7",
+  "34": "692dc83204ac66181764685eac55ba0b7717db56934b60a563abc204fd8e0898",
+  "35": "33058e86e4e93b97dbe9c3785cafabe3d01b3e99fab821fbcbb3280e6d39308e",
+  "36": "302ee5964cebcb8f8dba13e0ba02a75cb4e2ac77d3123734900361d8a4a57c08",
+  "37": "7db73a7ddc64a1d778df744f6fe63f87ee298109527ea3102fac2ba680ebac30",
+  "38": "ab696b31a7024e13b2e940c3f88e104671a97d682bfe017771daaffb85c719be",
+  "39": "f2ae8b925eb9f56f9bab035f1486634d05642d7258638eaa4c6dc1091d62851d",
+  "52": "6f2df0e6b8a7332c4e6b201f911d98fde5e473612e7a6b80499c0de0e82bea02",
+  "53": "5ed8533bfdab34222ceff00cee7a8beb10a18d63f5358ba83e96c4af0779f57f"
+ },
+ "calls": [
+  {
+   "method": "to_markdown",
+   "page": 31,
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": "PRIO\n\n**Notas Explicativas às demonstrações financeiras**  \n**31 de dezembro de 2025**  \n*(Em milhares de reais, exceto quando indicado de outra forma)*\n\n| | | | | |\n|---|---:|---:|---:|---:|\n| Provisão de Bônus | 103.121 | 8.720 | 454.233 | 228.003 |\n| Encargos | 197 | 112 | 7.572 | 1.672 |\n| Férias/ 13º salário | 143 | 103 | 34.235 | 22.500 |\n| | 103.461 | 8.935 | 496.056 | 252.270 |\n\n## 12. Tributos e contribuições sociais a pagar\n\n| | Controladora<br>31/12/2025 | Controladora<br>31/12/2024 | Consolidado<br>31/12/2025 | Consolidado<br>31/12/2024 |\n|---|---:|---:|---:|---:|\n| IRPJ e CSLL a pagar | - | - | 99.999 | 502.772 |\n| Royalties e Participação Especial | - | - | 225.851 | 182.570 |\n| IRRF sobre serviços | 237 | 123 | 57.663 | 59.766 |\n| IRRF sobre JCP | - | - | - | 34.391 |\n| PIS/COFINS/CSLL | 68 | 12 | 6.392 | 13.731 |\n| INSS | - | - | 4.035 | 4.221 |\n| ICMS | - | - | 6.742 | 30.970 |\n| Outros | 49 | 32 | 1.191 | 1.864 |\n| | 354 | 167 | 401.873 | 830.285 |\n\n## 13. Empréstimos e financiamentos\n\n| | | 31/12/2024 | Adições<br>Principal | Adições<br>Juros | Pagamentos<br>Principal | Pagamentos<br>Juros | Apropriação | Variação Cambial | Ajuste de Conversão | 31/12/2025 | Marcação a mercado |\n|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n| Citibank | (i) | 1.567.921 | 283.305 | 102.112 | (43.020) | (50.633) | - | - | (182.176) | 1.677.509 | - |\n| BTG | (ii) | 1.878.843 | 566.610 | 130.419 | (27.939) | (101.069) | - | - | (225.072) | 2.221.792 | - |\n| Itaú | (iii) | 1.260.040 | 1.547.313 | 93.460 | (902.161) | (54.494) | - | - | (148.959) | 1.795.199 | - |\n| Safra | (iv) | 317.299 | 141.653 | 23.343 | - | (19.702) | - | - | (38.941) | 423.652 | - |\n| Santander | (v) | 943.552 | 1.678.100 | 71.626 | (890.559) | (35.081) | - | - | (106.979) | 1.660.659 | - |\n| Bank of China | (vi) | 218.435 | 84.992 | 14.502 | (2.925) | (11.428) | - | - | (26.745) | 276.831 | - |\n| HSBC | (vii) | 1.264.967 | 283.305 | 80.362 | - | (77.344) | - | - | (150.181) | 1.401.109 | - |\n| Bradesco | (viii) | 622.223 | - | 34.007 | (8.405) | (25.617) | - | - | (69.309) | 552.899 | - |\n| JP Morgan | (ix) | 155.010 | 411.428 | 12.656 | - | - | - | - | (16.101) | 562.993 | - |\n| Morgan Stanley | (x) | - | 283.305 | 11.594 | - | (8.583) | - | - | (8.278) | 278.038 | - |\n| ABC | (xi) | - | 169.983 | 5.941 | - | (5.558) | - | - | (4.921) | 165.445 | - |\n| Sumitomo Mitsui | (xii) | - | 817.320 | 23.582 | - | - | - | - | 8.410 | 849.312 | - |\n| Bond | (xiv) | 3.728.655 | 3.733.660 | 228.525 | (2.373.004) | (180.006) | - | - | (300.232) | 4.837.598 | - |\n| Gastos com captação - Bond | * | (20.868) | (86.386) | - | - | - | 11.281 | - | 799 | (95.174) | - |\n| Subtotal Empréstimos sem swap e Bond | | 11.936.077 | 9.914.588 | 832.129 | (4.248.013) | (569.515) | 11.281 | - | (1.268.685) | 16.607.862 | - |\n| XP S/A | (xiii) | - | 530.100 | 21.775 | - | - | - | (20.871) | - | 531.004 | - |\n| Contratos de Swap - Ativo | | - | (530.100) | (21.775) | - | - | - | 20871 | - | (531.004) | (11.292) |\n| Contratos de Swap - Passivo | | - | 530.100 | 9.376 | - | - | - | - | 20.282 | 559.758 | 22.319 |\n| Subtotal Empréstimos com swap | | - | 530.100 | 9.376 | - | - | - | - | 20.282 | 559.758 | 11.027 |\n| Total | | 11.936.077 | 10.444.688 | 841.505 | (4.248.013) | (569.515) | 11.281 | - | (1.248.403) | 17.167.620 | 11.027 |\n| Circulante | | 116.157 | | | | | | | | 1.253.614 | |\n| Não Circulante | | 11.819.920 | | | | | | | | 15.914.006 | |\n\n\\* Custos com bancos, advogados e consultores para a emissão do BOND, apropriado pela data de vigência dos instrumentos.\n\nOs juros pagos são apresentados como atividade de financiamento na demonstração do fluxo de caixa.\n\n(i) Em dezembro de 2023, a Petro Rio Jaguar contratou uma Nota de Crédito à Exportação (“NCE”) junto ao Banco Citibank no valor de US$ 50 milhões (R$ 242.065), com vencimento em 3 anos e amortização anual a partir do 2º ano, taxa de TERM SOFR+2,30% a.a. com pagamentos trimestrais de juros. Em maio de 2025, a Companhia celebrou aditamento contratual para prorrogar o vencimento final da NCE de dezembro de 2026 para maio de\n\n69",
+   "cost_usd": "0.00139622076",
+   "cost_basis": "reported",
+   "input_tokens": 2441,
+   "output_tokens": 5022
+  },
+  {
+   "method": "to_markdown",
+   "page": 32,
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": "PRIO\n\n**Notas Explicativas às demonstrações financeiras**  \n**31 de dezembro de 2025**  \n*(Em milhares de reais, exceto quando indicado de outra forma)*\n\n2028. Na mesma ocasião, os pagamentos de juros foram ajustados para ocorrer nas mesmas datas das amortizações de principal, em substituição à periodicidade trimestral anteriormente vigente. As demais condições contratuais foram mantidas inalteradas.\n\nEm julho de 2024, a Petro Rio Jaguar contratou uma Nota de Crédito à Exportação (“NCE”) junto ao Banco Citibank no valor de US$ 200 milhões (R$ 1.132.420), com amortização total no vencimento, taxa de TERM SOFR+2,30% a.a. com pagamentos trimestrais de juros e vencimento final em 36 meses.\n\nEm junho de 2025, a Prio Tigris contratou uma Nota de Crédito à Exportação (“NCE”) junto ao Banco Citibank no valor de US$ 50 milhões (R$ 283.305), com vencimento em 3 anos e amortização anual a partir do 2º ano, taxa de TERM SOFR+2,50% a.a. com pagamentos trimestrais de juros e vencimento final em 36 meses.\n\n(ii) Em agosto de 2024, a Petro Rio Jaguar contratou um Adiantamento sobre Contrato de Câmbio (“ACC”) com o BTG no valor de US$ 300 milhões (R$ 1.696.860), com amortização total no vencimento, taxa de TERM SOFR+2,35% a.a. com pagamentos trimestrais de juros e vencimento final em 24 meses. Em maio de 2025, a Companhia celebrou aditamento contratual para prorrogar o vencimento final da operação para maio de 2027 e alterar a taxa de juros para 6,31% a.a. As demais condições contratuais foram mantidas inalteradas.\n\nEm maio de 2025, a Prio Forte contratou um Adiantamento sobre Contrato de Câmbio (“ACC”) com o BTG no valor de US$ 100 milhões (R$ 566.610), com amortização total no vencimento, taxa de 6,31% a.a. com pagamentos trimestrais de juros e vencimento final em 24 meses.\n\n(iii) Em julho de 2024, a Petro Rio Jaguar contratou um Pré-Pagamento de Exportação (“PPE”) junto ao Banco Itaú no valor de US$ 200 milhões (R$ 1.132.420), com vencimento em 3 anos e amortização anual a partir do 2º ano, taxa de TERM SOFR+2,30% a.a. com pagamentos trimestrais de juros e vencimento final em 36 meses. Em maio de 2025, a PRIO Forte celebrou aditamento contratual para realizar o pré-pagamento de US$ 150 milhões. Na mesma ocasião, a Companhia prorrogou o vencimento final do PPE para maio de 2028 com amortizações anuais a partir de 2027 e alterou a taxa de juros para TERM SOFR + 2,40% a.a.\n\nEm maio de 2025, a Prio Forte contratou um Pré-Pagamento de Exportação (“PPE”) junto ao Banco Itaú no valor de US$ 150 milhões (R$ 849.915), com vencimento em 3 anos e amortização anual a partir do 2º ano, taxa de TERM SOFR+2,20% a.a. com pagamentos trimestrais de juros e vencimento final em 36 meses.\n\nEm junho de 2025, a Prio Tigris contratou um Pré-Pagamento de Exportação (“PPE”) junto ao Banco Itaú no valor de US$ 75 milhões (R$ 424.958), com vencimento em 3 anos e amortização anual a partir do 2º ano, taxa de TERM SOFR+2,42% a.a. com pagamentos trimestrais de juros e vencimento final em 36 meses.\n\nEm setembro de 2025, a Prio Tigris contratou um Pré-Pagamento de Exportação (“PPE”) junto ao Banco Itaú no valor de US$ 50 milhões (R$ 272.440), com vencimento em 3 anos e amortização semestral a partir do 2º ano, taxa de TERM SOFR+2,47% a.a. com pagamentos trimestrais de juros.\n\n70",
+   "cost_usd": "0.00067938156",
+   "cost_basis": "reported",
+   "input_tokens": 2441,
+   "output_tokens": 2005
+  },
+  {
+   "method": "to_markdown",
+   "page": 33,
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": "PRIO\n\n**Notas Explicativas às demonstrações financeiras**  \n**31 de dezembro de 2025**  \n*(Em milhares de reais, exceto quando indicado de outra forma)*\n\n(iv) Em agosto de 2024, a Petro Rio Jaguar contratou um Pré-Pagamento de Exportação (“PPE”) junto ao Banco Safra no valor de US$ 50 milhões (R$ 282.810), com vencimento em 3 anos e amortização semestral a partir do 18º mês, taxa de TERM SOFR+2,40% a.a. com pagamentos semestrais de juros.\n\nEm junho de 2025, a Prio Tigris contratou dois Adiantamentos sobre Contratos de Câmbio (“ACC”) junto ao Banco Safra no valor de US$ 25 milhões (R$ 141.653), com vencimento em 3 anos e amortização anual a partir do 2º ano, taxa de 6,40% a.a. com pagamentos anuais de juros a partir do 2º ano e vencimento final em 26 meses.\n\n(v) Em julho de 2024, a Petro Rio Jaguar contratou um Pré-Pagamento de Exportação (“PPE”) junto ao Banco Santander no valor de US$ 150 milhões (R$ 849.315), com amortização total no vencimento, taxa de TERM SOFR+2,11% a.a. com pagamentos trimestrais de juros e vencimento final em 24 meses. Em junho de 2025, a Companhia realizou o pré-pagamento da totalidade do PPE junto ao Banco Santander.\n\nEm junho de 2025, a Prio Forte contratou um Pré-Pagamento de Exportação (“PPE”) junto ao Banco Santander no valor de US$ 200 milhões (R$ 1.133.220), com vencimento em 3 anos e amortização anual a partir do 2º ano, taxa de TERM SOFR+2,20% a.a. com pagamentos semestrais de juros e vencimento final em 36 meses.\n\nEm setembro de 2025, a Prio Tigris contratou um Pré-Pagamento de Exportação (“PPE”) junto ao Banco Santander no valor de US$ 100 milhões (R$ 544.880), com vencimento em 3 anos e amortização semestral a partir do 2º ano, taxa de TERM SOFR+2,30% a.a. com pagamentos semestrais de juros.\n\n(vi) Em agosto de 2024, a Petro Rio Jaguar contratou um Pré-Pagamento de Exportação (“PPE”) junto ao Banco da China no valor de US$ 35 milhões (R$ 197.967), com vencimento em 4 anos e amortização anual a partir do 3º ano, taxa de 5,90% com pagamentos trimestrais de juros.\n\nEm junho de 2025, a Prio Forte contratou um Pré-Pagamento de Exportação (“PPE”) junto ao Banco da China no valor de US$ 15 milhões (R$ 84.992), com vencimento em 4 anos e amortização anual a partir do 3º ano, taxa de TERM SOFR+2,60% a.a. com pagamentos trimestrais de juros e vencimento final em 48 meses.\n\n(vii) Em agosto de 2024, a Petro Rio Jaguar contratou um Pré-Pagamento de Exportação (“PPE”) junto ao Banco HSBC no valor de US$ 100 milhões (R$ 565.620), com amortização total no vencimento, taxa de TERM SOFR+1,60% a.a. com pagamentos semestrais de juros e vencimento final em 21 meses. Em junho de 2025, a Companhia celebrou aditamento contratual para prorrogar o vencimento final do PPE de maio de 2026 para janeiro de 2028, mantendo as demais condições contratuais inalteradas.\n\nAdicionalmente, em setembro de 2024, a Petro Rio Jaguar contratou um Pré-Pagamento de Exportação (“PPE”) junto ao Banco HSBC no valor de US$ 100 milhões (R$ 544.810), com amortização total no vencimento, taxa de TERM SOFR+2,00% a.a. com pagamentos semestrais de juros e vencimento final em 20 meses. Em maio de 2025, a Companhia celebrou aditamento contratual para prorrogar o vencimento final do PPE para janeiro de 2028. Na mesma ocasião, a Companhia realizou nova captação no valor de US$ 50 milhões\n\n71",
+   "cost_usd": "0.00068983596",
+   "cost_basis": "reported",
+   "input_tokens": 2441,
+   "output_tokens": 2049
+  },
+  {
+   "method": "to_markdown",
+   "page": 34,
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": "PRIO\n\n**Notas Explicativas às demonstrações financeiras**  \n**31 de dezembro de 2025**  \n*(Em milhares de reais, exceto quando indicado de outra forma)*\n\n(R$ 283.305), formalizada como aditivo ao instrumento original, mantendo-se inalteradas as demais disposições contratuais, com vencimiento final também em janeiro de 2028.\n\n(viii) Em setembro de 2024, a Prio Bravo contratou um Pré-Pagamento de Exportação (“PPE”) junto ao Banco Bradesco no valor de US$ 100 milhões (R$ 544.810), com amortização total no vencimiento, taxa de 6,00% a.a. com pagamentos trimestrais de juros e vencimiento final em 36 meses.\n\n(ix) Em dezembro de 2024, a Prio Forte contratou um Adiantamento sobre Contrato de Câmbio (“ACC”) com o J.P Morgan no valor de US$ 25 milhões (R$ 154.808), com amortização de juros e principal no vencimiento, taxa de 5,90% a.a. e vencimiento final em 25 meses.\n\nEm junho de 2025, a PRIO Tigris contratou um Adiantamento sobre Contrato de Câmbio (“ACC”) com o J.P Morgan no valor de US$ 25 milhões (R$ 141.653), com amortização de juros e principal no vencimiento, taxa de 5,60% a.a. e vencimiento final em 24 meses.\n\nEm dezembro de 2025, a PRIO Tigris contratou um Adiantamento sobre Contrato de Câmbio (“ACC”) com o J.P Morgan no valor de US$ 50 milhões (R$ 269.775), com amortização de juros e principal no vencimiento, taxa de 5,55% a.a. e vencimiento final em 24 meses.\n\n(x) Em abril de 2025, a Prio Forte contratou um Pré-Pagamento de Exportação (“PPE”) com o Banco Morgan Stanley no valor de US$ 50 milhões (R$ 283.305), com amortização total no vencimiento, taxa de SOFRRATE+1,90% a.a. com pagamentos trimestrais de juros e vencimiento final em 36 meses.\n\n(xi) Em junho de 2025, a Prio Tigris contratou um Adiantamento sobre Contrato de Câmbio (“ACC”) com o Banco ABC no valor de US$ 30 milhões (R$ 169.983), com amortização total no vencimiento, taxa de TERM SOFR+2,55% a.a. com pagamentos semestrais de juros e vencimiento final em 24 meses.\n\n(xii) Em setembro de 2025, a PRIO Tigris contratou um Pré-Pagamento de Exportação (“PPE”) com o Sumitomo Mitsui Bank no valor de US$ 150 milhões (R$ 817.320), com amortização total no vencimiento, taxa de TERM SOFR+2,50% a.a com pagamentos semestrais de juros e vencimiento final em 36 meses.\n\n(xiii) Em setembro de 2025, a PRIO Tigris contratou uma Nota De Crédito à Exportação (“NCE”) junto ao Banco XP S/A no valor de R$ 530.100 (equivalente a US$ 100 milhões na data de contratação), com amortização total no vencimiento, taxa de CDI+0,85% a.a. com pagamentos semestrais de juros e vencimiento final em 36 meses. Na mesma data, a Companhia contratou swaps (instrumentos derivativos) com o objetivo de dolarizar a emissão. Dessa forma, a NCE em conjunto com os instrumentos derivativos resultará em um custo dolarizado de 6,23% ao ano.\n\nA Companhia designou esse empréstimo como item protegido e os contratos de swap como instrumentos de proteção, e decidiu pela contabilização de hedge (*hedge accounting*), conforme CPC 48, item 6.4.1, como hedge de fluxo de caixa. Por terem sido contratados com prazos e taxas idênticas, a efectividad da operação é de 100%, sem risco de desencasamento quanto aos valores praticados na liquidação de cada parcela de juros ou do principal.\n\n72",
+   "cost_usd": "0.00069720156",
+   "cost_basis": "reported",
+   "input_tokens": 2441,
+   "output_tokens": 2080
+  },
+  {
+   "method": "to_markdown",
+   "page": 35,
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": "PRIO\n\n**Notas Explicativas às demonstrações financeiras**  \n**31 de dezembro de 2025**  \n*(Em milhares de reais, exceto quando indicado de outra forma)*\n\nO hedge de fluxo de caixa deve contabilizar o ajuste ao valor justo (ou marcação a mercado) dos instrumentos de proteção no patrimônio líquido, em outros resultados abrangentes. Este montante representa o quanto seria pago e transferido para o resultado em caso de antecipação da liquidação dos contratos de swap. Até dezembro de 2025, o valor registrado no Patrimônio Líquido soma R$ 11.027 (US$ 2.003 mil), em contrapartida ao passivo de marcação a mercado. O valor registrado no Patrimônio Líquido está apresentado líquido de imposto de renda e contribuição social diferidos, no montante de R$ 3.749.\n\n(xiv) A Companhia emitiu em 09 de junho de 2021 uma dívida no mercado de capitais internacional no valor de US$ 600 milhões (R$ 3.348.300) ao custo de 6,125% a.a. e prazo final de 5 anos, com opção de recompra a partir do 3º ano. A amortização do principal será realizada no vencimento, 09 de junho de 2026, enquanto a amortização dos juros é semestral, tendo sido a sua primeira amortização realizada em dezembro de 2021. Adicionalmente, este contrato possui obrigações não financeiras divulgadas no prospecto que são acompanhadas trimestralmente e encontram-se plenamente atendidas e possui duas garantias registradas em relação ao FPSO Bravo e FPSO Frade.\n\nAdicionalmente, em 15 de outubro de 2025, a Companhia emitiu uma dívida no mercado de capitais internacional no valor de US$ 700 milhões (R$ 3. 733.660) ao custo de 6,75% a.a. e prazo final de 5 anos, com opção de recompra a partir do 2º ano. A amortização do principal será realizada no vencimento, 15 de outubro de 2030, enquanto a amortização dos juros é semestral. Este contrato possui obrigações não financeiras que são acompanhadas trimestralmente e encontram-se plenamente atendidas.\n\nOs recursos líquidos obtidos foram destinados à oferta pública dos bonds emitidos anteriormente pela Companhia com vencimento em 2026, lançada em 1º de outubro de 2025. A oferta expirou em 7 de outubro de 2025 e resultou na recompra de aproximadamente 71,88% do valor total em circulação destes bonds, totalizando US$ 431,3 milhões (R$ 2.327.079). O pagamento aos detentores que aderiram à oferta foi realizado em 14 de outubro de 2025.\n\nOs contratos firmados com os bancos Citibank (i), BTG (ii), Itaú (iii), Safra (iv), Santander (v), Banco da China (vi), HSBC (vii), JP Morgan (ix), ABC (xi), Morgan Stanley (x), Sumitomo Mitsui (xii) e a dívida emitida no mercado de capitais internacional (xiv) possuem cláusulas de covenants financeiros atrelaros ao índice de alavancagem. O índice é calculado por meio da divisão da dívida líquida do período pelo EBITDA Ajustado dos últimos 12 meses (EBTIDA menos a linha de outras receitas e despesas).\n\nO limite máximo do índice é 2,5x e eventual descumprimento deste índice resulta em restrição na tomada de novas dívidas. A medição desse índice é realizada trimestralmente e em 31 de dezembro de 2025, e nas medições realizadas nos períodos anteriores, o indicador calculado ficou abaixo do limite estabelecido, atendendo as cláusulas dos contratos.\n\n14. Debêntures locais (inclui swaps de conversão)\n\nEm 24 de agosto de 2022 ocorreu a liquidação da primeira emissão de debêntures simples, não conversíveis em ações, em duas séries, da espécie quirografária, com garantia\n\n73",
+   "cost_usd": "0.00067510476",
+   "cost_basis": "reported",
+   "input_tokens": 2441,
+   "output_tokens": 1987
+  },
+  {
+   "method": "to_markdown",
+   "page": 36,
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": "PRIO\n\n**Notas Explicativas às demonstrações financeiras**  \n**31 de dezembro de 2025**  \n*(Em milhares de reais, exceto quando indicado de outra forma)*\n\nfidejussória adicional da Jaguar, no valor total de R$ 2.000.000 na data de sua emissão, a qual foi objeto de oferta pública com esforços restritos de distribuição, realizada nos termos da Instrução CVM 476, tendo sido 1.500.000 (um milhão e quinhentas mil) Debêntures emitidas na Primeira Série, com vencimento em 15 de agosto de 2032; e 500.000 (quinhentas mil) Debêntures emitidas na Segunda Série, com vencimento em 15 de agosto de 2027.\n\nAs Debêntures da Primeira Série terão juros de IPCA+ 7,41% ao ano, e as Debêntures da Segunda Série são corrigidos por juros de 100% da Taxa DI, acrescentado de spread de 2,05% ao ano. As duas séries têm vencimiento semestral para os juros, sendo as datas para pagamento em 15 de fevereiro e 15 de agosto.\n\nNa mesma data, a Jaguar contratou instrumentos derivativos (contratos de swap) destinados a cobrir os riscos de exposições cambiais das debêntures, emitidas no Brasil, em reais, e a volatilidade dos indexadores das debêntures, IPCA e CDI.\n\nEstes contratos de swap, que foram contratados com os prazos e taxas de juros idênticos às debêntures de Primeira e Segunda séries, trocam, de forma prática, os valores em reais e as taxas de juros de IPCA+7,41% a.a. e CDI+2,05% a.a., respectivamente, em uma dívida em dólar com taxa pré-fixada de 6,79% a.a.\n\nEm 29 de fevereiro de 2024 ocorreu a liquidação da segunda emissão de debêntures simples, não conversíveis em ações, em duas séries, da espécie quirografária, com garantia fidejussória adicional da Jaguar, no valor total de R$2.000.000 na data de sua emissão, tendo sido 800.0000 (oitocentas mil) Debêntures emitidas na Primeira Série, com vencimento em 15 de fevereiro de 2029; e 1.200.000 (um milhão e duzentas mil) Debêntures emitidas na Segunda Série, com vencimento em 15 de fevereiro de 2034.\n\nAs Debêntures da Primeira Série serão remuneradas com base em juros prefixados correspondentes a 11,1155% a.a. e as Debêntures da Segunda Série serão atualizadas pela variação do IPCA e remuneradas com base em juros prefixados correspondentes a 6,4662% a.a.\n\nNa mesma data, a Jaguar contratou instrumentos derivativos (contratos de swap) com o objetivo de dolarizar a emissão. Desta forma, a emissão em conjunto com os instrumentos derivativos resultará em um custo médio dolarizado de 6,14% ao ano.\n\nEm 15 de abril de 2024 a Companhia liquidou a terceira emissão de debêntures simples, não conversíveis em ações, em duas séries, da espécie quirografária, com garantia fidejussória adicional da Jaguar, no valor total de R$ 1.300.000 na data de sua emissão, sendo 520.000 (quinhentas e vinte mil) Debêntures emitidas na Primeira Série, com vencimento em 15 de abril de 2029 e remuneradas com base em juros prefixados correspondentes a 11,0121% a.a; e 780.000 (setecentas e oitenta mil) Debêntures emitidas na Segunda Série, com vencimento em 15 de abril de 2034 e atualizadas pela variação do IPCA e remuneradas com base em juros prefixados correspondentes a 6,5102% a.a. Os instrumentos derivativos contratados para proteger essas debêntures seguem as mesmas características da segunda emissão resultando em um custo médio dolarizado de 6,14% ao ano.\n\n74",
+   "cost_usd": "0.00069981516",
+   "cost_basis": "reported",
+   "input_tokens": 2441,
+   "output_tokens": 2091
+  },
+  {
+   "method": "to_markdown",
+   "page": 37,
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": "PRIO\n\n**Notas Explicativas às demonstrações financeiras**  \n**31 de dezembro de 2025**  \n*(Em milhares de reais, exceto quando indicado de outra forma)*\n\nEm 28 de fevereiro de 2025, a Companhia liquidou a quinta emissão de debêntures simples, não conversíveis em ações, em duas séries, da espécie quirografária, com garantia adicional fidejussória adicional da Forte, no valor total de R$ 1.200.000 na data de sua emissão, sendo R$ 800.000 (oitocentos mil) Debêntures emitidas na Primeira Série, com vencimento em 20 de fevereiro de 2030 e atualizadas pela variação do CDI acrescida exponencialmente de sobretaxa de 1,20% a.a. e R$ 400.000 (quatrocentas mil) Debêntures emitidas na Segunda Série, com vencimento em 20 de fevereiro de 2032 e atualizadas pela variação do CDI acrescida de sobretaxa de 1,35% a.a. Na mesma data, a Forte contratou instrumentos derivativos (contratos de swap) com o objetivo de dolarizar a emissão. Desta forma, a emissão, em conjunto com os instrumentos derivativos, resultará em um custo médio dolarizado de 6,78% ao ano.\n\nEm 16 de julho de 2025, a Companhia liquidou a sexta emissão de debêntures simples, não conversíveis em ações, em duas séries, da espécie quirografária, com garantia adicional fidejussória adicional da Forte, no valor total de R$ 3.000.000 na data de sua emissão, sendo R$ 2.000.000 (dois milhões) Debêntures emitidas na Primeira Série, com vencimento em 15 de julho de 2030 e atualizadas pela variação do CDI acrescida exponencialmente de sobretaxa de 1,45% a.a. e R$ 1.000.000 (um milhão) Debêntures emitidas na Segunda Série, com vencimento em 15 de julho de 2032 e atualizadas pela variação do CDI acrescida de sobretaxa de 1,60% a.a. Na mesma data, a Forte contratou instrumentos derivativos (contratos de swap) com o objetivo de dolarizar a emissão. Desta forma, a emissão, em conjunto com os instrumentos derivativos, resultará em um custo médio dolarizado de 6,59% ao ano.\n\nA Companhia designou as debêntures como itens protegidos, e os contratos de swap como instrumentos de proteção, e decidiu pela contabilização de hedge (*hedge accounting*), conforme CPC 48/ IFRS 9, item 6.4.1, como hedge de fluxo de caixa. Por terem sido contratados com prazos e taxas idênticas, a efetividade da operação é de 100%, sem risco de descasamento quanto aos valores praticados na liquidação de cada parcela de juros ou do principal.\n\nO hedge de fluxo de caixa deve contabilizar o ajuste ao valor justo (ou marcação a mercado) dos instrumentos de proteção no patrimônio líquido, em outros resultados abrangentes. Este montante representa o quanto seria pago e transferido para o resultado em caso de antecipação da liquidação dos contratos de swap. Até dezembro de 2025, o valor registrado no Patrimônio Líquido soma R$ 671.595 (US$ 122.055 mil), em contrapartida ao passivo de marcação a mercado sendo R$ 811.648 referente à variação do valor de mercado no ano de 2025. O valor registrado no Patrimônio Líquido está apresentado líquido de imposto de renda e contribuição social diferidos, no montante de R$ 228.342.\n\nAdicionalmente, os gastos para a emissão das debêntures foram capitalizados, e serão alocados ao resultado de acordo com o prazo de vencimento das debêntures. O saldo em 31 de dezembro de 2025 é de R$ 187.466 (US$ 29.230 mil).\n\nA seguir estão demonstradas as movimentações das debêntures e swaps atrelarados, incluindo a marcação a mercado:\n\n| | Adições | | Pagamentos | | Variação | Ajuste de | | Marcação a | |\n|---|---|---|---|---|---|---|---|---|---|\n| 31/12/2024 | Principal | Juros | Juros | Aprociação | Cambial | Conversão | 31/12/2025 | mercado | 31/12/2025 |\n\n75",
+   "cost_usd": "0.00091436796",
+   "cost_basis": "reported",
+   "input_tokens": 2441,
+   "output_tokens": 2994
+  },
+  {
+   "method": "to_markdown",
+   "page": 38,
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": "PRIO\n\n# Notas Explicativas às demonstrações financeiras\n## 31 de dezembro de 2025\n*(Em milhares de reais, exceto quando indicado de outra forma)*\n\n|  |  |  |  |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Debentures | 5.680.732 | 4.200.000 | 969.178 | (555.306) | - | (319.629) | - | 9.974.975 | - | 9.974.975 |\n| Contratos de Swap - Ativo | (5.680.732) | (4.200.000) | (969.178) | 555.306 | - | 319.629 | - | (9.974.975) | 8.598 | (9.966.377) |\n| Contratos de Swap - Passivo | 6.617.552 | 4.200.000 | 503.400 | (301.069) | - | - | (889.220) | 10.130.663 | 662.997 | 10.793.660 |\n| Gastos com captação * | (151.681) | (15.852) | - | - | 23.655 | - | (43.588) | (187.466) | - | (187.466) |\n| Total | 6.465.871 | 4.184.148 | 503.400 | (301.069) | 23.655 | - | (932.808) | 9.943.197 | 671.595 | 10.614.792 |\n| Circulante | 133.066 |  |  |  |  |  |  | 220.444 | - | 220.444 |\n| Não Circulante | 6.332.805 |  |  |  |  |  |  | 9.722.753 | 671.595 | 10.394.348 |\n\n\\* Custos com bancos, advogados e consultores para a emissão das debêntures apropriado pela data de vigência dos instrumentos.\n\nOs juros pagos são apresentados como atividade de financiamento na demonstração do fluxo de caixa.\n\nAs debêntures possuem cláusula de covenants financeiros atrelados ao índice de alavancagem. O índice é calculado por meio da divisão da dívida líquida do período pelo EBTIDA Ajustado dos últimos 12 meses (EBTIDA menos a linha de outras receitas e despesas). O limite máximo do índice é 2,5x, entretanto, eventual descumprimento deste índice resulta em restrição na tomada de novas dívidas.\n\nA medição desse índice é realizada trimestralmente e em 31 de dezembro de 2025 e nas medições realizadas nos períodos anteriores, o indicador calculado ficou abaixo do limite estabelecido, atendendo à cláusula do contrato. Adicionalmente, estes contratos possuem obrigações não financeiras divulgadas no prospecto que são acompanhadas trimestralmente e encontram-se plenamente atendidas.\n\n## 15. Operações de Arrendamento (IFRS16/ CPC06 – R2)\n\nOs ativos de direito de uso representam os seguintes ativos subjacentes:\n\n| Ativos de direito de uso | Custo | Depreciação | Ajuste de conversão | Saldo |\n|---|---:|---:|---:|---:|\n| Embarcações de Apoio | 218.986 | (85.124) | 8.275 | 142.137 |\n| Helicópteros | 701.123 | (347.976) | 16.992 | 370.139 |\n| Edificações/Bases de Apoio | 88.384 | (35.580) | 2.843 | 55.647 |\n| Equipamentos | 72.406 | (35.872) | 5.943 | 42.477 |\n| Total | 1.080.899 | (504.552) | 34.053 | 610.400 |\n\nPara calcular o montante do custo foram considerados os prazos contratuais, bem como a taxa de desconto. Essa taxa é mantida até o fim dos contratos, exceto se houver alteração do prazo destes, quando é atualizado à taxa incremental na data de alteração.\n\nNo primeiro trimestre de 2025, houve a substituição de dois contratos – um de helicóptero e outro de embarcação, com o encerramento antecipado dos contratos anteriores. O contrato de helicóptero atende o Cluster Tubarão Martelo e Polvo e é descontado à taxa de 5,44% para a parcela em dólar. Já o contrato de embarcação atenderá os campos de Albacora Leste, Frade e o Cluster Tubarão Martelo e Polvo, sendo descontado à taxa de 5,39%, 5,81% e 5,49%, respectivamente, para a parcela em dólar.\n\nAdicionalmente, no quarto trimestre de 2025, houve a inclusão de três contratos – um de helicóptero e dois de embarcação que atenderão ao Campo de Peregrino. O contrato de helicóptero é descontado à taxa de 6,37% para a parcela em dólar e 14,15% para a parcela em reais. Já o contrato de embarcação é descontado à taxa de 6,37% para a parcela em\n\n76",
+   "cost_usd": "0.00083572236",
+   "cost_basis": "reported",
+   "input_tokens": 2441,
+   "output_tokens": 2663
+  },
+  {
+   "method": "to_markdown",
+   "page": 39,
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": "PRIO\n\nNotas Explicativas às demonstrações financeiras  \n31 de dezembro de 2025  \n(Em milhares de reais, exceto quando indicado de outra forma)\n\ndólar e 14,17% para a parcela em reais. Com o aumento da vida útil mencionado na nota 2, os contratos foram calculados até março de 2034.\n\nEm Decorrencia da inclusão dos novos contratos mencionados anteriormente e dos contratos encerrados antecipadamente no exercício, o ativo reduziu em R$ 1.197.408, o passivo reduziu em R$ 1.376.153 e a diferença foi registrada no resultado, na linha de outras receitas e despesas operacionais..\n\nOs efeitos apresentados no exercício foram:\n\n|  | Ativo | Passivo |\n|---|---:|---:|\n| Saldo em 31 de dezembro de 2024 | 2.421.249 | (2.548.486) |\n| Adições/(Reversões) | (1.197.408) | 1.376.153 |\n| Atualização cambial | - | (21.232) |\n| Atualização monetária | - | (50.005) |\n| Pagamentos efetuados | - | 319.415 |\n| Depreciação | (293.368) | - |\n| Ajuste de conversão | (320.073) | 279.301 |\n| Saldo em 31 de dezembro de 2025 | 610.400 | (644.854) |\n| Circulante | - | (299.266) |\n| Não Circulante | 610.400 | (345.588) |\n\n| Maturidade dos contratos |  | Pis/Cofins |\n|---|---:|---:|\n| Vencimento das prestações | Valor R$ | Valor R$ |\n| 2026 | (407.958) | 37.736 |\n| 2027 | (219.157) | 20.272 |\n| 2028 | (153.389) | 14.188 |\n| 2029 | (13.596) | 1.258 |\n| Valores não descontados | (794.100) | 73.454 |\n| Juros embutidos | 149.246 |  |\n| Saldo passivo arrendamento | (644.854) |  |\n\n77",
+   "cost_usd": "0.00066298716",
+   "cost_basis": "reported",
+   "input_tokens": 2441,
+   "output_tokens": 1936
+  },
+  {
+   "method": "to_markdown",
+   "page": 52,
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": "PRIO\n\n# Notas Explicativas às demonstrações financeiras\n## 31 de dezembro de 2025\n*(Em milhares de reais, exceto quando indicado de outra forma)*\n\n- **Risco de mercado – taxa de juros**\n\nEsse risco é oriundo da possibilidade de a Companhia incorrer em perdas por causa das flutuações nas taxas de juros que aumentem as despesas financeiras relativas aos empréstimos captados atrelarados ao indexador SOFR.\n\nA aplicação dos recursos disponíveis é realizada, predominantemente, em títulos emitidos por instituições financeiras, com taxas pós-fixadas baixas e, em sua maioria, com liquidez diária, respeitando os limites prudenciais de concentração e não representando risco significativo.\n\nA tabela a seguir informa a análise de sensibilidade realizada para um horizonte de 12 meses a partir de 31 de dezembro de 2025. O cenário provável apresenta o valor dos juros considerando as taxas de mercado, e os cenários I e II demonstram a despesa total de juros flutuantes caso ocorra uma variação de 25% e 50% nessas taxas de juros, respectivamente, mantendo-se todas as demais variáveis constantes.\n\n|  |  |  | Cenário (I) | Cenário (II) |\n|---|---|---|---|---|\n| Operação | Risco | Cenário Provável | 25% | 50% |\n| Empréstimos e financiamentos | Aumento da SOFR | (87.668) | (101.194) | (114.720) |\n\n## Risco de crédito\n\nA Companhia está exposta ao risco de crédito em suas atividades operacionais e depósitos em bancos e/ou instituições financeiras, transações cambiais e outros instrumentos financeiros. Para mitigar tais riscos, a Companhia adota uma administração conservadora ao realizar aplicações, em sua maioria, com liquidez diária e taxas pós-fixadas, em bancos, levando-se em consideração as notações das principais agências de risco e respeitando limites prudenciais de concentração, listados na nota explicativa de caixa e equivalentes de caixa.\n\nCom relação ao risco de crédito de suas operações de vendas, a Companhia analisa a situação financeira e patrimonial de seus clientes, em conjunto com o prestador de serviço de Comercialização (*traden*), que também atua como intermediário nas transações de venda do petróleo. No exercício findo em 31 de dezembro de 2025, as vendas líquidas de petróleo foram para 17 clientes distintos, que não apresentam risco de crédito relevante, considerando que historicamente não possuem atrasos nem inadimplências, sendo os principais, Repsol com 29% do total e Unipec com 15% do total. O prazo médio de recebimento é de 30 dias da conclusão da venda.\n\n## Risco de liquidez\n\nA gestão prudente do risco implica manter caixa compatível com as necessidades de desembolso para cobrir as obrigações, em consoante com o plano de negócios da Companhia.\n\n90",
+   "cost_usd": "0.00037596636",
+   "cost_basis": "reported",
+   "input_tokens": 2441,
+   "output_tokens": 728
+  },
+  {
+   "method": "to_markdown",
+   "page": 53,
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": "PRIO\n\n**Notas Explicativas às demonstrações financeiras**  \n**31 de dezembro de 2025**  \n*(Em milhares de reais, exceto quando indicado de outra forma)*\n\nConsolidado\n\nExercício findo em 31 de dezembro de 2025\n\n|  | Valor Contábil | até 12 meses | acima de 12 meses | Total |\n|---|---:|---:|---:|---:|\n| Passivo |  |  |  |  |\n| Empréstimos e financiamentos | (17.167.620) | (2.406.529) | (21.312.820) | (23.719.349) |\n| Fornecedores | (2.350.166) | (2.350.166) | - | (2.350.166) |\n| Debêntures locais | (9.943.197) | (647.290) | (16.983.327) | (17.630.617) |\n| Arrendamentos | (644.854) | (337.593) | (360.634) | (698.227) |\n| Marcação a mercado dos swaps das debêntures e empréstimos | (682.615) | - | - | - |\n| Adiantamento de parceiros | (240.064) | (240.064) | - | (240.064) |\n|  | (31.028.516) | (5.981.642) | (38.656.781) | (44.638.423) |\n\nExercício findo em 31 de dezembro de 2024\n\n|  | Valor Contábil | até 12 meses | acima de 12 meses | Total |\n|---|---:|---:|---:|---:|\n| Passivo |  |  |  |  |\n| Empréstimos e financiamentos | (11.936.077) | (116.157) | (11.819.920) | (11.936.077) |\n| Fornecedores | (757.596) | (757.596) | - | (757.596) |\n| Debêntures locais | (6.465.871) | (133.066) | (6.332.805) | (6.465.871) |\n| Marcação a mercado dos swaps das debêntures | (1.483.243) | - | (1.483.243) | (1.483.243) |\n| Arrendamentos | (2.548.486) | (329.670) | (2.218.816) | (2.548.486) |\n| Adiantamento de parceiros | (191.816) | (191.816) | - | (191.816) |\n|  | (23.383.089) | (1.528.305) | (21.854.784) | (23.383.089) |\n\nControladora\n\nExercício findo em 31 de dezembro de 2025\n\n|  | Valor Contábil | até 12 meses | acima de 12 meses | Total |\n|---|---:|---:|---:|---:|\n| Passivo |  |  |  |  |\n| Fornecedores | (2.781) | (2.781) | - | (2.781) |\n| Empréstimos com partes relacionadas | (446.361) | - | (446.361) | (446.361) |\n|  | (449.142) | (2.781) | (446.361) | (449.142) |\n\nExercício findo em 31 de dezembro de 2024\n\n|  | Valor Contábil | até 12 meses | acima de 12 meses | Total |\n|---|---:|---:|---:|---:|\n| Passivo |  |  |  |  |\n| Fornecedores | (1.382) | (1.382) | - | (1.382) |\n| Empréstimos com partes relacionadas | (665.775) | - | (665.775) | (665.775) |\n|  | (667.157) | (1.382) | (665.775) | (667.157) |\n\nValor justo dos ativos e passivos financeiros\n\nO conceito de “valor justo” prevê a avaliação de ativos e passivos com base nos preços de mercado, quando se tratar de ativos com liquidez, ou em metodologías matemáticas de precificação, no caso contrário. O nível de hierarquia do valor justo fornece prioridade para preços cotados não ajustados em mercado ativo. Estes instrumentos financeiros estão agrupados em níveis de 1 a 3, com base no grau em que o seu valor justo é cotado:\n\na) Nível 1: a mensauração do valor justo utiliza preços cotados (não corrigidos) nos mercados ativos, com base em ativos e passivos idênticos.  \nb) Nível 2: a mensauração do valor justo é derivada de outros insumos cotados incluídos no Nível 1, que são cotados através de um ativo ou passivo, quer diretamente (ou seja, como os preços) ou indiretamente (ou seja, derivada de preços).\n\n91",
+   "cost_usd": "0.00074804796",
+   "cost_basis": "reported",
+   "input_tokens": 2441,
+   "output_tokens": 2294
+  },
+  {
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 31,
+      "quote": "| Citibank | (i) | 1.567.921 | 283.305 | 102.112 | (43.020) | (50.633) | - | - | (182.176) | 1.677.509 | - |",
+      "instrument": "Nota de Crédito à Exportação (NCE)",
+      "lender": "Citibank",
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.677.509"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 31,
+      "quote": "| BTG | (ii) | 1.878.843 | 566.610 | 130.419 | (27.939) | (101.069) | - | - | (225.072) | 2.221.792 | - |",
+      "instrument": "Adiantamento sobre Contrato de Câmbio (ACC)",
+      "lender": "BTG",
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.221.792"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 31,
+      "quote": "| Itaú | (iii) | 1.260.040 | 1.547.313 | 93.460 | (902.161) | (54.494) | - | - | (148.959) | 1.795.199 | - |",
+      "instrument": "Pré-Pagamento de Exportação (PPE)",
+      "lender": "Itaú",
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.795.199"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 31,
+      "quote": "| Safra | (iv) | 317.299 | 141.653 | 23.343 | - | (19.702) | - | - | (38.941) | 423.652 | - |",
+      "instrument": "Pré-Pagamento de Exportação (PPE) e Adiantamentos sobre Contratos de Câmbio (ACC)",
+      "lender": "Safra",
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "423.652"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 31,
+      "quote": "| Santander | (v) | 943.552 | 1.678.100 | 71.626 | (890.559) | (35.081) | - | - | (106.979) | 1.660.659 | - |",
+      "instrument": "Pré-Pagamento de Exportação (PPE)",
+      "lender": "Santander",
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.660.659"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 31,
+      "quote": "| Bank of China | (vi) | 218.435 | 84.992 | 14.502 | (2.925) | (11.428) | - | - | (26.745) | 276.831 | - |",
+      "instrument": "Pré-Pagamento de Exportação (PPE)",
+      "lender": "Bank of China",
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "276.831"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 31,
+      "quote": "| HSBC | (vii) | 1.264.967 | 283.305 | 80.362 | - | (77.344) | - | - | (150.181) | 1.401.109 | - |",
+      "instrument": "Pré-Pagamento de Exportação (PPE)",
+      "lender": "HSBC",
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.401.109"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 31,
+      "quote": "| Bradesco | (viii) | 622.223 | - | 34.007 | (8.405) | (25.617) | - | - | (69.309) | 552.899 | - |",
+      "instrument": "Pré-Pagamento de Exportação (PPE)",
+      "lender": "Bradesco",
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "552.899"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 31,
+      "quote": "| JP Morgan | (ix) | 155.010 | 411.428 | 12.656 | - | - | - | - | (16.101) | 562.993 | - |",
+      "instrument": "Adiantamento sobre Contrato de Câmbio (ACC)",
+      "lender": "JP Morgan",
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "562.993"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 31,
+      "quote": "| Morgan Stanley | (x) | - | 283.305 | 11.594 | - | (8.583) | - | - | (8.278) | 278.038 | - |",
+      "instrument": "Pré-Pagamento de Exportação (PPE)",
+      "lender": "Morgan Stanley",
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "278.038"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 31,
+      "quote": "| ABC | (xi) | - | 169.983 | 5.941 | - | (5.558) | - | - | (4.921) | 165.445 | - |",
+      "instrument": "Adiantamento sobre Contrato de Câmbio (ACC)",
+      "lender": "ABC",
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "165.445"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 31,
+      "quote": "| Sumitomo Mitsui | (xii) | - | 817.320 | 23.582 | - | - | - | - | 8.410 | 849.312 | - |",
+      "instrument": "Pré-Pagamento de Exportação (PPE)",
+      "lender": "Sumitomo Mitsui",
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "849.312"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 31,
+      "quote": "| Bond | (xiv) | 3.728.655 | 3.733.660 | 228.525 | (2.373.004) | (180.006) | - | - | (300.232) | 4.837.598 | - |",
+      "instrument": "Bond",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "4.837.598"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 31,
+      "quote": "| XP S/A | (xiii) | - | 530.100 | 21.775 | - | - | - | (20.871) | - | 531.004 | - |",
+      "instrument": "Nota de Crédito à Exportação (NCE)",
+      "lender": "XP S/A",
+      "stated_rate": null,
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "531.004"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 38,
+      "quote": "| Debentures | 5.680.732 | 4.200.000 | 969.178 | (555.306) | - | (319.629) | - | 9.974.975 | - | 9.974.975 |",
+      "instrument": "Debêntures locais",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "9.974.975"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "maturity_buckets": [
+     {
+      "page": 53,
+      "quote": "| Empréstimos e financiamentos | (17.167.620) | (2.406.529) | (21.312.820) | (23.719.349) |",
+      "period_label": "até 12 meses",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "not_stated",
+      "includes_leases": false,
+      "amounts": [
+       "(2.406.529)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 53,
+      "quote": "| Empréstimos e financiamentos | (17.167.620) | (2.406.529) | (21.312.820) | (23.719.349) |",
+      "period_label": "acima de 12 meses",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": null,
+      "amount_basis": "not_stated",
+      "includes_leases": false,
+      "amounts": [
+       "(21.312.820)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 53,
+      "quote": "| Debêntures locais | (9.943.197) | (647.290) | (16.983.327) | (17.630.617) |",
+      "period_label": "até 12 meses",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "not_stated",
+      "includes_leases": false,
+      "amounts": [
+       "(647.290)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 53,
+      "quote": "| Debêntures locais | (9.943.197) | (647.290) | (16.983.327) | (17.630.617) |",
+      "period_label": "acima de 12 meses",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": null,
+      "amount_basis": "not_stated",
+      "includes_leases": false,
+      "amounts": [
+       "(16.983.327)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "covenants": [
+     {
+      "page": 35,
+      "quote": "O limite máximo do índice é 2,5x e eventual descumprimento deste índice resulta em restrição na tomada de novas dívidas.",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "índice de alavancagem",
+      "comparator": "<=",
+      "threshold": "2,5",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "Citibank, BTG, Itaú, Safra, Santander, Banco da China, HSBC, JP Morgan, ABC, Morgan Stanley, Sumitomo Mitsui e a dívida emitida no mercado de capitais internacional",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 38,
+      "quote": "O limite máximo do índice é 2,5x, entretanto, eventual descumprimento deste índice resulta em restrição na tomada de novas dívidas.",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "índice de alavancagem",
+      "comparator": "<=",
+      "threshold": "2,5",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "Debêntures locais",
+      "compliance_status": "complied"
+     }
+    ]
+   },
+   "cost_usd": "0.0036434772",
+   "cost_basis": "reported",
+   "input_tokens": 15330,
+   "output_tokens": 9969
+  },
+  {
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 38,
+      "quote": "Debentures | 5.680.732 | 4.200.000 | 969.178 | (555.306) | - | (319.629) | - | 9.974.975 | - | 9.974.975",
+      "instrument": "Debêntures locais",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "9.974.975"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "maturity_buckets": [],
+    "covenants": []
+   },
+   "cost_usd": "0.000678744",
+   "cost_basis": "reported",
+   "input_tokens": 15568,
+   "output_tokens": 1986
+  }
+ ]
+}

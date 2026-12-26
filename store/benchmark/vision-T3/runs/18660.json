@@ -1,0 +1,1428 @@
+{
+ "run_id": "18660-20261226T172303Z-d5337b54",
+ "cd_cvm": 18660,
+ "id_doc": 155108,
+ "model": "meta/muse-ember-1.1",
+ "reader": "vision",
+ "vision_model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+vision-meta/muse-ember-1.1+effort-low",
+ "started_at": "2026-12-26T17:23:03Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "1": "ae7ceb6bd7a46002065105705d6249ca83c469e3e76b181290dae2ff949849fb",
+  "2": "581c654393e0df8960df199ad71b6fdb91901731574e9ba6a331aa8d6a4cd74c",
+  "9": "43635cfed7bbafd1a7306b05a75887c85453637ef25e2b359da7b7d068bdb59e",
+  "28": "78d853bff28826cf85c37e3075202406679aeecada6f42cc7fe24854c5dcdf07",
+  "29": "ed84caf821ee9027400fe2bd0f4d5b1b1c4b82bd2a6b174404af67db86495e37",
+  "47": "be26b54b888bb7bd7e706263dd49dc9c683a487432b6d2993a8dfdd326c67ee3",
+  "48": "d5189693a9f460ef854114d3810b9a521b2364ff630772158fcf1436cf6ef39e",
+  "49": "e4b1acbf596170633bae1b714138d4fb359e071647e2de81ce2b8c589206a10e",
+  "50": "bec75712a68ab55a37add6a73f2ac6967e6d8e72069867d2c9740b746345adcf",
+  "51": "a9ceb6ef17898e75b7cd3668d84c40a786a6bc68eac1c8a36b12a5ef325d60f7",
+  "52": "36087f50e46f10cba1ecbde0f5e66dfe03b6b8ce8f1f81fcceba29e06daf079b",
+  "53": "b069637198820e2bc33eb4d6ec4d2f131c029301af1c4fb44016d588e655cb13",
+  "54": "3f9a57092788b02f3251a364808174d7ef2afe4cc2a271d454fbddb846100e0c",
+  "66": "51420af1801cddfba7ab15dde68b49bec4127a9f87d3f7962849785a503d18bd",
+  "67": "e9a694942f84b93f903e521bd2ef0cc8809594e8306e260fb0d49a5653e919b3",
+  "72": "d0750927f7f75e25fb8e8868e45ec9b9d6364b45df0a6806b78303bcec5a529d",
+  "73": "1b4d25d719c4b2185574c32a0d0fef6346bf85083bd7c396581d714e696c5c41",
+  "74": "e92967dbee40542ec7b91cecada32c95e1e0b19bca9e6c035491cf75676bacb2",
+  "75": "4d25caa863906e5f7d05488e49586938337cf428f176ef67c150dfcefe9b5211",
+  "76": "c496d756290d7823a218fdee22deda9f082f72ac993f8d5267ef584308923097",
+  "82": "dcb783ab460038a7fc0c0d5fcde7cf48745f7eb607f95b2d34f592ed49106204",
+  "83": "7ac1c05bf0b717f90108c79566811d9548633d5cb70956f0a3537d52265c6f7e"
+ },
+ "calls": [
+  {
+   "method": "to_markdown",
+   "page": 1,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "Uso Público CPFL\n\n**SUMÁRIO**\n\nATIVO ................................................................................................................................ 2\nPASSIVO ................................................................................................................................ 3\nDRE ........................................................................................................................................ 4\nDRA ........................................................................................................................................ 5\nDMPL ....................................................................................................................................... 6\nFLUXO DE CAIXA ...................................................................................................................... 7\nDVA ......................................................................................................................................... 8\n( 1 ) CONTEXTO OPERACIONAL .................................................................................................. 9\n( 2 ) APRESENTAÇÃO DAS DEMONSTRAÇÕES FINANCEIRAS ................................................... 13\n( 3 ) SUMÁRIO DAS PRINCIPAIS POLÍTICAS CONTÁBEIS MATERIAIS ............................................ 15\n( 4 ) DETERMINAÇÃO DO VALOR JUSTO ................................................................................... 27\n( 5 ) CAIXA E EQUIVALENTES DE CAIXA ..................................................................................... 28\n( 6 ) TÍTULOS E VALORES MOBILIÁRIOS ...................................................................................... 28\n( 7 ) CONSUMIDORES, CONCESSIONÁRIAS E PERMISSIONÁRIAS .............................................. 29\n( 8 ) TRIBUTOS A COMPENSAR ................................................................................................... 30\n( 9 ) ATIVO E PASSIVO FINANCEIRO SETORIAL ........................................................................... 32\n( 10 ) CRÉDITOS E (DÉBITOS) FISCAIS DIFERIDOS ....................................................................... 33\n( 11 ) ATIVO FINANCEIRO DA CONCESSÃO ................................................................................... 36\n( 12 ) OUTROS ATIVOS ............................................................................................................... 37\n( 13 ) INVESTIMENTOS ............................................................................................................... 37\n( 14 ) IMOBILIZADO .................................................................................................................... 43\n( 15 ) ATIVO CONTRATUAL ......................................................................................................... 44\n( 16 ) INTANGÍVEL ...................................................................................................................... 45\n( 17 ) FORNECEDORES ............................................................................................................... 47\n( 18 ) EMPRÉSTIMOS E FINANCIAMENTOS ................................................................................. 47\n( 19 ) DEBÊNTURES .................................................................................................................... 51\n( 20 ) ENTIDADE DE PREVIDÊNCIA PRIVADA ............................................................................... 53\n( 21 ) IMPOSTOS, TAXAS E CONTRIBUIÇÕES A RECOLHER ......................................................... 61\n( 22 ) PROVISÕES PARA RISCOS FISCAIS, CÍVEIS E TRABALHISTAS E DEPÓSITOS JUDICIAIS ...... 62\n( 23 ) OUTRAS CONTAS A PAGAR ............................................................................................... 65\n( 24 ) PATRIMÔNIO LÍQUIDO ....................................................................................................... 66\n( 25 ) LUCRO POR AÇÃO ............................................................................................................. 67\n( 26 ) RECEITA OPERACIONAL LÍQUIDA ...................................................................................... 68\n( 27 ) CUSTO COM ENERGIA ELÉTRICA ....................................................................................... 70\n( 28 ) OUTROS CUSTOS E DESPESAS OPERACIONAIS ................................................................. 70\n( 29 ) RESULTADO FINANCEIRO .................................................................................................. 70\n( 30 ) INFORMAÇÕES POR SEGMENTO ....................................................................................... 71\n( 31 ) TRANSAÇÕES COM PARTES RELACIONADAS .................................................................... 71\n( 32 ) SEGUROS ........................................................................................................................... 73\n( 33 ) GESTÃO DE RISCOS .......................................................................................................... 73\n( 34 ) INSTRUMENTOS FINANCEIROS .......................................................................................... 76\n( 35 ) TRANSAÇÕES NÃO ENVOLVENDO CAIXA .......................................................................... 81\n( 36 ) COMPROMISSOS .............................................................................................................. 81\n( 37 ) FATOS RELEVANTES E EVENTOS SUBSEQUENTES ............................................................. 81\n\n1",
+   "cost_usd": "0.0007715862",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 1634
+  },
+  {
+   "method": "to_markdown",
+   "page": 2,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "error": null,
+   "value": "Uso Público CPFL\n\nCPFL ENERGIA\n\nCPFL Energia S.A.\nBalanços patrimoniais em 31 de dezembro de 2025 e 2024\n(Em milhares de reais)\n\n| ATIVO | Nota explicativa | Controladora |  | Consolidado |  |\n|  |  | 31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024 |\n| **Circulante** |  |  |  |  |  |\n| Caixa e equivalentes de caixa | 5 | 29.316 | 191.538 | 2.229.320 | 1.973.401 |\n| Títulos e valores mobiliários | 6 | 22.582 | 50.029 | 675.762 | 1.573.654 |\n| Consumidores, concessionárias e permissionárias | 7 | - | - | 6.244.460 | 5.883.894 |\n| Estoques |  | - | - | 236.566 | 221.573 |\n| Dividendo e juros sobre o capital próprio |  | 1.051.520 | 1.215.355 | 14.712 | 19.115 |\n| Imposto de renda e contribuição social a compensar | 8 | 636 | 636 | 528.584 | 715.764 |\n| Outros tributos a compensar | 8 | 19.571 | 14.341 | 693.224 | 653.181 |\n| PIS/COFINS a compensar sobre ICMS | 8 | - | - | 1.844.885 | 1.919.127 |\n| Mútuo entre coligadas, controladas e controladora | 31 | 161.603 | 153.103 | - | - |\n| Derivativos | 34 | - | - | 4.513 | 915.621 |\n| Ativo financeiro setorial | 9 | - | - | 1.442.244 | 393.443 |\n| Ativo contratual | 15 | - | - | 872.283 | 774.368 |\n| Outros ativos | 12 | 198 | 193 | 1.829.761 | 1.508.406 |\n| **Total do circulante** |  | **1.285.426** | **1.625.195** | **16.616.314** | **16.551.546** |\n|  |  |  |  |  |  |\n| **Não circulante** |  |  |  |  |  |\n| Consumidores, concessionárias e permissionárias | 7 | - | - | 133.102 | 186.371 |\n| Depósitos judiciais | 22 | 198 | 314 | 805.776 | 749.936 |\n| Imposto de renda e contribuição social a compensar | 8 | 24 | 24 | 447.583 | 503.271 |\n| Outros tributos a compensar | 8 | - | - | 440.936 | 479.460 |\n| PIS/COFINS a compensar sobre ICMS | 8 | - | - | 2.251.657 | 3.652.513 |\n| Ativo financeiro setorial | 9 | - | - | 960.063 | 337.522 |\n| Derivativos | 34 | - | - | 591.350 | 193.542 |\n| Créditos fiscais diferidos | 10 | 2.275 | 2.727 | 202.046 | 266.798 |\n| Ativo financeiro da concessão | 11 | - | - | 29.623.619 | 25.209.768 |\n| Investimentos em instrumentos patrimoniais |  | - | - | 129.659 | 144.961 |\n| Outros ativos | 12 | 10.584 | 1.487 | 261.064 | 331.087 |\n| Investimentos | 13 | 22.675.914 | 20.562.295 | 380.803 | 581.364 |\n| Imobilizado | 14 | 3.550 | 4.584 | 9.375.879 | 9.752.282 |\n| Intangível | 16 | 804 | 55 | 6.892.839 | 7.824.433 |\n| Ativo contratual | 15 | - | - | 11.987.240 | 10.364.338 |\n| **Total do não circulante** |  | **22.693.350** | **20.571.486** | **64.483.616** | **60.577.648** |\n|  |  |  |  |  |  |\n| **Total do ativo** |  | **23.978.776** | **22.196.681** | **81.099.930** | **77.129.194** |\n\nAs notas explicativas são parte integrante das demonstrações financeiras\n\n2",
+   "cost_usd": "0.0009519048",
+   "cost_basis": "reported",
+   "input_tokens": 2966,
+   "output_tokens": 2154
+  },
+  {
+   "method": "to_markdown",
+   "page": 9,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "Uso Público CPFL\n\n**CPFL ENERGIA S.A.**\n\n**NOTAS EXPLICATIVAS ÀS DEMONSTRAÇÕES FINANCEIRAS**\n\n**PARA OS EXERCÍCIOS FINDOS EM 31 DE DEZEMBRO DE 2025 E 2024**\n\n**(Valores expressos em milhares de reais, exceto quando indicado de outra forma)**\n\n**( 1 ) CONTEXTO OPERACIONAL**\n\nA CPFL Energia S.A. (“CPFL Energia” ou “Companhia”), é uma sociedade por ações de capital aberto, constituída com o objetivo principal de atuar como holding, participando no capital de outras sociedades, dedicadas primariamente às atividades de distribuição, geração, comercialização e transmissão de energia elétrica no Brasil.\n\nA sede administrativa da Companhia está localizada na Rua Jorge Figueiredo Corrêa, nº 1.632 - parte, Jardim Professora Tarcília, CEP 13087-397 – Campinas - SP - Brasil.\n\nA Companhia possui participações diretas e indiretas em controladas, coligadas e empreendimentos controlados em conjunto.\n\n| Distribuição de energia | Tipo de sociedade | Participação societária | Localização / Área de concessão (Estado) | Nº de municípios | Nº de consumidores aproximados (em milhares) | Prazo da concessão | Término da concessão |\n|---|---|---|---|---|---|---|---|\n| Companhia Paulista de Força e Luz (\"CPFL Paulista\") | Sociedade por ações de capital aberto | Direta 100% | Interior de São Paulo | 234 | 5.146 | 30 anos | Novembro de 2027 |\n| Companhia Piratininga de Força e Luz (\"CPFL Piratininga\") | Sociedade por ações de capital aberto | Direta 100% | Interior e litoral de São Paulo | 27 | 2.014 | 30 anos | Outubro de 2028 |\n| RGE Sul Distribuidora de Energia S.A. (\"CPFL RGE\") | Sociedade por ações de capital aberto | Direta e Indireta 100% | Interior do Rio Grande do Sul | 381 | 3.179 | 30 anos | Novembro de 2027 |\n| Companhia Jaguari de Energia (\"CPFL Santa Cruz\") | Sociedade por ações de capital fechado | Direta 100% | Interior de São Paulo, Paraná e Minas Gerais | 45 | 525 | 30 anos | Julho de 2045 |\n\n| Geração de energia | Tipo de sociedade | Participação societária | Localização (Estado) | Nº usinas / tipo de energia | Potência instalada (MW) Total | Potência instalada (MW) Participação CPFL |\n|---|---|---|---|---|---|---|\n| CPFL Energias Renováveis S.A. (\"CPFL Renováveis\") | Sociedade por ações de capital aberto | Direta e indireta 100% | (b) | (b) | (b) | (b) |\n| CPFL Geração de Energia S.A. (\"CPFL Geração\") | Sociedade por ações de capital aberto | Direta 100% | São Paulo | n/a | n/a | n/a |\n| CERAN - Companhia Energética Rio das Antas (\"CERAN\") | Sociedade por ações de capital fechado | Indireta 65% | Rio Grande do Sul | 3 usinas hidrelétricas | 360 | 234 |\n| Foz do Chapecó Energia S.A. (\"Foz do Chapecó\") | Sociedade por ações de capital fechado | Indireta 51% (c) | Santa Catarina e Rio Grande do Sul | 1 usina hidrelétrica | 855 | 436 |\n| Campos Novos Energia S.A. (\"ENERCAN\") | Sociedade por ações de capital fechado | Indireta 52,12% | Santa Catarina | 1 usina hidrelétrica | 880 | 460 |\n| BAESA - Energética Barra Grande S.A. (\"BAESA\") | Sociedade por ações de capital fechado | Indireta 25,01% | Santa Catarina e Rio Grande do Sul | 1 usina hidrelétrica | 690 | 173 |\n| Paulista Lajeado Energia S.A. (\"Paulista Lajeado\") | Sociedade por ações de capital fechado | Indireta 56,93% (a) | Tocantins | 1 usina hidrelétrica | 903 | 38 |\n\n| Transmissão de energia | Tipo de sociedade | Participação societária | Localização (Estado) |\n|---|---|---|---|\n| CPFL Transmissão de Energia Piracicaba Ltda (\"CPFL Piracicaba\") | Sociedade limitada | Indireta 100% | São Paulo |\n| CPFL Transmissão de Energia Morro Agudo Ltda (\"CPFL Morro Agudo\") | Sociedade limitada | Indireta 100% | São Paulo |\n| CPFL Transmissão de Energia Maracanaú Ltda (\"CPFL Maracanaú\") | Sociedade limitada | Indireta 100% | Ceará |\n| CPFL Transmissão de Energia Sul I Ltda (\"CPFL Sul I\") | Sociedade limitada | Indireta 100% | Santa Catarina |\n| CPFL Transmissão de Energia Sul II Ltda (\"CPFL Sul II\") | Sociedade limitada | Indireta 100% | Rio Grande do Sul |\n| Companhia Estadual de Transmissão de Energia Elétrica – CEEE-T (\"CPFL Transmissão\") | Sociedade por ações de capital aberto | Direta e indireta 100% | Rio Grande do Sul |\n| Transmissora de Energia Sul Brasil S.A. (\"TESB\") | Sociedade por ações de capital fechado | Indireta 98,01% | Rio Grande do Sul |\n| Transmissora Porto Alegrense S.A. - (\"TPAE\") | Sociedade por ações de capital fechado | Indireta 9,65% | Rio Grande do Sul |\n| Empresa de Transmissão do Alto Uruguai S.A - (\"ETAU\") | Sociedade por ações de capital fechado | Indireta 10% | Rio Grande do Sul |\n\n| Comercialização de energia | Tipo de sociedade | Atividade preponderante | Participação societária |\n|---|---|---|---|\n| CPFL Comercialização Brasil S.A. (\"CPFL Brasil\") | Sociedade por ações de capital fechado | Comercialização de energia | Direta 100% |\n| Clion Assessoria e Comercialização de Energia Elétrica Ltda (\"CPFL Meridional\") | Sociedade limitada | Comercialização e prestação de serviços de energia | Direta 100% |\n| CPFL Planalto Ltda (\"CPFL Planalto\") | Sociedade limitada | Comercialização de energia | Direta 100% |\n| CPFL Brasil Varejista de Energia Ltda (\"CPFL Brasil Varejista\") | Sociedade limitada | Comercialização de energia | Indireta 100% |\n\n9",
+   "cost_usd": "0.00102538458",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 2389
+  },
+  {
+   "method": "to_markdown",
+   "page": 28,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "error": null,
+   "value": "Uso Público CPFL\n\n( 5 ) CAIXA E EQUIVALENTES DE CAIXA\n\n|  | Controladora |  | Consolidado |  |\n| --- | --- | --- | --- | --- |\n|  | **31/12/2025** | **31/12/2024** | **31/12/2025** | **31/12/2024** |\n| Saldos bancários | 130 | 183 | 98.072 | 205.831 |\n| Aplicações financeiras | 29.186 | 191.355 | 2.131.248 | 1.767.570 |\n| Aplicação de curtíssimo prazo (a) | - | - | 20.002 | 19.299 |\n| Títulos de crédito privado (b) | 8.311 | 191.349 | 1.496.446 | 1.643.441 |\n| Fundos de investimento (c) | 20.876 | 6 | 614.801 | 104.830 |\n| **Total** | **29.316** | **191.538** | **2.229.320** | **1.973.401** |\n\na) Saldos bancários disponíveis em conta corrente que são remunerados diariamente através de aplicações em Certificados de Depósitos Bancários (“CDBs”) e remuneração equivalente, na média de 30% em 31 de dezembro de 2025 da variação do Certificado de Depósito Interbancário (“CDI”) (30% da variação do CDI em 31 de dezembro de 2024)\n\nb) Corresponde a operações de curto prazo em: (i) CDBs no montante de R$ 958.256 (R$ 637.837 em 31 de dezembro de 2024), e (ii) operações compromissadas em debêntures no montante de R$ 538.190 (R$ 1.009.360 em 31 de dezembro de 2024). Todas estas operações possuem liquidez diária, vencimento de curto prazo, baixo risco de crédito e remuneração equivalente, na média, a 100,25% do CDI (100,4% do CDI em 31 de dezembro de 2024).\n\nc) Representa valores aplicados em fundos com alta liquidez e remuneração equivalente, na média de 99,21% do CDI (99,5% do CDI em 31 de dezembro de 2024), tendo como características aplicações pós-fixadas em CDI lastreadas em títulos públicos federais, CDBs e operações compromissadas lastreadas em títulos de terceiros de instituições financeiras de grande porte com baixo risco de crédito e vencimento de curto prazo.\n\n( 6 ) TÍTULOS E VALORES MOBILIÁRIOS\n\n|  | Consolidado |  |\n| --- | --- | --- |\n|  | **31/12/2025** | **31/12/2024** |\n| Através de fundos de investimentos (a) | 665.059 | 1.391.363 |\n| Aplicação direta (b) | 10.703 | 182.290 |\n| **Total** | **675.762** | **1.573.654** |\n\n(a) Representa valores aplicados em títulos da dívida pública, Letra Financeira (“LF”) e Letra Financeira do Tesouro (“LFT”), através de cotas de fundos de investimento, cuja remuneração equivalente, na média de 99,21% do CDI (99,5% do CDI em 31 de dezembro de 2024).\n\n(b) Representa principalmente investimentos diretos em Notas do Tesouro Nacional, Série B (NTN-B), com remuneração de IPCA + 6% ao ano. Em 31 de dezembro de 2024, representava principalmente títulos sem liquidez imediata com remuneração equivalente de 102,41% do CDI.\n\n28",
+   "cost_usd": "0.00078678468",
+   "cost_basis": "reported",
+   "input_tokens": 2966,
+   "output_tokens": 1700
+  },
+  {
+   "method": "to_markdown",
+   "page": 29,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "Uso Público CPFL\n\n( 7 ) CONSUMIDORES, CONCESSIONÁRIAS E PERMISSIONÁRIAS\n\nNo consolidado, o saldo é oriundo, principalmente, das atividades de fornecimento de energia elétrica, cuja composição em 31 de dezembro de 2025 e 2024, é como segue:\n\n| | Saldos vincendos | Vencidos - até 90 dias | Vencidos - > 90 dias | Total - 31/12/2025 | Total - 31/12/2024 |\n|---|---|---|---|---|---|\n| **Circulante** | | | | | |\n| **Classes de consumidores** | | | | | |\n| Residencial | 1.359.781 | 802.801 | 151.527 | 2.314.108 | 2.151.371 |\n| Industrial | 119.388 | 67.571 | 92.326 | 279.286 | 286.634 |\n| Comercial | 291.308 | 115.520 | 71.395 | 478.223 | 473.420 |\n| Rural | 114.732 | 43.116 | 23.140 | 180.988 | 168.638 |\n| Poder público | 98.183 | 20.601 | 12.231 | 131.015 | 132.831 |\n| Iluminação pública | 102.374 | 12.464 | 3.644 | 118.481 | 119.255 |\n| Serviço público | 69.573 | 23.832 | 10.728 | 104.133 | 137.396 |\n| **Faturado** | **2.155.338** | **1.085.904** | **364.990** | **3.606.233** | **3.469.545** |\n| Não faturado | 1.763.858 | - | - | 1.763.858 | 1.455.332 |\n| Parcelamento de débito de consumidores | 156.913 | 53.151 | 66.826 | 276.890 | 298.388 |\n| Operações realizadas na CCEE | 236.664 | 4.918 | 6.344 | 247.926 | 175.243 |\n| Concessionárias e permissionárias | 731.631 | 7.898 | 39.512 | 779.041 | 885.379 |\n| Outros | 43.524 | - | - | 43.524 | 49.683 |\n| | **5.087.928** | **1.151.871** | **477.672** | **6.717.472** | **6.333.570** |\n| Provisão para créditos de liquidação duvidosa | | | | (473.013) | (449.676) |\n| **Total** | | | | **6.244.460** | **5.883.894** |\n| **Não circulante** | | | | | |\n| Parcelamento de débito de consumidores | 115.772 | - | - | 115.772 | 145.981 |\n| Energia Livre | 11.642 | - | - | 11.642 | 10.184 |\n| Operações realizadas na CCEE | 5.688 | - | - | 5.688 | 30.206 |\n| | **133.102** | **-** | **-** | **133.102** | **186.371** |\n\n**Parcelamento de débitos de consumidores -** Refere-se à negociação de créditos vencidos junto a consumidores das classes residencial, comercial, industrial, rural e poder público. As regras de parcelamento seguem as políticas internas da CPFL.\n\n**Concessionárias e permissionárias -** Refere-se, basicamente, a saldos a receber decorrentes do suprimento de energia elétrica a outras concessionárias e permissionárias, efetuados, principalmente, pelas controladas CPFL Brasil e CPFL Renováveis e encargos de uso da rede pela controlada CPFL Transmissão.\n\n**Provisão para créditos de liquidação duvidosa ( “PCLD” )**\n\nA provisão para créditos de liquidação duvidosa é constituída com base na perda esperada, utilizando a abordagem simplificada de reconhecimento, baseada em histórico e probabilidade futura de inadimplência. O detalhamento da metodologia de provisão está descrito na nota 34 (f).\n\n29",
+   "cost_usd": "0.00089024958",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 1999
+  },
+  {
+   "method": "to_markdown",
+   "page": 47,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "Uso Público CPFL\n\n( 17 ) FORNECEDORES\n\n|  | Consolidado |  |\n| :--- | :--- | :--- |\n|  | 31/12/2025 | 31/12/2024 |\n| **Circulante** |  |  |\n| Encargos de serviço do sistema | 6.420 | 41.431 |\n| Suprimento de energia elétrica | 1.959.749 | 1.833.922 |\n| Encargos de uso da rede elétrica | 590.941 | 589.131 |\n| Materiais e serviços | 1.255.940 | 1.167.174 |\n| Energia livre | 285.350 | 259.170 |\n| **Total** | **4.098.399** | **3.890.827** |\n|  |  |  |\n| **Não circulante** |  |  |\n| Suprimento de energia elétrica | 239.699 | 254.229 |\n| Materiais e serviços | - | 135 |\n| **Total** | **239.699** | **254.364** |\n\n( 18 ) EMPRÉSTIMOS E FINANCIAMENTOS\n\nA movimentação dos empréstimos e financiamentos está demonstrada a seguir:\n\n|  | Consolidado |  |  |  |  |  |  |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| Modalidade | Saldo em 31/12/2024 | Captação | Amortização principal | Encargos, atualização monetária e marcação a mercado | Atualização cambial | Encargos pagos | Saldo em 31/12/2025 |\n| **Moeda nacional** |  |  |  |  |  |  |  |\n| **Mensuradas ao custo** |  |  |  |  |  |  |  |\n| Pré Fixado | - | 284.599 | - | 15.010 | - | (9.841) | 289.768 |\n| **Pós Fixado** |  |  |  |  |  |  |  |\n| TJLP | 288.399 | - | (48.595) | 26.140 | - | (20.854) | 245.090 |\n| IPCA | 5.261.416 | 38.186 | (473.515) | 433.808 | - | (176.423) | 5.083.472 |\n| Selic | 304.902 | 485.250 | (69.425) | 103.899 | - | (38.703) | 785.913 |\n| Gastos com captação | (31.351) | (14.445) | - | 11.146 | - | - | (34.650) |\n| **Subtotal** | **5.823.367** | **793.590** | **(591.535)** | **589.993** | **-** | **(245.820)** | **6.369.593** |\n| **Mensuradas ao valor justo** |  |  |  |  |  |  |  |\n| Pré Fixado | 364.696 | 171.123 | (39.352) | 28.703 | - | (9.841) | 515.328 |\n| Marcação a mercado | (66.622) | - | - | 14.271 | - | - | (52.351) |\n| **Subtotal** | **298.074** | **171.123** | **(39.352)** | **42.974** | **-** | **(9.841)** | **462.977** |\n| **Total moeda nacional** | **6.121.442** | **964.713** | **(630.888)** | **632.967** | **-** | **(255.662)** | **6.832.570** |\n|  |  |  |  |  |  |  |  |\n| **Moeda estrangeira** |  |  |  |  |  |  |  |\n| **Mensuradas ao valor justo** |  |  |  |  |  |  |  |\n| Dólar | 4.101.588 | - | (3.061.028) | 87.904 | (389.972) | (112.525) | 625.967 |\n| Euro | 678.196 | - | (648.367) | 1.753 | (26.593) | (4.989) | - |\n| Iene | 1.487.270 | 295.000 | - | 18.786 | (187.394) | (17.928) | 1.595.733 |\n| Renminbi | - | 550.136 | - | 621 | 10.460 | - | 561.217 |\n| Marcação a mercado | (110.503) | - | - | 72.684 | - | - | (37.819) |\n| **Total moeda estrangeira** | **6.156.551** | **845.136** | **(3.709.396)** | **181.748** | **(593.499)** | **(135.443)** | **2.745.097** |\n|  |  |  |  |  |  |  |  |\n| **Total** | **12.277.993** | **1.809.849** | **(4.340.283)** | **814.713** | **(593.499)** | **(391.104)** | **9.577.667** |\n| **Circulante** | **4.587.739** |  |  |  |  |  | **3.160.115** |\n| **Não Circulante** | **7.690.254** |  |  |  |  |  | **6.417.553** |\n\n47",
+   "cost_usd": "0.00102538458",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 2389
+  },
+  {
+   "method": "to_markdown",
+   "page": 48,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "error": null,
+   "value": "Uso Público CPFL\n\n|  |  |  |  | Consolidado |  |  |  |\n| Modalidade | Saldo em 31/12/2023 | Captação | Amortização principal | Encargos, atualização monetária e marcação a mercado | Atualização cambial | Encargos pagos | Saldo em 31/12/2024 |\n| **Moeda nacional** |  |  |  |  |  |  |  |\n| **Mensuradas ao custo** |  |  |  |  |  |  |  |\n| **Pós Fixado** |  |  |  |  |  |  |  |\n| TJLP | 334.632 | - | (48.736) | 26.988 | - | (24.484) | 288.399 |\n| IPCA | 5.368.421 | 60.000 | (469.481) | 493.548 | - | (191.071) | 5.261.416 |\n| Selic | - | 300.000 | - | 4.902 | - | - | 304.902 |\n| CDI | 1.266.700 | - | (1.029.620) | 66.615 | - | (303.695) | - |\n| Gastos com captação | (30.739) | (9.117) | - | 8.506 | - | - | (31.351) |\n| **Subtotal** | **6.939.013** | **350.883** | **(1.547.837)** | **600.559** | **-** | **(519.250)** | **5.823.367** |\n| **Mensuradas ao valor justo** |  |  |  |  |  |  |  |\n| Pré Fixado | 578.983 | 361.436 | (572.000) | 15.657 | - | (19.380) | 364.696 |\n| Marcação a mercado | (4.304) | - | - | (62.318) | - | - | (66.622) |\n| **Subtotal** | **574.679** | **361.436** | **(572.000)** | **(46.661)** | **-** | **(19.380)** | **298.074** |\n| **Total moeda nacional** | **7.513.692** | **712.319** | **(2.119.837)** | **553.898** | **-** | **(538.630)** | **6.121.442** |\n|  |  |  |  |  |  |  |  |\n| **Moeda estrangeira** |  |  |  |  |  |  |  |\n| **Mensuradas ao valor justo** |  |  |  |  |  |  |  |\n| Dólar | 4.291.337 | 28.700 | (1.157.185) | 141.283 | 939.357 | (141.904) | 4.101.588 |\n| Euro | 567.276 | - | - | 7.802 | 110.250 | (7.131) | 678.196 |\n| Iene | 1.297.128 | 199.100 | (220.895) | 16.350 | 211.253 | (15.666) | 1.487.270 |\n| Marcação a mercado | (158.057) | - | - | 47.554 | - | - | (110.503) |\n| **Total moeda estrangeira** | **5.997.684** | **227.800** | **(1.378.080)** | **212.989** | **1.260.860** | **(164.701)** | **6.156.551** |\n|  |  |  |  |  |  |  |  |\n| **Total** | **13.511.377** | **940.119** | **(3.497.918)** | **766.887** | **1.260.860** | **(703.331)** | **12.277.993** |\n| **Circulante** | **3.531.710** |  |  |  |  |  | **4.587.739** |\n| **Não Circulante** | **9.979.666** |  |  |  |  |  | **7.690.254** |\n\nEm consonância com o CPC 48, os gastos com captação referem-se aos custos diretamente atribuíveis às dívidas e estas são classificadas como (i) passivos financeiros mensurados ao custo amortizado e (ii) passivos financeiros mensurados ao valor justo contra resultado.\n\nA classificação como passivos financeiros dos empréstimos e financiamentos mensurados ao valor justo tem o objetivo de confrontar os efeitos do reconhecimento de receitas e despesas oriundas da marcação a mercado dos derivativos de proteção, atrelados às respectivas dívidas de modo a obter uma informação contábil mais relevante e consistente, reduzindo o descasamento contábil.\n\nAs mudanças dos valores justos destas dívidas são reconhecidas no resultado financeiro do Grupo. Em 31 de dezembro de 2025, os ganhos acumulados não realizados obtidos na marcação a mercado das referidas dívidas foram de R$ 90.170 (ganho de R$ 177.125 em 31 de dezembro de 2024), que reduzidos das perdas não realizadas obtidas com a marcação a mercado dos instrumentos financeiros derivativos de R$ 28.158 (perda de R$ 148.258 em 31 de dezembro de 2024), contratados para proteção da variação cambial (nota 34), geraram um ganho líquido não realizado de R$ 62.013 (ganho de R$ 28.867 em 31 de dezembro de 2024).\n\n48",
+   "cost_usd": "0.00100473318",
+   "cost_basis": "reported",
+   "input_tokens": 2966,
+   "output_tokens": 2329
+  },
+  {
+   "method": "to_markdown",
+   "page": 49,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "Uso Público CPFL\n\nOs detalhes dos empréstimos e financiamentos estão demonstrados a seguir:\n\n| Modalidade | Encargos financeiros anuais | Consolidado 31/12/2025 | Consolidado 31/12/2024 | Faixa de vencimento | Garantia |\n|---|---|---|---|---|---|\n| **Mensuradas ao custo - Moeda Nacional** |  |  |  |  |  |\n| **Pré fixado** |  |  |  |  |  |\n| FINEN | Pré fixado de 2,35% a 7,42% | 289.768 | - | 2025 a 2034 | (i) Alienação fiduciária de equipamentos; (ii) Cessão fiduciária de direitos creditórios; (iii) Conta Reserva e Contra Centralizadora; (iv) Fiança da CPFL Renováveis, CPFL Energia e State Grid |\n|  |  | **289.768** | **-** |  |  |\n| **Pós fixado** |  |  |  |  |  |\n| **TJLP** |  |  |  |  |  |\n| FINEM | TJLP e TJLP + de 1,72% a 3,05% | 245.090 | 288.399 | 2012 a 2039 | (i) Penhor e Alienação fiduciária de equipamentos; (ii) Penhor e cessão fiduciária de direitos creditórios (iii) Contas Reserva e Centralizadora e Recebíveis; (iv) Penhor de Ações (v) Penhor de direitos emergentes das autorizações pela Aneel; (vi) Penhor de Ações das Beneficiárias; (vii) Fiança da CPFL Renováveis, CPFL Energia e State Grid; (viii) Fiança Bancária; (ix) Cessão Fiduciária de Títulos Públicos Federais, denominado Nota do Tesouro Nacional - Série B |\n|  |  | **245.090** | **288.399** |  |  |\n| **IPCA** |  |  |  |  |  |\n| FINEM | IPCA + 4,18% a 8,81% | 4.898.464 | 5.066.542 | 2020 a 2040 | Fiança da CPFL Energia e recebíveis |\n| BNB | IPCA + de 1,06 a 1,48% | 185.008 | 194.874 | 2022 a 2044 | Fiança Bancária |\n|  |  | **5.083.472** | **5.261.416** |  |  |\n| **SELIC** |  |  |  |  |  |\n| FINEM | SELIC-10 +1,52% | 700.996 | 304.902 | 2025 a 2027 | Fiança da CPFL Energia e recebíveis |\n| FINEM | SELIC +1,54% | 84.917 | - | 2025 a 2028 | Fiança da CPFL Energia e recebíveis |\n|  |  | **785.913** | **304.902** |  |  |\n| Gastos com captação (¹) |  | **(34.650)** | **(31.351)** |  |  |\n| **Subtotal** |  | **6.369.593** | **5.823.367** |  |  |\n| **Mensuradas ao valor justo - Moeda nacional** |  |  |  |  |  |\n| **Pré-fixada** |  |  |  |  |  |\n| BNDES Emergencial | Pré fixado de 2,35% a 7,42% | 515.328 | 364.696 | 2025 a 2029 | Fiança da CPFL Energia e nota promissória |\n| **Marcação a mercado** |  | (52.351) | (66.622) |  |  |\n| **Subtotal** |  | **462.977** | **298.074** |  |  |\n| **Total moeda nacional** |  | **6.832.570** | **6.121.442** |  |  |\n| **Mensuradas ao valor justo - Moeda Estrangeira** |  |  |  |  |  |\n| **Empréstimos bancários (Lei 4.131)** |  |  |  |  |  |\n| Dólar | US$ + de 1,8530% a 5,1800% | 625.967 | 4.101.588 | 2024 a 2026 | Fiança da CPFL Energia e nota promissória |\n| Euro | Euro + de 0,69% a 4,22% | - | 678.196 | 2021 a 2025 | Fiança da CPFL Energia e nota promissória |\n| Iene | Iene + 0,92% a 1,44% | 1.595.733 | 1.487.270 | 2023 a 2026 | Fiança da CPFL Energia e nota promissória |\n| Renminbi | CNH + Shibor 3 meses + 0,98% | 561.217 | - | 2025 a 2031 | Fiança da CPFL Energia e nota promissória |\n|  |  | **2.782.918** | **6.267.055** |  |  |\n| **Marcação a mercado** |  | **(37.819)** | **(110.503)** |  |  |\n| **Total moeda estrangeira** |  | **2.745.098** | **6.156.551** |  |  |\n|  |  | **9.577.667** | **12.277.993** |  |  |\n\nDeterminados empréstimos bancários, principalmente os contratados em moeda estrangeira, possuem swap convertendo variação cambial e taxa pré-fixada para variação de taxa de juros. Para mais informações sobre as taxas consideradas, vide nota 34. A taxa efetiva dos empréstimos mensurados ao custo variam de 90% a 120% do CDI.\n\nOs saldos de principal dos empréstimos e financiamentos registrados no passivo não circulante têm vencimentos assim programados:\n\n| Ano de vencimento | Consolidado |\n|---|---|\n| 2027 | 3.060.533 |\n| 2028 | 2.372.998 |\n| 2029 | 286.171 |\n| 2030 | 185.074 |\n| 2031 | 114.494 |\n| 2032 a 2036 | 318.854 |\n| 2037 a 2041 | 133.811 |\n| 2042 a 2046 | 16.352 |\n| **Subtotal** | **6.488.287** |\n| Marcação a mercado | (70.734) |\n| **Total** | **6.417.553** |\n\n49",
+   "cost_usd": "0.00119586258",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 2881
+  },
+  {
+   "method": "to_markdown",
+   "page": 50,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "error": null,
+   "value": "Uso Público CPFL\n\nOs principais índices utilizados para atualização dos empréstimos e financiamentos e a composição do perfil de endividamento em moeda nacional e estrangeira, já considerando os efeitos dos instrumentos derivativos estão abaixo demonstrados:\n\n|  | Variação acumulada % |  | Consolidado |  |\n|  |  |  | % da dívida |  |\n| Indexador | 2025 | 2024 | 2025 | 2024 |\n| TJLP | 8,69 | 7,43 | 2,6 | 2,3 |\n| IPCA | 4,26 | 4,83 | 52,7 | 42,6 |\n| CDI | 14,90 | 12,15 | 33,5 | 52,6 |\n| Outros |  |  | 11,2 | 2,5 |\n|  |  |  | 100 | 100 |\n\n**Adições no exercício**\n\n|  | Montantes R$ mil |  |  |  |  |  |  |\n| Modalidade Empresa | Total aprovado | Liberado em 2025 | Pagamento de juros | Amortização de principal | Destinação do recurso | Encargo financeiro e taxa efetiva anual | Taxa efetiva com derivativo |\n| **Moeda estrangeira - Lei 4.131** |  |  |  |  |  |  |  |\n| CPFL Paulista | 295.000 | 295.000 | Semestral | Parcela única em dezembro de 2027 | Capital de giro | JPY + 1,44% | CDI + 0,64% |\n| **Moeda estrangeira - Bancos de Fomento** |  |  |  |  |  |  |  |\n| CPFL Paulista | 1.100.271 | 550.136 | Trimestral | 8 parcelas semestrais a partir de setembro de 2027 | Investimento | RMB + SHIBOR + 0,98% | CDI - 0,14% |\n| **Moeda Nacional - IPCA** |  |  |  |  |  |  |  |\n| Ceran | 16.250 | 16.250 | Trimestral | Mensal a partir de janeiro de 2026 | Investimento e reconstrução | IPCA + 6,81% | Não se aplica |\n| CPFL Renováveis | 221.936 | 21.936 | Mensal | Mensal a partir de julho de 2024 | Investimento | IPCA + 4,18% | Não se aplica |\n| **Moeda Nacional - Pré fixado** |  |  |  |  |  |  |  |\n| CPFL Piratininga | 154.310 | 36.218 | Mensal | Mensal a partir de janeiro de 2027 | Investimento | TR + 2,91% | Não se aplica |\n| CPFL Santa Cruz | 38.858 | 17.900 | Mensal | Mensal a partir de janeiro de 2027 | Investimento | SELIC + 1,54% | Não se aplica |\n| CPFL Santa Cruz | 23.314 | 10.740 | Mensal | Mensal a partir de janeiro de 2027 | Investimento | TR + 2,91% | Não se aplica |\n| Ceran | 65.000 | 65.000 | Trimestral | Mensal a partir de janeiro de 2027 | Investimento e reconstrução | 3,04% | Não se aplica |\n| CPFL RGE | 400.000 | 100.000 | Mensal | Mensal a partir de setembro de 2025 | Capital de giro | 7,42% | CDI - 5,13% a -7,28% |\n| CPFL RGE | 290.000 | 171.392 | Mensal | Mensal a partir de janeiro de 2026 | Investimento e reconstrução | 2,35% | CDI -10,61% a -11,55% |\n| CPFL RGE | 93.389 | 70.580 | Mensal | Mensal a partir de janeiro de 2026 | Investimento e reconstrução | 2,55% | Não se aplica |\n| **Moeda Nacional - Selic** |  |  |  |  |  |  |  |\n| CPFL Piratininga | 257.183 | 58.271 | Mensal | Mensal a partir de janeiro de 2027 | Investimento | SELIC + 1,54% | Não se aplica |\n| CPFL RGE | 704.000 | 396.426 | Mensal | Mensal a partir de setembro de 2025 | Capital de giro | SELIC + 1,52% | Não se aplica |\n|  | 3.659.511 | 1.809.849 |  |  |  |  |  |\n\n**Condições restritivas**\nOs empréstimos e financiamentos obtidos pelas empresas do Grupo exigem o cumprimento de algumas cláusulas restritivas financeiras, sob pena de limitação à distribuição de dividendos, e/ou antecipação de vencimento das dívidas vinculadas. Ainda, o não cumprimento das obrigações ou restrições mencionadas pode ocasionar a inadimplência em relação a outras obrigações contratuais (*cross default*), dependendo de cada contrato de empréstimo e financiamento.\n\nAs apurações são feitas anualmente ou semestralmente, conforme o caso. Como os índices máximo e mínimo variam entre os contratos, apresentamos abaixo os parâmetros mais críticos de cada índice, considerando todos os contratos vigentes em 31 de dezembro de 2025.\n\n**Índices exigidos nas demonstrações financeiras consolidadas da CPFL Energia**\n* Dívida líquida dividida pelo EBITDA ajustado menor ou igual a 3,75\n* EBITDA ajustado dividido pelo resultado financeiro maior ou igual a 2,25\n* Patrimônio líquido dividido pelo patrimônio líquido mais dívida líquida maior ou igual a 0,28.\n\n**Índices exigidos** na demonstração financeira individual de subsidiárias da CPFL Renováveis, detentoras do contrato\n* Índice de Cobertura do Serviço da Dívida (ICSD) maior ou igual a 1,2\n* Índice de Capitalização Própria maior ou igual a 30%.\n\n**Índices exigidos na demonstração financeira individual das subsidiárias de distribuição, detentoras do contrato**\n* Dívida líquida dividida pelo EBITDA ajustado menor ou igual a 4,00\n\n50",
+   "cost_usd": "0.00113605668",
+   "cost_basis": "reported",
+   "input_tokens": 2966,
+   "output_tokens": 2708
+  },
+  {
+   "method": "to_markdown",
+   "page": 51,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "Uso Público CPFL\n\n**Índice exigido nas** demonstrações financeiras consolidadas da State Grid Brazil Power Participações S.A. (“State Grid Brazil”)\n* Patrimônio líquido dividido pelo ativo total (desconsiderando os efeitos do IFRIC 12/OCPC 01) maior ou igual a 0,3.\nA definição de EBITDA no Grupo para fins de apuração de *covenants* leva em consideração principalmente a consolidação de controladas, coligadas e empreendimentos controlados em conjunto com base na participação societária direta ou indiretamente detida pelo Grupo naquelas empresas (tanto para EBITDA como para ativos e passivos).\nA Administração do Grupo monitora esses índices de forma sistemática e constante, de forma que as condições sejam atendidas. Em 31 de dezembro de 2025, a Administração do Grupo não identificou eventos ou condições de não conformidade de cláusulas financeiras e não financeiras.\n\n( 19 ) DEBÊNTURES\n\nA movimentação das debêntures está demonstrada a seguir:\n\nConsolidado\n\n| Modalidade | Saldo em 31/12/2024 | Captação | Amortização principal | Encargos, atualização monetária e marcação a mercado | Encargos pagos | Saldo em 31/12/2025 |\n|---|---|---|---|---|---|---|\n| Mensuradas ao custo - pós fixado | | | | | | |\n| CDI | 10.490.311 | 3.988.000 | (6.020.034) | 1.215.457 | (1.189.613) | 8.484.121 |\n| IPCA | 184.669 | 2.951.000 | (65.446) | 156.619 | (75.360) | 3.151.481 |\n| Gastos com captação | (23.743) | (99.580) | - | 14.294 | - | (109.029) |\n| Total ao custo | 10.651.238 | 6.839.420 | (6.085.480) | 1.386.369 | (1.264.973) | 11.526.573 |\n| Mensuradas ao valor justo - pós fixado | | | | | | |\n| IPCA | 6.452.502 | 1.617.000 | (301.959) | 822.256 | (428.697) | 8.161.102 |\n| Marcação a mercado | (593.394) | - | - | 383.777 | - | (209.617) |\n| Total ao valor justo | 5.859.107 | 1.617.000 | (301.959) | 1.206.033 | (428.697) | 7.951.484 |\n| Total | 16.510.345 | 8.456.420 | (6.387.439) | 2.592.404 | (1.693.670) | 19.478.059 |\n| Circulante | 815.233 | | | | | 1.735.590 |\n| Não Circulante | 15.695.112 | | | | | 17.742.469 |\n\nConsolidado\n\n| Modalidade | Saldo em 31/12/2023 | Captação | Amortização principal | Encargos, atualização monetária e marcação a mercado | Encargos pagos | Saldo em 31/12/2024 |\n|---|---|---|---|---|---|---|\n| Mensuradas ao custo - pós fixado | | | | | | |\n| CDI | 7.940.787 | 4.897.000 | (2.368.525) | 1.139.524 | (1.118.475) | 10.490.311 |\n| IPCA | 568.980 | - | (389.027) | 28.996 | (24.280) | 184.669 |\n| Gastos com captação | (20.509) | (12.869) | - | 9.635 | - | (23.743) |\n| Total ao custo | 8.489.259 | 4.884.131 | (2.757.552) | 1.178.155 | (1.142.754) | 10.651.238 |\n| Mensuradas ao valor justo - pós fixado | | | | | | |\n| IPCA | 4.520.525 | 1.937.000 | (286.965) | 578.609 | (296.668) | 6.452.502 |\n| Marcação a mercado | (84.057) | - | - | (509.337) | - | (593.394) |\n| Total ao valor justo | 4.436.469 | 1.937.000 | (286.965) | 69.273 | (296.668) | 5.859.107 |\n| Total | 12.925.727 | 6.821.131 | (3.044.517) | 1.247.427 | (1.439.423) | 16.510.345 |\n| Circulante | 980.841 | | | | | 815.233 |\n| Não Circulante | 11.944.886 | | | | | 15.695.112 |\n\nEm consonância com o CPC 48, os gastos com emissão referem-se aos custos diretamente atribuíveis à emissão das debêntures e estas são classificadas como (i) passivos financeiros mensurados ao custo amortizado e (ii) passivos financeiros mensurados ao valor justo contra resultado.\nA classificação como passivos financeiros de debêntures mensurados ao valor justo tem o objetivo de confrontar os efeitos do reconhecimento de receitas e despesas oriundas da marcação a mercado dos derivativos de proteção, atrelados às respectivas debêntures, de modo a reduzir o descasamento contábil.\nAs mudanças dos valores justos destas debêntures são reconhecidas no resultado financeiro do Grupo. Em 31 de dezembro de 2025 os ganhos acumulados não realizados obtidos na marcação a mercado das referidas debêntures foram de R$ 209.617 (ganho de R$ 593.394 em 31 de dezembro de 2024), que reduzidos das perdas obtidas não realizadas com a marcação a mercado dos instrumentos financeiros derivativos de R$ 49.059 (perda de R$ 429.844 em 31 de dezembro de 2024), contratados para proteção da variação de\n\n51",
+   "cost_usd": "0.00102711708",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 2394
+  },
+  {
+   "method": "to_markdown",
+   "page": 52,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "Uso Público CPFL\n\ntaxa de juros (nota 34), geraram um ganho total líquido não realizado de R$ 160.558 (ganho de R$ 163.550 em 31 de dezembro de 2024).\n\nOs detalhes das debêntures estão demonstrados a seguir:\n\n|  |  | Consolidado |  | Faixa de vencimento | Garantia |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| Modalidade | Encargos financeiros anuais | 31/12/2025 | 31/12/2024 |  |  |\n| Mensuradas ao Custo - Pós Fixado |  |  |  |  |  |\n| CDI | CDI + 0,30% a 1,50% | 8.484.121 | 10.490.311 | 2021 a 2031 | Fiança da CPFL Energia |\n| IPCA | IPCA + 5,05% a 6,9249% | 3.151.481 | 184.669 | 2024 a 2027 | Fiança da CPFL Energia |\n|  | Gastos com captação | (109.029) | (23.743) |  |  |\n|  |  | 11.526.573 | 10.651.238 |  |  |\n| Mensuradas ao valor justo - pós fixado |  |  |  |  |  |\n| IPCA | IPCA + 4,30% a 7,71% | 8.161.102 | 6.452.501 | 2023 a 2039 | Fiança da CPFL Energia |\n|  | Marcação a mercado | (209.617) | (593.394) |  |  |\n|  | Total | 19.478.059 | 16.510.345 |  |  |\n\nAlgumas debêntures possuem swap convertendo variação de IPCA para variação de CDI. Para mais informações sobre as taxas consideradas, vide nota 34. A taxa efetiva das debêntures mensuradas ao custo variam de CDI + de 0,30% a 1,50% e IPCA + 5,05%.\n\nO saldo de principal de debêntures registrado no passivo não circulante tem seus vencimentos assim programados:\n\n| Ano de vencimento | Consolidado |\n| :--- | :--- |\n| 2027 | 383.686 |\n| 2028 | 1.152.796 |\n| 2029 | 4.016.207 |\n| 2030 | 2.311.754 |\n| 2031 | 2.246.489 |\n| 2032 a 2036 | 7.463.467 |\n| 2037 a 2041 | 377.687 |\n| Subtotal | 17.952.086 |\n| Marcação a mercado | (209.617) |\n| Total | 17.742.469 |\n\nAdições no exercício\n\n| Modalidade Empresa |  | Montantes R$ mil |  | Pagamento de juros | Amortização de principal | Destinação do recurso | Encargo financeiro e taxa efetiva anual | Taxa efetiva com derivativos |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n|  | Quantidade emitida | Liberado em 2025 | Liberado líquido dos gastos de emissão |  |  |  |  |  |\n| Moeda nacional |  |  |  |  |  |  |  |  |\n| IPCA |  |  |  |  |  |  |  |  |\n| CPFL Paulista | 792.000 | 792.000 | 792.000 | Semestral | 5 Parcelas semestrais a partir de fevereiro de 2033 | Investimento | IPCA + 7,7082% | CDI - 0,02% |\n| CPFL Paulista | 570.000 | 570.000 | 552.811 | Semestral | 5 Parcelas semestrais a partir de setembro de 2033 | Investimento | IPCA + 6,8967% | Não se aplica |\n| CPFL Piratininga | 300.000 | 300.000 | 300.000 | Semestral | 5 Parcelas semestrais a partir de fevereiro de 2033 | Investimento | IPCA + 7,7082% | CDI - 0,02% |\n| CPFL Piratininga | 334.000 | 334.000 | 323.826 | Semestral | 5 Parcelas semestrais a partir de maio de 2033 | Investimento | IPCA + 6,9249% | Não se aplica |\n| CPFL Piratininga | 106.000 | 106.000 | 102.683 | Semestral | 5 Parcelas semestrais a partir de setembro de 2033 | Investimento | IPCA + 6,8967% | Não se aplica |\n| CPFL Santa Cruz | 225.000 | 225.000 | 225.000 | Semestral | 5 Parcelas semestrais a partir de fevereiro de 2033 | Investimento | IPCA + 7,7082% | CDI + 0,07% |\n| CPFL RGE | 1.090.000 | 1.090.000 | 1.057.239 | Semestral | 5 Parcelas semestrais a partir de maio de 2033 | Investimento | IPCA + 6,9249% | Não se aplica |\n| CPFL RGE | 351.000 | 351.000 | 340.355 | Semestral | 5 Parcelas semestrais a partir de setembro de 2033 | Investimento | IPCA + 6,8967% | Não se aplica |\n| CPFL Transmissão | 300.000 | 300.000 | 300.000 | Semestral | 5 Parcelas semestrais a partir de fevereiro de 2033 | Investimento | IPCA + 7,7082% | CDI - 0,02% |\n| CPFL Transmissão | 500.000 | 500.000 | 485.468 | Semestral | 5 Parcelas semestrais a partir de maio de 2033 | Investimento | IPCA + 6,9249% | Não se aplica |\n| CDI |  |  |  |  |  |  |  |  |\n| CPFL Paulista | 2.400.000 | 2.400.000 | 2.391.226 | Trimestral | 5 Parcelas trimestrais a partir de fevereiro de 2029 | Gestão de passivos | CDI + 0,59% | Não se aplica |\n| CPFL Transmissão | 583.000 | 583.000 | 581.541 | Trimestral | Parcela única em maio de 2030 | Capital de Giro | CDI + 0,45% | Não se aplica |\n| CPFL Brasil | 380.000 | 380.000 | 379.272 | Parcela única | Parcela única em dezembro de 2026 | Capital de Giro | CDI + 0,30% | Não se aplica |\n| CPFL Renováveis | 625.000 | 625.000 | 625.000 | Parcela única | Parcela única em dezembro de 2026 | Capital de Giro | CDI + 0,30% | Não se aplica |\n|  |  | 8.556.000 | 8.456.420 |  |  |  |  |  |\n\n52",
+   "cost_usd": "0.00118512108",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 2850
+  },
+  {
+   "method": "to_markdown",
+   "page": 53,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "Uso Público CPFL\n\n**Pré-pagamento:**\nNo ano de 2025 foram liquidados antecipadamente R$ 5.616.000 de debêntures, cujos vencimentos originais eram até maio de 2029.\n\n**Condições restritivas**\nAs debêntures emitidas pelas empresas do Grupo exigem o cumprimento de algumas cláusulas restritivas financeiras. As apurações são feitas anualmente ou semestralmente, conforme o caso. Como os índices máximo e mínimo variam entre os contratos, apresentamos abaixo os parâmetros mais críticos de cada índice, considerando todos os contratos vigentes em 31 de dezembro de 2025.\n\n**Índices exigidos nas demonstrações financeiras consolidadas da CPFL Energia**\n* Dívida líquida dividida pelo EBITDA ajustado menor ou igual a 3,75.\n* EBITDA ajustado dividido pelo resultado financeiro maior ou igual a 2,25.\n\nA Administração do Grupo monitora esses índices de forma sistemática e constante, de forma que as condições sejam atendidas. Em 31 de dezembro de 2025, a Administração do Grupo não identificou eventos ou condições de não conformidade de cláusulas financeiras e não financeiras.\n\n** ( 20 ) ENTIDADE DE PREVIDÊNCIA PRIVADA**\n\nAs controladas mantêm Planos de Suplementação de Aposentadoria e Pensões para seus empregados, cujas características:\n\n**20.1 Características**\n**CPFL Paulista**\nAtualmente vigora, para os funcionários da controlada CPFL Paulista através da VIVEST dois planos, com as seguintes características:\n\n1) PPCPFL – Plano de benefício misto (fechado para adesões)\n\n(i) Plano de Benefício Definido (“BD”) – vigente até 31 de outubro de 1997 – plano de benefício saldado que concede um Benefício Suplementar Proporcional Saldado (“BSPS”), na forma de renda vitalícia reversível em pensão, aos participantes inscritos em data anterior a 31 de outubro de 1997, de valor definido em função da proporção do tempo de serviço passado acumulado até a referida data, a partir do cumprimento dos requisitos regulamentares de concessão. A responsabilidade total pela cobertura das insuficiências atuariais desse Plano é da controlada.\n\n(ii) Adoção de um modelo misto, a partir de 1º de novembro de 1997, que contempla:\n\n* Os benefícios de risco (invalidez e morte) no conceito de benefício definido, em que a responsabilidade pela cobertura das insuficiências atuariais desse Plano é da controlada, e\n* As aposentadorias programáveis, no conceito de contribuição variável que consiste em um plano previdenciário que, até a concessão da renda, é do tipo contribuição definida, não gerando qualquer responsabilidade atuarial para a controlada. Somente após a concessão da renda vitalícia, reversível ou não em pensão, é que o plano previdenciário passa a ser do tipo benefício definido e, portanto, passa a gerar responsabilidade atuarial para a controlada.\n\nEm 30 de agosto de 2022 foi aprovada alteração no regulamento do plano para permitir que os assistidos e pensionistas realizassem a conversão voluntária da Renda Vitalícia para a Renda Financeira. Optando pela Renda Financeira, o assistido deixa de ter um benefício definido e passa a ter um benefício flexível e de acordo com o saldo acumulado.\n\n2) CD CPFL – Plano de contribuição definida (aberto para adesões)\n\nPlano cujos benefícios programados têm seu valor permanentemente ajustado ao saldo de conta mantido em favor do participante, inclusive na fase de percepção de benefícios, considerando o resultado líquido de sua aplicação, os valores aportados e os benefícios pagos.\n\nAdicionalmente, para os gestores da controlada há possibilidade de opção por um Plano Gerador de Benefício Livre – PGBL (Contribuição Definida), mantido através do Bradesco.\n\n53",
+   "cost_usd": "0.00078248808",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 1688
+  },
+  {
+   "method": "to_markdown",
+   "page": 54,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "Uso Público CPFL\n\n**CPFL Piratininga**\nA controlada CPFL Piratininga, no contexto do processo de cisão da Bandeirante Energia S.A. (empresa predecessora da controlada), assumiu a responsabilidade pelas obrigações atuariais correspondentes aos empregados aposentados e desligados daquela empresa até a data da efetivação da cisão, assim como pelas obrigações correspondentes aos empregados ativos que lhe foram transferidos.\n\nEm 2 de abril de 1998, a Secretaria de Previdência Complementar – “SPC”, aprovou a reestruturação do plano previdenciário mantido anteriormente pela Bandeirante, dando origem a um “Plano de Benefícios Suplementar Proporcional Saldado – BSPS”, e um “Plano de Benefícios Misto”, com as seguintes características:\n\n1) Plano PSAP/Piratininga (fechado para adesões e saldado):\n\n(i) Plano de Benefício Definido (“BD”) – vigente até 31 de março de 1998 – plano de benefício saldado, que concede um Benefício Suplementar Proporcional Saldado (“BSPS”) na forma de renda vitalícia reversível em pensão, aos participantes inscritos até 31 de março de 1998, de valor definido em função da proporção do tempo de serviço passado acumulado até a referida data, a partir do cumprimento dos requisitos regulamentares de concessão. No caso de morte em atividade e entrada em invalidez, os benefícios incorporam todo o tempo de serviço passado. A responsabilidade total pela cobertura das insuficiências atuariais desse Plano é da controlada.\n(ii) Plano de Benefício Definido – vigente após 31 de março de 1998 – plano do tipo BD, que concede renda vitalícia reversível em pensão relativamente ao tempo de serviço passado acumulado após 31 de março de 1998 na base de 70% da média salarial mensal real, referente aos últimos 36 meses de atividade. No caso de morte em atividade e entrada em invalidez, os benefícios incorporam todo o tempo de serviço. A responsabilidade pela cobertura das insuficiências atuariais desse Plano é paritária entre a controlada e os participantes.\n(iii) Plano de Contribuição Variável – implantado junto com o Plano BD vigente após 31 de março de 1998, é um plano previdenciário que, até a concessão da renda, é do tipo contribuição definida, não gerando qualquer responsabilidade atuarial para a controlada. Somente após a concessão da renda vitalícia, reversível ou não em pensão, é que o plano previdenciário passa a ser do tipo benefício definido e, portanto, passa a gerar responsabilidade atuarial para a controlada.\n\nEm 31 de maio de 2022 foi aprovada alteração no regulamento do plano para saldar o benefício suplementar e permitir que os participantes ativos, assistidos e pensionistas realizassem a conversão voluntária da Renda Vitalícia para a Renda Financeira. Optando pela Renda Financeira, o participante deixa de ter um benefício definido e passa a ter um benefício flexível e de acordo com o saldo acumulado.\n\n2) CD CPFL – Plano de contribuição definida (aberto para adesões)\n\nPlano cujos benefícios programados têm seu valor permanentemente ajustado ao saldo de conta mantido em favor do participante, inclusive na fase de percepção de benefícios, considerando o resultado líquido de sua aplicação, os valores aportados e os benefícios pagos.\n\nAdicionalmente, para os gestores da controlada há possibilidade de opção por um Plano Gerador de Benefício Livre - PGBL (contribuição definida), mantido através do Bradesco.\n\n**CPFL RGE**\nA controlada CPFL RGE mantém planos de suplementação de aposentadoria e pensões para seus colaboradores e ex-colaboradores, administrado pela Fundação Família Previdência, anteriormente denominada Fundação CEEE de Previdência Privada, sendo:\n\n(i) “Plano 1”: Plano do tipo “benefício definido” com nível de benefício igual a 100% da média corrigida dos últimos 36 salários, descontado o benefício presumido da Previdência Social, com um Ativo Líquido Segregado, que se encontra fechado à adesão de novos participantes desde 2011. Este plano estava registrado na extinta Rio Grande Energia S.A. até o agrupamento das distribuidoras aprovado em 31 de dezembro de 2018; e\n(ii) “Plano 2” (Plano oriundo da AES Sul): Plano do tipo “benefício definido”, que se encontra fechado à adesão de novos participantes desde fevereiro de 2011. A contribuição da controlada é paritária à contribuição dos colaboradores beneficiados, na proporção de um para um, inclusive no que diz respeito ao plano de custeio administrativo da Fundação.\n\nPara os colaboradores contratados após o fechamento dos planos da Fundação Família Previdência, foram implantados planos de previdência privada na modalidade de “contribuição definida”, sendo Bradesco Vida e Previdência para colaboradores contratados entre 1997 e 2018 pela extinta Rio Grande Energia S.A., e Itauprev para os colaboradores contratados pela CPFL RGE a partir de 2011, bem como para novos colaboradores a serem contratados após o evento de agrupamento das distribuidoras.\n\n54",
+   "cost_usd": "0.00098415108",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 2270
+  },
+  {
+   "method": "to_markdown",
+   "page": 66,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "Uso Público CPFL\n\n( 24 ) PATRIMÔNIO LÍQUIDO\n\nA participação dos acionistas no patrimônio líquido da Companhia em 31 de dezembro de 2025 e 2024 está assim distribuída:\n\n|  | Quantidade de ações |  |  |  |\n| :--- | :--- | :--- | :--- | :--- |\n|  | 31/12/2025 |  | 31/12/2024 |  |\n| Acionistas | Ordinárias | Participação % | Ordinárias | Participação % |\n| State Grid Brazil Power Participações S.A. | 730.435.698 | 63,39% | 730.435.698 | 63,39% |\n| ESC Energia S.A. | 234.086.204 | 20,32% | 234.086.204 | 20,32% |\n| Membros da Diretoria Executiva | 500 | 0,00% | 500 | 0,00% |\n| Demais acionistas | 187.732.038 | 16,29% | 187.732.038 | 16,29% |\n| Total | 1.152.254.440 | 100% | 1.152.254.440 | 100% |\n\n24.1 Gestão do capital\n\nA política do Grupo é manter uma base sólida de capital para manter a confiança do investidor, dos credores, do mercado e a sustentabilidade do negócio. A Administração monitora o retorno de capital e bem como a estratégia de subida de dividendos das controladas para Companhia, e da Companhia para os controladores.\n\nO Grupo gerencia o nível de alavancagem ponderando as vantagens e a segurança proporcionada por uma posição de capital próprio mais elevada. O Grupo monitora o capital utilizando o índice de alavancagem calculado pela dívida líquida em relação ao EBITDA.\n\nAo longo de 2025, a estrutura de capital e a alavancagem consolidada da CPFL Energia permaneceram em níveis adequados. A dívida líquida do Grupo alcançou 2,30 vezes o EBITDA em 2025 (2,07 vezes em 2024), no critério de medição dos *covenants* financeiros do Grupo, ligeiramente maior do que no ano anterior. A política do grupo é manter este índice igual ou abaixo de 3,75, visto que a maioria de seus empréstimos utilizam esta medição. Historicamente, a Companhia não vem adquirindo suas próprias ações no mercado.\n\n24.2 Reserva de capital\n\nRefere-se basicamente ao (i) registro de operações envolvendo a controlada CPFL Renováveis em combinação de negócios e oferta pública de ações de 2011 a 2014 (R$ 467.927); (ii) redução por aquisição de participação na CPFL Renováveis, anteriormente detida pela controladora State Grid em 2019 (R$ 2.034.920); (iii) aumento por aquisição de participação adicional, pela controlada CPFL Cone Sul, na CPFL Transmissão em 2022 (R$ 250.347) e (iv) redução por outras movimentações em participações sem alteração no controle (R$ 78.311).\n\nDe acordo com o ICPC 09 (R3) e IFRS 10 / CPC 36, estes efeitos foram reconhecidos como transações entre acionistas e contabilizado diretamente no Patrimônio Líquido.\n\n24.3 Reserva de lucros\n\nO saldo da reserva de lucros em 31 de dezembro de 2025 é de R$ 16.139.278, que compreende: (i) reserva legal de R$ 1.877.614, (ii) reserva de lucros a realizar de R$ 3.822.612 e (iii) reserva de reforço de capital de giro R$ 7.510.454.\n\n24.4 Resultado abrangente acumulado\n\nO resultado abrangente acumulado é composto por:\n\n(i) Custo atribuído: Refere-se ao registro da mais valia do custo atribuído ao imobilizado das geradoras, no montante credor de R$ 212.298;\n\n(ii) Entidade de previdência privada: o saldo devedor de R$ 1.851.271 (líquido de imposto de renda e contribuição social) corresponde aos efeitos registrados diretamente em resultados abrangentes, de acordo com o IAS 19 / CPC 33 (R2);\n\n(iii) Efeitos do risco de crédito na marcação a mercado de ativos e passivos financeiros, líquido dos efeitos tributários, de acordo com o IFRS 9 / CPC 48 (R$ 3.645).\n\n24.5 Dividendo\n\nNa Assembleia Geral Ordinária e Extraordinária de 29 de abril de 2025 foi aprovada a declaração de dividendo adicional proposto de R$ 1.855.190 referente ao exercício de 2024.\n\nA Companhia está propondo para o exercício de 2025, o montante de R$ 1.371.081 de dividendo mínimo obrigatório e R$ 2.928.598 de dividendo adicional proposto.\n\nEm 2025, a Companhia efetuou pagamento R$ 3.209.618 de dividendos.\n\n66",
+   "cost_usd": "0.00072600858",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 1525
+  },
+  {
+   "method": "to_markdown",
+   "page": 67,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "Uso Público CPFL\n\n24.6 Destinação do lucro líquido do exercício\nO Estatuto Social da Companhia prevê a distribuição como dividendo de no mínimo 25% do lucro líquido ajustado na forma da lei, aos titulares de suas ações.\n\nA proposta de destinação do lucro líquido do exercício está demonstrada no quadro a seguir:\n\n|  | 2025 |\n| --- | --- |\n| Lucro líquido do exercício - controladora | 5.484.324 |\n| Realização de reserva de lucros a realizar | 26.155 |\n| Realização do resultado abrangente | 26.412 |\n| Dividendo prescrito | 13.802 |\n| Lucro líquido base para destinação | 5.550.694 |\n| Reserva de lucros a realizar | (773.574) |\n| Reserva de capital de giro | (477.441) |\n| Dividendos mínimos obrigatórios | (1.371.081) |\n| Dividendo adicional proposto | (2.928.598) |\n\nA Administração do Grupo está propondo a destinação de R$ 477.441 à reserva estatutária - reforço de capital de giro. Adicionalmente, parte do lucro do ano foi alocada à reserva de lucros a realizar no montante de R$ 773.574 referente principalmente à atualização monetária do ativo financeiro da concessão das distribuidoras. O montante remanescente de R$ 2.928.598 foi proposto como dividendo adicional, que adicionado ao dividendo mínimo obrigatório totalizou R$ 4.299.679.\n\n( 25 ) LUCRO POR AÇÃO\n\nLucro por ação – básico e diluído\nO cálculo do lucro por ação básico e diluído em 31 de dezembro de 2025 e 2024 foi baseado no lucro líquido do exercício atribuível aos acionistas controladores e o número médio ponderado de ações ordinárias em circulação durante os períodos apresentados:\n\n|  | 2025 | 2024 |\n| --- | --- | --- |\n| Numerador |  |  |\n| Lucro líquido atribuído aos acionistas controladores | 5.484.324 | 5.457.652 |\n| Denominador |  |  |\n| Número de ações em poder dos acionistas | 1.152.254.440 | 1.152.254.440 |\n|  |  |  |\n| Lucro por ação | 4,76 | 4,74 |\n\n67",
+   "cost_usd": "0.00061824708",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 1214
+  },
+  {
+   "method": "to_markdown",
+   "page": 72,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "Uso Público CPFL\n\nrealizadas no mercado livre, são realizadas em condições consideradas pelo Grupo como sendo semelhante às de mercado à época da negociação, em consonância com as políticas internas pré-estabelecidas pela Administração do Grupo. Quando realizadas no mercado regulado, os preços cobrados são definidos através de mecanismos definidos pelo Poder Concedente.\n\nb) **Intangível, imobilizado, materiais e prestação de serviços** - Referem-se principalmente a serviços prestados de assessoria e gestão de usinas, consultoria e engenharia.\n\nc) **Contrato de mútuo** – referem-se principalmente a contratos celebrados entre controladas CPFL Paulista, CPFL Piratininga, CPFL RGE, CPFL Santa Cruz e CPFL Brasil com a entidade sob controle comum State Grid Europe Limited (SGEL), com vencimento em setembro de 2028 e juros semestrais a partir de março de 2026 e remunerado a renminbi + 1,98%, com derivativos contratados de CDI - 0,365%. Em 2024 referia-se às controladas CPFL Renováveis e CPFL Brasil e a controladora SGBp, com vencimento até junho de 2028 e remunerado a CDI + 1,1% a.a, que foram liquidados antecipadamente em dezembro de 2025.\n\nd) **Outras operações financeiras** - referem-se principalmente à emissão de debêntures pela controlada CPFL Paulista, adquiridas pela controladora SGBp. A taxa efetiva anual destas debêntures é de CDI + 0,59% com vencimento a partir de fevereiro de 2029.\n\nAlgumas controladas da Companhia possuem planos de suplementação de aposentadoria mantidos junto à Vivest e Família Previdência, oferecidos aos respectivos empregados. Mais informações, vide nota 20 Entidade de Previdência Privada.\n\nO Grupo possui um “Comitê de Partes Relacionadas”, formado por dois membros independentes e um executivo do grupo, que avalia as principais transações comerciais efetuadas com partes relacionadas.\n\nA Administração considerou a proximidade de relacionamento com as partes relacionadas associada a outros fatores para determinar o nível de detalhes de divulgação das transações e acredita que as informações relevantes sobre as transações com partes relacionadas estão adequadamente divulgadas.\n\nA remuneração total do pessoal-chave da administração em 2025, conforme requerido pela Deliberação CVM nº 642/2010 e CPC 05(R1) foi de R$ 80.523 (R$ 80.597 em 2024). Este valor é composto por R$ 64.220 (R$ 65.017em 2024) referente a benefícios de curto prazo, R$ 1.694 (R$ 1.675 em 2024) de benefícios pós-emprego e R$ 14.610 (R$ 13.905 em 2024) de outros benefícios de longo prazo, e refere-se ao valor registrado pelo regime de competência.\n\nO saldo de mútuo ativo na controladora em 31 de dezembro de 2025 no montante de R$ 161.603 (R$ 153.103 em 31 de dezembro de 2024) refere-se substancialmente ao mútuo efetuado com controladas da CPFL Renováveis (R$ 125.019) e com a controlada CPFL Serviços (R$ 36.584), com vencimento entre janeiro e dezembro de 2026 e remunerado por CDI + 0,9% e entre 102,98% e 105,75% do CDI.\n\n**Transações envolvendo acionistas controladores, entidades sob o controle comum ou influência significativa e empreendimentos controlados em conjunto:**\n\n| Consolidado | ATIVO 31/12/2025 | ATIVO 31/12/2024 | PASSIVO 31/12/2025 | PASSIVO 31/12/2024 | RECEITA 2025 | RECEITA 2024 | DESPESA/CUSTO 2025 | DESPESA/CUSTO 2024 |\n|---|---|---|---|---|---|---|---|---|\n| **Outras Operações Financeiras** |  |  |  |  |  |  |  |  |\n| State Grid Brazil Power Participações S.A. | - | - | 325.563 | 1.507.938 | - | - | (97.450) | (177.955) |\n| **Compra e venda de energia e encargos** |  |  |  |  |  |  |  |  |\n| Entidades sob o controle comum | - | - | - | - | 2.050 | 1.314 | (424.459) | (410.890) |\n| Empreendimentos controlados em conjunto e outros (CPFL Energia consolidado) | - | - | 76.888 | 104.378 | 678 | 474 | (897.183) | (965.058) |\n| **Intangível, imobilizado, ativo contratual, materiais, prestação de Serviço e outros** |  |  |  |  |  |  |  |  |\n| Entidades sob o controle comum | - | 15.355 | 557 | 702 | - | - | (25.979) | (96.285) |\n| Empreendimentos controlados em conjunto e outros (CPFL Energia consolidado) | 556 | 250 | - | - | 10.813 | 6.614 | - | - |\n| **Contrato de Mútuo** |  |  |  |  |  |  |  |  |\n| Entidades sob o controle comum | - | - | 4.412.650 | - | - | - | (41.657) | - |\n| State Grid Brazil Power Participações S.A. | - | - | - | 2.485.694 | - | - | (368.077) | (311.573) |\n| **Dividendo e Juros Sobre o Capital Próprio** |  |  |  |  |  |  |  |  |\n| Empreendimentos controlados em conjunto (CPFL Energia consolidado) | 11.194 | 19.022 | - | - | - | - | - | - |\n| **Outros** |  |  |  |  |  |  |  |  |\n| Instituto CPFL | - | - | 467 | - | - | - | (5.299) | (5.115) |\n\n72",
+   "cost_usd": "0.00094187808",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 2148
+  },
+  {
+   "method": "to_markdown",
+   "page": 73,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "Uso Público CPFL\n\n( 32 ) SEGUROS\n\nO Grupo mantém contratos de seguros com cobertura determinada por orientação de especialistas, levando em conta a natureza e o grau de risco por montantes considerados suficientes para cobrir eventuais perdas significativas sobre seus ativos e/ou responsabilidades. No consolidado as principais coberturas de seguros são:\n\n| Descrição | Ramo da apólice | Consolidado 31/12/2025 |\n| :--- | :--- | :--- |\n| Ativo fixo | Riscos operacionais, lucros cessantes, riscos de engenharia e multirrisco | 2.344.255 |\n| Transporte | Transporte nacional e internacional | 1.490.562 |\n| Responsabilidade civil | Geral, obras civis instalação e montagem, concessionárias ou não de distribuição de energia elétrica, riscos ambientais e resp. civil profissional | 335.157 |\n| Pessoas | Vidas em grupo e acidentes pessoais | 2.280.587 |\n| Garantia | Seguro Garantia | 5.952.207 |\n| Outros | Responsabilidade civil dos administradores e outros | 222.600 |\n| Total |  | 12.625.367 |\n\nDeterminadas apólices para cobertura de ativo fixo e responsabilidade civil são compartilhadas entre empresas do Grupo. O prêmio é pago proporcionalmente por cada empresa envolvida de acordo com critérios definidos pela Administração.\n\n( 33 ) GESTÃO DE RISCOS\n\nOs negócios do Grupo compreendem, principalmente, geração, transmissão, comercialização e distribuição de energia elétrica. Como concessionárias de serviços públicos, as atividades e/ou tarifas de suas principais controladas são reguladas pela ANEEL.\n\n**Estrutura do gerenciamento de risco**\n\nNo Grupo, a gestão de riscos é conduzida através de uma estrutura que envolve as áreas de negócio, a Diretoria de Auditoria, Riscos, Integridade e DPO (Data Protection Officer), a Diretoria Executiva da CPFL Energia, Comitê de Auditoria o Conselho de Administração da CPFL Energia. Essa gestão é regulamentada pela Política de Gerenciamento de Riscos que descreve e regulamenta o gerenciamento corporativo de riscos, as principais responsabilidades das partes envolvidas e os limites de exposição aos principais riscos.\n\n**Compete ao Conselho de Administração da CPFL Energia:**\n\n* Orientar a condução dos negócios, observando, dentre outros, o monitoramento dos riscos empresariais exercido através do modelo de gerenciamento corporativo de risco adotado pela Companhia;\n* Zelar para que a Diretoria possua mecanismos e controles internos para conhecer e avaliar os Riscos;\n* Tomar conhecimento sobre as alterações no Mapa Corporativo de Riscos;\n* Deliberar sobre as mudanças de limite de riscos encaminhadas pela Diretoria Executiva da CPFL Energia;\n* Deliberar sobre a inclusão ou exclusão de Risco(s) no Mapa Corporativo de Riscos;\n* Tomar conhecimento de exposições e planos de ação em caso de eventual extrapolação do limite de riscos encaminhadas pela Diretoria Executiva da CPFL Energia.\n\n**Cabe ao Comitê de Auditoria:**\n\n* Avaliar e monitorar as exposições de risco da Companhia;\n* Assessorar o Conselho de Administração da CPFL Energia no monitoramento e controle da qualidade das demonstrações financeiras, nos controles internos e no gerenciamento de riscos.\n\n**Ao Conselho Fiscal compete, entre outros:**\n\n* Certificar que a Administração tem meios para identificar os riscos sobre a elaboração, divulgação e acuracidade das demonstrações financeiras aos quais o Grupo CPFL está exposto, bem como monitorar a eficácia do ambiente de controles.\n\n**À Diretoria Executiva da CPFL Energia cabe:**\n\n* Recomendar mudança de metodologias de limite de risco ao Conselho de Administração da CPFL Energia;\n\n73",
+   "cost_usd": "0.00059711058",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 1153
+  },
+  {
+   "method": "to_markdown",
+   "page": 74,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "Uso Público CPFL\n\n- Avaliar a eficácia da Política de Gerenciamento de Riscos e dos sistemas de gerenciamento de riscos e prestar contas ao Conselho de Administração da CPFL Energia sobre essa avaliação;\n- Tomar conhecimento de exposições e planos de ação em caso de eventual extrapolação dos limites de riscos.\n\n**A Diretoria de Auditoria, Riscos, Integridade e DPO da CPFL Energia é responsável por:**\n\n- Coordenar o processo de avaliação de riscos corporativos, desenvolvendo e mantendo atualizadas as metodologias de Gestão Corporativa de Riscos;\n- Desenvolver e definir, em conjunto com os gestores dos negócios, indicadores para monitoramento dos riscos, critérios de classificação da exposição e propostas de limite. Além de, sob demanda, avaliar necessidade de revisões;\n- Monitorar as exposições aos riscos de acordo com suas respectivas periodicidades de atualização e acompanhar a implantação dos planos de ação pelos gestores dos negócios;\n- Reportar semestralmente em Reunião de Diretoria Executiva da CPFL Energia, Comitê de Auditoria e reunião do Conselho de Administração da CPFL Energia as exposições do Mapa Corporativo de Riscos;\n- Em caso de extrapolação do limite de risco:\n  a) Validar o preenchimento do Formulário de Extrapolação de Limites de Risco, realizado pelo(a) responsável pelo risco, e avaliar suficiência das informações;\n  b) Acompanhar a apresentação do modelo de risco e a justificativa para a Diretoria Executiva da CPFL Energia, Comitê de Auditoria e Conselho de Administração da CPFL Energia;\n  c) Acompanhar o status dos planos de ação sinalizados para reenquadramento das exposições aos limites aprovados até a sua conclusão.\n\nAs áreas de negócio possuem responsabilidade primária pela gestão dos riscos inerentes aos seus processos, devendo conduzi-los dentro dos limites de exposição definidos e implementando planos de mitigação para as principais exposições, bem como desenvolver e manter um ambiente adequado de controles operacionais para efetividade e continuidade dos negócios de suas respectivas unidades de gestão.\n\nOs principais fatores de risco de mercado que afetam os negócios são como seguem:\n\n**Risco de taxa de câmbio:** Esse risco decorre de a possibilidade do Grupo vir a incorrer em perdas e em restrições de caixa por conta de flutuações nas taxas de câmbio, aumentando os saldos de passivo denominados em moeda estrangeira. A exposição relativa à captação de recursos em moeda estrangeira está coberta por operações financeiras de swap. A quantificação destes riscos está apresentada na nota 34. Adicionalmente as controladas do Grupo estão expostas em suas atividades operacionais, à variação cambial na compra de energia elétrica de Itaipu. O mecanismo de compensação - CVA protege as controladas de distribuição de eventuais perdas econômicas.\n\n**Risco de taxa de juros e de indexadores de inflação:** Esse risco é oriundo da possibilidade de o Grupo vir a incorrer em perdas por conta de flutuações nas taxas de juros e nos indexadores de inflação que aumentem as despesas financeiras relativas a empréstimos, financiamentos e debêntures. A quantificação deste risco está apresentada na nota 34.\n\n**Risco de crédito:** O risco surge da possibilidade das controladas virem a incorrer em perdas resultantes da dificuldade de recebimento de valores faturados a seus clientes. Este risco é gerenciado pelos segmentos de comercialização e serviços através de normas e diretrizes aplicadas na aprovação, exigência de garantias e acompanhamento das operações. No segmento de distribuição, mesmo sendo muito pulverizado, o risco é gerenciado através do monitoramento da inadimplência, ações de cobrança e corte de fornecimento. No segmento de geração existem contratos no ambiente regulado (ACR) e bilaterais que preveem a apresentação de Contratos de Constituição de Garantias.\n\n**Risco de sub/sobrecontratação das distribuidoras:** Risco inerente ao negócio de distribuição de energia no mercado brasileiro ao qual as distribuidoras do Grupo CPFL e todas as distribuidoras do mercado estão expostas. As distribuidoras podem ficar impossibilitadas de repassar integralmente os custos de suas compras de energia elétrica em duas situações: (i) quando o volume de energia contratada for superior a 105% da energia demandada pelos consumidores e (ii) quando o nível de contratos for inferior a 100% desta energia demandada. No primeiro caso a energia contratada acima dos 105% é vendida na CCEE (Câmara de Comercialização de Energia Elétrica) e não é repassada aos consumidores, ou seja, em cenários de PLD (Preço de liquidação das diferenças) inferior ao preço de compra desses contratos, há uma perda para a concessão. No segundo caso, além de as distribuidoras serem obrigadas a adquirir energia ao valor do PLD na CCEE e não possuírem garantias de repasse integral na tarifa dos consumidores, há uma penalidade por\n\n74",
+   "cost_usd": "0.00062587008",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 1236
+  },
+  {
+   "method": "to_markdown",
+   "page": 75,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "error": null,
+   "value": "Uso Público CPFL\n\ninsuficiência de lastro contratual. Essas situações podem ser mitigadas se as distribuidoras fizerem jus a exposições ou sobras involuntárias.\n\n**Risco de mercado das comercializadoras**: Esse risco decorre de a possibilidade de as comercializadoras incorrerem em perdas financeiras por conta de variações nos preços que irão valorar as posições de sobras e/ou déficits de energia de seu portfólio no mercado livre, que são marcadas a mercado e suscetíveis a volatilidade associada à flutuação do preço de energia.\n\n**Risco quanto à escassez de energia hídrica**: A energia vendida pelo Grupo é majoritariamente produzida por usinas hidrelétricas. Um período prolongado de escassez de chuva pode resultar na redução do volume de água dos reservatórios das usinas, comprometendo a recuperação de seu volume, podendo acarretar em perdas em função do aumento de custos na aquisição de energia ou redução de receitas com a implementação de programas abrangentes de conservação de energia elétrica ou adoção de um novo programa de racionamento, como o verificado em 2001.\n\nEm 2025, observou-se uma hidrologia desfavorável pelo 2º ano consecutivo, registrando 78% da média de longo termo e constituindo o 8º pior ano no histórico de 95 anos. As regiões mais impactadas foram sudeste e centro-oeste e nordeste, contido, devido a ações operativas e de planejamento advindas do Plano de Recuperação dos Reservatórios de Regularização de Usinas Hidrelétricas do País – PRR (Art. 30 da Lei nº 14.182, de 2021) foi possível preservar os recursos hídricos e iniciar 2026 com cerca de 46% da capacidade armazenável no Sistema Interligado Nacional. Apesar disso, o ONS tem alertado para riscos pontuais de atendimento eletroenergético, agravado pela elevada participação de fontes renováveis na matriz nacional (40%), perspectiva de hidrologia adversa no verão de 2026 (abaixo de 80%) e atraso no leilão de reserva de capacidade.\n\n**Risco de aceleração de dívidas**: O Grupo possui contratos de empréstimos, financiamentos e debêntures, com cláusulas restritivas (*covenants*) normalmente aplicáveis a esses tipos de operação. Essas cláusulas restritivas são monitoradas e não limitam a capacidade de condução do curso normal das operações, se atendidas nas periodicidades exigidas contratualmente ou se obtida a anuência prévia dos credores para o não atendimento.\n\n**Risco regulatório**: As tarifas de fornecimento de energia elétrica cobradas pelas controladas de distribuição dos consumidores cativos são fixadas pela ANEEL, de acordo com a periodicidade prevista nos contratos de concessão celebrados com o Governo Federal e em conformidade com a metodologia de revisão tarifária periódica estabelecida para o ciclo tarifário. Uma vez homologada essa metodologia, a ANEEL determina as tarifas a serem cobradas pelas distribuidoras dos consumidores finais. As tarifas assim fixadas, conforme disposto na Lei nº 8.987/1995, devem assegurar o equilíbrio econômico-financeiro do contrato de concessão no momento da revisão tarifária, mas podem gerar reajustes menores em relação ao esperado pelas controladas de distribuição.\n\n**Gerenciamento de riscos dos instrumentos financeiros**\nO Grupo mantém políticas e estratégias operacionais e financeiras visando liquidez, segurança e rentabilidade de seus ativos. Desta forma possuem procedimentos de controle e acompanhamento das transações e saldos dos instrumentos financeiros, com o objetivo de monitorar os riscos e taxas vigentes em relação às praticadas no mercado. A avaliação desse potencial impacto, oriundo da volatilidade dos fatores de risco e suas correlações, é realizada periodicamente para apoiar o processo de tomada de decisão a respeito da estratégia de gestão do risco, que pode incorporar instrumentos financeiros, incluindo derivativos.\n\nAs carteiras compostas por esses instrumentos financeiros são monitoradas mensalmente, permitindo o acompanhamento dos resultados financeiros e seu impacto no fluxo de caixa.\n\n**Controles para gerenciamento dos riscos**: Para o gerenciamento dos riscos inerentes aos instrumentos financeiros e de modo a monitorar os procedimentos estabelecidos pela Administração, o Grupo possui uma assessoria financeira contratada para realizar e reportar o cálculo do *Mark to Market*, *Stress Testing* e *Duration* dos instrumentos, além de se utilizar do sistema de software Bloomberg para auxílio deste processo, avaliando os riscos aos quais o Grupo estão expostos. Historicamente, os instrumentos financeiros contratados pelo Grupo suportados por estas ferramentas, têm apresentado resultados adequados para mitigação dos riscos. Ressalta-se que o Grupo tem a prática de contratação de instrumentos derivativos, sempre com as devidas aprovações de alçadas, somente quando há uma exposição a qual a Administração considera como risco. Adicionalmente, o Grupo não realiza transações envolvendo derivativos especulativos.\n\n75",
+   "cost_usd": "0.00098428968",
+   "cost_basis": "reported",
+   "input_tokens": 2966,
+   "output_tokens": 2270
+  },
+  {
+   "method": "to_markdown",
+   "page": 76,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "Uso Público CPFL\n\n( 34 ) INSTRUMENTOS FINANCEIROS\n\nOs principais instrumentos financeiros, marcados a valores justos e/ou cujo valor contábil é diferente do respectivo valor justo, classificados de acordo com as práticas contábeis adotadas pelo Grupo, são como segue:\n\n|  | Nota explicativa | Categoria / Mensuração | Nível (*) | Consolidado<br>31/12/2025<br>Contábil | Valor Justo |\n| --- | --- | --- | --- | --- | --- |\n| **Ativo** |  |  |  |  |  |\n| Caixa e equivalentes de caixa | 5 | (a) | Nível 2 | 2.229.320 | 2.229.320 |\n| Títulos e valores mobiliários | 6 | (a) | Nível 1 | 675.762 | 675.762 |\n| Derivativos | 34 | (a) | Nível 2 | 595.864 | 595.864 |\n| Ativo financeiro da concessão | 11 | (a) | Nível 3 | 29.623.619 | 29.623.619 |\n| Ativo financeiro setorial | 9 | (a) | Nível 2 | 2.402.306 | 2.402.306 |\n| **Total** |  |  |  | **35.526.871** | **35.526.871** |\n|  |  |  |  |  |  |\n| **Passivo** |  |  |  |  |  |\n| Empréstimos e financiamentos - principal e encargos | 18 | (b) | Nível 2 (***) | 6.369.593 | 6.653.526 |\n| Empréstimos e financiamentos - principal e encargos (**) | 18 | (a) | Nível 2 | 3.208.075 | 3.208.075 |\n| Debêntures - principal e encargos | 19 | (b) | Nível 2 (***) | 11.526.574 | 11.611.069 |\n| Debêntures - principal e encargos (**) | 19 | (a) | Nível 2 | 7.951.485 | 7.951.485 |\n| Mútuos com partes relacionadas (**) | 31 | (a) | Nível 2 | 4.412.650 | 4.412.650 |\n| Derivativos | 34 | (a) | Nível 2 | 403.394 | 403.394 |\n| Passivo financeiro setorial | 9 | (a) | Nível 2 | 1.990.647 | 1.990.647 |\n| **Total** |  |  |  | **35.862.418** | **36.230.846** |\n\n(*) Refere-se a hierarquia para determinação do valor justo\n\n(**) Em função da designação inicial deste passivo financeiro, o consolidado apresentou um ganho de R$ 470.731 em 2025 (ganho de R$ 524.101 em 2025).\n\n(***) Apenas para fins de divulgação de acordo com o CPC 40 (R1) / IFRS 7\n\n**Legenda**\n**Categoria / Mensuração:**\n(a) - Valor justo contra o resultado\n(b) - Mensurados ao custo amortizado\n\nA classificação dos instrumentos financeiros em custo amortizado ou a valor justo contra resultado baseia-se no modelo de negócios e nas características de fluxo de caixa esperado pelo Grupo para cada instrumento.\n\nOs instrumentos financeiros cujos valores contábeis se aproximam dos valores justos, devido à sua natureza, na data destas demonstrações financeiras, são:\n\n○ Ativos financeiros: (i) consumidores, concessionárias e permissionárias, (ii) arrendamentos, (iii) contas a receber – CDE, (iv) cauções, fundos e depósitos vinculados, (v) serviços prestados a terceiros, (vi) convênios de arrecadação e (vii) mútuo entre coligadas, controladas e controladora;\n\n○ Passivos financeiros: (i) fornecedores, (ii) taxas regulamentares, (iii) uso do bem público, (iv) consumidores e concessionárias a pagar, (v) FNDCT/EPE/PROCEL, (vi) convênio de arrecadação, (vii) fundo de reversão, (viii) Contas a pagar de aquisição de negócios e (ix) descontos tarifários – CDE.\n\nAdicionalmente, não houve em 2025 transferências entre os níveis de hierarquia de valor justo.\n\n**a) Valorização dos instrumentos financeiros**\n\nConforme mencionado na nota 4, o valor justo de um título corresponde ao seu valor de vencimento (valor de resgate) trazido a valor presente pelo fator de desconto (referente à data de vencimento do título) obtido da curva de juros de mercado em reais.\n\nOs três níveis de hierarquia de valor justo são:\n\nNível 1: Preços cotados em mercado ativo para instrumentos idênticos;\n\nNível 2: Informações observáveis diferentes dos preços cotados em mercado ativo que são observáveis para o ativo ou passivo, diretamente (como preços) ou indiretamente (derivados dos preços);\n\nNível 3: Instrumentos cujos fatores relevantes não são dados observáveis de mercado.\n\n76",
+   "cost_usd": "0.00101914758",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 2371
+  },
+  {
+   "method": "to_markdown",
+   "page": 82,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "error": null,
+   "value": "Uso Público CPFL\n\nA transação teve como objetivo a integração dos negócios de geração e comercialização de energia elétrica, visando à otimização da gestão do portfólio energético, ao aumento da competitividade do Grupo CPFL no mercado livre de energia, bem como ao aprimoramento de sua estrutura societária.\n\nCom a efetivação da incorporação, a CPFL Geração foi extinta, sendo a CPFL Brasil sua sucessora universal, assumindo a totalidade dos seus bens, direitos e obrigações.\n\nPara fins destas demonstrações financeiras consolidadas, não há impactos provenientes desta reestruturação societária.\n\n**37.2 Curtailment**\n\nDurante o exercício social encerrado em 31 de dezembro de 2025, a Companhia tomou conhecimento da ocorrência de eventos de *curtailment* que impactaram a operação de seus ativos de geração de energia.\n\nO curtailment refere-se à restrição na entrega de energia elétrica imposta pelo Operador do Sistema Elétrico (ONS), decorrente de limitações operacionais do sistema e de excesso de oferta frente ao consumo.\n\nCom o advento da Lei 15.269/25, as usinas eólicas e fotovoltaicas farão jus, mediante termo de compromisso firmado com o poder concedente, a compensação destinada à cobertura dos custos relativos à indisponibilidade externa e ao atendimento a requisitos de confiabilidade elétrica da operação, desde 1º de setembro de 2023 até a entrada em vigor da Lei. Por ainda não conhecer as condições finais do termo de compromisso, que inclusive implica renúncia ao direito sobre o qual se funda as ações judiciais em curso, a companhia, até a data da autorização dessas demonstrações financeiras, continua monitorando o assunto, devendo tomar sua decisão tão logo todos as condições estejam plenamente claras.\n\nConsiderando as incertezas existentes até o momento, nenhum montante foi reconhecido nas demonstrações financeiras encerradas em 31 de dezembro de 2025.\n\n**37.3 Empréstimos e financiamentos**\n\nEm janeiro de 2026 foram realizadas as seguintes emissões de debêntures:\n\n| Controlada | Valor liberado | Pagamento de juros | Amortização de principal | Taxa efetiva anual | Destinação do recurso | Condições restritivas |\n|---|---|---|---|---|---|---|\n| CPFL Paulista | 1.700.000 |  |  |  |  |  |\n| CPFL Santa Cruz | 100.000 | Semestral | Parcela única em dezembro de 2026 | CDI + 0,30% | Capital de giro | (a) |\n| CPFL Transmissão | 100.000 |  |  |  |  |  |\n\n(a) Índices exigidos nas demonstrações financeiras consolidadas da CPFL Energia: dívida Líquida dividida pelo EBITDA menor ou igual a 3,75 e EBITDA dividido pelo resultado financeiro maior ou igual a 2,25.\n\n82",
+   "cost_usd": "0.00072545418",
+   "cost_basis": "reported",
+   "input_tokens": 2966,
+   "output_tokens": 1523
+  },
+  {
+   "method": "to_markdown",
+   "page": 83,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "Uso Público CPFL\n\nCONSELHO DE ADMINISTRAÇÃO\n\nSun Peng\nPresidente\n\nKedi Wang\nGustavo Estrella\nClaudia Elisa Pinho Soares\nZhao Yumeng\nAntonio Kandir\nWang Yusheng\nConselheiros\n\nDIRETORIA\n\nGUSTAVO ESTRELLA\nDiretor Presidente\n\nKEDI WANG\nDiretora Vice-Presidente Financeiro\ne de Relações com Investidores\n\nGUSTAVO PINTO GACHINEIRO\nDiretor Vice-Presidente Jurídico e\nde Relações Institucionais\n\nFUTAO HUANG\nDiretor Vice-Presidente de Estratégia,\nInovação e Excelência de Negócio e\nDiretor Vice-Presidente Executivo (interino)\n\nFLÁVIO HENRIQUE RIBEIRO\nDiretor Vice-Presidente\nde Gestão Empresarial\n\nVITOR FAGALI\ne Diretor Vice-Presidente de Operações de\nMercado\n\nLUIS HENRIQUE FERREIRA PINTO\nDiretor Vice-Presidente de\nOperações Reguladas\n\nROBERTO SARTORI\nDiretor Vice-Presidente de\nDesenvolvimento de Negócios\n\nCONTABILIDADE\n\nTHIAGO NOGUEIRA GALLI\nGerente de Contabilidade\nCRC SP-307181/O-8\n\n83",
+   "cost_usd": "0.00057458808",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 1088
+  },
+  {
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 49,
+      "quote": "| FINEN | Pré fixado de 2,35% a 7,42% | 289.768 | - | 2025 a 2034 | (i) Alienação fiduciária de equipamentos; (ii) Cessão fiduciária de direitos creditórios; (iii) Conta Reserva e Contra Centralizadora; (iv) Fiança da CPFL Renováveis, CPFL Energia e State Grid |",
+      "instrument": "FINEN",
+      "lender": null,
+      "stated_rate": "Pré fixado de 2,35% a 7,42%",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "289.768"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| FINEM | TJLP e TJLP + de 1,72% a 3,05% | 245.090 | 288.399 | 2012 a 2039 | (i) Penhor e Alienação fiduciária de equipamentos; (ii) Penhor e cessão fiduciária de direitos creditórios (iii) Contas Reserva e Centralizadora e Recebíveis; (iv) Penhor de Ações (v) Penhor de direitos emergentes das autorizações pela Aneel; (vi) Penhor de Ações das Beneficiárias; (vii) Fiança da CPFL Renováveis, CPFL Energia e State Grid; (viii) Fiança Bancária; (ix) Cessão Fiduciária de Títulos Públicos Federais, denominado Nota do Tesouro Nacional - Série B |",
+      "instrument": "FINEM",
+      "lender": null,
+      "stated_rate": "TJLP e TJLP + de 1,72% a 3,05%",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "245.090"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| FINEM | IPCA + 4,18% a 8,81% | 4.898.464 | 5.066.542 | 2020 a 2040 | Fiança da CPFL Energia e recebíveis |",
+      "instrument": "FINEM",
+      "lender": null,
+      "stated_rate": "IPCA + 4,18% a 8,81%",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "4.898.464"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| BNB | IPCA + de 1,06 a 1,48% | 185.008 | 194.874 | 2022 a 2044 | Fiança Bancária |",
+      "instrument": "BNB",
+      "lender": "BNB",
+      "stated_rate": "IPCA + de 1,06 a 1,48%",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "185.008"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| FINEM | SELIC-10 +1,52% | 700.996 | 304.902 | 2025 a 2027 | Fiança da CPFL Energia e recebíveis |",
+      "instrument": "FINEM",
+      "lender": null,
+      "stated_rate": "SELIC-10 +1,52%",
+      "indexer": "SELIC",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "700.996"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| FINEM | SELIC +1,54% | 84.917 | - | 2025 a 2028 | Fiança da CPFL Energia e recebíveis |",
+      "instrument": "FINEM",
+      "lender": null,
+      "stated_rate": "SELIC +1,54%",
+      "indexer": "SELIC",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "84.917"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| BNDES Emergencial | Pré fixado de 2,35% a 7,42% | 515.328 | 364.696 | 2025 a 2029 | Fiança da CPFL Energia e nota promissória |",
+      "instrument": "BNDES Emergencial",
+      "lender": "BNDES Emergencial",
+      "stated_rate": "Pré fixado de 2,35% a 7,42%",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "515.328"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| Dólar | US$ + de 1,8530% a 5,1800% | 625.967 | 4.101.588 | 2024 a 2026 | Fiança da CPFL Energia e nota promissória |",
+      "instrument": "Dólar",
+      "lender": null,
+      "stated_rate": "US$ + de 1,8530% a 5,1800%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "625.967"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| Iene | Iene + 0,92% a 1,44% | 1.595.733 | 1.487.270 | 2023 a 2026 | Fiança da CPFL Energia e nota promissória |",
+      "instrument": "Iene",
+      "lender": null,
+      "stated_rate": "Iene + 0,92% a 1,44%",
+      "indexer": "OTHER_FX",
+      "currency": "JPY",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.595.733"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| Renminbi | CNH + Shibor 3 meses + 0,98% | 561.217 | - | 2025 a 2031 | Fiança da CPFL Energia e nota promissória |",
+      "instrument": "Renminbi",
+      "lender": null,
+      "stated_rate": "CNH + Shibor 3 meses + 0,98%",
+      "indexer": "OTHER_FX",
+      "currency": "CNY",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "561.217"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "| CDI | CDI + 0,30% a 1,50% | 8.484.121 | 10.490.311 | 2021 a 2031 | Fiança da CPFL Energia |",
+      "instrument": "CDI",
+      "lender": null,
+      "stated_rate": "CDI + 0,30% a 1,50%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "8.484.121"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "| IPCA | IPCA + 5,05% a 6,9249% | 3.151.481 | 184.669 | 2024 a 2027 | Fiança da CPFL Energia |",
+      "instrument": "IPCA",
+      "lender": null,
+      "stated_rate": "IPCA + 5,05% a 6,9249%",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "3.151.481"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "| IPCA | IPCA + 4,30% a 7,71% | 8.161.102 | 6.452.501 | 2023 a 2039 | Fiança da CPFL Energia |",
+      "instrument": "IPCA",
+      "lender": null,
+      "stated_rate": "IPCA + 4,30% a 7,71%",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "8.161.102"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     }
+    ],
+    "maturity_buckets": [
+     {
+      "page": 49,
+      "quote": "| 2027 | 3.060.533 |",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "3.060.533"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| 2028 | 2.372.998 |",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "2.372.998"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| 2029 | 286.171 |",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "286.171"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| 2030 | 185.074 |",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "185.074"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| 2031 | 114.494 |",
+      "period_label": "2031",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": "2031",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "114.494"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| 2032 a 2036 | 318.854 |",
+      "period_label": "2032 a 2036",
+      "period_basis": "calendar",
+      "first_year": "2032",
+      "starts_after_first_year": false,
+      "last_year": "2036",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "318.854"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| 2037 a 2041 | 133.811 |",
+      "period_label": "2037 a 2041",
+      "period_basis": "calendar",
+      "first_year": "2037",
+      "starts_after_first_year": false,
+      "last_year": "2041",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "133.811"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| 2042 a 2046 | 16.352 |",
+      "period_label": "2042 a 2046",
+      "period_basis": "calendar",
+      "first_year": "2042",
+      "starts_after_first_year": false,
+      "last_year": "2046",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "16.352"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "| 2027 | 383.686 |",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "383.686"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "| 2028 | 1.152.796 |",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "1.152.796"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "| 2029 | 4.016.207 |",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "4.016.207"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "| 2030 | 2.311.754 |",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "2.311.754"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "| 2031 | 2.246.489 |",
+      "period_label": "2031",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": "2031",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "2.246.489"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "| 2032 a 2036 | 7.463.467 |",
+      "period_label": "2032 a 2036",
+      "period_basis": "calendar",
+      "first_year": "2032",
+      "starts_after_first_year": false,
+      "last_year": "2036",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "7.463.467"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "| 2037 a 2041 | 377.687 |",
+      "period_label": "2037 a 2041",
+      "period_basis": "calendar",
+      "first_year": "2037",
+      "starts_after_first_year": false,
+      "last_year": "2041",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "377.687"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     }
+    ],
+    "covenants": [
+     {
+      "page": 50,
+      "quote": "* Dívida líquida dividida pelo EBITDA ajustado menor ou igual a 3,75",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida dividida pelo EBITDA ajustado",
+      "comparator": "<=",
+      "threshold": "3,75",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "other",
+      "instrument": "empréstimos e financiamentos",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 50,
+      "quote": "* EBITDA ajustado dividido pelo resultado financeiro maior ou igual a 2,25",
+      "metric": "ebitda_to_interest",
+      "metric_as_written": "EBITDA ajustado dividido pelo resultado financeiro",
+      "comparator": ">=",
+      "threshold": "2,25",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "other",
+      "instrument": "empréstimos e financiamentos",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 50,
+      "quote": "* Patrimônio líquido dividido pelo patrimônio líquido mais dívida líquida maior ou igual a 0,28.",
+      "metric": "other",
+      "metric_as_written": "Patrimônio líquido dividido pelo patrimônio líquido mais dívida líquida",
+      "comparator": ">=",
+      "threshold": "0,28",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "other",
+      "instrument": "empréstimos e financiamentos",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 50,
+      "quote": "* Índice de Cobertura do Serviço da Dívida (ICSD) maior ou igual a 1,2",
+      "metric": "other",
+      "metric_as_written": "Índice de Cobertura do Serviço da Dívida (ICSD)",
+      "comparator": ">=",
+      "threshold": "1,2",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "other",
+      "instrument": "empréstimos e financiamentos",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 50,
+      "quote": "* Índice de Capitalização Própria maior ou igual a 30%.",
+      "metric": "other",
+      "metric_as_written": "Índice de Capitalização Própria",
+      "comparator": ">=",
+      "threshold": "30",
+      "current_level": null,
+      "level_unit": "percent",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "other",
+      "instrument": "empréstimos e financiamentos",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 50,
+      "quote": "* Dívida líquida dividida pelo EBITDA ajustado menor ou igual a 4,00",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida dividida pelo EBITDA ajustado",
+      "comparator": "<=",
+      "threshold": "4,00",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "other",
+      "instrument": "empréstimos e financiamentos",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 51,
+      "quote": "* Patrimônio líquido dividido pelo ativo total (desconsiderando os efeitos do IFRIC 12/OCPC 01) maior ou igual a 0,3.",
+      "metric": "other",
+      "metric_as_written": "Patrimônio líquido dividido pelo ativo total",
+      "comparator": ">=",
+      "threshold": "0,3",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "other",
+      "instrument": "empréstimos e financiamentos",
+      "compliance_status": "complied"
+     }
+    ]
+   },
+   "cost_usd": "0.00388486494",
+   "cost_basis": "reported",
+   "input_tokens": 27904,
+   "output_tokens": 6499
+  },
+  {
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 49,
+      "quote": "| FINEN | Pré fixado de 2,35% a 7,42% | 289.768 | - | 2025 a 2034 |",
+      "instrument": "FINEN",
+      "lender": null,
+      "stated_rate": "Pré fixado de 2,35% a 7,42%",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "289.768"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| FINEM | TJLP e TJLP + de 1,72% a 3,05% | 245.090 | 288.399 | 2012 a 2039 |",
+      "instrument": "FINEM",
+      "lender": null,
+      "stated_rate": "TJLP e TJLP + de 1,72% a 3,05%",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "245.090"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| FINEM | IPCA + 4,18% a 8,81% | 4.898.464 | 5.066.542 | 2020 a 2040 |",
+      "instrument": "FINEM",
+      "lender": null,
+      "stated_rate": "IPCA + 4,18% a 8,81%",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "4.898.464"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| BNB | IPCA + de 1,06 a 1,48% | 185.008 | 194.874 | 2022 a 2044 |",
+      "instrument": "BNB",
+      "lender": "BNB",
+      "stated_rate": "IPCA + de 1,06 a 1,48%",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "185.008"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| FINEM | SELIC-10 +1,52% | 700.996 | 304.902 | 2025 a 2027 |",
+      "instrument": "FINEM",
+      "lender": null,
+      "stated_rate": "SELIC-10 +1,52%",
+      "indexer": "SELIC",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "700.996"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| FINEM | SELIC +1,54% | 84.917 | - | 2025 a 2028 |",
+      "instrument": "FINEM",
+      "lender": null,
+      "stated_rate": "SELIC +1,54%",
+      "indexer": "SELIC",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "84.917"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| BNDES Emergencial | Pré fixado de 2,35% a 7,42% | 515.328 | 364.696 | 2025 a 2029 |",
+      "instrument": "BNDES Emergencial",
+      "lender": "BNDES Emergencial",
+      "stated_rate": "Pré fixado de 2,35% a 7,42%",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "515.328"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| Dólar | US$ + de 1,8530% a 5,1800% | 625.967 | 4.101.588 | 2024 a 2026 |",
+      "instrument": "Dólar",
+      "lender": null,
+      "stated_rate": "US$ + de 1,8530% a 5,1800%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "625.967"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| Iene | Iene + 0,92% a 1,44% | 1.595.733 | 1.487.270 | 2023 a 2026 |",
+      "instrument": "Iene",
+      "lender": null,
+      "stated_rate": "Iene + 0,92% a 1,44%",
+      "indexer": "OTHER_FX",
+      "currency": "JPY",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.595.733"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| Renminbi | CNH + Shibor 3 meses + 0,98% | 561.217 | - | 2025 a 2031 |",
+      "instrument": "Renminbi",
+      "lender": null,
+      "stated_rate": "CNH + Shibor 3 meses + 0,98%",
+      "indexer": "OTHER_FX",
+      "currency": "CNY",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "561.217"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "| CDI | CDI + 0,30% a 1,50% | 8.484.121 | 10.490.311 |",
+      "instrument": "CDI",
+      "lender": null,
+      "stated_rate": "CDI + 0,30% a 1,50%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "8.484.121"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "| IPCA | IPCA + 5,05% a 6,9249% | 3.151.481 | 184.669 |",
+      "instrument": "IPCA",
+      "lender": null,
+      "stated_rate": "IPCA + 5,05% a 6,9249%",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "3.151.481"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "| IPCA | IPCA + 4,30% a 7,71% | 8.161.102 | 6.452.501 |",
+      "instrument": "IPCA",
+      "lender": null,
+      "stated_rate": "IPCA + 4,30% a 7,71%",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "8.161.102"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     }
+    ],
+    "maturity_buckets": [
+     {
+      "page": 49,
+      "quote": "| 2027 | 3.060.533 |",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "3.060.533"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "| 2027 | 383.686 |",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "383.686"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| 2028 | 2.372.998 |",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "2.372.998"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "| 2028 | 1.152.796 |",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "1.152.796"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| 2029 | 286.171 |",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "286.171"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "| 2029 | 4.016.207 |",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "4.016.207"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| 2030 | 185.074 |",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "185.074"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "| 2030 | 2.311.754 |",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "2.311.754"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| 2031 | 114.494 |",
+      "period_label": "2031",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": "2031",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "114.494"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "| 2031 | 2.246.489 |",
+      "period_label": "2031",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": "2031",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "2.246.489"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| 2032 a 2036 | 318.854 |",
+      "period_label": "2032 a 2036",
+      "period_basis": "calendar",
+      "first_year": "2032",
+      "starts_after_first_year": false,
+      "last_year": "2036",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "318.854"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "| 2032 a 2036 | 7.463.467 |",
+      "period_label": "2032 a 2036",
+      "period_basis": "calendar",
+      "first_year": "2032",
+      "starts_after_first_year": false,
+      "last_year": "2036",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "7.463.467"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| 2037 a 2041 | 133.811 |",
+      "period_label": "2037 a 2041",
+      "period_basis": "calendar",
+      "first_year": "2037",
+      "starts_after_first_year": false,
+      "last_year": "2041",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "133.811"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "| 2037 a 2041 | 377.687 |",
+      "period_label": "2037 a 2041",
+      "period_basis": "calendar",
+      "first_year": "2037",
+      "starts_after_first_year": false,
+      "last_year": "2041",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "377.687"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "| 2042 a 2046 | 16.352 |",
+      "period_label": "2042 a 2046",
+      "period_basis": "calendar",
+      "first_year": "2042",
+      "starts_after_first_year": false,
+      "last_year": "2046",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "16.352"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     }
+    ],
+    "covenants": []
+   },
+   "cost_usd": "0.00212923656",
+   "cost_basis": "reported",
+   "input_tokens": 30975,
+   "output_tokens": 5369
+  }
+ ]
+}

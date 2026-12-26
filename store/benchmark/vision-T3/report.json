@@ -1,0 +1,242 @@
+{
+ "settings": {
+  "model": "meta/muse-ember-1.1",
+  "reader": "vision",
+  "vision_model": "meta/muse-ember-1.1",
+  "effort": "low",
+  "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+vision-meta/muse-ember-1.1+effort-low"
+ },
+ "check_version": "3",
+ "total": {
+  "companies": 5,
+  "status": {
+   "ok": 5
+  },
+  "kept": {
+   "debt_line": 97,
+   "maturity_bucket": 29,
+   "covenant": 16
+  },
+  "dropped": 79,
+  "cost_usd": "0.094428"
+ },
+ "companies": [
+  {
+   "cd_cvm": 9067,
+   "name": "SUZANO HOLDING S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 18,
+    "maturity_bucket": 10,
+    "covenant": 0
+   },
+   "dropped": {
+    "first_reply": {
+     "quote_not_on_page": 3
+    },
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 3
+   },
+   "warning_details": [
+    "name_not_on_pages: page 64, instrument: Créditos de exportação (Pré-pagamento de exportação)",
+    "name_not_on_pages: page 64, instrument: NCE (Nota de Crédito à Exportação)",
+    "name_not_on_pages: page 64, instrument: NCR (Nota de Crédito Rural)"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "94801257000",
+   "filed_debt_brl": "94801257000",
+   "calls": 17,
+   "cost_usd": "0.016614",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 15,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 18660,
+   "name": "CPFL ENERGIA S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 0,
+    "maturity_bucket": 0,
+    "covenant": 7
+   },
+   "dropped": {
+    "first_reply": {
+     "label_not_on_page": 15,
+     "quote_not_on_page": 13
+    },
+    "retry": {
+     "label_not_on_page": 15,
+     "quote_not_on_page": 13
+    }
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "0",
+   "filed_debt_brl": "29055727000",
+   "calls": 24,
+   "cost_usd": "0.025594",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 22,
+   "picture_pages": [
+    2,
+    9,
+    29,
+    47,
+    49,
+    50,
+    52
+   ]
+  },
+  {
+   "cd_cvm": 22187,
+   "name": "PRIO S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 15,
+    "maturity_bucket": 4,
+    "covenant": 2
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 1
+   },
+   "warning_details": [
+    "name_not_on_pages: page 35, instrument: Citibank (i), BTG (ii), Itaú (iii), Safra (iv), Santander (v), Banco da China (v"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "27209015000",
+   "filed_debt_brl": "28438286000",
+   "calls": 12,
+   "cost_usd": "0.012148",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 11,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 24112,
+   "name": "AZUL S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 15,
+    "maturity_bucket": 12,
+    "covenant": 4
+   },
+   "dropped": {
+    "first_reply": {
+     "quote_not_on_page": 1
+    },
+    "retry": {
+     "quote_not_on_page": 1
+    }
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "schedule_gap": 1
+   },
+   "warning_details": [
+    "schedule_gap: page 39, carrying: 2026 / 2028"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "23418729000",
+   "filed_debt_brl": "35859663000",
+   "calls": 15,
+   "cost_usd": "0.014654",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 13,
+   "picture_pages": [
+    29
+   ]
+  },
+  {
+   "cd_cvm": 25003,
+   "name": "SIMPAR S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 49,
+    "maturity_bucket": 3,
+    "covenant": 3
+   },
+   "dropped": {
+    "first_reply": {
+     "quote_not_on_page": 9
+    },
+    "retry": {
+     "quote_not_on_page": 9
+    }
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 27,
+    "rate_not_in_quote": 6
+   },
+   "warning_details": [
+    "name_not_on_pages: page 43, instrument: Automob 1ª Emissão da Original Veículos",
+    "name_not_on_pages: page 43, instrument: Automob 1ª Emissão da Ponto Veículos",
+    "name_not_on_pages: page 43, instrument: JSL 11ª Emissão",
+    "name_not_on_pages: page 43, instrument: JSL 12ª Emissão",
+    "name_not_on_pages: page 43, instrument: JSL 15ª Emissão",
+    "name_not_on_pages: page 43, instrument: JSL 17ª Emissão",
+    "name_not_on_pages: page 43, instrument: JSL 18ª Emissão",
+    "name_not_on_pages: page 43, instrument: JSL 19ª Emissão",
+    "name_not_on_pages: page 43, instrument: Movida Participações 12ª Emissão",
+    "name_not_on_pages: page 43, instrument: Movida Participações 13ª Emissão",
+    "name_not_on_pages: page 43, instrument: Movida Participações 14ª Emissão",
+    "name_not_on_pages: page 43, instrument: Movida Participações 15ª Emissão",
+    "name_not_on_pages: page 43, instrument: Movida Participações 16ª Emissão",
+    "name_not_on_pages: page 43, instrument: Movida Participações 23ª Emissão",
+    "name_not_on_pages: page 43, instrument: Movida Participações 24ª Emissão",
+    "name_not_on_pages: page 43, instrument: Movida Participações 7ª Emissão",
+    "name_not_on_pages: page 43, instrument: Movida Participações 8ª Emissão",
+    "name_not_on_pages: page 43, instrument: Simpar 3ª Emissão",
+    "name_not_on_pages: page 43, instrument: Simpar 5ª emissão",
+    "name_not_on_pages: page 43, instrument: Simpar 6ª emissão",
+    "name_not_on_pages: page 43, instrument: Vamos 10ª Emissão",
+    "name_not_on_pages: page 43, instrument: Vamos 11ª Emissão",
+    "name_not_on_pages: page 43, instrument: Vamos 13ª Emissão",
+    "name_not_on_pages: page 43, instrument: Vamos 3ª Emissão",
+    "name_not_on_pages: page 43, instrument: Vamos 4ª Emissão",
+    "name_not_on_pages: page 43, instrument: Vamos 7ª Emissão",
+    "name_not_on_pages: page 43, instrument: Vamos 9ª Emissão",
+    "rate_not_in_quote: page 43, written as null: CDI + 2,30% / CDI + 2,70%",
+    "rate_not_in_quote: page 43, written as null: CDI + 2,30% / CDI + 2,75% / IPCA + 6,36%",
+    "rate_not_in_quote: page 43, written as null: CDI + 2,40% / CDI + 2,80% / IPCA + 7,69%",
+    "rate_not_in_quote: page 43, written as null: CDI + 2,70% / CDI + 2,90% / IPCA + 7,63%",
+    "rate_not_in_quote: page 43, written as null: CDI+3,50% / IPCA+7,97%",
+    "rate_not_in_quote: page 43, written as null: IPCA+ 8,05% / IPCA + 8,34%"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "45093251000",
+   "filed_debt_brl": "59073427000",
+   "calls": 17,
+   "cost_usd": "0.025418",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 15,
+   "picture_pages": []
+  }
+ ]
+}

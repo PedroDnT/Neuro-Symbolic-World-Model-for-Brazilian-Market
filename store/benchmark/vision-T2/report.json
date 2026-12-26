@@ -1,0 +1,260 @@
+{
+ "settings": {
+  "model": "mistralai/mistral-5-flash",
+  "reader": "vision",
+  "vision_model": "mistralai/mistral-5-flash",
+  "effort": "low",
+  "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+vision-mistralai/mistral-5-flash+effort-low"
+ },
+ "check_version": "3",
+ "total": {
+  "companies": 5,
+  "status": {
+   "ok": 5
+  },
+  "kept": {
+   "debt_line": 84,
+   "maturity_bucket": 29,
+   "covenant": 18
+  },
+  "dropped": 104,
+  "cost_usd": "0.090250"
+ },
+ "companies": [
+  {
+   "cd_cvm": 9067,
+   "name": "SUZANO HOLDING S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 18,
+    "maturity_bucket": 10,
+    "covenant": 0
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "94801257000",
+   "filed_debt_brl": "94801257000",
+   "calls": 16,
+   "cost_usd": "0.013423",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 15,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 18660,
+   "name": "CPFL ENERGIA S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 0,
+    "maturity_bucket": 0,
+    "covenant": 9
+   },
+   "dropped": {
+    "first_reply": {
+     "label_not_on_page": 15,
+     "quote_not_on_page": 13
+    },
+    "retry": {
+     "label_not_on_page": 15,
+     "quote_not_on_page": 13
+    }
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 9
+   },
+   "warning_details": [
+    "name_not_on_pages: page 50, instrument: Empréstimos e financiamentos - demonstrações financeiras consolidadas da CPFL En",
+    "name_not_on_pages: page 50, instrument: Empréstimos e financiamentos - demonstrações financeiras consolidadas da CPFL En",
+    "name_not_on_pages: page 50, instrument: Empréstimos e financiamentos - démonstrações financeiras consolidadas da CPFL En",
+    "name_not_on_pages: page 50, instrument: Empréstimos e financiamentos - subsidiárias da CPFL Renováveis",
+    "name_not_on_pages: page 50, instrument: Empréstimos e financiamentos - subsidiárias da CPFL Renováveis",
+    "name_not_on_pages: page 50, instrument: Empréstimos e financiamentos - subsidiárias de distribuição",
+    "name_not_on_pages: page 51, instrument: Empréstimos e financiamentos - demonstrações financeiras consolidadas da State G",
+    "name_not_on_pages: page 53, instrument: Debêntures - demonstrações financeiras consolidadas da CPFL Energia",
+    "name_not_on_pages: page 53, instrument: Debêntures - demonstrações financeiras consolidadas da CPFL Energia"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "0",
+   "filed_debt_brl": "29055727000",
+   "calls": 24,
+   "cost_usd": "0.025130",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 22,
+   "picture_pages": [
+    2,
+    9,
+    29,
+    47,
+    49,
+    50,
+    52
+   ]
+  },
+  {
+   "cd_cvm": 22187,
+   "name": "PRIO S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 14,
+    "maturity_bucket": 4,
+    "covenant": 2
+   },
+   "dropped": {
+    "first_reply": {
+     "quote_not_on_page": 1
+    },
+    "retry": {
+     "quote_not_on_page": 1
+    }
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 14
+   },
+   "warning_details": [
+    "name_not_on_pages: page 31, instrument: Adiantamento sobre Contrato de Câmbio (ACC)",
+    "name_not_on_pages: page 31, instrument: Adiantamento sobre Contrato de Câmbio (ACC)",
+    "name_not_on_pages: page 31, instrument: Adiantamento sobre Contrato de Câmbio (ACC)",
+    "name_not_on_pages: page 31, instrument: Nota de Crédito à Exportação (NCE)",
+    "name_not_on_pages: page 31, instrument: Nota de Crédito à Exportação (NCE)",
+    "name_not_on_pages: page 31, instrument: Pré-Pagamento de Exportação (PPE)",
+    "name_not_on_pages: page 31, instrument: Pré-Pagamento de Exportação (PPE)",
+    "name_not_on_pages: page 31, instrument: Pré-Pagamento de Exportação (PPE)",
+    "name_not_on_pages: page 31, instrument: Pré-Pagamento de Exportação (PPE)",
+    "name_not_on_pages: page 31, instrument: Pré-Pagamento de Exportação (PPE)",
+    "name_not_on_pages: page 31, instrument: Pré-Pagamento de Exportação (PPE)",
+    "name_not_on_pages: page 31, instrument: Pré-Pagamento de Exportação (PPE)",
+    "name_not_on_pages: page 31, instrument: Pré-Pagamento de Exportação (PPE) e Adiantamentos sobre Contratos de Câmbio (ACC",
+    "name_not_on_pages: page 35, instrument: Citibank, BTG, Itaú, Safra, Santander, Banco da China, HSBC, JP Morgan, ABC, Mor"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "17234040000",
+   "filed_debt_brl": "28438286000",
+   "calls": 13,
+   "cost_usd": "0.012697",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 11,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 24112,
+   "name": "AZUL S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 15,
+    "maturity_bucket": 12,
+    "covenant": 4
+   },
+   "dropped": {
+    "first_reply": {
+     "label_not_on_page": 2,
+     "quote_not_on_page": 1
+    },
+    "retry": {
+     "quote_not_on_page": 1
+    }
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 2,
+    "schedule_gap": 1
+   },
+   "warning_details": [
+    "name_not_on_pages: page 32, instrument: 9º e 10º emissão de debêntures da ALAB",
+    "name_not_on_pages: page 32, instrument: 9º e 10º emissão de debêntures da ALAB",
+    "schedule_gap: page 39, carrying: 2026 / 2028"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "23418729000",
+   "filed_debt_brl": "35859663000",
+   "calls": 15,
+   "cost_usd": "0.014779",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 13,
+   "picture_pages": [
+    29
+   ]
+  },
+  {
+   "cd_cvm": 25003,
+   "name": "SIMPAR S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 37,
+    "maturity_bucket": 3,
+    "covenant": 3
+   },
+   "dropped": {
+    "first_reply": {
+     "quote_not_on_page": 21
+    },
+    "retry": {
+     "quote_not_on_page": 21
+    }
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 22,
+    "rate_not_in_quote": 4
+   },
+   "warning_details": [
+    "name_not_on_pages: page 43, instrument: Debêntures - Automob - 1ª Emissão da Original Veículos",
+    "name_not_on_pages: page 43, instrument: Debêntures - Automob - 1ª Emissão da Ponto Veículos",
+    "name_not_on_pages: page 43, instrument: Debêntures - CS Brasil - 2ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - JSL - 10ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - JSL - 11ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Movida Participações - 12ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Movida Participações - 13ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Movida Participações - 14ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Movida Participações - 15ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Movida Participações - 23ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Movida Participações - 24ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Movida Participações - 4ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Movida Participações - 7ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Movida Participações - 8ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Simpar - 1ª Emissão (antiga 13ª emissão)",
+    "name_not_on_pages: page 43, instrument: Debêntures - Simpar - 5ª emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Simpar - 6ª emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Vamos - 2ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Vamos - 3ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Vamos - 4ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Vamos - 7ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Vamos - 9ª Emissão",
+    "rate_not_in_quote: page 43, written as null: CDI + 2,30% | CDI + 2,75% | IPCA + 6,36%",
+    "rate_not_in_quote: page 43, written as null: CDI + 2,40% | CDI + 2,80% | IPCA + 7,69%",
+    "rate_not_in_quote: page 43, written as null: CDI + 2,70% | CDI + 2,90% | IPCA + 7,63%",
+    "rate_not_in_quote: page 43, written as null: IPCA+ 8,05% | IPCA + 8,34%"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "31015086000",
+   "filed_debt_brl": "59073427000",
+   "calls": 17,
+   "cost_usd": "0.024221",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 15,
+   "picture_pages": []
+  }
+ ]
+}
