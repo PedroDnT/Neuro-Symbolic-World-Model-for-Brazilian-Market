@@ -1,0 +1,1371 @@
+{
+ "run_id": "25003-20261226T172345Z-99898da9",
+ "cd_cvm": 25003,
+ "id_doc": 155854,
+ "model": "meta/muse-ember-1.1",
+ "reader": "vision",
+ "vision_model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+vision-meta/muse-ember-1.1+effort-low",
+ "started_at": "2026-12-26T17:23:45Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "21": "6b4e99c137813caf78749a4f44d6990af52c51cfc5b27fe5e953c4d38fee7763",
+  "22": "5c28b82eb75b72d9a26aad25f25ae62a08b3725711c55d20d05d51d3be8706ec",
+  "23": "975b65556bbcb743cc1f4bc4317543808313cb4b983ca12e24cf04d3ab5226a6",
+  "24": "d160453c126c2be4caaceb9b9ac0a8ec8b43c6671ca34fe12bd5d0c665013938",
+  "25": "4bf870363f4b8d20e874dceeb3b8ea72b23aa174f789ecea1069a5b5f44dfd63",
+  "26": "8c3f7873ddc33b63d5bf8f2cf5e24a87f96cfc4b0b7d89bcbdf926c5b5bb6def",
+  "27": "8b3c9d9ba73cbf025666e6c5cd22329fc63baf74a3161a3502176e16266c105b",
+  "28": "826cac48653abf309e64de5cc59aa5e2edbafc8697ff91e72b53fdc294aa8a7d",
+  "42": "653913afa093ae8459f9e7b3edd74066e96e3b0b18d79078819ae00657002d58",
+  "43": "ab6fdc94a9079358c98894f695561ffc6e3d74288a21881203cbdd43aa78a9c4",
+  "44": "795ae6d1fd6df849e48dd80815131a27a8a90af0076e4a0ee735aa93af0b2cde",
+  "45": "8f28924061aa5cfeca43af82a289e3c5858036eedaa7b00331d5bc6e3a43bc5e",
+  "46": "1e047f0a325d2f3de7695cf04aacb9d109853dc96aca57d64dede288bd70ef51",
+  "59": "45cc03add77c62b943c117a967aafb03b7ed0a5b063cab8526f792b6e7a5e804",
+  "60": "4126cf0ac23e6b72fa3694993c823f6708f5ada5f23fd5b89d7ab45a486eb0e6"
+ },
+ "calls": [
+  {
+   "method": "to_markdown",
+   "page": 21,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "SIMPAR S.A.\n\nNotas explicativas às demonstrações financeiras, controladora e consolidado, em 31 de dezembro de 2025\nEm milhares de reais, exceto quando indicado de outra forma\n\nSIMPAR\n\n|  |  |  |  |  | Consolidado |  |\n|  | 31/12/2025 |  |  | 31/12/2024 |  |  |\n|  | Nivel 1 | Nivel 2 | Total | Nivel 1 | Nivel 2 | Total |\n| **Ativos ao valor justo por meio do resultado** |  |  |  |  |  |  |\n| **Aplicações classificadas em caixa e equivalentes de caixa** |  |  |  |  |  |  |\n| CDB - Certificado de depósitos bancários | - | 1.666.836 | 1.666.836 | 136 | 635.289 | 635.425 |\n| Operações compromissadas | - | 868.998 | 868.998 | - | 831.810 | 831.810 |\n| Cota de outros fundos | 4.065 | - | 4.065 | 46.898 | - | 46.898 |\n| Outras aplicações | 34.677 | - | 34.677 | 28.701 | 97 | 28.798 |\n| **Títulos, valores mobiliários e aplicações financeiras** |  |  |  |  |  |  |\n| CLN - Credit linked notes | - | 4.346.598 | 4.346.598 | - | - | - |\n| LFT Letras Financeiras do Tesouro | 4.600.837 | - | 4.600.837 | 4.819.674 | - | 4.819.674 |\n| LTN Letras do Tesouro Nacional | 3.074.981 | - | 3.074.981 | 4.797.730 | - | 4.797.730 |\n| Letras financeiras | 791.591 | - | 791.591 | 665.555 | - | 665.555 |\n| Notas comerciais | - | 196.563 | 196.563 | - | - | - |\n| Cota de fundos | 55.961 | - | 55.961 | 847.031 | - | 847.031 |\n| Aplicações em CDB | 625.097 | - | 625.097 | 444.270 | 185.462 | 629.732 |\n| Outros | - | 209.521 | 209.521 | - | 187.240 | 187.240 |\n| **Instrumentos financeiros derivativos** |  |  |  |  |  |  |\n| Swap | - | 741.507 | 741.507 | - | 3.133.741 | 3.133.741 |\n|  | **9.187.209** | **8.030.023** | **17.217.232** | **11.649.995** | **4.973.639** | **16.623.634** |\n| **Ativos ao valor justo por meio de outros resultados abrangentes** |  |  |  |  |  |  |\n| **Títulos, valore mobiliários e aplicações financeiras** |  |  |  |  |  |  |\n| Títulos soberanos | 164.412 | - | 164.412 | 169.961 | - | 169.961 |\n| Títulos corporativos | 84 | - | 84 | - | - | - |\n| **Instrumentos financeiros derivativos** |  |  |  |  |  |  |\n| Swap | - | 35.042 | 35.042 | - | 243.653 | 243.653 |\n|  | **164.496** | **35.042** | **199.538** | **169.961** | **243.653** | **413.614** |\n|  | **9.351.705** | **8.065.065** | **17.416.770** | **11.819.956** | **5.217.292** | **17.037.248** |\n| **Passivos ao valor justo por meio do resultado** |  |  |  |  |  |  |\n| Empréstimos e financiamentos | - | - | - | - | 874.287 | 874.287 |\n| Debêntures | - | - | - | - | 2.013.230 | 2.013.230 |\n| **Instrumentos financeiros derivativos** |  |  |  |  |  |  |\n| Swap | - | 332.392 | 332.392 | - | 2.631.409 | 2.631.409 |\n|  | **-** | **332.392** | **332.392** | **-** | **5.518.926** | **5.518.926** |\n| **Passivos ao valor justo por meio de outros resultados abrangentes** |  |  |  |  |  |  |\n| Swap | - | 3.047.152 | 3.047.152 | - | 1.134.514 | 1.134.514 |\n|  | **-** | **3.047.152** | **3.047.152** | **-** | **1.134.514** | **1.134.514** |\n| **Passivos financeiros não mensurados ao valor justo** |  |  |  |  |  |  |\n| Empréstimos, financiamentos e debêntures | - | 56.668.672 | 56.668.672 | - | 55.051.868 | 55.051.868 |\n| Arrendamentos a pagar a instituições financeiras | - | 91.071 | 91.071 | - | 223.879 | 223.879 |\n| Obrigações a pagar por aquisição de empresas | - | 1.303.267 | 1.303.267 | - | 1.529.731 | 1.529.731 |\n| Cessão de direitos creditórios | - | 3.304.231 | 3.304.231 | - | 1.916.546 | 1.916.546 |\n| **Instrumentos financeiros derivativos** |  |  |  |  |  |  |\n| Swap | - | 372.475 | 372.475 | - | 233.327 | 233.327 |\n|  | **-** | **61.739.716** | **61.739.716** | **-** | **58.955.351** | **58.955.351** |\n|  | **-** | **65.119.260** | **65.119.260** | **-** | **65.608.791** | **65.608.791** |\n\nA curva utilizada para o cálculo do valor justo dos contratos indexados à CDI em 31 de dezembro de 2025 está apresentada a seguir:\n\nCurva de juros Brasil\n\n| Vértice | 1M | 6M | 1A | 2A | 3A | 5A | 10A |\n| Taxa (a.a.) - % | 14,90 | 14,22 | 13,40 | 13,19 | 13,40 | 13,59 | 13,48 |\n\nFonte: Brasil, Bolsa, Balcão (B3) – 31/12/2025\n\n### 5.3 Gerenciamento de riscos financeiros\n\nO Grupo SIMPAR está exposto ao risco de crédito, risco de mercado e risco de liquidez sobre seus principais ativos e passivos financeiros. A Administração faz a gestão desses riscos com o suporte de um Comitê Financeiro e com a aprovação do Conselho de Administração, a quem compete autorizar a realização de operações envolvendo qualquer tipo de instrumento financeiro derivativo e contratos que gerem ativos e passivos financeiros com exposição a riscos de mercado, independentemente do mercado em que sejam negociados ou registrados.\n\nSIMH\nB3 LISTED NM\n\n28\n\nAs notas explicativas são parte integrante das demonstrações financeiras individuais e consolidadas",
+   "cost_usd": "0.00130362408",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 3192
+  },
+  {
+   "method": "to_markdown",
+   "page": 22,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "SIMPAR S.A.\n\nNotas explicativas às demonstrações financeiras, controladora e consolidado, em 31 de dezembro de 2025\nEm milhares de reais, exceto quando indicado de outra forma\n\nSIMPAR\n\na. Risco de crédito\n\nO risco de crédito é o risco da contraparte de um negócio não cumprir uma obrigação financeira prevista em um instrumento financeiro ou contrato, o que levaria a um prejuízo financeiro. o Grupo SIMPAR está exposto ao risco de crédito, principalmente com relação a contas a receber, depósitos em instituições bancárias, aplicações financeiras e outros instrumentos financeiros mantidos com instituições financeiras.\n\n(i) Caixa, equivalentes de caixa, títulos, valores mobiliários e aplicações financeiras\n\nOs recursos financeiros são investidos apenas em contrapartes aprovadas e dentro do limite estabelecido a cada uma, a fim de minimizar a concentração de riscos e, assim, mitigar o prejuízo financeiro no caso de potencial falência de uma contraparte.\n\nO exercício máximo considerado na estimativa de perda de crédito esperada é o período contratual máximo de exposição ao risco de crédito.\n\nPara fins de avaliação de risco, são utilizadas uma escala local (\"Br\") e uma escala global (\"G\") de exposição ao risco de crédito extraídas de agências de ratings, conforme demonstrado abaixo:\n\nRating em Escala Local \"Br\"\n\n| Nomenclatura |  | Qualidade |\n|---|---|---|\n| Br | AAA | Prime |\n| Br | AA+, AA, AA- | Grau de investimento de elevado |\n| Br | A+, A, A- | Grau de investimento médio elevado |\n| Br | BBB+, BBB, BBB- | Grau de investimento médio baixo |\n| Br | BB+, BB, BB- | Grau de não investimento especulativo |\n| Br | B+, B, B- | Grau de não investimento altamente especulativo |\n| Br | CCC+, CCC, CCC- | Grau de não investimento extremamente especulativo |\n| Br | D | Grau de não investimento especulativo de moratória |\n\nRating em Escala Local \"G\"\n\n| Nomenclatura |  | Qualidade |\n|---|---|---|\n| G | AAA | Prime |\n| G | AA+, AA, AA- | Grau de investimento de elevado |\n| G | A+, A, A- | Grau de investimento médio elevado |\n| G | BBB+, BBB, BBB- | Grau de investimento médio baixo |\n| G | BB+, BB, BB- | Grau de não investimento especulativo |\n| G | B+, B, B- | Grau de não investimento altamente especulativo |\n| G | CCC+, CCC, CCC- | Grau de não investimento extremamente especulativo |\n| G | D | Grau de não investimento especulativo de moratória |\n\nA qualidade e exposição máxima ao risco de crédito para caixa, equivalentes de caixa, títulos, valores mobiliários e aplicações financeiras é a seguinte:\n\n|  | Controladora | Consolidado |\n|---|---|---|\n|  | 31/12/2025 | 31/12/2025 |\n| Valores depositados em conta corrente | 42 | 455.377 |\n| Br AAA | 154 | 2.522.528 |\n| Br AA+ | 11 | 11 |\n| Br AA | - | 52.033 |\n| Br AA- | - | 4 |\n| Total de aplicações financeiras | 165 | 2.574.576 |\n| Total de caixa e equivalentes de caixa | 207 | 3.029.953 |\n|  | Controladora | Consolidado |\n|  | 31/12/2025 | 31/12/2025 |\n| Títulos, valores mobiliários e aplicações financeiras |  |  |\n| Br AAA | 3.430.165 | 13.938.253 |\n| G BB | - | 127.391 |\n| Total de títulos, valores mobiliários e aplicações financeiras | 3.430.165 | 14.065.644 |\n\nSIMH\nB3 LISTED NM\n\n29\n\nAs notas explicativas são parte integrante das demonstrações financeiras individuais e consolidadas",
+   "cost_usd": "0.00068096358",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 1395
+  },
+  {
+   "method": "to_markdown",
+   "page": 23,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "error": null,
+   "value": "SIMPAR S.A.\n\nNotas explicativas às demonstrações financeiras, controladora e consolidado, em 31 de dezembro de 2025\nEm milhares de reais, exceto quando indicado de outra forma\n\nSIMPAR\n\n**(ii) Contas a receber**\n\nO Grupo SIMPAR utiliza uma “Matriz de Provisão” simplificada para calcular as perdas esperadas para seus recebíveis comerciais, baseado em sua experiência de perdas de crédito históricas. Essa Matriz de Provisão define taxas de provisão fixas dependendo do número de dias que as contas a receber estão a vencer ou vencidas e é ajustada para clientes específicos de acordo com as estimativas futuras e fatores qualitativos observados. Foi registrada uma provisão para perda que representa a estimativa de perdas esperadas referentes ao Contas a receber, conforme detalhado na nota explicativa 8.\n\nA baixa de ativos financeiros é efetuada quando não há expectativa razoável de recuperação, conforme estudo de recuperabilidade de cada empresa. Os recebíveis baixados continuam no processo de cobrança para recuperação do valor do recebível.\n\n**b. Risco de mercado**\n\nOs preços de mercado englobam três tipos de risco: risco de taxa de juros, risco cambial e risco de preço, que pode ser de commodities, de ações, entre outros.\n\n**(i) Risco de variação de taxa de juros**\n\nO Grupo SIMPAR está exposto substancialmente ao risco de taxa de juros sobre caixa e equivalentes de caixa e aos títulos, valores mobiliários e aplicações financeiras, assim como às obrigações com empréstimos, financiamentos, debêntures, e arrendamentos a pagar a instituições financeiras e cessão de direitos creditórios e parcelamento de aquisição de empresas a pagar. Como política, o Grupo SIMPAR procura concentrar esse risco à variação do DI, e utiliza derivativos para esse fim, geralmente designados para contabilidade de hedge.\n\n**(ii) Risco de variação de taxa de câmbio**\n\nO risco cambial é decorrente de diferenças entre as cotações da moeda na qual um ativo ou passivo é denominado e sua moeda funcional. Em geral, empréstimos são denominados em moeda equivalente aos fluxos de caixa gerado pelas operações comerciais, principalmente em Reais. Mas, também há contratos em dólares norte-americanos (“USD”) e euro (“EUR”), que foram protegidos contra a variação de taxa de câmbio por instrumentos de *swap*, que troca a indexação cambial e taxa pré-fixada por percentual da taxa do Certificado de Depósito Interbancário - CDI, limitando a exposição a eventuais perdas por variações cambiais.\n\nOs contratos dessa natureza foram designados para contabilidade de *hedge*.\n\n**(iii) Instrumentos derivativos de proteção**\n\nTodas as exposições cambiais e de taxas de juros protegidas por operações com derivativos no Grupo SIMPAR estão demonstradas a seguir:\n\nSIMH\nB3 LISTED NM\n\n30\n\nAs notas explicativas são parte integrante das demonstrações financeiras individuais e consolidadas",
+   "cost_usd": "0.00070327818",
+   "cost_basis": "reported",
+   "input_tokens": 2966,
+   "output_tokens": 1459
+  },
+  {
+   "method": "to_markdown",
+   "page": 24,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "SIMPAR S.A.\n\nSIMPAR\n\nNotas explicativas às demonstrações financeiras individuais e consolidadas em 31 de dezembro de 2025\nEm milhares de reais, exceto quando indicado de outra forma\n\n|  |  |  |  |  |  | Controladora e Consolidado |  |  |  |\n|  |  |  |  |  |  | Saldo em 31/12/2025 |  | Ganhos (perda) do exercício findo em 31/12/2025 reconhecidos: |  |\n| Instrumentos | Risco protegido | Tipo de instrumento financeiro derivativo | Operação | Valor nocional | Moeda | Instrumento na curva | Valor justo a receber (pagar) | Resultado | ORA |\n| Contrato de swap | Risco de câmbio | Hedge de Valor Justo (i) | Swap USD + Pré X CDI | USD 463.500 | USD | (192.275) | (1.003.146) | (730.502) | 1.340.258 |\n| Contrato de swap | Risco de câmbio | Hedge de Valor Justo | Swap CDI Pré X CDI | R$ 1.245.000 | BRL | (7.972) | (40.300) | (73.917) | - |\n| Contrato de swap | Risco de câmbio | Hedge de Valor Justo | Swap IPCA X CDI | R$ 255.000 | BRL | 45.763 | 15.328 | (16.194) | - |\n|  |  |  |  |  | Total Controladora | (154.484) | (1.028.118) | (820.613) | 1.340.258 |\n| Contrato de swap | Risco de juros | Hedge de Valor Justo (i) | Swap IPCA + Pré X CDI | R$ 5.327.689 | BRL | 417.372 | (81.633) | (231.228) | 68.626 |\n| Contrato de swap | Risco de juros | Hedge de Valor Justo (i) | Swap Pré X CDI | R$ 1.507.176 | BRL | (83.960) | (319.246) | (231.245) | 8.975 |\n| Contrato de swap | Risco de juros | Hedge de Valor Justo | Swap CDI + Pré X CDI | R$ 1.031.499 | BRL | 235.371 | 66.437 | (38.348) | - |\n| Contrato de swap | Risco de câmbio | Hedge de Valor Justo (i) | Swap USD x CDI | USD 300.000 | USD | (211.792) | (366.747) | (1.055.393) | 743.633 |\n| Contrato de swap | Risco de câmbio | Hedge de Fluxo de Caixa | Swap EUR x CDI | EUR 42.000 | EUR | - | - | (22.229) | 705 |\n| Contrato de swap | Risco de câmbio | Hedge de Fluxo de Caixa | Swap USD x CDI | USD 2.982.700 | USD | (154.625) | (152.125) | (390.142) | 11.242 |\n|  |  |  |  |  | Total Consolidado | 47.882 | (1.881.432) | (2.789.198) | 2.173.439 |\n\n|  | Controladora | Consolidado |\n| Saldo no Ativo circulante | 91.612 | 147.067 |\n| Saldo no Ativo não circulante | 188.215 | 594.440 |\n| Saldo no Passivo circulante | (512.036) | (1.020.517) |\n| Saldo no Passivo não circulante | (795.909) | (1.602.422) |\n|  | (1.028.118) | (1.881.432) |\n\n(i) Os valores contábeis anteriormente registrados na rubrica de outros resultados abrangentes totalizando R$ 1.340.258 na controladora e R$ 2.161.492 no consolidado foram reclassificados para o passivo do balanço em seus respectivos contratos de dívidas protegidas na rubrica de “Empréstimos, financiamentos e debêntures” e estão alocados na linha “Variação de hedge de fluxo de caixa” nas demonstrações dos resultados abrangentes. Os efeitos de imposto diferidos, no montante de R$ 455.687 e R$ 734.907 no consolidado, foram reclassificados para as rubricas de “Imposto de renda e contribuição social diferidos” e estão demonstrados na linha “Imposto de renda e contribuição social sobre *hedge* de fluxo de caixa” nas demonstrações dos resultados abrangentes.\n\nSIMH\nB3 LISTED NM\n\n31\n\nAs notas explicativas são parte integrante das demonstrações financeiras individuais e consolidadas",
+   "cost_usd": "0.00120348558",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 2903
+  },
+  {
+   "method": "to_markdown",
+   "page": 25,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "SIMPAR S.A.\n\nNotas explicativas às demonstrações financeiras individuais e consolidadas em 31 de dezembro de 2025\nEm milhares de reais, exceto quando indicado de outra forma\n\nSIMPAR\n\nc. Risco de liquidez\n\nA seguir, estão apresentadas as maturidades contratuais de ativos e passivos financeiros, incluindo pagamentos de juros estimados:\n\nControladora 31/12/2025\n\n|  | Contábil | Fluxo contratual | Até 1 ano | Até 2 anos | Acima de 3 anos |\n| --- | --- | --- | --- | --- | --- |\n| Ativos financeiros |  |  |  |  |  |\n| Caixa e equivalentes de caixa | 207 | 207 | 207 | - | - |\n| Títulos, valores mobiliários e aplicações financeiras | 3.430.165 | 3.430.165 | 3.430.165 | - | - |\n| Instrumentos financeiros derivativos | 279.827 | 351.412 | 29.286 | 66.938 | 255.188 |\n| Contas a receber | 79.454 | 79.454 | 79.454 | - | - |\n| Dividendos a receber | 595.237 | 595.237 | 595.237 | - | - |\n| Depósitos judiciais | 144 | 144 | 144 | - | - |\n| Total | 4.385.034 | 4.456.619 | 4.134.493 | 66.938 | 255.188 |\n| Passivos financeiros |  |  |  |  |  |\n| Fornecedores | 8.635 | 8.635 | 8.635 | - | - |\n| Empréstimos, financiamentos e debêntures | 5.116.700 | 7.910.519 | 750.820 | 1.727.104 | 5.432.595 |\n| Arrendamentos a pagar por direito de uso | 840 | 1.694 | 1.502 | 183 | 9 |\n| Instrumentos financeiros derivativos | 1.307.945 | 1.307.946 | 109.151 | 249.110 | 949.685 |\n| Partes relacionadas | 133.353 | 133.354 | 132.826 | 528 | - |\n| Dividendos a pagar | 13.498 | 13.498 | 13.498 | - | - |\n| Obrigações a pagar por aquisição de empresas | 211.918 | 249.458 | 249.458 | - | - |\n| Total | 6.792.889 | 9.625.104 | 1.265.890 | 1.976.925 | 6.382.289 |\n\nConsolidado 31/12/2025\n\n|  | Contábil | Fluxo contratual | Até 1 ano | Até 2 anos | Acima de 3 anos |\n| --- | --- | --- | --- | --- | --- |\n| Ativos financeiros |  |  |  |  |  |\n| Caixa e equivalentes de caixa | 3.029.953 | 3.029.953 | 3.029.953 | - | - |\n| Títulos, valores mobiliários e aplicações financeiras | 14.065.644 | 14.065.644 | 11.074.652 | 239.793 | 2.751.199 |\n| Instrumentos financeiros derivativos | 741.506 | 1.434.415 | 206.815 | 107.201 | 1.120.399 |\n| Contas a receber | 8.028.684 | 8.307.298 | 8.290.693 | 16.605 | - |\n| Partes relacionadas ativo | 1.122 | 1.122 | 180 | 942 | - |\n| Dividendos a receber | 435 | 435 | 435 | - | - |\n| Depósitos judiciais | 144.655 | 144.655 | 144.655 | - | - |\n| Total | 26.011.999 | 26.983.523 | 22.747.383 | 364.541 | 3.871.599 |\n| Passivos financeiros |  |  |  |  |  |\n| Fornecedores | 7.377.321 | 7.377.321 | 7.377.321 | - | - |\n| Risco sacado a pagar | 17.897 | 17.897 | 17.897 | - | - |\n| Floor plan | 1.027.622 | 1.233.019 | 1.233.019 | - | - |\n| Empréstimos, financiamentos e debêntures | 56.668.673 | 90.505.660 | 13.951.998 | 19.513.151 | 57.040.511 |\n| Arrendamentos a pagar a instituições financeiras | 91.071 | 122.136 | 105.777 | 15.236 | 1.123 |\n| Arrendamentos a pagar por direito de uso | 2.313.682 | 3.577.794 | 1.163.591 | 971.963 | 1.442.240 |\n| Cessão de direitos creditórios | 3.304.231 | 4.737.903 | 2.994.210 | 1.443.649 | 300.044 |\n| Instrumentos financeiros derivativos | 2.622.939 | 3.319.873 | 2.241.038 | 521.532 | 557.303 |\n| Partes relacionadas | 528 | 528 | - | 528 | - |\n| Dividendos a pagar | 322.387 | 322.387 | 322.387 | - | - |\n| Obrigações a pagar por aquisição de empresas | 1.303.267 | 2.300.129 | 1.030.713 | 336.731 | 932.685 |\n| Compra de ações a termo | 1.246.538 | 1.246.538 | 166.931 | 1.079.607 | - |\n| Total | 76.296.156 | 114.761.185 | 30.604.882 | 23.882.397 | 60.273.906 |\n\nSIMH\nB3 LISTED NM\n\n32\n\nAs notas explicativas são parte integrante das demonstrações financeiras individuais e consolidadas",
+   "cost_usd": "0.00111582108",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 2650
+  },
+  {
+   "method": "to_markdown",
+   "page": 26,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "SIMPAR S.A.\n\nNotas explicativas às demonstrações financeiras individuais e consolidadas em 31 de dezembro de 2025\nEm milhares de reais, exceto quando indicado de outra forma\n\nSIMPAR\n\n5.4 Análise de sensibilidade\n\nA análise de sensibilidade tem como objetivo demonstrar os possíveis impactos das variações das taxas de juros e variações cambiais sobre seus ativos e passivos financeiros, permanecendo os demais indicadores de mercado constantes. Na liquidação desses instrumentos financeiros, os valores efetivos desembolsados podem ser materialmente diferentes dos demonstrados nos quadros abaixo. Foi considerado para os próximos 12 meses as seguintes taxas de juros e câmbio prováveis:\n\n* CDI em 13,4% a.a., com base na curva futura de juros (fonte: B3 - Brasil, Bolsa e Balcão);\n* TLP de 7,82% a.a. (fonte: BNDES);\n* IPCA de 3,71% a.a. (fonte: B3);\n* IGP-M de 6,00% a.a. (fonte: B3);\n* SELIC de 13,4% a.a. (fonte: B3);\n* taxa do Euro (\"Euro\") de R$ 7 (fonte: B3); e\n* taxa do Dólar norte-americano (\"Dólar\") de R$ 5,88 (fonte: B3).\n* SOFR de 3,87%% a.a. (fonte: Federal Reserve New York Bank);\n\nA seguir é apresentado o quadro do demonstrativo com os respectivos impactos no resultado financeiro, considerando o cenário provável (Cenário I), com aumentos de 25% (Cenário II) e 50% (Cenário III):\n\nControladora\n\n| Descrição | Saldo | Cenário provável I | Cenário II - deterioração de 25% | Cenário III - deterioração de 50% |\n|---|---|---|---|---|\n| Saldos com exposição em variação do CDI | (5.354.618) | (717.519) | (896.899) | (1.076.278) |\n| Saldos sujeito a exposição em variação da Selic | 1.444.550 | 193.570 | 241.962 | 290.355 |\n| **Saldo sujeita a exposição líquido** | **(3.910.068)** | **(523.949)** | **(654.936)** | **(785.924)** |\n\nConsolidado\n\n| Descrição | Saldo | Cenário provável I | Cenário II - deterioração de 25% | Cenário III - deterioração de 50% |\n|---|---|---|---|---|\n| Saldos com exposição em variação do CDI | (34.913.018) | (4.678.344) | (5.847.931) | (7.017.517) |\n| Saldos sujeito a exposição em variação da Selic | 7.675.818 | 1.028.560 | 1.285.700 | 1.542.839 |\n| Saldos sujeito em exposição em variação da IPCA | (7.919.595) | (293.817) | (367.271) | (440.725) |\n| Saldos com exposição em variação pré-fixado | (11.891.366) | (1.278.322) | (1.278.322) | (1.278.322) |\n| **Saldo sujeita a exposição líquido** | **(47.048.161)** | **(5.221.924)** | **(6.207.824)** | **(7.193.725)** |\n\n6. Caixa e equivalentes de caixa\n\nPolítica contábil\n\nCaixa e equivalentes de caixa compreendem saldos de caixa, depósitos à vista e aplicações financeiras de alta liquidez com prazo original de vencimento de até três meses, contados a partir da data de aquisição, que estão sujeitos a risco insignificante de variação de valor e são mantidos com o propósito de atender às necessidades de caixa da Companhia no curto prazo.\n\nAplicações são classificadas como caixa e equivalentes de caixa quando atendem cumulativamente aos seguintes critérios: (i) possuem alta liquidez; (ii) têm prazo de resgate imediato ou muito curto (até 90 dias); (iii) são facilmente conversíveis em montante conhecido de caixa; e (iv) estão sujeitas a risco insignificante de variação de valor.\n\nSaldos em 31 de dezembro de 2025 e 2024:\n\n|  | Controladora |  | Consolidado |  |\n|---|---|---|---|---|\n|  | 31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024 |\n| Caixa | 11 | 36 | 10.748 | 10.491 |\n| Bancos | 32 | 68 | 444.629 | 387.614 |\n| **Total de Disponibilidades** | **43** | **104** | **455.377** | **398.105** |\n| CDB - Certificado de depósito bancário | 153 | 113.716 | 1.666.836 | 635.289 |\n| Operação compromissadas lastreadas em debêntures | - | - | 868.998 | 831.810 |\n| Cota de outros fundos | 11 | 11 | 4.065 | 9.945 |\n| Outras | - | - | 34.677 | 28.701 |\n| **Total de Aplicações financeiras** | **164** | **113.727** | **2.574.576** | **1.505.745** |\n| **Total** | **207** | **113.831** | **3.029.953** | **1.903.850** |\n\nSIMH\nB3 LISTED NM\n\n33\n\nAs notas explicativas são parte integrante das demonstrações financeiras individuais e consolidadas",
+   "cost_usd": "0.00090514908",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 2042
+  },
+  {
+   "method": "to_markdown",
+   "page": 27,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "SIMPAR S.A.\n\nNotas explicativas às demonstrações financeiras, controladora e consolidado, em 31 de dezembro de 2025\nEm milhares de reais, exceto quando indicado de outra forma\n\nDurante o exercício findo em 31 de dezembro de 2025, o rendimento médio dos saldos de caixa e equivalentes de caixa foi de 16,51% a.a. (Em 31 de dezembro de 2024, o rendimento médio foi de 12,12% a.a.).\n\n7. Títulos, valores mobiliários e aplicações financeiras\n\nPolítica contábil\n\nOs títulos e valores mobiliários classificados como ativos financeiros mensurados a valor justo por meio do resultado compreendem instrumentos patrimoniais (ações, cotas de fundos de investimento e outros instrumentos de capital) cujo valor justo é prontamente determinável, seja por negociação em mercado organizado (B3) ou pela disponibilidade de preços de mercado observáveis para ativos similares.\n\nEmbora esses títulos possuam elevada liquidez no mercado secundário, também podem ser resgatados antecipadamente e estão sujeitos a um risco insignificante de alteração de valor.\n\nSaldos em 31 de dezembro de 2025 e 2024:\n\n|  | Controladora |  | Consolidado |  |\n| :--- | :--- | :--- | :--- | :--- |\n| Operações | 31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024 |\n| Fundo de investimento exclusivo Simpar (i) | 1.444.550 | 1.461.596 | - | - |\n| LFT - Letras Financeiras do Tesouro | - | - | 4.600.837 | 4.819.674 |\n| Operações compromissadas em títulos do Tesouro | - | - | 3.074.981 | 4.797.730 |\n| Títulos corporativos (em USD) | - | - | 84 | - |\n| CLN - Credit linked note | - | - | 4.346.598 | - |\n| Letras financeiras (ii) | 445.554 | 393.226 | 791.591 | 665.555 |\n| Aplicações em CDB (ii) | 614.435 | 444.270 | 625.097 | 444.270 |\n| Cotas de fundos de renda fixa | 55.961 | 50.048 | 55.961 | 170.096 |\n| Títulos soberanos | - | - | 164.412 | 169.961 |\n| Notas comerciais | 190.082 | - | 196.563 | - |\n| Notas comerciais - partes relacionadas (Nota explicativa nº 25.1) | 679.583 | 811.815 | - | - |\n| Outros | - | 43.845 | 209.521 | 187.240 |\n| Total | 3.430.165 | 3.204.800 | 14.065.645 | 11.254.526 |\n| Ativo circulante | 3.430.165 | 3.160.955 | 11.074.652 | 11.067.285 |\n| Ativo não circulante | - | 43.845 | 2.990.993 | 187.241 |\n| Total | 3.430.165 | 3.204.800 | 14.065.645 | 11.254.526 |\n\n(i) Os fundos de investimento exclusivos foram constituídos para aplicações financeiras realizadas exclusivamente por empresas do Grupo SIMPAR. As cotas desses fundos possuem liquidez diária, e a sua gestão é 100% terceirizada sob responsabilidade do Banco do Brasil, Bradesco, Caixa Econômica Federal e Santander. Os fundos são consolidados nas demonstrações financeiras consolidadas, sendo seu portfólio composto por: (i) Certificados de Depósitos Bancários - CDB (6,88%); (ii) Letras Financeiras do Tesouro -LFT (53,21%), (iii) Operações compromissadas (35,83%); e (iv) Letras Financeiras (4,08%).\n\n(ii) Parte do saldo de aplicações financeiras em títulos e valores mobiliários no montante de R$ 1.059.989, sendo R$ 445.554 em Letras Financeiras e R$ 614.435 em aplicações CDB, são garantias da transação descrita na nota explicativa 22, que poderão ser substituídas por outra modalidade de garantia.\n\nDurante o exercício findo em 31 de dezembro de 2025, o rendimento médio foi de 14,42% a.a. (10,83% a.a. em 31 de dezembro de 2024).\n\n8. Contas a receber\n\nPolítica contábil\n\nContas a receber de clientes representam valores a receber pela venda de produtos e serviços prestados pelas controladas da Companhia, sendo registrados pelo valor nominal faturado na data da venda.\n\nAs contas a receber de clientes são reconhecidas inicialmente na data em que foram originadas. Todos os outros ativos e passivos financeiros são reconhecidos inicialmente quando o Grupo SIMPAR se torna parte das disposições contratuais do instrumento.\n\nSIMH\nB3 LISTED NM\n\n34\n\nAs notas explicativas são parte integrante das demonstrações financeiras, controladora e consolidado",
+   "cost_usd": "0.00080847558",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 1763
+  },
+  {
+   "method": "to_markdown",
+   "page": 28,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "SIMPAR S.A.\n\nNotas explicativas às demonstrações financeiras, controladora e consolidado, em 31 de dezembro de 2025\nEm milhares de reais, exceto quando indicado de outra forma\n\nAs estimativas de perdas de crédito são mensuradas de acordo com abordagem simplificada do IFRS 9, utilizando uma matriz de provisão baseada nas perdas esperadas para todo o saldo de contas a receber considerando a probabilidade de inadimplência. As perdas esperadas de créditos de liquidação duvidosa consideram a expectativa de perdas para os próximos 12 meses, levando-se em conta a deterioração ou melhora da qualidade de crédito dos clientes e suas características em cada segmento de negócios. As taxas de perda são determinadas pela média de avanço dos valores a receber por estágios de inadimplência até a baixa completa. Adicionalmente, a Companhia realiza análises específicas para determinados clientes e situações que requeiram avaliação individualizada, complementando a matriz de provisão com informações qualitativas e quantitativas relevantes.\n\n|  | Controladora |  | Consolidado |  |\n|---|---|---|---|---|\n|  | 31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024 |\n| Clientes e administradoras de cartões de crédito | - | - | 5.411.428 | 3.971.799 |\n| Serviços e locações performados a faturar - ativos de contratos | - | - | 1.041.713 | 1.359.818 |\n| Operações financeiras de crédito a receber | - | - | 2.047.412 | 1.315.650 |\n| Partes relacionadas (Nota explicativa nº 25.1) | 78.794 | 45.652 | 402 | 926 |\n| Outras contas a receber | 660 | - | 569.188 | 769.368 |\n| (-) Perdas esperadas de contas a receber | - | - | (1.041.460) | (767.991) |\n| Total | 79.454 | 45.652 | 8.028.683 | 6.649.570 |\n| Circulante | 79.454 | 45.652 | 7.700.608 | 6.176.225 |\n| Não circulante | - | - | 328.075 | 473.345 |\n| Total | 79.454 | 45.652 | 8.028.683 | 6.649.570 |\n\n8.1 Classificação por vencimento (“aging list”) e perdas esperadas de contas a receber\n\n|  | Consolidado |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|---|\n|  | 31/12/2025 |  |  |  | 31/12/2024 |  |  |  |\n|  | Contas a receber | Perdas esperadas | % | Contas a receber líquido | Contas a receber | Perdas esperadas | % | Contas a receber líquido |\n| Total a vencer | 5.918.240 | (36.842) | 0,62% | 5.881.398 | 5.172.555 | (72.564) | 1,40% | 5.099.991 |\n| Vencidos até 30 dias | 828.896 | (15.633) | 1,89% | 813.263 | 827.026 | (21.628) | 2,62% | 805.398 |\n| Vencidos de 31 a 90 dias | 478.626 | (35.528) | 7,42% | 443.098 | 418.717 | (43.193) | 10,32% | 375.524 |\n| Vencidos de 91 a 180 dias | 357.211 | (59.796) | 16,74% | 297.415 | 255.954 | (85.097) | 33,25% | 170.857 |\n| Vencidos de 181 a 365 dias | 361.141 | (141.326) | 39,13% | 219.815 | 243.561 | (127.972) | 52,54% | 115.589 |\n| Vencidos acima de 365 dias | 1.126.027 | (752.333) | 66,81% | 373.694 | 499.748 | (417.537) | 83,55% | 82.211 |\n| Total vencidos | 3.151.901 | (1.004.616) | 31,87% | 2.147.285 | 2.245.006 | (695.427) | 30,98% | 1.549.579 |\n| Total | 9.070.141 | (1.041.458) | 11,48% | 8.028.683 | 7.417.561 | (767.991) | 10,35% | 6.649.570 |\n\nAs movimentações das perdas esperadas de contas a receber estão demonstradas a seguir:\n\n|  | Consolidado |\n|---|---|\n| Saldos em 31 de dezembro de 2023 | (630.050) |\n| Adições | (496.742) |\n| Reversões | 225.628 |\n| Aquisições de empresas | (590) |\n| Reclassificações e baixas para perdas (i) | 133.763 |\n| Saldos em 31 de dezembro de 2024 | (767.991) |\n| Saldos em 31 de dezembro de 2024 | (767.991) |\n| Adições | (751.151) |\n| Reversões | 470.244 |\n| Variação cambial | (26) |\n| Movimentação das operações descontinuadas | 106 |\n| Baixa das operações descontinuadas | 8.362 |\n| Reclassificações e baixas para perdas (i) | (1.004) |\n| Saldos em 31 de dezembro de 2025 | (1.041.460) |\n\n(i) Refere-se a títulos baixados como perdas efetivas, que se encontravam vencidos há mais de 2 anos e estavam 100% provisionados, mas que, todavia, terão suas cobranças administrativas e judiciais mantidas. Não há impacto no saldo líquido de contas a receber e nos fluxos de caixa correspondentes.\n\nSIMH\nB3 LISTED NM\n\n35\n\nAs notas explicativas são parte integrante das demonstrações financeiras, controladora e consolidado",
+   "cost_usd": "0.00121076208",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 2924
+  },
+  {
+   "method": "to_markdown",
+   "page": 42,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "error": null,
+   "value": "SIMPAR S.A.\n\nNotas explicativas às demonstrações financeiras, controladora e consolidado, em 31 de dezembro de 2025\nEm milhares de reais, exceto quando indicado de outra forma\n\n### 16. Floor plan\n\nParte das compras de veículos novos nos segmentos Automob e Vamos são pagas com prazo estendido pelo uso do programa de financiamento de estoque de veículos novos e peças automotivas \"Floor plan\", com concessão de crédito rotativo cedido por instituições financeiras e com a anuência das montadoras. Tais programas possuem, em geral, um período inicial isento de qualquer ônus até a emissão da nota fiscal de veículo e com prazo de vencimento que varia entre 150 e 180 dias após a emissão da nota fiscal, com taxa de juros de até 100% do CDI mais juros de até 0,5% ao mês, após o período de carência que geralmente é de 180 dias. O saldo a pagar apresentado no balanço em 31 de dezembro de 2025 é de R$ 1.233.019 (R$ 747.045 em 31 de dezembro de 2024).\n\n### 17. Empréstimos, financiamentos e debêntures\n\n**Política contábil**\n\nOs empréstimos e financiamentos são reconhecidos inicialmente pelo valor justo, líquido dos custos de transação incorridos e são subsequentemente mensurados custo amortizado ou pelo valor justo por meio do resultado, quando se referem a passivos designados como itens objeto de hedge, e atualizados pelo método de taxa efetiva de juros.\n\nSaldos em 31 de dezembro de 2025 e 2024:\n\n|  | Controladora 31/12/2025 | Controladora 31/12/2024 | Consolidado 31/12/2025 | Consolidado 31/12/2024 |\n|---|---|---|---|---|\n| Empréstimos e Financiamentos | 1.916.651 | 2.938.939 | 31.228.700 | 30.120.551 |\n| Debêntures | 3.200.050 | 3.531.069 | 25.439.973 | 24.931.316 |\n| **Total** | **5.116.701** | **6.470.008** | **56.668.673** | **55.051.867** |\n| **Circulante** | 275.511 | 267.799 | 9.148.886 | 6.965.532 |\n| **Não circulante** | 4.841.190 | 6.202.209 | 47.519.787 | 48.086.335 |\n| **Total** | **5.116.701** | **6.470.008** | **56.668.673** | **55.051.867** |\n\n### 17.1 Empréstimos e Financiamentos\n\nEm 31 de dezembro de 2025 e 2024, a posição dos empréstimos e financiamentos da Companhia está demonstrada a seguir:\n\n| Modalidade | Taxa média a.a. | Estrutura taxa média a.a. | Vencimento | Moeda | Controladora 31/12/2025 | Controladora 31/12/2024 | Consolidado 31/12/2025 | Consolidado 31/12/2024 |\n|---|---|---|---|---|---|---|---|---|\n| Certificados de Recebíveis do Agronegócio - CRA | 16,80% | CDI + spread | mai-37 | Real | - | - | 5.287.623 | 6.040.273 |\n| FINAME Direto | 11,86% | IPCA + spread / Selic + spread | dez-29 | Real | - | - | 3.583.560 | 3.237.551 |\n| Certificados de Recebíveis Imobiliários - CRI | 14,30% | IPCA + spread / Selic + spread | out-33 | Real | - | - | 2.382.532 | 2.308.940 |\n| Notas comerciais | 17,96% | CDI + spread | dez-30 | Real | - | - | 2.082.869 | 2.275.358 |\n| Certificados de Depósitos Bancários - CDB | 14,24% | Pré-fixada | out/28 | Real | - | - | 2.009.284 | 1.756.203 |\n| Nota de Créditos à Exportação - NCE | 17,35% | CDI + spread | set-30 | Real | - | - | 581.335 | 757.486 |\n| Cédulas de Crédito Bancário - CCB | 14,21% | CDI + spread | mar-30 | Real | 414.146 | - | 908.191 | 355.839 |\n| Fundo de Desenvolvimento do Nordeste - FNE | 7,12% | IPCA + spread | mar-42 | Real | - | - | 705.236 | 684.507 |\n| Fundo de Desenvolvimento do Norte - FNO | 7,67% | IPCA + spread | out-31 | Real | - | - | 175.624 | 180.611 |\n| Crédito Direto ao Consumidor - CDC | 16,35% | CDI + spread | fev-28 | Real | - | - | 25.997 | 34.466 |\n| Certificados de Depósitos Interbancários - CDI | 16,02% | Pós-fixada | abr/26 | Real | - | - | 96.969 | 77.932 |\n| Financiadora de Estudos e Projetos - FINEP | 13,87% | TJLP + spread | jul-30 | Real | - | - | 18.057 | 21.447 |\n| Letras de Arrendamento Mercantil - LAM | - | Pré-fixada | n/a | Real | - | - | 50 | - |\n| Certificados de Direitos Creditórios do Agronegócio - CDCA | 13,14% | Pré-fixada / CDI + spread | set-31 | Real | - | - | 906.337 | 859.228 |\n| Fundo Constitucional do Centro-Oeste - FCO | 6,21% | IPCA + spread | set-39 | Real | - | - | 51.320 | 23.348 |\n| **Em moeda nacional** |  |  |  |  | **414.146** | **-** | **18.814.984** | **18.813.189** |\n| CCB Cambial Dolar | 5,54% | Pré-fixada | jan-31 | Dólar e Euro | 1.502.505 | 2.938.939 | - | 3.356 |\n| Senior Notes - BOND | 9,50% | Pré-fixada | fev-31 | Dólar | - | - | 6.303.403 | 8.057.300 |\n| Crédito internacional | 15,91% | CDI + spread | out-28 | Dólar | - | - | 5.264.336 | 2.715.339 |\n| Banco Interamericano de Desenvolvimento - BID | 9,29% | CDI + spread | dez-31 | Dólar e Euro | - | - | 669.172 | 706.941 |\n| Outros | 15,94% | \"Pré-fixada\" | ago-28 | Dólar e Real | - | - | 176.805 | 24.426 |\n| **Em moeda estrangeira** |  |  |  |  | **1.502.505** | **2.938.939** | **12.413.716** | **11.807.362** |\n| **Total** |  |  |  |  | **1.916.651** | **2.938.939** | **31.228.700** | **30.120.551** |\n\nSIMH\nB3 LISTED NM\n\n49\n\nAs notas explicativas são parte integrante das demonstrações financeiras, controladora e consolidado",
+   "cost_usd": "0.00135850968",
+   "cost_basis": "reported",
+   "input_tokens": 2966,
+   "output_tokens": 3350
+  },
+  {
+   "method": "to_markdown",
+   "page": 43,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "SIMPAR S.A.\n\nNotas explicativas às demonstrações financeiras, controladora e consolidado, em 31 de dezembro de 2025\nEm milhares de reais, exceto quando indicado de outra forma\n\n### 17.2 Debêntures\n\nAs características das debêntures estão apresentadas na tabela a seguir:\n\n|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|  | 1ª Série |  | 2ª Série |  | 3ª Série |  | Emissão | Datas |  |  |  |  | Saldos em |  |\n|  | Valores | Taxa de juros | Valores | Taxa de juros | Valores | Taxa de juros | Total | Emissão | Vencimento | Pagamento de juros | Espécie | Identificação do ativo na CETIP | 31/12/2025 | 31/12/2024 |\n| **Simpar** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| 1ª Emissão (antiga 13ª emissão) | - | - | 105.060 | CDI + 2,20% | - | - | 105.060 | 20/05/2019 | 20/05/2026 | Semestral | Quirografárias | JSMLB3 | 37.113 | 82.393 |\n| 3ª Emissão | 1.245.000 | CDI+3,50% | 255.000 | IPCA+7,97% | - | - | 1.500.000 | 15/09/2021 | 15/09/2031 | Semestral | Quirografárias | JSMLA5/B5 | 1.521.537 | 1.505.703 |\n| 4ª emissão | 755.000 | CDI + 2,40% | - | - | - | - | 755.000 | 15/07/2022 | 15/07/2027 | Semestral | Quirografárias | SIMH14 | - | 315.381 |\n| 5ª emissão | 750.000 | CDI+3,00% | - | - | - | - | 750.000 | 15/08/2022 | 15/08/2029 | Semestral | Flutuantes | SIMH15 | 796.229 | 784.112 |\n| 6ª emissão | 850.000 | CDI+3,20% | - | - | - | - | 850.000 | 20/12/2022 | 20/12/2032 | Semestral | Quirografárias | SIMH16 | 845.171 | 843.480 |\n| **Total Controladora** |  |  |  |  |  |  |  |  |  |  |  |  | **3.200.050** | **3.531.069** |\n| **JSL** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| 10ª Emissão | 352.000 | CDI+2,70% | - | - | - | - | 352.000 | 20/03/2017 | 20/09/2028 | Semestral | Quirografárias | JSML10 | 53.120 | 52.520 |\n| 11ª Emissão | 400.000 | CDI+2,70% | - | - | - | - | 400.000 | 20/06/2017 | 20/09/2028 | Semestral | Flutuante | JSMLA1 | 139.117 | 137.109 |\n| 12ª Emissão | 600.000 | CDI+2,70% | - | - | - | - | 600.000 | 20/12/2018 | 20/09/2028 | Semestral | Flutuante | JSMLA2 | 196.325 | 193.798 |\n| 15ª Emissão | 700.000 | CDI+2,70% | - | - | - | - | 700.000 | 20/10/2021 | 20/10/2028 | Semestral | Quirografária | JSLGA5 | 700.521 | 715.070 |\n| 17ª Emissão | 300.000 | CDI+2,35% | - | - | - | - | 300.000 | 20/12/2023 | 20/12/2028 | Semestral | Quirografária | JSLGA7 | 299.435 | 298.674 |\n| 18ª Emissão | 200.000 | CDI+2,35% | - | - | - | - | 200.000 | 20/03/2024 | 20/03/2029 | Semestral | Quirografária | JSLGA8 | 207.906 | 205.433 |\n| 19ª Emissão | 300.000 | CDI+2,30% | - | - | - | - | 300.000 | 20/06/2025 | 20/06/2030 | Semestral | Quirografária | JSLGA9 | 294.936 | - |\n| **CS Brasil** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| 2ª Emissão | 150.000 | CDI+2,90% | - | - | - | - | 150.000 | 15/12/2020 | 15/12/2026 | Semestral | Flutuantes | CSBR 12 | 150.734 | 149.730 |\n| **Ciclus Ambiental** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| 1ª Emissão | 450.000 | IPCA + 6,67% | 100.000 | IPCA + 6,84% | - | - | 550.000 | 15/12/2021 | 15/07/2031 | Semestral | Flutuantes | CCLS 11/21 | - | 559.022 |\n| **Vamos** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| 2ª Emissão | - | - | 417.500 | CDI + 2,00% | - | - | 417.500 | 20/08/2019 | 20/08/2026 | Semestral | Quirografárias | VAMO 22 | 68.509 | 174.219 |\n| 3ª Emissão | 311.790 | CDI + 2,30% | 223.750 | CDI + 2,75% | 464.460 | IPCA + 6,36% | 1.000.000 | 15/06/2021 | 15/06/2031 | Semestral | Quirografárias | VAMO13/23/33 | 1.011.592 | 943.548 |\n| 4ª Emissão | 1.000.000 | CDI + 2,40% | 432.961 | CDI + 2,80% | 567.039 | IPCA + 7,69% | 2.000.000 | 15/10/2021 | 15/10/2031 | Semestral | Quirografárias | VAMO14/24/34 | 2.006.720 | 2.044.768 |\n| 7ª Emissão | 250.000 | CDI + 2,17% | - | - | - | - | 250.000 | 15/06/2023 | 15/06/2028 | Semestral | Quirografárias | VAMO17 | 250.674 | 249.779 |\n| 9ª Emissão | 550.000 | CDI + 2,35% | - | - | - | - | 550.000 | 20/12/2023 | 20/12/2028 | Semestral | Quirografárias | VAMO19 | 249.218 | 549.466 |\n| 10ª Emissão | 500.000 | CDI + 2,35% | - | - | - | - | 500.000 | 21/02/2024 | 21/02/2029 | Semestral | Quirografárias | VAMOA0 | 528.703 | 521.374 |\n| 11ª Emissão | 1.050.000 | CDI + 2,35% | - | - | - | - | 1.050.000 | 25/06/2024 | 25/06/2029 | Semestral | Quirografárias | VAMOA1 | 1.043.179 | 1.039.601 |\n| 13ª Emissão | 600.000 | CDI + 2,25% | - | - | - | - | 600.000 | 20/09/2025 | 20/09/2030 | Semestral | Quirografárias | VAMOA3 | 617.381 | - |\n| **Automob** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| 1ª Emissão (Automob Participações S.A.) | 1.000.000 | CDI + 2,70% | - | - | - | - | 1.000.000 | 15/12/2024 | 15/12/2030 | Semestral | Quirografárias | AMOB11 | - | 985.380 |\n| 1ª Emissão (Automob S.A.) | 550.000 | CDI+ 2,90% | - | - | - | - | 550.000 | 09/05/2022 | 15/05/2028 | Semestral | Quirografárias | OGHD11 | 558.744 | 555.580 |\n| 1ª Emissão da Ponto Veículos | 125.000 | CDI+ 2,50% | - | - | - | - | 125.000 | 15/12/2023 | 15/12/2026 | Semestral | Quirografárias | OGHD13 | 125.189 | 124.996 |\n| 1ª Emissão da Original Veículos | 350.000 | CDI+ 2,50% | - | - | - | - | 350.000 | 20/06/2024 | 20/06/2027 | Semestral | Quirografárias | OGHD14 | 349.067 | 347.274 |\n| **Movida Participações** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| 4ª Emissão | - | - | - | - | 283.550 | CDI+2,05% | 283.550 | 27/06/2019 | 27/07/2027 | Semestral | Quirografárias | MOVI 34 | 191.968 | 298.918 |\n| 7ª Emissão | 1.150.000 | CDI + 2,70% | 250.000 | CDI + 2,90% | 350.000 | IPCA + 7,63% | 1.750.000 | 15/09/2021 | 15/09/2031 | Semestral | Quirografárias | MOVI17/27/37 | 874.680 | 1.619.957 |\n| 8ª Emissão | 408.169 | IPCA+ 8,05% | 591.831 | IPCA + 8,34% | - | - | 1.000.000 | 15/06/2022 | 15/06/2032 | Semestral | Quirografárias | MOVI18/28 | 1.067.871 | 1.070.089 |\n| 9ª Emissão | 1.000.000 | CDI + 2,95% | - | - | - | - | 1.000.000 | 15/09/2022 | 15/09/2027 | Semestral | Quirografárias | MOVI19 | - | 1.032.191 |\n| 12ª Emissão | 1.000.000 | CDI + 2,10% | - | - | - | - | 1.000.000 | 30/10/2023 | 15/10/2026 | Semestral | Quirografárias | MOVIA2 | 155.564 | 752.064 |\n| 13ª Emissão | 800.000 | CDI + 2,50% | - | - | - | - | 800.000 | 05/03/2024 | 05/03/2027 | Semestral | Quirografárias | MOVIA3 | 604.911 | 827.523 |\n| 14ª Emissão | 2.573.720 | 8,20% | - | - | - | - | 2.573.720 | 14/05/2024 | 09/04/2029 | Semestral | Quirografárias | MOVIA4 | 2.674.846 | - |\n| 15ª Emissão | 340.000 | CDI + 2,30% | - | - | - | - | 340.000 | 30/07/2024 | 30/07/2028 | Semestral | Quirografárias | MOVIA5 | 362.470 | 354.586 |\n| 16ª Emissão | 500.000 | CDI + 2,30% | 500.000 | CDI + 2,70% | - | - | 1.000.000 | 27/11/2024 | 27/11/2031 | Semestral | Quirografárias | MOVIA6/B6 | 998.087 | 981.726 |\n| 17ª Emissão (antiga 6ª Emissão RAC) | 400.000 | IPCA + 7,17% | 300.000 | IPCA + 7,24% | - | - | 700.000 | 15/04/2021 | 15/06/2028 | Semestral | Flutuantes | MVLV16/26 | 617.823 | 953.830 |\n| 18ª Emissão (antiga 9ª Emissão RAC) | 1.000.000 | CDI + 2,95% | - | - | - | - | 1.000.000 | 05/04/2022 | 05/04/2027 | Semestral | Flutuantes | MVLV19 | 840.922 | 949.617 |\n| 19ª Emissão (antiga 11ª Emissão RAC) | 600.000 | CDI + 2,90% | - | - | - | - | 600.000 | 22/12/2022 | 22/12/2027 | Semestral | Quirografárias | MVLVA1 | 272.624 | 531.680 |\n| 20ª Emissão (antiga 12ª Emissão RAC) | 750.000 | CDI + 2,30% | - | - | - | - | 750.000 | 25/06/2024 | 25/06/2028 | Semestral | Quirografárias | MVLVA2 | 743.959 | 740.726 |\n| 21ª Emissão (antiga 13ª Emissão RAC) | 260.000 | CDI + 2,50% | 1.140.000 | CDI + 2,50% | - | - | 1.400.000 | 29/08/2024 | 10/08/2028 | Semestral | Quirografárias | MVLVA3/B3 | 1.477.800 | 1.439.999 |\n| 22ª Emissão | 750.000 | CDI + 2,30% | - | - | - | - | 750.000 | 15/06/2025 | 15/06/2030 | Semestral | Quirografárias | MOVIB2 | 734.150 | - |\n| 23ª Emissão | 1.000.000 | CDI + 2,30% | - | - | - | - | 1.000.000 | 01/10/2025 | 15/03/2031 | Semestral | Quirografárias | MOVIC2 | 1.018.741 | - |\n| 24ª Emissão | 750.000 | CDI + 2,35% | - | - | - | - | 750.000 | 13/10/2025 | 10/04/2031 | Semestral | Quirografárias | MOVIB4 | 752.437 | - |\n| **Total Consolidado** |  |  |  |  |  |  |  |  |  |  |  |  | **25.439.973** | **24.931.316** |\n\nSIMH\nB3 LISTED NM\n\n50\n\nAs notas explicativas são parte integrante das demonstrações financeiras, controladora e consolidado",
+   "cost_usd": "0.00273848058",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 7333
+  },
+  {
+   "method": "to_markdown",
+   "page": 44,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "SIMPAR S.A.\n\nSIMPAR\n\nNotas explicativas às demonstrações financeiras, controladora e consolidado, em 31 de dezembro de 2025\nEm milhões de reais, exceto quando indicado de outra forma\n\n### 17.3 Movimentações dos empréstimos, financiamentos e debêntures\n\nAs movimentações nos exercícios findos em 31 de dezembro de 2025 e 2024, estão demonstradas a seguir:\n\n|  | Controladora |  | Consolidado |  |\n| :--- | :--- | :--- | :--- | :--- |\n|  | **31/12/2025** | **31/12/2024** | **31/12/2025** | **31/12/2024** |\n| **Empréstimos e financiamentos no início do exercício** | **6.470.008** | **6.451.534** | **55.051.867** | **43.166.113** |\n| Novas captações | 406.659 | - | 14.987.460 | 17.011.575 |\n| Saldos adicionados de empresas adquiridas | - | - | - | 3.304 |\n| Amortização | (411.691) | (495.681) | (10.685.241) | (6.907.942) |\n| Juros pagos | (714.151) | (686.855) | (6.172.357) | (5.163.279) |\n| Juros apropriados | 739.409 | 697.084 | 6.689.554 | 5.636.662 |\n| Apropriação das despesas de estruturação e captação | 11.068 | 7.122 | 196.395 | 157.722 |\n| Juros capitalizados | - | - | 98.749 | 39.597 |\n| Alocação da variação de valor justo de instrumentos de hedge | (1.064.832) | (129.386) | (1.682.710) | (1.113.053) |\n| Variação cambial | (319.769) | 626.189 | (1.200.165) | 2.221.169 |\n| Movimentação das operações descontinuadas | - | - | 42.962 | - |\n| Baixa das operações descontinuadas | - | - | (657.841) | - |\n| **Empréstimos e financiamentos no encerramento do exercício** | **5.116.701** | **6.470.007** | **56.668.673** | **55.051.868** |\n| Circulante | 275.511 | 267.799 | 9.148.886 | 6.965.532 |\n| Não Circulante | 4.841.190 | 6.202.209 | 47.519.787 | 48.086.335 |\n| **Total** | **5.116.701** | **6.470.008** | **56.668.673** | **55.051.867** |\n\n### 17.4 Cláusula de compromissos financeiros e definições dos respectivos índices financeiros\n\nDeterminados contratos possuem cláusulas de compromissos de manutenção de indicadores de endividamento e coberturas de juros medidos pelo EBITDA ou EBITDA Adicionado em relação ao saldo de dívida financeira líquida e despesas financeiras líquidas, sendo:\n\n* **Dívida Financeira Líquida para fins de *covenants*:** significa (1) saldo total dos empréstimos e financiamentos, incluídas as Debêntures e quaisquer outros títulos ou valores mobiliários representativos de dívida, os resultados, negativos e/ou positivos, das operações de proteção patrimonial (*hedge*) e subtraídos: (a) os valores em caixa e em aplicações financeiras; e (b) os financiamentos contraídos em razão do programa de financiamento de estoque de veículos novos e usados, nacionais e importados e peças automotivas, com concessão de crédito rotativo cedido pelas instituições financeiras ligadas às montadoras (veículos *floor plan*); e (2) a partir do momento em que não existirem mais dívidas da Companhia com a definição indicada para item (1) acima, a definição passará a ser considerada como: **Dívida Financeira Líquida para fins de *covenants*:** saldo total dos empréstimos e financiamentos incluídas as Debêntures e quaisquer outros títulos ou valores mobiliários representativos de dívida, os resultados, negativos e/ou positivos, das operações de proteção patrimonial (hedge) e subtraídos: (a) os valores em caixa, aplicações financeiras e saldos a receber de cartões de crédito; e (b) os financiamentos contraídos em razão do programa de financiamento de estoque de veículos novos e usados, nacionais e importados e peças automotivas, com concessão de crédito rotativo cedido pelas instituições financeiras ligadas às montadoras (veículos *floor plan*);\n\n* **EBITDA Adicionado (EBITDA-A) para fins de *covenants*:** significa o lucro antes do resultado financeiro, impostos, depreciações, amortizações, *impairment* dos ativos, custos dos veículos avariados e sinistrados e equivalências patrimoniais, acrescido do custo de venda de ativos utilizados na prestação de serviços, apurado ao longo dos últimos 12 (doze) meses, incluindo o EBITDA-Adicionado dos últimos 12 (doze) meses das sociedades incorporadas e/ou adquiridas.\n\n**Despesas Financeiras Líquidas para fins de *covenants*:** significa os encargos de dívida, acrescidos das variações monetárias, deduzidas as rendas de aplicações financeiras, todos estes relativos aos itens descritos na definição de dívida financeira líquida acima e calculados pelo regime de competência ao longo dos últimos 12 (doze) meses. Todos os compromissos descritos nos contratos foram cumpridos em 31 de dezembro de 2025, incluindo a manutenção dos índices financeiros conforme demonstrado abaixo:\n\nSIMH\nB3 LISTED NM\n\n51\n\nAs notas explicativas são parte integrante das demonstrações financeiras, controladora e consolidado",
+   "cost_usd": "0.00114007608",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 2720
+  },
+  {
+   "method": "to_markdown",
+   "page": 45,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "SIMPAR S.A.\n\nNotas explicativas às demonstrações financeiras, controladora e consolidado, em 31 de dezembro de 2025\nEm milhares de reais, exceto quando indicado de outra forma\n\n| Restrição | Limites | Exercício findo em 31/12/2025 | Exercício findo em 31/12/2024 |\n|---|---|---|---|\n| Dívida Líquida / EBITDA Adicionado (Locais) | Menor igual a 3,5 | 2,0 | 2,5 |\n| Dívida Líquida / EBITDA (Bonds) | Menor igual a 4,0 | 3,0 | 3,7 |\n| EBITDA Adicionado / Despesas Financeiras Líquidas | Maior igual que 2,0 | 3,1 | 2,9 |\n\n**Compromissos firmados – Sustainability Linked Bonds:** o Grupo SIMPAR assumiu compromisso de reduzir em 15% sua intensidade de Gases de Efeito Estufa (GEE) até 2030 correspondente a um índice de toneladas de CO2 por receita líquida de 124,04. Esse compromisso, denominado como “Meta de Desempenho de Sustentabilidade “deverá ter a primeira medição por um agente externo ao final de 31 de dezembro de 2025. O descumprimento da meta poderá ocasionar o aumento das taxas de juros dos *Sustainability Linked Bonds* em 0,25%. O Grupo SIMPAR possui um comitê de sustentabilidade responsável por fomentar estratégias para redução de Gases de Efeito Estufa que acompanham as metas de redução anualmente, principalmente através do consumo de combustíveis e energia renováveis.\n\n**18. Risco sacado a pagar**\n\nForam firmados determinados convênios com instituições financeiras, denominados “risco sacado”, para gerir os valores a serem pagos de compras de veículos junto a montadoras, fornecedores de matéria-prima e insumos de produção de implementos rodoviários. Nestas operações os fornecedores transferem o direito de recebimento dos títulos das vendas para as instituições financeiras, com maior prazo de pagamento. Os contratos firmados não são garantidos pelos ativos (veículos) vinculados às operações securitizadas.\n\nAs movimentações nos exercícios findos em 31 de dezembro de 2025 e 2024, estão demonstradas a seguir:\n\n|  | Consolidado 31/12/2025 | Consolidado 31/12/2024 |\n|---|---|---|\n| **Risco sacado no início do exercício** | **32.860** | **115.582** |\n| Novas captações | 78.360 | 110.986 |\n| Amortização | (92.930) | (206.237) |\n| Juros pagos | (723) | (3.143) |\n| Juros apropriados | 174 | 3.047 |\n| Variação cambial | 156 | 12.625 |\n| **Risco sacado no encerramento do exercício** | **17.897** | **32.860** |\n| **Taxa média a.a.** | **3,57%** | **11,89%** |\n| **Vencimento** | **jan/26** | **mar/25** |\n\nAs operações de risco sacado do grupo estão concentradas especialmente na controlada indireta Drive on Holiday em Portugal em Euro.\n\nSIMH\nB3 LISTED NM\n\n52\n\nAs notas explicativas são parte integrante das demonstrações financeiras, controladora e consolidado",
+   "cost_usd": "0.00076689558",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 1643
+  },
+  {
+   "method": "to_markdown",
+   "page": 46,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "error": null,
+   "value": "SIMPAR S.A.\n\nNotas explicativas às demonstrações financeiras, controladora e consolidado, em 31 de dezembro de 2025\nEm milhares de reais, exceto quando indicado de outra forma\n\nSIMPAR\n\n## 19. Arrendamentos a pagar a instituições financeiras\n\nContratos de arrendamentos na modalidade arrendamentos a pagar a instituições financeiras para a aquisição de veículos e bens da atividade operacional do Grupo SIMPAR, que possuem encargos anuais pré-fixados e estão distribuídos da seguinte forma:\n\n|  | Controladora |  | Consolidado |  |\n| :--- | :--- | :--- | :--- | :--- |\n|  | 31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024 |\n| **Passivo de arrendamentos no início do exercício** | **51.155** | **72.172** | **223.879** | **272.090** |\n| Novos contratos | - | - | 28.066 | 67.503 |\n| Amortização | (55.739) | (27.221) | (172.892) | (143.603) |\n| Juros pagos | (1.033) | (1.609) | (7.280) | (6.852) |\n| Juros apropriados | 5.617 | 7.813 | 18.956 | 24.255 |\n| Variação cambial | - | - | 342 | 10.486 |\n| **Passivo de arrendamentos no encerramento do exercício** | **-** | **51.155** | **91.071** | **223.879** |\n| Circulante | - | 29.637 | 79.819 | 131.765 |\n| Não Circulante | - | 21.518 | 11.252 | 92.114 |\n| **Total** | **-** | **51.155** | **91.071** | **223.879** |\n| **Taxa média a.a.** | **17,88%** | **15,05%** | **9,29%** | **13,36%** |\n| **Estrutura taxa média a.a.** | **CDI + 2,59%** | **CDI + 2,59%** | **Euribor / CDI + spread** | **CDI + 1,65%** |\n| **Vencimento** | **n/a** | **ago/26** | **abr/35** | **abr/35** |\n\n## 20. Arrendamentos a pagar por direito de uso\n\n**Política contábil**\n\nOs ativos de direito de uso são reconhecidos na data de início do arrendamento, quando o ativo subjacente está disponível para uso. São mensurados pelo custo, deduzidos de depreciação acumulada e perdas por redução ao valor recuperável e ajustados por remensuração dos passivos de arrendamento. A depreciação é linear, com base no menor entre o prazo do arrendamento e a vida útil do ativo.\n\nOs passivos de arrendamento são reconhecidos pelo valor presente dos pagamentos futuros, a serem realizados durante o prazo do arrendamento. Inclui pagamentos fixos, pagamentos variáveis (que dependem de um índice ou taxa), e valores esperados a serem pagos sob garantias de valor residual. Pagamentos variáveis não dependentes de índices são reconhecidos como despesas no período em que ocorrem, exceto se forem relacionados à produção de estoques.\n\nDe modo substancial, devido às características de longo prazo dos contratos, a mensuração não considerou a renovação para os contratos de arrendamento.\n\nAs informações relativas aos ativos por direito de uso estão divulgadas na nota explicativa 13.\n\n|  |  |  |  |  |  | Consolidado |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n|  | 31/12/2025 |  |  | 31/12/2024 |  |  |\n|  | Imóveis | Veículos e máquinas | Total | Imóveis | Veículos e máquinas | Total |\n| **Passivo de arrendamentos no início do exercício** | **1.965.231** | **157.717** | **2.122.948** | **1.752.044** | **112.575** | **1.864.619** |\n| Saldos adicionados de empresas adquiridas | - | - | - | 69.028 | - | 69.028 |\n| Novos contratos | 530.820 | 258.351 | 789.171 | 529.609 | 189.005 | 718.614 |\n| Remensuração | 122.704 | 15.930 | 138.634 | - | - | - |\n| Baixas | (74.403) | (17.676) | (92.079) | - | - | (102.759) |\n| Amortização | (505.310) | (203.867) | (709.177) | (385.581) | (59.395) | (444.976) |\n| Juros pagos | (112.877) | (38.254) | (151.131) | (161.112) | (13.871) | (174.983) |\n| Movimentação das operações descontinuadas | (1.503) | (216) | (1.719) | - | - | - |\n| Baixa das operações descontinuadas | (10.471) | (108) | (10.579) | - | - | - |\n| Juros apropriados | 203.481 | 24.134 | 227.615 | 175.902 | 17.503 | 193.405 |\n| **Passivo de arrendamentos no encerramento do exercício** | **2.117.672** | **196.011** | **2.313.683** | **1.965.231** | **157.717** | **2.122.948** |\n| Circulante | 358.906 | 24.270 | 383.176 | 369.195 | 77.576 | 446.771 |\n| Não Circulante | 1.758.766 | 171.741 | 1.930.507 | 1.596.036 | 80.141 | 1.676.177 |\n| **Total** | **2.117.672** | **196.011** | **2.313.683** | **1.965.231** | **157.717** | **2.122.948** |\n\nO Grupo SIMPAR arrenda, substancialmente, imóveis em que operam suas áreas operacionais, lojas, agências de aluguel de veículos e prédios administrativos cujos contratos de arrendamentos possuem prazo médio de 9 anos. Os contratos de arrendamentos são reajustados anualmente, para refletir os valores de mercado e, alguns arrendamentos proporcionam pagamentos adicionais de aluguel, que são baseados em alterações do índice\n\nSIMH\nB3 LISTED NM\n\n53\n\nAs notas explicativas são parte integrante das demonstrações financeiras, controladora e consolidado",
+   "cost_usd": "0.00107680518",
+   "cost_basis": "reported",
+   "input_tokens": 2966,
+   "output_tokens": 2537
+  },
+  {
+   "method": "to_markdown",
+   "page": 59,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "SIMPAR S.A.\n\nNotas explicativas às demonstrações financeiras, controladora e consolidado, em 31 de dezembro de 2025\nEm milhares de reais, exceto quando indicado de outra forma\n\n|  | Ativo |  |  |  |  |  |  |  |  | Passivo |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|  | Títulos, valores mobiliários e aplicações financeiras (i) |  | Outros créditos |  | Contas a receber |  | Dividendos e JCP a receber |  | Partes relacionadas a receber |  | Outras contas a pagar |  | Fornecedores |  | Partes relacionadas a pagar |  | Dividendos e JCP a Pagar |  |\n|  | 31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024 |\n| Original | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |\n| Seminovos | - | - | 3 | - | 8 | - | - | - | - | - | - | - | - | - | - | - | - | - |\n| Instituto Julio Simões | - | - | 2 | - | 6 | - | - | - | - | - | - | - | 2 | - | - | - | - | - |\n| Yolanda | - | - | 3 | - | 9 | - | - | - | - | - | - | - | - | - | - | - | - | - |\n| Bloco Leste ICP | - | - | 13 | - | 1 | - | - | - | - | - | 13 | - | - | - | - | - | - | - |\n| Rota da Integração ICP | - | - | - | - | 3 | - | - | - | - | - | - | - | - | - | - | - | - | - |\n| Maqmob | - | - | - | - | 35 | - | - | - | - | - | - | - | - | - | - | - | - | - |\n| Saga Suécia | - | - | 5 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |\n| ICP | - | - | 6 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |\n| Welfare Ambiental | 12.290 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |\n| Total | 679.583 | 855.660 | 7.241 | 7.605 | 78.794 | 45.652 | 595.237 | 282.098 | - | 20 | 124.673 | 8.833 | 844 | 799 | 133.353 | 133.353 | 13.498 | 4.123 |\n| Circulante | 679.583 | 811.815 | 7.241 | 7.605 | 78.794 | 45.652 | 595.237 | 282.098 | - | - | 124.673 | 8.833 | 844 | 799 | 132.825 | 132.825 | 13.498 | 4.123 |\n| Não circulante | - | 43.845 | - | - | - | - | - | - | - | 20 | - | - | - | - | 528 | 528 | - | - |\n| Total | 679.583 | 855.660 | 7.241 | 7.605 | 78.794 | 45.652 | 595.237 | 282.098 | - | 20 | 124.673 | 8.833 | 844 | 799 | 133.353 | 133.353 | 13.498 | 4.123 |\n\n(i) Os títulos, valores mobiliários e aplicações financeiras possuem os seguintes termos e condições:\n• Notas comerciais emitidas pela controlada BBC Pagamentos, com saldo de R$ 11.024, com remuneração de CDI + 1,40% a.a. e vencimento em novembro de 2026.\n• Notas comerciais emitidas pela controlada CS Holding, com saldo de R$ 49.291, com remuneração de CDI + 2,90% a.a. e vencimento em dezembro de 2026.\n• Notas comerciais emitidas pela subsidiária CS Brasil Transportes da controlada CS Holding, com saldo de R$ 120.257, com remuneração de CDI + 2,48% e vencimento em setembro de 2027.\n• Notas comerciais emitidas pela controlada CS Infra, com saldo de R$ 29.144, com remuneração de CDI + 3,70% a.a. e vencimento em dezembro de 2026.\n• Notas comerciais emitidas pelas subsidiárias ATU12 Arrend. Port. SPE SA, ATU18 Arrend. Port. SPE SA e Grãos do Piauí Rod SPE S.A., da controlada CS Infra, com saldo de R$ 457.577, com remuneração de CDI + 3,50% a.a. e vencimento em dezembro de 2026.\n• Notas comerciais emitidas pela controlada Welfare Ambiental, com saldo de 12.290, com remuneração de CDI + 3,50% e vencimento em dezembro de 2026\n\nSIMH\nB3 LISTED NM\n\n66\n\nAs notas explicativas são parte integrante das demonstrações financeiras, controladora e consolidado",
+   "cost_usd": "0.00261235458",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 6969
+  },
+  {
+   "method": "to_markdown",
+   "page": 60,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "SIMPAR S.A.\n\nSIMPAR\n\nNotas explicativas às demonstrações financeiras, controladora e consolidado, em 31 de dezembro de 2025\nEm milhares de reais, exceto quando indicado de outra forma\n\nNo quadro a seguir, estão os saldos das transações entre a Companhia e partes relacionadas que, nas Demonstrações Financeiras Consolidadas não são eliminados:\n\n|  | Ativo |  |  |  |  |  |  | Passivo |  |  |  |  |  |\n|  | Outros créditos |  | Contas a receber |  | Dividendos e JCP a receber |  | Partes relacionadas a receber |  | Fornecedores |  | Partes relacionadas a pagar |  | Dividendos e JCP a Pagar |\n|  | 31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024 |\n| JSP Holding | 293 | 8 | 92 | 736 | - | - | - | - | - | - | 528 | 530 | 6.043 | 508 |\n| Ribeira | 1.190 | 151 | 295 | 190 | - | - | - | - | 458 | 1.625 | - | 89 | - | - |\n| Outros | - | - | - | - | 435 | 163 | 1.122 | 180 | - | - | - | - | 316.344 | 180.052 |\n| Instituto Julio Simões | 4 | - | 15 | - | - | - | - | - | 7 | - | - | - | - | - |\n| **Total** | **1.487** | **159** | **402** | **926** | **435** | **163** | **1.122** | **180** | **465** | **1.625** | **528** | **619** | **322.387** | **180.560** |\n| Circulante | 1.487 | 159 | 402 | 926 | 435 | 163 | 180 | 180 | 465 | 1.625 | - | 91 | 322.387 | 180.560 |\n| Não circulante | - | - | - | - | - | - | 942 | - | - | - | 528 | 528 | - | - |\n| **Total** | **1.487** | **159** | **402** | **926** | **435** | **163** | **1.122** | **180** | **465** | **1.625** | **528** | **619** | **322.387** | **180.560** |\n\nSIMH\nB3 LISTED NM\n\n67\n\nAs notas explicativas são parte integrante das demonstrações financeiras, controladora e consolidado",
+   "cost_usd": "0.00072254358",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 1515
+  },
+  {
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 42,
+      "quote": "| Certificados de Recebíveis do Agronegócio - CRA | 16,80% | CDI + spread | mai-37 | Real | - | - | 5.287.623 | 6.040.273 |",
+      "instrument": "Certificados de Recebíveis do Agronegócio - CRA",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "5.287.623"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "| FINAME Direto | 11,86% | IPCA + spread / Selic + spread | dez-29 | Real | - | - | 3.583.560 | 3.237.551 |",
+      "instrument": "FINAME Direto",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "3.583.560"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "| Certificados de Recebíveis Imobiliários - CRI | 14,30% | IPCA + spread / Selic + spread | out-33 | Real | - | - | 2.382.532 | 2.308.940 |",
+      "instrument": "Certificados de Recebíveis Imobiliários - CRI",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.382.532"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "| Notas comerciais | 17,96% | CDI + spread | dez-30 | Real | - | - | 2.082.869 | 2.275.358 |",
+      "instrument": "Notas comerciais",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.082.869"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "| Certificados de Depósitos Bancários - CDB | 14,24% | Pré-fixada | out/28 | Real | - | - | 2.009.284 | 1.756.203 |",
+      "instrument": "Certificados de Depósitos Bancários - CDB",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.009.284"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "| Nota de Créditos à Exportação - NCE | 17,35% | CDI + spread | set-30 | Real | - | - | 581.335 | 757.486 |",
+      "instrument": "Nota de Créditos à Exportação - NCE",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "581.335"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "| Cédulas de Crédito Bancário - CCB | 14,21% | CDI + spread | mar-30 | Real | 414.146 | - | 908.191 | 355.839 |",
+      "instrument": "Cédulas de Crédito Bancário - CCB",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "908.191"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "| Fundo de Desenvolvimento do Nordeste - FNE | 7,12% | IPCA + spread | mar-42 | Real | - | - | 705.236 | 684.507 |",
+      "instrument": "Fundo de Desenvolvimento do Nordeste - FNE",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "705.236"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "| Fundo de Desenvolvimento do Norte - FNO | 7,67% | IPCA + spread | out-31 | Real | - | - | 175.624 | 180.611 |",
+      "instrument": "Fundo de Desenvolvimento do Norte - FNO",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "175.624"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "| Crédito Direto ao Consumidor - CDC | 16,35% | CDI + spread | fev-28 | Real | - | - | 25.997 | 34.466 |",
+      "instrument": "Crédito Direto ao Consumidor - CDC",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "25.997"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "| Certificados de Depósitos Interbancários - CDI | 16,02% | Pós-fixada | abr/26 | Real | - | - | 96.969 | 77.932 |",
+      "instrument": "Certificados de Depósitos Interbancários - CDI",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "96.969"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "| Financiadora de Estudos e Projetos - FINEP | 13,87% | TJLP + spread | jul-30 | Real | - | - | 18.057 | 21.447 |",
+      "instrument": "Financiadora de Estudos e Projetos - FINEP",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "18.057"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "| Letras de Arrendamento Mercantil - LAM | - | Pré-fixada | n/a | Real | - | - | 50 | - |",
+      "instrument": "Letras de Arrendamento Mercantil - LAM",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "50"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "| Certificados de Direitos Creditórios do Agronegócio - CDCA | 13,14% | Pré-fixada / CDI + spread | set-31 | Real | - | - | 906.337 | 859.228 |",
+      "instrument": "Certificados de Direitos Creditórios do Agronegócio - CDCA",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "906.337"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "| Fundo Constitucional do Centro-Oeste - FCO | 6,21% | IPCA + spread | set-39 | Real | - | - | 51.320 | 23.348 |",
+      "instrument": "Fundo Constitucional do Centro-Oeste - FCO",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "51.320"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "| Senior Notes - BOND | 9,50% | Pré-fixada | fev-31 | Dólar | - | - | 6.303.403 | 8.057.300 |",
+      "instrument": "Senior Notes - BOND",
+      "lender": null,
+      "stated_rate": "9,50%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "6.303.403"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "| Crédito internacional | 15,91% | CDI + spread | out-28 | Dólar | - | - | 5.264.336 | 2.715.339 |",
+      "instrument": "Crédito internacional",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "5.264.336"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "| Banco Interamericano de Desenvolvimento - BID | 9,29% | CDI + spread | dez-31 | Dólar e Euro | - | - | 669.172 | 706.941 |",
+      "instrument": "Banco Interamericano de Desenvolvimento - BID",
+      "lender": "Banco Interamericano de Desenvolvimento - BID",
+      "stated_rate": null,
+      "indexer": "OTHER_FX",
+      "currency": null,
+      "swapped_to_cdi": false,
+      "amounts": [
+       "669.172"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "| Outros | 15,94% | \"Pré-fixada\" | ago-28 | Dólar e Real | - | - | 176.805 | 24.426 |",
+      "instrument": "Outros",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER_FX",
+      "currency": null,
+      "swapped_to_cdi": false,
+      "amounts": [
+       "176.805"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 1ª Emissão (antiga 13ª emissão) | - | - | 105.060 | CDI + 2,20% | - | - | 105.060 | 20/05/2019 | 20/05/2026 | Semestral | Quirografárias | JSMLB3 | 37.113 | 82.393 |",
+      "instrument": "Simpar 1ª Emissão (antiga 13ª emissão)",
+      "lender": null,
+      "stated_rate": "CDI + 2,20%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "37.113"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 3ª Emissão | 1.245.000 | CDI+3,50% | 255.000 | IPCA+7,97% | - | - | 1.500.000 | 15/09/2021 | 15/09/2031 | Semestral | Quirografárias | JSMLA5/B5 | 1.521.537 | 1.505.703 |",
+      "instrument": "Simpar 3ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI+3,50% / IPCA+7,97%",
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.521.537"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 5ª emissão | 750.000 | CDI+3,00% | - | - | - | - | 750.000 | 15/08/2022 | 15/08/2029 | Semestral | Flutuantes | SIMH15 | 796.229 | 784.112 |",
+      "instrument": "Simpar 5ª emissão",
+      "lender": null,
+      "stated_rate": "CDI+3,00%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "796.229"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 6ª emissão | 850.000 | CDI+3,20% | - | - | - | - | 850.000 | 20/12/2022 | 20/12/2032 | Semestral | Quirografárias | SIMH16 | 845.171 | 843.480 |",
+      "instrument": "Simpar 6ª emissão",
+      "lender": null,
+      "stated_rate": "CDI+3,20%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "845.171"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 10ª Emissão | 352.000 | CDI+2,70% | - | - | - | - | 352.000 | 20/03/2017 | 20/09/2028 | Semestral | Quirografárias | JSML10 | 53.120 | 52.520 |",
+      "instrument": "JSL 10ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI+2,70%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "53.120"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 11ª Emissão | 400.000 | CDI+2,70% | - | - | - | - | 400.000 | 20/06/2017 | 20/09/2028 | Semestral | Flutuante | JSMLA1 | 139.117 | 137.109 |",
+      "instrument": "JSL 11ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI+2,70%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "139.117"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 12ª Emissão | 600.000 | CDI+2,70% | - | - | - | - | 600.000 | 20/12/2018 | 20/09/2028 | Semestral | Flutuante | JSMLA2 | 196.325 | 193.798 |",
+      "instrument": "JSL 12ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI+2,70%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "196.325"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 15ª Emissão | 700.000 | CDI+2,70% | - | - | - | - | 700.000 | 20/10/2021 | 20/10/2028 | Semestral | Quirografária | JSLGA5 | 700.521 | 715.070 |",
+      "instrument": "JSL 15ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI+2,70%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "700.521"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 17ª Emissão | 300.000 | CDI+2,35% | - | - | - | - | 300.000 | 20/12/2023 | 20/12/2028 | Semestral | Quirografária | JSLGA7 | 299.435 | 298.674 |",
+      "instrument": "JSL 17ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI+2,35%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "299.435"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 18ª Emissão | 200.000 | CDI+2,35% | - | - | - | - | 200.000 | 20/03/2024 | 20/03/2029 | Semestral | Quirografária | JSLGA8 | 207.906 | 205.433 |",
+      "instrument": "JSL 18ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI+2,35%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "207.906"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 19ª Emissão | 300.000 | CDI+2,30% | - | - | - | - | 300.000 | 20/06/2025 | 20/06/2030 | Semestral | Quirografária | JSLGA9 | 294.936 | - |",
+      "instrument": "JSL 19ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI+2,30%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "294.936"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 2ª Emissão | 150.000 | CDI+2,90% | - | - | - | - | 150.000 | 15/12/2020 | 15/12/2026 | Semestral | Flutuantes | CSBR 12 | 150.734 | 149.730 |",
+      "instrument": "CS Brasil 2ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI+2,90%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "150.734"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 2ª Emissão | - | - | 417.500 | CDI + 2,00% | - | - | 417.500 | 20/08/2019 | 20/08/2026 | Semestral | Quirografárias | VAMO 22 | 68.509 | 174.219 |",
+      "instrument": "Vamos 2ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI + 2,00%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "68.509"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 3ª Emissão | 311.790 | CDI + 2,30% | 223.750 | CDI + 2,75% | 464.460 | IPCA + 6,36% | 1.000.000 | 15/06/2021 | 15/06/2031 | Semestral | Quirografárias | VAMO13/23/33 | 1.011.592 | 943.548 |",
+      "instrument": "Vamos 3ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI + 2,30% / CDI + 2,75% / IPCA + 6,36%",
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.011.592"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 4ª Emissão | 1.000.000 | CDI + 2,40% | 432.961 | CDI + 2,80% | 567.039 | IPCA + 7,69% | 2.000.000 | 15/10/2021 | 15/10/2031 | Semestral | Quirografárias | VAMO14/24/34 | 2.006.720 | 2.044.768 |",
+      "instrument": "Vamos 4ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI + 2,40% / CDI + 2,80% / IPCA + 7,69%",
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.006.720"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 7ª Emissão | 250.000 | CDI + 2,17% | - | - | - | - | 250.000 | 15/06/2023 | 15/06/2028 | Semestral | Quirografárias | VAMO17 | 250.674 | 249.779 |",
+      "instrument": "Vamos 7ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI + 2,17%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "250.674"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 9ª Emissão | 550.000 | CDI + 2,35% | - | - | - | - | 550.000 | 20/12/2023 | 20/12/2028 | Semestral | Quirografárias | VAMO19 | 249.218 | 549.466 |",
+      "instrument": "Vamos 9ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI + 2,35%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "249.218"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 10ª Emissão | 500.000 | CDI + 2,35% | - | - | - | - | 500.000 | 21/02/2024 | 21/02/2029 | Semestral | Quirografárias | VAMOA0 | 528.703 | 521.374 |",
+      "instrument": "Vamos 10ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI + 2,35%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "528.703"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 11ª Emissão | 1.050.000 | CDI + 2,35% | - | - | - | - | 1.050.000 | 25/06/2024 | 25/06/2029 | Semestral | Quirografárias | VAMOA1 | 1.043.179 | 1.039.601 |",
+      "instrument": "Vamos 11ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI + 2,35%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.043.179"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 13ª Emissão | 600.000 | CDI + 2,25% | - | - | - | - | 600.000 | 20/09/2025 | 20/09/2030 | Semestral | Quirografárias | VAMOA3 | 617.381 | - |",
+      "instrument": "Vamos 13ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI + 2,25%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "617.381"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 1ª Emissão (Automob S.A.) | 550.000 | CDI+ 2,90% | - | - | - | - | 550.000 | 09/05/2022 | 15/05/2028 | Semestral | Quirografárias | OGHD11 | 558.744 | 555.580 |",
+      "instrument": "Automob 1ª Emissão (Automob S.A.)",
+      "lender": null,
+      "stated_rate": "CDI+ 2,90%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "558.744"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 1ª Emissão da Ponto Veículos | 125.000 | CDI+ 2,50% | - | - | - | - | 125.000 | 15/12/2023 | 15/12/2026 | Semestral | Quirografárias | OGHD13 | 125.189 | 124.996 |",
+      "instrument": "Automob 1ª Emissão da Ponto Veículos",
+      "lender": null,
+      "stated_rate": "CDI+ 2,50%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "125.189"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 1ª Emissão da Original Veículos | 350.000 | CDI+ 2,50% | - | - | - | - | 350.000 | 20/06/2024 | 20/06/2027 | Semestral | Quirografárias | OGHD14 | 349.067 | 347.274 |",
+      "instrument": "Automob 1ª Emissão da Original Veículos",
+      "lender": null,
+      "stated_rate": "CDI+ 2,50%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "349.067"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 4ª Emissão | - | - | - | - | 283.550 | CDI+2,05% | 283.550 | 27/06/2019 | 27/07/2027 | Semestral | Quirografárias | MOVI 34 | 191.968 | 298.918 |",
+      "instrument": "Movida Participações 4ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI+2,05%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "191.968"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 7ª Emissão | 1.150.000 | CDI + 2,70% | 250.000 | CDI + 2,90% | 350.000 | IPCA + 7,63% | 1.750.000 | 15/09/2021 | 15/09/2031 | Semestral | Quirografárias | MOVI17/27/37 | 874.680 | 1.619.957 |",
+      "instrument": "Movida Participações 7ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI + 2,70% / CDI + 2,90% / IPCA + 7,63%",
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "874.680"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 8ª Emissão | 408.169 | IPCA+ 8,05% | 591.831 | IPCA + 8,34% | - | - | 1.000.000 | 15/06/2022 | 15/06/2032 | Semestral | Quirografárias | MOVI18/28 | 1.067.871 | 1.070.089 |",
+      "instrument": "Movida Participações 8ª Emissão",
+      "lender": null,
+      "stated_rate": "IPCA+ 8,05% / IPCA + 8,34%",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.067.871"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 12ª Emissão | 1.000.000 | CDI + 2,10% | - | - | - | - | 1.000.000 | 30/10/2023 | 15/10/2026 | Semestral | Quirografárias | MOVIA2 | 155.564 | 752.064 |",
+      "instrument": "Movida Participações 12ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI + 2,10%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "155.564"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 13ª Emissão | 800.000 | CDI + 2,50% | - | - | - | - | 800.000 | 05/03/2024 | 05/03/2027 | Semestral | Quirografárias | MOVIA3 | 604.911 | 827.523 |",
+      "instrument": "Movida Participações 13ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI + 2,50%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "604.911"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 14ª Emissão | 2.573.720 | 8,20% | - | - | - | - | 2.573.720 | 14/05/2024 | 09/04/2029 | Semestral | Quirografárias | MOVIA4 | 2.674.846 | - |",
+      "instrument": "Movida Participações 14ª Emissão",
+      "lender": null,
+      "stated_rate": "8,20%",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.674.846"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 15ª Emissão | 340.000 | CDI + 2,30% | - | - | - | - | 340.000 | 30/07/2024 | 30/07/2028 | Semestral | Quirografárias | MOVIA5 | 362.470 | 354.586 |",
+      "instrument": "Movida Participações 15ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI + 2,30%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "362.470"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 16ª Emissão | 500.000 | CDI + 2,30% | 500.000 | CDI + 2,70% | - | - | 1.000.000 | 27/11/2024 | 27/11/2031 | Semestral | Quirografárias | MOVIA6/B6 | 998.087 | 981.726 |",
+      "instrument": "Movida Participações 16ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI + 2,30% / CDI + 2,70%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "998.087"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 17ª Emissão (antiga 6ª Emissão RAC) | 400.000 | IPCA + 7,17% | 300.000 | IPCA + 7,24% | - | - | 700.000 | 15/04/2021 | 15/06/2028 | Semestral | Flutuantes | MVLV16/26 | 617.823 | 953.830 |",
+      "instrument": "Movida Participações 17ª Emissão (antiga 6ª Emissão RAC)",
+      "lender": null,
+      "stated_rate": "IPCA + 7,17% / IPCA + 7,24%",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "617.823"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 18ª Emissão (antiga 9ª Emissão RAC) | 1.000.000 | CDI + 2,95% | - | - | - | - | 1.000.000 | 05/04/2022 | 05/04/2027 | Semestral | Flutuantes | MVLV19 | 840.922 | 949.617 |",
+      "instrument": "Movida Participações 18ª Emissão (antiga 9ª Emissão RAC)",
+      "lender": null,
+      "stated_rate": "CDI + 2,95%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "840.922"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 19ª Emissão (antiga 11ª Emissão RAC) | 600.000 | CDI + 2,90% | - | - | - | - | 600.000 | 22/12/2022 | 22/12/2027 | Semestral | Quirografárias | MVLVA1 | 272.624 | 531.680 |",
+      "instrument": "Movida Participações 19ª Emissão (antiga 11ª Emissão RAC)",
+      "lender": null,
+      "stated_rate": "CDI + 2,90%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "272.624"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 20ª Emissão (antiga 12ª Emissão RAC) | 750.000 | CDI + 2,30% | - | - | - | - | 750.000 | 25/06/2024 | 25/06/2028 | Semestral | Quirografárias | MVLVA2 | 743.959 | 740.726 |",
+      "instrument": "Movida Participações 20ª Emissão (antiga 12ª Emissão RAC)",
+      "lender": null,
+      "stated_rate": "CDI + 2,30%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "743.959"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 21ª Emissão (antiga 13ª Emissão RAC) | 260.000 | CDI + 2,50% | 1.140.000 | CDI + 2,50% | - | - | 1.400.000 | 29/08/2024 | 10/08/2028 | Semestral | Quirografárias | MVLVA3/B3 | 1.477.800 | 1.439.999 |",
+      "instrument": "Movida Participações 21ª Emissão (antiga 13ª Emissão RAC)",
+      "lender": null,
+      "stated_rate": "CDI + 2,50%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.477.800"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 22ª Emissão | 750.000 | CDI + 2,30% | - | - | - | - | 750.000 | 15/06/2025 | 15/06/2030 | Semestral | Quirografárias | MOVIB2 | 734.150 | - |",
+      "instrument": "Movida Participações 22ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI + 2,30%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "734.150"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 23ª Emissão | 1.000.000 | CDI + 2,30% | - | - | - | - | 1.000.000 | 01/10/2025 | 15/03/2031 | Semestral | Quirografárias | MOVIC2 | 1.018.741 | - |",
+      "instrument": "Movida Participações 23ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI + 2,30%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.018.741"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "| 24ª Emissão | 750.000 | CDI + 2,35% | - | - | - | - | 750.000 | 13/10/2025 | 10/04/2031 | Semestral | Quirografárias | MOVIB4 | 752.437 | - |",
+      "instrument": "Movida Participações 24ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI + 2,35%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "752.437"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "maturity_buckets": [
+     {
+      "page": 25,
+      "quote": "| Empréstimos, financiamentos e debêntures | 56.668.673 | 90.505.660 | 13.951.998 | 19.513.151 | 57.040.511 |",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "13.951.998"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 25,
+      "quote": "| Empréstimos, financiamentos e debêntures | 56.668.673 | 90.505.660 | 13.951.998 | 19.513.151 | 57.040.511 |",
+      "period_label": "Até 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "19.513.151"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 25,
+      "quote": "| Empréstimos, financiamentos e debêntures | 56.668.673 | 90.505.660 | 13.951.998 | 19.513.151 | 57.040.511 |",
+      "period_label": "Acima de 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "57.040.511"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "covenants": [
+     {
+      "page": 45,
+      "quote": "| Dívida Líquida / EBITDA Adicionado (Locais) | Menor igual a 3,5 | 2,0 | 2,5 |",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida Líquida / EBITDA Adicionado (Locais)",
+      "comparator": "<=",
+      "threshold": "3,5",
+      "current_level": "2,0",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": null,
+      "compliance_status": "complied"
+     },
+     {
+      "page": 45,
+      "quote": "| Dívida Líquida / EBITDA (Bonds) | Menor igual a 4,0 | 3,0 | 3,7 |",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida Líquida / EBITDA (Bonds)",
+      "comparator": "<=",
+      "threshold": "4,0",
+      "current_level": "3,0",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": "Bonds",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 45,
+      "quote": "| EBITDA Adicionado / Despesas Financeiras Líquidas | Maior igual que 2,0 | 3,1 | 2,9 |",
+      "metric": "ebitda_to_interest",
+      "metric_as_written": "EBITDA Adicionado / Despesas Financeiras Líquidas",
+      "comparator": ">=",
+      "threshold": "2,0",
+      "current_level": "3,1",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": null,
+      "compliance_status": "complied"
+     }
+    ]
+   },
+   "cost_usd": "0.00569879244",
+   "cost_basis": "reported",
+   "input_tokens": 25444,
+   "output_tokens": 12226
+  },
+  {
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 42,
+      "quote": "Crédito Direto ao Consumidor - CDC | 16,35% | CDI + spread | fev-28 | Real | - | - | 25.997 | 34.466",
+      "instrument": "Crédito Direto ao Consumidor - CDC",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "25.997"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 42,
+      "quote": "Senior Notes - BOND | 9,50% | Pré-fixada | fev-31 | Dólar | - | - | 6.303.403 | 8.057.300",
+      "instrument": "Senior Notes - BOND",
+      "lender": null,
+      "stated_rate": "9,50%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "6.303.403"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "1ª Emissão (Automob S.A.) | 550.000 | CDI+ 2,90% | - | - | - | - | 550.000 | 09/05/2022 | 15/05/2028 | Semestral | Quirografárias | OGHD11 | 558.744 | 555.580",
+      "instrument": "Automob 1ª Emissão (Automob S.A.)",
+      "lender": null,
+      "stated_rate": "CDI+ 2,90%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "558.744"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "17ª Emissão (antiga 6ª Emissão RAC) | 400.000 | IPCA + 7,17% | 300.000 | IPCA + 7,24% | - | - | 700.000 | 15/04/2021 | 15/06/2028 | Semestral | Flutuantes | MVLV16/26 | 617.823 | 953.830",
+      "instrument": "Movida Participações 17ª Emissão (antiga 6ª Emissão RAC)",
+      "lender": null,
+      "stated_rate": "IPCA + 7,17% / IPCA + 7,24%",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "617.823"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "18ª Emissão (antiga 9ª Emissão RAC) | 1.000.000 | CDI + 2,95% | - | - | - | - | 1.000.000 | 05/04/2022 | 05/04/2027 | Semestral | Flutuantes | MVLV19 | 840.922 | 949.617",
+      "instrument": "Movida Participações 18ª Emissão (antiga 9ª Emissão RAC)",
+      "lender": null,
+      "stated_rate": "CDI + 2,95%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "840.922"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "19ª Emissão (antiga 11ª Emissão RAC) | 600.000 | CDI + 2,90% | - | - | - | - | 600.000 | 22/12/2022 | 22/12/2027 | Semestral | Quirografárias | MVLVA1 | 272.624 | 531.680",
+      "instrument": "Movida Participações 19ª Emissão (antiga 11ª Emissão RAC)",
+      "lender": null,
+      "stated_rate": "CDI + 2,90%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "272.624"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "20ª Emissão (antiga 12ª Emissão RAC) | 750.000 | CDI + 2,30% | - | - | - | - | 750.000 | 25/06/2024 | 25/06/2028 | Semestral | Quirografárias | MVLVA2 | 743.959 | 740.726",
+      "instrument": "Movida Participações 20ª Emissão (antiga 12ª Emissão RAC)",
+      "lender": null,
+      "stated_rate": "CDI + 2,30%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "743.959"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "21ª Emissão (antiga 13ª Emissão RAC) | 260.000 | CDI + 2,50% | 1.140.000 | CDI + 2,50% | - | - | 1.400.000 | 29/08/2024 | 10/08/2028 | Semestral | Quirografárias | MVLVA3/B3 | 1.477.800 | 1.439.999",
+      "instrument": "Movida Participações 21ª Emissão (antiga 13ª Emissão RAC)",
+      "lender": null,
+      "stated_rate": "CDI + 2,50%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.477.800"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "22ª Emissão | 750.000 | CDI + 2,30% | - | - | - | - | 750.000 | 15/06/2025 | 15/06/2030 | Semestral | Quirografárias | MOVIB2 | 734.150 | -",
+      "instrument": "Movida Participações 22ª Emissão",
+      "lender": null,
+      "stated_rate": "CDI + 2,30%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "734.150"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "maturity_buckets": [],
+    "covenants": []
+   },
+   "cost_usd": "0.00137170836",
+   "cost_basis": "reported",
+   "input_tokens": 26907,
+   "output_tokens": 3499
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "run_id": "24112-20261226T165302Z-3c2b3a3c",
+ "cd_cvm": 24112,
+ "id_doc": 155967,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "reader": "text",
+ "vision_model": null,
+ "effort": "low",
+ "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T16:53:02Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "27": "de4bfe1d61941a252729cf44c7e7a567b49671c4c7361885b06d1cb92408b2aa",
+  "28": "3250a6515d25ca6e764a7fc06e04268eb70f0ffc1e8ad765087fb471ba523484",
+  "29": "9cefece153b212132e1dcda62490eb0fac536436f1bf5e52c4785778c9f71d3a",
+  "30": "c0b8f5e5405b7fc5ce31634bc973cb8b375991eaebbb9fa4fb3734c479e9a163",
+  "31": "ee110d0a81ea13cae2f7c71e733b75aff2d47aca4d651d661a993b4600e11862",
+  "32": "3e7ea3c8194bd2685e3985d1839e97444b3be1fab50889bc28b122fc921e04a6",
+  "33": "40b45e1191dcdbada8a362979bcf2857a4aed5e93d4550f9b85b2f150b30ed7f",
+  "38": "140f9a4ce9e6352a04e8d59eb8eb368eb23eaefed30ec4f2502c332c990f6435",
+  "39": "72c15c422927fa34059003fc0ab249fc4f2af25fa241a504de62fe233f8d4c87",
+  "63": "576c294aacdc1cc63a0b20291925e4b00c310f6f9a5c7913052eb8efd12be30d",
+  "64": "e8bc5a383008476f0b054b0ddbd9ed4226d75288b90c07c81617bd29a5128ccf",
+  "65": "3be4fb4f80d28fac74ec4608e44ba8f58d09eddef54d6d9ad37572ec30e3c0f4",
+  "66": "4ba194214578e3423c20333414a655f3d42ffcd52086f2bf779a3a8e1b01661b"
+ },
+ "calls": [
+  {
+   "method": "extract",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "model_reported": "deepseek/deepseek-v4.1-flash-1214",
+   "provider": "PrimaLabs",
+   "error": null,
+   "value": {
+    "debt_lines": [],
+    "maturity_buckets": [],
+    "covenants": []
+   },
+   "cost_usd": "0.000296802",
+   "cost_basis": "reported",
+   "input_tokens": 15392,
+   "output_tokens": 22
+  }
+ ]
+}

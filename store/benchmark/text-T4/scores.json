@@ -1,0 +1,597 @@
+{
+ "configuration": "text-T4",
+ "model": "openai/gpt-6-luna",
+ "companies": 25,
+ "score": "0.806",
+ "tables": {
+  "debt_line": {
+   "precision": "0.696",
+   "recall": "0.637",
+   "f1": "0.652"
+  },
+  "maturity_bucket": {
+   "precision": "0.885",
+   "recall": "0.777",
+   "f1": "0.813"
+  },
+  "covenant": {
+   "precision": "0.960",
+   "recall": "0.949",
+   "f1": "0.954"
+  }
+ },
+ "cost_usd": "0.12809030850",
+ "failures": {
+  "failed_attempts": 0,
+  "calls_not_billed": 0,
+  "refusals": 0,
+  "cut_replies": 0,
+  "failed_second_calls": 0
+ },
+ "hosts": [
+  {
+   "host": "OpenAI",
+   "model": "openai/gpt-6-luna",
+   "replies": 30
+  }
+ ],
+ "check_stopped": [],
+ "all_items": {
+  "debt_line": {
+   "tp": 350,
+   "fp": 27,
+   "fn": 381,
+   "precision": "0.928",
+   "recall": "0.479",
+   "f1": "0.632"
+  },
+  "maturity_bucket": {
+   "tp": 218,
+   "fp": 12,
+   "fn": 72,
+   "precision": "0.948",
+   "recall": "0.752",
+   "f1": "0.838"
+  },
+  "covenant": {
+   "tp": 49,
+   "fp": 3,
+   "fn": 5,
+   "precision": "0.942",
+   "recall": "0.907",
+   "f1": "0.925"
+  }
+ },
+ "without_empty_companies": {
+  "debt_line": {
+   "companies": 24,
+   "f1": "0.637"
+  },
+  "maturity_bucket": {
+   "companies": 24,
+   "f1": "0.805"
+  },
+  "covenant": {
+   "companies": 15,
+   "f1": "0.923"
+  }
+ },
+ "before_check": {
+  "debt_line": {
+   "pairs": 351,
+   "items": 378,
+   "precision": "0.929"
+  },
+  "maturity_bucket": {
+   "pairs": 198,
+   "items": 224,
+   "precision": "0.884"
+  },
+  "covenant": {
+   "pairs": 43,
+   "items": 53,
+   "precision": "0.811"
+  }
+ },
+ "dropped": {
+  "comparator_mismatch": 11,
+  "contract": 4,
+  "label_not_on_page": 2,
+  "level_not_a_number": 2,
+  "quote_not_on_page": 6,
+  "threshold_not_a_number": 2
+ },
+ "wrong_records": {
+  "debt_line": {
+   "wrong_column": 6,
+   "wrong_field": 21
+  },
+  "maturity_bucket": {
+   "wrong_column": 6,
+   "wrong_field": 6
+  }
+ },
+ "strict_sign": 0,
+ "debt_coverage": {
+  "by_company": {
+   "2437": "1.000",
+   "4030": "1.180",
+   "4170": "0.950",
+   "4820": "0.984",
+   "9067": "1.000",
+   "9512": "0.000",
+   "11312": "0.000",
+   "12653": "1.000",
+   "14443": "0.971",
+   "15253": "0.747",
+   "15539": "0.000",
+   "17329": "0.000",
+   "18660": null,
+   "18821": "0.000",
+   "19739": "1.000",
+   "19836": "1.000",
+   "20010": "1.000",
+   "20788": "1.000",
+   "22187": "0.633",
+   "24112": "0.894",
+   "24821": "1.000",
+   "25003": "1.009",
+   "25917": "1.000",
+   "27642": "1.000",
+   "28142": "0.000"
+  },
+  "probably_another_table": []
+ },
+ "by_company": {
+  "2437": {
+   "status": "done",
+   "debt_line": {
+    "tp": 6,
+    "fp": 1,
+    "fn": 1
+   },
+   "maturity_bucket": {
+    "tp": 10,
+    "fp": 0,
+    "fn": 0
+   },
+   "covenant": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "4030": {
+   "status": "done",
+   "debt_line": {
+    "tp": 4,
+    "fp": 1,
+    "fn": 0
+   },
+   "maturity_bucket": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 0
+   },
+   "covenant": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "4170": {
+   "status": "done",
+   "debt_line": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 2
+   },
+   "maturity_bucket": {
+    "tp": 6,
+    "fp": 0,
+    "fn": 0
+   },
+   "covenant": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 1
+   }
+  },
+  "4820": {
+   "status": "done",
+   "debt_line": {
+    "tp": 12,
+    "fp": 8,
+    "fn": 11
+   },
+   "maturity_bucket": {
+    "tp": 20,
+    "fp": 1,
+    "fn": 0
+   },
+   "covenant": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "9067": {
+   "status": "done",
+   "debt_line": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 1
+   },
+   "maturity_bucket": {
+    "tp": 6,
+    "fp": 0,
+    "fn": 4
+   },
+   "covenant": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "9512": {
+   "status": "done",
+   "debt_line": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 7
+   },
+   "maturity_bucket": {
+    "tp": 12,
+    "fp": 0,
+    "fn": 0
+   },
+   "covenant": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "11312": {
+   "status": "done",
+   "debt_line": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 8
+   },
+   "maturity_bucket": {
+    "tp": 4,
+    "fp": 1,
+    "fn": 0
+   },
+   "covenant": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "12653": {
+   "status": "done",
+   "debt_line": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0
+   },
+   "maturity_bucket": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0
+   },
+   "covenant": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "14443": {
+   "status": "done",
+   "debt_line": {
+    "tp": 8,
+    "fp": 2,
+    "fn": 5
+   },
+   "maturity_bucket": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 0
+   },
+   "covenant": {
+    "tp": 5,
+    "fp": 0,
+    "fn": 1
+   }
+  },
+  "15253": {
+   "status": "done",
+   "debt_line": {
+    "tp": 21,
+    "fp": 4,
+    "fn": 189
+   },
+   "maturity_bucket": {
+    "tp": 10,
+    "fp": 0,
+    "fn": 5
+   },
+   "covenant": {
+    "tp": 5,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "15539": {
+   "status": "done",
+   "debt_line": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 6
+   },
+   "maturity_bucket": {
+    "tp": 3,
+    "fp": 5,
+    "fn": 5
+   },
+   "covenant": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "17329": {
+   "status": "done",
+   "debt_line": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 55
+   },
+   "maturity_bucket": {
+    "tp": 9,
+    "fp": 0,
+    "fn": 12
+   },
+   "covenant": {
+    "tp": 8,
+    "fp": 0,
+    "fn": 1
+   }
+  },
+  "18660": {
+   "status": "done",
+   "debt_line": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "maturity_bucket": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "covenant": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "18821": {
+   "status": "done",
+   "debt_line": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 53
+   },
+   "maturity_bucket": {
+    "tp": 10,
+    "fp": 0,
+    "fn": 10
+   },
+   "covenant": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "19739": {
+   "status": "done",
+   "debt_line": {
+    "tp": 56,
+    "fp": 0,
+    "fn": 1
+   },
+   "maturity_bucket": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 18
+   },
+   "covenant": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "19836": {
+   "status": "done",
+   "debt_line": {
+    "tp": 23,
+    "fp": 5,
+    "fn": 5
+   },
+   "maturity_bucket": {
+    "tp": 12,
+    "fp": 0,
+    "fn": 0
+   },
+   "covenant": {
+    "tp": 5,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "20010": {
+   "status": "done",
+   "debt_line": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 0
+   },
+   "maturity_bucket": {
+    "tp": 22,
+    "fp": 0,
+    "fn": 0
+   },
+   "covenant": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "20788": {
+   "status": "done",
+   "debt_line": {
+    "tp": 8,
+    "fp": 3,
+    "fn": 3
+   },
+   "maturity_bucket": {
+    "tp": 0,
+    "fp": 5,
+    "fn": 5
+   },
+   "covenant": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "22187": {
+   "status": "done",
+   "debt_line": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 1
+   },
+   "maturity_bucket": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 0
+   },
+   "covenant": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "24112": {
+   "status": "done",
+   "debt_line": {
+    "tp": 11,
+    "fp": 0,
+    "fn": 5
+   },
+   "maturity_bucket": {
+    "tp": 8,
+    "fp": 0,
+    "fn": 4
+   },
+   "covenant": {
+    "tp": 5,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "24821": {
+   "status": "done",
+   "debt_line": {
+    "tp": 51,
+    "fp": 0,
+    "fn": 0
+   },
+   "maturity_bucket": {
+    "tp": 10,
+    "fp": 0,
+    "fn": 0
+   },
+   "covenant": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "25003": {
+   "status": "done",
+   "debt_line": {
+    "tp": 55,
+    "fp": 3,
+    "fn": 3
+   },
+   "maturity_bucket": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 0
+   },
+   "covenant": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "25917": {
+   "status": "done",
+   "debt_line": {
+    "tp": 20,
+    "fp": 0,
+    "fn": 0
+   },
+   "maturity_bucket": {
+    "tp": 11,
+    "fp": 0,
+    "fn": 4
+   },
+   "covenant": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "27642": {
+   "status": "done",
+   "debt_line": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0
+   },
+   "maturity_bucket": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0
+   },
+   "covenant": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "28142": {
+   "status": "done",
+   "debt_line": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 25
+   },
+   "maturity_bucket": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 5
+   },
+   "covenant": {
+    "tp": 2,
+    "fp": 2,
+    "fn": 2
+   }
+  }
+ }
+}

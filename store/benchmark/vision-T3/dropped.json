@@ -1,0 +1,2018 @@
+[
+ {
+  "cd_cvm": 9067,
+  "run_id": "9067-20261226T172332Z-104bebb7",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 2,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 64,
+   "quote": "| Créditos de exportação (\"Pré-pagamento de exportação\") | USD | SOFR/Fixo | 5,10% | 923.820 | 6.236.806 | 16.901.305 | 16.283.736 | 17.825.125 | 22.520.542 |",
+   "instrument": "Créditos de exportação (\"Pré-pagamento de exportação\")",
+   "lender": null,
+   "stated_rate": "5,10%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "17.825.125"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 9067,
+  "run_id": "9067-20261226T172332Z-104bebb7",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 13,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 64,
+   "quote": "| NCE (\"Nota de Crédito à Exportação\") | BRL | CDI | 16,20% | 4.157 | 3.027 | 100.000 | 100.000 | 104.157 | 103.027 |",
+   "instrument": "NCE (\"Nota de Crédito à Exportação\")",
+   "lender": null,
+   "stated_rate": "16,20%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "104.157"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 9067,
+  "run_id": "9067-20261226T172332Z-104bebb7",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 14,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 64,
+   "quote": "| NCR (\"Nota de Crédito Rural\") | BRL | CDI | 13,70% | 369.572 | 312.652 | 5.000.000 | 2.000.000 | 5.369.572 | 2.312.652 |",
+   "instrument": "NCR (\"Nota de Crédito Rural\")",
+   "lender": null,
+   "stated_rate": "13,70%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "5.369.572"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 0,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 49,
+   "quote": "| FINEN | Pré fixado de 2,35% a 7,42% | 289.768 | - | 2025 a 2034 | (i) Alienação fiduciária de equipamentos; (ii) Cessão fiduciária de direitos creditórios; (iii) Conta Reserva e Contra Centralizadora; (iv) Fiança da CPFL Renováveis, CPFL Energia e State Grid |",
+   "instrument": "FINEN",
+   "lender": null,
+   "stated_rate": "Pré fixado de 2,35% a 7,42%",
+   "indexer": "FIXED",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "289.768"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 1,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 49,
+   "quote": "| FINEM | TJLP e TJLP + de 1,72% a 3,05% | 245.090 | 288.399 | 2012 a 2039 | (i) Penhor e Alienação fiduciária de equipamentos; (ii) Penhor e cessão fiduciária de direitos creditórios (iii) Contas Reserva e Centralizadora e Recebíveis; (iv) Penhor de Ações (v) Penhor de direitos emergentes das autorizações pela Aneel; (vi) Penhor de Ações das Beneficiárias; (vii) Fiança da CPFL Renováveis, CPFL Energia e State Grid; (viii) Fiança Bancária; (ix) Cessão Fiduciária de Títulos Públicos Federais, denominado Nota do Tesouro Nacional - Série B |",
+   "instrument": "FINEM",
+   "lender": null,
+   "stated_rate": "TJLP e TJLP + de 1,72% a 3,05%",
+   "indexer": "TJLP_TLP",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "245.090"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 2,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 49,
+   "quote": "| FINEM | IPCA + 4,18% a 8,81% | 4.898.464 | 5.066.542 | 2020 a 2040 | Fiança da CPFL Energia e recebíveis |",
+   "instrument": "FINEM",
+   "lender": null,
+   "stated_rate": "IPCA + 4,18% a 8,81%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "4.898.464"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 3,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 49,
+   "quote": "| BNB | IPCA + de 1,06 a 1,48% | 185.008 | 194.874 | 2022 a 2044 | Fiança Bancária |",
+   "instrument": "BNB",
+   "lender": "BNB",
+   "stated_rate": "IPCA + de 1,06 a 1,48%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "185.008"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 4,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 49,
+   "quote": "| FINEM | SELIC-10 +1,52% | 700.996 | 304.902 | 2025 a 2027 | Fiança da CPFL Energia e recebíveis |",
+   "instrument": "FINEM",
+   "lender": null,
+   "stated_rate": "SELIC-10 +1,52%",
+   "indexer": "SELIC",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "700.996"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 5,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 49,
+   "quote": "| FINEM | SELIC +1,54% | 84.917 | - | 2025 a 2028 | Fiança da CPFL Energia e recebíveis |",
+   "instrument": "FINEM",
+   "lender": null,
+   "stated_rate": "SELIC +1,54%",
+   "indexer": "SELIC",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "84.917"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 6,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 49,
+   "quote": "| BNDES Emergencial | Pré fixado de 2,35% a 7,42% | 515.328 | 364.696 | 2025 a 2029 | Fiança da CPFL Energia e nota promissória |",
+   "instrument": "BNDES Emergencial",
+   "lender": "BNDES Emergencial",
+   "stated_rate": "Pré fixado de 2,35% a 7,42%",
+   "indexer": "FIXED",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "515.328"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 7,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 49,
+   "quote": "| Dólar | US$ + de 1,8530% a 5,1800% | 625.967 | 4.101.588 | 2024 a 2026 | Fiança da CPFL Energia e nota promissória |",
+   "instrument": "Dólar",
+   "lender": null,
+   "stated_rate": "US$ + de 1,8530% a 5,1800%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "625.967"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 8,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 49,
+   "quote": "| Iene | Iene + 0,92% a 1,44% | 1.595.733 | 1.487.270 | 2023 a 2026 | Fiança da CPFL Energia e nota promissória |",
+   "instrument": "Iene",
+   "lender": null,
+   "stated_rate": "Iene + 0,92% a 1,44%",
+   "indexer": "OTHER_FX",
+   "currency": "JPY",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "1.595.733"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 9,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 49,
+   "quote": "| Renminbi | CNH + Shibor 3 meses + 0,98% | 561.217 | - | 2025 a 2031 | Fiança da CPFL Energia e nota promissória |",
+   "instrument": "Renminbi",
+   "lender": null,
+   "stated_rate": "CNH + Shibor 3 meses + 0,98%",
+   "indexer": "OTHER_FX",
+   "currency": "CNY",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "561.217"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 10,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 52,
+   "quote": "| CDI | CDI + 0,30% a 1,50% | 8.484.121 | 10.490.311 | 2021 a 2031 | Fiança da CPFL Energia |",
+   "instrument": "CDI",
+   "lender": null,
+   "stated_rate": "CDI + 0,30% a 1,50%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "8.484.121"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 11,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 52,
+   "quote": "| IPCA | IPCA + 5,05% a 6,9249% | 3.151.481 | 184.669 | 2024 a 2027 | Fiança da CPFL Energia |",
+   "instrument": "IPCA",
+   "lender": null,
+   "stated_rate": "IPCA + 5,05% a 6,9249%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "3.151.481"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 12,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 52,
+   "quote": "| IPCA | IPCA + 4,30% a 7,71% | 8.161.102 | 6.452.501 | 2023 a 2039 | Fiança da CPFL Energia |",
+   "instrument": "IPCA",
+   "lender": null,
+   "stated_rate": "IPCA + 4,30% a 7,71%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "8.161.102"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 1,
+  "index": 0,
+  "reason": "label_not_on_page",
+  "detail": "2027",
+  "item": {
+   "page": 49,
+   "quote": "| 2027 | 3.060.533 |",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "3.060.533"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 1,
+  "index": 1,
+  "reason": "label_not_on_page",
+  "detail": "2028",
+  "item": {
+   "page": 49,
+   "quote": "| 2028 | 2.372.998 |",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "2.372.998"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 1,
+  "index": 2,
+  "reason": "label_not_on_page",
+  "detail": "2029",
+  "item": {
+   "page": 49,
+   "quote": "| 2029 | 286.171 |",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "286.171"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 1,
+  "index": 3,
+  "reason": "label_not_on_page",
+  "detail": "2030",
+  "item": {
+   "page": 49,
+   "quote": "| 2030 | 185.074 |",
+   "period_label": "2030",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": false,
+   "last_year": "2030",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "185.074"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 1,
+  "index": 4,
+  "reason": "label_not_on_page",
+  "detail": "2031",
+  "item": {
+   "page": 49,
+   "quote": "| 2031 | 114.494 |",
+   "period_label": "2031",
+   "period_basis": "calendar",
+   "first_year": "2031",
+   "starts_after_first_year": false,
+   "last_year": "2031",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "114.494"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 1,
+  "index": 5,
+  "reason": "label_not_on_page",
+  "detail": "2032 a 2036",
+  "item": {
+   "page": 49,
+   "quote": "| 2032 a 2036 | 318.854 |",
+   "period_label": "2032 a 2036",
+   "period_basis": "calendar",
+   "first_year": "2032",
+   "starts_after_first_year": false,
+   "last_year": "2036",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "318.854"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 1,
+  "index": 6,
+  "reason": "label_not_on_page",
+  "detail": "2037 a 2041",
+  "item": {
+   "page": 49,
+   "quote": "| 2037 a 2041 | 133.811 |",
+   "period_label": "2037 a 2041",
+   "period_basis": "calendar",
+   "first_year": "2037",
+   "starts_after_first_year": false,
+   "last_year": "2041",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "133.811"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 1,
+  "index": 7,
+  "reason": "label_not_on_page",
+  "detail": "2042 a 2046",
+  "item": {
+   "page": 49,
+   "quote": "| 2042 a 2046 | 16.352 |",
+   "period_label": "2042 a 2046",
+   "period_basis": "calendar",
+   "first_year": "2042",
+   "starts_after_first_year": false,
+   "last_year": "2046",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "16.352"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 1,
+  "index": 8,
+  "reason": "label_not_on_page",
+  "detail": "2027",
+  "item": {
+   "page": 52,
+   "quote": "| 2027 | 383.686 |",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "383.686"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 1,
+  "index": 9,
+  "reason": "label_not_on_page",
+  "detail": "2028",
+  "item": {
+   "page": 52,
+   "quote": "| 2028 | 1.152.796 |",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "1.152.796"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 1,
+  "index": 10,
+  "reason": "label_not_on_page",
+  "detail": "2029",
+  "item": {
+   "page": 52,
+   "quote": "| 2029 | 4.016.207 |",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "4.016.207"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 1,
+  "index": 11,
+  "reason": "label_not_on_page",
+  "detail": "2030",
+  "item": {
+   "page": 52,
+   "quote": "| 2030 | 2.311.754 |",
+   "period_label": "2030",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": false,
+   "last_year": "2030",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "2.311.754"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 1,
+  "index": 12,
+  "reason": "label_not_on_page",
+  "detail": "2031",
+  "item": {
+   "page": 52,
+   "quote": "| 2031 | 2.246.489 |",
+   "period_label": "2031",
+   "period_basis": "calendar",
+   "first_year": "2031",
+   "starts_after_first_year": false,
+   "last_year": "2031",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "2.246.489"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 1,
+  "index": 13,
+  "reason": "label_not_on_page",
+  "detail": "2032 a 2036",
+  "item": {
+   "page": 52,
+   "quote": "| 2032 a 2036 | 7.463.467 |",
+   "period_label": "2032 a 2036",
+   "period_basis": "calendar",
+   "first_year": "2032",
+   "starts_after_first_year": false,
+   "last_year": "2036",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "7.463.467"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 1,
+  "index": 14,
+  "reason": "label_not_on_page",
+  "detail": "2037 a 2041",
+  "item": {
+   "page": 52,
+   "quote": "| 2037 a 2041 | 377.687 |",
+   "period_label": "2037 a 2041",
+   "period_basis": "calendar",
+   "first_year": "2037",
+   "starts_after_first_year": false,
+   "last_year": "2041",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "377.687"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "debt_line",
+  "attempt": 2,
+  "index": 0,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 49,
+   "quote": "| FINEN | Pré fixado de 2,35% a 7,42% | 289.768 | - | 2025 a 2034 |",
+   "instrument": "FINEN",
+   "lender": null,
+   "stated_rate": "Pré fixado de 2,35% a 7,42%",
+   "indexer": "FIXED",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "289.768"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "debt_line",
+  "attempt": 2,
+  "index": 1,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 49,
+   "quote": "| FINEM | TJLP e TJLP + de 1,72% a 3,05% | 245.090 | 288.399 | 2012 a 2039 |",
+   "instrument": "FINEM",
+   "lender": null,
+   "stated_rate": "TJLP e TJLP + de 1,72% a 3,05%",
+   "indexer": "TJLP_TLP",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "245.090"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "debt_line",
+  "attempt": 2,
+  "index": 2,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 49,
+   "quote": "| FINEM | IPCA + 4,18% a 8,81% | 4.898.464 | 5.066.542 | 2020 a 2040 |",
+   "instrument": "FINEM",
+   "lender": null,
+   "stated_rate": "IPCA + 4,18% a 8,81%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "4.898.464"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "debt_line",
+  "attempt": 2,
+  "index": 3,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 49,
+   "quote": "| BNB | IPCA + de 1,06 a 1,48% | 185.008 | 194.874 | 2022 a 2044 |",
+   "instrument": "BNB",
+   "lender": "BNB",
+   "stated_rate": "IPCA + de 1,06 a 1,48%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "185.008"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "debt_line",
+  "attempt": 2,
+  "index": 4,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 49,
+   "quote": "| FINEM | SELIC-10 +1,52% | 700.996 | 304.902 | 2025 a 2027 |",
+   "instrument": "FINEM",
+   "lender": null,
+   "stated_rate": "SELIC-10 +1,52%",
+   "indexer": "SELIC",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "700.996"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "debt_line",
+  "attempt": 2,
+  "index": 5,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 49,
+   "quote": "| FINEM | SELIC +1,54% | 84.917 | - | 2025 a 2028 |",
+   "instrument": "FINEM",
+   "lender": null,
+   "stated_rate": "SELIC +1,54%",
+   "indexer": "SELIC",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "84.917"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "debt_line",
+  "attempt": 2,
+  "index": 6,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 49,
+   "quote": "| BNDES Emergencial | Pré fixado de 2,35% a 7,42% | 515.328 | 364.696 | 2025 a 2029 |",
+   "instrument": "BNDES Emergencial",
+   "lender": "BNDES Emergencial",
+   "stated_rate": "Pré fixado de 2,35% a 7,42%",
+   "indexer": "FIXED",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "515.328"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "debt_line",
+  "attempt": 2,
+  "index": 7,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 49,
+   "quote": "| Dólar | US$ + de 1,8530% a 5,1800% | 625.967 | 4.101.588 | 2024 a 2026 |",
+   "instrument": "Dólar",
+   "lender": null,
+   "stated_rate": "US$ + de 1,8530% a 5,1800%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "625.967"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "debt_line",
+  "attempt": 2,
+  "index": 8,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 49,
+   "quote": "| Iene | Iene + 0,92% a 1,44% | 1.595.733 | 1.487.270 | 2023 a 2026 |",
+   "instrument": "Iene",
+   "lender": null,
+   "stated_rate": "Iene + 0,92% a 1,44%",
+   "indexer": "OTHER_FX",
+   "currency": "JPY",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "1.595.733"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "debt_line",
+  "attempt": 2,
+  "index": 9,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 49,
+   "quote": "| Renminbi | CNH + Shibor 3 meses + 0,98% | 561.217 | - | 2025 a 2031 |",
+   "instrument": "Renminbi",
+   "lender": null,
+   "stated_rate": "CNH + Shibor 3 meses + 0,98%",
+   "indexer": "OTHER_FX",
+   "currency": "CNY",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "561.217"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "debt_line",
+  "attempt": 2,
+  "index": 10,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 52,
+   "quote": "| CDI | CDI + 0,30% a 1,50% | 8.484.121 | 10.490.311 |",
+   "instrument": "CDI",
+   "lender": null,
+   "stated_rate": "CDI + 0,30% a 1,50%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "8.484.121"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "debt_line",
+  "attempt": 2,
+  "index": 11,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 52,
+   "quote": "| IPCA | IPCA + 5,05% a 6,9249% | 3.151.481 | 184.669 |",
+   "instrument": "IPCA",
+   "lender": null,
+   "stated_rate": "IPCA + 5,05% a 6,9249%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "3.151.481"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "debt_line",
+  "attempt": 2,
+  "index": 12,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 52,
+   "quote": "| IPCA | IPCA + 4,30% a 7,71% | 8.161.102 | 6.452.501 |",
+   "instrument": "IPCA",
+   "lender": null,
+   "stated_rate": "IPCA + 4,30% a 7,71%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "8.161.102"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 2,
+  "index": 0,
+  "reason": "label_not_on_page",
+  "detail": "2027",
+  "item": {
+   "page": 49,
+   "quote": "| 2027 | 3.060.533 |",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "3.060.533"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 2,
+  "index": 1,
+  "reason": "label_not_on_page",
+  "detail": "2027",
+  "item": {
+   "page": 52,
+   "quote": "| 2027 | 383.686 |",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "383.686"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 2,
+  "index": 2,
+  "reason": "label_not_on_page",
+  "detail": "2028",
+  "item": {
+   "page": 49,
+   "quote": "| 2028 | 2.372.998 |",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "2.372.998"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 2,
+  "index": 3,
+  "reason": "label_not_on_page",
+  "detail": "2028",
+  "item": {
+   "page": 52,
+   "quote": "| 2028 | 1.152.796 |",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "1.152.796"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 2,
+  "index": 4,
+  "reason": "label_not_on_page",
+  "detail": "2029",
+  "item": {
+   "page": 49,
+   "quote": "| 2029 | 286.171 |",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "286.171"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 2,
+  "index": 5,
+  "reason": "label_not_on_page",
+  "detail": "2029",
+  "item": {
+   "page": 52,
+   "quote": "| 2029 | 4.016.207 |",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "4.016.207"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 2,
+  "index": 6,
+  "reason": "label_not_on_page",
+  "detail": "2030",
+  "item": {
+   "page": 49,
+   "quote": "| 2030 | 185.074 |",
+   "period_label": "2030",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": false,
+   "last_year": "2030",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "185.074"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 2,
+  "index": 7,
+  "reason": "label_not_on_page",
+  "detail": "2030",
+  "item": {
+   "page": 52,
+   "quote": "| 2030 | 2.311.754 |",
+   "period_label": "2030",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": false,
+   "last_year": "2030",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "2.311.754"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 2,
+  "index": 8,
+  "reason": "label_not_on_page",
+  "detail": "2031",
+  "item": {
+   "page": 49,
+   "quote": "| 2031 | 114.494 |",
+   "period_label": "2031",
+   "period_basis": "calendar",
+   "first_year": "2031",
+   "starts_after_first_year": false,
+   "last_year": "2031",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "114.494"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 2,
+  "index": 9,
+  "reason": "label_not_on_page",
+  "detail": "2031",
+  "item": {
+   "page": 52,
+   "quote": "| 2031 | 2.246.489 |",
+   "period_label": "2031",
+   "period_basis": "calendar",
+   "first_year": "2031",
+   "starts_after_first_year": false,
+   "last_year": "2031",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "2.246.489"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 2,
+  "index": 10,
+  "reason": "label_not_on_page",
+  "detail": "2032 a 2036",
+  "item": {
+   "page": 49,
+   "quote": "| 2032 a 2036 | 318.854 |",
+   "period_label": "2032 a 2036",
+   "period_basis": "calendar",
+   "first_year": "2032",
+   "starts_after_first_year": false,
+   "last_year": "2036",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "318.854"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 2,
+  "index": 11,
+  "reason": "label_not_on_page",
+  "detail": "2032 a 2036",
+  "item": {
+   "page": 52,
+   "quote": "| 2032 a 2036 | 7.463.467 |",
+   "period_label": "2032 a 2036",
+   "period_basis": "calendar",
+   "first_year": "2032",
+   "starts_after_first_year": false,
+   "last_year": "2036",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "7.463.467"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 2,
+  "index": 12,
+  "reason": "label_not_on_page",
+  "detail": "2037 a 2041",
+  "item": {
+   "page": 49,
+   "quote": "| 2037 a 2041 | 133.811 |",
+   "period_label": "2037 a 2041",
+   "period_basis": "calendar",
+   "first_year": "2037",
+   "starts_after_first_year": false,
+   "last_year": "2041",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "133.811"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 2,
+  "index": 13,
+  "reason": "label_not_on_page",
+  "detail": "2037 a 2041",
+  "item": {
+   "page": 52,
+   "quote": "| 2037 a 2041 | 377.687 |",
+   "period_label": "2037 a 2041",
+   "period_basis": "calendar",
+   "first_year": "2037",
+   "starts_after_first_year": false,
+   "last_year": "2041",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "377.687"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 18660,
+  "run_id": "18660-20261226T172303Z-d5337b54",
+  "table": "maturity_bucket",
+  "attempt": 2,
+  "index": 14,
+  "reason": "label_not_on_page",
+  "detail": "2042 a 2046",
+  "item": {
+   "page": 49,
+   "quote": "| 2042 a 2046 | 16.352 |",
+   "period_label": "2042 a 2046",
+   "period_basis": "calendar",
+   "first_year": "2042",
+   "starts_after_first_year": false,
+   "last_year": "2046",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "16.352"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 24112,
+  "run_id": "24112-20261226T172303Z-f82d66d1",
+  "table": "covenant",
+  "attempt": 1,
+  "index": 2,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 32,
+   "quote": "| Aeronave, motores e outros | Trimestral | (i) O saldo total de caixa no último dia do trimestre não seja inferior a R$1 bilhão. | Atingido |",
+   "metric": "cash",
+   "metric_as_written": "saldo total de caixa",
+   "comparator": ">=",
+   "threshold": "1",
+   "current_level": null,
+   "level_unit": "reais",
+   "unit": "billion",
+   "unit_as_written": "bilhão",
+   "test_frequency": "quarterly",
+   "instrument": "Aeronave, motores e outros",
+   "compliance_status": "complied"
+  }
+ },
+ {
+  "cd_cvm": 24112,
+  "run_id": "24112-20261226T172303Z-f82d66d1",
+  "table": "covenant",
+  "attempt": 2,
+  "index": 0,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 32,
+   "quote": "Aeronave, motores e outros | Trimestral | (i) O saldo total de caixa no último dia do trimestre não seja inferior a R$1 bilhão. | Atingido",
+   "metric": "cash",
+   "metric_as_written": "saldo total de caixa",
+   "comparator": ">=",
+   "threshold": "1",
+   "current_level": null,
+   "level_unit": "reais",
+   "unit": "billion",
+   "unit_as_written": "bilhão",
+   "test_frequency": "quarterly",
+   "instrument": "Aeronave, motores e outros",
+   "compliance_status": "complied"
+  }
+ },
+ {
+  "cd_cvm": 25003,
+  "run_id": "25003-20261226T172345Z-99898da9",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 9,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 42,
+   "quote": "| Crédito Direto ao Consumidor - CDC | 16,35% | CDI + spread | fev-28 | Real | - | - | 25.997 | 34.466 |",
+   "instrument": "Crédito Direto ao Consumidor - CDC",
+   "lender": null,
+   "stated_rate": null,
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "25.997"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 25003,
+  "run_id": "25003-20261226T172345Z-99898da9",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 15,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 42,
+   "quote": "| Senior Notes - BOND | 9,50% | Pré-fixada | fev-31 | Dólar | - | - | 6.303.403 | 8.057.300 |",
+   "instrument": "Senior Notes - BOND",
+   "lender": null,
+   "stated_rate": "9,50%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "6.303.403"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 25003,
+  "run_id": "25003-20261226T172345Z-99898da9",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 39,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 43,
+   "quote": "| 1ª Emissão (Automob S.A.) | 550.000 | CDI+ 2,90% | - | - | - | - | 550.000 | 09/05/2022 | 15/05/2028 | Semestral | Quirografárias | OGHD11 | 558.744 | 555.580 |",
+   "instrument": "Automob 1ª Emissão (Automob S.A.)",
+   "lender": null,
+   "stated_rate": "CDI+ 2,90%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "558.744"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 25003,
+  "run_id": "25003-20261226T172345Z-99898da9",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 50,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 43,
+   "quote": "| 17ª Emissão (antiga 6ª Emissão RAC) | 400.000 | IPCA + 7,17% | 300.000 | IPCA + 7,24% | - | - | 700.000 | 15/04/2021 | 15/06/2028 | Semestral | Flutuantes | MVLV16/26 | 617.823 | 953.830 |",
+   "instrument": "Movida Participações 17ª Emissão (antiga 6ª Emissão RAC)",
+   "lender": null,
+   "stated_rate": "IPCA + 7,17% / IPCA + 7,24%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "617.823"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 25003,
+  "run_id": "25003-20261226T172345Z-99898da9",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 51,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 43,
+   "quote": "| 18ª Emissão (antiga 9ª Emissão RAC) | 1.000.000 | CDI + 2,95% | - | - | - | - | 1.000.000 | 05/04/2022 | 05/04/2027 | Semestral | Flutuantes | MVLV19 | 840.922 | 949.617 |",
+   "instrument": "Movida Participações 18ª Emissão (antiga 9ª Emissão RAC)",
+   "lender": null,
+   "stated_rate": "CDI + 2,95%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "840.922"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 25003,
+  "run_id": "25003-20261226T172345Z-99898da9",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 52,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 43,
+   "quote": "| 19ª Emissão (antiga 11ª Emissão RAC) | 600.000 | CDI + 2,90% | - | - | - | - | 600.000 | 22/12/2022 | 22/12/2027 | Semestral | Quirografárias | MVLVA1 | 272.624 | 531.680 |",
+   "instrument": "Movida Participações 19ª Emissão (antiga 11ª Emissão RAC)",
+   "lender": null,
+   "stated_rate": "CDI + 2,90%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "272.624"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 25003,
+  "run_id": "25003-20261226T172345Z-99898da9",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 53,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 43,
+   "quote": "| 20ª Emissão (antiga 12ª Emissão RAC) | 750.000 | CDI + 2,30% | - | - | - | - | 750.000 | 25/06/2024 | 25/06/2028 | Semestral | Quirografárias | MVLVA2 | 743.959 | 740.726 |",
+   "instrument": "Movida Participações 20ª Emissão (antiga 12ª Emissão RAC)",
+   "lender": null,
+   "stated_rate": "CDI + 2,30%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "743.959"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 25003,
+  "run_id": "25003-20261226T172345Z-99898da9",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 54,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 43,
+   "quote": "| 21ª Emissão (antiga 13ª Emissão RAC) | 260.000 | CDI + 2,50% | 1.140.000 | CDI + 2,50% | - | - | 1.400.000 | 29/08/2024 | 10/08/2028 | Semestral | Quirografárias | MVLVA3/B3 | 1.477.800 | 1.439.999 |",
+   "instrument": "Movida Participações 21ª Emissão (antiga 13ª Emissão RAC)",
+   "lender": null,
+   "stated_rate": "CDI + 2,50%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "1.477.800"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 25003,
+  "run_id": "25003-20261226T172345Z-99898da9",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 55,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 43,
+   "quote": "| 22ª Emissão | 750.000 | CDI + 2,30% | - | - | - | - | 750.000 | 15/06/2025 | 15/06/2030 | Semestral | Quirografárias | MOVIB2 | 734.150 | - |",
+   "instrument": "Movida Participações 22ª Emissão",
+   "lender": null,
+   "stated_rate": "CDI + 2,30%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "734.150"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 25003,
+  "run_id": "25003-20261226T172345Z-99898da9",
+  "table": "debt_line",
+  "attempt": 2,
+  "index": 0,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 42,
+   "quote": "Crédito Direto ao Consumidor - CDC | 16,35% | CDI + spread | fev-28 | Real | - | - | 25.997 | 34.466",
+   "instrument": "Crédito Direto ao Consumidor - CDC",
+   "lender": null,
+   "stated_rate": null,
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "25.997"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 25003,
+  "run_id": "25003-20261226T172345Z-99898da9",
+  "table": "debt_line",
+  "attempt": 2,
+  "index": 1,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 42,
+   "quote": "Senior Notes - BOND | 9,50% | Pré-fixada | fev-31 | Dólar | - | - | 6.303.403 | 8.057.300",
+   "instrument": "Senior Notes - BOND",
+   "lender": null,
+   "stated_rate": "9,50%",
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "6.303.403"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 25003,
+  "run_id": "25003-20261226T172345Z-99898da9",
+  "table": "debt_line",
+  "attempt": 2,
+  "index": 2,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 43,
+   "quote": "1ª Emissão (Automob S.A.) | 550.000 | CDI+ 2,90% | - | - | - | - | 550.000 | 09/05/2022 | 15/05/2028 | Semestral | Quirografárias | OGHD11 | 558.744 | 555.580",
+   "instrument": "Automob 1ª Emissão (Automob S.A.)",
+   "lender": null,
+   "stated_rate": "CDI+ 2,90%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "558.744"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 25003,
+  "run_id": "25003-20261226T172345Z-99898da9",
+  "table": "debt_line",
+  "attempt": 2,
+  "index": 3,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 43,
+   "quote": "17ª Emissão (antiga 6ª Emissão RAC) | 400.000 | IPCA + 7,17% | 300.000 | IPCA + 7,24% | - | - | 700.000 | 15/04/2021 | 15/06/2028 | Semestral | Flutuantes | MVLV16/26 | 617.823 | 953.830",
+   "instrument": "Movida Participações 17ª Emissão (antiga 6ª Emissão RAC)",
+   "lender": null,
+   "stated_rate": "IPCA + 7,17% / IPCA + 7,24%",
+   "indexer": "IPCA",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "617.823"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 25003,
+  "run_id": "25003-20261226T172345Z-99898da9",
+  "table": "debt_line",
+  "attempt": 2,
+  "index": 4,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 43,
+   "quote": "18ª Emissão (antiga 9ª Emissão RAC) | 1.000.000 | CDI + 2,95% | - | - | - | - | 1.000.000 | 05/04/2022 | 05/04/2027 | Semestral | Flutuantes | MVLV19 | 840.922 | 949.617",
+   "instrument": "Movida Participações 18ª Emissão (antiga 9ª Emissão RAC)",
+   "lender": null,
+   "stated_rate": "CDI + 2,95%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "840.922"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 25003,
+  "run_id": "25003-20261226T172345Z-99898da9",
+  "table": "debt_line",
+  "attempt": 2,
+  "index": 5,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 43,
+   "quote": "19ª Emissão (antiga 11ª Emissão RAC) | 600.000 | CDI + 2,90% | - | - | - | - | 600.000 | 22/12/2022 | 22/12/2027 | Semestral | Quirografárias | MVLVA1 | 272.624 | 531.680",
+   "instrument": "Movida Participações 19ª Emissão (antiga 11ª Emissão RAC)",
+   "lender": null,
+   "stated_rate": "CDI + 2,90%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "272.624"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 25003,
+  "run_id": "25003-20261226T172345Z-99898da9",
+  "table": "debt_line",
+  "attempt": 2,
+  "index": 6,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 43,
+   "quote": "20ª Emissão (antiga 12ª Emissão RAC) | 750.000 | CDI + 2,30% | - | - | - | - | 750.000 | 25/06/2024 | 25/06/2028 | Semestral | Quirografárias | MVLVA2 | 743.959 | 740.726",
+   "instrument": "Movida Participações 20ª Emissão (antiga 12ª Emissão RAC)",
+   "lender": null,
+   "stated_rate": "CDI + 2,30%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "743.959"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 25003,
+  "run_id": "25003-20261226T172345Z-99898da9",
+  "table": "debt_line",
+  "attempt": 2,
+  "index": 7,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 43,
+   "quote": "21ª Emissão (antiga 13ª Emissão RAC) | 260.000 | CDI + 2,50% | 1.140.000 | CDI + 2,50% | - | - | 1.400.000 | 29/08/2024 | 10/08/2028 | Semestral | Quirografárias | MVLVA3/B3 | 1.477.800 | 1.439.999",
+   "instrument": "Movida Participações 21ª Emissão (antiga 13ª Emissão RAC)",
+   "lender": null,
+   "stated_rate": "CDI + 2,50%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "1.477.800"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 25003,
+  "run_id": "25003-20261226T172345Z-99898da9",
+  "table": "debt_line",
+  "attempt": 2,
+  "index": 8,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 43,
+   "quote": "22ª Emissão | 750.000 | CDI + 2,30% | - | - | - | - | 750.000 | 15/06/2025 | 15/06/2030 | Semestral | Quirografárias | MOVIB2 | 734.150 | -",
+   "instrument": "Movida Participações 22ª Emissão",
+   "lender": null,
+   "stated_rate": "CDI + 2,30%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "734.150"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ }
+]

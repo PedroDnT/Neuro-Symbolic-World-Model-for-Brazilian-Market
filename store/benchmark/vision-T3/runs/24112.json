@@ -1,0 +1,779 @@
+{
+ "run_id": "24112-20261226T172303Z-f82d66d1",
+ "cd_cvm": 24112,
+ "id_doc": 155967,
+ "model": "meta/muse-ember-1.1",
+ "reader": "vision",
+ "vision_model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+vision-meta/muse-ember-1.1+effort-low",
+ "started_at": "2026-12-26T17:23:03Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "27": "de4bfe1d61941a252729cf44c7e7a567b49671c4c7361885b06d1cb92408b2aa",
+  "28": "3250a6515d25ca6e764a7fc06e04268eb70f0ffc1e8ad765087fb471ba523484",
+  "29": "9cefece153b212132e1dcda62490eb0fac536436f1bf5e52c4785778c9f71d3a",
+  "30": "c0b8f5e5405b7fc5ce31634bc973cb8b375991eaebbb9fa4fb3734c479e9a163",
+  "31": "ee110d0a81ea13cae2f7c71e733b75aff2d47aca4d651d661a993b4600e11862",
+  "32": "3e7ea3c8194bd2685e3985d1839e97444b3be1fab50889bc28b122fc921e04a6",
+  "33": "40b45e1191dcdbada8a362979bcf2857a4aed5e93d4550f9b85b2f150b30ed7f",
+  "38": "140f9a4ce9e6352a04e8d59eb8eb368eb23eaefed30ec4f2502c332c990f6435",
+  "39": "72c15c422927fa34059003fc0ab249fc4f2af25fa241a504de62fe233f8d4c87",
+  "63": "576c294aacdc1cc63a0b20291925e4b00c310f6f9a5c7913052eb8efd12be30d",
+  "64": "e8bc5a383008476f0b054b0ddbd9ed4226d75288b90c07c81617bd29a5128ccf",
+  "65": "3be4fb4f80d28fac74ec4608e44ba8f58d09eddef54d6d9ad37572ec30e3c0f4",
+  "66": "4ba194214578e3423c20333414a655f3d42ffcd52086f2bf779a3a8e1b01661b"
+ },
+ "calls": [
+  {
+   "method": "to_markdown",
+   "page": 27,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "error": null,
+   "value": "AZUL S.A.\n**Notas explicativas**\n31 de dezembro de 2025\n(Em milhares de reais – R$, exceto quando indicado de outra maneira)\n\n19. EMPRÉSTIMOS E FINANCIAMENTOS\n\n19.1 Prática contábil\n\nOs empréstimos e financiamentos são reconhecidos inicialmente pelo valor justo deduzidos de quaisquer custos de transação diretamente atribuíveis. Após o reconhecimento inicial, esses passivos financeiros são mensurados pelo custo amortizado, utilizando o método dos juros efetivos.",
+   "cost_usd": "0.0003365208",
+   "cost_basis": "reported",
+   "input_tokens": 2966,
+   "output_tokens": 378
+  },
+  {
+   "method": "to_markdown",
+   "page": 28,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "AZUL S.A.\n**Notas explicativas**\n31 de dezembro de 2025\n(Em milhares de reais – R$, exceto quando indicado de outra maneira)\n\n19.2 Movimentação de empréstimos e financiamentos\n\n|  |  |  |  |  |  |  | Consolidado |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Descrição | Taxa média nominal a.a. | Taxa efetiva a.a. | Vencimento | 31.12.24 | Captações (-) custos | Transferências (c) | Conversão de dívida em ações | Pagamento de principal | Pagamento de juros | Juros incorridos | Variação cambial | Modificações (a) | Custos amortizados | 31.12.25 |\n| Em moeda estrangeira – US$ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| Senior notes – 2026 | 7,3% | 7,8% | jun/26 | 196.241 | - | - | - | - | - | 12.815 | (22.119) | - | 648 | 187.585 |\n| Senior notes – 2028 | 11,9% | 13,3% | ago/28 | 6.196.281 | - | - | - | - | (555) | 56.727 | (307.514) | (5.929.442) | 3.762 | 19.259 |\n| Senior notes – 2029 | 11,5% | 11,5% | mai/29 | 1.533.659 | - | - | - | - | (815) | 15.635 | (75.894) | (1.443.339) | - | 29.246 |\n| Senior notes – 2030 | 10,9% | 10,9% | mai/30 | 3.649.185 | - | - | - | - | (5.096) | 46.605 | (188.650) | (3.309.622) | - | 192.422 |\n| Senior notes 1L – 2028 (a) | 11,9% | 11,9% | ago/28 | - | 396.779 | - | - | (177.843) | (182.960) | 639.724 | (411.731) | 6.084.736 | - | 6.348.705 |\n| Senior notes 2L – 2029 | 11,5% | 11,5% | mai/29 | - | 26.854 | - | (489.310) | (40.281) | (48.685) | 104.196 | (62.713) | 1.443.339 | - | 933.400 |\n| Senior notes 2L – 2030 | 10,9% | 10,9% | mai/30 | - | 58.290 | - | (1.123.740) | (87.443) | (105.702) | 226.289 | (143.940) | 3.309.622 | - | 2.133.376 |\n| Bridge notes | - | - | - | 976.968 | - | - | - | (928.148) | (29.027) | 11.087 | (47.925) | - | 17.045 | - |\n| Newbridge notes | - | - | - | - | 555.314 | - | - | (620.453) | (29.534) | 29.534 | (9.837) | - | 74.976 | - |\n| DIP – 2026 | 15,0% | 23,1% (b) | fev/26 | - | 9.390.624 | - | - | - | (588.089) | 589.039 | (95.266) | - | 298.553 | 9.594.861 |\n| Notas superprioritárias | - | - | - | - | 2.806.143 | - | - | (2.953.837) | (854.456) | 856.189 | (169.228) | - | 315.189 | - |\n| Aeronaves, motores e outros | Sofr 1M + 4,6% | 8,5% | mai/26 | 729.110 | - | - | - | - | (45.768) | 43.311 | (80.289) | - | - | 646.364 |\n|  | Sofr 3M + 2,6% | 10,0% | dez/27 | 116.145 | 284.671 | - | - | (137.561) | (42.547) | 17.131 | (22.620) | - | 5.111 | 220.330 |\n|  | - | - | - | - | 103.136 | (102.757) | - | - | (840) | 834 | (373) | - | - | - |\n|  | 4,7% | 4,7% | jun/25 | 145.822 | - | - | - | (101.323) | 10.576 | 7.626 | (21.500) | (29.985) | 478 | 11.694 |\n| Cartas de crédito executadas (d) | - | - | - | - | 1.291.133 | 102.757 | - | - | - | - | (17.784) | - | - | 1.376.106 |\n|  |  |  |  | 13.543.411 | 14.912.944 | - | (1.613.050) | (5.046.889) | (1.923.498) | 2.656.742 | (1.677.383) | 125.309 | 715.762 | 21.693.348 |\n| Em moeda nacional – R$ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| Debêntures (a) | CDI + 4,0% | 18,8% | fev/31 | 841.858 | - | - | - | (210.379) | (104.684) | 134.564 | - | (9.635) | 6.749 | 658.473 |\n| Derivativos executados (d) | - | - | - | - | - | 38.576 | - | (335) | - | - | - | - | - | 38.241 |\n| Cartas de crédito executadas (d) | - | - | - | - | 704.757 | - | - | (35.215) | - | - | - | - | - | 669.542 |\n| Outros | - | - | - | 596.148 | - | - | - | (561.593) | (35.125) | 363 | - | - | 207 | - |\n|  |  |  |  | 1.438.006 | 704.757 | 38.576 | - | (807.522) | (139.809) | 134.927 | - | (9.635) | 6.956 | 1.366.256 |\n| Total em R$ |  |  |  | 14.981.417 | 15.617.701 | 38.576 | (1.613.050) | (5.854.411) | (2.063.307) | 2.791.669 | (1.677.383) | 115.674 | 722.718 | 23.059.604 |\n| Circulante |  |  |  | 2.207.199 |  |  |  |  |  |  |  |  |  | 13.783.259 |\n| Não circulante |  |  |  | 12.774.218 |  |  |  |  |  |  |  |  |  | 9.276.345 |\n\n(a) Devido à reestruturação, R$542.438 foi contabilizado na demonstração de resultado, na rubrica “Reestruturação dos empréstimos e financiamentos”. O montante refere-se a R$396.779 de incorporação de taxas, R$155.294, principalmente, de custas da captação original, reversão de R$9.635 de juros e custas.\n(b) A taxa efetiva de 23,1% a.a. deve-se ao curtíssimo prazo de vencimento e custos da transação.\n(c) Os saldos das transferências são entre as rubricas “Empréstimos e financiamentos” e “Instrumentos financeiros derivativos”.\n(d) Na data da divulgação, as taxas e os vencimentos estão sendo negociados.",
+   "cost_usd": "0.0016662492",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 4216
+  },
+  {
+   "method": "to_markdown",
+   "page": 29,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "error": null,
+   "value": "AZUL S.A.\n**Notas explicativas**\n31 de dezembro de 2025\n(Em milhares de reais – R$, exceto quando indicado de outra maneira)\n\n|  |  |  |  | Consolidado |  |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Descrição | Taxa média nominal a.a. | Taxa efetiva a.a. | Vencimento | 31.12.23 | Captações (–) custos | Pagamento de principal | Pagamento de juros | Juros incorridos | Variação cambial | Efeitos da reestruturação | Custos amortizados | 31.12.24 |\n| Em moeda estrangeira – US$ |  |  |  |  |  |  |  |  |  |  |  |  |\n| Sênior notes – 2024 | 5,9% | 6,3% | out/24 | 332.099 | - | (397.696) | (12.017) | 17.121 | 59.679 | - | 814 | - |\n| Sênior notes – 2026 | 7,3% | 7,8% | jun/26 | 152.572 | - | - | (13.299) | 12.998 | 43.322 | - | 648 | 196.241 |\n| Sênior notes – 2028 | 11,9% | 13,3% | ago/28 | 3.922.731 | 905.219 | - | (620.516) | 633.483 | 1.325.488 | (7.502) | 37.378 | 6.196.281 |\n| Sênior notes – 2029 | 11,5% | 11,5% | mai/29 | 1.165.545 | 41.476 | - | (148.653) | 149.819 | 325.472 | - | - | 1.533.659 |\n| Sênior notes – 2030 | 10,9% | 10,9% | mai/30 | 2.777.513 | 93.517 | - | (335.174) | 337.752 | 775.577 | - | - | 3.649.185 |\n| Bridge notes – 2025 | Sofr Index + 8,3% a 10,7% | 37,8% (a) | jan/25 | - | 856.502 | - | - | 18.726 | 65.215 | - | 36.525 | 976.968 |\n| Aeronaves, motores e outros | Sofr 1M +4,6% | 9,8% | mai/26 | 79.086 | 545.797 | - | (36.214) | 40.895 | 99.546 | - | - | 729.110 |\n|  | Sofr 3M +2,6% | 11,3% | jun/27 | - | 104.892 | - | (1.819) | 2.616 | 10.021 | - | 435 | 116.145 |\n|  | 4,9% | 5,9% | mar/29 | 284.279 | - | (183.580) | (11.328) | 9.961 | 45.547 | - | 943 | 145.822 |\n|  |  |  |  | 8.713.825 | 2.547.403 | (581.276) | (1.179.020) | 1.223.371 | 2.749.867 | (7.502) | 76.743 | 13.543.411 |\n| Em moeda nacional – R$ |  |  |  |  |  |  |  |  |  |  |  |  |\n| Capital de giro | CDI +1,6% | 20,0% | jan/25 | 29.648 | 982.796 | (477.191) | (9.811) | 44.118 | - | - | 23.079 | 592.639 |\n| Debêntures | CDI +5,0% | 15,2% | dez/28 | 919.072 | 542.660 | (637.676) | (143.788) | 129.410 | - | 18.173 | 14.007 | 841.858 |\n| Aeronaves, motores e outros | Selic + 5,5% | 10,0% | mai/25 | 12.771 | - | (7.039) | (7.173) | 1.362 | - | - | 79 | - |\n|  | 6,5% | 6,5% | mar/27 | 23.596 | - | (19.984) | (936) | 833 | - | - | - | 3.509 |\n|  |  |  |  | 985.087 | 1.525.456 | (1.141.890) | (161.708) | 175.723 | - | 18.173 | 37.165 | 1.438.006 |\n| Total em R$ |  |  |  | 9.698.912 | 4.072.859 | (1.723.166) | (1.340.728) | 1.399.094 | 2.749.867 | 10.671 | 113.908 | 14.981.417 |\n| Circulante |  |  |  | 1.100.051 |  |  |  |  |  |  |  | 2.207.199 |\n| Não circulante |  |  |  | 8.598.861 |  |  |  |  |  |  |  | 12.774.218 |\n\n(a) A taxa efetiva de 37,8% a.a. é devido ao curtíssimo prazo de vencimento e custos da transação.",
+   "cost_usd": "0.00119218968",
+   "cost_basis": "reported",
+   "input_tokens": 2966,
+   "output_tokens": 2870
+  },
+  {
+   "method": "to_markdown",
+   "page": 30,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "AZUL S.A.\n**Notas explicativas**\n31 de dezembro de 2025\n(Em milhares de reais – R$, exceto quando indicado de outra maneira)\n\n**19.3 Cronograma de amortização da dívida**\n\n|  | Consolidado |  |\n| Descrição | 31.12.25 | 31.12.24 |\n|---|---|---|\n| 2025 | - | 2.207.199 |\n| 2026 | 13.783.259 | 1.211.585 |\n| 2027 | 187.397 | 160.172 |\n| 2028 | 5.880.851 | 6.267.806 |\n| 2029 | 970.121 | 1.520.407 |\n| Após 2029 | 2.237.976 | 3.614.248 |\n|  | 23.059.604 | 14.981.417 |\n|  |  |  |\n| Circulante | 13.783.259 | 2.207.199 |\n| Não circulante | 9.276.345 | 12.774.218 |\n\n**19.4 Reestruturação**\n\n**19.4.1 *Senior notes***\n\nDurante o primeiro trimestre de 2025, em troca do saldo substancial das *Senior notes* 2028, 2029 e 2030 – (“Notas Existentes”), a subsidiária *Azul Secured* emitiu as *Senior notes* 1L – 2028 e as *Senior notes* 2L – 2029 e 2030 com as seguintes condições:\n\n* *Senior notes* 1L – 2028: R$6.180.810 (equivalente a US$1.048.839) em valor principal, em uma base de primeiro grau com vencimento em 2028, remuneração de 11,9% a.a. e incorporação ao principal de taxas no montante de R$396.779;\n\n* *Senior notes* 2L – 2029: R$1.443.339 (equivalente a US$238.015) em valor principal, em uma base de segundo grau com vencimento em 2029, remuneração de 11,5% a.a. e incorporação de juros ao principal de R$26.854; e\n\n* *Senior notes* 2L – 2030: R$3.309.622 (equivalente a US$546.620) em valor principal, em uma base de segundo grau com vencimento em 2030, remuneração de 10,9% a.a. e incorporação de juros ao principal de R$58.290.\n\nAs *Senior notes* 1L – 2028 estão garantidas em uma base de primeiro grau após os pagamentos das Notas superprioritárias, mas antes dos pagamentos das *Senior notes* 2L – 2029 e 2030, além de outras dívidas e outras obrigações, conforme prioridades estabelecidas em um acordo entre credores. O pacote de garantias consiste na cessão fiduciária do fluxo de recebíveis da Azul Viagens, do programa de fidelidade e na venda fiduciária da propriedade intelectual do programa de fidelidade.\n\nAlém disso, a Companhia celebrou escrituras suplementares para alterar os termos das Notas Existentes de acordo com sua solicitação de consentimentos para eliminar substancialmente todas as cláusulas restritivas, eventos de inadimplência e garantias.",
+   "cost_usd": "0.0008107407",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 1747
+  },
+  {
+   "method": "to_markdown",
+   "page": 31,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "AZUL S.A.\n**Notas explicativas**\n31 de dezembro de 2025\n(Em milhares de reais – R$, exceto quando indicado de outra maneira)\n\nDe acordo com o CPC 48 – Instrumentos Financeiros, equivalente ao IFRS 9, a Companhia concluiu que a renegociação se enquadra no âmbito de extinção da dívida. Sendo assim, os valores proporcionais anteriormente registrados foram extintos e uma nova dívida foi contabilizada. Por este motivo, quaisquer custos ou taxas incorridas foram reconhecidos no resultado.\n\nNo segundo trimestre de 2025 a Companhia converteu R$1.613.050 do valor principal das *Senior notes 2L – 2029 e 2030* em 450.572.669 ações preferenciais com valor de emissão de R$ 3,58 reais por ação e com valor justo de R$ 1,95 reais por ação e reconheceu na demonstração do resultado, na rubrica “Conversão de dívida em ações”, um ganho de R$734.433.\n\n**19.4.2 Debêntures**\n\nEm setembro de 2025, a Companhia renegociou os termos das debêntures simples não conversíveis em ações resultando, na postergação da data de vencimento para fevereiro de 2031, periodicidade da amortização do principal e juros para mensal a partir de março de 2026 e setembro de 2025, respectivamente, e taxas de remuneração para CDI + 3% a.a. a partir de setembro de 2025.\n\nDe acordo com o CPC 48 – Instrumentos Financeiros, equivalente ao IFRS 9, a Companhia concluiu que a renegociação se enquadra no âmbito de extinção da dívida. Sendo assim, os valores proporcionais anteriormente registrados foram extintos e uma nova dívida foi contabilizada. Por este motivo, os custos e encargos foram reconhecidos no resultado.\n\n**19.5 Captações relevantes**\n\n**19.5.1 Notas superprioritárias**\n\nDurante o primeiro trimestre de 2025, a subsidiária *Azul Secured* emitiu Notas superprioritárias em uma oferta privada, no valor principal de R$3.093.825 (equivalente a US$525.000), com custos de R$315.190, juros equivalentes a Sofr Index + 8,3% a.a. (caso pago em dinheiro) ou + 10,7% a.a. (caso sejam capitalizados), pagamentos de juros trimestrais, sendo o primeiro pagamento em fevereiro de 2025, e vencimento em janeiro de 2030.\n\nAdicionalmente, os juros no montante de R$27.508 foram incorporados ao principal. Em julho de 2025, o saldo foi liquidado.\n\n**19.5.2 *New bridge notes***\n\nEm abril de 2025, a subsidiária *Azul Secured 2* obteve de seus atuais detentores de título de dívida um financiamento adicional de R$610.208 (equivalente a US$107.656), com custos de R$74.976, juros equivalentes a 13,5% a.a., amortização de juros mensais e vencimento em outubro de 2025.\n\nAdicionalmente, os juros no montante de R$20.082 foram incorporados ao principal. Em julho de 2025, o saldo foi liquidado.",
+   "cost_usd": "0.00076412358",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 1635
+  },
+  {
+   "method": "to_markdown",
+   "page": 32,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "AZUL S.A.\nNotas explicativas\n31 de dezembro de 2025\n(Em milhares de reais – R$, exceto quando indicado de outra maneira)\n\n19.5.3 Debtor in possession – DIP\n\nEm maio de 2025 a subsidiária Azul Secured garantiu o direito à uma linha de financiamento na modalidade DIP de aproximadamente US$1,6 bilhão, disponibilizado de acordo com a autorização do Tribunal. A Companhia obteve acesso a R$9.080.656, líquido dos custos de captação de R$412.881, resultando em R$8.667.775 (equivalente a US$1,6 bilhões), com juros equivalentes a 15,0% a.a. e vencimento em fevereiro de 2026.\n\nAdicionalmente, os juros no montante de R$722.849 foram incorporados ao principal.\n\nEm julho de 2025, com os recursos do DIP, a Companhia realizou o pagamento das operações Notas Superprioritárias e New bridge notes, citadas anteriormente.\n\n19.5.4 Cartas de crédito\n\nDurante 2025, a subsidiária ALAB reconheceu o montante de R$1.995.890, referente a execução de cartas de crédito que eram utilizadas para depósitos em garantia, reserva para manutenção e outros.\n\n19.6 Cláusulas restritivas\n\nA Companhia continua medindo as cláusulas restritivas (“covenants”) de alguns dos seus contratos de empréstimos e financiamentos de acordo com as condições originais, aguardando futuros acordos que possam ser firmados com seus credores no âmbito do Chapter 11, conforme abaixo.\n\nEmbora o Chapter 11 possa ter desencadeado o não cumprimento de certas obrigações, as contrapartes estão impedidas de tomar quaisquer medidas como resultado de supostos descumprimentos. Portanto, a dívida relacionada permanece classificada nestas demonstrações financeiras de acordo com o fluxo contratual originalmente estabelecido.\n\n| Cláusula restritiva relativa a: | Frequência de mensuração | Indicadores requeridos para a mensuração | Atingido |\n| --- | --- | --- | --- |\n| 9° e 10° emissão de debêntures da ALAB | Anual | (i) índice de cobertura do serviço da dívida ajustado (ICSD) igual ou superior a 1,2; (ii) alavancagem financeira menor ou igual a 6,5 em 2023; 5,0 em 2024 e 2025; e 4,5 a partir de 2026. | Waiver |\n| Aeronave, motores e outros | Trimestral | (i) O saldo total de caixa no último dia do trimestre não seja inferior a R$1 bilhão. | Atingido |\n|  | Anual | (ii) Alavancagem: igual ou menor a 5,50, sendo o referido Índice obtido por dívida líquida / EBITDA no último dia do exercício. | Não atingido |\n| Senior notes 1L e 2L | Trimestral | (i) Liquidez Imediata superior a R$ 350 milhões em 31 de março de 2025; (ii) Liquidez Imediata superior a R$ 500 milhões a partir de 30 de junho de 2025. | Atingido |\n| DIP | Quinzenal | Liquidez superior a US$90 milhões a cada quinzena, a partir de 13 de junho de 2025. | Atingido |",
+   "cost_usd": "0.00062898858",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 1245
+  },
+  {
+   "method": "to_markdown",
+   "page": 33,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "error": null,
+   "value": "AZUL S.A.\n**Notas explicativas**\n31 de dezembro de 2025\n(Em milhares de reais – R$, exceto quando indicado de outra maneira)\n\n**20. ARRENDAMENTOS**\n\n**20.1 Prática contábil**\n\nOs passivos de arrendamento são reconhecidos, mensurados, apresentados e divulgados de acordo com o CPC 06 (R2) – Arrendamentos, equivalente ao IFRS 16, em contrapartida ao direito de uso. As demais práticas contábeis adotadas pela Companhia referente as operações de arrendamento estão apresentadas na nota explicativa 17.\n\n**20.2 Composição de Arrendamentos**\n\n|  | Controladora |  | Consolidado |  |\n| Descrição | 31.12.25 | 31.12.24 | 31.12.25 | 31.12.24 |\n| Arrendamentos | - | - | 12.532.206 | 17.338.698 |\n| Arrendamentos – *Notes* | - | - | 178.857 | 1.356.984 |\n| Arrendamentos – *Equity* | - | 2.683.165 | - | 2.683.165 |\n|  | - | 2.683.165 | 12.711.063 | 21.378.847 |\n| Circulante | - | 1.241.318 | 3.353.501 | 6.314.221 |\n| Não circulante | - | 1.441.847 | 9.357.562 | 15.064.626 |\n\n**20.3 Reestruturação**\n\n**20.3.1 Extrajudicial**\n\nDurante o primeiro trimestre de 2025, a Companhia evoluiu significativamente com a reestruturação de suas obrigações com os arrendadores, que contemplou:\n\n* Eliminação de obrigações de emissão de ações em troca de 93.697.586 novas ações preferenciais em uma emissão única;\n\n* Troca parcial das *Notes* 2030 por novas notas sem garantia com vencimento em 2032 e uma opção da Companhia de incorporar os juros ao principal (“PIK”); e\n\n* Acordos definitivos e vinculantes, com diferimentos dos saldos, extensões de prazos e alterações de valores.\n\n**20.3.2 Judicial**\n\nA Companhia renegociou diversos contratos de arrendamento diretamente com as contrapartes, no âmbito do *Chapter 11*. Em decorrência da aprovação formal do Plano e com base na melhor expectativa e informações disponíveis, foi reconhecida redução no montante de R$3.497.529.",
+   "cost_usd": "0.00059413068",
+   "cost_basis": "reported",
+   "input_tokens": 2966,
+   "output_tokens": 1144
+  },
+  {
+   "method": "to_markdown",
+   "page": 38,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "AZUL S.A.\n**Notas explicativas**\n31 de dezembro de 2025\n(Em milhares de reais – R$, exceto quando indicado de outra maneira)\n\n20.10 Cláusulas restritivas\n\nDurante o processo de reestruturação no âmbito do *Chapter 11*, alguns contratos de arrendamento, que continham cláusulas restritivas (“*covenants*”), foram rejeitados, deixando de gerar quaisquer obrigações futuras, inclusive o cumprimento desses *covenants*. Outros contratos tiveram valores remanescentes classificados como *GUC*, classificação que não implica continuidade dos *covenants*.\n\n21. INSTRUMENTOS DE DÍVIDA CONVERSÍVEIS\n\n21.1 Prática contábil\n\nDe acordo com o CPC 48 – Instrumentos Financeiros, equivalente ao IFRS 9, o direito de conversão em ações das debêntures foi mensurado pelo valor justo por meio do resultado pois trata-se de um derivativo embutido.\n\n21.2 Composição de Instrumentos de dívida conversíveis\n\n|  |  |  |  | Controladora e Consolidado |  |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Descrição | Taxa média nominal a.a. | Taxa efetiva a.a. (a) | Vencimento | 31.12.24 | Captações (b) | Variação do direito de conversão | Pagamento de principal | Pagamento de juros | Juros incorridos | Variação cambial (c) | Efeito da reestruturação (b) | 31.12.25 |\n| Em moeda estrangeira – US$ |  |  |  |  |  |  |  |  |  |  |  |  |\n| Debêntures | 12,3% | 12,3% | out/28 | 1.182.368 | 84.884 | (1.006.544) | (351.581) | (188.780) | 405.207 | 22.097 | 249.715 | 397.366 |\n| Total em R$ |  |  |  | 1.182.368 | 84.884 | (1.006.544) | (351.581) | (188.780) | 405.207 | 22.097 | 249.715 | 397.366 |\n| Circulante |  |  |  | 124.321 |  |  |  |  |  |  |  | 88.996 |\n| Não circulante |  |  |  | 1.058.047 |  |  |  |  |  |  |  | 308.370 |\n\n(a) Não considera o direito de conversão.\n(b) Devido à reestruturação, o montante refere-se à pagamento de prêmio de R$1.428, extinção e reconstituição do direito de conversão de R$961.252 e receita de extinção e reconstituição da dívida de R$712.965, resultando no montante de R$249.715, sendo adicionado R$84.884 referente à incorporação de taxas ao principal, totalizando R$334.599 contabilizado no resultado financeiro.\n(c) Considera a conversão original.\n\n|  |  |  |  | Controladora e Consolidado |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|---|---|\n| Descrição | Taxa média nominal a.a. | Taxa efetiva a.a. (a) | Vencimento | 31.12.23 | Variação do direito de conversão | Pagamento de juros | Juros incorridos | Variação cambial (b) | 31.12.24 |\n| Em moeda estrangeira – US$ |  |  |  |  |  |  |  |  |  |\n| Debêntures | 12,3% | 12,3% | out/28 | 1.201.610 | (437.035) | (76.382) | 273.826 | 220.349 | 1.182.368 |\n| Total em R$ |  |  |  | 1.201.610 | (437.035) | (76.382) | 273.826 | 220.349 | 1.182.368 |\n| Circulante |  |  |  | 25.807 |  |  |  |  | 124.321 |\n| Não circulante |  |  |  | 1.175.803 |  |  |  |  | 1.058.047 |\n\n(a) Não considera o direito de conversão.\n(b) Considera a conversão original.\n\n21.3 Renegociações\n\nDurante o primeiro trimestre de 2025, a Companhia renegociou as debêntures conversíveis, com pagamento de prêmio de R$1.428 (equivalente a US$242) e alteração do preço de conversão de R$22,78 reais para R$3,37 reais. Não houve alteração de vencimento e da taxa de juros nominal.",
+   "cost_usd": "0.00084173958",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 1859
+  },
+  {
+   "method": "to_markdown",
+   "page": 39,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "error": null,
+   "value": "AZUL S.A.\n**Notas explicativas**\n31 de dezembro de 2025\n(Em milhares de reais – R$, exceto quando indicado de outra maneira)\n\nDe acordo com o CPC 48 – Instrumentos Financeiros, equivalente ao IFRS 9, a Companhia concluiu que a renegociação se enquadra no âmbito de extinção da dívida. Sendo assim, os valores proporcionais anteriormente registrados foram extintos e uma nova dívida foi contabilizada. Por este motivo, quaisquer custos ou taxas incorridas foram reconhecidos no resultado.\n\n### 21.4 Cronograma de amortização\n\n|  | Controladora e Consolidado |  |\n| --- | --- | --- |\n| Descrição | 31.12.25 | 31.12.24 |\n| 2025 | - | 124.321 |\n| 2026 | 88.996 | - |\n| 2028 | 308.370 | 1.058.047 |\n|  | 397.366 | 1.182.368 |\n| Circulante | 88.996 | 124.321 |\n| Não circulante | 308.370 | 1.058.047 |\n\n### 22. FORNECEDORES\n\n### 22.1 Prática contábil\n\nOs valores são inicialmente reconhecidos pelo valor justo e subsequentemente acrescidos, quando aplicável, dos correspondentes encargos e das variações monetárias e cambiais.\n\n### 22.2 Composição de fornecedores\n\n|  | Controladora |  | Consolidado |  |\n| --- | --- | --- | --- | --- |\n| Descrição | 31.12.25 | 31.12.24 | 31.12.25 | 31.12.24 |\n| Fornecedores | 10.987 | 6.642 | 4.258.897 | 4.624.784 |\n| Fornecedores – *Notes* | - | - | 494.293 | 511.389 |\n| Fornecedores – *Equity* | - | 173.448 | - | 173.448 |\n| Arrendadores – *GUC – Chapter 11* | - | - | 1.851.421 | - |\n| *Breakage – GUC – Chapter 11* | - | - | (1.724.867) | - |\n|  | 10.987 | 180.090 | 4.879.744 | 5.309.621 |\n| Circulante | 10.987 | 72.674 | 3.931.201 | 4.147.225 |\n| Não circulante | - | 107.416 | 948.543 | 1.162.396 |\n\n### 22.3 Reestruturação\n\n### 22.3.1 Extrajudicial\n\nDurante o primeiro trimestre de 2025, a Companhia evoluiu significativamente com a reestruturação de suas obrigações com os fornecedores, que contemplou:\n\n* Eliminação de obrigações de emissão de ações em troca de 2.312.402 novas ações preferenciais em uma emissão única;\n* Troca parcial das *Notes* 2030 por novas notas sem garantia com vencimento em 2032 e uma opção da Companhia de incorporar os juros ao principal (“PIK”); e",
+   "cost_usd": "0.00064194768",
+   "cost_basis": "reported",
+   "input_tokens": 2966,
+   "output_tokens": 1282
+  },
+  {
+   "method": "to_markdown",
+   "page": 63,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "AZUL S.A.\n**Notas explicativas**\n31 de dezembro de 2025\n(Em milhares de reais – R$, exceto quando indicado de outra maneira)\n\n### 37.5 Risco de liquidez\n\nOs cronogramas de vencimento dos principais passivos financeiros consolidados em 31 de dezembro de 2025 são como segue:\n\n|  |  | Consolidado |  |  |  |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| Descrição | Saldo contábil | Fluxo de caixa contratual | Até 1 ano | De 2 a 5 anos | Acima de 5 anos |\n| Empréstimos e financiamentos | 23.059.604 | 27.492.023 | 13.811.356 | 13.470.438 | 210.229 |\n| Arrendamentos | 12.711.063 | 23.182.542 | 3.601.304 | 13.622.961 | 5.958.277 |\n| Instrumentos de dívida conversíveis | 397.366 | 856.189 | 88.996 | 767.193 | - |\n| Fornecedores | 4.879.744 | 6.825.688 | 5.720.153 | 1.105.535 | - |\n| Taxas e tarifas aeroportuárias | 1.610.637 | 2.190.683 | 920.767 | 563.148 | 706.768 |\n|  | 42.658.414 | 60.547.125 | 24.142.576 | 29.529.275 | 6.875.274 |\n\n### 37.6 Gerenciamento do capital\n\nA Companhia busca alternativas de capital com o objetivo de satisfazer as suas necessidades operacionais, objetivando uma estrutura de capital que considera adequada para os custos financeiros e os prazos de vencimento das captações e suas garantias. A Administração da Companhia acompanha continuamente seu endividamento líquido.\n\n### 38. TRANSAÇÕES QUE NÃO AFETARAM CAIXA\n\n|  | Controladora |  |  |\n| :--- | :--- | :--- | :--- |\n| Descrição | Conversão de dívidas em ações | Transferências | Total |\n| Investimentos | 315.874 | - | 315.874 |\n| Arrendamentos | - | 2.683.166 | 2.683.166 |\n| Instrumentos de dívidas conversíveis | - | 362.466 | 362.466 |\n| Fornecedores | - | 164.348 | 164.348 |\n| Partes relacionadas | 1.194.491 | (3.525.854) | (2.331.363) |\n| Patrimônio líquido | (1.194.491) | - | (1.194.491) |\n| 31 de dezembro de 2025 | 315.874 | (315.874) | - |\n\n|  | Controladora |  |  |\n| :--- | :--- | :--- | :--- |\n| Descrição | Depósitos em garantia | Transferências | Total |\n| Depósitos | (8.811) | - | (8.811) |\n| Outros ativos | 8.811 | - | 8.811 |\n| Arrendamentos | - | (1.023.426) | (1.023.426) |\n| Partes relacionadas | - | 1.023.426 | 1.023.426 |\n| 31 de dezembro de 2024 | - | - | - |",
+   "cost_usd": "0.00068096358",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 1395
+  },
+  {
+   "method": "to_markdown",
+   "page": 64,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "error": null,
+   "value": "AZUL S.A.\nNotas explicativas\n31 de dezembro de 2025\n(Em milhares de reais – R$, exceto quando indicado de outra maneira)\n\nConsolidado\n\n| Descrição | Aquisição de bens do ativo imobilizado | Aquisição de manutenção capitalizada | Aquisição de bens do ativo intangível | Pré pagamento de manutenção | Reservas para manutenção | Aumento de capital | Compensações de arrendamento | Compensações de fornecedores | Aquisição de arrendamentos | Constituição de ARO | Compensações de empréstimos | Modificações de arrendamentos | Transferências | Execução de cartas de crédito | Total |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Contas a receber | - | - | - | - | 108.732 | - | (255.321) | (59.885) | 48.326 | - | - | - | - | - | (158.148) |\n| Estoques | - | - | - | - | - | - | - | - | - | - | - | - | (31.998) | - | (31.998) |\n| Depósitos | - | - | - | - | 19.133 | - | - | (428.287) | - | - | - | - | 7.625 | 1.875.860 | 1.474.331 |\n| Imobilizado | 470.317 | - | - | - | - | - | (256.465) | - | - | - | - | - | 6.358 | - | 220.210 |\n| Direito de uso | - | 708.453 | - | - | - | - | - | - | 1.650.826 | 450.509 | - | (3.109.311) | 56.729 | - | (142.794) |\n| Intangível | - | - | 15.103 | - | - | - | - | - | - | - | - | - | - | - | 15.103 |\n| Outros ativos | - | - | - | 73.195 | - | - | (176.990) | - | - | - | - | - | (131.089) | 79.922 | (154.962) |\n| Empréstimos e financiamentos | (103.136) | (284.671) | - | - | - | 878.617 | (256.514) | - | - | - | (362.466) | - | (38.576) | (1.979.278) | (2.146.024) |\n| Arrendamentos | - | - | - | - | - | 308.265 | 945.290 | - | (1.725.558) | - | - | 2.131.152 | 155.586 | - | 1.814.735 |\n| Instrumentos de dívida conversíveis | - | - | - | - | - | - | - | - | - | - | 362.466 | - | - | - | 362.466 |\n| Fornecedores | (367.181) | (423.782) | (15.103) | (73.195) | (127.865) | 7.608 | - | 488.172 | 26.406 | - | - | - | (163.211) | 23.496 | (624.655) |\n| Instrumentos financeiros derivativos | - | - | - | - | - | - | - | - | - | - | - | - | 38.576 | - | 38.576 |\n| Provisões | - | - | - | - | - | - | - | - | - | (450.509) | - | 978.159 | - | - | 527.650 |\n| Patrimônio líquido | - | - | - | - | - | (1.194.490) | - | - | - | - | - | - | - | - | (1.194.490) |\n| 31 de dezembro de 2025 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |\n\nConsolidado\n\n| Descrição | Aquisição de bens do ativo imobilizado | Aquisição de manutenção capitalizada | Aquisição de bens do ativo intangível | Pré pagamento de manutenção | Reservas para manutenção | Acordos de financiamento de fornecedores | Compensações de arrendamento | Compensações de fornecedores | Aquisição de arrendamentos | Constituição de ARO | Modificações de arrendamentos | Transferências | Outros | Total |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Contas a receber | - | - | - | - | 240.950 | - | (92.703) | (600.978) | - | - | - | - | - | (452.731) |\n| Subarrendamento de aeronaves | - | - | - | - | - | - | (9.467) | - | - | - | - | (27.086) | - | (36.553) |\n| Estoques | - | - | - | - | - | - | - | - | - | - | - | (2.261) | (9.878) | (12.139) |\n| Depósitos | - | - | - | - | (81.304) | - | - | - | - | - | - | - | - | (81.304) |\n| Imobilizado | 875.504 | - | - | - | - | - | - | - | - | - | - | (8.496) | (53.137) | 813.871 |\n| Direito de uso | - | 229.091 | - | - | - | - | - | - | 2.765.174 | 713.649 | 234.860 | 66.248 | - | 4.009.022 |\n| Intangível | - | - | 65.659 | - | - | - | - | - | - | - | - | (37) | - | 65.622 |\n| Outros ativos | - | - | - | 230.222 | - | - | - | - | - | - | - | (28.368) | - | 201.854 |\n| Empréstimos e financiamentos | - | - | - | - | - | - | - | (654.854) | - | - | - | - | - | (654.854) |\n| Arrendamentos | - | - | - | - | - | - | 102.170 | - | (2.771.846) | - | (231.459) | - | - | (2.901.135) |\n| Fornecedores | (875.504) | (229.091) | (65.659) | (230.222) | (159.646) | 208.804 | - | 1.255.832 | 2.769 | - | - | - | 63.015 | (29.702) |\n| Acordos de financiamento de fornecedores | - | - | - | - | - | (208.804) | - | - | - | - | - | - | - | (208.804) |\n| Provisões | - | - | - | - | - | - | - | - | - | (713.649) | (3.401) | - | - | (717.050) |\n| Outros passivos | - | - | - | - | - | - | - | - | 3.903 | - | - | - | - | 3.903 |\n| 31 de dezembro de 2024 | - | - | - | - | - | - | - | - | - | - | - | - | - | - |",
+   "cost_usd": "0.00141776118",
+   "cost_basis": "reported",
+   "input_tokens": 2966,
+   "output_tokens": 3521
+  },
+  {
+   "method": "to_markdown",
+   "page": 65,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "AZUL S.A.\n**Notas explicativas**\n31 de dezembro de 2025\n(Em milhares de reais – R$, exceto quando indicado de outra maneira)\n\n39. COMPROMISSOS\n\n39.1 Aquisição de aeronaves\n\nPor meio de contratos com fabricantes e arrendadores, a Companhia assumiu o compromisso de adquirir certas aeronaves, conforme abaixo:\n\n| | Consolidado | |\n| --- | --- | --- |\n| Descrição | 31.12.25 | 31.12.24 |\n| Arrendadores | 9 | 17 |\n| Fabricantes | 52 | 94 |\n| | 61 | 111 |\n\nOs valores demonstrados a seguir estão trazidos a valor presente utilizando a taxa de desconto ponderada das operações de arrendamentos, equivalente a 18,4% (15,8% em 31 de dezembro de 2024) e não caracterizam, necessariamente, saída de caixa, pois a Companhia avalia a aquisição de financiamentos para cumprir tais compromissos.\n\n| | Consolidado | |\n| --- | --- | --- |\n| Descrição | 31.12.25 | 31.12.24 |\n| 2025 | - | 1.960.910 |\n| 2026 | 1.297.521 | 2.517.365 |\n| 2027 | 978.011 | 5.910.751 |\n| 2028 | 836.170 | 5.284.514 |\n| 2029 | 2.344.423 | 3.691.292 |\n| Após 2029 | 5.419.765 | 1.088.322 |\n| | 10.875.890 | 20.453.154 |\n\n39.2 Cartas de crédito\n\nSegue posição das cartas de crédito em utilização pela Companhia, para os seguintes fins:\n\n| | Consolidado | | | |\n| --- | --- | --- | --- | --- |\n| | 31.12.25 | | 31.12.24 | |\n| Descrição | R$ | US$ | R$ | US$ |\n| Depósitos em garantia, reservas para manutenção e outros | 50.816 | 9.235 | 2.379.135 | 384.209 |\n| Fianças bancárias | - | - | 7.005 | - |\n| | 50.816 | 9.235 | 2.386.140 | 384.209 |\n\n40. EVENTOS SUBSEQUENTES\n\nApós 31 de dezembro de 2025, a Companhia avançou nas etapas previstas no Plano de Reestruturação conduzido no âmbito do *Chapter 11*, com os seguintes eventos relevantes:\n\nEm 6 de janeiro de 2026, foi homologada a oferta pública destinada à capitalização obrigatória das *Senior Notes 1L e 2L*, etapa central do Plano. Esta operação envolveu a conversão dos créditos detidos pelos investidores em capital da Companhia, resultando em aumento de capital de R$7,4 bilhões.",
+   "cost_usd": "0.00064250208",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 1284
+  },
+  {
+   "method": "to_markdown",
+   "page": 66,
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": "**AZUL S.A.**\n**Notas explicativas**\n31 de dezembro de 2025\n(Em milhares de reais – R$, exceto quando indicado de outra maneira)\n\nEm 12 de janeiro de 2026 a totalidade das ações preferenciais foi convertida em ações ordinárias, na razão de 75 ações ordinárias para cada ação preferencial, passando o capital social a ser representado exclusivamente por ações ordinárias.\n\nEm 14 de janeiro de 2026, foi homologado o aumento de capital de R$1,2 bilhão decorrente do exercício dos bônus de subscrição distribuídos gratuitamente na oferta mencionada acima. Esse exercício ampliou a base de capital e ajustou a estrutura acionária para refletir as condições acordadas com os credores no Plano.\n\nEm 19 de janeiro de 2026, foi concluída a conversão obrigatória das debêntures conversíveis, conforme deliberado pelos debenturistas. Essa conversão resultou em aumento de capital de R$1,0 bilhão.\n\nDe 23 de janeiro a 6 de fevereiro de 2026, a Companhia lançou, precificou e concluiu a oferta privada de títulos de dívida seniores (“*Exit Financing*”), captando US$1,4 bilhão. Os recursos foram integralmente utilizados para liquidar o financiamento DIP e prover liquidez para a execução final do Plano.\n\nEm 11 de fevereiro de 2026, o Tribunal do CADE aprovou o investimento da *United Airlines*, no montante de US$ 100 milhões, viabilizando a participação da investidora na oferta pública de novos recursos (“*Equity Rights Offering – ERO*”).\n\nEm 18 de fevereiro de 2026, foi concluído o Procedimento de Alocação da *ERO*, resultando em aumento de capital de R$5,0 bilhões, destinado tanto à entrada de novos recursos quanto à capitalização facultativa do financiamento DIP. A Companhia aprovou e concluiu o grupamento de ações na proporção de 75 ações para 1, sem alteração do capital social, de forma que todas as quantidades de ações informadas após essa data já refletem os efeitos do grupamento\n\nA Companhia celebrou aditamentos a acordos de investimento com *American Airlines e United Airlines*, prevendo aportes adicionais de até US$200 milhões, além de US$100 milhões de determinados credores existentes. Foram ainda celebrados instrumentos de bônus de subscrição adicionais que, se exercidos, poderão gerar aportes complementares de até US$25 milhões.\n\nEm 19 de fevereiro de 2026, o Conselho de Administração aprovou a emissão de três séries de bônus de subscrição previstas no Plano, direcionadas à *American Airlines*, credores quirografários e à *United Airlines* e determinados credores. Se integralmente exercidos, poderão gerar diluição potencial de até 12,5% aos acionistas que não exercerem direito de preferência. Na mesma data, foram eleitos, sob condição suspensiva, os membros do Comitê Estratégico previsto no Plano, cuja atuação será voltada à supervisão da estratégia e implementação pós-reorganização.\n\nEm 20 de fevereiro de 2026, a Companhia concluiu sua saída formal do processo de *Chapter 11*, após a verificação das condições previstas no Plano. A Azul emergiu com redução de dívidas financeiras e obrigações de arrendamento, melhora substancial da liquidez e alavancagem e estrutura de capital reorganizada. Na mesma data, o capital social consolidado passou a R$21,8 bilhões.",
+   "cost_usd": "0.00077070708",
+   "cost_basis": "reported",
+   "input_tokens": 2964,
+   "output_tokens": 1654
+  },
+  {
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 28,
+      "quote": "| Senior notes – 2026 | 7,3% | 7,8% | jun/26 | 196.241 | - | - | - | - | - | 12.815 | (22.119) | - | 648 | 187.585 |",
+      "instrument": "Senior notes – 2026",
+      "lender": null,
+      "stated_rate": "7,3%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "187.585"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 28,
+      "quote": "| Senior notes – 2028 | 11,9% | 13,3% | ago/28 | 6.196.281 | - | - | - | - | (555) | 56.727 | (307.514) | (5.929.442) | 3.762 | 19.259 |",
+      "instrument": "Senior notes – 2028",
+      "lender": null,
+      "stated_rate": "11,9%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "19.259"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 28,
+      "quote": "| Senior notes – 2029 | 11,5% | 11,5% | mai/29 | 1.533.659 | - | - | - | - | (815) | 15.635 | (75.894) | (1.443.339) | - | 29.246 |",
+      "instrument": "Senior notes – 2029",
+      "lender": null,
+      "stated_rate": "11,5%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "29.246"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 28,
+      "quote": "| Senior notes – 2030 | 10,9% | 10,9% | mai/30 | 3.649.185 | - | - | - | - | (5.096) | 46.605 | (188.650) | (3.309.622) | - | 192.422 |",
+      "instrument": "Senior notes – 2030",
+      "lender": null,
+      "stated_rate": "10,9%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "192.422"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 28,
+      "quote": "| Senior notes 1L – 2028 (a) | 11,9% | 11,9% | ago/28 | - | 396.779 | - | - | (177.843) | (182.960) | 639.724 | (411.731) | 6.084.736 | - | 6.348.705 |",
+      "instrument": "Senior notes 1L – 2028 (a)",
+      "lender": null,
+      "stated_rate": "11,9%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "6.348.705"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 28,
+      "quote": "| Senior notes 2L – 2029 | 11,5% | 11,5% | mai/29 | - | 26.854 | - | (489.310) | (40.281) | (48.685) | 104.196 | (62.713) | 1.443.339 | - | 933.400 |",
+      "instrument": "Senior notes 2L – 2029",
+      "lender": null,
+      "stated_rate": "11,5%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "933.400"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 28,
+      "quote": "| Senior notes 2L – 2030 | 10,9% | 10,9% | mai/30 | - | 58.290 | - | (1.123.740) | (87.443) | (105.702) | 226.289 | (143.940) | 3.309.622 | - | 2.133.376 |",
+      "instrument": "Senior notes 2L – 2030",
+      "lender": null,
+      "stated_rate": "10,9%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.133.376"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 28,
+      "quote": "| DIP – 2026 | 15,0% | 23,1% (b) | fev/26 | - | 9.390.624 | - | - | - | (588.089) | 589.039 | (95.266) | - | 298.553 | 9.594.861 |",
+      "instrument": "DIP – 2026",
+      "lender": null,
+      "stated_rate": "15,0%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "9.594.861"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 28,
+      "quote": "| Aeronaves, motores e outros | Sofr 1M + 4,6% | 8,5% | mai/26 | 729.110 | - | - | - | - | (45.768) | 43.311 | (80.289) | - | - | 646.364 |",
+      "instrument": "Aeronaves, motores e outros",
+      "lender": null,
+      "stated_rate": "Sofr 1M + 4,6%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "646.364"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 28,
+      "quote": "|  | Sofr 3M + 2,6% | 10,0% | dez/27 | 116.145 | 284.671 | - | - | (137.561) | (42.547) | 17.131 | (22.620) | - | 5.111 | 220.330 |",
+      "instrument": "Aeronaves, motores e outros",
+      "lender": null,
+      "stated_rate": "Sofr 3M + 2,6%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "220.330"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 28,
+      "quote": "|  | 4,7% | 4,7% | jun/25 | 145.822 | - | - | - | (101.323) | 10.576 | 7.626 | (21.500) | (29.985) | 478 | 11.694 |",
+      "instrument": "Aeronaves, motores e outros",
+      "lender": null,
+      "stated_rate": "4,7%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "11.694"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 28,
+      "quote": "| Cartas de crédito executadas (d) | - | - | - | - | 1.291.133 | 102.757 | - | - | - | - | (17.784) | - | - | 1.376.106 |",
+      "instrument": "Cartas de crédito executadas (d)",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.376.106"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 28,
+      "quote": "| Debêntures (a) | CDI + 4,0% | 18,8% | fev/31 | 841.858 | - | - | - | (210.379) | (104.684) | 134.564 | - | (9.635) | 6.749 | 658.473 |",
+      "instrument": "Debêntures (a)",
+      "lender": null,
+      "stated_rate": "CDI + 4,0%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "658.473"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 28,
+      "quote": "| Cartas de crédito executadas (d) | - | - | - | - | 704.757 | - | - | (35.215) | - | - | - | - | - | 669.542 |",
+      "instrument": "Cartas de crédito executadas (d)",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "669.542"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 38,
+      "quote": "| Debêntures | 12,3% | 12,3% | out/28 | 1.182.368 | 84.884 | (1.006.544) | (351.581) | (188.780) | 405.207 | 22.097 | 249.715 | 397.366 |",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "12,3%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "397.366"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "maturity_buckets": [
+     {
+      "page": 30,
+      "quote": "| 2026 | 13.783.259 | 1.211.585 |",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "13.783.259"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 30,
+      "quote": "| 2027 | 187.397 | 160.172 |",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "187.397"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 30,
+      "quote": "| 2028 | 5.880.851 | 6.267.806 |",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "5.880.851"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 30,
+      "quote": "| 2029 | 970.121 | 1.520.407 |",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "970.121"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 30,
+      "quote": "| Após 2029 | 2.237.976 | 3.614.248 |",
+      "period_label": "Após 2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": true,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "2.237.976"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "| 2026 | 88.996 | - |",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "88.996"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "| 2028 | 308.370 | 1.058.047 |",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "308.370"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 63,
+      "quote": "| Empréstimos e financiamentos | 23.059.604 | 27.492.023 | 13.811.356 | 13.470.438 | 210.229 |",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "13.811.356"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 63,
+      "quote": "| Empréstimos e financiamentos | 23.059.604 | 27.492.023 | 13.811.356 | 13.470.438 | 210.229 |",
+      "period_label": "De 2 a 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "13.470.438"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 63,
+      "quote": "| Empréstimos e financiamentos | 23.059.604 | 27.492.023 | 13.811.356 | 13.470.438 | 210.229 |",
+      "period_label": "Acima de 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "210.229"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 63,
+      "quote": "| Instrumentos de dívida conversíveis | 397.366 | 856.189 | 88.996 | 767.193 | - |",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "88.996"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 63,
+      "quote": "| Instrumentos de dívida conversíveis | 397.366 | 856.189 | 88.996 | 767.193 | - |",
+      "period_label": "De 2 a 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "767.193"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "covenants": [
+     {
+      "page": 32,
+      "quote": "| 9° e 10° emissão de debêntures da ALAB | Anual | (i) índice de cobertura do serviço da dívida ajustado (ICSD) igual ou superior a 1,2; (ii) alavancagem financeira menor ou igual a 6,5 em 2023; 5,0 em 2024 e 2025; e 4,5 a partir de 2026. | Waiver |",
+      "metric": "other",
+      "metric_as_written": "índice de cobertura do serviço da dívida ajustado (ICSD)",
+      "comparator": ">=",
+      "threshold": "1,2",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "annual",
+      "instrument": "9° e 10° emissão de debêntures da ALAB",
+      "compliance_status": "waived"
+     },
+     {
+      "page": 32,
+      "quote": "| 9° e 10° emissão de debêntures da ALAB | Anual | (i) índice de cobertura do serviço da dívida ajustado (ICSD) igual ou superior a 1,2; (ii) alavancagem financeira menor ou igual a 6,5 em 2023; 5,0 em 2024 e 2025; e 4,5 a partir de 2026. | Waiver |",
+      "metric": "other",
+      "metric_as_written": "alavancagem financeira",
+      "comparator": "<=",
+      "threshold": "5,0",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "annual",
+      "instrument": "9° e 10° emissão de debêntures da ALAB",
+      "compliance_status": "waived"
+     },
+     {
+      "page": 32,
+      "quote": "| Aeronave, motores e outros | Trimestral | (i) O saldo total de caixa no último dia do trimestre não seja inferior a R$1 bilhão. | Atingido |",
+      "metric": "cash",
+      "metric_as_written": "saldo total de caixa",
+      "comparator": ">=",
+      "threshold": "1",
+      "current_level": null,
+      "level_unit": "reais",
+      "unit": "billion",
+      "unit_as_written": "bilhão",
+      "test_frequency": "quarterly",
+      "instrument": "Aeronave, motores e outros",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 32,
+      "quote": "|  | Anual | (ii) Alavancagem: igual ou menor a 5,50, sendo o referido Índice obtido por dívida líquida / EBITDA no último dia do exercício. | Não atingido |",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Alavancagem: igual ou menor a 5,50, sendo o referido Índice obtido por dívida líquida / EBITDA",
+      "comparator": "<=",
+      "threshold": "5,50",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "annual",
+      "instrument": "Aeronave, motores e outros",
+      "compliance_status": "breached"
+     },
+     {
+      "page": 32,
+      "quote": "| Senior notes 1L e 2L | Trimestral | (i) Liquidez Imediata superior a R$ 350 milhões em 31 de março de 2025; (ii) Liquidez Imediata superior a R$ 500 milhões a partir de 30 de junho de 2025. | Atingido |",
+      "metric": "other",
+      "metric_as_written": "Liquidez Imediata",
+      "comparator": ">",
+      "threshold": "500",
+      "current_level": null,
+      "level_unit": "reais",
+      "unit": "million",
+      "unit_as_written": "milhões",
+      "test_frequency": "quarterly",
+      "instrument": "Senior notes 1L e 2L",
+      "compliance_status": "complied"
+     }
+    ]
+   },
+   "cost_usd": "0.00325437354",
+   "cost_basis": "reported",
+   "input_tokens": 16356,
+   "output_tokens": 6989
+  },
+  {
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "error": null,
+   "value": {
+    "debt_lines": [],
+    "maturity_buckets": [],
+    "covenants": [
+     {
+      "page": 32,
+      "quote": "Aeronave, motores e outros | Trimestral | (i) O saldo total de caixa no último dia do trimestre não seja inferior a R$1 bilhão. | Atingido",
+      "metric": "cash",
+      "metric_as_written": "saldo total de caixa",
+      "comparator": ">=",
+      "threshold": "1",
+      "current_level": null,
+      "level_unit": "reais",
+      "unit": "billion",
+      "unit_as_written": "bilhão",
+      "test_frequency": "quarterly",
+      "instrument": "Aeronave, motores e outros",
+      "compliance_status": "complied"
+     }
+    ]
+   },
+   "cost_usd": "0.00041102622",
+   "cost_basis": "reported",
+   "input_tokens": 16601,
+   "output_tokens": 1022
+  }
+ ]
+}

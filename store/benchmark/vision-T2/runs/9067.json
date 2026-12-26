@@ -1,0 +1,706 @@
+{
+ "run_id": "9067-20261226T172640Z-e1bb5c17",
+ "cd_cvm": 9067,
+ "id_doc": 155470,
+ "model": "mistralai/mistral-5-flash",
+ "reader": "vision",
+ "vision_model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+vision-mistralai/mistral-5-flash+effort-low",
+ "started_at": "2026-12-26T17:26:40Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "26": "b30254131e97ee4784ead9ed4e9cd5f35f8c41481eb88cae0eb24d35593dd58a",
+  "27": "fe0f304d25b350b571bd2d0e5583a2203ff437c725c4c3ec99820b28b760d28e",
+  "32": "546a6882e0adbdcf3812e88059d55c3d0d916f9e3f7782097094114a524e16a0",
+  "33": "016b1c69ab814c1d17581253b970705a88acc4a7f7aec084910b4418eeae4fe6",
+  "34": "5ba0c5047a66e10f830db97083c90453a3a50aa9ed7fd2d46787809707637d05",
+  "44": "8a084a0e40c644fecfe34256c0aad0cf9d2e69d1c0f39c0b35756748329b7576",
+  "45": "764324597f152ffd4f447f8558fdbc8dfc8ab3f4a62cceda307bf5328cb21a58",
+  "50": "d6acd5f1f1fd678005706586d485afeb597d623feaed156f12695e399690ab02",
+  "51": "7146e4988f484225ac85c97c6dcc0ba99d99bd97388508e7c62d45a4df4d72bb",
+  "64": "1842ef7d9e6cf954f7befd78781d212900f95572183d3ad8a2c2bdd4951942f1",
+  "65": "b9f9bece4d42b9c5135b28d3e4a1becf3ad0a9002b8a2cb1b0ad8d6c8bd3501a",
+  "66": "9bf8b6632ad33dffc3ecd700cfdc872118aa300a22de17271ef980f3fe990f53",
+  "67": "e47ff14716568f711d3f355515f8f610f9634a6611d1e50791e7fd0a5951b9da",
+  "68": "378a2fe167cafe32bc6c337a57b2b7905df74151bac60bd632ee9428dd2f5dd3",
+  "69": "55316312096f3b4234704e78e3fa4c1d911a27031a35b0a7d576777bd192ed23"
+ },
+ "calls": [
+  {
+   "method": "to_markdown",
+   "page": 26,
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": "Notas explicativas às demonstrações financeiras  \n31 de dezembro de 2025 e 2024  \n(Em milhares de reais, exceto onde especificamente indicado de outra forma)\n\ncaixa futuros. O valor justo dos contratos para fixation de preços de bunker de petróleo é obtido com base nas cotações do índice Platts.\nOs valores justos estimados dos empréstimos e financiamentos, são apresentados a seguir:\n\n|  | Curva de desconto / Metodologia | Consolidado |  |\n|---|---|---|---|\n|  |  | 31/12/2025 | 31/12/2024 |\n| Cotados no mercado secundário |  |  |  |\n| Em moeda estrangeira |  |  |  |\n| *Bonds* | Mercado secundário | 36.655.663 | 48.734.909 |\n| Estimados ao valor presente |  |  |  |\n| Em moeda estrangeira |  |  |  |\n| Créditos de exportação (“Pré-pagamento de exportação”) | *SOFR* | 18.404.795 | 22.740.891 |\n| Financiamento de ativos | *SOFR* | 277.172 | 422.115 |\n| ECA - Export Credit Agency | *SOFR* | 1.979.202 | 864.202 |\n| IFC - International Finance Corporation | *SOFR* | 5.442.675 | 6.261.715 |\n| Panda Bonds - CNY | *Fixed* | 1.964.329 | 951.125 |\n| Em moeda nacional |  |  |  |\n| BNDES – TJLP | DI 1 | 95.167 | 171.109 |\n| BNDES – TLP | DI 1 | 4.193.766 | 3.275.012 |\n| BNDES – TR | DI 1 | 90.356 | 33.466 |\n| BNDES – Selic | DI 1 | 547.000 | 645.139 |\n| BNDES – UMBNDES | DI 2 | 253.500 | 106.966 |\n| Financiamento de ativos | DI 1 | 49.911 | 60.566 |\n| Debêntures | DI 1/IPCA | 10.873.596 | 12.002.992 |\n| NCE (“Notas de Crédito à Exportação”) | DI 1 | 105.865 | 108.308 |\n| NCR (“Nota de Crédito Rural”) | DI 1 | 5.520.478 | 2.424.457 |\n| CPR (\"Cédula de produto rural\") | DI 1 | 1.472.697 |  |\n| ECO INVEST - Crédito Agroindustrial | DI 1 | 334.422 |  |\n|  |  | **88.260.594** | **98.802.972** |\n\nOs valores contábeis dos empréstimos e financiamentos estão divulgados na nota 18.\n\nA Administração da Suzano considera que para os demais ativos e passivos financeiros mensurados ao custo amortizado, os seus valores contábeis se aproximam dos seus valores justos e por isso não está sendo apresentada a informação dos seus valores justos.\n\n**4.2 Administração de risco de liquidez**\n\nA Suzano tem como objetivo manter uma posição robusta em caixa e aplicações financeiras de forma a fazer frente aos seus compromissos financeiros e operacionais. O montante mantido em caixa tem como objetivo cumprir com os desembolsos previstos no curso normal de suas operações, enquanto o excedente é investido, em geral, em aplicações financeiras de alta liquidez contratadas junto às instituições financeiras com alto grau de investimento de acordo com a Política de Gestão de Caixa.",
+   "cost_usd": "0.00061404156",
+   "cost_basis": "reported",
+   "input_tokens": 2441,
+   "output_tokens": 1730
+  },
+  {
+   "method": "to_markdown",
+   "page": 27,
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": "Notas explicativas às demonstrações financeiras  \n31 de dezembro de 2025 e 2024  \n(Em milhares de reais, exceto onde especificamente indicado de outra forma)\n\nO monitoramento da posição de caixa é acompanhado pela Administração da Suzano, por meio de relatórios gerenciais e participação em reuniões de desempenho com frequência determinada. Durante o exercício findo em 31 de dezembro de 2025, a variação na posição de caixa e aplicações financeiras foi dentro do esperado, sendo que o caixa consolidado gerado na operação foi utilizado em sua maior parte para investimentos e pagamentos de juros e amortizações.\n\nTodos os instrumentos financeiros derivativos foram contratados em mercado de balcão e não necessitam de depósito de margens de garantia.\n\nOs vencimentos contratuais remanescentes dos passiva financeiros são apresentados na data do balanço.\n\nOs valores apresentados a seguir, representam os fluxos de caixa não descontados e incluem pagamentos de juros e variação cambial, portanto, não podem ser reconciliados com os valores divulgadas no balanço patrimonial.\n\n31/12/2025\n\n| Consolidado | Valor contábil | Valor futuro | Até 1 ano | 1 - 2 anos | 2 - 5 anos | Mais que 5 anos |\n|---|---:|---:|---:|---:|---:|---:|\n| Passivos |  |  |  |  |  |  |\n| Fornecedores | 5.141.386 | 5.141.386 | 5.141.386 |  |  |  |\n| Empréstimo, financiamentos e debêntures | 94.801.257 | 136.586.565 | 5.690.098 | 16.894.643 | 46.428.491 | 67.573.333 |\n| Contas a pagar de arrendamento | 6.933.258 | 13.284.598 | 2.762.742 | 1.237.189 | 3.162.345 | 6.122.322 |\n| Contas a pagar de aquisição de ativos e controladas | 94.840 | 115.108 | 19.904 | 18.993 | 76.211 |  |\n| Instrumentos financeiros derivativos | 9.341.349 | 13.741.567 | 1.139.273 | 849.920 | 3.815.705 | 7.936.669 |\n| Juros sobre capital próprio e dividendos a pagar | 2.732.272 | 2.732.272 | 1.838.389 | 446.941 | 446.942 |  |\n| Outros passiva | 141.884 | 141.884 | 49.554 | 92.330 |  |  |\n|  | 119.186.246 | 171.743.380 | 16.641.346 | 19.540.016 | 53.929.694 | 81.632.324 |\n\n31/12/2024\n\n| Consolidado | Valor contábil | Valor futuro | Até 1 ano | 1 - 2 anos | 2 - 5 anos | Mais que 5 anos |\n|---|---:|---:|---:|---:|---:|---:|\n| Passivos |  |  |  |  |  |  |\n| Fornecedores | 6.033.285 | 6.033.285 | 6.033.285 |  |  |  |\n| Empréstimo, financiamentos e debêntures | 101.435.531 | 142.028.543 | 13.599.011 | 14.235.170 | 50.858.667 | 63.335.695 |\n| Contas a pagar de arrendamento | 6.977.064 | 12.103.443 | 1.303.537 | 1.177.887 | 3.096.640 | 6.525.379 |\n| Contas a pagar de aquisição de ativos e controladas | 120.490 | 146.082 | 23.425 | 22.400 | 100.257 |  |\n| Instrumentos financeiros derivativos | 10.454.820 | 13.878.150 | 1.676.180 | 957.540 | 1.489.357 | 9.755.073 |\n| Juros sobre capital próprio e dividendos a pagar | 2.129.278 | 2.129.278 | 2.129.278 |  |  |  |\n| Outros passiva | 143.330 | 143.330 | 60.892 | 82.438 |  |  |\n|  | 127.293.798 | 176.462.111 | 24.825.608 | 16.475.435 | 55.544.921 | 79.616.147 |\n\n### 4.3 Administração de riscos de crédito\n\nEstá relacionado à possibilidade do não cumprimento do compromisso da contraparte em uma transação. O risco de crédito é administrado corporativamente e decorre de equivalentes de caixa, aplicações financeiras, instrumentos financeiros derivativos, depósitos em bancos, Certificados de Depósitos Bancários (“CDB”), box de renda fixa, operações compromissadas, cartas de crédito (“Letters of Credit – LC”), seguradoras, prazo para recebimento de clientes, adiantamentos à fornecedores para novos projetos, entre outros.\n\n### 4.3.1 Contas a receber de clientes\n\nA Suzano possui políticas comerciais e de crédito que visam mitigar eventuais riscos decorrentes da inadimplência de seus clientes, principalmente, por meio da contratação de apólices de seguro de crédito, garantias bancárias fornecidas por bancos de primeira linha e garantias reais avaliadas de acordo com a liquidez. Ademais, a carteira de clientes é objeto de análise de crédito interna que visa",
+   "cost_usd": "0.00081410076",
+   "cost_basis": "reported",
+   "input_tokens": 2441,
+   "output_tokens": 2572
+  },
+  {
+   "method": "to_markdown",
+   "page": 32,
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": "Notas explicativas às demonstrações financeiras  \n31 de dezembro de 2025 e 2024  \n(Em milhares de reais, exceto onde especificamente indicado de outra forma)\n\nA tabela a seguir apresenta os possíveis impactos, assumindo estes cenários:\n\n| | | | Consolidado |\n|---|---|---|---|\n| | | | 31/12/2025 |\n| | | | Efeito no resultado |\n| | Provável<br>(valor base) | Possível<br>25% | Remoto 50% |\n| Dólar/Real | | | |\n| Instrumentos financeiros derivativos | | | |\n| Derivativos opções | 979.705 | (5.707.051) | (13.025.130) |\n| Derivativos swaps | (851.428) | (3.164.776) | (6.396.550) |\n| Derivativos NDF | 24.355 | (121.626) | (243.252) |\n| Derivativos embutido | 112.058 | (177.738) | (355.477) |\n| Derivativos commodity | (34.379) | (9.503) | (18.280) |\n\n**4.4.2 Administração de risco de taxas de juros**\n\nAs oscilações das taxas de juros podem implicar em efeitos de aumento ou redução do custo sobre os novos financiamentos e operações já contratadas.\n\nA Suzano busca constantemente alternativas para a utilização de instrumentos financeiros a fim de evitar impactos negativos em seu fluxo de caixa devido às oscilações de taxas de juros no Brasil ou no exterior.\n\n**4.4.2.1 Análise de sensibilidade – exposição a taxas de juros – exceto instrumentos financeiros derivativos**\n\nPara a análise de risco do mercado, a Suzano utiliza cenários para avaliar a sensibilidade das variações das operações impactadas pelas taxas Certificado de Depósito Interbancário (“CDI”), a Taxa de Juros de Longo Prazo (“TJLP”), a Taxa de Longo Prazo (“TLP”), a Taxa Sistema Especial de Liquidação e Custódia (“SELIC”) e *SOFR* e que podem gerar impacto no resultado.\n\nO cenário provável representa os valores já contabilizados, pois refletem a melhor estimativa da Administração.\n\nEsta análise pressupõe que todas as outras variáveis, em particular as taxas de câmbio, permanecem constantes. As demais análises consideraram cenários desfavoráveis da exposição de juros de em 25% e 50% antes dos impostos.",
+   "cost_usd": "0.00056818476",
+   "cost_basis": "reported",
+   "input_tokens": 2441,
+   "output_tokens": 1537
+  },
+  {
+   "method": "to_markdown",
+   "page": 33,
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": "Notas explicativos às demonstrações financeiras  \n31 de dezembro de 2025 e 2024  \n(Em milhares de reais, exceto onde especificamente indicado de outra forma)\n\nA tabela a seguir apresenta os possíveis impactos, assumindo estes cenários:\n\n| | | Consolidado | |\n|---|---|---|---|\n| | | 31/12/2025 | |\n| | | Efeito no resultado | |\n| | Provável (valor base) | Possível (25%) | Remoto (50%) |\n| **CDI/SELIC** | | | |\n| Caixa e equivalentes de caixa | 3.204.403 | (119.364) | (238.728) |\n| Aplicações financeiras | 7.917.258 | (294.918) | (589.836) |\n| Empréstimos e financiamentos | 8.825.045 | (328.733) | (657.466) |\n| **TJLP** | | | |\n| Empréstimos e financiamentos | 101.302 | (2.297) | (4.594) |\n| *SOFR* | | | |\n| Empréstimos e financiamentos | 25.195.489 | (243.766) | (487.533) |\n\n**4.4.2.2 Análise de sensibilidade – exposição a taxas de juros de instrumentos financeiros derivativos**\n\nEstas análises consideraram os cenários desfavoráveis da taxa de juros de mercado com variação de 25% e 50%.  \nEsta análise pressupõe que todas as outras variáveis permanecem constantes.\n\nA tabela a seguir apresenta os possíveis impactos, assumindo estes cenários:\n\n| | | Consolidado | |\n|---|---|---|---|\n| | | 31/12/2025 | |\n| | | Efeito no resultado | |\n| | Provável (valor base) | Possível (25%) | Remoto (50%) |\n| **CDI** | | | |\n| Instrumentos financeiros derivativos | | | |\n| Passivo | | | |\n| Derivativos opções | 979.705 | (654.459) | (1.256.399) |\n| Derivativos swaps | (851.428) | (646.114) | (1.188.904) |\n| *SOFR* | | | |\n| Instrumentos financeiros derivativos | | | |\n| Passivo | | | |\n| Derivativos swaps | (851.428) | (130.162) | (253.566) |\n\n**4.4.2.3 Análise de sensibilidade para mudanças no índice de preços ao consumidor da economia norte-americana**\n\nPara a mensuração do cenário provável, foi considerado o índice de preços ao consumidor da economia norte-americana (“*United States Consumer Price Index - US-CPI*”) em 31 de dezembro de 2025. O",
+   "cost_usd": "0.00058149036",
+   "cost_basis": "reported",
+   "input_tokens": 2441,
+   "output_tokens": 1593
+  },
+  {
+   "method": "to_markdown",
+   "page": 34,
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": "Notas explicativas às démonstrações financeiras  \n31 de dezembro de 2025 e 2024  \n(Em milhares de reais, exceto onde especificamente indicado de outra forma)\n\ncenário provável foi extrapolado considerando uma desvalorização de 25% e 50% no *US-CPI* para definição dos cenários possível e remoto, respectivamente.  \nA tabela a seguir apresenta os possíveis impactos, assumindo estes cenários em valores absolutos:\n\n| | | Consolidado | |\n|---|---|---|---|\n| | | 31/12/2025 | |\n| | | | Efeito no resultado |\n| | Provável (valor base) | Possível (25%) | Remoto (50%) |\n| Derivativo embutido em compromisso de compra de madeira em pé, proveniente de contrato de parceria florestal | 112.058 | (27.632) | (58.468) |\n\n**4.4.3 Administração de risco de preço de *commodities***\n\nA Suzano está exposta principalmente ao preço de venda da celulose e a preços de *commodities* no mercado internacional. A dinâmica de abertura e fechamento de capacidades de produção no mercado global, demanda e as condições macroeconômicas podem impactar os resultados operacionais da Suzano.\n\nA Suzano possui equipe especializada que monitora o preço da celulose de fibra curta e analisa as tendências futuras, ajustando as projeções que visam auxiliar na tomada de medidas preventiva para conduzir de maneira adequada os distintos cenários. Não existe mercado financeiro com liquidez para mitigar suficientemente o risco de parte relevante das operações da Suzano. As operações de proteção de preço da celulose de fibra curta disponíveis no mercado têm baixa liquidez e volume e grande distorção na formação do preço.\n\nA Suzano também está exposta ao preço internacional do petróleo, refletido nos custos logísticos de comercialização para o mercado externo e indiretamente nos custos de outros suprimentos e contratos de logística e serviços. Neste caso, a Suzano avalia a contratação de instrumentos financeiros derivativos para mitigar o risco de variação de preço no seu resultado.\n\n**4.5 Instrumentos financeiros derivativos**\n\nA Suzano determina o valor justo dos contratos de derivativos, o qual pode divergir dos valores realizados em caso de liquidação antecipada por conta dos *spreads* bancários e fatores de mercado no momento da cotação. Os valores apresentados pela Suzano baseiam-se em uma estimativa utilizando fatores de mercado e utilizam dados fornecidos por terceiros, mensurados internamente e confrontados com cálculos realizados pelas contrapartes.\n\nO valor justo não representa a obrigação de desembolso imediato ou recebimento de caixa, uma vez que tal efeito somente ocorreu nas datas de verificação contratual ou de vencimento de cada operação, quando será apurado o resultado conforme o caso e as condições de mercado nas referida datas.\n\nPara cada um dos instrumentos, descreve-se a seguir um resumo do procedimento utilizado para a obtenção dos valores justos:\n\n(i) *Swap*: o valor futuro da ponta ativa e da ponta passiva é estimado pelos fluxos de caixa projetados pela taxa de juros de mercado da moeda em que a ponta do *swap* é denominada. O valor presente na ponta denominada em US$ é mensurado por meio do desconto utilizando a curva do cupom cambial (a remuneração, em Dólares dos Estados Unidos da América, dos Reais investidos no Brasil) e no caso da ponta denominada em reais,",
+   "cost_usd": "0.00077560956",
+   "cost_basis": "reported",
+   "input_tokens": 2441,
+   "output_tokens": 2410
+  },
+  {
+   "method": "to_markdown",
+   "page": 44,
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": "Notas explicativas às démonstrações financeiras  \n31 de dezembro de 2025 e 2024  \n(Em milhares de reais, exceto onde especificamente indicado de outra forma)\n\n**4.8.2 Cumprimento de cláusulas contratuais relacionadas à sustentabilidade em títulos de dívida e empréstimos sustentáveis (Sustainability Linked Bonds – “SLB” e Sustainability Linked Loans – “SLL”)**\n\nA Suzano emitiu títulos de dívida e empréstimos atre­lados a metas de performance de sustentabilidade (“Sustainability Performance Targets – SPT”) relacionadas com a redução da intensidade de nossas emissões de gases do efeito estufa, redução da intensidade da captura de água para utilização em processos industriais, implementação de corredores ecológicos conectando áreas de vegetação nativa e o aumento do percentual de mulheres em cargos de liderança. O não atingimento dessas metas pode gerar incremento futuro no custo das referida dívidas, enquanto que o atingimento pode gerar uma redução de custo nos SLL’s, conforme previsto nos respectivos contratos.\n\nA Suzano realizou emissões de títulos baseados nos SLB Principles, ampliando ao longo do tempo o escopo das metas vinculadas a esses instrumentos, que passaram a contemplar, além de objetivos ambientais, metas sociais, incluindo diversidade, equidade e inclusão. As metas estabelecidas e seus respectivos impactos financeiros nos instrumentos classificados como SLBs estão detalhados nos prospectos públicos de cada operação.\n\nAdicionalmente, a Suzano contratou Sustainability-Linked Loans (SLLs) junto a instituições financeiras e sindicatos de bancos comerciais, em conformidade com as diretrizes dos SLL Principles, reforçando a integração de critérios de sustentabilidade em sua estratégia de financiamento.\n\n**4.8.3 Gestão de riscos climáticos**\n\nA Suzano possui uma estrutura dedicada à gestão de riscos corporativos, incluindo os riscos relacionados às mudanças climáticas, com methodologies, ferramentas e processos próprios que visam garantir a identificação, a avaliação e o tratamento dos seus principais riscos. Tal estrutura, por meio da sua sistemática de gestão, permite o monitoramento contínuo dos riscos e seus eventuais impactos, a identificação das variáveis envolvidas e o acompanhamento de medidas mitigatórias, que visam reduzir as exposições identificadas.\n\nA avaliação da Suzano sobre os potenciais impactos físicos das mudanças climáticas, bem como decorrentes da transição para uma economia de baixo carbono é efetuada de forma contínua e seguirá evoluindo.\n\n**4.8.4 Oportunidades atreladas às mudanças climáticas e à estratégia de sustentabilidade**\n\n**4.8.4.1 Títulos com clausulas relacionadas a sustentabilidade**\n\nConforme divulgado na nota 4.8.2, a Suzano tem emissões de Sustainability Linked Bonds (SLB) e Sustainability Linked Loan (SLL) atre­lados a indicadores de performance ambientais associados a metas de redução de gases do efeito estufa, intensidade da captura de recursos hídricos, biodiversidade e aspectos de diversidade e inclusão, evidenciando o compromisso da Suzano como parte da solução perante a crise climática global e em convergência à implementação de suas metas de longo prazo. Essas captações atre­ladas a metas de sustentabilidade possibilitam taxas de juros diferenciadas.",
+   "cost_usd": "0.00052090236",
+   "cost_basis": "reported",
+   "input_tokens": 2441,
+   "output_tokens": 1338
+  },
+  {
+   "method": "to_markdown",
+   "page": 45,
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": "Notas explicativas às demonstrações financeiras  \n31 de dezembro de 2025 e 2024  \n(Em milhares de reais, exceto onde especificamente indicado de outra forma)\n\n### 4.9 Gestão do capital\n\nO principal objetivo é fortalecer a estrutura de capital da Suzano, buscando manter um nível de alavancagem financeira adequado, além de mitigar os riscos que podem afetar a disponibilidade de capital no desenvolvimento de negócios.\n\nA Suzano monitora constantemente indicadores significativos, tais como o índice consolidado de alavancagem financeira, que é a dívida líquida total dividida pelo Lucro Antes dos Juros, Impostos, Depreciação e Amortização ajustado (“LAJIDA Ajustado”), equivalente ao termo em inglês EBITDA Ajustado (“*Earnings Before Interest, Tax, Depreciation and Amortization Adjusted*”).\n\n### 5 Caixa e equivalentes de caixa\n\n|  |  | Consolidado |  | Controladora |  |\n|---|---|---|---|---|---|\n|  | Taxa média % a.a. | 31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024 |\n| Caixa e bancos (1) | 4,00% | **9.881.604** | 6.597.024 | **173** | 352 |\n| Equivalentes de caixa |  |  |  |  |  |\n| Em moeda nacional |  |  |  |  |  |\n| Depósito a prazo fixo | 101,37% do CDI | **3.231.226** | 2.470.772 | **21.224** | 42.704 |\n| Em moeda estrangeira |  |  |  |  |  |\n| Depósito a prazo fixo (2) | 4,58% | **2.094.024** |  |  |  |\n|  |  | **15.206.854** | **9.067.796** | **21.397** | **43.056** |\n\n(1) Refere-se, substancialmente, a aplicações em moeda estrangeira na modalidade Sweep Account, que é uma conta remunerada, cujo saldo é aplicado e disponibilizado de forma automática e diáriamente.\n\n(2) Refere-se a aplicações na modalidade Time Deposit, com vencimento até 90 dias, que é um depósito bancária remunerado com um período específico de vencimento e está sujeito a um insignificante risco de mudança de valor.",
+   "cost_usd": "0.00053634636",
+   "cost_basis": "reported",
+   "input_tokens": 2441,
+   "output_tokens": 1403
+  },
+  {
+   "method": "to_markdown",
+   "page": 50,
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": "Notas explicativas às demonstrações financeiras  \n31 de dezembro de 2025 e 2024  \n(Em milhares de reais, exceto onde especificamente indicado de outra forma)\n\n|  | Consolidado |\n|---|---:|\n| 2026 | 1.556.466 |\n| 2027 | 297.806 |\n| 2028 | 328.441 |\n| 2029 | 162.888 |\n| 2030 em diante | 156.564 |\n|  | 2.502.165 |\n\n## 10 Adiantamento a Fornecedores\n\n|  | Consolidado |  |\n|---|---:|---:|\n|  | 31/12/2025 | 31/12/2024 |\n| Programa de fomento florestal | 2.788.262 | 2.503.537 |\n| Adiantamentos a fornecedores - outros | 76.818 | 92.133 |\n|  | 2.865.080 | 2.595.670 |\n|  |  |  |\n| **Circulante** | **76.818** | **92.133** |\n| **Não circulante** | **2.788.262** | **2.503.537** |\n\nO programa de fomento florestal consiste em um sistema de parceria incentivada à produção florestal regional, onde produtores independentes plantam eucalipto em suas próprias terras para o fornecimento do produto agrícola madeira à Suzano. A Suzano fornece as mudas de eucalipto, subsídio em insumos, além de adiantamento em dinheiro, não estando estes últimos sujeitos a avaliação pelo valor presente uma vez que serão liquidados em volume de madeira em pé ou cortada. Adicionalmente, a Suzano apoia os produtores por meio de assessoraria técnica em manejo florestal, porém não tem controle conjunto nas decisões efetivamente implementadas. Ao final dos ciclos de produção, a Suzano tem assegurado contratualmente o direito de realizar uma oferta de compra da floresta e/ou da madeira por valores em bases de mercado, entretanto, este direito não impede que os produtores negociem a floresta e/ou madeira com outros participantes do mercado, desde que, os valores incentivados sejam quitados integralmente.\n\n## 11 Partes relacionadas\n\nAs operações comerciais e financeiras da Companhia e suas controladas com acionistas controladores, controladas e empresas pertencentes a Companhia (“Grupo Suzano”) foram efetuadas a preços e condições específicas, bem como as práticas de governança corporativa adotadas e aquelas recomendadas e/ou exigidas pela legislação.\n\nAs transações referem-se basicamente a:\n\nValores ativos: (i) contas a receber pela venda de celulose, papel, *tissue* e outros produtos; (ii) juros sobre capital próprio e dividendos a receber (iii) reembolso de despesas (iv) serviços sociais.\n\nValores passivos: (i) contratos de mútuo; (ii) compra de bens de consumo; (iii) agenciamento de transporte rodoviário; (iv) comissão de agente; (v) serviços portuários; (vi) reembolso de despesas (vii) serviços sociais; (viii) consultoria imobiliária; e (ix) juros sobre capital próprio e dividendos a pagar.\n\nValores no resultado: (i) venda de celulose, papel, *tissue* e outros produtos; (ii) encargos com empréstimos e variação cambial; (iii) agenciamento de transporte rodoviário; (iv) serviços portuários;",
+   "cost_usd": "0.00056770956",
+   "cost_basis": "reported",
+   "input_tokens": 2441,
+   "output_tokens": 1535
+  },
+  {
+   "method": "to_markdown",
+   "page": 51,
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": "Notas explicativas às demonstrações financeiras  \n31 de dezembro de 2025 e 2024  \n(Em milhares de reais, exceto onde especificamente indicado de outra forma)\n\n(v) concessão de fianças e gastos administrativos; (vi) geração e distribuição de energia; (vii) serviços sociais; e (viii) consultoria imobiliária.\n\nNo exercício findo em 31 de dezembro de 2025, não houve alterações relevantes nas condições dos contratos, acordos e transações celebradas, bem como não houve novas contratações, acordos ou transações de naturezas distintas celebradas entre a Companhia e suas partes relacionadas.\n\n**11.1 Saldos patrimoniais e montantes incorridos durante o exercício.**\n\n| | Ativo | | Passivo | | Resultado | |\n|---|---|---|---|---|---|---|\n| | 31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2025 |\n| **Transações com partes relacionadas - Consolidado** | | | | | | |\n| Instituto Ecofuturo - Futuro para o Desenvolvimento Sustentável | 2 | 21 | | | (4.961) | (5.173) |\n| Ibema Companhia Brasileira de Papel (1) | 68.209 | 83.343 | (658) | (1.413) | 189.280 | 211.482 |\n| Bexma Comercial Ltda. | 6 | 150 | | | 3.826 | 5.760 |\n| Ficus Empreendimentos e Participações S.A. | | | (82) | (31) | | |\n| Empreendimentos Imobiliários BVF Ltda. | | | (81) | (30) | | |\n| Empreendimentos imobiliários Imofors Ltda. | | | (161) | (61) | | |\n| Empreendimentos Imobiliários Lenar Ltda. | | | 217 | 135 | | |\n| SPLF Investimentos e Participações Ltda. | | | | | 2.901 | 3.411 |\n| BS Participações S.A. | | | | | 124 | 347 |\n| HiperStream Sistemas e Tecnologia da Informação Ltda. | | | | | 508 | 794 |\n| Naman Capital Ltda. | 333 | | | | 4.758 | 3.477 |\n| Civelec Participações Ltda | 2.895 | 3.860 | | | | |\n| Fundação Arymax | 5 | | | | 13 | 5 |\n| IPLF Holding S.A. | | 1 | | | 5 | 10 |\n| Mabex Representações e Participações Ltda. | | | (16) | (23) | (1.165) | (915) |\n| Woodspin Oy | | 203 | | | 625 | 854 |\n| Polpar S.A. | 2 | | | | | |\n| Administradores | 914 | 61 | | | 1.399 | 538 |\n| Outros acionistas | | | | | | |\n| | 72.366 | 87.639 | (2.732.272) | (2.129.278) | 197.313 | 220.590 |\n| | | | (2.733.053) | (2.130.701) | | |\n| **Transações com controladas diretas e indiretas - Controladora** | | | | | | |\n| Suzano S.A. | 412.145 | 630.387 | (7) | (4) | 310 | (66) |\n| Nemonorte Imóveis e Participações Ltda. | 7 | | | | 186 | 179 |\n| Premesa S.A. | 4.439 | | | | 762 | 795 |\n| | 416.591 | 630.387 | (7) | (4) | 1.258 | 908 |\n| **Ativos com partes relacionadas - Consolidado** | | | | | | |\n| Contas a receber de clientes | 68.209 | 83.343 | | | | |\n| Outros ativos | 4.157 | 4.296 | | | | |\n| **Passivo com partes relacionadas - Consolidado** | | | | | | |\n| Fornecedores | | | (674) | (1.436) | | |\n| Juros sobre capital próprio e dividendos a pagar | | | (2.732.272) | (2.129.278) | | |\n| Outros passiva | | | (107) | 13 | | |\n| | 72.366 | 87.639 | (2.733.053) | (2.130.701) | | |\n| **Ativos com controladas diretas e indiretas - Controladora** | | | | | | |\n| Juros sobre capital próprio e dividendos a receber | 412.145 | 630.366 | | | | |\n| Outros ativos | 4.446 | 21 | (7) | | | |\n| **Passivo com controladas diretas e indiretas- Controladora** | | | | | | |\n| Outros passiva | | | | (4) | | |\n| | 416.591 | 630.387 | (7) | (4) | | |\n\n1) Refere-se, principalmente, a venda de celulose.",
+   "cost_usd": "0.00102508956",
+   "cost_basis": "reported",
+   "input_tokens": 2441,
+   "output_tokens": 3460
+  },
+  {
+   "method": "to_markdown",
+   "page": 64,
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": "Notas explicativas às demonstrações financeiras  \n31 de dezembro de 2025 e 2024  \n(Em milhares de reais, exceto onde especificamente indicado de outra forma)\n\n## 18 Empréstimos, financiamentos e debêntures – consolidado\n\n### 18.1 Abertura por modalidade\n\n| Modalidade | Moeda | Indexador | Encargo médio % a.a. | Circulante 31/12/2025 | Circulante 31/12/2024 | Não circulante 31/12/2025 | Não circulante 31/12/2024 | Consolidado Total 31/12/2025 | Consolidado Total 31/12/2024 |\n|---|---|---|---|---:|---:|---:|---:|---:|---:|\n| Em moeda estrangeira | | | | | | | | | |\n| Bonds | USD | Fixo | 5,00% | 815.478 | 3.229.641 | 42.405.964 | 49.166.804 | 43.221.442 | 52.396.445 |\n| Panda Bonds | CNY | Fixo | 2,70% | 6.785 | 4.224 | 2.039.941 | 1.016.331 | 2.046.726 | 1.020.555 |\n| Créditos de exportação (“Pré-pagamento de exportação”) | USD | SOFR/Fixo | 5,10% | 923.820 | 6.236.806 | 16.901.305 | 16.283.736 | 17.825.125 | 22.520.542 |\n| ECA - Export Credit Agency | USD | SOFR | 5,70% | 17.426 | 7.297 | 1.778.184 | 769.702 | 1.795.610 | 776.999 |\n| Financiamento de ativos | USD | SOFR | 2,90% | 107.159 | 137.300 | 178.526 | 298.252 | 285.685 | 435.552 |\n| IFC - International Finance Corporation (1) | USD | SOFR | 5,20% | (5.485) | (12.051) | 5.182.737 | 5.858.208 | 5.177.252 | 5.846.157 |\n| Outros | | | | 5.516 | 4.210 | | 4.455 | 5.516 | 8.665 |\n| | | | | 1.870.699 | 9.607.427 | 68.486.657 | 73.397.488 | 70.357.356 | 83.004.915 |\n| Em moeda nacional | | | | | | | | | |\n| BNDES | BRL | UMBNDES | 6,60% | 5.794 | 157 | 468.025 | 157.555 | 473.819 | 157.712 |\n| BNDES | BRL | TJLP | 8,60% | 89.150 | 100.556 | 11.802 | 101.587 | 100.952 | 202.143 |\n| BNDES | BRL | TLP | 13,50% | 178.549 | 94.903 | 5.562.188 | 4.607.102 | 5.740.737 | 4.702.005 |\n| BNDES | BRL | SELIC | 16,10% | 282.017 | 243.223 | 514.605 | 704.825 | 796.622 | 948.048 |\n| BNDES | BRL | TR | 4,00% | 9.933 | 84 | 153.762 | 70.015 | 163.695 | 70.099 |\n| Financiamento de ativos | BRL | CDI | 15,50% | 18.799 | 18.427 | 38.214 | 56.956 | 57.013 | 75.383 |\n| NCE (“Nota de Crédito à Exportação”) | BRL | CDI | 16,20% | 4.157 | 3.027 | 100.000 | 100.000 | 104.157 | 103.027 |\n| NCR (“Nota de Crédito Rural”) | BRL | CDI | 13,70% | 369.572 | 312.652 | 5.000.000 | 2.000.000 | 5.369.572 | 2.312.652 |\n| Ecoinvest | BRL | CDI | 13,40% | 7.094 | | 327.263 | | 334.357 | |\n| CPR - Cédula de produto rural | BRL | CDI/IPCA | 14,20% | 41.894 | | 1.954.437 | | 1.996.331 | |\n| Debêntures | BRL | CDI/IPCA | 14,10% | 127.247 | 120.931 | 9.179.399 | 9.738.616 | 9.306.646 | 9.859.547 |\n| | | | | 1.134.206 | 893.960 | 23.309.695 | 17.536.656 | 24.443.901 | 18.430.616 |\n| | | | | 3.004.905 | 10.501.387 | 91.796.352 | 90.934.144 | 94.801.257 | 101.435.531 |\n| Juros sobre financiamento | | | | 1.525.436 | 1.541.312 | | | 1.525.436 | 1.541.312 |\n| Financiamentos captados a longo prazo | | | | 1.479.469 | 8.960.075 | 91.796.352 | 90.934.144 | 93.275.821 | 99.894.219 |\n| | | | | 3.004.905 | 10.501.387 | 91.796.352 | 90.934.144 | 94.801.257 | 101.435.531 |\n\n(1) Os saldos apresentados como negativos incluem cus teos de captação (“fees”)",
+   "cost_usd": "0.00093242556",
+   "cost_basis": "reported",
+   "input_tokens": 2441,
+   "output_tokens": 3070
+  },
+  {
+   "method": "to_markdown",
+   "page": 65,
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": "Notas explicativas às demonstrações financeiras  \n31 de dezembro de 2025 e 2024  \n(Em milhares de reais, exceto onde especificamente indicado de outra forma)\n\n**18.2 Cronograma de vencimentos – não circulante**\n\n| | | | | | | | Consolidado |\n|---|---|---|---|---|---|---|---|\n| | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 em diante | Total |\n| Em moeda estrangeira | | | | | | | |\n| Bonds | | 2.738.532 | 9.483.763 | 5.432.629 | 6.880.029 | 17.871.011 | 42.405.964 |\n| Panda Bonds | 942.700 | 1.018.648 | | 78.593 | | | 2.039.941 |\n| Créditos de exportação (“Pré-pagamento de exportação”) | 3.298.964 | 3.433.498 | 3.905.821 | 5.382.592 | 880.430 | | 16.901.305 |\n| Financiamento de ativos | 106.899 | 65.487 | 6.140 | | | | 178.526 |\n| ECA - Export Credit Agency | | | | | 684.513 | 1.093.671 | 1.778.184 |\n| IFC - International Finance Corporation | 278.177 | 1.415.340 | 2.304.815 | 1.184.405 | | | 5.182.737 |\n| | 4.626.740 | 8.671.505 | 15.700.539 | 12.078.219 | 8.444.972 | 18.964.682 | 68.486.657 |\n| Em moeda nacional | | | | | | | |\n| BNDES – TJLP | 3.727 | 3.727 | 3.727 | 621 | | | 11.802 |\n| BNDES – TLP | 159.985 | 157.152 | 142.987 | 377.906 | 477.203 | 4.246.955 | 5.562.188 |\n| BNDES – Fixo | 10.100 | 10.100 | 10.100 | 10.100 | 10.100 | 417.525 | 468.025 |\n| BNDES – Selic | 39.390 | 39.390 | 39.390 | 39.390 | 39.390 | 317.655 | 514.605 |\n| BNDES – TR | 11.068 | 11.068 | 11.068 | 11.068 | 11.068 | 98.422 | 153.762 |\n| Ecoinvest | | | 73.617 | 73.617 | 73.617 | 106.412 | 327.263 |\n| Financiamento de ativos | 19.113 | 19.033 | 68 | | | | 38.214 |\n| NCE (“Nota de crédito à exportação”) | 25.000 | 25.000 | 25.000 | 25.000 | | | 100.000 |\n| CPR - Cédula de produto rural | | | | | | 1.954.437 | 1.954.437 |\n| NCR (“Nota de Crédito Rural”) | | | | 2.000.000 | 3.000.000 | | 5.000.000 |\n| Debêntures | | | 553.536 | | 500.000 | 8.125.863 | 9.179.399 |\n| | 268.383 | 265.470 | 305.957 | 3.091.238 | 4.111.378 | 15.267.269 | 23.309.695 |\n| | 4.895.123 | 8.936.975 | 16.006.496 | 15.169.457 | 12.556.350 | 34.231.951 | 91.796.352 |\n\n**18.3 Movimentação dos empréstimos, financiamentos e debêntures**\n\n| | Consolidado | |\n|---|---|---|\n| | 31/12/2025 | 31/12/2024 |\n| Início do exercício | 101.435.531 | 77.172.692 |\n| Captações líquidas de custo de transação, ágio e deságio | 23.871.760 | 15.692.905 |\n| Juros apropriados | 5.953.778 | 5.413.707 |\n| Variações monetárias e cambiais, líquidas | (8.384.101) | 17.728.324 |\n| Pagamento de principal | (22.353.325) | (9.410.807) |\n| Pagamento de juros | (5.817.907) | (5.241.389) |\n| Amortização de custo de transação, ágio e deságio | 101.803 | 80.099 |\n| Outras | (6.282) | |\n| Fim do exercício | 94.801.257 | 101.435.531 |",
+   "cost_usd": "0.00098541036",
+   "cost_basis": "reported",
+   "input_tokens": 2441,
+   "output_tokens": 3293
+  },
+  {
+   "method": "to_markdown",
+   "page": 66,
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": "Notas explicativas às demonstrações financeiras  \n31 de dezembro de 2025 e 2024  \n(Em milhares de reais, exceto onde especificamente indicado de outra forma)\n\n**18.4 Custo de captação**\n\nO custo de captação é amortizado com base nas vigências dos contratos e taxa de juros efetiva.\n\n| Modalidade | Custo | Amortização | Consolidado | Consolidado |\n|---|---:|---:|---:|---:|\n|  |  |  | Saldo a amortizar | Saldo a amortizar |\n|  |  |  | 31/12/2025 | 31/12/2024 |\n| *Bonds* | 411.818 | 269.220 | 142.598 | 168.450 |\n| *Panda Bonds* | 6.183 | 566 | 5.617 |  |\n| CPR - Cédula de produto rural | 65.177 | 1.358 | 63.819 |  |\n| Créditos de exportação (“Pré-pagamento de exportação”) | 180.466 | 108.854 | 71.612 | 63.080 |\n| Debêntures | 156.800 | 46.391 | 110.409 | 125.663 |\n| BNDES | 97.685 | 56.662 | 41.023 | 25.777 |\n| ECA - Export Credit Agency | 13.615 | 1.543 | 12.072 |  |\n| IFC - International Finance Corporation | 81.956 | 24.770 | 57.186 | 78.719 |\n| Outros | 4.797 | 156 | 4.641 | 6.799 |\n|  | 1.018.497 | 509.520 | 508.977 | 468.488 |\n\n**18.5 Garantias**\n\nAlguns contratos de empréstimos e financiamentos possuem cláusulas de garantia, nas quais são ofrecidos os próprios equipamentos financiados ou outros ativos imobilizados são indicados pela Suzano, conforme divulgado na nota 15.1.\n\nA Suzano não possui contratos com cláusulas restritivas financeiras (*covenants* financeiros) a serem cumpridos.\n\n**18.6 Operações relevantes contratadas no exercício**\n\n**18.6.1 Pré-pagamento de exportação**\n\nEm 10 de março de 2025, a Suzano efetuou, junto a um sindicato de bancos no exterior, a captação de um pré-pagamento de exportação (“PPE”) com valor de US$1.200.000 (equivalentes a R$6.951.600), com taxa flutuante em Term SOFR 3 meses + 1,45% a.a. com vencimento final em março de 2031.\n\nEm 24 de abril de 2025, a Suzano efetuou, junto ao banco JP Morgan, a captação de um PPE com valor de US$250.000 (equivalentes a R$ 1.418.488), com taxa flutuante em Term SOFR 6 meses + 1,75% a.a. com vencimento final em abril de 2030.\n\nEm 24 de abril de 2025, a Suzano efetuou, junto ao banco JP Morgan, a captação de um PPE como estratégia de renovação de vencimento de dívida, com valor de US$151.000 (equivalentes a R$ 856.552), com taxa flutuante em Term SOFR 6 meses + 1,75% a.a. com vencimento final em abril de 2030.\n\nEm 03 de julho de 2025, a Suzano efetuou, junto ao banco MUFG, a captação de um PPE com valor de US$100.000 (equivalentes a R$542.080), com taxa flutuante em Term SOFR 3 meses + 1,5% a.a. com vencimento final em julho de 2031.",
+   "cost_usd": "0.00066108636",
+   "cost_basis": "reported",
+   "input_tokens": 2441,
+   "output_tokens": 1928
+  },
+  {
+   "method": "to_markdown",
+   "page": 67,
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": "Notas explicativas às demonstrações financeiras  \n31 de dezembro de 2025 e 2024  \n(Em milhares de reais, exceto onde especificamente indicado de outra forma)\n\n**18.6.2 Nota de crédito rural (“NCR”)**\n\nEm 23 de maio de 2025, a Suzano efetuou, junto ao banco Itaú Unibanco, a captação de uma Nota de Crédito Rural (“NCR”) com valor de R$3.000.000, indexados pela taxa fixa de 13,54% a.a., com vencimento em 31 de janeiro de 2031.\n\n**18.6.3 Eco Invest (“Ecoinvest”)**\n\nEm 27 de junho de 2025, a Suzano efetuou, através de sua joint operation Veracel, junto ao Banco do Brasil, a captação de um crédito agroindustrial do programa Eco Invest Brasil com valor de R$331.278, com taxa 101% do CDI e vencimento em 05 de abril de 2030.\n\n**18.6.4 Export Development Canada (“EDC”)**\n\nEm 21 de julho de 2025, a Suzano efetuou, junto ao EDC a captação de um financiamento no valor de US$200.000 (equivalentes a R$1.112.500) com taxa flutuante de Daily SOFR + 1,75% a.a., com vencimento final em julho de 2032.\n\n**18.6.5 Cédula do Produto Rural (\"CPR\")**\n\nEm 15 de setembro de 2025, a Suzano captou a CPR no valor total de R$2.000.000. A CPR é composta por três partes: (i) montante de R$293.255 ao custo de 96,50% do CDI e prazo total de oito anos, com amortização integral em setembro de 2033; (ii) montante de R$956.745 ao custo de IPCA + 7,0753% a.a. e prazo total de dez anos, com amortização integral em setembro de 2035; e (iii) montante de R$750.000 ao custo de IPCA + 7,0968% a.a. e prazo total de doze anos, com amortizações integral em setembro de 2037.\n\n**18.6.6 Bonds 2036**\n\nEm 10 de setembro de 2025, a Suzano, através de sua subsidiária integral Suzano Netherlands B.V., efetuou junto ao mercado a captação de um bond no valor de US$1.000.000 (equivalentes a R$5.412.300) com taxa fixa de 5,5% a.a. e vencimento final em janeiro de 2036.\n\n**18.6.7 Panda Bonds**\n\nEm 21 de outubro de 2025, a Suzano, através da sua subsidiária integral Suzano International Finance B.V, efetuou a emissão de duas séries de Panda Bonds na China, a primeira série no valor de CNY1.300.000 (equivalentes a US$182.734 e R$983.986), ao custo fixo de 2,55% a.a. e vencimento em outubro de 2028 e a segunda série no valor de CNY100.000 (equivalente a US$14.056 e R$75.691) ao custo de 2,90% a.a. e vencimento em outubro de 2030.\n\n**18.7 Operações relevantes liquidadas no exercício**\n\nEm 14 de janeiro de 2025, a Suzano liquidou, conforme vencimento, um bond ao custo 4% a.a., operação à mercado, no valor total de US$346.445 (equivalentes a R$ 2.101.917 (principal e juros)).\n\nEm 10 de março de 2025, a Suzano liquidou parcialmente, de forma antecipada, um PPE, junto a diversos bancos (operação sindicalizada), no valor total de US$1.486.064 (equivalentes a R$8.608.769 (principal e juros)). O valor residual da operação manteve seu vencimento original em março de 2027 com taxa flutuante em SOFR + 1,4% a.a.",
+   "cost_usd": "0.00064683036",
+   "cost_basis": "reported",
+   "input_tokens": 2441,
+   "output_tokens": 1868
+  },
+  {
+   "method": "to_markdown",
+   "page": 68,
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": "Notas explicativas às demonstrações financeiras  \n31 de dezembro de 2025 e 2024  \n(Em milhares de reais, exceto onde especificamente indicado de outra forma)\n\nEm 24 de março de 2025, a Suzano liquidou, uma Cédula de Produtor Rural (“CPR”), junto ao banco Safra, no valor total de R$221.942 (principal e juros). O vencimento da CPR foi em março de 2025 e a taxa de 100% do CDI a.a.\n\nEm 24 de abril de 2025, a Suzano liquidou, de forma antecipada, um PPE no custo Term SOFR 3 meses + 1,93% a.a., junto ao banco JP Morgan, no valor total de US$153.869 (equivalentes a R$873.023 (principal e juros)).\n\nEm 17 de maio de 2025, a Suzano liquidou, conforme vencimento, um ACC, junto ao banco BNP Paribas, no valor total de US$106.585 (equivalentes a R$605.819 (principal e juros)).\n\nEm 21 de maio de 2025, a Suzano liquidou, conforme vencimento, um ACC, junto ao banco BNP Paribas, no valor total de US$37.123 (equivalentes a R$210.942 (principal e juros)).\n\nEm 09 de junho de 2025, a Suzano liquidou, conforme vencimento, um ACC, junto ao banco BNP Paribas, no valor total de US$ 15.988 (equivalentes a R$89.170 (principal e juros)).\n\nEm 11 de setembro de 2025, a Suzano liquidou parcialmente, de forma antecipada através de um Tender Offer, um bond no valor total US$401.545 (equivalentes a R$2.162.639 (principal e juros)) como parte da estratégia de uma rolagem de dívida. O montante restante do instrumento foi liquidado em 19 de setembro de 2025, através de uma operação de make whole, no valor de US$304.737 (equivalente a R$ 1.623.519 (principal e juros)). O vencimento original do bond era em janeiro de 2027 e a taxa de 5,5% a.a.\n\nEm 11 de setembro de 2025, a Suzano liquidou parcialmente, de forma antecipada através de um Tender Offer, um bond no valor total US$233.807 (equivalentes a R$1.259.239 (principal e juros)) como parte da estratégia de uma rolagem de dívida. O vencimento original do bond era em janeiro de 2026 e a taxa de 5,75% a.a.  \nEm 26 de setembro de 2025, a Suzano realizou a amortização extraordinária total sobre o saldo do valor nominal unitário das debêntures da 8ª emissão, mediante o pagamento do valor total de R$811.766 (Principal e juros).\n\nEm 14 de outubro de 2025, a Suzano liquidou, de forma antecipada, um PPE no custo Term SOFR 3 meses + 1,41% a.a., junto ao banco Bank of China, no valor total de US$ 47.350 (equivalentes a R$260.342 (principal e juros)).\n\nEm 15 de outubro de 2025, a Suzano liquidou de forma antecipada, através de uma operação de make Whole, o montante restante do bond com vencimento original em janeiro de 2026 e taxa de 5,75% a.a. A operação foi no valor de US$ 289.069 (equivalente a R$ 1.574.386 (principal e juros)).\n\nEm 13 de novembro de 2025, a Suzano liquidou totalmente, de forma antecipada, um PPE, junto a diversos bancos (operação sindicada), no valor total de US$ 51.850 (equivalentes a R$273.873 (principal e juros)). O vencimento original era março de 2027 com taxa flutuante em SOFR + 1,41% a.a.\n\nEm 08 de dezembro de 2025, a Suzano liquidou totalmente o saldo remanescente do PPE liquidado parcialmente em 10 de março de 2025, no valor de US$ 81.124 (equivalente a R$440.091 (principal e juros)). A linha possuía com taxa flutuante em SOFR + 1,41% a.a.",
+   "cost_usd": "0.00068294556",
+   "cost_basis": "reported",
+   "input_tokens": 2441,
+   "output_tokens": 2020
+  },
+  {
+   "method": "to_markdown",
+   "page": 69,
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": "Notas explicativas às demonstrações financeiras  \n31 de dezembro de 2025 e 2024  \n(Em milhares de reais, exceto onde especificamente indicado de outra forma)\n\n## 19 Arrendamento\n\n### 19.1 Direito de uso\n\nA movimentação é apresentada a seguir:\n\n| | | | | | | Consolidado | Controladora |\n|---|---|---|---|---|---|---|---|\n| | Terrenos | Máquinas e equipamentos | Imóveis | Navios e embarcações | Veículos | Total | Imóveis |\n| Saldos em 31 de dezembro de 2023 | 3.380.298 | 184.813 | 131.994 | 1.498.228 | 5.860 | 5.201.193 | 4.562 |\n| Adições/atualizações | 506.373 | 157.542 | 41.417 | | 39.076 | 744.408 | 182 |\n| Depreciações (1) | (408.000) | (167.312) | (55.243) | (124.890) | (2.587) | (758.032) | (968) |\n| Baixas (2) | (3.102) | | | | | (3.102) | |\n| Saldos em 31 de dezembro de 2024 | 3.475.569 | 175.043 | 118.168 | 1.373.338 | 42.349 | 5.184.467 | 3.776 |\n| Adições/atualizações | 618.637 | 212.173 | 135.833 | 10.765 | | 977.408 | 174 |\n| Depreciações (1) | (441.499) | (200.883) | (59.647) | (122.833) | (1.622) | (826.484) | (1.017) |\n| Baixas (2) | (327) | (277) | (65) | | | (669) | |\n| Saldos em 31 de dezembro de 2025 | 3.652.380 | 186.056 | 194.289 | 1.261.270 | 40.727 | 5.334.722 | 2.933 |\n\n(1) O montante de depreciação relativo aos arrendamentos de terras e terrenos foi reclassificado para a rubrica de ativos biológicos para composição do custo de formação.  \n(2) Baixas decorrentes de cancelamentos de contratos.\n\nEm 31 de dezembro de 2025, a Companhia e suas controladas não estavam comprometidas com contrato de arrendamento ainda não iniciado.\n\n### 19.2 Contas a pagar de arrendamento\n\nO saldo de contas a pagar de arrendamento no exercício findo em 31 de dezembro de 2025, mensurados a valor presente e descontados pelas respectivas taxas de descontos são apresentados a seguir:\n\n| | | | Consolidado |\n|---|---|---|---|\n| Natureza dos contratos | Taxa média de desconto % a.a. (1) | Vencimento final (2) | Valor presente do passivo |\n| Terras e terrenos | 12,62% | setembro/2053 | 4.173.418 |\n| Máquinas e equipamentos | 11,65% | abril/2035 | 312.782 |\n| Imóveis | 11,27% | fevereiro/2035 | 194.453 |\n| Navios e embarcações | 11,25% | fevereiro/2039 | 2.231.092 |\n| Veículos | 11,10% | novembro/2028 | 21.513 |\n| | | | 6.933.258 |\n\n(1) Para a determinação das taxas de desconto, foi utilizada a taxa de mercado CDI obtida na curva do site oficial da B3, considerando o prazo equivalente ao vencimento final e a natureza dos contratos.  \n(2) Referem-se aos vencimentos originais dos contratos e, portanto, não consideram eventuais cláusulas de renovação.",
+   "cost_usd": "0.00065633436",
+   "cost_basis": "reported",
+   "input_tokens": 2441,
+   "output_tokens": 1908
+  },
+  {
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 64,
+      "quote": "| Bonds | USD | Fixo | 5,00% | 815.478 | 3.229.641 | 42.405.964 | 49.166.804 | 43.221.442 | 52.396.445 |",
+      "instrument": "Bonds",
+      "lender": null,
+      "stated_rate": "5,00%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "43.221.442"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "| Panda Bonds | CNY | Fixo | 2,70% | 6.785 | 4.224 | 2.039.941 | 1.016.331 | 2.046.726 | 1.020.555 |",
+      "instrument": "Panda Bonds",
+      "lender": null,
+      "stated_rate": "2,70%",
+      "indexer": "OTHER_FX",
+      "currency": "CNY",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.046.726"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "| Créditos de exportação (“Pré-pagamento de exportação”) | USD | SOFR/Fixo | 5,10% | 923.820 | 6.236.806 | 16.901.305 | 16.283.736 | 17.825.125 | 22.520.542 |",
+      "instrument": "Créditos de exportação (“Pré-pagamento de exportação”)",
+      "lender": null,
+      "stated_rate": "5,10%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "17.825.125"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "| ECA - Export Credit Agency | USD | SOFR | 5,70% | 17.426 | 7.297 | 1.778.184 | 769.702 | 1.795.610 | 776.999 |",
+      "instrument": "ECA - Export Credit Agency",
+      "lender": null,
+      "stated_rate": "5,70%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.795.610"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "| Financiamento de ativos | USD | SOFR | 2,90% | 107.159 | 137.300 | 178.526 | 298.252 | 285.685 | 435.552 |",
+      "instrument": "Financiamento de ativos",
+      "lender": null,
+      "stated_rate": "2,90%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "285.685"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "| IFC - International Finance Corporation (1) | USD | SOFR | 5,20% | (5.485) | (12.051) | 5.182.737 | 5.858.208 | 5.177.252 | 5.846.157 |",
+      "instrument": "IFC - International Finance Corporation (1)",
+      "lender": "IFC - International Finance Corporation",
+      "stated_rate": "5,20%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "5.177.252"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "| Outros | | | | 5.516 | 4.210 | | 4.455 | 5.516 | 8.665 |",
+      "instrument": "Outros",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER_FX",
+      "currency": null,
+      "swapped_to_cdi": false,
+      "amounts": [
+       "5.516"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "| BNDES | BRL | UMBNDES | 6,60% | 5.794 | 157 | 468.025 | 157.555 | 473.819 | 157.712 |",
+      "instrument": "BNDES",
+      "lender": "BNDES",
+      "stated_rate": "6,60%",
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "473.819"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "| BNDES | BRL | TJLP | 8,60% | 89.150 | 100.556 | 11.802 | 101.587 | 100.952 | 202.143 |",
+      "instrument": "BNDES",
+      "lender": "BNDES",
+      "stated_rate": "8,60%",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "100.952"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "| BNDES | BRL | TLP | 13,50% | 178.549 | 94.903 | 5.562.188 | 4.607.102 | 5.740.737 | 4.702.005 |",
+      "instrument": "BNDES",
+      "lender": "BNDES",
+      "stated_rate": "13,50%",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "5.740.737"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "| BNDES | BRL | SELIC | 16,10% | 282.017 | 243.223 | 514.605 | 704.825 | 796.622 | 948.048 |",
+      "instrument": "BNDES",
+      "lender": "BNDES",
+      "stated_rate": "16,10%",
+      "indexer": "SELIC",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "796.622"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "| BNDES | BRL | TR | 4,00% | 9.933 | 84 | 153.762 | 70.015 | 163.695 | 70.099 |",
+      "instrument": "BNDES",
+      "lender": "BNDES",
+      "stated_rate": "4,00%",
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "163.695"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "| Financiamento de ativos | BRL | CDI | 15,50% | 18.799 | 18.427 | 38.214 | 56.956 | 57.013 | 75.383 |",
+      "instrument": "Financiamento de ativos",
+      "lender": null,
+      "stated_rate": "15,50%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "57.013"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "| NCE (“Nota de Crédito à Exportação”) | BRL | CDI | 16,20% | 4.157 | 3.027 | 100.000 | 100.000 | 104.157 | 103.027 |",
+      "instrument": "NCE (“Nota de Crédito à Exportação”)",
+      "lender": null,
+      "stated_rate": "16,20%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "104.157"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "| NCR (“Nota de Crédito Rural”) | BRL | CDI | 13,70% | 369.572 | 312.652 | 5.000.000 | 2.000.000 | 5.369.572 | 2.312.652 |",
+      "instrument": "NCR (“Nota de Crédito Rural”)",
+      "lender": null,
+      "stated_rate": "13,70%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "5.369.572"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "| Ecoinvest | BRL | CDI | 13,40% | 7.094 | | 327.263 | | 334.357 | |",
+      "instrument": "Ecoinvest",
+      "lender": null,
+      "stated_rate": "13,40%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "334.357"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "| CPR - Cédula de produto rural | BRL | CDI/IPCA | 14,20% | 41.894 | | 1.954.437 | | 1.996.331 | |",
+      "instrument": "CPR - Cédula de produto rural",
+      "lender": null,
+      "stated_rate": "14,20%",
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.996.331"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "| Debêntures | BRL | CDI/IPCA | 14,10% | 127.247 | 120.931 | 9.179.399 | 9.738.616 | 9.306.646 | 9.859.547 |",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "14,10%",
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "9.306.646"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "maturity_buckets": [
+     {
+      "page": 27,
+      "quote": "| Empréstimo, financiamentos e debêntures | 94.801.257 | 136.586.565 | 5.690.098 | 16.894.643 | 46.428.491 | 67.573.333 |",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "5.690.098"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 27,
+      "quote": "| Empréstimo, financiamentos e debêntures | 94.801.257 | 136.586.565 | 5.690.098 | 16.894.643 | 46.428.491 | 67.573.333 |",
+      "period_label": "1 - 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "16.894.643"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 27,
+      "quote": "| Empréstimo, financiamentos e debêntures | 94.801.257 | 136.586.565 | 5.690.098 | 16.894.643 | 46.428.491 | 67.573.333 |",
+      "period_label": "2 - 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "46.428.491"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 27,
+      "quote": "| Empréstimo, financiamentos e debêntures | 94.801.257 | 136.586.565 | 5.690.098 | 16.894.643 | 46.428.491 | 67.573.333 |",
+      "period_label": "Mais que 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "67.573.333"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 65,
+      "quote": "| | 4.895.123 | 8.936.975 | 16.006.496 | 15.169.457 | 12.556.350 | 34.231.951 | 91.796.352 |",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "4.895.123"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 65,
+      "quote": "| | 4.895.123 | 8.936.975 | 16.006.496 | 15.169.457 | 12.556.350 | 34.231.951 | 91.796.352 |",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "8.936.975"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 65,
+      "quote": "| | 4.895.123 | 8.936.975 | 16.006.496 | 15.169.457 | 12.556.350 | 34.231.951 | 91.796.352 |",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "16.006.496"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 65,
+      "quote": "| | 4.895.123 | 8.936.975 | 16.006.496 | 15.169.457 | 12.556.350 | 34.231.951 | 91.796.352 |",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "15.169.457"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 65,
+      "quote": "| | 4.895.123 | 8.936.975 | 16.006.496 | 15.169.457 | 12.556.350 | 34.231.951 | 91.796.352 |",
+      "period_label": "2031",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": "2031",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "12.556.350"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 65,
+      "quote": "| | 4.895.123 | 8.936.975 | 16.006.496 | 15.169.457 | 12.556.350 | 34.231.951 | 91.796.352 |",
+      "period_label": "2032 em diante",
+      "period_basis": "calendar",
+      "first_year": "2032",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "34.231.951"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "covenants": []
+   },
+   "cost_usd": "0.00285485112",
+   "cost_basis": "reported",
+   "input_tokens": 17678,
+   "output_tokens": 7091
+  }
+ ]
+}

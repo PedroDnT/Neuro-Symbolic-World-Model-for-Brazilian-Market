@@ -1,0 +1,416 @@
+{
+ "run_id": "14443-20261226T171502Z-3983c779",
+ "cd_cvm": 14443,
+ "id_doc": 155830,
+ "model": "openai/gpt-6-luna",
+ "reader": "text",
+ "vision_model": null,
+ "effort": "low",
+ "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T17:15:02Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "8": "4df2d575940d49492d3472278f6fda32d296e18981fb4413c4661972a1b22ba6",
+  "9": "ffc6eefc62b88ded1c84902139c46b0d32e96e3a728f2ec05b195e536a83a78d",
+  "10": "f25df3315746386db436b89d8247b1c1d9371041be438ad694cd552033f70c01",
+  "11": "8a8dcfcb68e66fd5b5627a9dd88032aa6a1d0f604f991ce8183afbe0eee5faf6",
+  "12": "16f46557d7c1bdd8ccd17352b3df6010fd740cb213792a11802700768b94a931",
+  "40": "d747717b07ecd21eac3c9421d17003330b5f4d2f94ea6c7d631a7185a569c218",
+  "41": "d61c9509518264d8ec2bc5af9b0c09dcee36409eff2653629ea3e0ac1668866f",
+  "42": "90364d39406042357a57024e54dc218558e1024bc7b5e5f239d162c2a5b4a8a6",
+  "43": "3444deb5cbb2c9e31de955be0ebe13cf7b5f598abeb321d45bd2f3f544d07053",
+  "44": "cf016f4f04ac99548a4fb2aa526817efc2fd587c441e1a40cd9606dd1fb0122e",
+  "45": "ee025931635a5e96465285b1cc62c968d874423c560a7b369742e471174ec716",
+  "46": "0d5ee75f086947e5311cef786c39f2766e3fded3d4bf48f69bf2663c280f6ac1",
+  "47": "e91f80f952de749d4ee97c23bcaa972533a2e63c94a638686125c7810fad32e5",
+  "48": "f8aeeaa90cd82034a2a7c26656c8c4142feeaa6dfde5bba301a8b4f9a1b94936",
+  "49": "7f3469cc6d2f2ee8aeb67cbafdb4dde2f936ea92ec2735bc0b5a247682c9dba7",
+  "50": "c9c6329dec471edb4e4a489d5f02abe14f1c05dba0765f8fec8221ff0fceb6f9",
+  "51": "73baf1dcdb724886e9d106e50f4476fa1c82e6688b7af0668c35a6001d2e9f82",
+  "52": "86ff34f6a87f06456ba31577403c4debd922f40a3d1608c10824d22cf4cc2f68",
+  "53": "6fa28479f4fd18ecdc5d79d1d4ce7a9afc4d22735c3c74c6c7750a6530e7b4d5",
+  "54": "3a2dd365ad7a1e8523f2a12cfb4e19b04395da93279b7c1590d717795aa978f5",
+  "55": "f6ecdd2255b5cb373df354a601a70fd8b26ed7964d031e8c3559e380d28aeaf4"
+ },
+ "calls": [
+  {
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "model_reported": "openai/gpt-6-luna",
+   "provider": "OpenAI",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 41,
+      "quote": "Debêntures 2.764.582 17.282.427 20.047.009",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "20.047.009"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "Caixa Econômica Federal 134.275 1.495.481 1.629.756",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "Caixa Econômica Federal",
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.629.756"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "BNDES 259.341 564.501 823.842",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": null,
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "823.842"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "BID 307.349 2.680.484 2.987.833",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BID",
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.987.833"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "IFC 64.450 2.645.882 2.710.332",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "IFC",
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.710.332"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "BID 56.573 973.833 1.030.406",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BID",
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.030.406"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "BIRD 33.453 1.112.127 1.145.580",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BIRD",
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.145.580"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "JICA 150.779 1.965.688 2.116.467",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "JICA",
+      "stated_rate": null,
+      "indexer": "OTHER_FX",
+      "currency": "JPY",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.116.467"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "IFC - 3.380.431 3.380.431",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "IFC",
+      "stated_rate": null,
+      "indexer": "OTHER_FX",
+      "currency": null,
+      "swapped_to_cdi": false,
+      "amounts": [
+       "3.380.431"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "Blue Bonds - 2.828.508 2.828.508",
+      "instrument": "Blue Bonds",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.828.508"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "maturity_buckets": [
+     {
+      "page": 43,
+      "quote": "Total Geral 5.092.816 2.259.452 1.794.450 4.172.569 7.336.464 4.579.565 14.907.031 40.142.347",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "5.092.816"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "Total Geral 5.092.816 2.259.452 1.794.450 4.172.569 7.336.464 4.579.565 14.907.031 40.142.347",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "2.259.452"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "Total Geral 5.092.816 2.259.452 1.794.450 4.172.569 7.336.464 4.579.565 14.907.031 40.142.347",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "1.794.450"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "Total Geral 5.092.816 2.259.452 1.794.450 4.172.569 7.336.464 4.579.565 14.907.031 40.142.347",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "4.172.569"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "Total Geral 5.092.816 2.259.452 1.794.450 4.172.569 7.336.464 4.579.565 14.907.031 40.142.347",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "7.336.464"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "Total Geral 5.092.816 2.259.452 1.794.450 4.172.569 7.336.464 4.579.565 14.907.031 40.142.347",
+      "period_label": "2031",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": "2031",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "4.579.565"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "Total Geral 5.092.816 2.259.452 1.794.450 4.172.569 7.336.464 4.579.565 14.907.031 40.142.347",
+      "period_label": "2031 até 2048",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": "2048",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "14.907.031"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "covenants": [
+     {
+      "page": 51,
+      "quote": "EBITDA Ajustado / Despesa Financeira Ajustada Igual ou superior a 3,50",
+      "metric": "ebitda_to_interest",
+      "metric_as_written": "EBITDA Ajustado / Despesa Financeira Ajustada",
+      "comparator": ">=",
+      "threshold": "3,50",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": null,
+      "compliance_status": "complied"
+     },
+     {
+      "page": 51,
+      "quote": "EBITDA / Despesa Financeira Paga Igual ou superior a 2,35",
+      "metric": "ebitda_to_interest",
+      "metric_as_written": "EBITDA / Despesa Financeira Paga",
+      "comparator": ">=",
+      "threshold": "2,35",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": null,
+      "compliance_status": "complied"
+     },
+     {
+      "page": 51,
+      "quote": "Dívida Líquida Ajustada / EBITDA Ajustado Igual ou inferior a 3,00",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida Líquida Ajustada / EBITDA Ajustado",
+      "comparator": "<=",
+      "threshold": "3,00",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": null,
+      "compliance_status": "complied"
+     },
+     {
+      "page": 51,
+      "quote": "Dívida Líquida / EBITDA Ajustado Igual ou inferior a 3,50",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida Líquida / EBITDA Ajustado",
+      "comparator": "<=",
+      "threshold": "3,50",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": null,
+      "compliance_status": "complied"
+     },
+     {
+      "page": 51,
+      "quote": "Outras Dívidas Onerosas (1) / EBITDA Ajustado Igual ou inferior a 1,00",
+      "metric": "other",
+      "metric_as_written": "Outras Dívidas Onerosas (1) / EBITDA Ajustado",
+      "comparator": "<=",
+      "threshold": "1,00",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": null,
+      "compliance_status": "complied"
+     }
+    ]
+   },
+   "cost_usd": "0.00345045195",
+   "cost_basis": "reported",
+   "input_tokens": 19667,
+   "output_tokens": 3069
+  }
+ ]
+}

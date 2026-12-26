@@ -1,0 +1,461 @@
+{
+ "run_id": "14443-20261226T165731Z-35fcc8d4",
+ "cd_cvm": 14443,
+ "id_doc": 155830,
+ "model": "mistralai/mistral-5-flash",
+ "reader": "text",
+ "vision_model": null,
+ "effort": "low",
+ "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T16:57:31Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "8": "4df2d575940d49492d3472278f6fda32d296e18981fb4413c4661972a1b22ba6",
+  "9": "ffc6eefc62b88ded1c84902139c46b0d32e96e3a728f2ec05b195e536a83a78d",
+  "10": "f25df3315746386db436b89d8247b1c1d9371041be438ad694cd552033f70c01",
+  "11": "8a8dcfcb68e66fd5b5627a9dd88032aa6a1d0f604f991ce8183afbe0eee5faf6",
+  "12": "16f46557d7c1bdd8ccd17352b3df6010fd740cb213792a11802700768b94a931",
+  "40": "d747717b07ecd21eac3c9421d17003330b5f4d2f94ea6c7d631a7185a569c218",
+  "41": "d61c9509518264d8ec2bc5af9b0c09dcee36409eff2653629ea3e0ac1668866f",
+  "42": "90364d39406042357a57024e54dc218558e1024bc7b5e5f239d162c2a5b4a8a6",
+  "43": "3444deb5cbb2c9e31de955be0ebe13cf7b5f598abeb321d45bd2f3f544d07053",
+  "44": "cf016f4f04ac99548a4fb2aa526817efc2fd587c441e1a40cd9606dd1fb0122e",
+  "45": "ee025931635a5e96465285b1cc62c968d874423c560a7b369742e471174ec716",
+  "46": "0d5ee75f086947e5311cef786c39f2766e3fded3d4bf48f69bf2663c280f6ac1",
+  "47": "e91f80f952de749d4ee97c23bcaa972533a2e63c94a638686125c7810fad32e5",
+  "48": "f8aeeaa90cd82034a2a7c26656c8c4142feeaa6dfde5bba301a8b4f9a1b94936",
+  "49": "7f3469cc6d2f2ee8aeb67cbafdb4dde2f936ea92ec2735bc0b5a247682c9dba7",
+  "50": "c9c6329dec471edb4e4a489d5f02abe14f1c05dba0765f8fec8221ff0fceb6f9",
+  "51": "73baf1dcdb724886e9d106e50f4476fa1c82e6688b7af0668c35a6001d2e9f82",
+  "52": "86ff34f6a87f06456ba31577403c4debd922f40a3d1608c10824d22cf4cc2f68",
+  "53": "6fa28479f4fd18ecdc5d79d1d4ce7a9afc4d22735c3c74c6c7750a6530e7b4d5",
+  "54": "3a2dd365ad7a1e8523f2a12cfb4e19b04395da93279b7c1590d717795aa978f5",
+  "55": "f6ecdd2255b5cb373df354a601a70fd8b26ed7964d031e8c3559e380d28aeaf4"
+ },
+ "calls": [
+  {
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 8,
+      "quote": "CDI (i) 33.593.125 15.250.135 30.722.218 15.250.135",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "30.722.218"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 8,
+      "quote": "TR (ii) 1.629.756 1.683.342 1.629.756 1.683.342",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.629.756"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 8,
+      "quote": "IPCA (iii) 2.924.904 2.982.735 5.582.893 2.982.735",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "5.582.893"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 8,
+      "quote": "TJLP (iv) 825.206 1.067.436 825.206 1.067.436",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "825.206"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 8,
+      "quote": "Juros e encargos 1.204.818 572.399 1.164.744 572.399",
+      "instrument": "Juros e encargos",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.164.744"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "maturity_buckets": [
+     {
+      "page": 43,
+      "quote": "Total Geral 5.092.816 2.259.452 1.794.450 4.172.569 7.336.464 4.579.565 14.907.031 40.142.347",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "5.092.816"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "Total Geral 5.092.816 2.259.452 1.794.450 4.172.569 7.336.464 4.579.565 14.907.031 40.142.347",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "2.259.452"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "Total Geral 5.092.816 2.259.452 1.794.450 4.172.569 7.336.464 4.579.565 14.907.031 40.142.347",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "1.794.450"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "Total Geral 5.092.816 2.259.452 1.794.450 4.172.569 7.336.464 4.579.565 14.907.031 40.142.347",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "4.172.569"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "Total Geral 5.092.816 2.259.452 1.794.450 4.172.569 7.336.464 4.579.565 14.907.031 40.142.347",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "7.336.464"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "Total Geral 5.092.816 2.259.452 1.794.450 4.172.569 7.336.464 4.579.565 14.907.031 40.142.347",
+      "period_label": "2031",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": "2031",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "4.579.565"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "Total Geral 5.092.816 2.259.452 1.794.450 4.172.569 7.336.464 4.579.565 14.907.031 40.142.347",
+      "period_label": "2031 até 2048",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": "2048",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "14.907.031"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "covenants": [
+     {
+      "page": 47,
+      "quote": "- Dívida líquida em relação ao EBITDA ajustado deve ser menor ou igual a 3,50;",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida em relação ao EBITDA ajustado",
+      "comparator": "<=",
+      "threshold": "3,50",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "33ª Emissão de Debêntures",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 47,
+      "quote": "- EBITDA ajustado em relação às despesas financeiras pagas deve ser igual ou superior a 1,5;",
+      "metric": "ebitda_to_interest",
+      "metric_as_written": "EBITDA ajustado em relação às despesas financeiras pagas",
+      "comparator": ">=",
+      "threshold": "1,5",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "33ª Emissão de Debêntures",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 48,
+      "quote": "- Dívida líquida em relação ao EBITDA ajustado deve ser menor ou igual a 3,50;",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida em relação ao EBITDA ajustado",
+      "comparator": "<=",
+      "threshold": "3,50",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "IFC 2025",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 48,
+      "quote": "- EBITDA ajustado em relação às despesas financeiras pagas deve ser igual ou superior a 2,35.",
+      "metric": "ebitda_to_interest",
+      "metric_as_written": "EBITDA ajustado em relação às despesas financeiras pagas",
+      "comparator": ">=",
+      "threshold": "2,35",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "IFC 2025",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 49,
+      "quote": "- Dívida líquida em relação ao EBITDA ajustado deve ser menor ou igual a 3,50;",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida em relação ao EBITDA ajustado",
+      "comparator": "<=",
+      "threshold": "3,50",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "34ª e 35ª emissões",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 49,
+      "quote": "- EBITDA ajustado em relação às despesas financeiras pagas deve ser igual ou superior a 1,5;",
+      "metric": "ebitda_to_interest",
+      "metric_as_written": "EBITDA ajustado em relação às despesas financeiras pagas",
+      "comparator": ">=",
+      "threshold": "1,5",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "34ª e 35ª emissões",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 50,
+      "quote": "- Dívida líquida em relação ao EBITDA ajustado deve ser menor ou igual a 3,50;",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida em relação ao EBITDA ajustado",
+      "comparator": "<=",
+      "threshold": "3,50",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "JICA 2025",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 50,
+      "quote": "- EBITDA ajustado em relação às despesas financeiras pagas deve ser igual ou superior a 2,35.",
+      "metric": "ebitda_to_interest",
+      "metric_as_written": "EBITDA ajustado em relação às despesas financeiras pagas",
+      "comparator": ">=",
+      "threshold": "2,35",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "JICA 2025",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 51,
+      "quote": "EBITDA Ajustado / Despesa Financeira Ajustada Igual ou superior a 3,50",
+      "metric": "ebitda_to_interest",
+      "metric_as_written": "EBITDA Ajustado / Despesa Financeira Ajustada",
+      "comparator": ">=",
+      "threshold": "3,50",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": null,
+      "compliance_status": "complied"
+     },
+     {
+      "page": 51,
+      "quote": "EBITDA / Despesa Financeira Paga Igual ou superior a 2,35",
+      "metric": "ebitda_to_interest",
+      "metric_as_written": "EBITDA / Despesa Financeira Paga",
+      "comparator": ">=",
+      "threshold": "2,35",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": null,
+      "compliance_status": "complied"
+     },
+     {
+      "page": 51,
+      "quote": "Dívida Líquida Ajustada / EBITDA Ajustado Igual ou inferior a 3,00",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida Líquida Ajustada / EBITDA Ajustado",
+      "comparator": "<=",
+      "threshold": "3,00",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": null,
+      "compliance_status": "complied"
+     },
+     {
+      "page": 51,
+      "quote": "Dívida Líquida / EBITDA Ajustado Igual ou inferior a 3,50",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida Líquida / EBITDA Ajustado",
+      "comparator": "<=",
+      "threshold": "3,50",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": null,
+      "compliance_status": "complied"
+     },
+     {
+      "page": 51,
+      "quote": "Outras Dívidas Onerosas (1) / EBITDA Ajustado Igual ou inferior a 1,00",
+      "metric": "other",
+      "metric_as_written": "Outras Dívidas Onerosas (1) / EBITDA Ajustado",
+      "comparator": "<=",
+      "threshold": "1,00",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": null,
+      "compliance_status": "complied"
+     }
+    ]
+   },
+   "cost_usd": "0.00534472884",
+   "cost_basis": "reported",
+   "input_tokens": 19599,
+   "output_tokens": 15635
+  }
+ ]
+}
