@@ -7,7 +7,9 @@ from pathlib import Path
 
 import pytest
 
-from src.benchmark.check_order import ROOT, RULE_FILE, RUNS_DIR, check, main, rule_section
+from src.benchmark.check_order import ROOT, RULES, RUNS_DIR, check, main, rule_section
+
+RULE_FILE, SECOND = RULES[RUNS_DIR], "store/benchmark_1b"
 
 RULE = "# Benchmark\n\nIntro.\n\n## Rule\n\n### Models\n\nThe rule, version 1.\n\n## Result\n\nNot run yet.\n"
 CHANGED = RULE.replace("version 1", "version 2")
@@ -237,6 +239,36 @@ def test_a_directory_that_is_not_the_top_of_a_repository_fails(repo, tmp_path, c
     repo.commit("directory", {"sub/a.txt": "1\n"})
     assert main([], root=repo.path / "sub") == 1
     assert "top" in capsys.readouterr().err
+
+
+def test_each_round_has_its_own_rule_and_its_own_runs(repo, capsys):
+    repo.rule()
+    repo.run()
+    # The rule of the second round comes after the runs of the first one, and before its own.
+    repo.commit("rule of round 1b", {RULES[SECOND]: CHANGED})
+    assert main([SECOND], root=repo.path) == 0
+    assert f"no run yet: no commit has a file in {SECOND}/" in capsys.readouterr().out
+    repo.commit("run of round 1b", {f"{SECOND}/a.json": "1\n"})
+    assert main([], root=repo.path) == main([f"{SECOND}/"], root=repo.path) == 0
+    repo.commit("late rule", {RULES[SECOND]: RULE})
+    assert main([RUNS_DIR], root=repo.path) == 0
+    assert main([SECOND], root=repo.path) == 1
+    assert "not before" in capsys.readouterr().err
+    repo.write(f"{SECOND}/b.json", "1\n")
+    assert repo.problems() == ""
+
+
+def test_the_runs_of_a_round_without_its_rule_fail(repo, capsys):
+    repo.rule()
+    repo.commit("run of round 1b", {f"{SECOND}/a.json": "1\n"})
+    assert main([SECOND], root=repo.path) == 1
+    assert f"{RULES[SECOND]} has no section" in capsys.readouterr().err
+
+
+def test_an_unknown_directory_is_a_wrong_argument(repo):
+    with pytest.raises(SystemExit) as stop:
+        main(["store/other"], root=repo.path)
+    assert stop.value.code == 2
 
 
 def test_the_document_of_this_repository_has_1_rule_and_a_result():

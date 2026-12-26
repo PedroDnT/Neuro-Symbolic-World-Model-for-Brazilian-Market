@@ -9,7 +9,7 @@ because the models have no seed, and nobody would have measured them. It writes:
     ledger.json         the entries of the benchmark ledger that paid these replies
     quality.csv         1 row for each company and table: how good the data is, and when not to trust it
     warehouse.duckdb    built by src.warehouse.build from facts/
-    README.md
+    README.md           names the benchmark directory on its line "Written by". check_rebuild.py reads it there
 
 The same input gives the same bytes. Everything is built in a temporary directory first, so a run that is refused
 changes nothing. check_rebuild.py builds it again and compares.
@@ -22,6 +22,7 @@ import argparse
 import csv
 import io
 import os
+import re
 import shutil
 import sys
 import tempfile
@@ -34,6 +35,7 @@ from typing import Optional
 
 from src.benchmark import check_winner
 from src.benchmark.check_cost import LEDGER, _call
+from src.benchmark.check_order import RULES, RUNS_DIR, runs_dir
 from src.benchmark.score import PRICES, SCORES, WINNER, Benchmark, Run, rates, rounded
 from src.extraction_v2 import cli
 from src.extraction_v2.check import LISTS
@@ -122,15 +124,29 @@ def as_csv(rows: list[dict]) -> str:
     return text.getvalue()
 
 
-def make_readme(winner: dict, scores: dict, ledger: dict, rows: list[dict], facts: Path) -> str:
+def source(readme: str) -> str:
+    """The name of the benchmark directory that a README of make_readme names."""
+    found = re.search(r"^Written by `python -m src\.evalset\.final store/(\w+) store/final`", readme, re.M)
+    if not found:
+        raise Refused(f"{README} does not name the benchmark directory")
+    return found[1]
+
+
+def make_readme(runs: str, winner: dict, scores: dict, ledger: dict, rows: list[dict], facts: Path) -> str:
     counts = {path.stem: path.read_bytes().count(b"\n") for path in sorted(facts.glob("*.jsonl"))}
     weak = [f"- {row['company']} ({row['cd_cvm']}), {row['table']}: {row['note'].removeprefix(DOUBT)}"
             for row in rows if row["note"].startswith(DOUBT)]
     measured = [f"| {table} | {one['precision']} | {one['recall']} | {one['f1']} |"
                 for table, one in scores["tables"].items()]
+    title = Path(RULES[runs]).stem.removeprefix("BENCHMARK_ROUND").lower()
+    changed = [
+        "`src/warehouse` changed after the benchmark (the storage setting only), so its git tree is not the one that",
+        "the rule of `docs/BENCHMARK_ROUND1.md` names, and every step of `src.benchmark.run` but `report` refuses",
+        "to start. The scores do not read the warehouse, and `check_winner` and `check_cost` still pass.",
+    ] if runs == RUNS_DIR else []
     return "\n".join([
-        "# Final facts and warehouse of round 1", "",
-        "Written by `python -m src.evalset.final store/benchmark store/final`. Do not edit these files by hand.", "",
+        f"# Final facts and warehouse of round {title}", "",
+        f"Written by `python -m src.evalset.final {runs} store/final`. Do not edit these files by hand.", "",
         f"The facts are the text run of the winner of the benchmark, {winner['winner']} (`{winner['model']}`): the run",
         "that was scored, built again from its saved replies. No new call was made, because a new run gives other",
         f"answers. `{LEDGER}` holds the {len(ledger['calls'])} entries of the benchmark ledger that paid these",
@@ -148,10 +164,7 @@ def make_readme(winner: dict, scores: dict, ledger: dict, rows: list[dict], fact
         "Do not trust these tables (F1 at or under 0.5, or no gold):", "", *(weak or ["- none"]), "",
         "## Build again", "",
         "`python -m src.evalset.check_rebuild store/final` builds everything again and compares the bytes. Use the",
-        "DuckDB version of `requirements.txt`: another version can write other bytes.",
-        "`src/warehouse` changed after the benchmark (the storage setting only), so its git tree is not the one that",
-        "the rule of `docs/BENCHMARK_ROUND1.md` names, and every step of `src.benchmark.run` but `report` refuses",
-        "to start. The scores do not read the warehouse, and `check_winner` and `check_cost` still pass.", ""])
+        "DuckDB version of `requirements.txt`: another version can write other bytes.", *changed, ""])
 
 
 def make(benchmark: Path, out: Path) -> None:
@@ -170,7 +183,7 @@ def make(benchmark: Path, out: Path) -> None:
     rows = make_quality(bench, scores, read_json(facts / "report.json"))
     write_json(out / LEDGER, ledger)
     write_text(out / QUALITY, as_csv(rows))
-    write_text(out / README, make_readme(winner, scores, ledger, rows, facts))
+    write_text(out / README, make_readme(runs_dir(benchmark), winner, scores, ledger, rows, facts))
     if warehouse.main(["--facts", str(facts), "--out", str(out / WAREHOUSE), "--check"]):
         raise Refused("the warehouse was not built")
 
@@ -190,7 +203,7 @@ def final(benchmark: Path, out: Path) -> None:
 
 def main(arguments: Optional[list[str]] = None) -> int:
     parser = argparse.ArgumentParser(prog="python -m src.evalset.final", description=__doc__.split("\n")[0])
-    parser.add_argument("benchmark", type=Path, help="the directory store/benchmark, beside gold/ and pages/")
+    parser.add_argument("benchmark", type=Path, help="the directory of a round, beside gold/ and pages/")
     parser.add_argument("out", type=Path, help="the directory store/final")
     given = parser.parse_args(arguments)
     try:

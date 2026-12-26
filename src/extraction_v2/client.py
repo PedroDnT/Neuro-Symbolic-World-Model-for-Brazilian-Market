@@ -32,9 +32,9 @@ from src.extraction_v2.cost import OPENROUTER, BudgetExceeded, Ledger, Prices, _
 
 __all__ = ["BudgetExceeded", "CallError", "CallFailed", "Client", "IncompleteReply", "InvalidReply", "MissingKey", "Reply"]
 
-# Reasoning tokens count against this limit. The first extraction needed 32,000 for long tables.
-MAX_OUTPUT_TOKENS = 32_000
-TIMEOUT_SECONDS = 300.0
+# Reasoning tokens count against this limit. 32,000 cut the reply for a company with 210 debt lines.
+MAX_OUTPUT_TOKENS = 64_000
+TIMEOUT_SECONDS = 600.0
 # Room for what the endpoint adds around the messages: roles, the chat template, a line that
 # asks for JSON.
 OVERHEAD_TOKENS = 1_000
