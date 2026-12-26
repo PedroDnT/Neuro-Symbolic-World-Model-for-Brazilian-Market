@@ -1,0 +1,281 @@
+{
+ "run_id": "14443-20261226T212233Z-b84e2000",
+ "cd_cvm": 14443,
+ "id_doc": 155830,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "reader": "text",
+ "vision_model": null,
+ "effort": "low",
+ "prompt_version": "debt-v2.5+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T21:22:33Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "8": "4df2d575940d49492d3472278f6fda32d296e18981fb4413c4661972a1b22ba6",
+  "9": "ffc6eefc62b88ded1c84902139c46b0d32e96e3a728f2ec05b195e536a83a78d",
+  "10": "f25df3315746386db436b89d8247b1c1d9371041be438ad694cd552033f70c01",
+  "11": "8a8dcfcb68e66fd5b5627a9dd88032aa6a1d0f604f991ce8183afbe0eee5faf6",
+  "12": "16f46557d7c1bdd8ccd17352b3df6010fd740cb213792a11802700768b94a931",
+  "40": "d747717b07ecd21eac3c9421d17003330b5f4d2f94ea6c7d631a7185a569c218",
+  "41": "d61c9509518264d8ec2bc5af9b0c09dcee36409eff2653629ea3e0ac1668866f",
+  "42": "90364d39406042357a57024e54dc218558e1024bc7b5e5f239d162c2a5b4a8a6",
+  "43": "3444deb5cbb2c9e31de955be0ebe13cf7b5f598abeb321d45bd2f3f544d07053",
+  "44": "cf016f4f04ac99548a4fb2aa526817efc2fd587c441e1a40cd9606dd1fb0122e",
+  "45": "ee025931635a5e96465285b1cc62c968d874423c560a7b369742e471174ec716",
+  "46": "0d5ee75f086947e5311cef786c39f2766e3fded3d4bf48f69bf2663c280f6ac1",
+  "47": "e91f80f952de749d4ee97c23bcaa972533a2e63c94a638686125c7810fad32e5",
+  "48": "f8aeeaa90cd82034a2a7c26656c8c4142feeaa6dfde5bba301a8b4f9a1b94936",
+  "49": "7f3469cc6d2f2ee8aeb67cbafdb4dde2f936ea92ec2735bc0b5a247682c9dba7",
+  "50": "c9c6329dec471edb4e4a489d5f02abe14f1c05dba0765f8fec8221ff0fceb6f9",
+  "51": "73baf1dcdb724886e9d106e50f4476fa1c82e6688b7af0668c35a6001d2e9f82",
+  "52": "86ff34f6a87f06456ba31577403c4debd922f40a3d1608c10824d22cf4cc2f68",
+  "53": "6fa28479f4fd18ecdc5d79d1d4ce7a9afc4d22735c3c74c6c7750a6530e7b4d5",
+  "54": "3a2dd365ad7a1e8523f2a12cfb4e19b04395da93279b7c1590d717795aa978f5",
+  "55": "f6ecdd2255b5cb373df354a601a70fd8b26ed7964d031e8c3559e380d28aeaf4"
+ },
+ "calls": [
+  {
+   "method": "extract",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "model_reported": "deepseek/deepseek-v4.1-flash-1214",
+   "provider": "PrimaLabs",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 41,
+      "quote": "Debêntures 2.764.582 17.282.427 20.047.009 1.323.040 10.373.183 11.696.223",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "20.047.009"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "Caixa Econômica Federal 134.275 1.495.481 1.629.756 123.495 1.559.847 1.683.342",
+      "instrument": "Financiamento",
+      "lender": "Caixa Econômica Federal",
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.629.756"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "BNDES 259.341 564.501 823.842 262.709 803.011 1.065.720",
+      "instrument": "Financiamento",
+      "lender": "BNDES",
+      "stated_rate": null,
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "823.842"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "BID 307.349 2.680.484 2.987.833 260.899 3.425.530 3.686.429",
+      "instrument": "Financiamento",
+      "lender": "BID",
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.987.833"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "IFC 64.450 2.645.882 2.710.332 44.200 2.706.779 2.750.979",
+      "instrument": "Financiamento",
+      "lender": "IFC",
+      "stated_rate": null,
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.710.332"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "Arrendamento (Concessão) 84.214 110.214 194.428 108.533 208.611 317.144",
+      "instrument": "Arrendamento",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "194.428"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "Arrendamento (Outros) 72.440 9.627 82.067 97.657 53.267 150.924",
+      "instrument": "Arrendamento",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "82.067"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "Outros 616 328 944 1.868 931 2.799",
+      "instrument": "Outros",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "944"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "Juros 1.033.884 - 1.033.884 548.372 - 548.372",
+      "instrument": "Juros",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.033.884"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "BID 56.573 973.833 1.030.406 89.222 919.189 1.008.411",
+      "instrument": "Financiamento",
+      "lender": "BID",
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.030.406"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "BIRD 33.453 1.112.127 1.145.580 37.707 793.697 831.404",
+      "instrument": "Financiamento",
+      "lender": "BIRD",
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.145.580"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "JICA 150.779 1.965.688 2.116.467 203.754 1.280.402 1.484.156",
+      "instrument": "Financiamento",
+      "lender": "JICA",
+      "stated_rate": null,
+      "indexer": "OTHER_FX",
+      "currency": "JPY",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.116.467"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "IFC - 3.380.431 3.380.431 - - -",
+      "instrument": "Financiamento",
+      "lender": "IFC",
+      "stated_rate": null,
+      "indexer": "OTHER_FX",
+      "currency": null,
+      "swapped_to_cdi": false,
+      "amounts": [
+       "3.380.431"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "Blue Bonds - 2.828.508 2.828.508 - - -",
+      "instrument": "Blue Sênior Unsecured Notes (“Blue Bonds”)",
+      "lender": null,
+      "stated_rate": "5,625% a.a.",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.828.508"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "Juros 130.860 - 130.860 32.394 - 32.394",
+      "instrument": "Juros",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "130.860"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "maturity_buckets": [],
+    "covenants": []
+   },
+   "cost_usd": "0.00058202892",
+   "cost_basis": "reported",
+   "input_tokens": 22268,
+   "output_tokens": 1533
+  }
+ ]
+}

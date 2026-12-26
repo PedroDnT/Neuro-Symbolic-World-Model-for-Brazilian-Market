@@ -1,0 +1,1482 @@
+{
+ "run_id": "17329-20261226T212238Z-42a48c59",
+ "cd_cvm": 17329,
+ "id_doc": 155137,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "reader": "text",
+ "vision_model": null,
+ "effort": "low",
+ "prompt_version": "debt-v2.5+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T21:22:38Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "2": "3aa41a8f99f3c7f5c72e5235980040ed82547e0eae347761f2dffa4b6aa0ce39",
+  "49": "7fef5f51180252e56961901b2ac12579c2e44d38b8b2f3505a49ea86494b7a8e",
+  "50": "dd7753c8e4ea337250f03ebc8d792cc7c8232ac367b29b660f2ff33d86544aa5",
+  "51": "11942053d9af2fd245cdc761e333d680f235362d4692fb959dcf555731d7e313",
+  "52": "af097d3037e8f91ec43583c6bf220aae31af4a6c9ec51d08bdaad2e6065c4e94",
+  "53": "9ad79387cbb452fef8ddd7103fedeab4574995ea35f3b7e870ff5007519a69ef",
+  "54": "935708cc5fe9d35da417769dca5c02a25b4672bcf333d682a18c18e142ea1cb1",
+  "55": "46f9037032eadb15fc83797f0d93b086806ba6d95258c5a2895516ae64d5a4e4",
+  "56": "fd2d28770d1ad489abd191136eb9aa83e440b548786c0731185b2d182feeaaa8",
+  "57": "56d0f15eb827614f6ee9b4cc4c94cde2bb49a23935cf6f4d058b19f1f905a41b",
+  "58": "0364aacf92ae58bf3a982feeda9c26d2129b7172a357de4966e234548eab1dad",
+  "59": "37fb3d7747b083b4f4e46d8a02d1f1fb690c49f27d10e0f85228f009175464a2",
+  "60": "6f342618bea82dd10475abf98cd02b86de46c73e5b013fa1b4bce3706f5d8564",
+  "61": "ad3150298a3a2576678c6060cebe8c2a9209a5692ea0ced2a79f2e4c3c7ab0c8",
+  "62": "96ec99d88e83b2df48d89f797c62baf058bea42ce6ce7a9ae5337ad71263c190",
+  "63": "85c8e198f51948e7d027fe43bc7f6fd22e916e9e0f6541b9237a048992416e73",
+  "64": "f4ab9d51451643005ec9edebd426f3682cd30a8ab2eb6899a50948bd8313ec66",
+  "65": "c01b53f1e010d91cf76e586af9667adfcaf69ac597f35a6f2378eb1cacf7adb4",
+  "66": "b23cd3da6e44ca55b590fbfa679663962ff8e42d6cba85fdfa1654a2fe082185",
+  "67": "d3aab79de4338f0db8ac5f515e8bda58ef7cc09d4eef5f2949bfe19863c46356",
+  "68": "bdae8a07471ac02b3d781742c2f14093ef24b52bd4af6fa07449012809dc785c",
+  "69": "8eb542881c848771567cb42a0ec318d5416a64783bd5ce14460235f36b52bcfc",
+  "70": "98d8954bf27c0f259fd29ab55af2fdc65626f47ae165ad409c2db15b60110b1a",
+  "101": "1e12b0fef9aa1ae9d73f52a058d570b8d2d9d6dff02a983e458602d365e764e2",
+  "102": "2a77a77dcb825da53f50760d87cb75c710c3066d457ecd950ada703c2304556f"
+ },
+ "calls": [
+  {
+   "method": "extract",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "model_reported": "deepseek/deepseek-v4.1-flash-1214",
+   "provider": "PrimaLabs",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 63,
+      "quote": "BNDES - Assuruá - IPCA + 6,70% a.a. Mensais Mensais 12.2046 1.828.584",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 6,70% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.828.584"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 63,
+      "quote": "BNDES - Assú Sol - IPCA + 8,16% a.a. Mensal a partir de 06.2026 Mensal a partir de 06.2026 09.2048 89.579",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 8,16% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "89.579"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 63,
+      "quote": "BNDES - Assú Sol - 9,54% Mensal a partir de 06.2026 Mensal a partir de 06.2026 09.2040 227.789",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "9,54%",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "227.789"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 63,
+      "quote": "Scotiabank IV - 2,00% a.a. com swap para CDI + 1,35% a.a. Semestrais 07.2026 07.2026 555.814",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "Scotiabank",
+      "stated_rate": "2,00% a.a. com swap para CDI + 1,35% a.a.",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "555.814"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 63,
+      "quote": "6ª Emissão – Série 2 353.400 IPCA + 6,25% a.a. Anuais a partir de 07.2017 3 Parcelas anuais a partir de 07.2024 07.2026 190.152",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "IPCA + 6,25% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "190.152"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 63,
+      "quote": "7ª Emissão - Série 2 231.257 IPCA + 5,90% a.a. Anuais a partir de 07.2019 3 parcelas anuais a partir de 07.2026 07.2028 346.323",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "IPCA + 5,90% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "346.323"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 63,
+      "quote": "9 ª Emissão – Série 1 576.095 IPCA + 3,70% a.a. Anuais a partir de 07.2021 2 parcelas anuais a partir de 07.2025 07.2026 414.233",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "IPCA + 3,70% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "414.233"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 63,
+      "quote": "9 ª Emissão – Série 2 539.678 IPCA + 3,90% a.a. Anuais a partir de 07.2021 3 parcelas anuais a partir de 07.2027 07.2029 775.417",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "IPCA + 3,90% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "775.417"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 63,
+      "quote": "9 ª Emissão – Série 3 378.827 IPCA + 3,60% a.a. Semestrais a partir de 07.2021 2 parcelas anuais a partir de 07.2025 07.2026 272.266",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "IPCA + 3,60% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "272.266"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 63,
+      "quote": "9 ª Emissão – Série 4 105.400 IPCA + 3,70% a.a. Semestrais a partir de 07.2021 3 parcelas anuais a partir de 07.2027 07.2029 151.302",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "IPCA + 3,70% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "151.302"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 63,
+      "quote": "10 ª Emissão – Série única 400.000 IPCA + 5,71% a.a. Anuais a partir de 09.2022 Anuais a partir de 09.2023 09.2046 450.830",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "IPCA + 5,71% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "450.830"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "11 ª Emissão – Série 1 1.085.600 IPCA + 5,93% a.a. Anuais a partir de 11.2024 3 parcelas anuais a partir de 11.2031 11.2033 1.171.682",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "IPCA + 5,93% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.171.682"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "11 ª Emissão – Série 2 96.278 IPCA + 6,06% a.a. Anuais a partir de 11.2024 3 parcelas anuais a partir de 11.2036 11.2038 102.327",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "IPCA + 6,06% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "102.327"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "11 ª Emissão – Série 3 318.122 10,90% a.a. com swap para CDI + 0,37% 11.2028 11.2028 11.2028 363.989",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "10,90% a.a. com swap para CDI + 0,37%",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": true,
+      "amounts": [
+       "363.989"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "11 ª Emissão – Série 4 900.000 CDI + 1,00% a.a. Semestrais a partir de 05.2024 2 parcelas anuais a partir de 11.2027 11.2028 913.125",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "CDI + 1,00% a.a.",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "913.125"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "11 ª Emissão – Série 5 100.000 CDI + 1,10% a.a. Semestrais a partir de 05.2024 2 parcelas anuais a partir de 11.2029 11.2030 101.364",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "CDI + 1,10% a.a.",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "101.364"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "12 ª Emissão – Série 1 863.239 12,49% com swap para CDI + 0,15% Semestrais (última parcela 8 meses) 08.2029 08.2029 833.963",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "12,49% com swap para CDI + 0,15%",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": true,
+      "amounts": [
+       "833.963"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "12 ª Emissão – Série 2 636.761 IPCA + 6,77% com swap para CDI +0,43% Anuais 3 parcelas anuais a partir de 06.2032 06.2034 639.923",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "IPCA + 6,77% com swap para CDI +0,43%",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": true,
+      "amounts": [
+       "639.923"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "12 ª Emissão – Série 4 500.000 CDI + 0,55% 06.2026 06.2026 06.2026 606.276",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "CDI + 0,55%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "606.276"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "13 ª Emissão – Série 1 1.500.000 12,23% com swap para CDI - 0,11% Semestrais 09.2030 09.2030 1.471.317",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "12,23% com swap para CDI - 0,11%",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": true,
+      "amounts": [
+       "1.471.317"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "14 ª Emissão – Série 1 1.000.000 14,35% com swap para CDI - 0,29% Anuais a partir de 01.2027 2 parcelas anuais a partir de 01.2031 01.2032 1.133.747",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "14,35% com swap para CDI - 0,29%",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": true,
+      "amounts": [
+       "1.133.747"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "14 ª Emissão – Série 2 1.000.000 IPCA + 7,55% com swap para CDI -0,23% Anuais a partir de 01.2027 2 parcelas anuais a partir de 01.2031 01.2032 1.067.440",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "IPCA + 7,55% com swap para CDI -0,23%",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": true,
+      "amounts": [
+       "1.067.440"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "15 ª Emissão – Série 1 750.000 12,87% com swap para CDI - 0,59% Anuais a partir de 06.2027 3 parcelas anuais a partir de 06.2033 06.2035 779.832",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "12,87% com swap para CDI - 0,59%",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": true,
+      "amounts": [
+       "779.832"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "15 ª Emissão – Série 2 1.450.000 IPCA + 6,85% com swap para CDI -0,73% Anuais a partir de 06.2027 2 parcelas anuais a partir de 06.2034 06.2035 1.466.395",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "IPCA + 6,85% com swap para CDI -0,73%",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": true,
+      "amounts": [
+       "1.466.395"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 64,
+      "quote": "BNDES Ampliação - TJLP + 1,76% a.a. 2 Mensais a partir de 02.2017 Mensais a partir de 02.2017 07.2032 32.519",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "TJLP + 1,76% a.a.",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "32.519"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 65,
+      "quote": "BNB - IPCA + 1,76% a.a. Trimestrais a partir de 01.2019; Mensais a partir de 08.2023 Mensais a partir de 08.2023 07.2038 73.088",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNB",
+      "stated_rate": "IPCA + 1,76% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "73.088"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 65,
+      "quote": "BNB Aplicação - IPCA médio 12 meses + 4,41% a.a. Trimestrais a partir de 08.2022; Mensais a partir de 09.2024 Mensais a partir de 09.2024 08.2039 8.208",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNB",
+      "stated_rate": "IPCA médio 12 meses + 4,41% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "8.208"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 65,
+      "quote": "BNDES - TJLP + 2,52% a.a. 2 Mensais a partir de 07.2019 Mensais a partir de 07.2019 06.2035 313.421",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "TJLP + 2,52% a.a.",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "313.421"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 65,
+      "quote": "BNDES - TJLP + 1,82% a.a. 2 Mensais a partir de 07.2019 Mensais a partir de 07.2019 06.2035 365.025",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "TJLP + 1,82% a.a.",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "365.025"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 65,
+      "quote": "BNDES - IPCA + 3,90% a.a. Mensais a partir de 12.2019 Mensais a partir de 12.2019 12.2038 1.192.288",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 3,90% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.192.288"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 65,
+      "quote": "BNDES - IPCA + 3,82% a.a. Mensais a partir de 10.2023 Mensais a partir de 10.2023 03.2044 1.952.792",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 3,82% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.952.792"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 65,
+      "quote": "BNDES - IPCA + 4,23% a.a. Mensais a partir de 09.2021 Mensais a partir de 09.2021 12.2039 1.311.024",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 4,23% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.311.024"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 65,
+      "quote": "BNDES - IPCA + 4,67% a.a. Mensais a partir de 11.2022 Mensais a partir de 11.2022 05.2044 2.193.049",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 4,67% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.193.049"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 65,
+      "quote": "BASA - IPCA + 1,44% a.a. Mensais a partir de 11.2022 Mensais a partir de 11.2022 08.2044 720.437",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BASA",
+      "stated_rate": "IPCA + 1,44% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "720.437"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 65,
+      "quote": "BNDES - TJLP + 2,15% a.a. 2 Mensais a partir de 06.2019 Mensais a partir de 06.2019 10.2036 212.913",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "TJLP + 2,15% a.a.",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "212.913"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 65,
+      "quote": "BNDES - IPCA + 4,97% a.a. Mensais a partir de 11.2018 Mensais a partir de 11.2018 10.2038 479.519",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 4,97% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "479.519"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 66,
+      "quote": "BNDES - IPCA + 6,15% a.a. Mensais a partir de 01.2024 Mensais a partir de 01.2024 11.2045 1.435.766",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "IPCA + 6,15% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.435.766"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 66,
+      "quote": "BASA - IPCA + 5,77% (sem BA3) IPCA + 4,91% (com BA3) Mensais a partir da liberação Mensais a partir de 05.2027 11.2047 57.682",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BASA",
+      "stated_rate": "IPCA + 5,77% (sem BA3) IPCA + 4,91% (com BA3)",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "57.682"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 66,
+      "quote": "BNB - IPCA + 2,18% (sem BA3) IPCA + 1,85% (com BA3) Mensal Mensal 03.2038 220.554",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNB",
+      "stated_rate": "IPCA + 2,18% (sem BA3) IPCA + 1,85% (com BA3)",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "220.554"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 66,
+      "quote": "BNB - IPCA + 2,18% (sem BA3) IPCA + 1,85% (com BA3) Mensal Mensal 12.2038 172.749",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNB",
+      "stated_rate": "IPCA + 2,18% (sem BA3) IPCA + 1,85% (com BA3)",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "172.749"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 66,
+      "quote": "BNB - IPCA + 2,07% (sem BA3) IPCA + 1,76% (com BA3) Mensal Mensal 07.2038 122.015",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNB",
+      "stated_rate": "IPCA + 2,07% (sem BA3) IPCA + 1,76% (com BA3)",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "122.015"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 66,
+      "quote": "BNB - IPCA + 3,15% (sem BA3) IPCA + 2,67% (com BA3) Mensal Mensal 11.2045 401.172",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNB",
+      "stated_rate": "IPCA + 3,15% (sem BA3) IPCA + 2,67% (com BA3)",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "401.172"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 66,
+      "quote": "BNB - FNE - IPCA + 5,02% (sem BA3) IPCA + 4,27% (com BA3) Trimestrais na carência e mensais a partir de 07.2027 Mensal a partir de 07.2027 06.2044 143.608",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNB",
+      "stated_rate": "IPCA + 5,02% (sem BA3) IPCA + 4,27% (com BA3)",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "143.608"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 66,
+      "quote": "BNB - AFD - IPCA + 11,00% Semestrais a partir de 04.2025 Semestral a partir de 10.2026 04.2034 10.290",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNB",
+      "stated_rate": "IPCA + 11,00%",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "10.290"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 66,
+      "quote": "BNB - FNE - IPCA + 5,02% (sem BA3) IPCA + 4,27% (com BA3) Trimestrais na carência e mensais a partir de 08.2027 Mensal a partir de 08.2027 07.2044 145.828",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNB",
+      "stated_rate": "IPCA + 5,02% (sem BA3) IPCA + 4,27% (com BA3)",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "145.828"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 66,
+      "quote": "BNB - AFD - IPCA + 11,00% Semestrais a partir de 04.2025 Semestral a partir de 10.2026 04.2034 10.290",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNB",
+      "stated_rate": "IPCA + 11,00%",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "10.290"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 67,
+      "quote": "BNB - FNE - IPCA + 5,17% (sem BA3) IPCA + 4,39% (com BA3) Trimestrais na carência e mensais a partir de 11.2027 Mensal a partir de 11.2027 10.2040 62.737",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNB",
+      "stated_rate": "IPCA + 5,17% (sem BA3) IPCA + 4,39% (com BA3)",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "62.737"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 67,
+      "quote": "BNB - AFD - IPCA + 11,00% Semestrais a partir de 04.2025 Semestral a partir de 10.2026 04.2034 5.145",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNB",
+      "stated_rate": "IPCA + 11,00%",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "5.145"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 67,
+      "quote": "BNDES - TJLP + 2,12% Mensal Mensal 10.2037 530.098",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "TJLP + 2,12%",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "530.098"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 67,
+      "quote": "BNDES - TJLP + 1,86% Mensal Mensal 05.2031 299.069",
+      "instrument": "Empréstimos e financiamentos",
+      "lender": "BNDES",
+      "stated_rate": "TJLP + 1,86%",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "299.069"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 67,
+      "quote": "1ª Emissão - Série 2 634.000 IPCA + 6,49% a.a. Semestrais a partir de 12.2018 Semestrais a partir de 06.2020 06.2027 299.633",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "IPCA + 6,49% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "299.633"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 67,
+      "quote": "1ª Emissão - Série 2 386.000 IPCA + 6,49% a.a. Semestrais a partir de 12.2018 Semestrais a partir de 06.2020 06.2027 207.702",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "IPCA + 6,49% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "207.702"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 67,
+      "quote": "1ª Emissão - Série 1 113.205 IPCA + 4,40% a.a. Semestral Semestral 12.2034 103.910",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "IPCA + 4,40% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "103.910"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 67,
+      "quote": "1ª Emissão - Série 1 95.518 IPCA + 4,40% a.a. Semestral Semestral 12.2034 89.125",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "IPCA + 4,40% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "89.125"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 67,
+      "quote": "3ª Emissão - Série 1 15.650 IPCA + 7,27% Semestral Semestral 06.2030 140.564",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "IPCA + 7,27%",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "140.564"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 67,
+      "quote": "APR Itaú - CDI + 1,05% a.a. Semestrais a partir de 10.2023 Anuais a partir de 10.2023 10.2034 489.248",
+      "instrument": "Ações Preferenciais Resgatáveis",
+      "lender": "Itaú",
+      "stated_rate": "CDI + 1,05% a.a.",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "489.248"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "maturity_buckets": [
+     {
+      "page": 62,
+      "quote": "2027 850.808 1.345.251 10.762 2.206.821 103.949 2.310.770",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "2.206.821"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 62,
+      "quote": "2028 873.438 1.215.723 28.262 2.117.423 41.235 2.158.658",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "2.117.423"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 62,
+      "quote": "2029 887.393 1.227.475 40.762 2.155.630 21.189 2.176.819",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "2.155.630"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 62,
+      "quote": "2030 900.041 1.531.922 50.762 2.482.725 48.322 2.531.047",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "2.482.725"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 62,
+      "quote": "2031 880.408 1.443.978 80.762 2.405.148 (34.367) 2.370.781",
+      "period_label": "2031",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": "2031",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "2.405.148"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 62,
+      "quote": "2032 a 2036 4.379.732 4.798.022 255.065 9.432.819 (48.659) 9.384.160",
+      "period_label": "2032 a 2036",
+      "period_basis": "calendar",
+      "first_year": "2032",
+      "starts_after_first_year": false,
+      "last_year": "2036",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "9.432.819"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 62,
+      "quote": "2037 a 2041 3.321.604 150.813 - 3.472.417 - 3.472.417",
+      "period_label": "2037 a 2041",
+      "period_basis": "calendar",
+      "first_year": "2037",
+      "starts_after_first_year": false,
+      "last_year": "2041",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "3.472.417"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 62,
+      "quote": "2042 a 2046 1.651.566 250.297 - 1.901.863 - 1.901.863",
+      "period_label": "2042 a 2046",
+      "period_basis": "calendar",
+      "first_year": "2042",
+      "starts_after_first_year": false,
+      "last_year": "2046",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "1.901.863"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 62,
+      "quote": "2047 a 2048 8.926 - - 8.926 - 8.926",
+      "period_label": "2047 a 2048",
+      "period_basis": "calendar",
+      "first_year": "2047",
+      "starts_after_first_year": false,
+      "last_year": "2048",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "8.926"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 55,
+      "quote": "Empréstimos e financiamentos1 2.139.613 3.018.862 2.893.893 13.449.547 21.501.915 15.173.052",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "2.139.613"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 55,
+      "quote": "Empréstimos e financiamentos1 2.139.613 3.018.862 2.893.893 13.449.547 21.501.915 15.173.052",
+      "period_label": "De 2 a 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "3.018.862"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 55,
+      "quote": "Empréstimos e financiamentos1 2.139.613 3.018.862 2.893.893 13.449.547 21.501.915 15.173.052",
+      "period_label": "De 4 a 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "2.893.893"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 55,
+      "quote": "Empréstimos e financiamentos1 2.139.613 3.018.862 2.893.893 13.449.547 21.501.915 15.173.052",
+      "period_label": "Mais de 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "13.449.547"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 55,
+      "quote": "Debêntures1 2.843.614 5.842.388 5.032.999 9.166.181 22.885.182 13.486.304",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "2.843.614"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 55,
+      "quote": "Debêntures1 2.843.614 5.842.388 5.032.999 9.166.181 22.885.182 13.486.304",
+      "period_label": "De 2 a 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "5.842.388"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 55,
+      "quote": "Debêntures1 2.843.614 5.842.388 5.032.999 9.166.181 22.885.182 13.486.304",
+      "period_label": "De 4 a 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "5.032.999"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 55,
+      "quote": "Debêntures1 2.843.614 5.842.388 5.032.999 9.166.181 22.885.182 13.486.304",
+      "period_label": "Mais de 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": false,
+      "amounts": [
+       "9.166.181"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "covenants": [
+     {
+      "page": 53,
+      "quote": "A ENGIE Brasil Energia e suas controladas detêm dívidas que estipulam limites máximos de endividamento da Companhia, calculados com base no Ebitda e no endividamento bruto, sendo a maior restrição estipulada nos contratos 4,5 vezes a razão entre endividamento bruto e Ebitda.",
+      "metric": "other",
+      "metric_as_written": "endividamento bruto e Ebitda",
+      "comparator": "<=",
+      "threshold": "4,5",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": "dívidas que estipulam limites máximos de endividamento da Companhia",
+      "compliance_status": "not_stated"
+     },
+     {
+      "page": 69,
+      "quote": "(i) Ebitda/Despesas financeiras ≥ 2,0 (i) 2,77",
+      "metric": "ebitda_to_interest",
+      "metric_as_written": "Ebitda/Despesas financeiras",
+      "comparator": ">=",
+      "threshold": "2,0",
+      "current_level": "2,77",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "Scotiabank",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 69,
+      "quote": "(ii) Dívida bruta /Ebitda ≤ 4,5 (ii) 3,84",
+      "metric": "other",
+      "metric_as_written": "Dívida bruta /Ebitda",
+      "comparator": "<=",
+      "threshold": "4,5",
+      "current_level": "3,84",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "Scotiabank",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 69,
+      "quote": "(i) Ebitda/Despesas financeiras ≥ 2,0 (i) 2,77",
+      "metric": "ebitda_to_interest",
+      "metric_as_written": "Ebitda/Despesas financeiras",
+      "comparator": ">=",
+      "threshold": "2,0",
+      "current_level": "2,77",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "6ª, 7ª e 9ª Emissões",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 69,
+      "quote": "(ii) Dívida bruta/Ebitda ≤ 4,5 (ii) 3,84",
+      "metric": "other",
+      "metric_as_written": "Dívida bruta/Ebitda",
+      "comparator": "<=",
+      "threshold": "4,5",
+      "current_level": "3,84",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "6ª, 7ª e 9ª Emissões",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 69,
+      "quote": "ICSD1 ≥ 1,10 ou ≥ 1,20 ou ≥ 1,25 ou ≥ 1,30 dependendo da controlada e ICP3 ≥ 20% ou ≥ 25% dependendo da controlada",
+      "metric": "other",
+      "metric_as_written": "ICSD",
+      "comparator": ">=",
+      "threshold": "1,10",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "annual",
+      "instrument": "BNDES",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 69,
+      "quote": "ICSD1 ≥ 1,10 ou ≥ 1,20 ou ≥ 1,25 ou ≥ 1,30 dependendo da controlada e ICP3 ≥ 20% ou ≥ 25% dependendo da controlada",
+      "metric": "other",
+      "metric_as_written": "ICP",
+      "comparator": ">=",
+      "threshold": "20",
+      "current_level": null,
+      "level_unit": "percent",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "annual",
+      "instrument": "BNDES",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 69,
+      "quote": "BASA ICSD1 ≥ 1,30",
+      "metric": "other",
+      "metric_as_written": "ICSD",
+      "comparator": ">=",
+      "threshold": "1,30",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "annual",
+      "instrument": "BASA",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 69,
+      "quote": "BNB Comprometimento da capacidade de pagamento2 ≤ 70%",
+      "metric": "other",
+      "metric_as_written": "Comprometimento da capacidade de pagamento",
+      "comparator": "<=",
+      "threshold": "70",
+      "current_level": null,
+      "level_unit": "percent",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "annual",
+      "instrument": "BNB",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 69,
+      "quote": "Jaguara – 1ª Emissão Individual: ICSD1 ≥ 1,10 2,00",
+      "metric": "other",
+      "metric_as_written": "ICSD",
+      "comparator": ">=",
+      "threshold": "1,10",
+      "current_level": "2,00",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "annual",
+      "instrument": "Jaguara – 1ª Emissão",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 69,
+      "quote": "Miranda – 1ª Emissão Individual: ICSD1 ≥ 1,10 1,80",
+      "metric": "other",
+      "metric_as_written": "ICSD",
+      "comparator": ">=",
+      "threshold": "1,10",
+      "current_level": "1,80",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "annual",
+      "instrument": "Miranda – 1ª Emissão",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 69,
+      "quote": "São Pedro II – 1ª Emissão Individual: ICSD1 ≥ 1,20 0,844",
+      "metric": "other",
+      "metric_as_written": "ICSD",
+      "comparator": ">=",
+      "threshold": "1,20",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "annual",
+      "instrument": "São Pedro II – 1ª Emissão",
+      "compliance_status": "breached"
+     },
+     {
+      "page": 69,
+      "quote": "São Pedro IV – 1ª Emissão Individual: ICSD1 ≥ 1,20 1,43",
+      "metric": "other",
+      "metric_as_written": "ICSD",
+      "comparator": ">=",
+      "threshold": "1,20",
+      "current_level": "1,43",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "annual",
+      "instrument": "São Pedro IV – 1ª Emissão",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 69,
+      "quote": "Cachoeira Caldeirão – 3ª emissão Individual: ICSD1 ≥ 1,20 e ICP3 ≥ 20% 0,895 e 32%",
+      "metric": "other",
+      "metric_as_written": "ICSD",
+      "comparator": ">=",
+      "threshold": "1,20",
+      "current_level": "0,895",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "annual",
+      "instrument": "Cachoeira Caldeirão – 3ª emissão",
+      "compliance_status": "breached"
+     },
+     {
+      "page": 69,
+      "quote": "Cachoeira Caldeirão – 3ª emissão Individual: ICSD1 ≥ 1,20 e ICP3 ≥ 20% 0,895 e 32%",
+      "metric": "other",
+      "metric_as_written": "ICP",
+      "comparator": ">=",
+      "threshold": "20",
+      "current_level": "32",
+      "level_unit": "percent",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "annual",
+      "instrument": "Cachoeira Caldeirão – 3ª emissão",
+      "compliance_status": "complied"
+     }
+    ]
+   },
+   "cost_usd": "0.00180141192",
+   "cost_basis": "reported",
+   "input_tokens": 32298,
+   "output_tokens": 11844
+  },
+  {
+   "method": "extract",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "model_reported": "deepseek/deepseek-v4.1-flash-1214",
+   "provider": "PrimaLabs",
+   "error": null,
+   "value": {
+    "debt_lines": [],
+    "maturity_buckets": [],
+    "covenants": [
+     {
+      "page": 69,
+      "quote": "Cachoeira Caldeirão – 3ª emissão Individual: ICSD1 ≥ 1,20 e ICP3 ≥ 20% 0,895 e 32%",
+      "metric": "other",
+      "metric_as_written": "ICSD",
+      "comparator": ">=",
+      "threshold": "1,20",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "annual",
+      "instrument": "Cachoeira Caldeirão – 3ª emissão",
+      "compliance_status": "breached"
+     }
+    ]
+   },
+   "cost_usd": "0.00059485932",
+   "cost_basis": "reported",
+   "input_tokens": 32549,
+   "output_tokens": 144
+  }
+ ]
+}

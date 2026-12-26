@@ -1,0 +1,56 @@
+{
+ "run_id": "18660-20261226T212249Z-61bef097",
+ "cd_cvm": 18660,
+ "id_doc": 155108,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "reader": "text",
+ "vision_model": null,
+ "effort": "low",
+ "prompt_version": "debt-v2.5+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T21:22:49Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "1": "ae7ceb6bd7a46002065105705d6249ca83c469e3e76b181290dae2ff949849fb",
+  "2": "581c654393e0df8960df199ad71b6fdb91901731574e9ba6a331aa8d6a4cd74c",
+  "9": "43635cfed7bbafd1a7306b05a75887c85453637ef25e2b359da7b7d068bdb59e",
+  "28": "78d853bff28826cf85c37e3075202406679aeecada6f42cc7fe24854c5dcdf07",
+  "29": "ed84caf821ee9027400fe2bd0f4d5b1b1c4b82bd2a6b174404af67db86495e37",
+  "47": "be26b54b888bb7bd7e706263dd49dc9c683a487432b6d2993a8dfdd326c67ee3",
+  "48": "d5189693a9f460ef854114d3810b9a521b2364ff630772158fcf1436cf6ef39e",
+  "49": "e4b1acbf596170633bae1b714138d4fb359e071647e2de81ce2b8c589206a10e",
+  "50": "bec75712a68ab55a37add6a73f2ac6967e6d8e72069867d2c9740b746345adcf",
+  "51": "a9ceb6ef17898e75b7cd3668d84c40a786a6bc68eac1c8a36b12a5ef325d60f7",
+  "52": "36087f50e46f10cba1ecbde0f5e66dfe03b6b8ce8f1f81fcceba29e06daf079b",
+  "53": "b069637198820e2bc33eb4d6ec4d2f131c029301af1c4fb44016d588e655cb13",
+  "54": "3f9a57092788b02f3251a364808174d7ef2afe4cc2a271d454fbddb846100e0c",
+  "66": "51420af1801cddfba7ab15dde68b49bec4127a9f87d3f7962849785a503d18bd",
+  "67": "e9a694942f84b93f903e521bd2ef0cc8809594e8306e260fb0d49a5653e919b3",
+  "72": "d0750927f7f75e25fb8e8868e45ec9b9d6364b45df0a6806b78303bcec5a529d",
+  "73": "1b4d25d719c4b2185574c32a0d0fef6346bf85083bd7c396581d714e696c5c41",
+  "74": "e92967dbee40542ec7b91cecada32c95e1e0b19bca9e6c035491cf75676bacb2",
+  "75": "4d25caa863906e5f7d05488e49586938337cf428f176ef67c150dfcefe9b5211",
+  "76": "c496d756290d7823a218fdee22deda9f082f72ac993f8d5267ef584308923097",
+  "82": "dcb783ab460038a7fc0c0d5fcde7cf48745f7eb607f95b2d34f592ed49106204",
+  "83": "7ac1c05bf0b717f90108c79566811d9548633d5cb70956f0a3537d52265c6f7e"
+ },
+ "calls": [
+  {
+   "method": "extract",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "model_reported": "deepseek/deepseek-v4.1-flash-1214",
+   "provider": "PrimaLabs",
+   "error": null,
+   "value": {
+    "debt_lines": [],
+    "maturity_buckets": [],
+    "covenants": []
+   },
+   "cost_usd": "0.00036904032",
+   "cost_basis": "reported",
+   "input_tokens": 19066,
+   "output_tokens": 22
+  }
+ ]
+}
