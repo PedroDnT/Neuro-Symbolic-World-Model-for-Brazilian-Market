@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total_usd": "0.01063349100",
+ "total_usd": "0.01500869304",
  "calls": [
   {
    "time": "2026-12-26T16:51:31+00:00",
@@ -181,22 +181,72 @@
    "cost_usd": "0.000363627",
    "worst_usd": "0.00413638",
    "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T16:52:30+00:00",
+   "method": "extract",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "input_tokens": 31999,
+   "output_tokens": 7419,
+   "cost_usd": "0.0013579236",
+   "worst_usd": "0.00449350",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T16:52:34+00:00",
+   "method": "extract",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "input_tokens": 32895,
+   "output_tokens": 815,
+   "cost_usd": "0.00066889944",
+   "worst_usd": "0.00452852",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T16:52:35+00:00",
+   "method": "extract",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "input_tokens": 25785,
+   "output_tokens": 22,
+   "cost_usd": "0.0005025834",
+   "worst_usd": "0.00425314",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T16:52:48+00:00",
+   "method": "extract",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "input_tokens": 32490,
+   "output_tokens": 4772,
+   "cost_usd": "0.0011055924",
+   "worst_usd": "0.00453918",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T16:52:51+00:00",
+   "method": "extract",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "input_tokens": 37066,
+   "output_tokens": 166,
+   "cost_usd": "0.0007402032",
+   "worst_usd": "0.00473432",
+   "basis": "reported"
   }
  ],
  "reservations": {
-  "2dbcc8724e044d6bb10d5cdfb6b2d401": {
-   "time": "2026-12-26T16:52:10+00:00",
-   "process": 25679,
-   "method": "extract",
-   "model": "deepseek/deepseek-v4.1-flash-1214",
-   "worst_usd": "0.00449350"
-  },
   "566b92b194704f65b2a56d7c6ad33beb": {
    "time": "2026-12-26T16:52:19+00:00",
    "process": 25679,
    "method": "extract",
    "model": "deepseek/deepseek-v4.1-flash-1214",
    "worst_usd": "0.00428660"
+  },
+  "26e808829adf4e1998ad669c37a6c0d2": {
+   "time": "2026-12-26T16:52:51+00:00",
+   "process": 25679,
+   "method": "extract",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "worst_usd": "0.00404380"
   }
  }
 }

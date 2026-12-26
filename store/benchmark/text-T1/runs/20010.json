@@ -1,0 +1,79 @@
+{
+ "run_id": "20010-20261226T165248Z-5e62920a",
+ "cd_cvm": 20010,
+ "id_doc": 156081,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "reader": "text",
+ "vision_model": null,
+ "effort": "low",
+ "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T16:52:48Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "2": "0357f21ff0f7eceba0a5ca08b2c4bc1e83f6ee6fc80d03f495959d7ae78771f8",
+  "41": "e5256b65618c730f677c9cfc23dc8a4b9b9a437bb320f95be805ecff41b40f7f",
+  "42": "38761a5165e03e5d3f6c82efe2ccf4d9ea879a6b7043a9c25b0b74d10adb4290",
+  "73": "0be0d7f08a704b6d05792c5b708123299fef99238abc9ba2a90a0522e43f07c9",
+  "74": "9b66ad1fa9c77ae177eba852b343442601591d2c1115069afc0c2b4dde32ee60",
+  "75": "c5b1968707f62cfbccb1e24c66fe663c0b8e17a804d379011e892682e0f2d48c",
+  "76": "f5f82360ef3b8713e900a2f0686857548e1de93ffddd690a17fa53d26dacf4c0",
+  "77": "96624a3e40dde9bf32fde977554933ddc273ba6dd2a6266895e68ae5443bca40",
+  "78": "77ef1b986094bed12d8a1bc61dd8cf38ff0b89fbe1719cfa765f89a107bcf190",
+  "79": "3c4f8d67add600297083a4985f8ea9a355a0ffae51071795c3caa87510a43ee6",
+  "80": "cb8379ff305d1fe95ebd4b3a054cee4f8849b85208e0348e8241c0a1b61eab0a",
+  "81": "223e90a088ec511e81431805e687349507c4918005c02b771dc4c966ebb2fcc8",
+  "82": "14312f5983e86105ca020266994692c54820f68b094cf40597d69ed15c4ef5c4",
+  "88": "19fb23ac79482197dd5d6df92843b9b809dccea393ddf202b9dbfb307451d9ef",
+  "89": "24b814fed85f19b3c33bd894e3e835e38840ee8e12a8297a4c63542062c80d58",
+  "112": "1fa25d050c5c92a39468370c18ae0a4307e80b2e69d37230c18376a898de94d6",
+  "113": "ada7a54aed46ad953dc7da022092a5594969796b389ddb0371dc354d1a0ad44d",
+  "114": "3481a3108dd73ec6f2cd91e461a0c71828fcebada34fbf4ed34d11c51049dd89",
+  "115": "a7906ae20b1587cfc5a563fbe5b1313b8e30c991f69273d72f0221760e54a1f9",
+  "118": "14025a5ee6d52b7ebc5c0be5b6f7127eeb7462c480b4bbafe260e2a0f97dbde0",
+  "119": "ca2f358f60cd7ccc849cfb88eac97329631275a2f0df53083ffcae487d7b7178",
+  "123": "5115d46590fa0f26953a7ccc765bce401224a86d9e53a321f012584ef66481a4",
+  "124": "00d71129e5687d6b3c0813e1de7715e46e0e2281023bccfae2dacb685a466cf6",
+  "125": "244cce21283556a9b23249d456257afb735c058ab649d49ae21255dc0208df84",
+  "126": "77ab4c2fae603f62de78646b280850c37eb1bf121cd9bfcebfdebf577ffecb62",
+  "127": "abd8d10f4cbd7a4dd7434f7c02a40402c85e399d68c70e4d093eb908152c4430",
+  "128": "3198cac7f74675161b00300885d214d985788340d931e4508bd961d4a972e229",
+  "140": "2a4cbad431feeaed410f7584ff8804ca052b6d3cdb78e0111907ee0ebea07f36",
+  "141": "030fdc0f7ac4d4d65d540bf7145f34ff43b4134afdb1170b54f61b94420ed14b"
+ },
+ "calls": [
+  {
+   "method": "extract",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "model_reported": "deepseek/deepseek-v4.1-flash-1214",
+   "provider": "PrimaLabs",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 74,
+      "quote": "CDI de 0,80% a.a. até 1,85% a.a. 1.264.769 5.149.958 6.414.727",
+      "instrument": null,
+      "lender": null,
+      "stated_rate": "de 0,80% a.a. até 1,85% a.a.",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "6.414.727"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "maturity_buckets": [],
+    "covenants": []
+   },
+   "cost_usd": "0.0007402032",
+   "cost_basis": "reported",
+   "input_tokens": 37066,
+   "output_tokens": 166
+  }
+ ]
+}
