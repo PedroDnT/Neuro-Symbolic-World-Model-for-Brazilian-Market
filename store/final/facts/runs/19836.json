@@ -1,13 +1,13 @@
 {
- "run_id": "19836-20261226T171228Z-3c7bf6d6",
+ "run_id": "19836-20261226T213354Z-c9e957d2",
  "cd_cvm": 19836,
  "id_doc": 155203,
- "model": "meta/muse-ember-1.1",
+ "model": "mistralai/mistral-5-flash",
  "reader": "text",
  "vision_model": null,
  "effort": "low",
- "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low",
- "started_at": "2026-12-26T17:12:28Z",
+ "prompt_version": "debt-v2.5+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T21:33:54Z",
  "status": "ok",
  "error": null,
  "retry_error": null,
@@ -46,9 +46,9 @@
  "calls": [
   {
    "method": "extract",
-   "model": "meta/muse-ember-1.1",
-   "model_reported": "meta/muse-ember-1.1",
-   "provider": "Google",
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
    "error": null,
    "value": {
     "debt_lines": [
@@ -103,8 +103,8 @@
       "instrument": "Perpetual Notes",
       "lender": null,
       "stated_rate": null,
-      "indexer": "USD",
-      "currency": "USD",
+      "indexer": "OTHER_FX",
+      "currency": null,
       "swapped_to_cdi": false,
       "amounts": [
        "2.785.877"
@@ -176,11 +176,11 @@
       "page": 39,
       "quote": "Loan 4.131 VC + 4,04% 4,04% 828.619 2.695.565",
       "instrument": "Loan 4.131",
-      "lender": null,
+      "lender": "Scotiabank",
       "stated_rate": null,
-      "indexer": "OTHER_FX",
-      "currency": null,
-      "swapped_to_cdi": false,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": true,
       "amounts": [
        "828.619"
       ],
@@ -235,7 +235,7 @@
      {
       "page": 39,
       "quote": "Debêntures IGPM + 6,10% 6,10% 380.797 382.837",
-      "instrument": "Debêntures IGPM + 6,10%",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": null,
       "indexer": "OTHER",
@@ -296,11 +296,11 @@
       "page": 39,
       "quote": "Nota de Crédito de Exportação SOFR + 1,30% 5,54% 282.516 316.442",
       "instrument": "Nota de Crédito de Exportação",
-      "lender": null,
+      "lender": "CITI",
       "stated_rate": null,
       "indexer": "USD",
       "currency": "USD",
-      "swapped_to_cdi": false,
+      "swapped_to_cdi": true,
       "amounts": [
        "282.516"
       ],
@@ -311,11 +311,11 @@
       "page": 39,
       "quote": "Nota de Crédito de Exportação Pré-fixado 4,52% 274.252 —",
       "instrument": "Nota de Crédito de Exportação",
-      "lender": null,
+      "lender": "HSBC",
       "stated_rate": null,
       "indexer": "USD",
       "currency": "USD",
-      "swapped_to_cdi": false,
+      "swapped_to_cdi": true,
       "amounts": [
        "274.252"
       ],
@@ -326,11 +326,11 @@
       "page": 39,
       "quote": "Pré-Pagamento de Exportação SOFR + 1,40% 5,64% 549.611 607.136",
       "instrument": "Pré-Pagamento de Exportação",
-      "lender": null,
+      "lender": "BofA",
       "stated_rate": null,
       "indexer": "USD",
       "currency": "USD",
-      "swapped_to_cdi": false,
+      "swapped_to_cdi": true,
       "amounts": [
        "549.611"
       ],
@@ -345,7 +345,7 @@
       "stated_rate": null,
       "indexer": "IPCA",
       "currency": "BRL",
-      "swapped_to_cdi": false,
+      "swapped_to_cdi": true,
       "amounts": [
        "494.225"
       ],
@@ -405,7 +405,7 @@
       "stated_rate": null,
       "indexer": "IPCA",
       "currency": "BRL",
-      "swapped_to_cdi": false,
+      "swapped_to_cdi": true,
       "amounts": [
        "814.423"
       ],
@@ -459,28 +459,13 @@
      },
      {
       "page": 39,
-      "quote": "NCE — 276.661",
-      "instrument": "NCE",
-      "lender": null,
-      "stated_rate": null,
-      "indexer": "OTHER",
-      "currency": null,
-      "swapped_to_cdi": false,
-      "amounts": [
-       "276.661"
-      ],
-      "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
-     },
-     {
-      "page": 39,
       "quote": "Senior Notes Pré-fixado 4,73% 5.145.878 5.049.973",
       "instrument": "Senior Notes",
       "lender": null,
       "stated_rate": null,
       "indexer": "USD",
       "currency": "USD",
-      "swapped_to_cdi": false,
+      "swapped_to_cdi": true,
       "amounts": [
        "5.145.878"
       ],
@@ -731,7 +716,7 @@
       "unit": null,
       "unit_as_written": null,
       "test_frequency": "not_stated",
-      "instrument": "* Senior Notes due 2029",
+      "instrument": "Senior Notes due 2029",
       "compliance_status": "complied"
      },
      {
@@ -746,7 +731,7 @@
       "unit": null,
       "unit_as_written": null,
       "test_frequency": "not_stated",
-      "instrument": "* Senior Notes due 2030, * Senior Notes due 2031",
+      "instrument": "Senior Notes due 2030; Senior Notes due 2031",
       "compliance_status": "complied"
      },
      {
@@ -761,7 +746,7 @@
       "unit": null,
       "unit_as_written": null,
       "test_frequency": "not_stated",
-      "instrument": "* Debênture 14ª emissão",
+      "instrument": "Debênture 14ª emissão",
       "compliance_status": "complied"
      },
      {
@@ -776,7 +761,7 @@
       "unit": null,
       "unit_as_written": null,
       "test_frequency": "not_stated",
-      "instrument": "* Debênture 7° a 13°, * BNDES, *Loan 4131",
+      "instrument": "Debênture 7° a 13°; BNDES; Loan 4131",
       "compliance_status": "complied"
      },
      {
@@ -791,7 +776,7 @@
       "unit": null,
       "unit_as_written": null,
       "test_frequency": "not_stated",
-      "instrument": "* Debênture 5ª emissão",
+      "instrument": "Debênture 5ª emissão",
       "compliance_status": "complied"
      },
      {
@@ -806,14 +791,14 @@
       "unit": null,
       "unit_as_written": null,
       "test_frequency": "not_stated",
-      "instrument": "* BNDES",
+      "instrument": "BNDES",
       "compliance_status": "complied"
      },
      {
       "page": 33,
       "quote": "Índice de endividamento geral (Exigível total (x)/ Passivo total (xi) anual não poderá ser superior a 0,8 0,73",
       "metric": "other",
-      "metric_as_written": "Índice de endividamento geral (Exigível total (x)/ Passivo total (xi)",
+      "metric_as_written": "Índice de endividamento geral (Exigível total (x)/ Passivo total (xi) anual",
       "comparator": "<=",
       "threshold": "0,8",
       "current_level": "0,73",
@@ -821,7 +806,7 @@
       "unit": null,
       "unit_as_written": null,
       "test_frequency": "annual",
-      "instrument": "Sulgás",
+      "instrument": "BNDES",
       "compliance_status": "complied"
      },
      {
@@ -836,7 +821,7 @@
       "unit": null,
       "unit_as_written": null,
       "test_frequency": "not_stated",
-      "instrument": "* Debênture 1ª emissão",
+      "instrument": "Debênture 1ª emissão",
       "compliance_status": "complied"
      },
      {
@@ -851,7 +836,7 @@
       "unit": null,
       "unit_as_written": null,
       "test_frequency": "not_stated",
-      "instrument": "* Debênture 1ª emissão",
+      "instrument": "Debênture 1ª emissão",
       "compliance_status": "complied"
      },
      {
@@ -866,7 +851,7 @@
       "unit": null,
       "unit_as_written": null,
       "test_frequency": "quarterly",
-      "instrument": "*Syndicated Loan",
+      "instrument": "Syndicated Loan",
       "compliance_status": "complied"
      },
      {
@@ -881,12 +866,12 @@
       "unit": null,
       "unit_as_written": null,
       "test_frequency": "quarterly",
-      "instrument": "MLH *Syndicated Loan",
+      "instrument": "Syndicated Loan",
       "compliance_status": "complied"
      },
      {
       "page": 33,
-      "quote": "Rumo S.A. * Debênture (11ª, 12ª, 13ª e 14ª) (v) ICJ (vi) = EBITDA (ii)/Resultado financeiro (iv) não poderá ser inferior a 2,0x 3,52 * ECA",
+      "quote": "Rumo S.A. * Debênture (11ª, 12ª, 13ª e 14ª) (v) ICJ (vi) = EBITDA (ii)/Resultado financeiro (iv) não poderá ser inferior a 2,0x 3,52",
       "metric": "ebitda_to_interest",
       "metric_as_written": "ICJ (vi) = EBITDA (ii)/Resultado financeiro (iv)",
       "comparator": ">=",
@@ -896,7 +881,7 @@
       "unit": null,
       "unit_as_written": null,
       "test_frequency": "not_stated",
-      "instrument": "* Debênture (11ª, 12ª, 13ª e 14ª) (v), * ECA",
+      "instrument": "Debênture (11ª, 12ª, 13ª e 14ª)",
       "compliance_status": "complied"
      },
      {
@@ -911,47 +896,15 @@
       "unit": null,
       "unit_as_written": null,
       "test_frequency": "not_stated",
-      "instrument": "* ECA, * Senior Notes due 2028, * Senior Notes due 2032, * Debêntures (v)",
+      "instrument": "ECA; Senior Notes due 2028; Senior Notes due 2032; Debêntures (v)",
       "compliance_status": "complied"
      }
     ]
    },
-   "cost_usd": "0.00499068504",
+   "cost_usd": "0.00807218676",
    "cost_basis": "reported",
-   "input_tokens": 28836,
-   "output_tokens": 9504
-  },
-  {
-   "method": "extract",
-   "model": "meta/muse-ember-1.1",
-   "model_reported": "meta/muse-ember-1.1",
-   "provider": "Google",
-   "error": null,
-   "value": {
-    "debt_lines": [
-     {
-      "page": 39,
-      "quote": "NCE — 276.661",
-      "instrument": "NCE",
-      "lender": null,
-      "stated_rate": null,
-      "indexer": "USD",
-      "currency": "USD",
-      "swapped_to_cdi": false,
-      "amounts": [
-       "276.661"
-      ],
-      "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
-     }
-    ],
-    "maturity_buckets": [],
-    "covenants": []
-   },
-   "cost_usd": "0.00072262674",
-   "cost_basis": "reported",
-   "input_tokens": 29008,
-   "output_tokens": 1877
+   "input_tokens": 28731,
+   "output_tokens": 23918
   }
  ]
 }

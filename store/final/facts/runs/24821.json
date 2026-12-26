@@ -1,13 +1,13 @@
 {
- "run_id": "24821-20261226T171312Z-cc58bf3e",
+ "run_id": "24821-20261226T213740Z-6a775f0a",
  "cd_cvm": 24821,
  "id_doc": 154910,
- "model": "meta/muse-ember-1.1",
+ "model": "mistralai/mistral-5-flash",
  "reader": "text",
  "vision_model": null,
  "effort": "low",
- "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low",
- "started_at": "2026-12-26T17:13:12Z",
+ "prompt_version": "debt-v2.5+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T21:37:40Z",
  "status": "ok",
  "error": null,
  "retry_error": null,
@@ -42,16 +42,16 @@
  "calls": [
   {
    "method": "extract",
-   "model": "meta/muse-ember-1.1",
-   "model_reported": "meta/muse-ember-1.1",
-   "provider": "Google",
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
    "error": null,
    "value": {
     "debt_lines": [
      {
       "page": 97,
       "quote": "Citibank III (a) SOFR 0,99% US$ 304.158 abr/23 abr/27 Anual n/a 333.372 371.948 299.144 333.372 371.948 299.144",
-      "instrument": "Citibank III (a)",
+      "instrument": "Citibank III",
       "lender": "Citibank",
       "stated_rate": "0,99%",
       "indexer": "USD",
@@ -61,12 +61,12 @@
        "333.372"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
       "quote": "BofA III (b) / (d) PRE 4,93% US$ 900.000 jan/25 fev/28 Bullet n/a - - - 862.383 - -",
-      "instrument": "BofA III (b) / (d)",
+      "instrument": "BofA III",
       "lender": "BofA",
       "stated_rate": "4,93%",
       "indexer": "USD",
@@ -76,13 +76,13 @@
        "862.383"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
       "quote": "CCB Bank of China 100% do DI 1,20% R$ 85.000 mai/20 mai/26 Bullet n/a 86.763 86.096 86.492 86.763 86.096 86.492",
       "instrument": "CCB Bank of China",
-      "lender": "CCB Bank of China",
+      "lender": "Bank of China",
       "stated_rate": "1,20%",
       "indexer": "CDI",
       "currency": "BRL",
@@ -91,12 +91,12 @@
        "86.763"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
       "quote": "Outros (f) PRE/IPCA - R$ n/a n/a mar/28 Mensal Fiança - - - 972 30.809 3.577",
-      "instrument": "Outros (f)",
+      "instrument": "Outros",
       "lender": null,
       "stated_rate": null,
       "indexer": "OTHER",
@@ -106,7 +106,7 @@
        "972"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
@@ -121,12 +121,12 @@
        "1.112.251"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
       "quote": "Debêntures - 10ª emissão (a) PRE 11,82% R$ 1.628.100 jan/18 jan/28 Bullet n/a 1.617.996 1.476.975 1.723.193 33.397 33.397 33.407",
-      "instrument": "Debêntures - 10ª emissão (a)",
+      "instrument": "Debêntures - 10ª emissão",
       "lender": null,
       "stated_rate": "11,82%",
       "indexer": "FIXED",
@@ -136,14 +136,14 @@
        "33.397"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
       "quote": "Nota Comercial (b) / (g) 104,52% do DI - R$ 900.000 ago/25 set/28 Bullet Aplic. Financeira - - - 945.391 - -",
-      "instrument": "Nota Comercial (b) / (g)",
+      "instrument": "Nota Comercial",
       "lender": null,
-      "stated_rate": null,
+      "stated_rate": "104,52% do DI",
       "indexer": "CDI",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -151,14 +151,14 @@
        "945.391"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
       "quote": "Debêntures - 14ª emissão (b) 106% do DI - R$ 500.000 out/18 out/26 Anual Imóvel 128.369 254.145 380.509 128.369 254.145 380.509",
-      "instrument": "Debêntures - 14ª emissão (b)",
+      "instrument": "Debêntures - 14ª emissão",
       "lender": null,
-      "stated_rate": null,
+      "stated_rate": "106% do DI",
       "indexer": "CDI",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -166,12 +166,12 @@
        "128.369"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
       "quote": "Debêntures - 17ª emissão 3ª série (b) 100% do DI 0,79% R$ 1.000.000 jun/19 jun/29 Anual n/a 999.530 998.592 995.788 999.530 998.592 995.788",
-      "instrument": "Debêntures - 17ª emissão 3ª série (b)",
+      "instrument": "Debêntures - 17ª emissão 3ª série",
       "lender": null,
       "stated_rate": "0,79%",
       "indexer": "CDI",
@@ -181,7 +181,7 @@
        "999.530"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
@@ -196,7 +196,7 @@
        "2.639.343"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
@@ -211,7 +211,7 @@
        "1.583.606"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
@@ -226,7 +226,7 @@
        "862.683"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
@@ -241,7 +241,7 @@
        "634.326"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
@@ -256,7 +256,7 @@
        "463.432"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
@@ -271,7 +271,7 @@
        "154.461"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
@@ -286,7 +286,7 @@
        "1.160.469"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
@@ -301,7 +301,7 @@
        "1.069.311"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
@@ -316,7 +316,7 @@
        "2.039.426"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
@@ -331,7 +331,7 @@
        "2.860.228"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
@@ -346,7 +346,7 @@
        "1.562.197"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
@@ -361,12 +361,12 @@
        "1.719.428"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
       "quote": "Debêntures - 35ª emissão (e) 100% do DI 0,90% R$ 1.000.000 jun/25 jun/33 Anual n/a 1.004.258 - - 1.004.258 - -",
-      "instrument": "Debêntures - 35ª emissão (e)",
+      "instrument": "Debêntures - 35ª emissão",
       "lender": null,
       "stated_rate": "0,90%",
       "indexer": "CDI",
@@ -376,12 +376,12 @@
        "1.004.258"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
       "quote": "Debêntures - 36ª emissão 1ª Série (h) 100% do DI 1,00% R$ 1.155.520 ago/25 ago/32 Bullet n/a 1.213.785 - - 1.213.785 - -",
-      "instrument": "Debêntures - 36ª emissão 1ª Série (h)",
+      "instrument": "Debêntures - 36ª emissão 1ª Série",
       "lender": null,
       "stated_rate": "1,00%",
       "indexer": "CDI",
@@ -391,12 +391,12 @@
        "1.213.785"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
       "quote": "Debêntures - 36ª emissão 2ª Série (h) 100% do DI 1,15% R$ 531.419 ago/25 ago/35 Anual n/a 558.511 - - 558.511 - -",
-      "instrument": "Debêntures - 36ª emissão 2ª Série (h)",
+      "instrument": "Debêntures - 36ª emissão 2ª Série",
       "lender": null,
       "stated_rate": "1,15%",
       "indexer": "CDI",
@@ -406,12 +406,12 @@
        "558.511"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
       "quote": "Debêntures - 36ª emissão 3ª Série(h) 100% do DI 1,55% R$ 558.500 ago/25 ago/40 Anual n/a 587.800 - - 587.800 - -",
-      "instrument": "Debêntures - 36ª emissão 3ª Série(h)",
+      "instrument": "Debêntures - 36ª emissão 3ª Série",
       "lender": null,
       "stated_rate": "1,55%",
       "indexer": "CDI",
@@ -421,12 +421,12 @@
        "587.800"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
       "quote": "Debêntures - 38ª emissão (n) 100% do DI 1,15% R$ 3.500.000 nov/25 nov/35 Anual n/a 3.542.755 - - 3.542.755 - -",
-      "instrument": "Debêntures - 38ª emissão (n)",
+      "instrument": "Debêntures - 38ª emissão",
       "lender": null,
       "stated_rate": "1,15%",
       "indexer": "CDI",
@@ -436,12 +436,12 @@
        "3.542.755"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
       "quote": "Debêntures (Cia Saúde) - 1ª emissão (o) 100% do DI 1,10% R$ 1.000.000 nov/25 nov/33 Anual n/a - - - 1.013.502 - -",
-      "instrument": "Debêntures (Cia Saúde) - 1ª emissão (o)",
+      "instrument": "Debêntures (Cia Saúde) - 1ª emissão",
       "lender": null,
       "stated_rate": "1,10%",
       "indexer": "CDI",
@@ -451,57 +451,12 @@
        "1.013.502"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
-     },
-     {
-      "page": 97,
-      "quote": "Debêntures GGSH (f) 100% do DI 2,20% R$ 100.000 dez/23 dez/28 Semestral n/a - - - - 100.677 100.869",
-      "instrument": "Debêntures GGSH (f)",
-      "lender": null,
-      "stated_rate": "2,20%",
-      "indexer": "CDI",
-      "currency": "BRL",
-      "swapped_to_cdi": false,
-      "amounts": [
-       "100.677"
-      ],
-      "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
-     },
-     {
-      "page": 97,
-      "quote": "Debêntures GGSH (f) 100% do DI 1,70% R$ 500.000 abr/24 abr/29 Anual n/a - - - - 503.385 -",
-      "instrument": "Debêntures GGSH (f)",
-      "lender": null,
-      "stated_rate": "1,70%",
-      "indexer": "CDI",
-      "currency": "BRL",
-      "swapped_to_cdi": false,
-      "amounts": [
-       "503.385"
-      ],
-      "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
-     },
-     {
-      "page": 97,
-      "quote": "CCB GGSH (f) 100% do DI 2,42% R$ 125.000 ago/23 ago/28 Semestral Fiança - - - - 129.347 129.295",
-      "instrument": "CCB GGSH (f)",
-      "lender": "CCB",
-      "stated_rate": "2,42%",
-      "indexer": "CDI",
-      "currency": "BRL",
-      "swapped_to_cdi": false,
-      "amounts": [
-       "129.347"
-      ],
-      "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
       "quote": "Senior Notes I (a) PRE 4,95% US$ 1.596.400 jan/18 jan/28 Bullet n/a - - - 2.717.636 2.900.649 2.361.259",
-      "instrument": "Senior Notes I (a)",
+      "instrument": "Senior Notes I",
       "lender": null,
       "stated_rate": "4,95%",
       "indexer": "USD",
@@ -511,12 +466,12 @@
        "2.717.636"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
       "quote": "Senior Notes II (a) PRE 4,50% US$ 5.062.504 jan/20 jan/30 Bullet n/a - - - 3.660.862 3.745.843 3.188.554",
-      "instrument": "Senior Notes II (a)",
+      "instrument": "Senior Notes II",
       "lender": null,
       "stated_rate": "4,50%",
       "indexer": "USD",
@@ -526,12 +481,12 @@
        "3.660.862"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 97,
       "quote": "Senior Notes III (a) / (i) PRE 6,45% US$ 2.740.100 set/25 set/35 Bullet n/a - - - 2.794.721 - -",
-      "instrument": "Senior Notes III (a) / (i)",
+      "instrument": "Senior Notes III",
       "lender": null,
       "stated_rate": "6,45%",
       "indexer": "USD",
@@ -541,7 +496,7 @@
        "2.794.721"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 98,
@@ -556,7 +511,7 @@
        "43.894"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 98,
@@ -571,12 +526,12 @@
        "755.728"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 98,
       "quote": "Certificados de Recebíveis Imobiliários (CRI) - 6ª emissão (a) IPCA 4,93% R$ 1.500.000 mai/21 mai/36 Anual n/a 1.368.340 1.251.080 1.498.027 1.368.340 1.251.080 1.498.027",
-      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 6ª emissão (a)",
+      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 6ª emissão",
       "lender": null,
       "stated_rate": "4,93%",
       "indexer": "IPCA",
@@ -586,12 +541,12 @@
        "1.368.340"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 98,
       "quote": "Certificados de Recebíveis Imobiliários (CRI) - 7ª emissão 1ª série (a) IPCA 5,58% R$ 400.000 dez/21 dez/31 Anual n/a 421.157 391.767 432.387 421.157 391.767 432.387",
-      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 7ª emissão 1ª série (a)",
+      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 7ª emissão 1ª série",
       "lender": null,
       "stated_rate": "5,58%",
       "indexer": "IPCA",
@@ -601,12 +556,12 @@
        "421.157"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 98,
       "quote": "Certificados de Recebíveis Imobiliários (CRI) - 7ª emissão 2ª série (a) IPCA 6,10% R$ 600.000 dez/21 dez/36 Anual n/a 581.304 541.243 643.616 581.304 541.243 643.616",
-      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 7ª emissão 2ª série (a)",
+      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 7ª emissão 2ª série",
       "lender": null,
       "stated_rate": "6,10%",
       "indexer": "IPCA",
@@ -616,12 +571,12 @@
        "581.304"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 98,
       "quote": "Certificados de Recebíveis Imobiliários (CRI) - 8ª emissão 2ª série (a) IPCA 5,83% R$ 798.634 jun/22 jun/29 Bullet n/a 827.695 775.219 834.344 827.695 775.219 834.344",
-      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 8ª emissão 2ª série (a)",
+      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 8ª emissão 2ª série",
       "lender": null,
       "stated_rate": "5,83%",
       "indexer": "IPCA",
@@ -631,12 +586,12 @@
        "827.695"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 98,
       "quote": "Certificados de Recebíveis Imobiliários (CRI) - 8ª emissão 3ª série (a) IPCA 6,01% R$ 341.867 jun/22 jun/32 Anual n/a 345.053 322.852 358.827 345.053 322.852 358.827",
-      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 8ª emissão 3ª série (a)",
+      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 8ª emissão 3ª série",
       "lender": null,
       "stated_rate": "6,01%",
       "indexer": "IPCA",
@@ -646,12 +601,12 @@
        "345.053"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 98,
       "quote": "Certificados de Recebíveis Imobiliários (CRI) - 9ª emissão 1ª série (a) IPCA 6,38% R$ 30.000 ago/22 jul/29 Bullet n/a 32.446 30.538 32.878 32.446 30.538 32.878",
-      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 9ª emissão 1ª série (a)",
+      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 9ª emissão 1ª série",
       "lender": null,
       "stated_rate": "6,38%",
       "indexer": "IPCA",
@@ -661,12 +616,12 @@
        "32.446"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 98,
       "quote": "Certificados de Recebíveis Imobiliários (CRI) - 9ª emissão 2ª série (a) IPCA 6,54% R$ 70.000 ago/22 jul/32 Bullet n/a 73.771 69.346 77.891 73.771 69.346 77.891",
-      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 9ª emissão 2ª série (a)",
+      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 9ª emissão 2ª série",
       "lender": null,
       "stated_rate": "6,54%",
       "indexer": "IPCA",
@@ -676,12 +631,12 @@
        "73.771"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 98,
       "quote": "Certificados de Recebíveis Imobiliários (CRI) - 9ª emissão 3ª série (a) IPCA 6,77% R$ 400.000 ago/22 jul/37 Bullet n/a 409.227 386.124 455.707 409.227 386.124 455.707",
-      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 9ª emissão 3ª série (a)",
+      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 9ª emissão 3ª série",
       "lender": null,
       "stated_rate": "6,77%",
       "indexer": "IPCA",
@@ -691,7 +646,7 @@
        "409.227"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 98,
@@ -706,7 +661,7 @@
        "84.412"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 98,
@@ -721,12 +676,12 @@
        "256.541"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 98,
       "quote": "Certificados de Recebíveis Imobiliários (CRI) - 10ª emissão 3ª série (a) IPCA 6,79% R$ 82.487 dez/22 dez/29 Bullet n/a 85.780 80.247 88.031 85.780 80.247 88.031",
-      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 10ª emissão 3ª série (a)",
+      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 10ª emissão 3ª série",
       "lender": null,
       "stated_rate": "6,79%",
       "indexer": "IPCA",
@@ -736,12 +691,12 @@
        "85.780"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 98,
       "quote": "Certificados de Recebíveis Imobiliários (CRI) - 10ª emissão 4ª série (a) IPCA 6,94% R$ 55.004 dez/22 dez/32 Anual n/a 55.896 52.203 59.112 55.896 52.203 59.112",
-      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 10ª emissão 4ª série (a)",
+      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 10ª emissão 4ª série",
       "lender": null,
       "stated_rate": "6,94%",
       "indexer": "IPCA",
@@ -751,7 +706,7 @@
        "55.896"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 98,
@@ -766,12 +721,12 @@
        "442.201"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 98,
       "quote": "Certificados de Recebíveis Imobiliários (CRI) - 11ª emissão 2ª série (a) IPCA 6,20% R$ 557.457 ago/23 ago/30 Bullet n/a 559.487 523.380 573.663 559.487 523.380 573.663",
-      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 11ª emissão 2ª série (a)",
+      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 11ª emissão 2ª série",
       "lender": null,
       "stated_rate": "6,20%",
       "indexer": "IPCA",
@@ -781,12 +736,12 @@
        "559.487"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 98,
       "quote": "Certificados de Recebíveis Imobiliários (CRI) - 11ª emissão 3ª série (a) IPCA 6,55% R$ 524.038 ago/23 ago/33 Anual n/a 513.390 478.712 543.196 513.390 478.712 543.196",
-      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 11ª emissão 3ª série (a)",
+      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 11ª emissão 3ª série",
       "lender": null,
       "stated_rate": "6,55%",
       "indexer": "IPCA",
@@ -796,12 +751,12 @@
        "513.390"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 98,
-      "quote": "Certificados de Recebíveis Imobiliários (CRI) - 12ª emissão 1ª série (a) IPCA 6,69% R$ 250.000 dez/23 dez/33 Anual n/a 242.728 227.625 244.414 242.728 227.625 244.414",
-      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 12ª emissão 1ª série (a)",
+      "quote": "Certificados de Recebíveis Mobiliários (CRI) - 12ª emissão 1ª série (a) IPCA 6,69% R$ 250.000 dez/23 dez/33 Anual n/a 242.728 227.625 244.414 242.728 227.625 244.414",
+      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 12ª emissão 1ª série",
       "lender": null,
       "stated_rate": "6,69%",
       "indexer": "IPCA",
@@ -811,12 +766,12 @@
        "242.728"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 98,
-      "quote": "Certificados de Recebíveis Imobiliários (CRI) - 12ª emissão 2ª série (a) IPCA 6,95% R$ 500.000 dez/23 dez/38 Anual n/a 469.683 441.344 488.860 469.683 441.344 488.860",
-      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 12ª emissão 2ª série (a)",
+      "quote": "Certificados de Recebíveis Mobiliários (CRI) - 12ª emissão 2ª série (a) IPCA 6,95% R$ 500.000 dez/23 dez/38 Anual n/a 469.683 441.344 488.860 469.683 441.344 488.860",
+      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 12ª emissão 2ª série",
       "lender": null,
       "stated_rate": "6,95%",
       "indexer": "IPCA",
@@ -826,12 +781,12 @@
        "469.683"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 98,
-      "quote": "Certificados de Recebíveis Imobiliários (CRI) – 13ª emissão 1ª série (a) / (j) IPCA 7,22% R$ 115.114 set/25 set/35 Bullet n/a",
-      "instrument": "Certificados de Recebíveis Imobiliários (CRI) – 13ª emissão 1ª série (a) / (j)",
+      "quote": "Certificados de Recebíveis Mobiliários (CRI) – 13ª emissão 1ª série (a) / (j) IPCA 7,22% R$ 115.114 set/25 set/35 Bullet n/a - - - 111.728 - -",
+      "instrument": "Certificados de Recebíveis Imobiliários (CRI) – 13ª emissão 1ª série",
       "lender": null,
       "stated_rate": "7,22%",
       "indexer": "IPCA",
@@ -841,12 +796,12 @@
        "111.728"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 98,
-      "quote": "Certificados de Recebíveis Imobiliários (CRI) – 13ª emissão 2ª série (a) / (j) IPCA 7,10% R$ 214.886 set/25 set/45 Bullet n/a",
-      "instrument": "Certificados de Recebíveis Imobiliários (CRI) – 13ª emissão 2ª série (a) / (j)",
+      "quote": "Certificados de Recebíveis Mobiliários (CRI) – 13ª emissão 2ª série (a) / (j) IPCA 7,10% R$ 214.886 set/25 set/45 Bullet n/a - - - 208.502 - -",
+      "instrument": "Certificados de Recebíveis Imobiliários (CRI) – 13ª emissão 2ª série",
       "lender": null,
       "stated_rate": "7,10%",
       "indexer": "IPCA",
@@ -856,7 +811,7 @@
        "208.502"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      }
     ],
     "maturity_buckets": [
@@ -877,7 +832,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 100,
@@ -896,7 +851,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 100,
@@ -915,7 +870,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 100,
@@ -934,7 +889,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 100,
@@ -953,7 +908,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 100,
@@ -972,7 +927,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 130,
@@ -991,7 +946,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 130,
@@ -1010,7 +965,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 130,
@@ -1029,7 +984,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 130,
@@ -1048,28 +1003,58 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      }
     ],
     "covenants": []
    },
-   "cost_usd": "0.00651466134",
+   "cost_usd": "0.00608948604",
    "cost_basis": "reported",
-   "input_tokens": 32967,
-   "output_tokens": 13076
+   "input_tokens": 32649,
+   "output_tokens": 14202
   },
   {
    "method": "extract",
-   "model": "meta/muse-ember-1.1",
-   "model_reported": "meta/muse-ember-1.1",
-   "provider": "Google",
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
    "error": null,
    "value": {
     "debt_lines": [
      {
       "page": 98,
+      "quote": "Certificados de Recebíveis Imobiliários (CRI) - 12ª emissão 1ª série (a) IPCA 6,69% R$ 250.000 dez/23 dez/33 Anual n/a 242.728 227.625 244.414 242.728 227.625 244.414",
+      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 12ª emissão 1ª série",
+      "lender": null,
+      "stated_rate": "6,69%",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "242.728"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     },
+     {
+      "page": 98,
+      "quote": "Certificados de Recebíveis Imobiliários (CRI) - 12ª emissão 2ª série (a) IPCA 6,95% R$ 500.000 dez/23 dez/38 Anual n/a 469.683 441.344 488.860 469.683 441.344 488.860",
+      "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 12ª emissão 2ª série",
+      "lender": null,
+      "stated_rate": "6,95%",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "469.683"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     },
+     {
+      "page": 98,
       "quote": "Certificados de Recebíveis Imobiliários (CRI) – 13ª emissão 1ª série (a) / (j) IPCA 7,22% R$ 115.114 set/25 set/35 Bullet n/a - - - 111.728 - -",
-      "instrument": "Certificados de Recebíveis Imobiliários (CRI) – 13ª emissão 1ª série (a) / (j)",
+      "instrument": "Certificados de Recebíveis Imobiliários (CRI) – 13ª emissão 1ª série",
       "lender": null,
       "stated_rate": "7,22%",
       "indexer": "IPCA",
@@ -1079,12 +1064,12 @@
        "111.728"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      },
      {
       "page": 98,
       "quote": "Certificados de Recebíveis Imobiliários (CRI) – 13ª emissão 2ª série (a) / (j) IPCA 7,10% R$ 214.886 set/25 set/45 Bullet n/a - - - 208.502 - -",
-      "instrument": "Certificados de Recebíveis Imobiliários (CRI) – 13ª emissão 2ª série (a) / (j)",
+      "instrument": "Certificados de Recebíveis Imobiliários (CRI) – 13ª emissão 2ª série",
       "lender": null,
       "stated_rate": "7,10%",
       "indexer": "IPCA",
@@ -1094,16 +1079,16 @@
        "208.502"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "Valores expressos em milhares de reais"
      }
     ],
     "maturity_buckets": [],
     "covenants": []
    },
-   "cost_usd": "0.00042900462",
+   "cost_usd": "0.00073747476",
    "cost_basis": "reported",
-   "input_tokens": 33385,
-   "output_tokens": 950
+   "input_tokens": 33347,
+   "output_tokens": 1378
   }
  ]
 }

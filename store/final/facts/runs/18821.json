@@ -1,13 +1,13 @@
 {
- "run_id": "18821-20261226T171209Z-113b4c86",
+ "run_id": "18821-20261226T213206Z-0fdde9d2",
  "cd_cvm": 18821,
  "id_doc": 154655,
- "model": "meta/muse-ember-1.1",
+ "model": "mistralai/mistral-5-flash",
  "reader": "text",
  "vision_model": null,
  "effort": "low",
- "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low",
- "started_at": "2026-12-26T17:12:09Z",
+ "prompt_version": "debt-v2.5+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T21:32:06Z",
  "status": "ok",
  "error": null,
  "retry_error": null,
@@ -38,16 +38,16 @@
  "calls": [
   {
    "method": "extract",
-   "model": "meta/muse-ember-1.1",
-   "model_reported": "meta/muse-ember-1.1",
-   "provider": "Google",
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
    "error": null,
    "value": {
     "debt_lines": [
      {
       "page": 80,
       "quote": "Metrô Bahia BNDES - FINEM II (Subcrédito A e B) TJLP + 3,18% a.a. 3,4364% (b) Outubro de 2042 43.108 19.016 2.566.598 2.562.914 (c) (e)",
-      "instrument": "BNDES - FINEM II (Subcrédito A e B)",
+      "instrument": "Empréstimos e financiamentos",
       "lender": "BNDES",
       "stated_rate": "TJLP + 3,18% a.a.",
       "indexer": "TJLP_TLP",
@@ -57,12 +57,12 @@
        "2.566.598"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 80,
       "quote": "Metrô Bahia BNDES (Subcrédito A) TJLP + 3,18% a.a. N/I Outubro de 2042 - - 3.099 3.124 (c) (e)",
-      "instrument": "BNDES (Subcrédito A)",
+      "instrument": "Empréstimos e financiamentos",
       "lender": "BNDES",
       "stated_rate": "TJLP + 3,18% a.a.",
       "indexer": "TJLP_TLP",
@@ -72,12 +72,12 @@
        "3.099"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 80,
       "quote": "Metrô Bahia BNDES - FINEM II (Subcrédito E) TJLP + 4% a.a. 4,3450% (b) Outubro de 2042 13.085 6.641 701.770 699.264 (c) (e)",
-      "instrument": "BNDES - FINEM II (Subcrédito E)",
+      "instrument": "Empréstimos e financiamentos",
       "lender": "BNDES",
       "stated_rate": "TJLP + 4% a.a.",
       "indexer": "TJLP_TLP",
@@ -87,12 +87,12 @@
        "701.770"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 80,
       "quote": "Metrô Bahia BNDES (Subcrédito C) TJLP + 3,4% a.a. 3,4979% (b) Outubro de 2042 8.871 7.955 435.472 434.775 (c) (e)",
-      "instrument": "BNDES (Subcrédito C)",
+      "instrument": "Empréstimos e financiamentos",
       "lender": "BNDES",
       "stated_rate": "TJLP + 3,4% a.a.",
       "indexer": "TJLP_TLP",
@@ -102,12 +102,12 @@
        "435.472"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 80,
       "quote": "Pantanal BNDES - FINEM I (Subcrédito A e R1) TJLP + 2% a.a. 2,2338% (b) Março de 2039 17.013 6.327 520.139 544.761 (c) (e) (g)",
-      "instrument": "BNDES - FINEM I (Subcrédito A e R1)",
+      "instrument": "Empréstimos e financiamentos",
       "lender": "BNDES",
       "stated_rate": "TJLP + 2% a.a.",
       "indexer": "TJLP_TLP",
@@ -117,12 +117,12 @@
        "520.139"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 80,
       "quote": "Pantanal Caixa Econômica Federal TJLP + 2% a.a. 2,1918% (b) Março de 2039 2.598 995 99.126 103.836 (c) (e) (g)",
-      "instrument": "Caixa Econômica Federal",
+      "instrument": "Empréstimos e financiamentos",
       "lender": "Caixa Econômica Federal",
       "stated_rate": "TJLP + 2% a.a.",
       "indexer": "TJLP_TLP",
@@ -132,12 +132,12 @@
        "99.126"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 80,
       "quote": "Pantanal Caixa Econômica Federal TJLP + 2% a.a. 2,4844% (b) Março de 2039 2.671 1.034 40.667 42.541 (c) (e) (g)",
-      "instrument": "Caixa Econômica Federal",
+      "instrument": "Empréstimos e financiamentos",
       "lender": "Caixa Econômica Federal",
       "stated_rate": "TJLP + 2% a.a.",
       "indexer": "TJLP_TLP",
@@ -147,12 +147,12 @@
        "40.667"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 80,
       "quote": "RioSP BNDES - FINEM I (Subcrédito A - 1º desembolso) 8,6848420% a.a. 9,2597% (b) Fevereiro de 2047 15.027 14.917 366.263 - (c) (e) (f) (j)",
-      "instrument": "BNDES - FINEM I (Subcrédito A - 1º desembolso)",
+      "instrument": "Empréstimos e financiamentos",
       "lender": "BNDES",
       "stated_rate": "8,6848420% a.a.",
       "indexer": "FIXED",
@@ -162,12 +162,12 @@
        "366.263"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 80,
       "quote": "ViaMobilidade - Linhas 8 e 9 BNDES - FINEM II (Subcrédito A) IPCA + 7,91% a.a. 8,3342% (b) Dezembro de 2048 6.286 5.601 218.314 208.119 (c) (e) (f) (j)",
-      "instrument": "BNDES - FINEM II (Subcrédito A)",
+      "instrument": "Empréstimos e financiamentos",
       "lender": "BNDES",
       "stated_rate": "IPCA + 7,91% a.a.",
       "indexer": "IPCA",
@@ -177,12 +177,12 @@
        "218.314"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 80,
       "quote": "ViaMobilidade - Linhas 8 e 9 BNDES - FINEM II (Subcrédito A) IPCA + 7,91% a.a. 8,3297% (b) Dezembro de 2048 20.218 18.021 708.049 675.009 (c) (e) (f) (j)",
-      "instrument": "BNDES - FINEM II (Subcrédito A)",
+      "instrument": "Empréstimos e financiamentos",
       "lender": "BNDES",
       "stated_rate": "IPCA + 7,91% a.a.",
       "indexer": "IPCA",
@@ -192,12 +192,12 @@
        "708.049"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 80,
       "quote": "ViaSul BNDES - FINEM (Subcrédito A - 1º desembolso) IPCA + 4,60% a.a. 5,4367% (b) Dezembro de 2044 4.725 3.564 83.084 78.044 (c) (e) (g)",
-      "instrument": "BNDES - FINEM (Subcrédito A - 1º desembolso)",
+      "instrument": "Empréstimos e financiamentos",
       "lender": "BNDES",
       "stated_rate": "IPCA + 4,60% a.a.",
       "indexer": "IPCA",
@@ -207,12 +207,12 @@
        "83.084"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 80,
       "quote": "ViaSul BNDES - FINEM (Subcrédito B - 1º desembolso) IPCA + 4,60% a.a. 5,2196% (b) Dezembro de 2044 5.125 4.014 112.639 104.733 (c) (e) (g)",
-      "instrument": "BNDES - FINEM (Subcrédito B - 1º desembolso)",
+      "instrument": "Empréstimos e financiamentos",
       "lender": "BNDES",
       "stated_rate": "IPCA + 4,60% a.a.",
       "indexer": "IPCA",
@@ -222,12 +222,12 @@
        "112.639"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 80,
       "quote": "ViaSul BNDES - FINEM (Subcrédito B - 2º desembolso) IPCA + 4,60% a.a. 5,9391% (b) Dezembro de 2044 5.336 4.312 55.352 51.112 (c) (e) (g)",
-      "instrument": "BNDES - FINEM (Subcrédito B - 2º desembolso)",
+      "instrument": "Empréstimos e financiamentos",
       "lender": "BNDES",
       "stated_rate": "IPCA + 4,60% a.a.",
       "indexer": "IPCA",
@@ -237,12 +237,12 @@
        "55.352"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 80,
       "quote": "ViaSul BNDES (Capital de giro) Pré 7,42% a.a. N/I Outubro de 2029 - - 120.168 127.021 (k)",
-      "instrument": "BNDES (Capital de giro)",
+      "instrument": "Empréstimos e financiamentos",
       "lender": "BNDES",
       "stated_rate": "Pré 7,42% a.a.",
       "indexer": "FIXED",
@@ -252,12 +252,12 @@
        "120.168"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 80,
       "quote": "ViaSul BNDES - FINEM (Subcrédito B - 3º desembolso) IPCA + 4,598216% a.a. 5,0599% (b) Dezembro de 2044 1.113 1.067 32.460 - (c) (e) (g)",
-      "instrument": "BNDES - FINEM (Subcrédito B - 3º desembolso)",
+      "instrument": "Empréstimos e financiamentos",
       "lender": "BNDES",
       "stated_rate": "IPCA + 4,598216% a.a.",
       "indexer": "IPCA",
@@ -267,12 +267,12 @@
        "32.460"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 80,
       "quote": "ViaSul BNDES - FINEM (Subcrédito A - 1º desembolso) IPCA + 7,7788% a.a. 8,2846% (b) Dezembro de 2043 743 720 21.652 - (c) (e) (g)",
-      "instrument": "BNDES - FINEM (Subcrédito A - 1º desembolso)",
+      "instrument": "Empréstimos e financiamentos",
       "lender": "BNDES",
       "stated_rate": "IPCA + 7,7788% a.a.",
       "indexer": "IPCA",
@@ -282,12 +282,12 @@
        "21.652"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 80,
       "quote": "ViaSul BNDES - FINEM (Subcrédito B - 4º desembolso) IPCA + 4,598216% a.a. 5,0881% (b) Dezembro de 2044 4.522 4.419 130.730 - (c) (e) (g)",
-      "instrument": "BNDES - FINEM (Subcrédito B - 4º desembolso)",
+      "instrument": "Empréstimos e financiamentos",
       "lender": "BNDES",
       "stated_rate": "IPCA + 4,598216% a.a.",
       "indexer": "IPCA",
@@ -297,12 +297,12 @@
        "130.730"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 80,
       "quote": "ViaSul BNDES - FINEM (Subcrédito A - 2º desembolso) IPCA + 7,7788% a.a. 8,2926% (b) Dezembro de 2043 2.969 2.922 85.933 - (c) (e) (g)",
-      "instrument": "BNDES - FINEM (Subcrédito A - 2º desembolso)",
+      "instrument": "Empréstimos e financiamentos",
       "lender": "BNDES",
       "stated_rate": "IPCA + 7,7788% a.a.",
       "indexer": "IPCA",
@@ -312,12 +312,12 @@
        "85.933"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 80,
       "quote": "VLT Carioca BNDES - FINEM I (Subcrédito A e C) TJLP + 3,44% a.a. 3,8659% (b) Novembro de 2035 18.490 5.214 775.010 799.994 (c) (d) (e) (f)",
-      "instrument": "BNDES - FINEM I (Subcrédito A e C)",
+      "instrument": "Empréstimos e financiamentos",
       "lender": "BNDES",
       "stated_rate": "TJLP + 3,44% a.a.",
       "indexer": "TJLP_TLP",
@@ -327,12 +327,12 @@
        "775.010"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 80,
       "quote": "VLT Carioca BNDES - FINEM I (Subcrédito B) 6,14% a.a. N/I Novembro de 2035 - - 30.900 33.119 (c) (d) (e) (f)",
-      "instrument": "BNDES - FINEM I (Subcrédito B)",
+      "instrument": "Empréstimos e financiamentos",
       "lender": "BNDES",
       "stated_rate": "6,14% a.a.",
       "indexer": "FIXED",
@@ -342,12 +342,12 @@
        "30.900"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "Motiva 14a Emissão - Série 2 IPCA + 4,25% a.a. (b) Dezembro de 2028 10.167 - 350.454 439.919 (c)",
-      "instrument": "Debêntures - 14ª Emissão - Série 2",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "IPCA + 4,25% a.a.",
       "indexer": "IPCA",
@@ -357,12 +357,12 @@
        "350.454"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "Motiva 15a Emissão - Série 1 IPCA + 4,88% a.a. (b) Novembro de 2033 18.180 - 449.361 441.202 (c)",
-      "instrument": "Debêntures - 15ª Emissão - Série 1",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "IPCA + 4,88% a.a.",
       "indexer": "IPCA",
@@ -372,12 +372,12 @@
        "449.361"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "Motiva 16a Emissão - Série 2 IPCA + 6,4370% a.a. 6,9460% (a) Janeiro de 2036 24.762 918.908 876.759 (c) 33.785",
-      "instrument": "Debêntures - 16ª Emissão - Série 2",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "IPCA + 6,4370% a.a.",
       "indexer": "IPCA",
@@ -387,12 +387,12 @@
        "918.908"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "Motiva 16a Emissão - Série 2 IPCA + 6,4370% a.a. (b) Janeiro de 2036 38.337 - 1.060.972 1.001.535 (c)",
-      "instrument": "Debêntures - 16ª Emissão - Série 2",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "IPCA + 6,4370% a.a.",
       "indexer": "IPCA",
@@ -402,12 +402,12 @@
        "1.060.972"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "Motiva 17a Emissão - Série única CDI + 0,75% a.a. 0,8308% (a) Julho de 2029 7 4.617 2.407.796 2.361.551 (c) .109",
-      "instrument": "Debêntures - 17ª Emissão - Série única",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "CDI + 0,75% a.a.",
       "indexer": "CDI",
@@ -417,12 +417,12 @@
        "2.407.796"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "Motiva 18a Emissão - Série única CDI + 0,57% a.a. 0,6270% (a) Maio de 2030 3. 3.129 1.339.787 - (c) 477",
-      "instrument": "Debêntures - 18ª Emissão - Série única",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "CDI + 0,57% a.a.",
       "indexer": "CDI",
@@ -432,12 +432,12 @@
        "1.339.787"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "Motiva 19a Emissão - Série 1 CDI + 0,47% a.a 0,5150% (a) Outubro de 2032 1.43 1.397 511.588 - (c) 3",
-      "instrument": "Debêntures - 19ª Emissão - Série 1",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "CDI + 0,47% a.a",
       "indexer": "CDI",
@@ -447,12 +447,12 @@
        "511.588"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "Motiva 19a Emissão - Série 2 IPCA + 6,6497% a.a. 7,1455% (a) Outubro de 2037 14.510 14.365 391.948 - (c)",
-      "instrument": "Debêntures - 19ª Emissão - Série 2",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "IPCA + 6,6497% a.a.",
       "indexer": "IPCA",
@@ -462,12 +462,12 @@
        "391.948"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "Motiva 19a Emissão - Série 2 IPCA + 6,6497% a.a. (b) Outubro de 2037 - - 963.528 - (c)",
-      "instrument": "Debêntures - 19ª Emissão - Série 2",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "IPCA + 6,6497% a.a.",
       "indexer": "IPCA",
@@ -477,12 +477,12 @@
        "963.528"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "AutoBAn 15a Emissão - Série única CDI + 0,44% a.a. 0,4903% (a) Novembro de 2030 5.402 4.424 2.039.258 2.009.002 (c)",
-      "instrument": "Debêntures - 15ª Emissão - Série única",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "CDI + 0,44% a.a.",
       "indexer": "CDI",
@@ -492,12 +492,12 @@
        "2.039.258"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "AutoBAn 16a Emissão - Série 1 CDI + 0,50% a.a. 0,5534% (a) Julho de 2032 4.755 4.455 1.486.291 - (c)",
-      "instrument": "Debêntures - 16ª Emissão - Série 1",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "CDI + 0,50% a.a.",
       "indexer": "CDI",
@@ -507,12 +507,12 @@
        "1.486.291"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "AutoBAn 16a Emissão - Série 2 IPCA + 7,0457% a.a. (b) Julho de 2037 - - 1.181.726 - (c)",
-      "instrument": "Debêntures - 16ª Emissão - Série 2",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "IPCA + 7,0457% a.a.",
       "indexer": "IPCA",
@@ -522,12 +522,12 @@
        "1.181.726"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "PRVias 1a Emissão - Série única IPCA + 7,60% a.a. (b) Fevereiro de 2030 - - 1.097.165 - (d)",
-      "instrument": "Debêntures - 1ª Emissão - Série única",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "IPCA + 7,60% a.a.",
       "indexer": "IPCA",
@@ -537,12 +537,12 @@
        "1.097.165"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "RioSP 2a Emissão - Série 1 IPCA + 6,90% a.a. 6,9791% (a) Junho de 2047 3.78 3.604 530.139 507.546 (e) (f) (g) (h) (k) 3",
-      "instrument": "Debêntures - 2ª Emissão - Série 1",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "IPCA + 6,90% a.a.",
       "indexer": "IPCA",
@@ -552,12 +552,12 @@
        "530.139"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "RioSP 2a Emissão - Série 2 IPCA + 6,90% a.a. 6,9791% (a) Junho de 2047 15.1 14.415 2.120.557 2.030.183 (e) (f) (g) (h) (k) 31",
-      "instrument": "Debêntures - 2ª Emissão - Série 2",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "IPCA + 6,90% a.a.",
       "indexer": "IPCA",
@@ -567,12 +567,12 @@
        "2.120.557"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "RioSP 2a Emissão - Série 3 IPCA + 6,90% a.a. 6,9691% (a) Junho de 2047 8.72 8.670 1.376.310 - (e) (f) (g) (h) (k) 1",
-      "instrument": "Debêntures - 2ª Emissão - Série 3",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "IPCA + 6,90% a.a.",
       "indexer": "IPCA",
@@ -582,12 +582,12 @@
        "1.376.310"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "RodoAnel Oeste 8ª Emissão - Série única IPCA + 5,95% a.a. 6,4342% (a) Abril de 2031 9.465 7.173 438.819 418.696 (c)",
-      "instrument": "Debêntures - 8ª Emissão - Série única",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "IPCA + 5,95% a.a.",
       "indexer": "IPCA",
@@ -597,12 +597,12 @@
        "438.819"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "RodoAnel Oeste 9ª Emissão - Série única CDI + 0,50% a.a. 0,6058% (a) Novembro de 2028 407 261 132.363 131.617 (c)",
-      "instrument": "Debêntures - 9ª Emissão - Série única",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "CDI + 0,50% a.a.",
       "indexer": "CDI",
@@ -612,12 +612,12 @@
        "132.363"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "Rota Sorocabana 2a Emissão - Série única IPCA + 7,78% a.a. (b) Fevereiro de 2033 - - 2.253.233 - (d)",
-      "instrument": "Debêntures - 2ª Emissão - Série única",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "IPCA + 7,78% a.a.",
       "indexer": "IPCA",
@@ -627,12 +627,12 @@
        "2.253.233"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "SPVias 13ª Emissão - Série única CDI + 1,30% a.a. 1,5477% (a) Março 2028 1.022 531 245.331 242.321 (c)",
-      "instrument": "Debêntures - 13ª Emissão - Série única",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "CDI + 1,30% a.a.",
       "indexer": "CDI",
@@ -642,12 +642,12 @@
        "245.331"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "SPVias 14ª Emissão - Série única CDI + 0,47% a.a. 0,6142% (a) Maio de 2029 2.171 1.370 549.492 641.251 (c)",
-      "instrument": "Debêntures - 14ª Emissão - Série única",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "CDI + 0,47% a.a.",
       "indexer": "CDI",
@@ -657,12 +657,12 @@
        "549.492"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "ViaCosteira 1a Emissão - Série única CDI + 0,47% a.a. 0,5861% (a) Setembro de 2027 1.031 604 311.959 307.566 (d)",
-      "instrument": "Debêntures - 1ª Emissão - Série única",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "CDI + 0,47% a.a.",
       "indexer": "CDI",
@@ -672,12 +672,12 @@
        "311.959"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "ViaCosteira 2a Emissão - Série única CDI + 0,38% a.a. 0,4458% (a) Setembro de 2028 723 663 386.921 - (d)",
-      "instrument": "Debêntures - 2ª Emissão - Série única",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "CDI + 0,38% a.a.",
       "indexer": "CDI",
@@ -687,12 +687,12 @@
        "386.921"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "ViaLagos 7ª Emissão - Série única CDI + 0,60% a.a. 0,6895% (a) Dezembro de 2031 1.217 1.049 200.916 199.749 (c)",
-      "instrument": "Debêntures - 7ª Emissão - Série única",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "CDI + 0,60% a.a.",
       "indexer": "CDI",
@@ -702,12 +702,12 @@
        "200.916"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "ViaMobilidade - Linhas 5 e 17 2a Emissão - Série única 9,76% a.a. (b) Abril de 2030 20.919 - 428.597 425.673 (e) (f) (g) (j)",
-      "instrument": "Debêntures - 2ª Emissão - Série única",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "9,76% a.a.",
       "indexer": "FIXED",
@@ -717,12 +717,12 @@
        "428.597"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "ViaMobilidade - Linhas 8 e 9 3a Emissão - Série única IPCA + 6,4544% a.a. 6,5219% (a) Outubro de 2048 19.901 17.193 2.818.850 2.698.458 (e) (f) (g) (i) (h) (k)",
-      "instrument": "Debêntures - 3ª Emissão - Série única",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "IPCA + 6,4544% a.a.",
       "indexer": "IPCA",
@@ -732,12 +732,12 @@
        "2.818.850"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "ViaMobilidade - Linhas 8 e 9 4a Emissão - Série única IPCA + 7,25% a.a. 7,9038% (a) Janeiro de 2042 53.672 46.872 1.345.269 1.282.646 (e) (f) (g) (i) (h) (k)",
-      "instrument": "Debêntures - 4ª Emissão - Série única",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "IPCA + 7,25% a.a.",
       "indexer": "IPCA",
@@ -747,12 +747,12 @@
        "1.345.269"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "ViaQuatro 5a Emissão - Série 1 CDI + 2,30% a.a. 2,5373% (a) Março de 2028 10.07 815 325.069 429.440 (e) (f) (g) 2",
-      "instrument": "Debêntures - 5ª Emissão - Série 1",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "CDI + 2,30% a.a.",
       "indexer": "CDI",
@@ -762,12 +762,12 @@
        "325.069"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "ViaQuatro 5a Emissão - Série 2 IPCA + 7,0737% a.a. 7,2943% (a) Março de 2028 5. 516 299.117 383.997 (e) (f) (g) 534",
-      "instrument": "Debêntures - 5ª Emissão - Série 2",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "IPCA + 7,0737% a.a.",
       "indexer": "IPCA",
@@ -777,12 +777,12 @@
        "299.117"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "ViaQuatro 6a Emissão - Série única CDI + 1,10% a.a. 1,1493% (a) Junho de 2031 2 2.015 944.153 942.249 (c) .629",
-      "instrument": "Debêntures - 6ª Emissão - Série única",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "CDI + 1,10% a.a.",
       "indexer": "CDI",
@@ -792,12 +792,12 @@
        "944.153"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "ViaSul 1a Emissão - Série única IPCA + 6,70% a.a. 6,6699% (a) Fevereiro de 2045 6.286 4.628 1.078.216 1.003.268 (f) (g) (h)",
-      "instrument": "Debêntures - 1ª Emissão - Série única",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": "IPCA + 6,70% a.a.",
       "indexer": "IPCA",
@@ -807,12 +807,12 @@
        "1.078.216"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "VLT Carioca 2a Emissão - Série única (Nota Comercial) CDI + 2,50% a.a. 3,4151% (a) Setembro de 2026 1.263 336 65.909 55.774 (d)",
-      "instrument": "Debêntures - 2ª Emissão - Série única (Nota Comercial)",
+      "instrument": "Nota Comercial",
       "lender": null,
       "stated_rate": "CDI + 2,50% a.a.",
       "indexer": "CDI",
@@ -822,12 +822,12 @@
        "65.909"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 83,
       "quote": "VLT Carioca 4a Emissão - Série única (Nota Comercial) CDI + 0,32% a.a. 0,5696% (a) Maio de 2026 188 79 83.264 - (d)",
-      "instrument": "Debêntures - 4ª Emissão - Série única (Nota Comercial)",
+      "instrument": "Nota Comercial",
       "lender": null,
       "stated_rate": "CDI + 0,32% a.a.",
       "indexer": "CDI",
@@ -837,7 +837,7 @@
        "83.264"
       ],
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      }
     ],
     "maturity_buckets": [
@@ -858,7 +858,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 41,
@@ -877,7 +877,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 41,
@@ -896,7 +896,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 41,
@@ -915,7 +915,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 41,
@@ -934,7 +934,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 41,
@@ -953,7 +953,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 41,
@@ -972,7 +972,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 41,
@@ -991,7 +991,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 41,
@@ -1010,7 +1010,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 41,
@@ -1029,7 +1029,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 82,
@@ -1048,7 +1048,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 82,
@@ -1067,7 +1067,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 82,
@@ -1086,7 +1086,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 82,
@@ -1105,7 +1105,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 82,
@@ -1124,7 +1124,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 84,
@@ -1143,7 +1143,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 84,
@@ -1162,7 +1162,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 84,
@@ -1181,7 +1181,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 84,
@@ -1200,7 +1200,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      },
      {
       "page": 84,
@@ -1219,15 +1219,15 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "milhar mais próximo"
+      "unit_as_written": "Todos os saldos foram arredondados para o milhar mais próximo, exceto quando indicado de outra forma."
      }
     ],
     "covenants": []
    },
-   "cost_usd": "0.00639054504",
+   "cost_usd": "0.00729537732",
    "cost_basis": "reported",
-   "input_tokens": 25201,
-   "output_tokens": 14271
+   "input_tokens": 25427,
+   "output_tokens": 21805
   }
  ]
 }

@@ -1,13 +1,13 @@
 {
- "run_id": "24112-20261226T171311Z-38e08f07",
+ "run_id": "24112-20261226T213653Z-0beb4f1b",
  "cd_cvm": 24112,
  "id_doc": 155967,
- "model": "meta/muse-ember-1.1",
+ "model": "mistralai/mistral-5-flash",
  "reader": "text",
  "vision_model": null,
  "effort": "low",
- "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low",
- "started_at": "2026-12-26T17:13:11Z",
+ "prompt_version": "debt-v2.5+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T21:36:53Z",
  "status": "ok",
  "error": null,
  "retry_error": null,
@@ -29,223 +29,12 @@
  "calls": [
   {
    "method": "extract",
-   "model": "meta/muse-ember-1.1",
-   "model_reported": "meta/muse-ember-1.1",
-   "provider": "Google",
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
    "error": null,
    "value": {
-    "debt_lines": [
-     {
-      "page": 28,
-      "quote": "Senior notes – 2026 7,3% 7,8% jun/26 196.241 - - - - - 12.815 (22.119) - 648 187.585",
-      "instrument": "Senior notes – 2026",
-      "lender": null,
-      "stated_rate": "7,3%",
-      "indexer": "USD",
-      "currency": "USD",
-      "swapped_to_cdi": false,
-      "amounts": [
-       "187.585"
-      ],
-      "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
-     },
-     {
-      "page": 28,
-      "quote": "Senior notes – 2028 11,9% 13,3% ago/28 6.196.281 - - - - (555) 56.727 (307.514) (5.929.442) 3.762 19.259",
-      "instrument": "Senior notes – 2028",
-      "lender": null,
-      "stated_rate": "11,9%",
-      "indexer": "USD",
-      "currency": "USD",
-      "swapped_to_cdi": false,
-      "amounts": [
-       "19.259"
-      ],
-      "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
-     },
-     {
-      "page": 28,
-      "quote": "Senior notes – 2029 11,5% 11,5% mai/29 1.533.659 - - - - (815) 15.635 (75.894) (1.443.339) - 29.246",
-      "instrument": "Senior notes – 2029",
-      "lender": null,
-      "stated_rate": "11,5%",
-      "indexer": "USD",
-      "currency": "USD",
-      "swapped_to_cdi": false,
-      "amounts": [
-       "29.246"
-      ],
-      "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
-     },
-     {
-      "page": 28,
-      "quote": "Senior notes – 2030 10,9% 10,9% mai/30 3.649.185 - - - - (5.096) 46.605 (188.650) (3.309.622) - 192.422",
-      "instrument": "Senior notes – 2030",
-      "lender": null,
-      "stated_rate": "10,9%",
-      "indexer": "USD",
-      "currency": "USD",
-      "swapped_to_cdi": false,
-      "amounts": [
-       "192.422"
-      ],
-      "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
-     },
-     {
-      "page": 28,
-      "quote": "Senior notes 1L – 2028 (a) 11,9% 11,9% ago/28 - 396.779 - - (177.843) (182.960) 639.724 (411.731) 6.084.736 - 6.348.705",
-      "instrument": "Senior notes 1L – 2028 (a)",
-      "lender": null,
-      "stated_rate": "11,9%",
-      "indexer": "USD",
-      "currency": "USD",
-      "swapped_to_cdi": false,
-      "amounts": [
-       "6.348.705"
-      ],
-      "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
-     },
-     {
-      "page": 28,
-      "quote": "Senior notes 2L – 2029 11,5% 11,5% mai/29 - 26.854 - (489.310) (40.281) (48.685) 104.196 (62.713) 1.443.339 - 933.400",
-      "instrument": "Senior notes 2L – 2029",
-      "lender": null,
-      "stated_rate": "11,5%",
-      "indexer": "USD",
-      "currency": "USD",
-      "swapped_to_cdi": false,
-      "amounts": [
-       "933.400"
-      ],
-      "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
-     },
-     {
-      "page": 28,
-      "quote": "Senior notes 2L – 2030 10,9% 10,9% mai/30 - 58.290 - (1.123.740) (87.443) (105.702) 226.289 (143.940) 3.309.622 - 2.133.376",
-      "instrument": "Senior notes 2L – 2030",
-      "lender": null,
-      "stated_rate": "10,9%",
-      "indexer": "USD",
-      "currency": "USD",
-      "swapped_to_cdi": false,
-      "amounts": [
-       "2.133.376"
-      ],
-      "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
-     },
-     {
-      "page": 28,
-      "quote": "DIP – 2026 15,0% 23,1% (b) fev/26 - 9.390.624 - - - (588.089) 589.039 (95.266) - 298.553 9.594.861",
-      "instrument": "DIP – 2026",
-      "lender": null,
-      "stated_rate": "15,0%",
-      "indexer": "USD",
-      "currency": "USD",
-      "swapped_to_cdi": false,
-      "amounts": [
-       "9.594.861"
-      ],
-      "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
-     },
-     {
-      "page": 28,
-      "quote": "Aeronaves, motores e outros Sofr 1M + 4,6% 8,5% mai/26 729.110 - - - - (45.768) 43.311 (80.289) - - 646.364",
-      "instrument": "Aeronaves, motores e outros",
-      "lender": null,
-      "stated_rate": "Sofr 1M + 4,6%",
-      "indexer": "USD",
-      "currency": "USD",
-      "swapped_to_cdi": false,
-      "amounts": [
-       "646.364"
-      ],
-      "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
-     },
-     {
-      "page": 28,
-      "quote": "Sofr 3M + 2,6% 10,0% dez/27 116.145 284.671 - - (137.561) (42.547) 17.131 (22.620) - 5.111 220.330",
-      "instrument": "Aeronaves, motores e outros",
-      "lender": null,
-      "stated_rate": "Sofr 3M + 2,6%",
-      "indexer": "USD",
-      "currency": "USD",
-      "swapped_to_cdi": false,
-      "amounts": [
-       "220.330"
-      ],
-      "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
-     },
-     {
-      "page": 28,
-      "quote": "Cartas de crédito executadas (d) - - - - 1.291.133 102.757 - - - - (17.784) - - 1.376.106",
-      "instrument": "Cartas de crédito executadas (d)",
-      "lender": null,
-      "stated_rate": null,
-      "indexer": "USD",
-      "currency": "USD",
-      "swapped_to_cdi": false,
-      "amounts": [
-       "1.376.106"
-      ],
-      "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
-     },
-     {
-      "page": 28,
-      "quote": "Debêntures (a) CDI + 4,0% 18,8% fev/31 841.858 - - - (210.379) (104.684) 134.564 - (9.635) 6.749 658.473",
-      "instrument": "Debêntures (a)",
-      "lender": null,
-      "stated_rate": "CDI + 4,0%",
-      "indexer": "CDI",
-      "currency": "BRL",
-      "swapped_to_cdi": false,
-      "amounts": [
-       "658.473"
-      ],
-      "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
-     },
-     {
-      "page": 28,
-      "quote": "Cartas de crédito executadas (d) - - - - 704.757 - - (35.215) - - - - - 669.542",
-      "instrument": "Cartas de crédito executadas (d)",
-      "lender": null,
-      "stated_rate": null,
-      "indexer": "OTHER",
-      "currency": "BRL",
-      "swapped_to_cdi": false,
-      "amounts": [
-       "669.542"
-      ],
-      "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
-     },
-     {
-      "page": 38,
-      "quote": "Debêntures 12,3% 12,3% out/28 1.182.368 84.884 (1.006.544) (351.581) (188.780) 405.207 22.097 249.715 397.366",
-      "instrument": "Debêntures",
-      "lender": null,
-      "stated_rate": "12,3%",
-      "indexer": "USD",
-      "currency": "USD",
-      "swapped_to_cdi": false,
-      "amounts": [
-       "397.366"
-      ],
-      "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
-     }
-    ],
+    "debt_lines": [],
     "maturity_buckets": [
      {
       "page": 30,
@@ -509,9 +298,9 @@
      },
      {
       "page": 32,
-      "quote": "(i) O saldo total de caixa no último dia do trimestre não seja inferior a R$1 bilhão. Atingido",
+      "quote": "(i) O saldo total de caixa no último dia do trimestre não seja inferior a R$1 bilhão.",
       "metric": "cash",
-      "metric_as_written": "saldo total de caixa",
+      "metric_as_written": "O saldo total de caixa no último dia do trimestre",
       "comparator": ">=",
       "threshold": "1",
       "current_level": null,
@@ -519,14 +308,14 @@
       "unit": "billion",
       "unit_as_written": "bilhão",
       "test_frequency": "quarterly",
-      "instrument": null,
+      "instrument": "9° e 10° emissão de debêntures da ALAB",
       "compliance_status": "complied"
      },
      {
       "page": 32,
-      "quote": "(ii) Alavancagem: igual ou menor a 5,50, sendo o referido Índice obtido por dívida líquida / EBITDA no último dia do exercício. Não atingido",
+      "quote": "(ii) Alavancagem: igual ou menor a 5,50, sendo o referido Índice obtido por dívida líquida / EBITDA no último dia do exercício.",
       "metric": "net_debt_to_ebitda",
-      "metric_as_written": "Alavancagem",
+      "metric_as_written": "Alavancagem: dívida líquida / EBITDA",
       "comparator": "<=",
       "threshold": "5,50",
       "current_level": null,
@@ -534,12 +323,12 @@
       "unit": null,
       "unit_as_written": null,
       "test_frequency": "annual",
-      "instrument": null,
+      "instrument": "9° e 10° emissão de debêntures da ALAB",
       "compliance_status": "breached"
      },
      {
       "page": 32,
-      "quote": "(i) Liquidez Imediata superior a R$ 350 milhões em 31 de março de 2025; (ii) Liquidez Imediata superior a R$ 500 milhões a partir de 30 de junho de 2025.",
+      "quote": "(ii) Liquidez Imediata superior a R$ 500 milhões a partir de 30 de junho de 2025.",
       "metric": "other",
       "metric_as_written": "Liquidez Imediata",
       "comparator": ">",
@@ -554,10 +343,10 @@
      }
     ]
    },
-   "cost_usd": "0.00330842754",
+   "cost_usd": "0.00251899164",
    "cost_basis": "reported",
-   "input_tokens": 13811,
-   "output_tokens": 7654
+   "input_tokens": 14345,
+   "output_tokens": 6844
   }
  ]
 }

@@ -1,13 +1,13 @@
 {
- "run_id": "20788-20261226T171300Z-71dd3c92",
+ "run_id": "20788-20261226T213618Z-8f2913a5",
  "cd_cvm": 20788,
  "id_doc": 155455,
- "model": "meta/muse-ember-1.1",
+ "model": "mistralai/mistral-5-flash",
  "reader": "text",
  "vision_model": null,
  "effort": "low",
- "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low",
- "started_at": "2026-12-26T17:13:00Z",
+ "prompt_version": "debt-v2.5+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T21:36:18Z",
  "status": "ok",
  "error": null,
  "retry_error": null,
@@ -27,9 +27,9 @@
  "calls": [
   {
    "method": "extract",
-   "model": "meta/muse-ember-1.1",
-   "model_reported": "meta/muse-ember-1.1",
-   "provider": "Google",
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
    "error": null,
    "value": {
     "debt_lines": [
@@ -38,7 +38,7 @@
       "quote": "NCE / Capital de Giro CDI + Taxa Fixa + Pré Fixado 16,43% 2,00 1.343.944 1.266.464",
       "instrument": "NCE / Capital de Giro",
       "lender": null,
-      "stated_rate": "16,43%",
+      "stated_rate": null,
       "indexer": "OTHER",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -46,14 +46,14 @@
        "1.343.944"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de Reais"
+      "unit_as_written": "Valores expressos em milhares de Reais"
      },
      {
       "page": 63,
       "quote": "CPR / CCB CDI 16,14% 2,06 4.496.485 4.599.447",
       "instrument": "CPR / CCB",
       "lender": null,
-      "stated_rate": "16,14%",
+      "stated_rate": null,
       "indexer": "CDI",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -61,14 +61,14 @@
        "4.496.485"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de Reais"
+      "unit_as_written": "Valores expressos em milhares de Reais"
      },
      {
       "page": 63,
       "quote": "CRA CDI + IPCA + Pré fixado + Taxa fixa 13,19% 7,30 19.644.879 12.186.259",
       "instrument": "CRA",
       "lender": null,
-      "stated_rate": "13,19%",
+      "stated_rate": null,
       "indexer": "OTHER",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -76,14 +76,14 @@
        "19.644.879"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de Reais"
+      "unit_as_written": "Valores expressos em milhares de Reais"
      },
      {
       "page": 63,
       "quote": "Debêntures IPCA 10,30% 4,45 5.538.472 5.337.210",
       "instrument": "Debêntures",
       "lender": null,
-      "stated_rate": "10,30%",
+      "stated_rate": null,
       "indexer": "IPCA",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -91,14 +91,14 @@
        "5.538.472"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de Reais"
+      "unit_as_written": "Valores expressos em milhares de Reais"
      },
      {
       "page": 63,
       "quote": "FINAME/FINEP Taxa Fixa 5,50% 4,96 50.090 -",
       "instrument": "FINAME/FINEP",
       "lender": null,
-      "stated_rate": "5,50%",
+      "stated_rate": null,
       "indexer": "FIXED",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -106,14 +106,14 @@
        "50.090"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de Reais"
+      "unit_as_written": "Valores expressos em milhares de Reais"
      },
      {
       "page": 63,
       "quote": "Pré-pagamento / NCE / ACC Taxa fixa + Sofr / Pré fixado + V.C 6,11% 2,11 9.590.987 6.975.777",
       "instrument": "Pré-pagamento / NCE / ACC",
       "lender": null,
-      "stated_rate": "6,11%",
+      "stated_rate": null,
       "indexer": "USD",
       "currency": "USD",
       "swapped_to_cdi": false,
@@ -121,29 +121,29 @@
        "9.590.987"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de Reais"
+      "unit_as_written": "Valores expressos em milhares de Reais"
      },
      {
       "page": 63,
       "quote": "Bonds Taxa fixa + V.C / Pré fixado 5,08% 7,81 18.328.013 20.525.424",
       "instrument": "Bonds",
       "lender": null,
-      "stated_rate": "5,08%",
-      "indexer": "OTHER_FX",
-      "currency": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
       "swapped_to_cdi": false,
       "amounts": [
        "18.328.013"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de Reais"
+      "unit_as_written": "Valores expressos em milhares de Reais"
      },
      {
       "page": 63,
       "quote": "Empréstimo bancário Taxa fixa + Sofr + V.C 5,98% 1,21 5.252.173 5.340.520",
       "instrument": "Empréstimo bancário",
       "lender": null,
-      "stated_rate": "5,98%",
+      "stated_rate": null,
       "indexer": "USD",
       "currency": "USD",
       "swapped_to_cdi": false,
@@ -151,14 +151,14 @@
        "5.252.173"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de Reais"
+      "unit_as_written": "Valores expressos em milhares de Reais"
      },
      {
       "page": 63,
       "quote": "Linha de credito rotativo - revolving Taxa fixa + Sofr 6,71% 4,82 2.337.544 3.057.761",
       "instrument": "Linha de credito rotativo - revolving",
       "lender": null,
-      "stated_rate": "6,71%",
+      "stated_rate": null,
       "indexer": "USD",
       "currency": "USD",
       "swapped_to_cdi": false,
@@ -166,37 +166,37 @@
        "2.337.544"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de Reais"
+      "unit_as_written": "Valores expressos em milhares de Reais"
      },
      {
       "page": 63,
       "quote": "Capital de giro Pré fixado / Taxa fixa / Eibor 10,37% 1,52 1.526.782 1.258.761",
       "instrument": "Capital de giro",
       "lender": null,
-      "stated_rate": "10,37%",
-      "indexer": "EUR",
-      "currency": "EUR",
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
       "swapped_to_cdi": false,
       "amounts": [
        "1.526.782"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de Reais"
+      "unit_as_written": "Valores expressos em milhares de Reais"
      },
      {
       "page": 63,
       "quote": "CRA Taxa Fixa 6,19% 3,82 540.096 576.008",
       "instrument": "CRA",
       "lender": null,
-      "stated_rate": "6,19%",
-      "indexer": "OTHER_FX",
-      "currency": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
       "swapped_to_cdi": false,
       "amounts": [
        "540.096"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de Reais"
+      "unit_as_written": "Valores expressos em milhares de Reais"
      }
     ],
     "maturity_buckets": [
@@ -217,7 +217,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "em milhares de Reais"
+      "unit_as_written": "Valores expresso em milhares de Reais"
      },
      {
       "page": 64,
@@ -236,7 +236,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "em milhares de Reais"
+      "unit_as_written": "Valores expresso em milhares de Reais"
      },
      {
       "page": 64,
@@ -255,7 +255,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "em milhares de Reais"
+      "unit_as_written": "Valores expresso em milhares de Reais"
      },
      {
       "page": 64,
@@ -274,7 +274,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "em milhares de Reais"
+      "unit_as_written": "Valores expresso em milhares de Reais"
      },
      {
       "page": 64,
@@ -293,47 +293,15 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "em milhares de Reais"
+      "unit_as_written": "Valores expresso em milhares de Reais"
      }
     ],
     "covenants": [
      {
       "page": 65,
-      "quote": "a relação entre a Dívida Líquida e o EBITDA LTM (dos últimos doze meses) tem o limite de 4,75x",
+      "quote": "A Companhia possui contrato de empréstimo com covenants, isto é, a relação entre a Dívida Líquida e o EBITDA LTM (dos últimos doze meses) tem o limite de 4,75x.",
       "metric": "net_debt_to_ebitda",
-      "metric_as_written": "Dívida Líquida e o EBITDA LTM",
-      "comparator": "not_stated",
-      "threshold": "4,75",
-      "current_level": "3,05",
-      "level_unit": "times",
-      "unit": null,
-      "unit_as_written": null,
-      "test_frequency": "not_stated",
-      "instrument": "contrato de empréstimo",
-      "compliance_status": "complied"
-     }
-    ]
-   },
-   "cost_usd": "0.00211473504",
-   "cost_basis": "reported",
-   "input_tokens": 14756,
-   "output_tokens": 4020
-  },
-  {
-   "method": "extract",
-   "model": "meta/muse-ember-1.1",
-   "model_reported": "meta/muse-ember-1.1",
-   "provider": "Google",
-   "error": null,
-   "value": {
-    "debt_lines": [],
-    "maturity_buckets": [],
-    "covenants": [
-     {
-      "page": 65,
-      "quote": "a relação entre a Dívida Líquida e o EBITDA LTM (dos últimos doze meses) tem o limite de 4,75x",
-      "metric": "net_debt_to_ebitda",
-      "metric_as_written": "Dívida Líquida e o EBITDA LTM",
+      "metric_as_written": "relação entre a Dívida Líquida e o EBITDA LTM (dos últimos doze meses)",
       "comparator": "not_stated",
       "threshold": "4,75",
       "current_level": null,
@@ -346,10 +314,122 @@
      }
     ]
    },
-   "cost_usd": "0.00066120714",
+   "cost_usd": "0.00269957556",
    "cost_basis": "reported",
-   "input_tokens": 14989,
-   "output_tokens": 1768
+   "input_tokens": 15271,
+   "output_tokens": 6017
+  },
+  {
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": {
+    "debt_lines": [],
+    "maturity_buckets": [
+     {
+      "page": 64,
+      "quote": "2026 6.482.796 2.184.179 13.621.763 10.004.959",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "13.621.763"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de Reais"
+     },
+     {
+      "page": 64,
+      "quote": "2027 6.790.205 2.858.936 11.090.749 5.364.504",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "11.090.749"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de Reais"
+     },
+     {
+      "page": 64,
+      "quote": "2028 4.141.804 3.393.699 5.182.333 7.381.965",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "5.182.333"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de Reais"
+     },
+     {
+      "page": 64,
+      "quote": "2029 2.451.772 2.627.352 6.999.276 9.989.764",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "6.999.276"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de Reais"
+     },
+     {
+      "page": 64,
+      "quote": "2030 em diante 7.154.921 5.710.391 31.755.344 20.029.588",
+      "period_label": "2030 em diante",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "31.755.344"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de Reais"
+     }
+    ],
+    "covenants": []
+   },
+   "cost_usd": "0.00042874128",
+   "cost_basis": "reported",
+   "input_tokens": 15896,
+   "output_tokens": 819
   }
  ]
 }

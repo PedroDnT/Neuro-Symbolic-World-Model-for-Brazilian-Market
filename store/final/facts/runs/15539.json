@@ -1,13 +1,13 @@
 {
- "run_id": "15539-20261226T171155Z-e3d5b509",
+ "run_id": "15539-20261226T213002Z-2939a888",
  "cd_cvm": 15539,
  "id_doc": 154723,
- "model": "meta/muse-ember-1.1",
+ "model": "mistralai/mistral-5-flash",
  "reader": "text",
  "vision_model": null,
  "effort": "low",
- "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low",
- "started_at": "2026-12-26T17:11:55Z",
+ "prompt_version": "debt-v2.5+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T21:30:02Z",
  "status": "ok",
  "error": null,
  "retry_error": null,
@@ -42,16 +42,16 @@
  "calls": [
   {
    "method": "extract",
-   "model": "meta/muse-ember-1.1",
-   "model_reported": "meta/muse-ember-1.1",
-   "provider": "Meta",
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
    "error": null,
    "value": {
     "debt_lines": [
      {
       "page": 70,
       "quote": "Indexados a taxas flutuantes 41.604 38.700 1.680 1.672",
-      "instrument": "Denominados em R$ Indexados a taxas flutuantes",
+      "instrument": "Empréstimos e financiamentos",
       "lender": null,
       "stated_rate": null,
       "indexer": "OTHER",
@@ -61,12 +61,12 @@
        "41.604"
       ],
       "unit": "million",
-      "unit_as_written": "milhões de reais"
+      "unit_as_written": "Valores expressos em milhões de reais"
      },
      {
       "page": 70,
       "quote": "Indexados a taxas fixas 5.957 1.320 - -",
-      "instrument": "Denominados em R$ Indexados a taxas fixas",
+      "instrument": "Empréstimos e financiamentos",
       "lender": null,
       "stated_rate": null,
       "indexer": "FIXED",
@@ -76,12 +76,12 @@
        "5.957"
       ],
       "unit": "million",
-      "unit_as_written": "milhões de reais"
+      "unit_as_written": "Valores expressos em milhões de reais"
      },
      {
       "page": 70,
       "quote": "Indexados a taxas flutuantes 3.079 1.420 565 638",
-      "instrument": "Denominados em US$ Indexados a taxas flutuantes",
+      "instrument": "Empréstimos e financiamentos",
       "lender": null,
       "stated_rate": null,
       "indexer": "USD",
@@ -91,12 +91,12 @@
        "3.079"
       ],
       "unit": "million",
-      "unit_as_written": "milhões de reais"
+      "unit_as_written": "Valores expressos em milhões de reais"
      },
      {
       "page": 70,
       "quote": "Indexados a taxas fixas 6.593 9.362 2.463 2.909",
-      "instrument": "Denominados em US$ Indexados a taxas fixas",
+      "instrument": "Empréstimos e financiamentos",
       "lender": null,
       "stated_rate": null,
       "indexer": "USD",
@@ -106,12 +106,12 @@
        "6.593"
       ],
       "unit": "million",
-      "unit_as_written": "milhões de reais"
+      "unit_as_written": "Valores expressos em milhões de reais"
      },
      {
       "page": 70,
       "quote": "Indexados a taxas flutuantes 568 - - -",
-      "instrument": "Denominados em outras moedas Indexados a taxas flutuantes",
+      "instrument": "Empréstimos e financiamentos",
       "lender": null,
       "stated_rate": null,
       "indexer": "OTHER_FX",
@@ -121,12 +121,12 @@
        "568"
       ],
       "unit": "million",
-      "unit_as_written": "milhões de reais"
+      "unit_as_written": "Valores expressos em milhões de reais"
      },
      {
       "page": 70,
       "quote": "Indexados a taxas fixas 780 2.366 - -",
-      "instrument": "Denominados em outras moedas Indexados a taxas fixas",
+      "instrument": "Empréstimos e financiamentos",
       "lender": null,
       "stated_rate": null,
       "indexer": "OTHER_FX",
@@ -136,7 +136,7 @@
        "780"
       ],
       "unit": "million",
-      "unit_as_written": "milhões de reais"
+      "unit_as_written": "Valores expressos em milhões de reais"
      }
     ],
     "maturity_buckets": [
@@ -153,11 +153,12 @@
       "amount_basis": "undiscounted",
       "includes_leases": false,
       "amounts": [
-       "12.612"
+       "6.889",
+       "4.987"
       ],
       "printed_as_outflow": false,
       "unit": "million",
-      "unit_as_written": "milhões de reais"
+      "unit_as_written": "Valores expressos em milhões de reais"
      },
      {
       "page": 70,
@@ -172,11 +173,12 @@
       "amount_basis": "undiscounted",
       "includes_leases": false,
       "amounts": [
-       "11.414"
+       "7.051",
+       "4.154"
       ],
       "printed_as_outflow": false,
       "unit": "million",
-      "unit_as_written": "milhões de reais"
+      "unit_as_written": "Valores expressos em milhões de reais"
      },
      {
       "page": 70,
@@ -191,11 +193,12 @@
       "amount_basis": "undiscounted",
       "includes_leases": false,
       "amounts": [
-       "11.884"
+       "8.024",
+       "3.682"
       ],
       "printed_as_outflow": false,
       "unit": "million",
-      "unit_as_written": "milhões de reais"
+      "unit_as_written": "Valores expressos em milhões de reais"
      },
      {
       "page": 70,
@@ -210,11 +213,12 @@
       "amount_basis": "undiscounted",
       "includes_leases": false,
       "amounts": [
-       "10.277"
+       "7.425",
+       "2.877"
       ],
       "printed_as_outflow": false,
       "unit": "million",
-      "unit_as_written": "milhões de reais"
+      "unit_as_written": "Valores expressos em milhões de reais"
      },
      {
       "page": 70,
@@ -229,11 +233,12 @@
       "amount_basis": "undiscounted",
       "includes_leases": false,
       "amounts": [
-       "8.521"
+       "6.110",
+       "2.405"
       ],
       "printed_as_outflow": false,
       "unit": "million",
-      "unit_as_written": "milhões de reais"
+      "unit_as_written": "Valores expressos em milhões de reais"
      },
      {
       "page": 70,
@@ -248,11 +253,12 @@
       "amount_basis": "undiscounted",
       "includes_leases": false,
       "amounts": [
-       "28.619"
+       "21.745",
+       "7.861"
       ],
       "printed_as_outflow": false,
       "unit": "million",
-      "unit_as_written": "milhões de reais"
+      "unit_as_written": "Valores expressos em milhões de reais"
      },
      {
       "page": 70,
@@ -267,11 +273,12 @@
       "amount_basis": "undiscounted",
       "includes_leases": false,
       "amounts": [
-       "7.103"
+       "5.574",
+       "1.954"
       ],
       "printed_as_outflow": false,
       "unit": "million",
-      "unit_as_written": "milhões de reais"
+      "unit_as_written": "Valores expressos em milhões de reais"
      },
      {
       "page": 70,
@@ -286,11 +293,12 @@
       "amount_basis": "undiscounted",
       "includes_leases": false,
       "amounts": [
-       "3.817"
+       "3.287",
+       "530"
       ],
       "printed_as_outflow": false,
       "unit": "million",
-      "unit_as_written": "milhões de reais"
+      "unit_as_written": "Valores expressos em milhões de reais"
      }
     ],
     "covenants": [
@@ -326,10 +334,10 @@
      }
     ]
    },
-   "cost_usd": "0.0024813558",
+   "cost_usd": "0.0030912948",
    "cost_basis": "reported",
-   "input_tokens": 23427,
-   "output_tokens": 3319
+   "input_tokens": 23470,
+   "output_tokens": 4796
   }
  ]
 }

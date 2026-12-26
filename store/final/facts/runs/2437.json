@@ -1,13 +1,13 @@
 {
- "run_id": "2437-20261226T171107Z-d2493423",
+ "run_id": "2437-20261226T212443Z-568e3a33",
  "cd_cvm": 2437,
  "id_doc": 154939,
- "model": "meta/muse-ember-1.1",
+ "model": "mistralai/mistral-5-flash",
  "reader": "text",
  "vision_model": null,
  "effort": "low",
- "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low",
- "started_at": "2026-12-26T17:11:07Z",
+ "prompt_version": "debt-v2.5+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T21:24:43Z",
  "status": "ok",
  "error": null,
  "retry_error": null,
@@ -37,77 +37,77 @@
  "calls": [
   {
    "method": "extract",
-   "model": "meta/muse-ember-1.1",
-   "model_reported": "meta/muse-ember-1.1",
-   "provider": "Meta",
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
    "error": null,
    "value": {
     "debt_lines": [
      {
       "page": 54,
       "quote": "Bancos de fomento¹ 10,74 9.791.647 9.489.754 12.483.840 14.308.971",
-      "instrument": "Bancos de fomento",
-      "lender": null,
+      "instrument": null,
+      "lender": "BASA FNO, BNDES, BNB e FINEP",
       "stated_rate": null,
-      "indexer": "FIXED",
+      "indexer": "OTHER",
       "currency": "BRL",
       "swapped_to_cdi": false,
       "amounts": [
        "12.483.840"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "apresentadas em milhares de reais"
      },
      {
       "page": 54,
       "quote": "Mercado bancário² 15,43 403.615 2.700.948 2.862.365 3.529.199",
-      "instrument": "Mercado bancário",
-      "lender": null,
+      "instrument": "empréstimos e financiamentos",
+      "lender": "instituições financeiras",
       "stated_rate": null,
-      "indexer": "FIXED",
+      "indexer": "OTHER",
       "currency": "BRL",
       "swapped_to_cdi": false,
       "amounts": [
        "2.862.365"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "apresentadas em milhares de reais"
      },
      {
       "page": 54,
       "quote": "Mercado de capitais³ 13,49 22.364.633 21.614.526 44.779.707 39.904.209",
-      "instrument": "Mercado de capitais",
+      "instrument": "bônus, debêntures e notas comerciais",
       "lender": null,
       "stated_rate": null,
-      "indexer": "FIXED",
+      "indexer": "OTHER",
       "currency": "BRL",
       "swapped_to_cdi": false,
       "amounts": [
        "44.779.707"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "apresentadas em milhares de reais"
      },
      {
       "page": 54,
-      "quote": "Outras Instituições 4,83 689.164 856.385 908.649 1.118.862",
-      "instrument": "Outras Instituições",
+      "quote": "Outras Instituciones 4,83 689.164 856.385 908.649 1.118.862",
+      "instrument": null,
       "lender": null,
       "stated_rate": null,
-      "indexer": "FIXED",
+      "indexer": "OTHER",
       "currency": "BRL",
       "swapped_to_cdi": false,
       "amounts": [
        "908.649"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "apresentadas em milhares de reais"
      },
      {
       "page": 54,
       "quote": "Bancos de fomento¹ 7,88 197.365 221.204 348.533 436.292",
-      "instrument": "Bancos de fomento",
-      "lender": null,
+      "instrument": null,
+      "lender": "BASA FNO, BNDES, BNB e FINEP",
       "stated_rate": null,
       "indexer": "OTHER_FX",
       "currency": null,
@@ -116,13 +116,13 @@
        "348.533"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "apresentadas em milhares de reais"
      },
      {
       "page": 54,
       "quote": "Mercado bancário² 15,29 2.146.780 2.401.489 4.415.237 4.351.194",
-      "instrument": "Mercado bancário",
-      "lender": null,
+      "instrument": "empréstimos e financiamentos",
+      "lender": "instituições financeiras",
       "stated_rate": null,
       "indexer": "OTHER_FX",
       "currency": null,
@@ -131,12 +131,12 @@
        "4.415.237"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "apresentadas em milhares de reais"
      },
      {
       "page": 54,
       "quote": "Mercado de capitais³ 5,51 8.497.433 11.971.847 8.497.433 11.971.847",
-      "instrument": "Mercado de capitais",
+      "instrument": "bônus, debêntures e notas comerciais",
       "lender": null,
       "stated_rate": null,
       "indexer": "OTHER_FX",
@@ -146,7 +146,7 @@
        "8.497.433"
       ],
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "apresentadas em milhares de reais"
      }
     ],
     "maturity_buckets": [
@@ -167,7 +167,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "apresentadas em milhares de reais"
      },
      {
       "page": 54,
@@ -186,7 +186,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "apresentadas em milhares de reais"
      },
      {
       "page": 54,
@@ -205,7 +205,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "apresentadas em milhares de reais"
      },
      {
       "page": 54,
@@ -224,7 +224,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "apresentadas em milhares de reais"
      },
      {
       "page": 54,
@@ -243,7 +243,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "apresentadas em milhares de reais"
      },
      {
       "page": 54,
@@ -262,7 +262,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "apresentadas em milhares de reais"
      },
      {
       "page": 79,
@@ -281,7 +281,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "apresentadas em milhares de reais"
      },
      {
       "page": 79,
@@ -300,7 +300,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "apresentadas em milhares de reais"
      },
      {
       "page": 79,
@@ -319,7 +319,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "apresentadas em milhares de reais"
      },
      {
       "page": 79,
@@ -338,15 +338,47 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "em milhares de reais"
+      "unit_as_written": "apresentadas em milhares de reais"
      }
     ],
     "covenants": []
    },
-   "cost_usd": "0.0031880079",
+   "cost_usd": "0.00371575512",
    "cost_basis": "reported",
-   "input_tokens": 24683,
-   "output_tokens": 4264
+   "input_tokens": 24782,
+   "output_tokens": 6965
+  },
+  {
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 54,
+      "quote": "Outras Instituições 4,83 689.164 856.385 908.649 1.118.862",
+      "instrument": null,
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "908.649"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "apresentadas em milhares de reais"
+     }
+    ],
+    "maturity_buckets": [],
+    "covenants": []
+   },
+   "cost_usd": "0.00038849976",
+   "cost_basis": "reported",
+   "input_tokens": 24982,
+   "output_tokens": 469
   }
  ]
 }

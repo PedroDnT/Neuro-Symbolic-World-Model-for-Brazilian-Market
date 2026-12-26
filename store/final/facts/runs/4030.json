@@ -1,13 +1,13 @@
 {
- "run_id": "4030-20261226T171107Z-44f5c7d9",
+ "run_id": "4030-20261226T212443Z-a66a788d",
  "cd_cvm": 4030,
  "id_doc": 155288,
- "model": "meta/muse-ember-1.1",
+ "model": "mistralai/mistral-5-flash",
  "reader": "text",
  "vision_model": null,
  "effort": "low",
- "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low",
- "started_at": "2026-12-26T17:11:07Z",
+ "prompt_version": "debt-v2.5+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T21:24:43Z",
  "status": "ok",
  "error": null,
  "retry_error": null,
@@ -33,15 +33,15 @@
  "calls": [
   {
    "method": "extract",
-   "model": "meta/muse-ember-1.1",
-   "model_reported": "meta/muse-ember-1.1",
-   "provider": "Meta",
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
    "error": null,
    "value": {
     "debt_lines": [
      {
       "page": 51,
-      "quote": "Juros variáveis em USD Pré-Pagamento 3.236.980 2.331.452 5.601.328 7.585.516",
+      "quote": "Pré-Pagamento 3.236.980 2.331.452 5.601.328 7.585.516 1.639.533 1.223.673 1.331.581 1.991.444",
       "instrument": "Pré-Pagamento",
       "lender": null,
       "stated_rate": null,
@@ -57,7 +57,7 @@
      },
      {
       "page": 51,
-      "quote": "Juros fixos em USD Bonds, Facility e ACC 4.034.971 2.804.036 20.152.704 24.162.280",
+      "quote": "Bonds, Facility e ACC 4.034.971 2.804.036 20.152.704 24.162.280 2.437.801 2.464.054 1.332.774 1.263.229",
       "instrument": "Bonds, Facility e ACC",
       "lender": null,
       "stated_rate": null,
@@ -73,7 +73,7 @@
      },
      {
       "page": 51,
-      "quote": "Juros fixos em EUR Facility 637.083 657.980 234.411 305.556",
+      "quote": "Facility 637.083 657.980 234.411 305.556",
       "instrument": "Facility",
       "lender": null,
       "stated_rate": null,
@@ -89,9 +89,9 @@
      },
      {
       "page": 51,
-      "quote": "BNDES/FINAME/FINEP, Debêntures, CRI e NCE 2.613.940 3.109.090 17.081.203 16.602.668",
+      "quote": "BNDES/FINAME/FINEP, Debêntures, CRI e NCE 2.613.940 3.109.090 17.081.203 16.602.668 1.944.326 715.567 8.920.480 10.602.270",
       "instrument": "BNDES/FINAME/FINEP, Debêntures, CRI e NCE",
-      "lender": "BNDES/FINAME/FINEP",
+      "lender": null,
       "stated_rate": null,
       "indexer": "OTHER",
       "currency": "BRL",
@@ -107,7 +107,7 @@
     "maturity_buckets": [
      {
       "page": 52,
-      "quote": "2026 7.909.035 2.613.938 10.522.973",
+      "quote": "2026 7.909.035 2.613.938 10.522.973 4.270.989 1.944.325 6.215.314",
       "period_label": "2026",
       "period_basis": "calendar",
       "first_year": "2026",
@@ -126,7 +126,7 @@
      },
      {
       "page": 52,
-      "quote": "2027 3.890.494 3.915.457 7.805.951",
+      "quote": "2027 3.890.494 3.915.457 7.805.951 1.512.104 3.252.053 4.764.157",
       "period_label": "2027",
       "period_basis": "calendar",
       "first_year": "2027",
@@ -145,7 +145,7 @@
      },
      {
       "page": 52,
-      "quote": "2028 8.891.443 2.509.911 11.401.354",
+      "quote": "2028 8.891.443 2.509.911 11.401.354 3.553.699 1.860.022 5.413.721",
       "period_label": "2028",
       "period_basis": "calendar",
       "first_year": "2028",
@@ -164,7 +164,7 @@
      },
      {
       "page": 52,
-      "quote": "2029 564.742 1.909.546 2.474.288",
+      "quote": "2029 564.742 1.909.546 2.474.288 1.183.036 982.295 2.165.331",
       "period_label": "2029",
       "period_basis": "calendar",
       "first_year": "2029",
@@ -183,7 +183,7 @@
      },
      {
       "page": 52,
-      "quote": "2030 4.319.384 1.632.412 5.951.796",
+      "quote": "2030 4.319.384 1.632.412 5.951.796 2.967.600 761.299 3.728.899",
       "period_label": "2030",
       "period_basis": "calendar",
       "first_year": "2030",
@@ -202,7 +202,7 @@
      },
      {
       "page": 52,
-      "quote": "2031 5.144.744 1.460.420 6.605.164",
+      "quote": "2031 5.144.744 1.460.420 6.605.164 483.658 151.259 634.917",
       "period_label": "2031",
       "period_basis": "calendar",
       "first_year": "2031",
@@ -221,7 +221,7 @@
      },
      {
       "page": 52,
-      "quote": "Após 2031 3.177.635 5.653.459 8.831.094",
+      "quote": "Após 2031 3.177.635 5.653.459 8.831.094 2.771.929 1.913.553 4.685.482",
       "period_label": "Após 2031",
       "period_basis": "calendar",
       "first_year": "2031",
@@ -317,10 +317,10 @@
     ],
     "covenants": []
    },
-   "cost_usd": "0.0028556451",
+   "cost_usd": "0.0029241432",
    "cost_basis": "reported",
-   "input_tokens": 19392,
-   "output_tokens": 4363
+   "input_tokens": 19780,
+   "output_tokens": 5384
   }
  ]
 }

@@ -1,13 +1,13 @@
 {
- "run_id": "25917-20261226T171333Z-b6000fb0",
+ "run_id": "25917-20261226T213859Z-128dd88a",
  "cd_cvm": 25917,
  "id_doc": 147552,
- "model": "meta/muse-ember-1.1",
+ "model": "mistralai/mistral-5-flash",
  "reader": "text",
  "vision_model": null,
  "effort": "low",
- "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low",
- "started_at": "2026-12-26T17:13:33Z",
+ "prompt_version": "debt-v2.5+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T21:38:59Z",
  "status": "ok",
  "error": null,
  "retry_error": null,
@@ -46,9 +46,9 @@
  "calls": [
   {
    "method": "extract",
-   "model": "meta/muse-ember-1.1",
-   "model_reported": "meta/muse-ember-1.1",
-   "provider": "Google",
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
    "error": null,
    "value": {
     "debt_lines": [
@@ -57,7 +57,7 @@
       "quote": "Adiantamentos de Contratos de Câmbio (“ACC”) Jan/28 US$ + Pré-fixado 5,59% 6,81% 659.139 - 1.238.676 1.670.970",
       "instrument": "Adiantamentos de Contratos de Câmbio (“ACC”)",
       "lender": null,
-      "stated_rate": "5,59%",
+      "stated_rate": null,
       "indexer": "USD",
       "currency": "USD",
       "swapped_to_cdi": false,
@@ -65,14 +65,14 @@
        "1.238.676"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 94,
       "quote": "BNDES Dez/30 Pré-fixado 4,15% 4,14% - - 38.474 46.153",
       "instrument": "BNDES",
       "lender": "BNDES",
-      "stated_rate": "4,15%",
+      "stated_rate": null,
       "indexer": "FIXED",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -80,14 +80,14 @@
        "38.474"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 94,
       "quote": "BNDES Dez/38 IPCA 10,03% 8,50% - - 131.816 141.052",
       "instrument": "BNDES",
       "lender": "BNDES",
-      "stated_rate": "10,03%",
+      "stated_rate": null,
       "indexer": "IPCA",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -95,14 +95,14 @@
        "131.816"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 94,
       "quote": "Cédula de Produto Rural Financeira (“CPR-F”) Nov/29 CDI 16,32% 11,94% - - 1.047.146 1.465.750",
       "instrument": "Cédula de Produto Rural Financeira (“CPR-F”)",
       "lender": null,
-      "stated_rate": "16,32%",
+      "stated_rate": null,
       "indexer": "CDI",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -110,14 +110,14 @@
        "1.047.146"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 94,
       "quote": "Certificado de Recebíveis do Agronegócio (\"CRA\") Jul/29 CDI 14,15% 10,40% - - 233.901 534.248",
       "instrument": "Certificado de Recebíveis do Agronegócio (\"CRA\")",
-      "lender": null,
-      "stated_rate": "14,15%",
+      "lender": "True Securitizadora S.A.",
+      "stated_rate": null,
       "indexer": "CDI",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -125,14 +125,14 @@
        "233.901"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 94,
       "quote": "CRA Out/33 Pré-fixado 12,29% 12,29% - - 490.402 593.716",
       "instrument": "CRA",
-      "lender": null,
-      "stated_rate": "12,29%",
+      "lender": "True Securitizadora S.A.",
+      "stated_rate": null,
       "indexer": "FIXED",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -140,14 +140,14 @@
        "490.402"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 94,
       "quote": "CRA Ago/37 IPCA 11,26% 9,64% - 286.007 5.655.016 6.451.078",
       "instrument": "CRA",
-      "lender": null,
-      "stated_rate": "11,26%",
+      "lender": "True Securitizadora S.A.",
+      "stated_rate": null,
       "indexer": "IPCA",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -155,14 +155,14 @@
        "5.655.016"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 94,
       "quote": "Debêntures Jun/31 CDI 15,10% - 1.085.621 - 1.085.621 -",
       "instrument": "Debêntures",
       "lender": null,
-      "stated_rate": "15,10%",
+      "stated_rate": null,
       "indexer": "CDI",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -170,14 +170,14 @@
        "1.085.621"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 94,
       "quote": "Debêntures Set/39 IPCA 11,21% 9,07% 1.451.820 - 3.990.356 2.587.487",
       "instrument": "Debêntures",
       "lender": null,
-      "stated_rate": "11,21%",
+      "stated_rate": null,
       "indexer": "IPCA",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -185,14 +185,14 @@
        "3.990.356"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 94,
       "quote": "Green Notes Due 2034 Mar/34 US$ + Pré-fixado 6,45% 6,45% - - 5.840.306 5.008.660",
       "instrument": "Green Notes Due 2034",
       "lender": null,
-      "stated_rate": "6,45%",
+      "stated_rate": null,
       "indexer": "USD",
       "currency": "USD",
       "swapped_to_cdi": false,
@@ -200,14 +200,14 @@
        "5.840.306"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 94,
       "quote": "Green Notes Due 2035 Jan/35 US$ + Pré-fixado 5,70% - - - 5.561.035 -",
       "instrument": "Green Notes Due 2035",
       "lender": null,
-      "stated_rate": "5,70%",
+      "stated_rate": null,
       "indexer": "USD",
       "currency": "USD",
       "swapped_to_cdi": false,
@@ -215,14 +215,14 @@
        "5.561.035"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 94,
       "quote": "Senior Notes Due 2037 Fev/37 US$ + Pré-fixado 6,70% - - - 5.672.304 -",
       "instrument": "Senior Notes Due 2037",
       "lender": null,
-      "stated_rate": "6,70%",
+      "stated_rate": null,
       "indexer": "USD",
       "currency": "USD",
       "swapped_to_cdi": false,
@@ -230,14 +230,14 @@
        "5.672.304"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 94,
       "quote": "Green Notes Due 2054 Mar/54 US$ + Pré-fixado 6,95% 6,95% - - 7.212.394 2.510.157",
       "instrument": "Green Notes Due 2054",
       "lender": null,
-      "stated_rate": "6,95%",
+      "stated_rate": null,
       "indexer": "USD",
       "currency": "USD",
       "swapped_to_cdi": false,
@@ -245,14 +245,14 @@
        "7.212.394"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 94,
       "quote": "Nota de Crédito à Exportação (\"NCE\") Fev/30 US$ + SOFR 5,59% - - - 577.877 -",
       "instrument": "Nota de Crédito à Exportação (\"NCE\")",
       "lender": null,
-      "stated_rate": "5,59%",
+      "stated_rate": null,
       "indexer": "USD",
       "currency": "USD",
       "swapped_to_cdi": false,
@@ -260,14 +260,14 @@
        "577.877"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 94,
       "quote": "NCE Jul/30 CDI 16,25% 12,35% - - 1.651.865 1.645.361",
       "instrument": "NCE",
       "lender": null,
-      "stated_rate": "16,25%",
+      "stated_rate": null,
       "indexer": "CDI",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -275,14 +275,14 @@
        "1.651.865"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 94,
       "quote": "PPE Fev/30 US$ + SOFR 6,17% 7,16% 3.066.126 2.067.206 6.573.635 4.277.959",
       "instrument": "PPE",
       "lender": null,
-      "stated_rate": "6,17%",
+      "stated_rate": null,
       "indexer": "USD",
       "currency": "USD",
       "swapped_to_cdi": false,
@@ -290,14 +290,14 @@
        "6.573.635"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 94,
       "quote": "PPE Mar/30 US$ + Pré-fixado 4,18% 3,98% 2.195.298 1.862.306 6.231.292 5.214.542",
       "instrument": "PPE",
       "lender": null,
-      "stated_rate": "4,18%",
+      "stated_rate": null,
       "indexer": "USD",
       "currency": "USD",
       "swapped_to_cdi": false,
@@ -305,14 +305,14 @@
        "6.231.292"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 94,
       "quote": "Senior Notes Due 2027 Jan/27 US$ + Pré-fixado 5,30% 5,30% - - 949.253 1.499.190",
       "instrument": "Senior Notes Due 2027",
       "lender": null,
-      "stated_rate": "5,30%",
+      "stated_rate": null,
       "indexer": "USD",
       "currency": "USD",
       "swapped_to_cdi": false,
@@ -320,14 +320,14 @@
        "949.253"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 94,
       "quote": "Term Loan Agreement Jul/36 Euribor + Pré-fixado 3,53% 5,01% - - 3.127.654 1.621.369",
       "instrument": "Term Loan Agreement",
       "lender": null,
-      "stated_rate": "3,53%",
+      "stated_rate": null,
       "indexer": "EUR",
       "currency": "EUR",
       "swapped_to_cdi": false,
@@ -335,14 +335,14 @@
        "3.127.654"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 94,
       "quote": "Capital de giro e outros Nov/46 US$ + Pré-fixado e outros 7,14% 29,37% - - 1.387.680 384.883",
       "instrument": "Capital de giro e outros",
       "lender": null,
-      "stated_rate": "7,14%",
+      "stated_rate": null,
       "indexer": "USD",
       "currency": "USD",
       "swapped_to_cdi": false,
@@ -350,7 +350,7 @@
        "1.387.680"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      }
     ],
     "maturity_buckets": [
@@ -371,7 +371,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 34,
@@ -390,7 +390,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 34,
@@ -409,7 +409,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 34,
@@ -428,7 +428,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 95,
@@ -447,7 +447,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 95,
@@ -466,7 +466,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 95,
@@ -485,7 +485,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 95,
@@ -504,7 +504,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 95,
@@ -523,7 +523,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 95,
@@ -542,7 +542,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 95,
@@ -561,7 +561,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 95,
@@ -580,7 +580,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 95,
@@ -599,7 +599,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 95,
@@ -618,7 +618,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      },
      {
       "page": 95,
@@ -637,15 +637,15 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "Em milhares de Reais – R$"
+      "unit_as_written": "Em milhares de Reais – R$, exceto quando indicado de outra forma"
      }
     ],
     "covenants": []
    },
-   "cost_usd": "0.00371812914",
+   "cost_usd": "0.00465861132",
    "cost_basis": "reported",
-   "input_tokens": 27778,
-   "output_tokens": 6043
+   "input_tokens": 27837,
+   "output_tokens": 9864
   }
  ]
 }

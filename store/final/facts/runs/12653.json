@@ -1,13 +1,13 @@
 {
- "run_id": "12653-20261226T171136Z-05610ac9",
+ "run_id": "12653-20261226T212719Z-fa4d2fb3",
  "cd_cvm": 12653,
  "id_doc": 154693,
- "model": "meta/muse-ember-1.1",
+ "model": "mistralai/mistral-5-flash",
  "reader": "text",
  "vision_model": null,
  "effort": "low",
- "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low",
- "started_at": "2026-12-26T17:11:36Z",
+ "prompt_version": "debt-v2.5+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T21:27:19Z",
  "status": "ok",
  "error": null,
  "retry_error": null,
@@ -44,16 +44,16 @@
  "calls": [
   {
    "method": "extract",
-   "model": "meta/muse-ember-1.1",
-   "model_reported": "meta/muse-ember-1.1",
-   "provider": "Google",
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
    "error": null,
    "value": {
     "debt_lines": [
      {
       "page": 57,
       "quote": "BNDES - Projeto Puma II (ii) 74,91% CDI 218.740 2.606.467 2.825.207 209.085 2.844.386 3.053.471",
-      "instrument": "BNDES - Projeto Puma II (ii)",
+      "instrument": "BNDES - Projeto Puma II",
       "lender": "BNDES",
       "stated_rate": "74,91% CDI",
       "indexer": "CDI",
@@ -69,7 +69,7 @@
       "page": 57,
       "quote": "BNDES e Outros IPCA + 3,45% , TR + 3% e TJLP 23.308 460.466 483.773 19.722 98.216 117.938",
       "instrument": "BNDES e Outros",
-      "lender": "BNDES",
+      "lender": "BNDES e Outros",
       "stated_rate": "IPCA + 3,45% , TR + 3% e TJLP",
       "indexer": "OTHER",
       "currency": "BRL",
@@ -128,7 +128,7 @@
      {
       "page": 57,
       "quote": "Pré-pagamentos de exportação (PPE) (iii) USD + 5,00% a 5,12% 21.475 2.326.804 2.348.279 5.457 774.038 779.495",
-      "instrument": "Pré-pagamentos de exportação (PPE) (iii)",
+      "instrument": "Pré-pagamentos de exportação (PPE)",
       "lender": null,
       "stated_rate": "USD + 5,00% a 5,12%",
       "indexer": "USD",
@@ -173,7 +173,7 @@
      {
       "page": 57,
       "quote": "Term Loan (BID Invest e IFC) (iii) SOFR + 1,88% a 2,18% 320.032 4.005.747 4.325.779 249.518 4.805.225 5.054.743",
-      "instrument": "Term Loan (BID Invest e IFC) (iii)",
+      "instrument": "Term Loan (BID Invest e IFC)",
       "lender": "BID Invest e IFC",
       "stated_rate": "SOFR + 1,88% a 2,18%",
       "indexer": "USD",
@@ -188,7 +188,7 @@
      {
       "page": 57,
       "quote": "Finnvera (iii) SOFR + 0,55% a 0,70% ou USD + 3,38% 435.160 1.883.707 2.318.867 578.254 2.903.198 3.481.452",
-      "instrument": "Finnvera (iii)",
+      "instrument": "Finnvera",
       "lender": "Finnvera",
       "stated_rate": "SOFR + 0,55% a 0,70% ou USD + 3,38%",
       "indexer": "USD",
@@ -218,7 +218,7 @@
      {
       "page": 57,
       "quote": "ECA (iii) EUR + 0,45% 3.779 - 3.779 6.864 4.533 11.397",
-      "instrument": "ECA (iii)",
+      "instrument": "ECA",
       "lender": null,
       "stated_rate": "EUR + 0,45%",
       "indexer": "EUR",
@@ -233,7 +233,7 @@
      {
       "page": 57,
       "quote": "Term Loan (EDC) (iii) SOFR + 1,48% 9.792 825.360 835.152 - - -",
-      "instrument": "Term Loan (EDC) (iii)",
+      "instrument": "Term Loan (EDC)",
       "lender": "EDC",
       "stated_rate": "SOFR + 1,48%",
       "indexer": "USD",
@@ -248,7 +248,7 @@
      {
       "page": 57,
       "quote": "Bonds (Notes) (iii) USD + 3,20% a 7,00% 179.655 11.850.888 12.030.542 211.565 13.470.858 13.682.423",
-      "instrument": "Bonds (Notes) (iii)",
+      "instrument": "Bonds (Notes)",
       "lender": null,
       "stated_rate": "USD + 3,20% a 7,00%",
       "indexer": "USD",
@@ -626,10 +626,10 @@
     ],
     "covenants": []
    },
-   "cost_usd": "0.00375936264",
+   "cost_usd": "0.0050775714",
    "cost_basis": "reported",
-   "input_tokens": 27833,
-   "output_tokens": 6151
+   "input_tokens": 27775,
+   "output_tokens": 11649
   }
  ]
 }

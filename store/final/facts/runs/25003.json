@@ -1,13 +1,13 @@
 {
- "run_id": "25003-20261226T171323Z-11cbc159",
+ "run_id": "25003-20261226T213751Z-323662ef",
  "cd_cvm": 25003,
  "id_doc": 155854,
- "model": "meta/muse-ember-1.1",
+ "model": "mistralai/mistral-5-flash",
  "reader": "text",
  "vision_model": null,
  "effort": "low",
- "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low",
- "started_at": "2026-12-26T17:13:23Z",
+ "prompt_version": "debt-v2.5+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T21:37:51Z",
  "status": "ok",
  "error": null,
  "retry_error": null,
@@ -31,9 +31,9 @@
  "calls": [
   {
    "method": "extract",
-   "model": "meta/muse-ember-1.1",
-   "model_reported": "meta/muse-ember-1.1",
-   "provider": "Google",
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
    "error": null,
    "value": {
     "debt_lines": [
@@ -42,7 +42,7 @@
       "quote": "Certificados de Recebíveis do Agronegócio - CRA 16,80% CDI + spread mai-37 Real - - 5.287.623 6.040.273",
       "instrument": "Certificados de Recebíveis do Agronegócio - CRA",
       "lender": null,
-      "stated_rate": "16,80%",
+      "stated_rate": null,
       "indexer": "CDI",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -50,14 +50,14 @@
        "5.287.623"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 42,
       "quote": "FINAME Direto 11,86% IPCA + spread / Selic + spread dez-29 Real - - 3.583.560 3.237.551",
       "instrument": "FINAME Direto",
       "lender": null,
-      "stated_rate": "11,86%",
+      "stated_rate": null,
       "indexer": "OTHER",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -65,14 +65,14 @@
        "3.583.560"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 42,
       "quote": "Certificados de Recebíveis Imobiliários - CRI 14,30% IPCA + spread / Selic + spread out-33 Real - - 2.382.532 2.308.940",
       "instrument": "Certificados de Recebíveis Imobiliários - CRI",
       "lender": null,
-      "stated_rate": "14,30%",
+      "stated_rate": null,
       "indexer": "OTHER",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -80,14 +80,14 @@
        "2.382.532"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 42,
       "quote": "Notas comerciais 17,96% CDI + spread dez-30 Real - - 2.082.869 2.275.358",
       "instrument": "Notas comerciais",
       "lender": null,
-      "stated_rate": "17,96%",
+      "stated_rate": null,
       "indexer": "CDI",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -95,14 +95,14 @@
        "2.082.869"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 42,
       "quote": "Certificados de Depósitos Bancários - CDB 14,24% Pré-fixada out/28 Real - - 2.009.284 1.756.203",
       "instrument": "Certificados de Depósitos Bancários - CDB",
       "lender": null,
-      "stated_rate": "14,24%",
+      "stated_rate": null,
       "indexer": "FIXED",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -110,14 +110,14 @@
        "2.009.284"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 42,
       "quote": "Nota de Créditos à Exportação - NCE 17,35% CDI + spread set-30 Real - - 581.335 757.486",
       "instrument": "Nota de Créditos à Exportação - NCE",
       "lender": null,
-      "stated_rate": "17,35%",
+      "stated_rate": null,
       "indexer": "CDI",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -125,14 +125,14 @@
        "581.335"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 42,
       "quote": "Cédulas de Crédito Bancário - CCB 14,21% CDI + spread mar-30 Real 414.146 - 908.191 355.839",
       "instrument": "Cédulas de Crédito Bancário - CCB",
       "lender": null,
-      "stated_rate": "14,21%",
+      "stated_rate": null,
       "indexer": "CDI",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -140,14 +140,14 @@
        "908.191"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 42,
       "quote": "Fundo de Desenvolvimento do Nordeste - FNE 7,12% IPCA + spread mar-42 Real - - 705.236 684.507",
       "instrument": "Fundo de Desenvolvimento do Nordeste - FNE",
       "lender": null,
-      "stated_rate": "7,12%",
+      "stated_rate": null,
       "indexer": "IPCA",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -155,14 +155,14 @@
        "705.236"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 42,
       "quote": "Fundo de Desenvolvimento do Norte - FNO 7,67% IPCA + spread out-31 Real - - 175.624 180.611",
       "instrument": "Fundo de Desenvolvimento do Norte - FNO",
       "lender": null,
-      "stated_rate": "7,67%",
+      "stated_rate": null,
       "indexer": "IPCA",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -170,14 +170,14 @@
        "175.624"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 42,
       "quote": "Credíto Direto ao Consumidor - CDC 16,35% CDI + spread fev-28 Real - - 25.997 34.466",
       "instrument": "Credíto Direto ao Consumidor - CDC",
       "lender": null,
-      "stated_rate": "16,35%",
+      "stated_rate": null,
       "indexer": "CDI",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -185,29 +185,29 @@
        "25.997"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 42,
       "quote": "Certificados de Depósitos Interbancários - CDI 16,02% Pós-fixada abr/26 Real - - 96.969 77.932",
       "instrument": "Certificados de Depósitos Interbancários - CDI",
       "lender": null,
-      "stated_rate": "16,02%",
-      "indexer": "OTHER",
+      "stated_rate": null,
+      "indexer": "CDI",
       "currency": "BRL",
       "swapped_to_cdi": false,
       "amounts": [
        "96.969"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 42,
       "quote": "Financiadora de Estudos e Projetos - FINEP 13,87% TJLP + spread jul-30 Real - - 18.057 21.447",
       "instrument": "Financiadora de Estudos e Projetos - FINEP",
-      "lender": null,
-      "stated_rate": "13,87%",
+      "lender": "Financiadora de Estudos e Projetos - FINEP",
+      "stated_rate": null,
       "indexer": "TJLP_TLP",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -215,14 +215,29 @@
        "18.057"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 42,
-      "quote": "CDCA 13,14% Pré-fixada / CDI + spread set-31 Real - - 906.337 859.228",
+      "quote": "Letras de Arrendamento Mercantil - LAM - Pré-fixada n/a Real - - 50 -",
+      "instrument": "Letras de Arrendamento Mercantil - LAM",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "50"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
+     },
+     {
+      "page": 42,
+      "quote": "Certificados de Direitos Creditórios do Agronegócio - CDCA 13,14% Pré-fixada / CDI + spread set-31 Real - - 906.337 859.228",
       "instrument": "Certificados de Direitos Creditórios do Agronegócio - CDCA",
       "lender": null,
-      "stated_rate": "13,14%",
+      "stated_rate": null,
       "indexer": "OTHER",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -230,14 +245,14 @@
        "906.337"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 42,
       "quote": "Fundo Constitucional do Centro-Oeste - FCO 6,21% IPCA + spread set-39 Real - - 51.320 23.348",
       "instrument": "Fundo Constitucional do Centro-Oeste - FCO",
       "lender": null,
-      "stated_rate": "6,21%",
+      "stated_rate": null,
       "indexer": "IPCA",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -245,14 +260,14 @@
        "51.320"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 42,
       "quote": "Senior Notes - BOND 9,50% Pré=fixada fev-31 Dólar - - 6.303.403 8.057.300",
       "instrument": "Senior Notes - BOND",
       "lender": null,
-      "stated_rate": "9,50%",
+      "stated_rate": null,
       "indexer": "USD",
       "currency": "USD",
       "swapped_to_cdi": false,
@@ -260,14 +275,14 @@
        "6.303.403"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 42,
       "quote": "Crédito internacional 15,91% CDI + spread out-28 Dólar - - 5.264.336 2.715.339",
       "instrument": "Crédito internacional",
       "lender": null,
-      "stated_rate": "15,91%",
+      "stated_rate": null,
       "indexer": "USD",
       "currency": "USD",
       "swapped_to_cdi": false,
@@ -275,14 +290,14 @@
        "5.264.336"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 42,
       "quote": "Banco Interamericano de Desenvolvimento - BID 9,29% CDI + spread dez-31 Dólar e Euro - - 669.172 706.941",
       "instrument": "Banco Interamericano de Desenvolvimento - BID",
-      "lender": null,
-      "stated_rate": "9,29%",
+      "lender": "Banco Interamericano de Desenvolvimento - BID",
+      "stated_rate": null,
       "indexer": "OTHER_FX",
       "currency": null,
       "swapped_to_cdi": false,
@@ -290,14 +305,14 @@
        "669.172"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 42,
       "quote": "Outros 15,94% \"Pré-fixada\" ago-28 Dólar e Real - - 176.805 24.426",
       "instrument": "Outros",
       "lender": null,
-      "stated_rate": "15,94%",
+      "stated_rate": null,
       "indexer": "OTHER_FX",
       "currency": null,
       "swapped_to_cdi": false,
@@ -305,7 +320,7 @@
        "176.805"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -320,14 +335,14 @@
        "37.113"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
       "quote": "3ª Emissão 1.245.000 CDI+3,50% 255.000 IPCA+7,97% - - 1.500.000 15/09/2021 15/09/2031 Semestral Quirografárias JSMLA5/B5 1.521.537 1.505.703",
       "instrument": "Simpar 3ª Emissão",
       "lender": null,
-      "stated_rate": "CDI+3,50% / IPCA+7,97%",
+      "stated_rate": "CDI+3,50% IPCA+7,97%",
       "indexer": "OTHER",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -335,12 +350,12 @@
        "1.521.537"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
-      "quote": "5ª emissão 750.000 CDI+3,00% - - - - 750.000 15/08/2022 15/08/2029 Semestral Flutuantes SIMH15 796.229 784.112",
-      "instrument": "Simpar 5ª emissão",
+      "quote": "5ª émission 750.000 CDI+3,00% - - - - 750.000 15/08/2022 15/08/2029 Semestral Flutuantes SIMH15 796.229 784.112",
+      "instrument": "Simpar 5ª émission",
       "lender": null,
       "stated_rate": "CDI+3,00%",
       "indexer": "CDI",
@@ -350,7 +365,7 @@
        "796.229"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -365,7 +380,7 @@
        "845.171"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -380,7 +395,7 @@
        "53.120"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -395,7 +410,7 @@
        "139.117"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -410,7 +425,7 @@
        "196.325"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -425,7 +440,7 @@
        "700.521"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -440,7 +455,7 @@
        "299.435"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -455,7 +470,7 @@
        "207.906"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -470,7 +485,7 @@
        "294.936"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -485,7 +500,7 @@
        "150.734"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -500,14 +515,14 @@
        "68.509"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
       "quote": "3ª Emissão 311.790 CDI + 2,30% 223.750 CDI + 2,75% 464.460 IPCA + 6,36% 1.000.000 15/06/2021 15/06/2031 Semestral Quirografárias VAMO13/23/33 1.011.592 943.548",
       "instrument": "Vamos 3ª Emissão",
       "lender": null,
-      "stated_rate": "CDI + 2,30% / CDI + 2,75% / IPCA + 6,36%",
+      "stated_rate": "CDI + 2,30% CDI + 2,75% IPCA + 6,36%",
       "indexer": "OTHER",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -515,14 +530,14 @@
        "1.011.592"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
       "quote": "4ª Emissão 1.000.000 CDI + 2,40% 432.961 CDI + 2,80% 567.039 IPCA + 7,69% 2.000.000 15/10/2021 15/10/2031 Semestral Quirografárias VAMO14/24/34 2.006.720 2.044.768",
       "instrument": "Vamos 4ª Emissão",
       "lender": null,
-      "stated_rate": "CDI + 2,40% / CDI + 2,80% / IPCA + 7,69%",
+      "stated_rate": "CDI + 2,40% CDI + 2,80% IPCA + 7,69%",
       "indexer": "OTHER",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -530,7 +545,7 @@
        "2.006.720"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -545,7 +560,7 @@
        "250.674"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -560,7 +575,7 @@
        "249.218"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -575,7 +590,7 @@
        "528.703"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -590,7 +605,7 @@
        "1.043.179"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -605,7 +620,7 @@
        "617.381"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -620,7 +635,7 @@
        "558.744"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -635,7 +650,7 @@
        "125.189"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -650,7 +665,7 @@
        "349.067"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -665,14 +680,14 @@
        "191.968"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
       "quote": "7ª Emissão 1.150.000 CDI + 2,70% 250.000 CDI + 2,90% 350.000 IPCA + 7,63% 1.750.000 15/09/2021 15/09/2031 Semestral Quirografárias MOVI17/27/37 874.680 1.619.957",
       "instrument": "Movida Participações 7ª Emissão",
       "lender": null,
-      "stated_rate": "CDI + 2,70% / CDI + 2,90% / IPCA + 7,63%",
+      "stated_rate": "CDI + 2,70% CDI + 2,90% IPCA + 7,63%",
       "indexer": "OTHER",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -680,14 +695,14 @@
        "874.680"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
       "quote": "8ª Emissão 408.169 IPCA+ 8,05% 591.831 IPCA + 8,34% - - 1.000.000 15/06/2022 15/06/2032 Semestral Quirografárias MOVI18/28 1.067.871 1.070.089",
       "instrument": "Movida Participações 8ª Emissão",
       "lender": null,
-      "stated_rate": "IPCA+ 8,05% / IPCA + 8,34%",
+      "stated_rate": "IPCA+ 8,05% IPCA + 8,34%",
       "indexer": "IPCA",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -695,7 +710,7 @@
        "1.067.871"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -710,7 +725,7 @@
        "155.564"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -725,7 +740,7 @@
        "604.911"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -740,7 +755,7 @@
        "2.674.846"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -755,14 +770,14 @@
        "362.470"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
       "quote": "16ª Emissão 500.000 CDI + 2,30% 500.000 CDI + 2,70% - - 1.000.000 27/11/2024 27/11/2031 Semestral Quirografárias MOVIA6/B6 998.087 981.726",
       "instrument": "Movida Participações 16ª Emissão",
       "lender": null,
-      "stated_rate": "CDI + 2,30% / CDI + 2,70%",
+      "stated_rate": "CDI + 2,30% CDI + 2,70%",
       "indexer": "CDI",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -770,14 +785,14 @@
        "998.087"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
       "quote": "17° Emissão (antiga 6ª Emissão RAC) 400.000 IPCA + 7,17% 300.000 IPCA + 7,24% - - 700.000 15/04/2021 15/06/2028 Semestral Flutuantes MVLV16/26 617.823 953.830",
       "instrument": "Movida Participações 17° Emissão (antiga 6ª Emissão RAC)",
       "lender": null,
-      "stated_rate": "IPCA + 7,17% / IPCA + 7,24%",
+      "stated_rate": "IPCA + 7,17% IPCA + 7,24%",
       "indexer": "IPCA",
       "currency": "BRL",
       "swapped_to_cdi": false,
@@ -785,7 +800,7 @@
        "617.823"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -800,7 +815,7 @@
        "840.922"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -815,7 +830,7 @@
        "272.624"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -830,7 +845,7 @@
        "743.959"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -845,7 +860,7 @@
        "1.477.800"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -860,7 +875,7 @@
        "734.150"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -875,7 +890,7 @@
        "1.018.741"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 43,
@@ -890,7 +905,7 @@
        "752.437"
       ],
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      }
     ],
     "maturity_buckets": [
@@ -911,7 +926,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 25,
@@ -930,7 +945,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      },
      {
       "page": 25,
@@ -949,7 +964,7 @@
       ],
       "printed_as_outflow": false,
       "unit": "thousand",
-      "unit_as_written": "Em milhares de reais"
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
      }
     ],
     "covenants": [
@@ -1000,10 +1015,42 @@
      }
     ]
    },
-   "cost_usd": "0.00526940964",
+   "cost_usd": "0.00651480192",
    "cost_basis": "reported",
-   "input_tokens": 21543,
-   "output_tokens": 11767
+   "input_tokens": 21872,
+   "output_tokens": 19764
+  },
+  {
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 43,
+      "quote": "5ª emissão 750.000 CDI+3,00% - - - - 750.000 15/08/2022 15/08/2029 Semestral Flutuantes SIMH15 796.229 784.112",
+      "instrument": "Simpar 5ª emissão",
+      "lender": null,
+      "stated_rate": "CDI+3,00%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "796.229"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
+     }
+    ],
+    "maturity_buckets": [],
+    "covenants": []
+   },
+   "cost_usd": "0.00035821764",
+   "cost_basis": "reported",
+   "input_tokens": 22123,
+   "output_tokens": 395
   }
  ]
 }

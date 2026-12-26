@@ -1,13 +1,13 @@
 {
- "run_id": "4170-20261226T171116Z-5f563c7a",
+ "run_id": "4170-20261226T212511Z-50d68f65",
  "cd_cvm": 4170,
  "id_doc": 155313,
- "model": "meta/muse-ember-1.1",
+ "model": "mistralai/mistral-5-flash",
  "reader": "text",
  "vision_model": null,
  "effort": "low",
- "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low",
- "started_at": "2026-12-26T17:11:16Z",
+ "prompt_version": "debt-v2.5+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T21:25:11Z",
  "status": "ok",
  "error": null,
  "retry_error": null,
@@ -30,16 +30,16 @@
  "calls": [
   {
    "method": "extract",
-   "model": "meta/muse-ember-1.1",
-   "model_reported": "meta/muse-ember-1.1",
-   "provider": "Google",
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
    "error": null,
    "value": {
     "debt_lines": [
      {
       "page": 50,
       "quote": "US$ Bonds 6,05% – – 41.859 44.502",
-      "instrument": "US$ Bonds",
+      "instrument": "Bonds",
       "lender": null,
       "stated_rate": null,
       "indexer": "USD",
@@ -54,10 +54,10 @@
      {
       "page": 50,
       "quote": "R$ Debêntures 7,22% 313 419 12.581 7.375",
-      "instrument": "R$ Debêntures",
+      "instrument": "Debêntures",
       "lender": null,
       "stated_rate": null,
-      "indexer": "FIXED",
+      "indexer": "OTHER",
       "currency": "BRL",
       "swapped_to_cdi": false,
       "amounts": [
@@ -70,7 +70,7 @@
      {
       "page": 50,
       "quote": "R$, indexados à TJLP, TR, IPCA, IGP-M e CDI 9,88% 240 253 490 887",
-      "instrument": "R$, indexados à TJLP, TR, IPCA, IGP-M e CDI",
+      "instrument": "Contratos de dívida no Brasil",
       "lender": null,
       "stated_rate": null,
       "indexer": "OTHER",
@@ -86,11 +86,11 @@
      {
       "page": 50,
       "quote": "Cesta de moedas e títulos em US$ indexados a SOFR 5,72% – – 825 929",
-      "instrument": "Cesta de moedas e títulos em US$ indexados a SOFR",
+      "instrument": "Cesta de moedas e títulos em US$",
       "lender": null,
       "stated_rate": null,
-      "indexer": "USD",
-      "currency": "USD",
+      "indexer": "OTHER_FX",
+      "currency": null,
       "swapped_to_cdi": false,
       "amounts": [
        "825"
@@ -101,7 +101,7 @@
      {
       "page": 50,
       "quote": "US$, com juros variáveis e fixos 5,09% 1.128 4.433 38.207 31.222",
-      "instrument": "US$, com juros variáveis e fixos",
+      "instrument": "Contratos de dívida no mercado internacional",
       "lender": null,
       "stated_rate": null,
       "indexer": "USD",
@@ -117,7 +117,7 @@
      {
       "page": 50,
       "quote": "Outras moedas, com juros fixos 4,79% 66 71 236 312",
-      "instrument": "Outras moedas, com juros fixos",
+      "instrument": "Contratos de dívida no mercado internacional",
       "lender": null,
       "stated_rate": null,
       "indexer": "OTHER_FX",
@@ -133,7 +133,7 @@
      {
       "page": 50,
       "quote": "Outras moedas, com juros variáveis 2,76% 27 – 2.734 55",
-      "instrument": "Outras moedas, com juros variáveis",
+      "instrument": "Contratos de dívida no mercado internacional",
       "lender": null,
       "stated_rate": null,
       "indexer": "OTHER_FX",
@@ -158,10 +158,11 @@
       "last_year": "2026",
       "from_months": null,
       "to_months": null,
-      "amount_basis": "carrying",
+      "amount_basis": "undiscounted",
       "includes_leases": false,
       "amounts": [
-       "1.776"
+       "1.776",
+       "5.443"
       ],
       "printed_as_outflow": false,
       "unit": "million",
@@ -177,10 +178,11 @@
       "last_year": "2027",
       "from_months": null,
       "to_months": null,
-      "amount_basis": "carrying",
+      "amount_basis": "undiscounted",
       "includes_leases": false,
       "amounts": [
-       "9.352"
+       "9.352",
+       "5.116"
       ],
       "printed_as_outflow": false,
       "unit": "million",
@@ -196,10 +198,11 @@
       "last_year": "2028",
       "from_months": null,
       "to_months": null,
-      "amount_basis": "carrying",
+      "amount_basis": "undiscounted",
       "includes_leases": false,
       "amounts": [
-       "5.426"
+       "5.426",
+       "4.855"
       ],
       "printed_as_outflow": false,
       "unit": "million",
@@ -215,10 +218,11 @@
       "last_year": "2029",
       "from_months": null,
       "to_months": null,
-      "amount_basis": "carrying",
+      "amount_basis": "undiscounted",
       "includes_leases": false,
       "amounts": [
-       "19.024"
+       "19.024",
+       "4.644"
       ],
       "printed_as_outflow": false,
       "unit": "million",
@@ -234,10 +238,11 @@
       "last_year": "2032",
       "from_months": null,
       "to_months": null,
-      "amount_basis": "carrying",
+      "amount_basis": "undiscounted",
       "includes_leases": false,
       "amounts": [
-       "19.708"
+       "19.708",
+       "9.852"
       ],
       "printed_as_outflow": false,
       "unit": "million",
@@ -253,10 +258,11 @@
       "last_year": null,
       "from_months": null,
       "to_months": null,
-      "amount_basis": "carrying",
+      "amount_basis": "undiscounted",
       "includes_leases": false,
       "amounts": [
-       "43.420"
+       "43.420",
+       "21.466"
       ],
       "printed_as_outflow": false,
       "unit": "million",
@@ -266,8 +272,8 @@
     "covenants": [
      {
       "page": 51,
-      "quote": "• Alavancagem: A dívida não deve ser superior a 4,5x o LAJIDA (EBITDA) ajustado;",
-      "metric": "net_debt_to_ebitda",
+      "quote": "Alavancagem: A dívida não deve ser superior a 4,5x o LAJIDA (EBITDA) ajustado;",
+      "metric": "other",
       "metric_as_written": "Alavancagem",
       "comparator": "<=",
       "threshold": "4,5",
@@ -281,7 +287,7 @@
      },
      {
       "page": 51,
-      "quote": "• Cobertura de juros: O LAJIDA (EBITDA) ajustado não deve ser inferior a 2x as despesas com juros.",
+      "quote": "Cobertura de juros: O LAJIDA (EBITDA) ajustado não deve ser inferior a 2x as despesas com juros.",
       "metric": "ebitda_to_interest",
       "metric_as_written": "Cobertura de juros",
       "comparator": ">=",
@@ -296,10 +302,10 @@
      }
     ]
    },
-   "cost_usd": "0.00198555984",
+   "cost_usd": "0.00297346896",
    "cost_basis": "reported",
-   "input_tokens": 16497,
-   "output_tokens": 3299
+   "input_tokens": 16876,
+   "output_tokens": 6608
   }
  ]
 }

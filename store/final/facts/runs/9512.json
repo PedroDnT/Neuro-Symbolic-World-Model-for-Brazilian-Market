@@ -1,13 +1,13 @@
 {
- "run_id": "9512-20261226T171130Z-c24d8cf9",
+ "run_id": "9512-20261226T212645Z-9549f60e",
  "cd_cvm": 9512,
  "id_doc": 155122,
- "model": "meta/muse-ember-1.1",
+ "model": "mistralai/mistral-5-flash",
  "reader": "text",
  "vision_model": null,
  "effort": "low",
- "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low",
- "started_at": "2026-12-26T17:11:30Z",
+ "prompt_version": "debt-v2.5+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T21:26:45Z",
  "status": "ok",
  "error": null,
  "retry_error": null,
@@ -30,46 +30,76 @@
  "calls": [
   {
    "method": "extract",
-   "model": "meta/muse-ember-1.1",
-   "model_reported": "meta/muse-ember-1.1",
-   "provider": "Meta",
+   "model": "mistralai/mistral-5-flash",
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
    "error": null,
    "value": {
     "debt_lines": [
      {
       "page": 94,
-      "quote": "Financiamentos em Dólares : 7.960 11.005 8.605 3.899 11.204 48.838 91.511 91.506",
-      "instrument": "Financiamentos em Dólares",
+      "quote": "Indexados a taxas flutuantes (2) 6.409 7.270 2.880 792 3.845 1.222 22.418",
+      "instrument": "Financiamentos em Dólares - Indexados a taxas flutuantes",
       "lender": null,
       "stated_rate": null,
       "indexer": "USD",
       "currency": "USD",
       "swapped_to_cdi": false,
       "amounts": [
-       "91.511"
+       "22.418"
       ],
       "unit": "million",
       "unit_as_written": "Em milhões de reais"
      },
      {
       "page": 94,
-      "quote": "Financiamentos em Reais : 3.692 811 758 5.292 3.494 28.629 42.676 39.880",
-      "instrument": "Financiamentos em Reais",
+      "quote": "Indexados a taxas fixas 1.551 3.735 5.725 3.107 7.359 47.616 69.093",
+      "instrument": "Financiamentos em Dólares - Indexados a taxas fixas",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "69.093"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 94,
+      "quote": "Indexados a taxas flutuantes (3) 1.570 188 188 188 2.905 26.157 31.196",
+      "instrument": "Financiamentos em Reais - Indexados a taxas flutuantes",
       "lender": null,
       "stated_rate": null,
       "indexer": "OTHER",
       "currency": "BRL",
       "swapped_to_cdi": false,
       "amounts": [
-       "42.676"
+       "31.196"
       ],
       "unit": "million",
       "unit_as_written": "Em milhões de reais"
      },
      {
       "page": 94,
-      "quote": "Financiamentos em Euro : 117 − 576 142 285 1.988 3.108 3.095",
-      "instrument": "Financiamentos em Euro",
+      "quote": "Indexados a taxas fixas 2.122 623 570 5.104 589 2.472 11.480",
+      "instrument": "Financiamentos em Reais - Indexados a taxas fixas",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "11.480"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 94,
+      "quote": "Indexados a taxas fixas 117 − 576 142 285 1.988 3.108",
+      "instrument": "Financiamentos em Euro - Indexados a taxas fixas",
       "lender": null,
       "stated_rate": null,
       "indexer": "EUR",
@@ -83,8 +113,8 @@
      },
      {
       "page": 94,
-      "quote": "Financiamentos em Libras : 225 − − 2.179 − 3.058 5.462 5.438",
-      "instrument": "Financiamentos em Libras",
+      "quote": "Indexados a taxas fixas 225 − − 2.179 − 3.058 5.462",
+      "instrument": "Financiamentos em Libras - Indexados a taxas fixas",
       "lender": null,
       "stated_rate": null,
       "indexer": "OTHER_FX",
@@ -98,8 +128,8 @@
      },
      {
       "page": 94,
-      "quote": "Financiamentos em Renminbi : 32 25 25 25 2.625 − 2.732 2.638",
-      "instrument": "Financiamentos em Renminbi",
+      "quote": "Indexados a taxas flutuantes 32 25 25 25 2.625 − 2.732",
+      "instrument": "Financiamentos em Renminbi - Indexados a taxas flutuantes",
       "lender": null,
       "stated_rate": null,
       "indexer": "OTHER_FX",
@@ -344,10 +374,10 @@
     ],
     "covenants": []
    },
-   "cost_usd": "0.0019917513",
+   "cost_usd": "0.00224556156",
    "cost_basis": "reported",
-   "input_tokens": 16602,
-   "output_tokens": 3271
+   "input_tokens": 17037,
+   "output_tokens": 4751
   }
  ]
 }
