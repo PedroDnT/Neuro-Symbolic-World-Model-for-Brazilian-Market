@@ -1,11 +1,13 @@
 """What the model returns for the located pages of 1 company, the instructions it gets, and the number parser.
 
 The model only copies: a number is a string as printed, a year is a string as printed, and code does all the
-arithmetic. The check (phase P3d) turns each item into a record of src/warehouse/records.py. "Drop" below means
-that the item is not written and is counted with a reason; an item is never corrected.
+arithmetic. check.py turns each item into a record of src/warehouse/records.py; its docstring has the rules for the
+quote, the numbers and the unit. "Drop" below means that the item is not written and is counted with a reason; an
+item is never corrected.
 
 Every item
-    page, quote           record page, quote. The normalized quote must be in the text layer of that page.
+    page, quote           The normalized quote must be in the text layer of that page. It only finds the place: the
+                          record's quote is the span of the text layer, and the numbers are read from that span.
     cd_cvm, id_doc        from the document metadata.
     run_id                from the run.
     occurrence            from code: 1, and n for the nth equal item only when the page prints the quote n times.
@@ -19,8 +21,10 @@ Amounts (debt line, maturity bucket)
     unit                  unit_factor = UNIT_FACTORS[unit], and amount_brl = amount_as_written * unit_factor.
     unit_as_written       proves the unit: it must be in the pages that the model read and name the same unit. Then
                           unit_basis is "stated". If it does not, treat the unit as not_stated.
-    unit "not_stated"     code may deduce the factor from an independent figure, such as the filed total debt, and
-                          then unit_basis is "inferred". Without one, a debt line keeps its other fields and has
+    unit of the page      the unit printed nearest to the amount counts. An item that says another one is dropped, and
+                          so is one that does not copy a unit that the pages print.
+    unit "not_stated"     when no page prints a unit, code may deduce the factor from the filed total debt, and then
+                          unit_basis is "inferred". Without one, a debt line keeps its other fields and has
                           null in all 4 amount fields, and a bucket is dropped, because it always needs an amount.
                           Never assume 1 or 1000.
     amounts []            a debt line with null in all 4 amount fields. A bucket is dropped.
@@ -38,11 +42,14 @@ MaturityBucketItem -> MaturityBucketRecord
     from_months, to_months    relative only: the same field. The years are periods.calendar_years(reference date
                           of the document, from_months, to_months). Except for "Circulante", to_months must be
                           the last number of the label (times 12 for years), or null for an open end: else drop.
-    "Circulante"          a row with this bare label comes as relative, 0 to 12 months. For a company that closes
-                          in December this is the calendar year after the reference date.
+    "Circulante"          a row with this bare label comes as relative, 0 to 12 months. When the document closes on
+                          31 December and the other buckets of the same page and amount_basis are calendar, it is
+                          written as calendar, with the year after the reference date in both year fields. In
+                          every other case it stays relative.
     printed_as_outflow    the table prints payments in parentheses. Only then, and only when every string of
                           amounts is negative, use the absolute value. Any other negative amount: drop.
-    includes_leases       the record has no field for it. Lease liabilities are left for round 2, so drop.
+    includes_leases       the same field. The item is kept: a sum of such buckets is higher than the balance of
+                          loans and debentures.
 
 CovenantItem -> CovenantRecord
     metric, metric_as_written, level_unit, test_frequency, instrument, compliance_status    the same field.

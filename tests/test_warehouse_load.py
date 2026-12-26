@@ -131,6 +131,9 @@ BAD = [
     ("maturity_bucket", {"amount_basis": ...}, "amount_basis: missing"),
     ("maturity_bucket", {"amount_basis": None}, "amount_basis: literal_error"),
     ("maturity_bucket", {"amount_basis": "nominal"}, "amount_basis: literal_error"),
+    ("maturity_bucket", {"includes_leases": ...}, "includes_leases: missing"),
+    ("maturity_bucket", {"includes_leases": None}, "includes_leases: bool_type"),
+    ("maturity_bucket", {"includes_leases": "no"}, "includes_leases: bool_type"),
     ("covenant", {"quote": ...}, "quote: missing"),
     ("covenant", {"comparator": "="}, "comparator: literal_error"),
     ("covenant", {"metric": "leverage"}, "metric: literal_error"),
@@ -427,6 +430,12 @@ def test_the_amount_basis_is_the_one_of_the_record(tmp_path):
     build(FIXTURES, tmp_path / "wh.duckdb")
     rows = query(tmp_path / "wh.duckdb", "SELECT amount_basis, count(*) FROM maturity_bucket GROUP BY 1 ORDER BY 1")
     assert rows == [("carrying", 3), ("not_stated", 1), ("undiscounted", 4)]
+
+
+def test_a_schedule_with_leases_is_marked(tmp_path):
+    build(FIXTURES, tmp_path / "wh.duckdb")
+    rows = query(tmp_path / "wh.duckdb", "SELECT quote FROM maturity_bucket WHERE includes_leases")
+    assert rows == [("2025: R$ 12,3 milhões",)]
 
 
 def test_a_quote_is_stored_exactly(tmp_path, facts):

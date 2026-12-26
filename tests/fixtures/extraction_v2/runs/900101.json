@@ -1,0 +1,371 @@
+{
+ "run_id": "900101-20260102T030405Z-0e262df2",
+ "cd_cvm": 900101,
+ "id_doc": 9001011,
+ "model": "invented/model-1",
+ "reader": "text",
+ "vision_model": null,
+ "effort": null,
+ "prompt_version": "debt-v2.1+retry-52554dbf+reader-1-e9c028c2",
+ "started_at": "2026-01-02T03:04:05Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "10": "693514144c245428f0d92df3762e3da39f62b746b1ad03ec1910739119805093",
+  "11": "ed18653dac63ff0091013a03a7266c334a8be7a10ddd50ab8cb433f0591359e4",
+  "12": "e593881d37e5380cc5c8065eea4f5d5b398a36e2714623cd28a42465f42c8f89"
+ },
+ "calls": [
+  {
+   "method": "extract",
+   "model": "invented/model-1",
+   "model_reported": "invented/model-1-20260101",
+   "provider": "Invented",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 10,
+      "quote": "Debêntures 1ª emissão CDI + 1,50% a.a. 200.000 800.000 1.000.000 1.100.000",
+      "instrument": "Debêntures 1ª emissão",
+      "lender": null,
+      "stated_rate": "CDI + 1,50% a.a.",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.000.000"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 10,
+      "quote": "BNDES TJLP + 2,10% a.a. 50.000 250.000 300.000 350.000",
+      "instrument": null,
+      "lender": "BNDES",
+      "stated_rate": "TJLP + 2,10% a.a.",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "305.000"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 10,
+      "quote": "Banco Alfa, em dólar com swap para o CDI, 4,20% a.a. 100.000 400.000 500.000 620.000",
+      "instrument": null,
+      "lender": "Banco Alfa",
+      "stated_rate": "4,20% a.a.",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": true,
+      "amounts": [
+       "500.000"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 10,
+      "quote": "Captações junto ao Banco Beta: IPCA + 5,00% a.a., 30.000 no circulante e 170.000 no não circulante.",
+      "instrument": null,
+      "lender": "Banco Beta",
+      "stated_rate": "IPCA + 5,00% a.a.",
+      "indexer": "IPCA",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "30.000",
+       "170.000"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 10,
+      "quote": "Banco Gama CDI + 9,99% a.a. 77.000 88.000",
+      "instrument": null,
+      "lender": "Banco Gama",
+      "stated_rate": null,
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "88.000"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "maturity_buckets": [
+     {
+      "page": 11,
+      "quote": "Circulante 380.000",
+      "period_label": "Circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "380.000"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 11,
+      "quote": "2027 420.000",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "420.000"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 11,
+      "quote": "2028 a 2030 700.000",
+      "period_label": "2028 a 2030",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "700.000"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 11,
+      "quote": "2031 em diante 500.000",
+      "period_label": "2031 em diante",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "500.000"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 11,
+      "quote": "Empréstimos, debêntures e arrendamentos 610.000 1.050.000 1.900.000 3.560.000",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "610.000"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 11,
+      "quote": "Empréstimos, debêntures e arrendamentos 610.000 1.050.000 1.900.000 3.560.000",
+      "period_label": "De 1 a 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "1.050.000"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 11,
+      "quote": "Empréstimos, debêntures e arrendamentos 610.000 1.050.000 1.900.000 3.560.000",
+      "period_label": "Acima de 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "1.900.000"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "covenants": [
+     {
+      "page": 12,
+      "quote": "Dívida líquida / EBITDA ≤ 3,50 2,10",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida / EBITDA",
+      "comparator": "<=",
+      "threshold": "3,50",
+      "current_level": "2,10",
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": null,
+      "compliance_status": "complied"
+     },
+     {
+      "page": 12,
+      "quote": "Capital de terceiros sobre o ativo ≤ 60% 48%",
+      "metric": "other",
+      "metric_as_written": "Capital de terceiros sobre o ativo",
+      "comparator": "<=",
+      "threshold": "60",
+      "current_level": "48",
+      "level_unit": "percent",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": null,
+      "compliance_status": "complied"
+     },
+     {
+      "page": 12,
+      "quote": "patrimônio líquido não inferior a R$ 500 milhões, apurado anualmente",
+      "metric": "equity",
+      "metric_as_written": "patrimônio líquido",
+      "comparator": ">=",
+      "threshold": "500",
+      "current_level": null,
+      "level_unit": "reais",
+      "unit": "million",
+      "unit_as_written": "milhões",
+      "test_frequency": "annual",
+      "instrument": null,
+      "compliance_status": "complied"
+     },
+     {
+      "page": 12,
+      "quote": "A Companhia deve manter patrimônio líquido",
+      "metric": "equity",
+      "metric_as_written": "patrimônio líquido",
+      "comparator": "not_stated",
+      "threshold": "500",
+      "current_level": null,
+      "level_unit": "reais",
+      "unit": "million",
+      "unit_as_written": "milhões",
+      "test_frequency": "not_stated",
+      "instrument": null,
+      "compliance_status": "complied"
+     }
+    ]
+   },
+   "cost_usd": "0.01",
+   "cost_basis": "reported",
+   "input_tokens": 1000,
+   "output_tokens": 100
+  },
+  {
+   "method": "extract",
+   "model": "invented/model-1",
+   "model_reported": "invented/model-1-20260101",
+   "provider": "Invented",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 10,
+      "quote": "BNDES TJLP + 2,10% a.a. 50.000 250.000 300.000 350.000",
+      "instrument": null,
+      "lender": "BNDES",
+      "stated_rate": "TJLP + 2,10% a.a.",
+      "indexer": "TJLP_TLP",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "300.000"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 10,
+      "quote": "Banco Gama CDI + 9,99% a.a. 77.000 88.000",
+      "instrument": null,
+      "lender": "Banco Gama",
+      "stated_rate": null,
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "88.000"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 10,
+      "quote": "Debêntures 1ª emissão CDI + 1,50% a.a. 200.000 800.000 1.000.000 1.100.000",
+      "instrument": "Debêntures 1ª emissão",
+      "lender": null,
+      "stated_rate": "CDI + 1,50% a.a.",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.000.000"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "maturity_buckets": [],
+    "covenants": []
+   },
+   "cost_usd": "0.004",
+   "cost_basis": "reported",
+   "input_tokens": 1000,
+   "output_tokens": 100
+  }
+ ]
+}

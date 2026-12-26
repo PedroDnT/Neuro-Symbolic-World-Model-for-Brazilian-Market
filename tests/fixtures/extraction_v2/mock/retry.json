@@ -1,0 +1,51 @@
+{
+ "debt_lines": [
+  {
+   "page": 10,
+   "quote": "BNDES TJLP + 2,10% a.a. 50.000 250.000 300.000 350.000",
+   "instrument": null,
+   "lender": "BNDES",
+   "stated_rate": "TJLP + 2,10% a.a.",
+   "indexer": "TJLP_TLP",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "300.000"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 10,
+   "quote": "Banco Gama CDI + 9,99% a.a. 77.000 88.000",
+   "instrument": null,
+   "lender": "Banco Gama",
+   "stated_rate": null,
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "88.000"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 10,
+   "quote": "Debêntures 1ª emissão CDI + 1,50% a.a. 200.000 800.000 1.000.000 1.100.000",
+   "instrument": "Debêntures 1ª emissão",
+   "lender": null,
+   "stated_rate": "CDI + 1,50% a.a.",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "1.000.000"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ ],
+ "maturity_buckets": [],
+ "covenants": []
+}

@@ -1,0 +1,1083 @@
+"""The gate between the model's reply and the data: an item that the PDF text layer does not prove is dropped.
+
+Nothing here corrects an item. A drop has a reason code (REASONS) and a short detail.
+
+The quote
+    It only finds the place. It is looked for in the text layer of the item's page, never in `model_text`, with
+    normalize() of src/extraction/validate.py: case, white space, hyphens and dashes are ignored, a word is not.
+    With the vision reader, table pipes, `*`, `_` and separator rows of markdown are also ignored in the quote.
+    The span found is copied from the text layer. It is the quote of the record, and the numbers are read from it.
+    A match that starts or ends inside a number is no match. With several good matches the first one is used; they
+    must all give the same unit. An equal item takes the next match and is occurrence 2; with no next match it is
+    a duplicate.
+
+The numbers (read_numbers)
+    A number is a whole run of digits, dots and commas, read by schemas.parse_number, with its sign from the
+    parentheses or the minus sign around it on the page. Never a number: a part of a date, a code or a word (so a
+    footnote mark stuck to a number makes it unreadable, or is not read when it is stuck to a word); a run broken
+    by a space ("3. 733.660"); 4 digits from 1990 to 2200 without a dot, which are a year ("2.027" is an amount);
+    4 or more digits without a dot on a page that prints dots; a count of years, months or instalments.
+    An amount is also not a percentage, not a rate, not a ratio ("4,5x") and not in another currency. A dash is no
+    amount: an empty cell is not a fact. A printed 0 is one.
+    1 printed number serves 1 debt line or 1 bucket only. When 2 different items of a reply claim it, both go.
+
+The unit
+    The nearest printed unit counts: the word after the number ("R$ 500 milhões"), else what the page declares
+    ("em milhares de reais"), else what the other pages declare. An item that says another unit is dropped, and so
+    is one that does not copy the printed words. 2 declared units on the page: the unit is not known.
+    "inferred" is only for an item that says not_stated (or whose words prove nothing) when no page prints a unit.
+    The factor is the one that puts the sum of at least 3 such amounts between 0.5 and 2 times the filed debt. The
+    bounds are wide because filed debt holds leases for some companies and a schedule can hold interest. The debt
+    lines and each schedule are tried apart, and all that give a factor must give the same one.
+    With no known unit a debt line keeps null amounts, and a bucket or a limit in reais is dropped.
+
+A retry
+    check() takes the replies in order. What passed in the first reply stays, whatever the second one says: an
+    item of the second reply is only added when it uses numbers that no kept item uses.
+
+What this check cannot see: a number of the right row but of the wrong column (parent company, prior year), a
+wrong indexer or lender for a real amount, a footnote mark stuck after a decimal ("4,51" for 4,5 and note 1).
+"""
+from __future__ import annotations
+
+import re
+import unicodedata
+from bisect import bisect_right
+from collections import Counter, defaultdict
+from dataclasses import dataclass, field
+from datetime import date
+from decimal import Decimal
+from functools import cached_property
+from typing import Any, Iterable, Optional
+
+from pydantic import ValidationError
+
+from src.extraction.validate import IGNORED, normalize
+from src.extraction_v2.readers import Page
+from src.extraction_v2.schemas import MINUS_SIGNS, UNIT_FACTORS, Extraction, parse_number
+from src.warehouse.periods import calendar_years
+from src.warehouse.records import EXACT, CovenantRecord, DebtLineRecord, FactRecord, MaturityBucketRecord
+
+# Raise it when a change of this file can change what is kept.
+CHECK_VERSION = "1"
+
+MIN_QUOTE_CHARS = 10  # normalized. "2027 98.881" has 10
+MAX_QUOTE_CHARS = 500  # normalized. The instructions ask for 300 characters; a longer span proves less
+INFER_BOUNDS = (Decimal("0.5"), Decimal(2))
+INFER_MIN_AMOUNTS = 3
+MAX_SHARE_OF_FILED_DEBT = 3  # 1 item above this many times the whole filed debt has a wrong unit
+
+TABLES = {"debt_line": DebtLineRecord, "maturity_bucket": MaturityBucketRecord, "covenant": CovenantRecord}
+LISTS = {"debt_line": "debt_lines", "maturity_bucket": "maturity_buckets", "covenant": "covenants"}
+
+# Reason code -> can a second reading by the model fix it? Only these go back to the model.
+REASONS = {
+    "page_not_read": True,  # the page number is not 1 of the pages given
+    "quote_too_short": True,  # too few characters, or nothing beside the numbers of the item
+    "quote_too_long": True,
+    "quote_not_on_page": True,
+    "quote_cuts_number": True,
+    "quote_ambiguous": True,  # the quote is on the page several times, with different units
+    "no_amount": False,  # a bucket without an amount
+    "too_many_amounts": True,
+    "parent_company_line": True,  # the line itself starts with "Controladora"
+    "amount_is_a_dash": False,
+    "amount_not_a_number": True,
+    "amount_not_in_quote": True,
+    "not_an_amount": True,  # it is in the quote as a year, a percentage, another currency and so on
+    "sign_mismatch": True,  # the page prints the number with the other sign
+    "negative_amount": False,
+    "amounts_overlap": True,  # 1 of the 2 amounts is a total that holds the other
+    "number_already_used": True,
+    "duplicate": False,
+    "unit_conflict": True,  # the page prints another unit
+    "unit_not_copied": True,  # the page prints the unit and the item does not prove it
+    "unit_unknown": False,
+    "amount_above_filed_debt": False,
+    "rate_not_in_quote": True,
+    "name_number_not_on_page": True,  # a digit of the lender, instrument or metric name is not on the page
+    "label_not_on_page": True,
+    "label_mismatch": True,  # the amount belongs to another period, or the label to another table
+    "label_years_mismatch": True,
+    "label_months_mismatch": True,
+    "no_first_year": False,
+    "period_before_reference": True,
+    "prior_year_table": True,  # the column headings give only a year before the reference date
+    "period_given_twice": True,
+    "column_order": True,  # periods and amounts of 1 table line do not run in the same order
+    "comparator_not_stated": False,
+    "comparator_mismatch": True,  # the sign printed before the limit is another one
+    "threshold_not_a_number": True,
+    "threshold_not_in_quote": True,
+    "level_not_a_number": True,
+    "level_not_in_quote": True,
+    "level_unit_mismatch": True,  # the number is printed as a percentage, a ratio or an amount, not as the item says
+    "contract": True,  # the record contract refuses the item, for example indexer USD with currency BRL
+}
+
+
+class Rejected(Exception):
+    def __init__(self, reason: str, detail: str = "") -> None:
+        assert reason in REASONS, reason
+        super().__init__(f"{reason}: {detail}")
+        self.reason, self.detail = reason, detail[:300]
+
+
+@dataclass(frozen=True)
+class Drop:
+    table: str
+    attempt: int  # 1 for the first reply, 2 for the retry
+    index: int  # position of the item in its list of that reply
+    reason: str
+    detail: str
+    item: dict[str, Any]
+
+
+@dataclass
+class CheckResult:
+    records: dict[str, list[FactRecord]] = field(default_factory=lambda: {table: [] for table in TABLES})
+    drops: list[Drop] = field(default_factory=list)
+    warnings: list[tuple[str, str]] = field(default_factory=list)  # code, detail
+    repeated: int = 0  # items of the retry that the first reply already gave
+    inferred_factor: Optional[int] = None
+
+    def fixable(self, attempt: int) -> list[Drop]:
+        return [drop for drop in self.drops if drop.attempt == attempt and REASONS[drop.reason]]
+
+
+# --- the text layer of 1 page ----------------------------------------------------------------
+
+_RUN = re.compile(r"[0-9]+(?:[.,][0-9]+)*")
+_SPACE = "[ \t\u00a0]"
+_UNIT_WORD = r"(mil(?:hares)?|milh(?:[aã]o|[oõ]es)|bilh(?:[aã]o|[oõ]es))\b"
+_UNIT_AFTER = re.compile(rf"(?:\s*(?:,|/|e|a|ou)\s*(?:r\$\s*)?[0-9][0-9.,]*)*\s*{_UNIT_WORD}", re.I)
+_BROKEN_BEFORE = re.compile(rf"[0-9][.,]{_SPACE}+$")
+_BROKEN_AFTER = re.compile(rf"(?:\.{_SPACE}+[0-9]{{3}}|,{_SPACE}+[0-9]{{1,2}})(?![0-9])")
+_PERCENT_AFTER = re.compile(rf"{_SPACE}*%")
+_RATE_AFTER = re.compile(rf"{_SPACE}*(?:a\.\s?[am]\b|p\.\s?p\b)", re.I)
+_COUNT_AFTER = re.compile(
+    r"\s*(?:\([^()\n]{1,20}\)\s*)?(?:anos?|m[eê]s(?:es)?|dias?|trimestres?|semestres?|exerc[íi]cios?|parcelas?)\b", re.I
+)
+_FOREIGN_BEFORE = re.compile(r"(?:(?<![Rr])\$|\b(?:USD|EUR|JPY|GBP|CHF|CNY)|[€£¥])\s*$")
+_FOREIGN_AFTER = re.compile(rf"\s*(?:{_UNIT_WORD}\s+(?:de\s+)?)?(?:d[óo]lar(?:es)?|euros?|ienes?|libras?)\b", re.I)
+_REAIS_BEFORE = re.compile(r"R\$\s*\(?\s*$", re.I)
+_OPEN_BEFORE = re.compile(r"\(\s*(?:R\$\s*)?$", re.I)
+_MINUS_BEFORE = re.compile(rf"(?:^|[\s(])[{re.escape(MINUS_SIGNS)}]$")
+_CLOSE_AFTER = re.compile(r"\s*%?\s*\)")
+_RATIO_AFTER = re.compile(rf"{_SPACE}?[xX](?![A-Za-z])")
+_GROUPED = re.compile(r"[0-9]\.[0-9]{3}(?![0-9])")
+_WORD_BREAK = re.compile("[\ufffe\u00ad]\\s*")
+
+_MONTHS = "janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro"
+_YEAR = re.compile(r"(?<![0-9.,/])(?:199|20[0-9]|21[0-9])[0-9](?![0-9]|[.,/][0-9])")
+_ANY_YEAR = re.compile(r"(?<![0-9])(?:199|20[0-9])[0-9](?![0-9])")
+_PARENT_LINE = re.compile(r"\W*controladora\b(?!\s*(?:e|/)\s*consolidado)", re.I)
+_DATE_BEFORE = re.compile(rf"(?:{_MONTHS})(?:\s+de)?\s+$", re.I)
+_NUMBER_WORDS = {
+    word: value for value, words in enumerate(
+        ("um uma", "dois duas", "três tres", "quatro", "cinco", "seis", "sete", "oito", "nove", "dez", "onze", "doze"), 1
+    ) for word in words.split()
+}
+_COUNT = rf"(?:[0-9]+|{'|'.join(_NUMBER_WORDS)})"
+_DISTANCE = re.compile(rf"\b{_COUNT}\s*(?:(?:a|e|at[ée]|-|\u2013)\s*{_COUNT}\s*)?(?:anos?|m[eê]s(?:es)?)\b", re.I)
+
+
+def _unit_of_word(word: str) -> str:
+    word = word.casefold()
+    return "billion" if word.startswith("b") else "million" if word.startswith("milh") and word != "milhares" else "thousand"
+
+
+@dataclass(frozen=True)
+class Number:
+    """1 number of a page. `fault` says why it is no value at all."""
+
+    start: int
+    end: int
+    raw: str
+    value: Optional[Decimal]
+    fault: Optional[str]
+    percent: bool
+    rate: bool
+    ratio: bool
+    foreign: bool
+    in_reais: bool
+    unit: Optional[str]  # the unit word right after it
+
+    def not_an_amount(self) -> Optional[str]:
+        kinds = ((self.fault, self.fault), (self.percent, "a percentage"), (self.rate, "a rate"),
+                 (self.ratio, "a ratio"), (self.foreign, "an amount in another currency"))
+        return next((name for found, name in kinds if found), None)
+
+
+def _fault(text: str, start: int, end: int, raw: str, dotted: bool) -> Optional[str]:
+    before, after = text[max(0, start - 8):start], text[end:end + 30]
+    glued = "\ufffe\u00ad"
+    if before and not before.endswith("..") and (before[-1].isalnum() or before[-1] in "ªº°/.," + glued or (before[-1] in MINUS_SIGNS and before[-2:-1].isdigit())):
+        return "a part of a date, a code or a word"
+    if after and (after[0] in "ªº°/" + glued or (after[0].isalpha() and not _RATIO_AFTER.match(after))
+                  or (after[0] in MINUS_SIGNS and after[1:2].isdigit())):
+        return "a part of a date, a code or a word"
+    if _BROKEN_BEFORE.search(before) or _BROKEN_AFTER.match(after):
+        return "a part of a number that a space breaks"
+    if re.fullmatch("[0-9]{4}", raw) and 1990 <= int(raw) <= 2200:
+        return "a year"
+    if dotted and re.match("[0-9]{4}", raw):
+        return "a run of digits without the dots of this page"
+    if "." not in raw and _COUNT_AFTER.match(after):
+        return "a count of periods"
+    return None
+
+
+def read_numbers(text: str) -> list[Number]:
+    """Every run of digits of a page, with what the characters around it say about it."""
+    dotted, numbers = bool(_GROUPED.search(text)), []
+    for run in _RUN.finditer(text):
+        start, end, raw = run.start(), run.end(), run[0]
+        before, after = text[max(0, start - 14):start], _WORD_BREAK.sub("", text[end:end + 80])
+        fault, value = _fault(text, start, end, raw, dotted), None
+        try:
+            value = parse_number(raw)
+        except ValueError:
+            fault = fault or "not a clear number in Brazilian format"
+        negative = bool(_MINUS_BEFORE.search(before) or (_OPEN_BEFORE.search(before) and _CLOSE_AFTER.match(after)))
+        unit = _UNIT_AFTER.match(after)
+        numbers.append(Number(
+            start=start, end=end, raw=raw, value=-value if negative and value else value, fault=fault,
+            percent=bool(_PERCENT_AFTER.match(after)), rate=bool(_RATE_AFTER.match(after)),
+            ratio=bool(_RATIO_AFTER.match(after)),
+            foreign=bool(_FOREIGN_BEFORE.search(before) or _FOREIGN_AFTER.match(after)),
+            in_reais=bool(_REAIS_BEFORE.search(before)), unit=_unit_of_word(unit[1]) if unit else None,
+        ))
+    return numbers
+
+
+_REAIS = r"(?:reais\b|r\$)"
+_DECLARED = (
+    re.compile(rf"(?<![0-9] ){_UNIT_WORD} (?:de )?{_REAIS}", re.I),  # em milhares de reais
+    re.compile(rf"r\$ ?/? ?\(?(?:em )?{_UNIT_WORD}", re.I),  # R$ mil
+)
+# "As demonstrações são apresentadas em reais (R$)" is about the currency and declares no unit.
+_DECLARED_REAIS = re.compile(r"\((?:valores )?(?:expressos |apresentados )?em reais ?[,)\u2013-]|\bvalores expressos em reais\b", re.I)
+
+
+def declared_units(text: str) -> set[str]:
+    """The units that a page declares for its amounts in reais. "R$ 3.700 milhões" declares nothing."""
+    flat = " ".join(_WORD_BREAK.sub("", text).split())
+    found = {_unit_of_word(match[1]) for pattern in _DECLARED for match in pattern.finditer(flat)}
+    return found | ({"reais"} if _DECLARED_REAIS.search(flat) else set())
+
+
+def unit_named(words: str) -> Optional[str]:
+    """The unit that the copied words name. None when they name none, several, or another currency."""
+    if re.search(r"(?<![Rr])\$|\b(?:USD|EUR)\b|d[óo]lar|euro", words, re.I):
+        return None
+    found = {_unit_of_word(match[1]) for match in re.finditer(rf"\b{_UNIT_WORD}", words, re.I)}
+    if not found and re.search(r"\breais\b", words, re.I):
+        return "reais"
+    return found.pop() if len(found) == 1 else None
+
+
+Span = tuple[int, int]
+
+
+def _inside(inner: Span, outer: Span) -> bool:
+    return outer[0] <= inner[0] and inner[1] <= outer[1]
+
+
+def _overlap(one: Span, other: Span) -> bool:
+    return one[0] < other[1] and other[0] < one[1]
+
+
+class PageText:
+    """The text layer of 1 page, its normalized form with a way back, its numbers and its units."""
+
+    def __init__(self, text: str) -> None:
+        self.text = text
+        plain, self._starts, self._ends = [], [], []
+        start = 0
+        while start < len(text):
+            end = start + 1
+            while end < len(text) and unicodedata.combining(text[end]):
+                end += 1  # a letter and its accent can be 2 characters
+            for char in unicodedata.normalize("NFKC", text[start:end]).casefold():
+                if not IGNORED.fullmatch(char):
+                    plain.append(char)
+                    self._starts.append(start)
+                    self._ends.append(end)
+            start = end
+        self.plain = "".join(plain)
+        self.numbers = read_numbers(text)
+
+    @cached_property
+    def units(self) -> set[str]:
+        return declared_units(self.text)
+
+    @cached_property
+    def _breaks(self) -> list[int]:
+        return [match.start() for match in re.finditer("\n", self.text)]
+
+    def matches(self, plain: str) -> list[Span]:
+        """Every place of a normalized text, as a span of the original text."""
+        found, at = [], self.plain.find(plain) if plain else -1
+        while at >= 0:
+            found.append((self._starts[at], self._ends[at + len(plain) - 1]))
+            at = self.plain.find(plain, at + 1)
+        return found
+
+    def cuts(self, span: Span) -> bool:
+        """True when the span starts or ends inside a number, also inside one that a space breaks."""
+        for at in span:
+            if any(number.start < at < number.end for number in self.numbers):
+                return True
+        before, after = self.text[max(0, span[0] - 6):span[0]], self.text[span[1]:span[1] + 6]
+        first, last = self.text[span[0]:span[0] + 1], self.text[span[1] - 1:span[1]]
+        return bool(
+            (first.isdigit() and (_BROKEN_BEFORE.search(before) or before[-1:] in ("\ufffe", "\u00ad")))
+            or (last.isdigit() and (_BROKEN_AFTER.match(after) or after[:1] in ("\ufffe", "\u00ad")))
+        )
+
+    def places(self, plain: str) -> list[Span]:
+        return [span for span in self.matches(plain) if not self.cuts(span)]
+
+    def numbers_in(self, span: Span) -> list[Number]:
+        return [number for number in self.numbers if _inside((number.start, number.end), span)]
+
+    def years_in(self, span: Span) -> list[Span]:
+        """The bare years of a span. The year of a date such as "31 de dezembro de 2025" is not one."""
+        return [
+            match.span() for match in _YEAR.finditer(self.text, span[0], span[1])
+            if not _DATE_BEFORE.search(self.text[max(0, match.start() - 20):match.start()])
+        ]
+
+    def distances_in(self, span: Span) -> list[Span]:
+        """The periods in years or months of a span, such as "2 a 3 anos"."""
+        return [match.span() for match in _DISTANCE.finditer(self.text, span[0], span[1])]
+
+    def heading_above(self, at: int, after_year: int) -> Optional[Span]:
+        """The nearest block of lines above a position that prints periods and no amount: the column headings."""
+        lines = [0, *(position + 1 for position in self._breaks), len(self.text) + 1]
+        line = bisect_right(lines, at) - 1
+        end = None
+        for number in range(line - 1, -2, -1):
+            is_heading = number >= 0 and not _GROUPED.search(self.text, lines[number], lines[number + 1] - 1)
+            if is_heading:
+                end = lines[number + 1] - 1 if end is None else end
+                continue
+            if end is not None:
+                block = (lines[number + 1], end)
+                years = [span for span in self.years_in(block) if int(self.text[slice(*span)]) > after_year]
+                if years or self.distances_in(block):
+                    return block
+            end = None
+        return None
+
+
+# --- 1 item ------------------------------------------------------------------------------------
+
+
+@dataclass(eq=False)
+class _Fact:
+    """An item that is proven by itself. `places` are the spans that prove it, each with its usable numbers."""
+
+    table: str
+    attempt: int
+    index: int
+    item: Any
+    page: PageText
+    places: list[tuple[Span, list[list[Number]]]]
+    values: list[Decimal]
+    factor: Optional[int]
+    unit_basis: Optional[str]  # "stated", "pending" (no page prints a unit) or None (no unit is known or needed)
+    fields: dict[str, Any]
+    order: tuple[int, float] = (0, 0)  # where the period of a bucket starts and ends, in months
+    warnings: list[tuple[str, str]] = field(default_factory=list)
+    span: Span = (0, 0)
+    chosen: list[Number] = field(default_factory=list)
+    occurrence: int = 1
+
+    @cached_property
+    def quote_plain(self) -> str:
+        return normalize(self.page.text[slice(*self.places[0][0])])
+
+    def same_content(self, other: "_Fact") -> bool:
+        return (self.table, self.item.page, self.values, self.factor, self.fields) == (
+            other.table, other.item.page, other.values, other.factor, other.fields)
+
+    def same_item(self, other: "_Fact") -> bool:
+        return self.same_content(other) and self.quote_plain == other.quote_plain
+
+    def total(self) -> Decimal:
+        return sum(self.values, Decimal(0))
+
+
+def _clean_markdown(quote: str) -> str:
+    lines = [line for line in quote.splitlines() if not re.fullmatch(r"[\s|:\-]*-[\s|:\-]*", line)]
+    return re.sub(r"[|*_]", " ", "\n".join(lines))
+
+
+class _Checker:
+    def __init__(self, pages: Iterable[Page], *, run_id: str, reference_date: date, reader: str,
+                 filed_debt: Optional[Decimal]) -> None:
+        pages = list(pages)
+        if len({(page.cd_cvm, page.id_doc) for page in pages}) != 1:
+            raise ValueError("the pages are not of exactly 1 filing")
+        self.source = {"cd_cvm": pages[0].cd_cvm, "id_doc": pages[0].id_doc, "run_id": run_id}
+        self.pages = {page.page: PageText(page.text_layer) for page in pages}
+        self.reference, self.reader, self.filed = reference_date, reader, filed_debt
+        self.closes_in_december = (reference_date.month, reference_date.day) == (12, 31)
+        self.result = CheckResult()
+        self.kept: dict[str, list[_Fact]] = {table: [] for table in TABLES}
+
+    # The quote
+
+    def _locate(self, item: Any, numbers: list[str]) -> tuple[PageText, list[Span]]:
+        page = self.pages.get(item.page)
+        if page is None:
+            raise Rejected("page_not_read", f"page {item.page} was not given")
+        forms = [normalize(item.quote)]
+        if self.reader == "vision":
+            forms.append(normalize(_clean_markdown(item.quote)))
+        rest = forms[-1]
+        for number in numbers:
+            rest = rest.replace(normalize(number), "", 1)
+        if len(forms[-1]) < MIN_QUOTE_CHARS or sum(char.isalnum() for char in rest) < 2:
+            raise Rejected("quote_too_short", "the quote needs the text of the line beside the numbers")
+        if len(forms[-1]) > MAX_QUOTE_CHARS:
+            raise Rejected("quote_too_long", f"{len(forms[-1])} characters without spaces")
+        found = next((spans for form in forms if (spans := page.matches(form))), [])
+        if not found:
+            other = [number for number, text in self.pages.items() if any(text.places(form) for form in forms)]
+            raise Rejected("quote_not_on_page", f"it is on page {other[0]}" if other else "no such text on the page")
+        whole = [span for span in found if not page.cuts(span)]
+        if not whole:
+            raise Rejected("quote_cuts_number", "the quote starts or ends inside a number of the page")
+        return page, whole
+
+    # The numbers
+
+    @staticmethod
+    def _parse(text: str, dash: str, bad: str) -> Decimal:
+        if text.strip() and text.strip() in MINUS_SIGNS:
+            raise Rejected(dash, "a dash is an empty cell")
+        try:
+            return parse_number(text)
+        except ValueError as error:
+            raise Rejected(bad, str(error)) from None
+
+    @staticmethod
+    def _find(numbers: list[Number], values: list[Decimal], missing: str, wrong: str, refuse) -> list[list[Number]]:
+        """For each value the numbers of the quote that can be it. 2 equal values need 2 numbers."""
+        usable = []
+        for value in values:
+            equal = [number for number in numbers if number.value == value]
+            good = [number for number in equal if refuse(number) is None]
+            if not equal and value and any(number.value == -value for number in numbers):
+                raise Rejected("sign_mismatch", f"the page prints {-value} for {value}")
+            if not equal:
+                raise Rejected(missing, f"{value} is not a number of the quote")
+            if not good:
+                raise Rejected(wrong, f"{equal[0].raw} is {refuse(equal[0])}")
+            if len(good) < values.count(value):
+                raise Rejected(missing, f"the quote prints {value} only {len(good)} time")
+            usable.append(good)
+        return usable
+
+    def _unit(self, item: Any, page: PageText, places: list[tuple[Span, list[list[Number]]]]) -> tuple[Optional[int], Optional[str]]:
+        """(factor, basis) from the printed unit that is nearest to the numbers."""
+        beside = {number.unit for _, usable in places for numbers in usable for number in numbers}
+        if len(beside) > 1:
+            raise Rejected("quote_ambiguous", "the numbers that match have different units")
+        near = beside.pop() if beside else None
+        declared = {near} if near else page.units or set().union(*(other.units for other in self.pages.values()))
+        claimed = item.unit or "not_stated"
+        if len(declared) > 1:
+            return None, None
+        words = item.unit_as_written or ""
+        plain = normalize(words)
+        copied = bool(plain) and unit_named(words) is not None and any(plain in other.plain for other in self.pages.values())
+        if not declared:
+            return None, "pending" if claimed == "not_stated" or not copied else None
+        printed = next(iter(declared))
+        if claimed not in ("not_stated", printed):
+            raise Rejected("unit_conflict", f"the item says {claimed}, the text nearest to it says {printed}")
+        if claimed != printed or not copied or unit_named(words) != printed:
+            raise Rejected("unit_not_copied", f"the pages print the unit ({printed}), and unit_as_written does not prove it")
+        if not near and printed != "reais" and any(
+            re.search(r"\..*,[0-9]{2}$", number.raw) for _, usable in places for numbers in usable for number in numbers
+        ):
+            raise Rejected("unit_conflict", f"an amount printed with cents on a page in {printed}")
+        return UNIT_FACTORS[printed], "stated"
+
+    def _amounts(self, item: Any, outflow: bool = False, narrow=None):
+        """(page, places, values, factor, basis) of an item with amounts. `narrow` filters the numbers of a span."""
+        if len(item.amounts) > 2:
+            raise Rejected("too_many_amounts", f"{len(item.amounts)} amounts")
+        claims = [self._parse(text, "amount_is_a_dash", "amount_not_a_number") for text in item.amounts]
+        page, spans = self._locate(item, item.amounts)
+        if any("%" in text for text in item.amounts):
+            raise Rejected("not_an_amount", "a percentage")
+        if any(claim < 0 for claim in claims) and not (outflow and all(claim < 0 for claim in claims)):
+            raise Rejected("negative_amount", "a deduction is not a debt")
+        places, error = [], None
+        for span in spans:
+            try:
+                if _PARENT_LINE.match(page.text[slice(*span)]):
+                    raise Rejected("parent_company_line", "the line is of the parent company, not consolidated")
+                numbers = page.numbers_in(span)
+                if narrow is not None:
+                    numbers = narrow(page, span, numbers)
+                usable = self._find(numbers, claims, "amount_not_in_quote", "not_an_amount", Number.not_an_amount)
+                if len(claims) == 2:
+                    small, large = sorted(abs(claim) for claim in claims)
+                    if small and any(number.value is not None and abs(number.value) == large - small
+                                     and number.not_an_amount() is None for number in numbers):
+                        raise Rejected("amounts_overlap", f"the line also prints {large - small}: {large} is a total")
+            except Rejected as rejected:
+                error = error or rejected
+            else:
+                places.append((span, usable))
+        if not places:
+            raise error
+        factor, basis = self._unit(item, page, places) if claims else (None, None)
+        return page, places, [abs(claim) for claim in claims], factor, basis
+
+    def _names(self, item: Any, page: PageText, **names: Optional[str]) -> list[tuple[str, str]]:
+        """Warn when a copied name is not on the pages. Refuse a name with a number that its page does not print."""
+        warnings = []
+        printed = set(re.findall("[0-9]+", page.text))
+        for name, words in names.items():
+            if not words:
+                continue
+            if missing := [digits for digits in re.findall("[0-9]+", words) if digits not in printed]:
+                raise Rejected("name_number_not_on_page", f"{name}: {missing[0]}")
+            if not any(normalize(words) in other.plain for other in self.pages.values()):
+                warnings.append(("name_not_on_pages", f"page {item.page}, {name}: {words[:80]}"))
+        return warnings
+
+    def _accept(self, fact: _Fact) -> _Fact:
+        """Try the contract now, so that an item that it refuses cannot stand in the way of another one."""
+        self._record(fact, fact.factor or (10**6 if fact.unit_basis == "pending" else None))
+        return fact
+
+    def debt_line(self, item: Any, attempt: int, index: int) -> _Fact:
+        page, places, values, factor, basis = self._amounts(item)
+        spans = [span for span, _ in places]
+        rates = [run[0] for run in _RUN.finditer(item.stated_rate or "") if not (item.stated_rate[run.end():run.end() + 1].isalpha())]
+        printed = {number.raw for number in page.numbers_in(spans[0])}
+        if missing := [rate for rate in rates if rate not in printed]:
+            raise Rejected("rate_not_in_quote", f"{missing[0]} of the rate is not a number of the quote")
+        warnings = self._names(item, page, lender=item.lender, instrument=item.instrument)
+        if item.stated_rate and not any(normalize(item.stated_rate) in other.plain for other in self.pages.values()):
+            warnings.append(("name_not_on_pages", f"page {item.page}, stated_rate: {item.stated_rate[:80]}"))
+        names = ("indexer", "currency", "swapped_to_cdi", "lender", "instrument", "stated_rate")
+        fields = {name: getattr(item, name) or None if name != "swapped_to_cdi" else item.swapped_to_cdi for name in names}
+        return self._accept(_Fact("debt_line", attempt, index, item, page, places, values, factor, basis, fields, warnings=warnings))
+
+    def maturity_bucket(self, item: Any, attempt: int, index: int, ends: set[int]) -> _Fact:
+        if not item.amounts:
+            raise Rejected("no_amount", "a bucket needs an amount")
+        page = self.pages.get(item.page)
+        label = normalize(item.period_label)
+        if page is not None and (not label or not self._label_places(page, label)):
+            raise Rejected("label_not_on_page", item.period_label[:80])
+        years = self._calendar(item) if item.period_basis == "calendar" else self._relative(item, label, ends)
+        warnings: list[tuple[str, str]] = []
+
+        def narrow(page: PageText, span: Span, numbers: list[Number]) -> list[Number]:
+            return self._of_the_period(item, label, page, span, numbers, warnings)
+
+        page, places, values, factor, basis = self._amounts(item, item.printed_as_outflow, narrow)
+        relative = item.period_basis == "relative"
+        fields = {
+            "period_label": page.text[slice(*self._label_places(page, label)[0])],
+            "period_basis": item.period_basis, "from_months": item.from_months if relative else None,
+            "to_months": item.to_months if relative else None, "first_year": years[0], "last_year": years[1],
+            "amount_basis": item.amount_basis, "includes_leases": item.includes_leases,
+        }
+        months = (item.from_months, item.to_months) if relative else (
+            (years[0] - self.reference.year - 1) * 12, None if years[1] is None else (years[1] - self.reference.year) * 12)
+        order = (months[0], float("inf") if months[1] is None else months[1])
+        return self._accept(_Fact("maturity_bucket", attempt, index, item, page, places, values, factor, basis, fields,
+                                  order, warnings))
+
+    @staticmethod
+    def _label_places(page: PageText, label: str) -> list[Span]:
+        """Where a label is printed. "Circulante" inside "Não circulante" is another label."""
+        spans = page.places(label)
+        if label == "circulante":
+            spans = [span for span in spans if not re.search(r"n[ãa]o[\s\ufffe\u00ad\-]*$", page.text[max(0, span[0] - 12):span[0]], re.I)]
+        return spans
+
+    def _of_the_period(self, item: Any, label: str, page: PageText, span: Span, numbers: list[Number],
+                       warnings: list[tuple[str, str]]) -> list[Number]:
+        """The numbers of a span that can belong to the period of the item.
+
+        A line that prints periods must print this one, and no other period can stand between it and the amount. For
+        a line that prints none, the periods are column headings: the nearest headings above must print this one.
+        """
+        labels = [place for place in self._label_places(page, label) if _inside(place, span)]
+        marks = page.years_in(span) + page.distances_in(span)
+        if not labels:
+            if marks or (label == "circulante" and label in normalize(page.text[slice(*span)])):
+                raise Rejected("label_mismatch", f"the quote is the line of another period, not of {item.period_label[:60]}")
+            if label != "circulante":
+                block = page.heading_above(span[0], self.reference.year)
+                if block is None:
+                    warnings.append(("label_place_unclear", f"page {item.page}: {item.period_label[:60]}"))
+                elif not any(_inside(place, block) for place in self._label_places(page, label)):
+                    raise Rejected("label_mismatch", f"the nearest headings above the line do not print {item.period_label[:60]}")
+                else:
+                    closed = [int(year) for year in _ANY_YEAR.findall(page.text[slice(*block)]) if int(year) <= self.reference.year]
+                    if closed and max(closed) < self.reference.year:
+                        raise Rejected("prior_year_table", f"the headings above the line are of {max(closed)}")
+            return numbers
+        others = [mark for mark in marks if not any(_overlap(mark, place) for place in labels)]
+        amounts = [number.start for number in numbers if number.not_an_amount() is None]
+        label_first = min(place[0] for place in labels + others) < min(amounts, default=span[1])
+        kept = []
+        for number in numbers:
+            for place in labels:
+                between = (place[1], number.start) if number.start >= place[1] else (number.end, place[0])
+                if others and label_first != (number.start >= place[1]):
+                    continue
+                if not any(between[0] <= mark[0] < between[1] for mark in others):
+                    kept.append(number)
+                    break
+        if not kept:
+            raise Rejected("label_mismatch", f"no number of the quote belongs to {item.period_label[:60]}")
+        return kept
+
+    def _calendar(self, item: Any) -> tuple[int, Optional[int]]:
+        label = " ".join(unicodedata.normalize("NFKC", item.period_label).casefold().split())
+        printed = [int(year) for year in re.findall(r"(?<![0-9])[0-9]{4}(?![0-9])", label)]
+        given = [item.first_year, item.last_year]
+        if item.first_year is None:
+            raise Rejected("no_first_year", item.period_label[:80])
+        if any(year is not None and not re.fullmatch("[0-9]{4}", year) for year in given) or not printed:
+            raise Rejected("label_years_mismatch", f"{given} for the label {label[:60]}")
+        first, last = (None if year is None else int(year) for year in given)
+        excluded = bool(re.search(r"\b(?:ap[óo]s|depois de|posterior(?:es)? a|acima de|mais de|superior a)\s+(?:de )?[0-9]{4}", label))
+        is_open = excluded or bool(re.search(r"em diante|ap[óo]s|a partir|seguintes|posterior|demais|adiante", label))
+        if len(printed) > 2 or first != printed[0] or (last is None) != is_open or (last is not None and last != printed[-1]) \
+                or (len(printed) == 2 and is_open) or item.starts_after_first_year != excluded:
+            raise Rejected("label_years_mismatch", f"{given} for the label {label[:60]}")
+        start = first + excluded
+        # A year that ends with the reference date, or before it, is a maturity of the prior-year column.
+        if (last or start) < self.reference.year + self.closes_in_december:
+            raise Rejected("period_before_reference", f"{label[:60]} is not after {self.reference}")
+        return start, last
+
+    def _relative(self, item: Any, label: str, ends: set[int]) -> tuple[int, Optional[int]]:
+        start, end = item.from_months, item.to_months
+        if start is None or start < 0 or (end is not None and end <= start) or (end or start) > 1200:
+            raise Rejected("label_months_mismatch", f"months {start} to {end}")
+        if label == "circulante":
+            if (start, end) != (0, 12):
+                raise Rejected("label_months_mismatch", "Circulante is months 0 to 12")
+        elif not self._months_agree(item.period_label, start, end, ends):
+            raise Rejected("label_months_mismatch", f"months {start} to {end} for the label {item.period_label[:60]}")
+        return calendar_years(self.reference, start, end)
+
+    @staticmethod
+    def _months_agree(label: str, start: int, end: Optional[int], ends: set[int]) -> bool:
+        """The last number of the label is the end. The start is the first number, or 1 less ("de 2 a 3 anos" after
+        "até 1 ano"). A label with 1 number can also start where another bucket of the page ends."""
+        label = " ".join(unicodedata.normalize("NFKC", label).casefold().split())
+        size, numbers = None, []
+        for count, unit in reversed(re.findall(rf"\b({_COUNT})\b\s*(anos?|m[eê]s(?:es)?|dias?)?", label)):
+            size = {"a": 12, "m": 1, "d": 0}[unit[0]] if unit else size
+            if not size:
+                return False  # days, or no unit at all
+            months = size * (_NUMBER_WORDS.get(count) or int(count))
+            numbers.insert(0, (months, {months, months - size} - {0}))
+        if not 1 <= len(numbers) <= 2:
+            return False
+        first, last = numbers[0], numbers[-1]
+        if re.search(r"em diante|acima|mais (?:de|que)|ap[óo]s|a partir|superior|maior|depois", label):
+            from_heading = {first[0]} if not re.search(r"em diante|a partir", label) else first[1]
+            return len(numbers) == 1 and end is None and start in from_heading | ends
+        if end != last[0]:
+            return False
+        return start in (first[1] if len(numbers) == 2 else ends | {0})
+
+    def covenant(self, item: Any, attempt: int, index: int) -> _Fact:
+        if item.comparator == "not_stated":
+            raise Rejected("comparator_not_stated", "the record needs a direction")
+        texts = [item.threshold] + ([] if item.current_level is None else [item.current_level])
+        values = [self._parse(text, bad, bad) for text, bad in zip(texts, ("threshold_not_a_number", "level_not_a_number"))]
+        page, spans = self._locate(item, texts)
+
+        def refuse(number: Number) -> Optional[str]:
+            if number.fault or number.rate:
+                return number.fault or "a rate"
+            is_amount = number.in_reais or number.foreign or number.unit is not None
+            if item.level_unit == "reais":
+                return "not an amount in reais" if number.percent or number.ratio or number.foreign else None
+            if item.level_unit == "percent":
+                return None if number.percent and not is_amount else "not a percentage"
+            return "not a ratio" if number.percent or is_amount else None
+
+        places, error = [], None
+        for span in spans:
+            try:
+                numbers = page.numbers_in(span)
+                usable = [self._find(numbers, [value], missing, "level_unit_mismatch", refuse)[0]
+                          for value, missing in zip(values, ("threshold_not_in_quote", "level_not_in_quote"))]
+                usable[0] = [number for number in usable[0] if self._sign_agrees(page, number, item.comparator)]
+                if not usable[0]:
+                    raise Rejected("comparator_mismatch", f"the page prints another sign than {item.comparator}")
+                if len(usable) == 2 and len({number.start for numbers in usable for number in numbers}) < 2:
+                    raise Rejected("level_not_in_quote", "the limit and the level are the same printed number")
+            except Rejected as rejected:
+                error = error or rejected
+            else:
+                places.append((span, usable))
+        if not places:
+            raise error
+        factor = basis = None
+        if item.level_unit == "reais":
+            factor, basis = self._unit(item, page, places)
+            if factor is None:
+                raise Rejected("unit_unknown", "a limit in reais needs a printed unit")
+        warnings = self._names(item, page, metric_as_written=item.metric_as_written, instrument=item.instrument)
+        names = ("metric", "metric_as_written", "comparator", "level_unit", "test_frequency", "compliance_status")
+        fields = {**{name: getattr(item, name) for name in names}, "instrument": item.instrument or None}
+        return self._accept(_Fact("covenant", attempt, index, item, page, places, values, factor, basis, fields, warnings=warnings))
+
+    @staticmethod
+    def _sign_agrees(page: PageText, number: Number, comparator: str) -> bool:
+        before = re.search(r"([<>=≤≥]+)\s*(?:R\$\s*)?$", page.text[max(0, number.start - 12):number.start])
+        if before is None:
+            return True
+        sign = {"≤": "<=", "=<": "<=", "≥": ">=", "=>": ">="}.get(before[1], before[1])
+        return sign == comparator or sign == "="
+
+    # Items together
+
+    def _drop(self, fact_or_item: Any, table: str, attempt: int, index: int, reason: str, detail: str) -> None:
+        item = fact_or_item.item if isinstance(fact_or_item, _Fact) else fact_or_item
+        self.result.drops.append(Drop(table, attempt, index, reason, detail, item.model_dump()))
+
+    def _refuse(self, fact: _Fact, reason: str, detail: str) -> None:
+        self._drop(fact, fact.table, fact.attempt, fact.index, reason, detail)
+
+    def _again(self, fact: _Fact, owner: _Fact) -> None:
+        """The same fact a second time: a repeat in the retry is expected, in 1 reply it is a duplicate."""
+        if owner.attempt < fact.attempt:
+            self.result.repeated += 1
+        else:
+            self._refuse(fact, "duplicate", f"item {owner.index} of the same reply")
+
+    def _claimed(self, table: str, page: PageText) -> dict[int, _Fact]:
+        return {number.start: fact for fact in self.kept[table] if fact.page is page for number in fact.chosen}
+
+    def _keep(self, fact: _Fact, span: Span, chosen: list[Number]) -> None:
+        fact.span, fact.chosen = span, chosen
+        self.kept[fact.table].append(fact)
+
+    def _remove(self, facts: Iterable[_Fact], attempt: int, reason: str, detail: str) -> None:
+        """Drop kept items of this reply that are in conflict with another one. Older ones are never touched."""
+        for fact in {id(fact): fact for fact in facts}.values():
+            if fact.attempt == attempt and fact in self.kept[fact.table]:
+                self.kept[fact.table].remove(fact)
+                self._refuse(fact, reason, detail)
+
+    def _next_place(self, fact: _Fact) -> Optional[int]:
+        """Index of the first place that no equal item took. None, and the item is counted, when there is none."""
+        equal = [other for other in self.kept[fact.table] if other.same_item(fact)]
+        if equal and equal[0].attempt < fact.attempt:
+            self._again(fact, equal[0])
+            return None
+        for place, (span, _) in enumerate(fact.places):
+            if not any(_overlap(span, other.span) for other in equal):
+                fact.occurrence = len(equal) + 1
+                return place
+        self._again(fact, equal[0])
+        return None
+
+    def _place_debt_lines(self, facts: list[_Fact]) -> None:
+        conflicts: list[tuple[_Fact, list[_Fact]]] = []
+        for fact in facts:
+            place = self._next_place(fact)
+            if place is None:
+                continue
+            table, claimed = self.kept["debt_line"], self._claimed("debt_line", fact.page)
+            reason: list[_Fact] = []
+            for number in range(place, len(fact.places)):
+                span, usable = fact.places[number]
+                line = [other for other in table if other.page is fact.page and _overlap(other.span, span)]
+                chosen: list[Number] = []
+                for numbers in usable:
+                    chosen += [next((n for n in numbers if n.start not in claimed and n not in chosen), None)]
+                rivals = [claimed[n.start] for numbers in usable for n in numbers if n.start in claimed] if None in chosen else []
+                # The same amount twice in 1 line is 1 debt that the page prints in 2 columns.
+                rivals += [other for other in line if other.values and fact.values and other.total() == fact.total()]
+                rivals += [other for other in line if not (other.values and fact.values) and other.fields["indexer"] == fact.fields["indexer"]]
+                if not rivals:
+                    self._keep(fact, span, chosen)
+                    break
+                reason = reason or rivals
+            else:
+                same = next((other for other in reason if other.same_content(fact) or not (fact.values and other.values)), None)
+                if same:
+                    self._again(fact, same)
+                else:
+                    conflicts.append((fact, reason))
+        detail = "another item uses the same printed number"
+        for fact, rivals in conflicts:
+            self._refuse(fact, "number_already_used", detail)
+            self._remove(rivals, fact.attempt, "number_already_used", detail)
+
+    def _place_buckets(self, facts: list[_Fact]) -> None:
+        lines: dict[tuple[int, str, int], list[_Fact]] = defaultdict(list)
+        for fact in facts:
+            before = [other for other in self.kept["maturity_bucket"] if other.same_item(fact)]
+            if before:
+                self._again(fact, before[0])
+                continue
+            equal = sum(other.same_item(fact) for key, line in lines.items() if key[:2] == (fact.item.page, fact.quote_plain) for other in line)
+            if equal and equal >= len(fact.places):
+                self._refuse(fact, "duplicate", "the page prints the line only once")
+                continue
+            fact.occurrence = equal + 1
+            lines[fact.item.page, fact.quote_plain, equal].append(fact)
+        for (_, _, copy), line in lines.items():
+            self._place_line(line, copy)
+
+    def _place_line(self, line: list[_Fact], copy: int) -> None:
+        """Give each bucket of 1 table line its own number, with periods and numbers in the same order."""
+        attempt, error, rivals = line[0].attempt, None, []
+        numbers_at = [dict(fact.places) for fact in line]
+        spans = [span for span, _ in line[0].places if all(span in places for places in numbers_at)]
+        if not spans:
+            error = Rejected("quote_ambiguous", "the page prints the line in 2 tables, and the items do not fit the same one")
+        for span in spans[copy:]:
+            fixed = [other for other in self.kept["maturity_bucket"] if other.page is line[0].page and _overlap(other.span, span)]
+            new = []
+            for fact in line:
+                owner = next((other for other in fixed if other.same_content(fact)), None)
+                if owner is None:
+                    new.append(fact)
+            if not new:
+                for fact in line:
+                    self._again(fact, next(other for other in fixed if other.same_content(fact)))
+                return
+            last_end, last_order, chosen_by = -1, None, {}
+            try:
+                for fact in sorted(fixed + new, key=lambda fact: (fact.order, fact.attempt, fact.index)):
+                    if last_order == fact.order:
+                        raise Rejected("period_given_twice", "2 items give the same period of 1 table line")
+                    chosen: list[Number] = fact.chosen if fact in fixed else []
+                    if not chosen:
+                        at = last_end
+                        for numbers in dict(fact.places)[span]:
+                            number = next((n for n in numbers if n.start > at and n not in chosen), None)
+                            if number is None:
+                                raise Rejected("column_order", "the periods and the amounts of the line are in different orders")
+                            chosen.append(number)
+                    if min(number.start for number in chosen) <= last_end:
+                        raise Rejected("column_order", "the periods and the amounts of the line are in different orders")
+                    chosen_by[id(fact)] = chosen
+                    last_end, last_order = max(number.start for number in chosen), fact.order
+            except Rejected as rejected:
+                if error is None:
+                    error, rivals = rejected, fixed
+                continue
+            for fact in line:
+                if fact in new:
+                    self._keep(fact, span, chosen_by[id(fact)])
+                else:
+                    self._again(fact, next(other for other in fixed if other.same_content(fact)))
+            return
+        error = error or Rejected("duplicate", "the page prints the line only once")
+        for fact in line:
+            self._refuse(fact, error.reason, error.detail)
+        self._remove(rivals, attempt, error.reason, error.detail)
+
+    def _place_covenants(self, facts: list[_Fact]) -> None:
+        contradictions: list[_Fact] = []
+        for fact in facts:
+            place = self._next_place(fact)
+            if place is None:
+                continue
+            span, usable = fact.places[place]
+            rivals = [other for other in self.kept["covenant"] if other.page is fact.page and _overlap(other.span, span)]
+            taken = {other.chosen[1].start for other in rivals if len(other.chosen) == 2}
+            chosen = [usable[0][0]]
+            if len(usable) == 2:
+                free = [number for number in usable[1] if number not in chosen]
+                if not free:  # the limit can be the other of 2 equal numbers
+                    chosen, free = [usable[0][-1]], [number for number in usable[1] if number is not usable[0][-1]]
+                chosen.append(next((number for number in free if number.start not in taken), free[0]))
+            same = [other for other in rivals if [n.start for n in other.chosen] == [n.start for n in chosen]]
+            older = [other for other in rivals if other.attempt < fact.attempt and other.chosen[0] == chosen[0]
+                     and (other in same or len(chosen) == 1 or len(other.chosen) == 1)]
+            if older:
+                self._again(fact, older[0])
+                continue
+            what = ("metric", "comparator", "level_unit")
+            against = [other for other in same if any(other.fields[name] != fact.fields[name] for name in what)]
+            contradictions += [*against, fact] if against else []
+            self._keep(fact, span, chosen)
+        self._remove(contradictions, facts[0].attempt if facts else 0, "number_already_used", "2 items read the same limit in 2 ways")
+
+    def _repeats_circulante(self, attempt: int) -> None:
+        """Drop the row "Circulante" that repeats, with the same amount, the first year of its own schedule."""
+        for fact in [fact for fact in self.kept["maturity_bucket"] if self._is_circulante(fact)]:
+            for other in self._schedule_of(fact):
+                if other.order == fact.order and other.total() == fact.total():
+                    late = fact if fact.attempt == attempt else other
+                    self._remove([late], attempt, "period_given_twice", "Circulante repeats a period of the same schedule")
+
+    @staticmethod
+    def _is_circulante(fact: _Fact) -> bool:
+        return normalize(fact.fields["period_label"]) == "circulante"
+
+    def _schedule_of(self, fact: _Fact) -> list[_Fact]:
+        """The other buckets of the same page and the same amount_basis."""
+        return [other for other in self.kept["maturity_bucket"] if other is not fact and other.page is fact.page
+                and other.fields["amount_basis"] == fact.fields["amount_basis"] and not self._is_circulante(other)]
+
+    def read(self, reply: Extraction, attempt: int, ends: dict[tuple[int, str], set[int]]) -> None:
+        for bucket in reply.maturity_buckets:
+            if bucket.period_basis == "relative" and bucket.to_months:
+                ends[bucket.page, bucket.amount_basis].add(bucket.to_months)
+        for table, name in LISTS.items():
+            facts = []
+            for index, item in enumerate(getattr(reply, name)):
+                more = (ends[item.page, item.amount_basis],) if table == "maturity_bucket" else ()
+                try:
+                    fact = getattr(self, table)(item, attempt, index, *more)
+                    if fact.factor:
+                        self._check_size(fact, fact.factor)
+                    facts.append(fact)
+                except Rejected as rejected:
+                    self._drop(item, table, attempt, index, rejected.reason, rejected.detail)
+            {"debt_line": self._place_debt_lines, "maturity_bucket": self._place_buckets, "covenant": self._place_covenants}[table](facts)
+        self._repeats_circulante(attempt)
+        if self.result.inferred_factor is None:
+            self.result.inferred_factor = self._infer()
+
+    # The unit that no page prints
+
+    def _infer(self) -> Optional[int]:
+        if not self.filed:
+            return None
+        groups: dict[Any, list[Decimal]] = defaultdict(list)
+        for table in ("debt_line", "maturity_bucket"):
+            for fact in self.kept[table]:
+                if fact.unit_basis == "pending":
+                    groups[(table, fact.item.page, fact.fields["amount_basis"]) if table == "maturity_bucket" else table].append(fact.total())
+        low, high = (bound * self.filed for bound in INFER_BOUNDS)
+        found = {
+            factor for amounts in groups.values() if len(amounts) >= INFER_MIN_AMOUNTS
+            for factor in UNIT_FACTORS.values() if low <= sum(amounts) * factor <= high
+        }
+        return found.pop() if len(found) == 1 else None
+
+    # The records
+
+    def _check_size(self, fact: _Fact, factor: int) -> None:
+        if fact.table != "covenant" and self.filed and fact.total() * factor > MAX_SHARE_OF_FILED_DEBT * self.filed:
+            raise Rejected("amount_above_filed_debt", f"{fact.total() * factor} against a filed debt of {self.filed}")
+
+    def _record(self, fact: _Fact, factor: Optional[int], basis: Optional[str] = "stated") -> FactRecord:
+        span = fact.span if fact.span != (0, 0) else fact.places[0][0]
+        common = {**self.source, "page": fact.item.page, "quote": fact.page.text[slice(*span)],
+                  "occurrence": fact.occurrence, **fact.fields}
+        if fact.table == "covenant":
+            threshold, level = fact.values[0], fact.values[1] if len(fact.values) == 2 else None
+            in_reais = fact.fields["level_unit"] == "reais"
+            size = Decimal(factor or 1)
+            amounts = {
+                "threshold": EXACT.multiply(threshold, size), "current_level": None if level is None else EXACT.multiply(level, size),
+                "threshold_as_written": threshold if in_reais else None, "current_level_as_written": level if in_reais else None,
+                "unit_factor": factor if in_reais else None, "unit_basis": basis if in_reais else None,
+            }
+        elif not fact.values or factor is None:
+            amounts = dict.fromkeys(("amount_brl", "amount_as_written", "unit_factor", "unit_basis"))
+        else:
+            amounts = {"amount_brl": EXACT.multiply(fact.total(), Decimal(factor)), "amount_as_written": fact.total(),
+                       "unit_factor": factor, "unit_basis": basis}
+        if fact.table == "maturity_bucket" and factor is None:
+            raise Rejected("unit_unknown", "no page prints the unit, and the filed debt does not show it")
+        try:
+            return TABLES[fact.table](**common, **amounts)
+        except ValidationError as error:
+            first = error.errors()[0]
+            raise Rejected("contract", ": ".join([*map(str, first["loc"]), first["type"]])) from None
+
+    def _circulante_as_year(self, fact: _Fact) -> None:
+        others = self._schedule_of(fact)
+        if self.closes_in_december and others and all(other.fields["period_basis"] == "calendar" for other in others):
+            year = self.reference.year + 1
+            fact.fields.update(period_basis="calendar", from_months=None, to_months=None, first_year=year, last_year=year)
+
+    def _warn(self, code: str, detail: str) -> None:
+        self.result.warnings.append((code, detail))
+
+    def _check_gaps(self) -> None:
+        """Warn when a bucket does not start where the one before it ends, or when a period comes twice."""
+        schedules: dict[Any, list[_Fact]] = defaultdict(list)
+        for fact in self.kept["maturity_bucket"]:
+            schedules[fact.item.page, fact.fields["amount_basis"]].append(fact)
+        for (page, basis), facts in schedules.items():
+            # Rows run down the page and columns along a line. A period that does not come later starts a new schedule.
+            facts.sort(key=lambda fact: fact.chosen[0].start)
+            for before, fact in zip(facts, facts[1:]):
+                if fact.order <= before.order:
+                    continue
+                if fact.fields["period_basis"] != before.fields["period_basis"]:
+                    joined = False
+                elif fact.fields["period_basis"] == "relative":
+                    joined = before.fields["to_months"] == fact.fields["from_months"]
+                else:
+                    joined = before.fields["last_year"] is not None and before.fields["last_year"] + 1 == fact.fields["first_year"]
+                if not joined:
+                    labels = " / ".join(" ".join(one.fields["period_label"].split()) for one in (before, fact))
+                    self._warn("schedule_gap", f"page {page}, {basis}: {labels}")
+
+    def finish(self) -> CheckResult:
+        for fact in self.kept["maturity_bucket"]:
+            if self._is_circulante(fact):
+                self._circulante_as_year(fact)
+        for table, facts in self.kept.items():
+            for fact in list(facts):
+                factor, basis = fact.factor, "stated"
+                if fact.unit_basis == "pending":
+                    factor, basis = self.result.inferred_factor, "inferred"
+                    if UNIT_FACTORS.get(fact.item.unit, factor) != factor:
+                        factor = None  # the item says another unit, with no proof
+                try:
+                    if factor and fact.values:
+                        self._check_size(fact, factor)
+                    self.result.records[table].append(self._record(fact, factor, basis))
+                except Rejected as rejected:
+                    facts.remove(fact)
+                    self._refuse(fact, rejected.reason, rejected.detail)
+                    continue
+                self.result.warnings += fact.warnings
+                if table == "debt_line" and fact.values and factor is None:
+                    self._warn("amount_without_unit", f"page {fact.item.page}: the line is kept with no amount")
+        self._check_gaps()
+        total = sum((record.amount_brl for record in self.result.records["debt_line"] if record.amount_brl), Decimal(0))
+        if self.filed and total and not Decimal("0.5") <= total / self.filed <= Decimal("1.1"):
+            self._warn("debt_lines_against_filed_debt", f"the lines add up to {total / self.filed:.2f} of the filed debt")
+        self.result.drops.sort(key=lambda drop: (drop.attempt, list(TABLES).index(drop.table), drop.index))
+        self.result.warnings.sort()
+        return self.result
+
+
+def check(replies: list[Extraction], pages: Iterable[Page], *, run_id: str, reference_date: date, reader: str,
+          filed_debt: Decimal | int | None = None) -> CheckResult:
+    """Check the replies of 1 run (the first answer, then the retry) against the pages that the model read."""
+    checker = _Checker(pages, run_id=run_id, reference_date=reference_date, reader=reader,
+                       filed_debt=None if filed_debt is None else Decimal(filed_debt))
+    ends: dict[tuple[int, str], set[int]] = defaultdict(set)
+    for attempt, reply in enumerate(replies, start=1):
+        checker.read(reply, attempt, ends)
+    return checker.finish()
+
+
+def count_by_reason(drops: Iterable[Drop]) -> dict[str, int]:
+    return dict(sorted(Counter(drop.reason for drop in drops).items()))
