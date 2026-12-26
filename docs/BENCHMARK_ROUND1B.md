@@ -267,4 +267,138 @@ does not change the winner. A new rule needs a new document and a new directory.
 
 ## Result
 
-Not run yet.
+Run on 2026-12-26 with `python -m src.benchmark.run store/benchmark_1b`, 1 step at a time. No company needed a
+second attempt. The tables below are the output of `--step report`.
+
+**Winner: T2** (`mistralai/mistral-5-flash`). the highest score by the rule, 0.938, and at least 0.800.
+
+### Scores
+
+| Name | Model | Score | F1 debt line | F1 maturity bucket | F1 covenant | Cost in US$ |
+| --- | --- | --- | --- | --- | --- | --- |
+| T2 | `mistralai/mistral-5-flash` | 0.938 | 0.900 | 0.933 | 0.980 | 0.14505144984 |
+| T3 | `meta/muse-ember-1.1` | 0.925 | 0.863 | 0.944 | 0.968 | 0.10837986786 |
+| T4 | `openai/gpt-6-luna` | 0.815 | 0.648 | 0.878 | 0.920 | 0.13955754285 |
+| T1 | `deepseek/deepseek-v4.1-flash-1214` | 0.638 | 0.619 | 0.617 | 0.677 | 0.03155052780 |
+
+### Precision / recall / F1
+
+| Run | How | debt line | maturity bucket | covenant |
+| --- | --- | --- | --- | --- |
+| text-T2 | average of the companies | 0.908 / 0.894 / 0.900 | 0.942 / 0.937 / 0.933 | 0.980 / 0.980 / 0.980 |
+| text-T2 | all items together | 0.991 / 0.945 / 0.968 | 0.986 / 0.938 / 0.961 | 0.963 / 0.963 / 0.963 |
+| text-T3 | average of the companies | 0.899 / 0.851 / 0.863 | 0.945 / 0.943 / 0.944 | 0.980 / 0.959 / 0.968 |
+| text-T3 | all items together | 0.901 / 0.698 / 0.786 | 0.975 / 0.959 / 0.967 | 0.960 / 0.889 / 0.923 |
+| text-T4 | average of the companies | 0.725 / 0.629 / 0.648 | 0.950 / 0.847 / 0.878 | 0.940 / 0.908 / 0.920 |
+| text-T4 | all items together | 0.845 / 0.469 / 0.603 | 0.991 / 0.776 / 0.870 | 0.917 / 0.815 / 0.863 |
+| text-T1 | average of the companies | 0.666 / 0.630 / 0.619 | 0.684 / 0.581 / 0.617 | 0.682 / 0.673 / 0.677 |
+| text-T1 | all items together | 0.813 / 0.465 / 0.592 | 0.931 / 0.555 / 0.695 | 0.833 / 0.370 / 0.513 |
+
+### F1 without empty companies, and precision before the check
+
+| Run | F1 debt line (companies) | F1 maturity bucket (companies) | F1 covenant (companies) | before the check, debt line | before the check, maturity bucket | before the check, covenant |
+| --- | --- | --- | --- | --- | --- | --- |
+| text-T2 | 0.896 (24) | 0.930 (24) | 0.967 (15) | 0.980 (683 of 697) | 0.971 (268 of 276) | 0.963 (52 of 54) |
+| text-T3 | 0.857 (24) | 0.941 (24) | 0.946 (15) | 0.888 (505 of 569) | 0.961 (274 of 285) | 0.961 (49 of 51) |
+| text-T4 | 0.633 (24) | 0.873 (24) | 0.867 (15) | 0.759 (309 of 407) | 0.863 (196 of 227) | 0.918 (45 of 49) |
+| text-T1 | 0.603 (24) | 0.601 (24) | 0.462 (15) | 0.796 (336 of 422) | 0.890 (162 of 182) | 0.633 (19 of 30) |
+
+### Errors
+
+| Run | Wrong column (debt, buckets) | Right number, wrong field (debt, buckets) | Strict sign | Probably another table | Check stopped | Dropped items |
+| --- | --- | --- | --- | --- | --- | --- |
+| text-T2 | 2, 0 | 4, 4 | 0 | none | none | amount_not_in_quote 5, column_order 6, quote_not_on_page 7, unit_not_copied 49 |
+| text-T3 | 46, 3 | 10, 4 | 0 | none | none | amount_not_in_quote 46, column_order 6, level_not_in_quote 1, quote_not_on_page 8, threshold_not_in_quote 1 |
+| text-T4 | 39, 2 | 24, 0 | 1 | 9512 | none | amount_not_in_quote 6, contract 7, indexer_mismatch 11, label_months_mismatch 1, level_not_a_number 1, quote_not_on_page 8, threshold_not_in_quote 1 |
+| text-T1 | 29, 9 | 49, 3 | 0 | 9512 | none | amount_is_a_dash 1, comparator_not_stated 1, contract 21, label_years_mismatch 1, level_not_a_number 1, level_not_in_quote 1, level_unit_mismatch 1, negative_amount 1, no_amount 1, not_an_amount 1, page_not_read 1, quote_not_on_page 18, sign_mismatch 4, threshold_not_a_number 4, too_many_amounts 1 |
+
+### Debt coverage: debt lines of the model divided by those of the gold
+
+| Company | text-T2 | text-T3 | text-T4 | text-T1 |
+| --- | --- | --- | --- | --- |
+| 2437 | 1.000 | 1.000 | 1.000 | 0.921 |
+| 4030 | 1.000 | 1.000 | 1.187 | 1.187 |
+| 4170 | 0.950 | 0.950 | 0.950 | 0.000 |
+| 4820 | 1.000 | 1.000 | 1.000 | 1.047 |
+| 9067 | 1.000 | 1.000 | 1.000 | 0.945 |
+| 9512 | 1.000 | 1.000 | 1.000 | 1.000 |
+| 11312 | 1.000 | 1.000 | 1.000 | 1.005 |
+| 12653 | 1.000 | 1.000 | 0.323 | 0.076 |
+| 14443 | 0.971 | 0.971 | 0.886 | 1.007 |
+| 15253 | 1.000 | 0.253 | 0.000 | 0.000 |
+| 15539 | 1.000 | 1.000 | 1.000 | 1.709 |
+| 17329 | 1.021 | 0.984 | 1.021 | 1.021 |
+| 18660 | n/a | n/a | n/a | n/a |
+| 18821 | 1.000 | 1.000 | 0.191 | 0.191 |
+| 19739 | 1.000 | 1.160 | 0.230 | 1.000 |
+| 19836 | 1.000 | 1.000 | 1.000 | 0.000 |
+| 20010 | 1.000 | 1.000 | 0.885 | 1.028 |
+| 20788 | 1.000 | 1.000 | 1.000 | 1.000 |
+| 22187 | 0.000 | 1.000 | 0.000 | 0.980 |
+| 24112 | 0.000 | 0.998 | 0.000 | 0.983 |
+| 24821 | 1.000 | 1.016 | 1.043 | 1.119 |
+| 25003 | 1.000 | 1.000 | 0.975 | 0.578 |
+| 25917 | 1.000 | 1.000 | 1.000 | 1.000 |
+| 27642 | 1.000 | 1.000 | 1.000 | 1.000 |
+| 28142 | 0.999 | 0.895 | 0.871 | 0.039 |
+
+### Cost, time and failures
+
+| Run | Cost in US$ | Time | Failures | Hosts |
+| --- | --- | --- | --- | --- |
+| text-T1 | 0.03155052780 | 2.7 min | failed attempts 0, calls not billed 0, refusals 0, cut replies 0, failed second calls 0 | PrimaLabs (deepseek/deepseek-v4.1-flash-1214): 43 |
+| text-T2 | 0.14505144984 | 18.6 min | failed attempts 0, calls not billed 0, refusals 0, cut replies 0, failed second calls 0 | Mistral (mistralai/mistral-5-flash): 33 |
+| text-T3 | 0.10837986786 | 3.2 min | failed attempts 0, calls not billed 0, refusals 0, cut replies 0, failed second calls 0 | Google (meta/muse-ember-1.1): 14; Meta (meta/muse-ember-1.1): 16 |
+| text-T4 | 0.13955754285 | 4.5 min | failed attempts 0, calls not billed 0, refusals 0, cut replies 0, failed second calls 0 | OpenAI (openai/gpt-6-luna): 34 |
+
+All runs together: US$ 0.42453938835.
+
+### The development companies apart from the others
+
+| Run | Companies | Score | P / R / F1 debt line | P / R / F1 maturity bucket | P / R / F1 covenant |
+| --- | --- | --- | --- | --- | --- |
+| text-T2 | development (6) | 0.939 | 0.963 / 0.937 / 0.949 | 0.926 / 1.000 / 0.952 | 0.917 / 0.917 / 0.917 |
+| text-T2 | others (19) | 0.937 | 0.891 / 0.880 / 0.884 | 0.947 / 0.917 / 0.926 | 1.000 / 1.000 / 1.000 |
+| text-T3 | development (6) | 0.832 | 0.739 / 0.552 / 0.597 | 1.000 / 1.000 / 1.000 | 0.917 / 0.883 / 0.898 |
+| text-T3 | others (19) | 0.954 | 0.950 / 0.946 / 0.947 | 0.928 / 0.925 / 0.926 | 1.000 / 0.982 / 0.989 |
+| text-T4 | development (6) | 0.769 | 0.443 / 0.412 / 0.425 | 1.000 / 1.000 / 1.000 | 0.917 / 0.856 / 0.883 |
+| text-T4 | others (19) | 0.830 | 0.814 / 0.698 / 0.718 | 0.934 / 0.799 / 0.839 | 0.947 / 0.924 / 0.932 |
+| text-T1 | development (6) | 0.446 | 0.317 / 0.347 / 0.331 | 0.467 / 0.467 / 0.467 | 0.542 / 0.542 / 0.542 |
+| text-T1 | others (19) | 0.698 | 0.776 / 0.719 / 0.710 | 0.752 / 0.618 / 0.664 | 0.726 / 0.715 / 0.720 |
+
+### Round 1 beside round 1b
+
+The score of section 5, from the `by_company` counts of each `scores.json`.
+
+| Name | All 25, round 1 | All 25, round 1b | The other 19, round 1 | The other 19, round 1b | The 6 development companies, round 1 | The 6, round 1b |
+|---|---|---|---|---|---|---|
+| T2 | 0.880 | 0.938 | 0.956 | 0.937 | 0.641 | 0.939 |
+| T3 | 0.897 | 0.925 | 0.967 | 0.954 | 0.677 | 0.832 |
+| T4 | 0.806 | 0.815 | 0.862 | 0.830 | 0.629 | 0.769 |
+| T1 | 0.534 | 0.638 | 0.597 | 0.698 | 0.334 | 0.446 |
+
+### What the result says
+
+- **T2 wins this round with 0.938.** T3 has 0.925. In round 1 the order was the other way, 0.897 and 0.880. With
+  1 run each and no seed, these 2 models cannot be told apart by the score.
+- **The gain is in the 6 development companies, as section 2 warned.** T2 goes from 0.641 to 0.939 there, and T3
+  from 0.677 to 0.832. On the other 19 companies no model of the best 3 got better: T2 0.956 to 0.937, T3 0.967 to
+  0.954, T4 0.862 to 0.830. Only T1 got better there. So the new instructions repair the errors that they were
+  written for, and this round does not show that they help on a company that was not read.
+- **A side effect on 2 of the other 19.** T2 gave no debt line for PRIO (22187) and Azul (24112), 31 gold lines,
+  and it gave them in round 1. The debt tables of both print no indexer for each line. The new rule 10 can be
+  the cause, or chance: this round cannot tell.
+- **The longer answer helped.** No reply was cut. T2 now gives the 210 debt lines of Energisa almost in full,
+  where its reply was cut twice in round 1. T3 gives 39 of them.
+- **T2 makes far fewer silent errors.** Over all items its debt lines have a precision of 0.991 and a recall of
+  0.945: 2 wrong lines hold a number that no gold item has, against 46 for T3. T3 still gives only the non-current
+  amount of the J&F lines.
+- All runs of this round cost US$ 0.42 of the cap of US$ 5.
+
+### Notes
+
+- The comparison table was computed by a separate short script from the `by_company` counts. Its values for the 2
+  groups of round 1b are equal to the table of the report.
+- The session read the errors of both rounds after this run. A third round on these 25 companies would be tuned
+  on all of them, so it could not measure anything new. A real test of the instructions needs companies that no
+  one has read.
