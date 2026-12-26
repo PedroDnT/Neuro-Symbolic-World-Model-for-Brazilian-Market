@@ -148,7 +148,7 @@ def bucket_record(reference=DECEMBER, **fields) -> MaturityBucketRecord:
         first = int(item.first_year) + item.starts_after_first_year
         last = None if item.last_year is None else int(item.last_year)
     copied = item.model_dump(include={"page", "quote", "period_label", "period_basis", "from_months", "to_months",
-                                      "amount_basis"})
+                                      "amount_basis", "includes_leases"})
     return MaturityBucketRecord(**SOURCE, **copied, first_year=first, last_year=last, **amount(item))
 
 
