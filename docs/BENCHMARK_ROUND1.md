@@ -29,8 +29,8 @@ example, the worst case of 1 text run of `openai/gpt-6-sol` is US$ 24, above the
 | Vision runs | `--reader vision`, the 5 companies of section 2, only for the best 2 models of the text runs. The same model reads the images and extracts |
 | Effort | `--effort low`. The task is to copy, and the reasoning shares the limit of 32,000 output tokens with the answer |
 | Other options | The values of the code: 32,000 output tokens, 300 seconds for a call, 2 workers, no temperature and no seed |
-| Instructions | `debt-v2.2+retry-41813221+reader-1-e9c028c2+effort-low` (the vision runs add the name of the vision model) |
-| Code | `src/extraction_v2` is git tree `9b10aed4527c`, with check version 2. `src/warehouse` is git tree `5811d018b9e0` |
+| Instructions | `debt-v2.3+retry-41813221+reader-1-e9c028c2+effort-low` (the vision runs add the name of the vision model) |
+| Code | `src/extraction_v2` is git tree `f3f59ff91aa5`, with check version 2. `src/warehouse` is git tree `5811d018b9e0` |
 | Pages | `store/pages` is git tree `62fcda2960cd` |
 | Output | `store/benchmark/text-T1` to `text-T4`, and `store/benchmark/vision-T<n>` |
 
@@ -39,13 +39,13 @@ each call can have, and the second call of each company.
 
 | Name | Text, 25 companies | Vision, 5 companies |
 |---|---|---|
-| T1 | 0.2239 | 0.3694 |
-| T2 | 0.6525 | 1.0618 |
-| T3 | 0.7837 | 1.2928 |
-| T4 | 1.1995 | 1.9686 |
-| All 4 text runs | 2.8596 | |
-| The 2 most expensive vision runs (T3 and T4) | | 3.2614 |
-| **Total** | **6.1210** | |
+| T1 | 0.2243 | 0.3694 |
+| T2 | 0.6539 | 1.0621 |
+| T3 | 0.7849 | 1.2931 |
+| T4 | 1.2016 | 1.9690 |
+| All 4 text runs | 2.8647 | |
+| The 2 most expensive vision runs (T3 and T4) | | 3.2621 |
+| **Total** | **6.1268** | |
 
 The best 2 models are not known before the text runs, so the total takes the 2 most expensive. The
 vision numbers assume that the markdown of a page has 3 times the length of its text layer.
@@ -223,7 +223,7 @@ attempts. A finished one can win, also with failed companies, because these coun
 configuration that is not finished cannot win**, and its scores are not shown as a result. With
 fewer than 2 finished text configurations there is no winner, and the owner decides.
 
-The first and the second attempts of all text runs cost at most US$ 5.7192 at the prices above, so
+The first and the second attempts of all text runs cost at most US$ 5.7294 at the prices above, so
 the cap cannot stop a text run. If many text companies need a second attempt, the cap can stop a
 vision run. This does not touch the winner. The companies that are done are then reported.
 
