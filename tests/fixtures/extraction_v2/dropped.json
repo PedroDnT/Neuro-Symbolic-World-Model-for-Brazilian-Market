@@ -1,0 +1,98 @@
+[
+ {
+  "cd_cvm": 900101,
+  "run_id": "900101-20260102T030405Z-0e262df2",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 1,
+  "reason": "amount_not_in_quote",
+  "detail": "305000 is not a number of the quote",
+  "item": {
+   "page": 10,
+   "quote": "BNDES TJLP + 2,10% a.a. 50.000 250.000 300.000 350.000",
+   "instrument": null,
+   "lender": "BNDES",
+   "stated_rate": "TJLP + 2,10% a.a.",
+   "indexer": "TJLP_TLP",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "305.000"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 900101,
+  "run_id": "900101-20260102T030405Z-0e262df2",
+  "table": "debt_line",
+  "attempt": 1,
+  "index": 4,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 10,
+   "quote": "Banco Gama CDI + 9,99% a.a. 77.000 88.000",
+   "instrument": null,
+   "lender": "Banco Gama",
+   "stated_rate": null,
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "88.000"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "cd_cvm": 900101,
+  "run_id": "900101-20260102T030405Z-0e262df2",
+  "table": "covenant",
+  "attempt": 1,
+  "index": 3,
+  "reason": "comparator_not_stated",
+  "detail": "the record needs a direction",
+  "item": {
+   "page": 12,
+   "quote": "A Companhia deve manter patrimônio líquido",
+   "metric": "equity",
+   "metric_as_written": "patrimônio líquido",
+   "comparator": "not_stated",
+   "threshold": "500",
+   "current_level": null,
+   "level_unit": "reais",
+   "unit": "million",
+   "unit_as_written": "milhões",
+   "test_frequency": "not_stated",
+   "instrument": null,
+   "compliance_status": "complied"
+  }
+ },
+ {
+  "cd_cvm": 900101,
+  "run_id": "900101-20260102T030405Z-0e262df2",
+  "table": "debt_line",
+  "attempt": 2,
+  "index": 1,
+  "reason": "quote_not_on_page",
+  "detail": "no such text on the page",
+  "item": {
+   "page": 10,
+   "quote": "Banco Gama CDI + 9,99% a.a. 77.000 88.000",
+   "instrument": null,
+   "lender": "Banco Gama",
+   "stated_rate": null,
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "88.000"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ }
+]
