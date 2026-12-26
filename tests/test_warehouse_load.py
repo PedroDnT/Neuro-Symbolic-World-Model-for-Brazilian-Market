@@ -15,6 +15,8 @@ from src.warehouse.load import ForeignKey, LoadError, load, primary_key
 from src.warehouse.records import CONTRACTS, FACT_TABLES, DebtLineRecord
 
 FIXTURES = Path(__file__).parent / "fixtures" / "warehouse"
+# The facts of a real run: many numeric columns with NULL, which the small fixtures do not have.
+ROUND_1 = Path(__file__).parents[1] / "store" / "benchmark" / "text-T3"
 
 
 @pytest.fixture
@@ -67,6 +69,14 @@ def query(path, sql):
 
 
 # AC2: the same input gives the same content
+
+
+def test_two_builds_of_real_facts_give_the_same_bytes(tmp_path):
+    first, second = tmp_path / "a" / "1.duckdb", tmp_path / "b" / "2.duckdb"
+    for path in (first, second):
+        path.parent.mkdir()
+        build(ROUND_1, path)
+    assert hashlib.sha256(first.read_bytes()).hexdigest() == hashlib.sha256(second.read_bytes()).hexdigest()
 
 
 def test_two_builds_give_the_same_content(tmp_path):

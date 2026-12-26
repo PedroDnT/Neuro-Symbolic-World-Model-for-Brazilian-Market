@@ -211,6 +211,9 @@ def load(con: duckdb.DuckDBPyConnection, facts: Path) -> LoadReport:
             if table not in present:
                 raise LoadError(f"{facts} has facts but no {table}.jsonl")
 
+    # With compression, DuckDB writes what is in memory under a NULL of a numeric column, so 2 builds of the same
+    # facts gave 2 different files. The file is committed and compared byte by byte, so it is stored uncompressed.
+    con.execute("PRAGMA force_compression='uncompressed'")
     con.execute(SCHEMA.read_text(encoding="utf-8"))
     report = LoadReport()
     keys = {table: primary_key(con, table) for table in CONTRACTS}
