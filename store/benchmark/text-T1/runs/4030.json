@@ -1,0 +1,181 @@
+{
+ "run_id": "4030-20261226T165129Z-beeefc74",
+ "cd_cvm": 4030,
+ "id_doc": 155288,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "reader": "text",
+ "vision_model": null,
+ "effort": "low",
+ "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T16:51:29Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "7": "b80fea009413c0e9103f37cf3650d88794521a847da4b79f025e84fd07bdf828",
+  "8": "009e9ac9313d0d69e82725f85fa4b7cc8b1b598b7c8d1a14aacd0064d0cd50fd",
+  "9": "4e0a8a897715a0a53f8caf1ee77c1155ddc5ea9d606dae17b15ad43c4d43549e",
+  "51": "a6a19fcbbc930c84a73368b05c417f414436594db3a6f38fabc3ea878e4fad14",
+  "52": "428a529f6ac4aeaf90fcfb354709a75fe068a93c66c29fb34796bc1ce8cc7330",
+  "53": "073b553b42125fa5f78e177561334a618548a26c46209535079607056af5337a",
+  "54": "cf763534e391a378db5500a1d889f4ab8c277da2a681a8aba7948ae2df7f99f7",
+  "58": "84d3c256fbbf290e23368df6794785440891298848458e43de680c1cde8430ee",
+  "59": "c1f74dbfa2ca8932d44a009c6585119fa3b1729b39f8e68f36e0571e9630a9d0",
+  "61": "f45c1b1c692af1068b2b7b8d949d495ce80bd9b23e1bf19e77ab911390c95e6f",
+  "62": "173050a4a572a41bf80256d675a9e4c8adbf68cad68443fa00edd6dd4ba4a830",
+  "63": "10a9329b9be6bb2e386966d85533e0ceecf3ba1ec89336f8c8b43b1ffdaa344f",
+  "64": "a44e2538133cbeae07d4103b82c1a941a45c28325b68ea1af080b4c034d0cd11",
+  "65": "12651062749faeb9af83127881f3fe16f85f5f98e0296a3934a6655edfe3b247",
+  "66": "ba229b9bb5824e9878650cf3d4ce3b4ce5bf45b908ea2c19961d49c854347f71",
+  "94": "afa9e989fcdb55dd4c657d25bf9b9fba05b9b01eba7fa4ed2ee255fb4fbc30f5",
+  "95": "7c85a31c65e9bdf4eeb05412139c78f1741340cac64e3150754ef2939d0fa7a7"
+ },
+ "calls": [
+  {
+   "method": "extract",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "model_reported": "deepseek/deepseek-v4.1-flash-1214",
+   "provider": "PrimaLabs",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 51,
+      "quote": "Pré-Pagamento 3.236.980 2.331.452 5.601.328 7.585.516 ...",
+      "instrument": "Pré-Pagamento",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "3.236.980",
+       "5.601.328"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 51,
+      "quote": "Bonds, Facility e ACC 4.034.971 2.804.036 20.152.704 24.162.280 ...",
+      "instrument": "Bonds, Facility e ACC",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "4.034.971",
+       "20.152.704"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 51,
+      "quote": "Intercompany 193.334 470.156 9.454.192 11.310.104",
+      "instrument": "Intercompany",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "193.334",
+       "9.454.192"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 51,
+      "quote": "Facility 637.083 657.980 234.411 305.556",
+      "instrument": "Facility",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "EUR",
+      "currency": "EUR",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "637.083",
+       "234.411"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 51,
+      "quote": "Intercompany . 320 351.827 353.480",
+      "instrument": "Intercompany",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "EUR",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "320",
+       "351.827"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 51,
+      "quote": "BNDES/FINAME/FINEP, Debêntures, CRI e NCE 2.613.940 3.109.090 17.081.203 16.602.668 ...",
+      "instrument": "BNDES/FINAME/FINEP, Debêntures, CRI e NCE",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.613.940",
+       "17.081.203"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "maturity_buckets": [],
+    "covenants": []
+   },
+   "cost_usd": "0.000482625",
+   "cost_basis": "reported",
+   "input_tokens": 21662,
+   "output_tokens": 645
+  },
+  {
+   "method": "extract",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "model_reported": "deepseek/deepseek-v4.1-flash-1214",
+   "provider": "PrimaLabs",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 51,
+      "quote": "Juros fixos em EUR\nFacility 637.083 657.980 234.411 305.556 ",
+      "instrument": "Facility",
+      "lender": null,
+      "stated_rate": "juros fixos",
+      "indexer": "EUR",
+      "currency": "EUR",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "637.083",
+       "234.411"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ],
+    "maturity_buckets": [],
+    "covenants": []
+   },
+   "cost_usd": "0.00041383584",
+   "cost_basis": "reported",
+   "input_tokens": 22259,
+   "output_tokens": 161
+  }
+ ]
+}

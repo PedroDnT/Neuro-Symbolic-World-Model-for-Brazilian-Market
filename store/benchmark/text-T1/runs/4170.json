@@ -1,0 +1,159 @@
+{
+ "run_id": "4170-20261226T165131Z-5c60b8d9",
+ "cd_cvm": 4170,
+ "id_doc": 155313,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "reader": "text",
+ "vision_model": null,
+ "effort": "low",
+ "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T16:51:31Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "2": "45a2b0d28f2981e11f6651f055920a44969ff674ad533fdb0e877611012927ee",
+  "3": "5ac2c602a9f8ee3f1d41cddfcb1c287c439846408fb4fcac8a07a0d2d3d3e15d",
+  "44": "a3400bc11a876418287aadd8aff5d9b7a62b1b8760a66297d06cffcad08555fe",
+  "45": "1cd5aa1d386d4a9de76783d79a3cdc0c868f6de074a8130d196f4d70443e9b9b",
+  "46": "12214cbe3c0dfa5a8b8bfce4079d3ca0bafbd19a1f130c21d8144775cae6ed53",
+  "50": "415038d2903063b50fdc2345e55b9ba767fcc236227e2671308ff2cd36b816da",
+  "51": "1e9e66bd9a2a7ef5c0d9616310759702ebc9a9ca5249afc32ac505a42dab63e9",
+  "52": "5cc3373561d6d5eef894140ce9fa425cb3831bc378de7df986e39cca4e6d3f0a",
+  "54": "9cb0846064302f58e36479eba0861c0c51bc026e6618c372f794930957b60b2f",
+  "55": "76d76928ce7a659fec95e0af598bfe1e2039726645df62976665a28554ecc4c9",
+  "56": "02d2cfee5e25df897dd92c27252b2adf7a30f273f4497d69dd2fa9c85a3c9120",
+  "57": "75ae6060d2d71d8836de97bf00406c18f06d9b5a13f3f232d801b6049f90ff88",
+  "58": "f1383c07f4f7dbaf8f89db922d06f591b194ba6d4c52df78ce1ec989f9c97bcb",
+  "59": "375136c425be5b83479ebf5e7a6343c613e488cadc201ff2a0768c62e3894d0f"
+ },
+ "calls": [
+  {
+   "method": "extract",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "model_reported": "deepseek/deepseek-v4.1-flash-1214",
+   "provider": "PrimaLabs",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 50,
+      "quote": "US$ Bonds 6,05% – – 41.859 44.502",
+      "instrument": "US$ Bonds",
+      "lender": null,
+      "stated_rate": "6,05%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "41.859"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 50,
+      "quote": "R$ Debêntures 7,22% 313 419 12.581 7.375",
+      "instrument": "R$ Debêntures",
+      "lender": null,
+      "stated_rate": "7,22%",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "313",
+       "12.581"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 50,
+      "quote": "R$, indexados à TJLP, TR, IPCA, IGP-M e CDI 9,88% 240 253 490 887",
+      "instrument": "Contratos de dívida no Brasil em R$",
+      "lender": null,
+      "stated_rate": "9,88%",
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "240",
+       "490"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 50,
+      "quote": "Cesta de moedas e títulos em US$ indexados a SOFR 5,72% – – 825 929",
+      "instrument": "Cesta de moedas e títulos em US$ indexados a SOFR",
+      "lender": null,
+      "stated_rate": "5,72%",
+      "indexer": "OTHER_FX",
+      "currency": null,
+      "swapped_to_cdi": false,
+      "amounts": [
+       "825"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 50,
+      "quote": "US$, com juros variáveis e fixos 5,09% 1.128 4.433 38.207 31.222",
+      "instrument": "Contratos de dívida no mercado internacional em US$",
+      "lender": null,
+      "stated_rate": "5,09%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.128",
+       "38.207"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 50,
+      "quote": "Outras moedas, com juros fixos 4,79% 66 71 236 312",
+      "instrument": "Outras moedas, com juros fixos",
+      "lender": null,
+      "stated_rate": "4,79%",
+      "indexer": "OTHER_FX",
+      "currency": null,
+      "swapped_to_cdi": false,
+      "amounts": [
+       "66",
+       "236"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 50,
+      "quote": "Outras moedas, com juros variáveis 2,76% 27 – 2.734 55",
+      "instrument": "Outras moedas, com juros variáveis",
+      "lender": null,
+      "stated_rate": "2,76%",
+      "indexer": "OTHER_FX",
+      "currency": null,
+      "swapped_to_cdi": false,
+      "amounts": [
+       "27",
+       "2.734"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     }
+    ],
+    "maturity_buckets": [],
+    "covenants": []
+   },
+   "cost_usd": "0.000440352",
+   "cost_basis": "reported",
+   "input_tokens": 18520,
+   "output_tokens": 744
+  }
+ ]
+}
