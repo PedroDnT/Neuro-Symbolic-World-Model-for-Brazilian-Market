@@ -1,0 +1,676 @@
+{
+ "run_id": "28142-20261226T215030Z-1ca399b9",
+ "cd_cvm": 28142,
+ "id_doc": 161303,
+ "model": "openai/gpt-6-luna",
+ "reader": "text",
+ "vision_model": null,
+ "effort": "low",
+ "prompt_version": "debt-v2.5+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T21:50:30Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "4": "2b26246304c5447aaf07ab84e2736c769a9f2ace73d898386f152a92094066ba",
+  "5": "9ac2c50a0a90814b48ee5d5c50fcfb762d9e0139231303a60bd417259f4f6685",
+  "6": "8f92224a5dd4ba13a54c6d4b652ebafc8350d7088ec3a257d66d756f629aa22e",
+  "7": "879cce3a5f0246e634801cfd9fa225cfc82dfb9d8ce9b72e08408bee73a524e1",
+  "8": "584cb7a57725a068e11088773a20af658a124883751afe93004cfce5bc63b564",
+  "9": "a131b12dc49fed1081c9253393384d9f6e2a80f12e00e9464b6ef766d984d1f1",
+  "12": "8237d80c75511a6b63935fdbe0941c1224210a61a948c2048cea9ba5e4845bff",
+  "13": "b2eb2258a6a62c9a96fe52914a6a5b9c114f8b36e7bbb18d23ff9c5b1e904f31",
+  "14": "deada38677fd36b67818f45545c616c340086b9267040f5c82d184d94f794cfd",
+  "15": "1118d0e7ef09dbec4b80ebe31ba4029d63d74c99fea571669d1fbe7bb4bf27bf",
+  "16": "285d594c3b34b1ef5c06e286722e586defa162d89349f9373fe901aad761d0b8",
+  "17": "8b20579e4b1ec7378b72110abb1a9e69f82393ee3a704f09f287043414abcc44",
+  "20": "ae2c577b096a1074ea7d3462f28254ee75e7fa709f8172df266e26b42580f5c3",
+  "21": "18b784259f0972f485496dd002efa68695ea068e6387c5c789c05c108a842ba6",
+  "22": "189702a572ff5e1f40718124c423eda508ebb6d55e73e12eb556d894c2c29d2f",
+  "23": "6c9c57c8439efcdbf32e43339660f9fba094bc99bb7c890e459aff49f05b23ef",
+  "24": "5e0026e7a22c30cb026057ffe5ee7c044f0ddf6f149418d15232afb335b91a51",
+  "25": "6ce0a7597882aa626b9bc585a21511a6eaaaffc236230383bf876ef88442a42c",
+  "26": "31919d314856196b8f86e27c93e6635a029c31a03bc2ec013506dc901cbaf618",
+  "27": "2bf0035a03d062b120d13a255ec3d7e6c182edb8407d84e09058007e9e1ec383",
+  "43": "d2178e1967176eb1fdbba4c5a53acf34a0024aaf6f46c31b33268e589090828c",
+  "44": "8cd2057fa39ee5f615de4b6ea03854ceecdc535a3033365f41d6c68ff911cd56",
+  "48": "1ed8894214c7851f61942e00dbcb4e03fd982715e15f6879aef3d3a9b1aff030",
+  "49": "b36447f6d5134d8432b9eb9d61a74effa5dfae5ad417f9bd13838cea0e40b2f4",
+  "50": "3012e78e36f256ccf6a5a5b38340e94da8f20cd384e64695eedd03b009b830c3"
+ },
+ "calls": [
+  {
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "model_reported": "openai/gpt-6-luna",
+   "provider": "OpenAI",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 20,
+      "quote": "Capital de giro - Reais 17,32% BRL CDI 2026 - 2030 4.199.921 2.830.622 6.006.300 4.574.309",
+      "instrument": "Capital de giro",
+      "lender": null,
+      "stated_rate": "17,32%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "6.006.300"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 20,
+      "quote": "Capital de giro - Dólares americanos 8,08% USD - 2027 95.808 - 32.226 -",
+      "instrument": "Capital de giro",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "32.226"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "6,85% USD SOFR 2026 - 2028 4.014.144 10.184.018 4.355.784 590.556",
+      "instrument": null,
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "4.355.784"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "Capital de giro - Dólares americanos 3,55% USD - 2027 - 2044 150.056 247.854 1.019.086 692.301",
+      "instrument": "Capital de giro",
+      "lender": null,
+      "stated_rate": "3,55%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.019.086"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "Notas Eldorado 8,50% USD - 2027 - 2044 15.497 - 2.731.156 -",
+      "instrument": "Notas Eldorado",
+      "lender": null,
+      "stated_rate": "8,50%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.731.156"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "8,50% USD - 2027 - 2044 9.574 4.452 573.850 403.669",
+      "instrument": null,
+      "lender": null,
+      "stated_rate": "8,50%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "573.850"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "Debêntures 6,95% USD - 2027 - 2044 1.534 - 993.410 -",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "6,95%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "993.410"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "FINEM 6,95% USD - 2027 - 2044 35 - 20.406 -",
+      "instrument": "FINEM",
+      "lender": null,
+      "stated_rate": "6,95%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "20.406"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "NCE - Nota de crédito de exportação 5,68% USD SOFR 2026 - 2027 2.088.221 771.236 550.240 -",
+      "instrument": "NCE - Nota de crédito de exportação",
+      "lender": null,
+      "stated_rate": "5,68%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "550.240"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "CCE - Cédula de crédito de exportação 8,10% USD - 2026 - 2028 19.803 27.054 15.710 24.313",
+      "instrument": "CCE - Cédula de crédito de exportação",
+      "lender": null,
+      "stated_rate": "8,10%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "15.710"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "PPE - Pré pagamento de exportação 6,41% USD SOFR 2026 - 2031 1.834.227 743.822 2.065.454 1.512.929",
+      "instrument": "PPE - Pré pagamento de exportação",
+      "lender": null,
+      "stated_rate": "6,41%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.065.454"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "CPR - Cédula de produto rural 6,41% USD - 2026 296.303 - 2.540.275 -",
+      "instrument": "CPR - Cédula de produto rural",
+      "lender": null,
+      "stated_rate": "6,41%",
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.540.275"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "CCB - Cédula de crédito bancário 7,93% CNY SOFR 2026 - 2029 91.632 - 75.728 94.712",
+      "instrument": "CCB - Cédula de crédito bancário",
+      "lender": null,
+      "stated_rate": "7,93%",
+      "indexer": "OTHER_FX",
+      "currency": "CNY",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "75.728"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "Outros 6,84% Diversos Diversos - 5.645 22.199 10.823 10.471",
+      "instrument": "Outros",
+      "lender": null,
+      "stated_rate": "6,84%",
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "10.823"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "7,92% BRL - 2026 - 2029 1.305 207 7.700 7.700",
+      "instrument": null,
+      "lender": null,
+      "stated_rate": "7,92%",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "7.700"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "Notas JBS Lux USD - 2026 - 2066 1.195.418 1.099.405 71.512.698 78.121.016",
+      "instrument": "Notas JBS Lux",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "71.512.698"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "Notas PPC USD - 2031 - 2034 275.032 324.947 16.939.511 19.744.363",
+      "instrument": "Notas PPC",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "16.939.511"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "Capital de giro - Euros 2,15% EUR Euribor 2026 - 2028 209.965 134.921 78.919 53.776",
+      "instrument": "Capital de giro",
+      "lender": null,
+      "stated_rate": "2,15%",
+      "indexer": "EUR",
+      "currency": "EUR",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "78.919"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "Capital de giro - Reais 17,34% BRL CDI 2026 - 2030 4.553.475 3.055.298 6.357.010 5.270.961",
+      "instrument": "Capital de giro",
+      "lender": null,
+      "stated_rate": "17,34%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "6.357.010"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "Capital de giro - Libra 5,65% GBP - 2026 52.585 - - -",
+      "instrument": "Capital de giro",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "OTHER_FX",
+      "currency": "GBP",
+      "swapped_to_cdi": false,
+      "amounts": [],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "Custeio Pecuário - Pré 14,90% BRL CDI 2026 628.826 2.114.627 - -",
+      "instrument": "Custeio Pecuário - Pré",
+      "lender": null,
+      "stated_rate": "14,90%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "Custeio Pecuário 11,95% BRL - 2035 3.417 - 60.000 -",
+      "instrument": "Custeio Pecuário",
+      "lender": null,
+      "stated_rate": "11,95%",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "60.000"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "Debêntures 14,32% BRL IPCA e CDI 2026 - 2035 155.973 124.372 2.169.169 827.187",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "14,32%",
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.169.169"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "NCE - Nota de crédito de exportação 16,77% BRL CDI 2025 - 2030 39.416 15.512 1.589.650 37.136",
+      "instrument": "NCE - Nota de crédito de exportação",
+      "lender": null,
+      "stated_rate": "16,77%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.589.650"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "CDC - Crédito direto ao consumidor 17,87% BRL CDI 2026 - 2029 41.821 94.427 22.202 57.395",
+      "instrument": "CDC - Crédito direto ao consumidor",
+      "lender": null,
+      "stated_rate": "17,87%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "22.202"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "CPR - Cédula de produto rural 16,78% BRL CDI 2026 328 - 274.550 -",
+      "instrument": "CPR - Cédula de produto rural",
+      "lender": null,
+      "stated_rate": "16,78%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "274.550"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "CRA (2) 8,33% BRL IPCA e CDI 2026 - 2065 563.355 94.595 14.403.491 8.274.230",
+      "instrument": "CRA",
+      "lender": null,
+      "stated_rate": "8,33%",
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "14.403.491"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "PPC Term Loan Revolving Credit Facility 3,50% BRL - - 185.438 - - -",
+      "instrument": "PPC Term Loan Revolving Credit Facility",
+      "lender": null,
+      "stated_rate": "3,50%",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "FGI (4) 19,80% BRL - 2027 270 302 23 327",
+      "instrument": "FGI",
+      "lender": null,
+      "stated_rate": "19,80%",
+      "indexer": "FIXED",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "23"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "Outros 4,52% Diversos Diversos - 245.618 271.134 770.108 891.839",
+      "instrument": "Outros",
+      "lender": null,
+      "stated_rate": "4,52%",
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "770.108"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null
+     }
+    ],
+    "maturity_buckets": [
+     {
+      "page": 21,
+      "quote": "2027 2.656.342 733.818 8.961.033 7.957.406",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "8.961.033"
+      ],
+      "printed_as_outflow": false,
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "2028 1.883.053 329.105 9.556.102 7.433.170",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "9.556.102"
+      ],
+      "printed_as_outflow": false,
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "2029 780.406 76.816 4.851.300 4.562.428",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "4.851.300"
+      ],
+      "printed_as_outflow": false,
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "2030 718.725 - 1.724.884 8.543.786",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "1.724.884"
+      ],
+      "printed_as_outflow": false,
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 21,
+      "quote": "Vencimentos após 2030 - - 113.497.526 81.604.605",
+      "period_label": "Vencimentos após 2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": true,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "113.497.526"
+      ],
+      "printed_as_outflow": false,
+      "unit": "not_stated",
+      "unit_as_written": null
+     }
+    ],
+    "covenants": [
+     {
+      "page": 23,
+      "quote": "O contrato de crédito também exige o cumprimento de um limite mínimo de índice de cobertura de juros 3,0:1,0 (o Acordo de Manutenção Financeira).",
+      "metric": "ebitda_to_interest",
+      "metric_as_written": "índice de cobertura de juros",
+      "comparator": ">=",
+      "threshold": "3,0",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": "Linha de Crédito Sênior Garantida",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 23,
+      "quote": "O crédito rotativo também exige o cumprimento de um índice mínimo de cobertura de juros de 3,50 (o Acordo de Manutenção Financeira).",
+      "metric": "ebitda_to_interest",
+      "metric_as_written": "índice mínimo de cobertura de juros",
+      "comparator": ">=",
+      "threshold": "3,50",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": "Linha de crédito PPC - Crédito rotativo",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 24,
+      "quote": "A RCF exige o cumprimento de um índice mínimo de cobertura de juros de 3,00:1,00 e o índice de alavancagem não deve exceder 3,00:1,00.",
+      "metric": "ebitda_to_interest",
+      "metric_as_written": "índice mínimo de cobertura de juros",
+      "comparator": ">=",
+      "threshold": "3,00",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": "Linha de crédito Primo ANZ",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 24,
+      "quote": "A RCF exige o cumprimento de um índice mínimo de cobertura de juros de 3,00:1,00 e o índice de alavancagem não deve exceder 3,00:1,00.",
+      "metric": "other",
+      "metric_as_written": "índice de alavancagem",
+      "comparator": "<=",
+      "threshold": "3,00",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "not_stated",
+      "instrument": "Linha de crédito Primo ANZ",
+      "compliance_status": "complied"
+     },
+     {
+      "page": 25,
+      "quote": "Parâmetro: Dívida líquida(1) / EBITDA Ajustado(2) Limite: Até 4.75x",
+      "metric": "net_debt_to_ebitda",
+      "metric_as_written": "Dívida líquida / EBITDA Ajustado",
+      "comparator": "<=",
+      "threshold": "4.75",
+      "current_level": null,
+      "level_unit": "times",
+      "unit": null,
+      "unit_as_written": null,
+      "test_frequency": "quarterly",
+      "instrument": "8°, 9°, 10° e 11° emissão de debêntures CRA; 1°, 2° e 3° emissão de cédula de produto rural CRA",
+      "compliance_status": "complied"
+     }
+    ]
+   },
+   "cost_usd": "0.00804202245",
+   "cost_basis": "reported",
+   "input_tokens": 50174,
+   "output_tokens": 4786
+  }
+ ]
+}

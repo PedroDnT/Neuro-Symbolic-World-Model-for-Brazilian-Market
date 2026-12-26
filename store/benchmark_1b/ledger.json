@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total_usd": "0.38631458745",
+ "total_usd": "0.42453938835",
  "calls": [
   {
    "time": "2026-12-26T21:22:08+00:00",
@@ -1331,22 +1331,77 @@
    "cost_usd": "0.0021481812",
    "worst_usd": "0.036410375",
    "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:50:10+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 33147,
+   "output_tokens": 8614,
+   "cost_usd": "0.0078297912",
+   "worst_usd": "0.041221500",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:50:10+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 21903,
+   "output_tokens": 7730,
+   "cost_usd": "0.0060007662",
+   "worst_usd": "0.038240000",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:50:13+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 33387,
+   "output_tokens": 348,
+   "cost_usd": "0.0037678212",
+   "worst_usd": "0.041287000",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:50:28+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 28253,
+   "output_tokens": 3743,
+   "cost_usd": "0.0048130137",
+   "worst_usd": "0.039981750",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:50:30+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 28478,
+   "output_tokens": 293,
+   "cost_usd": "0.00313310745",
+   "worst_usd": "0.040042875",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:50:34+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 23793,
+   "output_tokens": 4505,
+   "cost_usd": "0.0046382787",
+   "worst_usd": "0.038708500",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-26T21:50:54+00:00",
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "input_tokens": 50174,
+   "output_tokens": 4786,
+   "cost_usd": "0.00804202245",
+   "worst_usd": "0.046335500",
+   "basis": "reported"
   }
  ],
- "reservations": {
-  "c2be4abf2b044492a98d0861e49b680c": {
-   "time": "2026-12-26T21:49:31+00:00",
-   "process": 14593,
-   "method": "extract",
-   "model": "openai/gpt-6-luna",
-   "worst_usd": "0.041221500"
-  },
-  "37faac6ab467488a8c11a32f45d755a0": {
-   "time": "2026-12-26T21:49:34+00:00",
-   "process": 14593,
-   "method": "extract",
-   "model": "openai/gpt-6-luna",
-   "worst_usd": "0.038240000"
-  }
- }
+ "reservations": {}
 }
