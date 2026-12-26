@@ -1,0 +1,540 @@
+{
+ "run_id": "12653-20261226T171501Z-af184410",
+ "cd_cvm": 12653,
+ "id_doc": 154693,
+ "model": "openai/gpt-6-luna",
+ "reader": "text",
+ "vision_model": null,
+ "effort": "low",
+ "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low",
+ "started_at": "2026-12-26T17:15:01Z",
+ "status": "ok",
+ "error": null,
+ "retry_error": null,
+ "pages": {
+  "2": "f5122be03c020633938d0f8620c8af468b4f308d966072dd85337d2247135afe",
+  "3": "b46cfd78bb87a6d7aee8aefa03bd0ca59f1e59fcb026c59516a0f2b48495411f",
+  "22": "969a6c48eae886bda838b56f7af06d4bf2dbc19aa3a66ef24eaf7ff12e8c9c8c",
+  "23": "fac7a5f2ed5823f19ca829bf0c8e42e5af8335532edc5cc136176b2f801a573f",
+  "57": "f9bf125b9d3a4c16456e201d13963d5294895221868aa77ab845d8426967c36d",
+  "58": "97caa3494c730293347f74ea0a25fcde231405df9574216e3333026d842e9587",
+  "59": "081fc472beaf8fbefd715069aac49b0139c63ea048155dcfbe0d0824b29a569b",
+  "60": "311bd8e01a657c478f4b5cd9457844da3bda9a14ab99c87bedc42c05acd6d2a9",
+  "61": "fe590edea32a7c0ce63efb9f1042220599b0163f834c12e778d9157254b86296",
+  "62": "b9e87d72d8e534e79a735ce7d07a2e8c03ba28d860600bdf0ada70fda633eb94",
+  "63": "d41ebf6498766f255d7e305c7e09af00ee35627689c1cdf65ba7292b8d8f6a7c",
+  "64": "a2168d036aa85a7fa028a4f7b47ccb8ceed218d08134d7aa4c002c35c57e0764",
+  "84": "7cdd661a6171be40284105764d8a982843b2556b04f40a21455958d8a0e53529",
+  "85": "b3ec5eb8f0849ce12e8e8042d34e1ff73a4ad8b8672a23354e259ee0e26a1e2e",
+  "86": "1af2f4d65679207c867a4fcf5461cf9322e248ab31d50bbbabfb2226d8b0392e",
+  "87": "1be7891a6afadc181adf2cadfe6cf840d3573b678a775a228db813860dbdd216",
+  "88": "968d31ee6c2a1c5e037792bdb522cac8923f1f6114113e6ea2952edb3a910c36",
+  "89": "d4d698387d93df3db5f6c65fad9d31a0d62b6d1522e77b093850179fef609b41",
+  "90": "7bd17d250d614f1f531b240fbdf3a59c5de82e16f8fc1183e474a536d61c99f0",
+  "91": "6e1a48386ba172c460c73a02b1073c44d2d24347620288efc0afcb8d5a20c4fb",
+  "92": "a970a8573bea3fb48fd9ab5de1ca0d336da961f1e8a3245c7892a72a74bf61d0",
+  "93": "58f1e944132eaa7f194e2df6649ebb1a1bf789bf58a9d3779274cd62591be386",
+  "94": "5942e1042f54972b8077d9022c3feb6537ea9c0aab3fec074aac24dbeda5ace5",
+  "95": "9dda7ffab43417d4757d44f087c19b23e5c9a67a9b1c9ec1d966e895f10b4986",
+  "96": "8b880541b13f1d0033f692dc1cec2c6a40ac7e07bf7ab73db689f282da218517",
+  "97": "b6342fd62b7b712814d62358794fde986fd60ad36db0bfe9b252d383d8b12e30",
+  "99": "6226df206be877951a446071d84e2bab18b6d064f037430ac108b3219c3b06d3",
+  "100": "8b26a97b3fc3842ddea8e6e1633c4a1da984298ed45cb457f982211f4506de3b"
+ },
+ "calls": [
+  {
+   "method": "extract",
+   "model": "openai/gpt-6-luna",
+   "model_reported": "openai/gpt-6-luna",
+   "provider": "OpenAI",
+   "error": null,
+   "value": {
+    "debt_lines": [
+     {
+      "page": 57,
+      "quote": " BNDES - Projeto Puma II (ii) 74,91% CDI 218.740 2.606.467 2.825.207 209.085 2.844.386 3.053.471",
+      "instrument": "BNDES - Projeto Puma II",
+      "lender": "BNDES",
+      "stated_rate": "74,91%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.825.207"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 57,
+      "quote": " BNDES e Outros IPCA + 3,45% , TR + 3% e TJLP 23.308 460.466 483.773 19.722 98.216 117.938",
+      "instrument": "BNDES e Outros",
+      "lender": "BNDES",
+      "stated_rate": null,
+      "indexer": "OTHER",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "483.773"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 57,
+      "quote": " CRA 98% CDI 208.389 - 208.389 373.403 200.000 573.403",
+      "instrument": "CRA",
+      "lender": null,
+      "stated_rate": "98%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "208.389"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 57,
+      "quote": " Debêntures 99,48% CDI 35.962 1.588.574 1.624.537 55.625 1.500.000 1.555.625",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": "99,48%",
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.624.537"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 57,
+      "quote": " CPR 95,5% CDI e 93,86% CDI 38.974 1.504.183 1.543.157 - - -",
+      "instrument": "CPR",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "CDI",
+      "currency": "BRL",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.543.157"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 57,
+      "quote": " Pré-pagamentos de exportação (PPE) (iii) USD + 5,00% a 5,12% 21.475 2.326.804 2.348.279 5.457 774.038 779.495",
+      "instrument": "Pré-pagamentos de exportação (PPE)",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.348.279"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 57,
+      "quote": " CCB Rural USD + 5,13% 208.067 2.000.000 2.208.067 - - -",
+      "instrument": "CCB Rural",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.208.067"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 57,
+      "quote": " Debêntures USD + 5,40% 45.885 1.000.000 1.045.885 34.994 1.000.000 1.034.994",
+      "instrument": "Debêntures",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "1.045.885"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 57,
+      "quote": "Term Loan (BID Invest e IFC) (iii) SOFR + 1,88% a 2,18% 320.032 4.005.747 4.325.779 249.518 4.805.225 5.054.743",
+      "instrument": "Term Loan (BID Invest e IFC)",
+      "lender": "BID Invest e IFC",
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "4.325.779"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 57,
+      "quote": "Finnvera (iii) SOFR + 0,55% a 0,70% ou USD + \n3,38% 435.160 1.883.707 2.318.867 578.254 2.903.198 3.481.452",
+      "instrument": "Finnvera",
+      "lender": "Finnvera",
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "2.318.867"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 57,
+      "quote": "CRA vinculado a debêntures USD + 2,45% a USD + 5,20% 90.129 5.359.989 5.450.119 101.329 5.146.926 5.248.255",
+      "instrument": "CRA vinculado a debêntures",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "5.450.119"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 57,
+      "quote": " ECA (iii) EUR + 0,45% 3.779 - 3.779 6.864 4.533 11.397",
+      "instrument": "ECA",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "EUR",
+      "currency": "EUR",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "3.779"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 57,
+      "quote": " Term Loan (EDC) (iii) SOFR + 1,48% 9.792 825.360 835.152 - - -",
+      "instrument": "Term Loan (EDC)",
+      "lender": "EDC",
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "835.152"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 57,
+      "quote": "Bonds (Notes) (iii) USD + 3,20% a 7,00% 179.655 11.850.888 12.030.542 211.565 13.470.858 13.682.423",
+      "instrument": "Bonds (Notes)",
+      "lender": null,
+      "stated_rate": null,
+      "indexer": "USD",
+      "currency": "USD",
+      "swapped_to_cdi": false,
+      "amounts": [
+       "12.030.542"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     }
+    ],
+    "maturity_buckets": [
+     {
+      "page": 61,
+      "quote": "2027 3.130.504",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "3.130.504"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 61,
+      "quote": "2028 2.881.096",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "2.881.096"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 61,
+      "quote": "2029 6.892.211",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "6.892.211"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 61,
+      "quote": "2030 4.297.710",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "4.297.710"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 61,
+      "quote": "2031 4.235.740",
+      "period_label": "2031",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": "2031",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "4.235.740"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 61,
+      "quote": "2032 1.666.955",
+      "period_label": "2032",
+      "period_basis": "calendar",
+      "first_year": "2032",
+      "starts_after_first_year": false,
+      "last_year": "2032",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "1.666.955"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 61,
+      "quote": "2033 1.074.226",
+      "period_label": "2033",
+      "period_basis": "calendar",
+      "first_year": "2033",
+      "starts_after_first_year": false,
+      "last_year": "2033",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "1.074.226"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 61,
+      "quote": "2034 3.129.326",
+      "period_label": "2034",
+      "period_basis": "calendar",
+      "first_year": "2034",
+      "starts_after_first_year": false,
+      "last_year": "2034",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "3.129.326"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 61,
+      "quote": "2035 1.290.331",
+      "period_label": "2035",
+      "period_basis": "calendar",
+      "first_year": "2035",
+      "starts_after_first_year": false,
+      "last_year": "2035",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "1.290.331"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 61,
+      "quote": "2036 221.020",
+      "period_label": "2036",
+      "period_basis": "calendar",
+      "first_year": "2036",
+      "starts_after_first_year": false,
+      "last_year": "2036",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "221.020"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 61,
+      "quote": "2037 754.430",
+      "period_label": "2037",
+      "period_basis": "calendar",
+      "first_year": "2037",
+      "starts_after_first_year": false,
+      "last_year": "2037",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "754.430"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 61,
+      "quote": "2038 754.221",
+      "period_label": "2038",
+      "period_basis": "calendar",
+      "first_year": "2038",
+      "starts_after_first_year": false,
+      "last_year": "2038",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "754.221"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 61,
+      "quote": "2039 736.048",
+      "period_label": "2039",
+      "period_basis": "calendar",
+      "first_year": "2039",
+      "starts_after_first_year": false,
+      "last_year": "2039",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "736.048"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 61,
+      "quote": "2040 em diante 3.886.559",
+      "period_label": "2040 em diante",
+      "period_basis": "calendar",
+      "first_year": "2040",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": false,
+      "amounts": [
+       "3.886.559"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     }
+    ],
+    "covenants": []
+   },
+   "cost_usd": "0.00466047945",
+   "cost_basis": "reported",
+   "input_tokens": 27977,
+   "output_tokens": 3436
+  }
+ ]
+}

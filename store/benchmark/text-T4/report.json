@@ -1,0 +1,925 @@
+{
+ "settings": {
+  "model": "openai/gpt-6-luna",
+  "reader": "text",
+  "vision_model": null,
+  "effort": "low",
+  "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2+effort-low"
+ },
+ "check_version": "3",
+ "total": {
+  "companies": 25,
+  "status": {
+   "ok": 25
+  },
+  "kept": {
+   "debt_line": 377,
+   "maturity_bucket": 235,
+   "covenant": 81
+  },
+  "dropped": 27,
+  "cost_usd": "0.128092"
+ },
+ "companies": [
+  {
+   "cd_cvm": 2437,
+   "name": "AXIA ENERGIA S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 7,
+    "maturity_bucket": 10,
+    "covenant": 0
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "74295764000",
+   "filed_debt_brl": "74295765000",
+   "calls": 1,
+   "cost_usd": "0.003854",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 21,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 4030,
+   "name": "CIA SIDERURGICA NACIONAL",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 5,
+    "maturity_bucket": 11,
+    "covenant": 0
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "debt_lines_against_filed_debt": 1
+   },
+   "warning_details": [
+    "debt_lines_against_filed_debt: the lines add up to 1.19 of the filed debt"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "63240146000",
+   "filed_debt_brl": "52924547000",
+   "calls": 1,
+   "cost_usd": "0.003160",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 17,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 4170,
+   "name": "VALE S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 7,
+    "maturity_bucket": 6,
+    "covenant": 2
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "98706000000",
+   "filed_debt_brl": "103457000000",
+   "calls": 1,
+   "cost_usd": "0.002475",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 14,
+   "picture_pages": [
+    59
+   ]
+  },
+  {
+   "cd_cvm": 4820,
+   "name": "BRASKEM S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 20,
+    "maturity_bucket": 22,
+    "covenant": 0
+   },
+   "dropped": {
+    "first_reply": {
+     "label_not_on_page": 2
+    },
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "debt_lines_against_filed_debt": 1,
+    "schedule_gap": 2
+   },
+   "warning_details": [
+    "debt_lines_against_filed_debt: the lines add up to 1.27 of the filed debt",
+    "schedule_gap: page 58, carrying: 2034 / 2037 em diante",
+    "schedule_gap: page 60, carrying: 2029 / 2032"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "65784000000",
+   "filed_debt_brl": "51821000000",
+   "calls": 2,
+   "cost_usd": "0.006592",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 23,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 9067,
+   "name": "SUZANO HOLDING S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 17,
+    "maturity_bucket": 6,
+    "covenant": 0
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "94795741000",
+   "filed_debt_brl": "94801257000",
+   "calls": 1,
+   "cost_usd": "0.003136",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 15,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 9512,
+   "name": "PETROLEO BRASILEIRO S.A. PETROBRAS",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 0,
+    "maturity_bucket": 12,
+    "covenant": 0
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "0",
+   "filed_debt_brl": "384025000000",
+   "calls": 1,
+   "cost_usd": "0.002466",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 14,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 11312,
+   "name": "OI S.A. - EM RECUPERAÇÃO JUDICIAL",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 0,
+    "maturity_bucket": 5,
+    "covenant": 0
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": 1000,
+   "debt_lines_brl": "0",
+   "filed_debt_brl": "36381688000",
+   "calls": 1,
+   "cost_usd": "0.001722",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 12,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 12653,
+   "name": "KLABIN S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 14,
+    "maturity_bucket": 14,
+    "covenant": 0
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "37251532000",
+   "filed_debt_brl": "36721042000",
+   "calls": 1,
+   "cost_usd": "0.004660",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 28,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 14443,
+   "name": "CIA SANEAMENTO BASICO EST SAO PAULO",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 10,
+    "maturity_bucket": 7,
+    "covenant": 5
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "schedule_gap": 1
+   },
+   "warning_details": [
+    "schedule_gap: page 43, carrying: 2031 / 2031 até 2048"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "38700164000",
+   "filed_debt_brl": "40142347000",
+   "calls": 1,
+   "cost_usd": "0.003450",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 21,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 15253,
+   "name": "ENERGISA S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 25,
+    "maturity_bucket": 10,
+    "covenant": 6
+   },
+   "dropped": {
+    "first_reply": {
+     "quote_not_on_page": 1
+    },
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 22
+   },
+   "warning_details": [
+    "name_not_on_pages: page 68, instrument: Financiamento BNDES",
+    "name_not_on_pages: page 68, instrument: Financiamento BNDES – Subcrédito A",
+    "name_not_on_pages: page 68, instrument: Financiamento BNDES – Subcrédito B",
+    "name_not_on_pages: page 69, instrument: FIDC Grupo Energisa IV – 1ª Série",
+    "name_not_on_pages: page 69, instrument: FIDC Grupo Energisa IV – 2ª Série",
+    "name_not_on_pages: page 69, instrument: Financiamento BNDES",
+    "name_not_on_pages: page 69, instrument: Nota comercial – 2ª emissão, série única",
+    "name_not_on_pages: page 70, instrument: Financiamento BNDES",
+    "name_not_on_pages: page 70, instrument: Financiamento BNDES",
+    "name_not_on_pages: page 70, instrument: Nota comercial – 1ª emissão",
+    "name_not_on_pages: page 70, instrument: Nota comercial – 3ª emissão, série única",
+    "name_not_on_pages: page 72, instrument: Credores RJ",
+    "name_not_on_pages: page 72, instrument: Credores RJ",
+    "name_not_on_pages: page 72, instrument: Financiamento reestruturado",
+    "name_not_on_pages: page 72, instrument: Nota comercial – 3ª emissão, série única",
+    "name_not_on_pages: page 73, instrument: Empréstimos, financiamentos e dívidas abrangidos pelas condições restritivas fin",
+    "name_not_on_pages: page 73, instrument: Financiamentos das controladas EPA I, EPA II, ETT e EAM",
+    "name_not_on_pages: page 73, instrument: Nota comercial – 1ª emissão, série única",
+    "name_not_on_pages: page 74, instrument: Dívidas das controladas indiretas LMTE e LXTE",
+    "name_not_on_pages: page 75, instrument: Debêntures prefixadas",
+    "name_not_on_pages: page 79, instrument: Debêntures emitidas até março de 2021",
+    "name_not_on_pages: page 79, instrument: Demais debêntures"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "34233465000",
+   "filed_debt_brl": "44562717000",
+   "calls": 2,
+   "cost_usd": "0.014957",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 35,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 15539,
+   "name": "NEOENERGIA S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 0,
+    "maturity_bucket": 8,
+    "covenant": 2
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "0",
+   "filed_debt_brl": "57727000000",
+   "calls": 1,
+   "cost_usd": "0.003165",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 26,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 17329,
+   "name": "ENGIE BRASIL ENERGIA S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 0,
+    "maturity_bucket": 9,
+    "covenant": 15
+   },
+   "dropped": {
+    "first_reply": {
+     "level_not_a_number": 1,
+     "quote_not_on_page": 2,
+     "threshold_not_a_number": 2
+    },
+    "retry": {
+     "level_not_a_number": 1
+    }
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 6
+   },
+   "warning_details": [
+    "name_not_on_pages: page 69, instrument: Debêntures — Cachoeira Caldeirão – 3ª emissão Individual",
+    "name_not_on_pages: page 69, instrument: Debêntures — Miranda – 1ª Emissão Individual",
+    "name_not_on_pages: page 69, instrument: Debêntures — São Pedro II – 1ª Emissão Individual",
+    "name_not_on_pages: page 69, instrument: Debêntures — São Pedro IV – 1ª Emissão Individual",
+    "name_not_on_pages: page 69, instrument: Empréstimos e financiamentos — BASA",
+    "name_not_on_pages: page 69, instrument: Empréstimos e financiamentos — BNB"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "0",
+   "filed_debt_brl": "28659356000",
+   "calls": 2,
+   "cost_usd": "0.008384",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 25,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 18660,
+   "name": "CPFL ENERGIA S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 0,
+    "maturity_bucket": 0,
+    "covenant": 7
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 2
+   },
+   "warning_details": [
+    "name_not_on_pages: page 50, instrument: Empréstimos e financiamentos e debêntures",
+    "name_not_on_pages: page 50, instrument: Empréstimos e financiamentos e debêntures"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "0",
+   "filed_debt_brl": "29055727000",
+   "calls": 1,
+   "cost_usd": "0.002081",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 22,
+   "picture_pages": [
+    2,
+    9,
+    29,
+    47,
+    49,
+    50,
+    52
+   ]
+  },
+  {
+   "cd_cvm": 18821,
+   "name": "MOTIVA INFRAESTRUTURA DE MOBILIDADE S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 0,
+    "maturity_bucket": 10,
+    "covenant": 0
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": 1000,
+   "debt_lines_brl": "0",
+   "filed_debt_brl": "37240691000",
+   "calls": 1,
+   "cost_usd": "0.003316",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 22,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 19739,
+   "name": "LOCALIZA RENT A CAR S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 56,
+    "maturity_bucket": 15,
+    "covenant": 6
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 6
+   },
+   "warning_details": [
+    "name_not_on_pages: page 50, instrument: Empréstimos e financiamentos; títulos de dívida",
+    "name_not_on_pages: page 50, instrument: Empréstimos e financiamentos; títulos de dívida",
+    "name_not_on_pages: page 50, instrument: Empréstimos e financiamentos; títulos de dívida",
+    "name_not_on_pages: page 51, instrument: Empréstimos e financiamentos; títulos de dívida da Localiza Fleet",
+    "name_not_on_pages: page 51, instrument: Empréstimos e financiamentos; títulos de dívida da Localiza Fleet",
+    "name_not_on_pages: page 51, instrument: Empréstimos e financiamentos; títulos de dívida da Localiza Fleet"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "43592914000",
+   "filed_debt_brl": "43595338000",
+   "calls": 1,
+   "cost_usd": "0.007326",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 16,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 19836,
+   "name": "COSAN S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 28,
+    "maturity_bucket": 12,
+    "covenant": 10
+   },
+   "dropped": {
+    "first_reply": {
+     "comparator_mismatch": 11,
+     "contract": 4,
+     "quote_not_on_page": 1
+    },
+    "retry": {
+     "quote_not_on_page": 1
+    }
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 11
+   },
+   "warning_details": [
+    "name_not_on_pages: page 33, instrument: ECA, Senior Notes due 2028, Senior Notes due 2032 e Debêntures",
+    "name_not_on_pages: page 33, instrument: Senior Notes due 2029, Senior Notes due 2030 e Senior Notes due 2031",
+    "name_not_on_pages: page 33, metric_as_written: Dívida Líquida / EBITDA",
+    "name_not_on_pages: page 33, metric_as_written: Dívida Líquida / EBITDA",
+    "name_not_on_pages: page 33, metric_as_written: Dívida líquida (ex-arrendamentos) / EBITDA",
+    "name_not_on_pages: page 33, metric_as_written: Dívida líquida / EBITDA",
+    "name_not_on_pages: page 33, metric_as_written: Dívida líquida / EBITDA",
+    "name_not_on_pages: page 33, metric_as_written: Dívida líquida / EBITDA",
+    "name_not_on_pages: page 33, metric_as_written: Dívida líquida pro forma / EBITDA pro forma",
+    "name_not_on_pages: page 33, metric_as_written: EBITDA / Resultado financeiro",
+    "name_not_on_pages: page 39, instrument: Export Credit Agency (ECA)"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "64227131000",
+   "filed_debt_brl": "70639931000",
+   "calls": 2,
+   "cost_usd": "0.010711",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 30,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 20010,
+   "name": "EQUATORIAL S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 7,
+    "maturity_bucket": 22,
+    "covenant": 11
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 11
+   },
+   "warning_details": [
+    "name_not_on_pages: page 77, instrument: Empréstimos BofA — Equatorial Pará",
+    "name_not_on_pages: page 77, instrument: Empréstimos Santander, NCE Santander, BofA e Scotiabank — Equatorial Alagoas",
+    "name_not_on_pages: page 77, instrument: Empréstimos Santander, Scotiabank e BofA — Equatorial Piauí",
+    "name_not_on_pages: page 77, instrument: Empréstimos Scotiabank — Equatorial Maranhão",
+    "name_not_on_pages: page 77, instrument: Empréstimos Scotiabank — Equatorial Piauí; BofA, Citibank e Santander — CEEE-D; ",
+    "name_not_on_pages: page 81, instrument: 10ª, 11ª e 12ª debêntures — Equatorial Maranhão",
+    "name_not_on_pages: page 81, instrument: 1ª e 2ª debêntures — Equatorial Alagoas",
+    "name_not_on_pages: page 81, instrument: 3ª, 4ª e 5ª debêntures — Equatorial Piauí",
+    "name_not_on_pages: page 81, instrument: 7ª debêntures — Equatorial S.A.",
+    "name_not_on_pages: page 81, instrument: 7ª, 8ª, 9ª e 10ª debêntures — Equatorial Pará",
+    "name_not_on_pages: page 81, instrument: Debêntures: CEEE-D (1ª, 2º, 3ª, 5ª, 6ª, 7ª, 8ª, 9ª e 10ª); CEA (2ª, 4ª, 5ª, 6ª, "
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "55585715000",
+   "filed_debt_brl": "54471763000",
+   "calls": 1,
+   "cost_usd": "0.006436",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 29,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 20788,
+   "name": "MARFRIG GLOBAL FOODS S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 11,
+    "maturity_bucket": 5,
+    "covenant": 1
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "68649465000",
+   "filed_debt_brl": "74562689000",
+   "calls": 1,
+   "cost_usd": "0.002510",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 11,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 22187,
+   "name": "PRIO S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 14,
+    "maturity_bucket": 4,
+    "covenant": 2
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 2,
+    "rate_not_in_quote": 1
+   },
+   "warning_details": [
+    "name_not_on_pages: page 31, instrument: Nota de Crédito à Exportação (NCE)",
+    "name_not_on_pages: page 35, instrument: Contratos firmados com os bancos Citibank, BTG, Itaú, Safra, Santander, Banco da",
+    "rate_not_in_quote: page 31, written as null: CDI+0,85% a.a."
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "17234040000",
+   "filed_debt_brl": "28438286000",
+   "calls": 1,
+   "cost_usd": "0.002805",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 11,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 24112,
+   "name": "AZUL S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 11,
+    "maturity_bucket": 8,
+    "covenant": 5
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "20964021000",
+   "filed_debt_brl": "35859663000",
+   "calls": 1,
+   "cost_usd": "0.002922",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 13,
+   "picture_pages": [
+    29
+   ]
+  },
+  {
+   "cd_cvm": 24821,
+   "name": "REDE D'OR SÃO LUIZ S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 51,
+    "maturity_bucket": 10,
+    "covenant": 0
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 23
+   },
+   "warning_details": [
+    "name_not_on_pages: page 97, instrument: empréstimo BofA III",
+    "name_not_on_pages: page 97, instrument: empréstimo Citibank III",
+    "name_not_on_pages: page 98, instrument: CRI - 10ª emissão 1ª série",
+    "name_not_on_pages: page 98, instrument: CRI - 10ª emissão 2ª série",
+    "name_not_on_pages: page 98, instrument: CRI - 10ª emissão 3ª série",
+    "name_not_on_pages: page 98, instrument: CRI - 10ª emissão 4ª série",
+    "name_not_on_pages: page 98, instrument: CRI - 11ª emissão 1ª série",
+    "name_not_on_pages: page 98, instrument: CRI - 11ª emissão 2ª série",
+    "name_not_on_pages: page 98, instrument: CRI - 11ª emissão 3ª série",
+    "name_not_on_pages: page 98, instrument: CRI - 12ª emissão 1ª série",
+    "name_not_on_pages: page 98, instrument: CRI - 12ª emissão 2ª série",
+    "name_not_on_pages: page 98, instrument: CRI - 4ª emissão 2ª série",
+    "name_not_on_pages: page 98, instrument: CRI - 5ª emissão",
+    "name_not_on_pages: page 98, instrument: CRI - 6ª emissão",
+    "name_not_on_pages: page 98, instrument: CRI - 7ª emissão 1ª série",
+    "name_not_on_pages: page 98, instrument: CRI - 7ª emissão 2ª série",
+    "name_not_on_pages: page 98, instrument: CRI - 8ª emissão 2ª série",
+    "name_not_on_pages: page 98, instrument: CRI - 8ª emissão 3ª série",
+    "name_not_on_pages: page 98, instrument: CRI - 9ª emissão 1ª série",
+    "name_not_on_pages: page 98, instrument: CRI - 9ª emissão 2ª série",
+    "name_not_on_pages: page 98, instrument: CRI - 9ª emissão 3ª série",
+    "name_not_on_pages: page 98, instrument: CRI – 13ª emissão 1ª série",
+    "name_not_on_pages: page 98, instrument: CRI – 13ª emissão 2ª série"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "46234131000",
+   "filed_debt_brl": "46234131000",
+   "calls": 1,
+   "cost_usd": "0.007906",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 26,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 25003,
+   "name": "SIMPAR S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 58,
+    "maturity_bucket": 3,
+    "covenant": 3
+   },
+   "dropped": {
+    "first_reply": {
+     "quote_not_on_page": 1
+    },
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 39
+   },
+   "warning_details": [
+    "name_not_on_pages: page 43, instrument: Debêntures - Automob S.A., 1° Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - CS Brasil, 2ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Ciclus Ambiental, 1ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - JSL, 10ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - JSL, 11ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - JSL, 12ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - JSL, 15ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - JSL, 17ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - JSL, 18ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - JSL, 19ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Movida Participações, 12ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Movida Participações, 13ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Movida Participações, 14ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Movida Participações, 15ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Movida Participações, 16ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Movida Participações, 17° Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Movida Participações, 18° Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Movida Participações, 19° Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Movida Participações, 20° Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Movida Participações, 21° Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Movida Participações, 22º Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Movida Participações, 23ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Movida Participações, 24ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Movida Participações, 4ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Movida Participações, 7ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Movida Participações, 8ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Original Veículos, 1ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Ponto Veículos, 1ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Simpar, 3ª Emissão, 1ª e 2ª séries",
+    "name_not_on_pages: page 43, instrument: Debêntures - Simpar, 5ª emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Simpar, 6ª emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Vamos, 10ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Vamos, 11ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Vamos, 13ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Vamos, 2ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Vamos, 3ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Vamos, 4ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Vamos, 7ª Emissão",
+    "name_not_on_pages: page 43, instrument: Debêntures - Vamos, 9ª Emissão"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "57190532000",
+   "filed_debt_brl": "59073427000",
+   "calls": 2,
+   "cost_usd": "0.008799",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 15,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 25917,
+   "name": "RAÍZEN S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 20,
+    "maturity_bucket": 11,
+    "covenant": 0
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "58696703000",
+   "filed_debt_brl": "68416269000",
+   "calls": 1,
+   "cost_usd": "0.004691",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 30,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 27642,
+   "name": "EQUIPAV SANEAMENTO S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 16,
+    "maturity_bucket": 15,
+    "covenant": 1
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "41667417000",
+   "filed_debt_brl": "41667417000",
+   "calls": 1,
+   "cost_usd": "0.004572",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 25,
+   "picture_pages": []
+  },
+  {
+   "cd_cvm": 28142,
+   "name": "J&F S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 0,
+    "maturity_bucket": 0,
+    "covenant": 5
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {
+    "name_not_on_pages": 1
+   },
+   "warning_details": [
+    "name_not_on_pages: page 25, instrument: 8°, 9°, 10° e 11° emissão de debêntures CRA; 1°, 2° e 3° emissão de cédula de pr"
+   ],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "0",
+   "filed_debt_brl": "155423126000",
+   "calls": 1,
+   "cost_usd": "0.005996",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 25,
+   "picture_pages": []
+  }
+ ]
+}
