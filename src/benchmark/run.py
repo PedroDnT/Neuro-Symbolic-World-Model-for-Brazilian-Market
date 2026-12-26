@@ -51,7 +51,8 @@ from src.extraction_v2.cost import Prices
 from src.extraction_v2.writer import RUNS, SETTINGS, Store, read_json, run_path, write_json, write_text
 from src.pages.images import image_path
 
-CAP = "8"
+# US$ for all the runs of a round, as its rule says
+CAPS = {"store/benchmark": "8", "store/benchmark_1b": "5"}
 EFFORT = "low"
 WAIT_SECONDS = 60
 KEY = "OPENROUTER_API_KEY"
@@ -135,11 +136,11 @@ class Runner:
             print(f"{name} {model}: "
                   + (out[name] if name in out else f"worst case of text US$ {worst['text'][name]:.4f}{vision}"))
         more = " and the 2 most expensive vision runs" if self.rule.vision else ""
-        print(f"worst case of all text runs{more}: US$ {total:.4f}, cap US$ {CAP}")
+        print(f"worst case of all text runs{more}: US$ {total:.4f}, cap US$ {CAPS[self.runs]}")
         # Nothing is saved then: a file here would be "the first run", and a changed rule must come before it.
         if len(out) > 1:
             raise Refused(f"{len(out)} models are out: no run starts, and the owner decides")
-        if total > Decimal(CAP):
+        if total > Decimal(CAPS[self.runs]):
             raise Refused("the worst case is above the cap: no run starts, and the owner decides")
         if not dry:
             prices.save(self.directory / PRICES)
@@ -251,7 +252,7 @@ class Runner:
         try:
             code = self.start([*map(str, codes), "--model", run.model, "--reader", reader, "--effort", EFFORT,
                                "--out", str(run.directory), "--store", str(self.store.directory),
-                               "--ledger", str(self.directory / LEDGER), "--cap", CAP], must_stop)
+                               "--ledger", str(self.directory / LEDGER), "--cap", CAPS[self.runs]], must_stop)
         finally:
             self.clear_lock()
         log[-1] |= {"ended_at": _now(), "exit_code": code}

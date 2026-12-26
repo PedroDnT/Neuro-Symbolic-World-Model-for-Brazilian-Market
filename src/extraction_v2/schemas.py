@@ -103,8 +103,8 @@ UNIT_FACTORS = {"reais": 1, "thousand": 1_000, "million": 1_000_000, "billion": 
 PAGE = "The n of the line '=== page n ===' above the quote, not a page number printed inside the page"
 QUOTE = "1 table line or sentence copied exactly from the page, at most 300 characters, with every number of the item"
 AMOUNTS = (
-    "The printed amount in reais, copied as a string. 1 string: the total of the line. 2 strings, current and "
-    "non-current, only when the line prints no total"
+    "The printed amount in reais, copied as a string. 1 string: the total of the line. 2 strings only when the "
+    "line prints no total of them: current and non-current, or principal and interest of a schedule"
 )
 UNIT = "The unit of the amounts of this item. not_stated when the pages do not say it"
 UNIT_AS_WRITTEN = "The words that give the unit, copied from the page. Null when unit is not_stated"
@@ -212,7 +212,8 @@ General rules:
 6. amounts holds the printed total of the line at the reference date. Only when the line prints a current
    ("circulante") and a non-current ("não circulante") amount and no total of the 2, it holds these 2 numbers,
    both of the reference date, and never only 1 of them. For the line "120 95 3.400 3.100" under the headings
-   circulante 2025 and 2024, não circulante 2025 and 2024, amounts is ["120", "3.400"].
+   circulante 2025 and 2024, não circulante 2025 and 2024, amounts is ["120", "3.400"]. Rule 17 has the only
+   other case with 2 numbers.
 7. unit is the unit of the amounts of this item: reais, thousand ("em milhares de reais", "R$ mil"),
    million ("em milhões de reais"), billion ("bilhões") or not_stated. Pages mix units, so look first at
    the sentence or the table of the item and then at the heading of its page. unit_as_written copies the
@@ -239,10 +240,9 @@ Debt lines (loans, financing, debentures, notes, bonds: "empréstimos, financiam
     printed rates already include the swaps, still give the printed one, and swapped_to_cdi is false.
     For debt in reais: CDI (also "DI", "99% do CDI"), SELIC, IPCA, TJLP_TLP ("TJLP", "TLP", "URTJLP"),
     FIXED ("pré-fixado", or a rate in percent of this line with no indexer), OTHER ("TR", "IGP-M", several
-    indexers in 1 line, or an indexer that the pages do not give). An average rate of several contracts ("taxa
-    média") is not the rate of the line: a line with only an average rate and no indexer is OTHER. For debt in
-    a foreign currency use the currency and never the rate: USD, EUR or OTHER_FX, also when the rate is fixed.
-    SOFR means USD and Euribor means EUR, unless the page names another currency.
+    indexers in 1 line, only an average rate of several contracts ("taxa média"), or an indexer that the pages
+    do not give). For debt in a foreign currency use the currency and never the rate: USD, EUR or OTHER_FX,
+    also when the rate is fixed. SOFR means USD and Euribor means EUR, unless the page names another currency.
 13. currency is BRL for debt in reais, USD, EUR, or the ISO code of the other currency (JPY for "iene", GBP
     for "libra"). For foreign debt whose currency the pages do not name ("VC", "variação cambial", "cesta
     de moedas"), use OTHER_FX and null.

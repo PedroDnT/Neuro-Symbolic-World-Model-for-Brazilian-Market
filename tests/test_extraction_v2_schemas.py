@@ -27,7 +27,7 @@ PINNED = {
     "debt-v2.2": "121ff9cd5852fbfdab5235d72fb1d69b82aa3dff89030cc2dbd7fa2aa36d6a1f",
     "debt-v2.3": "7ac94442093b13edc8f71ef0bfc9466031185820415d30cbb68d9aa0c6cc93ad",
     "debt-v2.4": "a7b4868bf78507b61c5175cefaadf76d635ec7eb5a0818b39a3a02b6a42aed23",
-    "debt-v2.5": "b38795d77576d88c99a9ab477b41b8ffc61784ce8b23dfbb38132d2364cccef2",
+    "debt-v2.5": "99ca25e114471bfdd2238af309937fa25866b34c6cd89986c6ac242b42735381",
 }
 
 SOURCE = {"cd_cvm": 1, "id_doc": 1, "run_id": "run"}
