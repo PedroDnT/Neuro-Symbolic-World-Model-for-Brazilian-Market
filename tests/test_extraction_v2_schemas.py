@@ -25,6 +25,7 @@ from src.warehouse.records import CovenantRecord, DebtLineRecord, MaturityBucket
 PINNED = {
     "debt-v2.1": "28431efe1d007796d5d9f044c9af43e6ec00a757d1c8932cd0085a2f3b324e7f",
     "debt-v2.2": "121ff9cd5852fbfdab5235d72fb1d69b82aa3dff89030cc2dbd7fa2aa36d6a1f",
+    "debt-v2.3": "7ac94442093b13edc8f71ef0bfc9466031185820415d30cbb68d9aa0c6cc93ad",
 }
 
 SOURCE = {"cd_cvm": 1, "id_doc": 1, "run_id": "run"}

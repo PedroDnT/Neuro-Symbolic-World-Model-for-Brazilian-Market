@@ -80,7 +80,7 @@ from pydantic import BaseModel, ConfigDict, Field
 from src.warehouse.records import CovenantRecord, DebtLineRecord, MaturityBucketRecord
 
 # Change it with every change of INSTRUCTIONS or of the schema. A test pins the hash of both.
-PROMPT_VERSION = "debt-v2.2"
+PROMPT_VERSION = "debt-v2.3"
 
 # The closed lists of the warehouse, taken from its contracts so that they cannot drift.
 Indexer = DebtLineRecord.model_fields["indexer"].annotation
@@ -116,7 +116,10 @@ class Item(BaseModel):
 class DebtLineItem(Item):
     instrument: Optional[str] = Field(description="Type of debt in the words of the page. Null when not given")
     lender: Optional[str] = Field(description="Bank or creditor that the page names. Null when it names none")
-    stated_rate: Optional[str] = Field(description="Interest rate exactly as printed. Null when not given")
+    stated_rate: Optional[str] = Field(
+        description="Interest rate of this line exactly as printed. Null when not given, or when the page prints "
+        "only an average rate"
+    )
     indexer: Indexer = Field(description="What moves the cost of the debt before any swap")
     currency: Optional[str] = Field(
         description="ISO code of the currency of the debt: BRL, USD, EUR, JPY. Null only for OTHER_FX with no "
@@ -213,10 +216,12 @@ General rules:
 Debt lines (loans, financing, debentures, notes, bonds: "empréstimos, financiamentos e debêntures"):
 10. Use the table that prints the balance of each line with its rate or indexer. When more than 1 table does,
     use the one that also names the lender or the type of debt. Give 1 item for each line with a balance.
+    When the table prints lines and also their subtotals, give the lines and not the subtotals.
 11. These are not debt lines: lease liabilities ("arrendamentos"); debt raised after the reference date
     ("eventos subsequentes"); credit lines not used; the amount of a new issue or of a payment during the
-    year; guarantees; derivatives and effects of hedge; and deductions such as "custo de captação" or
-    "ajuste a valor presente".
+    year; guarantees; derivatives and effects of hedge; deductions such as "custo de captação" or
+    "ajuste a valor presente"; loans with related parties ("mútuo") that only another note shows; and a debt
+    that only a sentence names, with no line in a table.
 12. indexer is the contract indexer, before any swap. Take it from the line or from the heading above it.
     For debt in reais: CDI (also "DI", "99% do CDI"), SELIC, IPCA, TJLP_TLP ("TJLP", "TLP", "URTJLP"),
     FIXED ("pré-fixado", or only a rate in percent), OTHER ("TR", "IGP-M", several indexers in 1 line, or
@@ -227,8 +232,8 @@ Debt lines (loans, financing, debentures, notes, bonds: "empréstimos, financiam
     for "libra"). For foreign debt whose currency the pages do not name ("VC", "variação cambial", "cesta
     de moedas"), use OTHER_FX and null.
 14. swapped_to_cdi is true only when the pages say that this line is swapped to CDI or DI, for example "com
-    swap para o CDI". A general sentence about hedge does not make it true.
-15. When the pages give a line but no amount in reais for it, amounts is empty.
+    swap para o CDI". A general sentence about hedge, or a swap of only a part of the line, does not make it true.
+15. When the table prints a line but no amount in reais for it, amounts is empty.
 
 Maturity schedule ("cronograma de vencimento", "cronograma de amortização", "risco de liquidez"):
 16. Give 1 item for each period of a schedule of loans, financing and debentures. When a schedule has a
@@ -240,7 +245,8 @@ Maturity schedule ("cronograma de vencimento", "cronograma de amortização", "r
     descontado", "incluindo juros"); then use the total of principal and interest. It is not_stated when
     the note does not make it clear. When the pages print a carrying schedule and an undiscounted schedule
     of the same debt, give both, each with its own amount_basis; this is the only exception to rule 5.
-    Give at most 1 schedule of each basis for the same debt.
+    Give at most 1 schedule of each basis for the same debt. When 1 table splits both the balance and the
+    principal, use the balance.
 18. When the periods are column headings, period_label is the heading and the quote is the table line with
     the amounts.
 19. period_basis is calendar when the label prints years. first_year and last_year copy the printed years:
@@ -263,10 +269,12 @@ Maturity schedule ("cronograma de vencimento", "cronograma de amortização", "r
 Financial covenants ("covenants", "cláusulas restritivas", "índices financeiros"):
 23. Give 1 item for each limit on a financial ratio or amount that the company must keep. Give 1 item, and
     name all the debts in instrument, when 1 line prints the same limit and the same level for several.
-    When the limit changes with the year, give only the limit in force at the reference date.
+    When the limit changes with the year, give only the limit in force at the reference date. The limit can
+    be tested on the company, on its parent or on a subsidiary.
 24. These are not covenants: an amount that triggers a cross-default or an early maturity ("vencimento
     antecipado"), and a non-financial obligation such as a limit on pledges, asset sales or change of
-    control. Give no item for a covenant whose limit is not printed or is in a foreign currency.
+    control. A target of the company's own policy, and a limit of a debt raised after the reference date, are
+    not covenants either. Give no item for a covenant whose limit is not printed or is in a foreign currency.
 25. metric is net_debt_to_ebitda ("dívida líquida / EBITDA" or "LAJIDA"), ebitda_to_interest (EBITDA over
     "despesas financeiras" or "resultado financeiro"), current_ratio ("liquidez corrente"), debt_to_equity
     (debt over "patrimônio líquido"), equity (an amount of "patrimônio líquido"), cash (an amount of
@@ -283,7 +291,8 @@ Financial covenants ("covenants", "cláusulas restritivas", "índices financeiro
 28. current_level is the level that the company reports at the reference date, in the unit of the limit. Use
     null when the quote does not print it, when it is not measurable ("n/m"), or when a footnote mark may be
     stuck to the number, as in "0,844" for 0,84 with note 4. Never compute it.
-29. test_frequency is monthly, quarterly ("trimestral"), semiannual, annual, other, or not_stated.
+29. test_frequency is monthly, quarterly ("trimestral"), semiannual, annual, other (also for 2 frequencies), or
+    not_stated.
 30. compliance_status is what the pages say about this covenant, also in a sentence about all covenants:
     complied ("cumpriu", "atingido"), breached ("não atingido"), waived (the creditors gave a "waiver" or
     accepted the breach) or not_stated. Never deduce it from the level."""
