@@ -1,0 +1,2403 @@
+{
+ "A_sha256": "3cfefa1c29e594cc6569bb341342bc03e8b8e41df8690e1885332dde875ae329",
+ "B_sha256": "ba42a4c5ef1b19ba39c3c586bdae77592b162f9c2a3af5cc070717b2d84c25ba",
+ "cd_cvm": 28142,
+ "company": "J&F S.A.",
+ "id_doc": 161303,
+ "agreed": [
+  {
+   "id": "28142-debt_line-15f46241e6d7",
+   "table": "debt_line",
+   "A": {
+    "index": 0,
+    "values": {
+     "amount": "8369928000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": "The consolidated table (page 21, 'Consolidado') is used; page 20 prints the parent-company table of the same note. The text layer prints the name 'ACC (1)' away from its row; the row was matched with it by the ACC exposure of 8.369.928 on page 43.",
+     "picture_only": false,
+     "page": 21,
+     "quote": "6,85% USD SOFR 2026 - 2028 4.014.144 10.184.018 4.355.784 590.556",
+     "instrument": "ACC",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "4.014.144",
+      "4.355.784"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 0,
+    "values": {
+     "amount": "8369928000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": "This table (page 21, Consolidado) is the only one that names the type of every loan; page 43 has exposure tables by indexer, which hold a part of the debt. The image prints no rate column.",
+     "picture_only": false,
+     "page": 21,
+     "quote": "6,85% USD SOFR 2026 - 2028 4.014.144 10.184.018 4.355.784 590.556",
+     "instrument": "ACC",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "4.014.144",
+      "4.355.784"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-7946ae8fa2de",
+   "table": "debt_line",
+   "A": {
+    "index": 1,
+    "values": {
+     "amount": "1169142000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "Capital de giro - Dólares americanos 3,55% USD - 2027 - 2044 150.056 247.854 1.019.086 692.301",
+     "instrument": "Capital de giro - Dólares americanos",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "150.056",
+      "1.019.086"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 1,
+    "values": {
+     "amount": "1169142000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "Capital de giro - Dólares americanos 3,55% USD - 2027 - 2044 150.056 247.854 1.019.086 692.301",
+     "instrument": "Capital de giro - Dólares americanos",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "150.056",
+      "1.019.086"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-812978690f7a",
+   "table": "debt_line",
+   "A": {
+    "index": 2,
+    "values": {
+     "amount": "2746653000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "Notas Eldorado 8,50% USD - 2027 - 2044 15.497 - 2.731.156 -",
+     "instrument": "Notas Eldorado",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "15.497",
+      "2.731.156"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 2,
+    "values": {
+     "amount": "2746653000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "Notas Eldorado 8,50% USD - 2027 - 2044 15.497 - 2.731.156 -",
+     "instrument": "Notas Eldorado",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "15.497",
+      "2.731.156"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-88ebfcf2822f",
+   "table": "debt_line",
+   "A": {
+    "index": 3,
+    "values": {
+     "amount": "583424000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": "The text layer prints the name 'CRA (2)' away from this row; it is the only name left for it.",
+     "picture_only": false,
+     "page": 21,
+     "quote": "8,50% USD - 2027 - 2044 9.574 4.452 573.850 403.669",
+     "instrument": "CRA",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "9.574",
+      "573.850"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 3,
+    "values": {
+     "amount": "583424000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "8,50% USD - 2027 - 2044 9.574 4.452 573.850 403.669",
+     "instrument": "CRA",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "9.574",
+      "573.850"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-4c13a7cd70dd",
+   "table": "debt_line",
+   "A": {
+    "index": 4,
+    "values": {
+     "amount": "994944000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "Debêntures 6,95% USD - 2027 - 2044 1.534 - 993.410 -",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.534",
+      "993.410"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 4,
+    "values": {
+     "amount": "994944000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "Debêntures 6,95% USD - 2027 - 2044 1.534 - 993.410 -",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.534",
+      "993.410"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-772448380522",
+   "table": "debt_line",
+   "A": {
+    "index": 5,
+    "values": {
+     "amount": "20441000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "FINEM 6,95% USD - 2027 - 2044 35 - 20.406 -",
+     "instrument": "FINEM",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "35",
+      "20.406"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 5,
+    "values": {
+     "amount": "20441000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "FINEM 6,95% USD - 2027 - 2044 35 - 20.406 -",
+     "instrument": "FINEM",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "35",
+      "20.406"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-91df604975b3",
+   "table": "debt_line",
+   "A": {
+    "index": 6,
+    "values": {
+     "amount": "2638461000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "NCE - Nota de crédito de exportação 5,68% USD SOFR 2026 - 2027 2.088.221 771.236 550.240 -",
+     "instrument": "NCE - Nota de crédito de exportação",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.088.221",
+      "550.240"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 6,
+    "values": {
+     "amount": "2638461000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "NCE - Nota de crédito de exportação 5,68% USD SOFR 2026 - 2027 2.088.221 771.236 550.240 -",
+     "instrument": "NCE - Nota de crédito de exportação",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.088.221",
+      "550.240"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-818caa8794b6",
+   "table": "debt_line",
+   "A": {
+    "index": 7,
+    "values": {
+     "amount": "35513000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "CCE - Cédula de crédito de exportação 8,10% USD - 2026 - 2028 19.803 27.054 15.710 24.313",
+     "instrument": "CCE - Cédula de crédito de exportação",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "19.803",
+      "15.710"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 7,
+    "values": {
+     "amount": "35513000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "CCE - Cédula de crédito de exportação 8,10% USD - 2026 - 2028 19.803 27.054 15.710 24.313",
+     "instrument": "CCE - Cédula de crédito de exportação",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "19.803",
+      "15.710"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-9543c7052805",
+   "table": "debt_line",
+   "A": {
+    "index": 8,
+    "values": {
+     "amount": "3899681000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "PPE - Pré pagamento de exportação 6,41% USD SOFR 2026 - 2031 1.834.227 743.822 2.065.454 1.512.929",
+     "instrument": "PPE - Pré pagamento de exportação",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.834.227",
+      "2.065.454"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 8,
+    "values": {
+     "amount": "3899681000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "PPE - Pré pagamento de exportação 6,41% USD SOFR 2026 - 2031 1.834.227 743.822 2.065.454 1.512.929",
+     "instrument": "PPE - Pré pagamento de exportação",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.834.227",
+      "2.065.454"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-35adea6f1ab4",
+   "table": "debt_line",
+   "A": {
+    "index": 9,
+    "values": {
+     "amount": "2836578000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "CPR - Cédula de produto rural 6,41% USD - 2026 296.303 - 2.540.275 -",
+     "instrument": "CPR - Cédula de produto rural",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "296.303",
+      "2.540.275"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 9,
+    "values": {
+     "amount": "2836578000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "CPR - Cédula de produto rural 6,41% USD - 2026 296.303 - 2.540.275 -",
+     "instrument": "CPR - Cédula de produto rural",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "296.303",
+      "2.540.275"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-808ca6750fb2",
+   "table": "debt_line",
+   "A": {
+    "index": 10,
+    "values": {
+     "amount": "167360000",
+     "indexer": "OTHER_FX"
+    },
+    "item": {
+     "note": "The row prints the currency CNY and the index SOFR; the currency of the row is used.",
+     "picture_only": false,
+     "page": 21,
+     "quote": "CCB - Cédula de crédito bancário 7,93% CNY SOFR 2026 - 2029 91.632 - 75.728 94.712",
+     "instrument": "CCB - Cédula de crédito bancário",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER_FX",
+     "currency": "CNY",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "91.632",
+      "75.728"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 10,
+    "values": {
+     "amount": "167360000",
+     "indexer": "OTHER_FX"
+    },
+    "item": {
+     "note": "The page prints currency CNY and indexer SOFR for this line.",
+     "picture_only": false,
+     "page": 21,
+     "quote": "CCB - Cédula de crédito bancário 7,93% CNY SOFR 2026 - 2029 91.632 - 75.728 94.712",
+     "instrument": "CCB - Cédula de crédito bancário",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER_FX",
+     "currency": "CNY",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "91.632",
+      "75.728"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-3d80a897eafa",
+   "table": "debt_line",
+   "A": {
+    "index": 11,
+    "values": {
+     "amount": "16468000",
+     "indexer": "OTHER_FX"
+    },
+    "item": {
+     "note": "The row is below 'Em moeda estrangeira' and prints 'Diversos' for the currency and the index.",
+     "picture_only": false,
+     "page": 21,
+     "quote": "Outros 6,84% Diversos Diversos - 5.645 22.199 10.823 10.471",
+     "instrument": "Outros",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER_FX",
+     "currency": null,
+     "swapped_to_cdi": false,
+     "amounts": [
+      "5.645",
+      "10.823"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 11,
+    "values": {
+     "amount": "16468000",
+     "indexer": "OTHER_FX"
+    },
+    "item": {
+     "note": "The page prints 'Diversos' for the currency and for the indexer.",
+     "picture_only": false,
+     "page": 21,
+     "quote": "Outros 6,84% Diversos Diversos - 5.645 22.199 10.823 10.471",
+     "instrument": "Outros",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER_FX",
+     "currency": null,
+     "swapped_to_cdi": false,
+     "amounts": [
+      "5.645",
+      "10.823"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-9c0ccc02a6d4",
+   "table": "debt_line",
+   "A": {
+    "index": 13,
+    "values": {
+     "amount": "72708116000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": "The row is below 'Em moeda nacional', but its currency column prints USD.",
+     "picture_only": false,
+     "page": 21,
+     "quote": "Notas JBS Lux USD - 2026 - 2066 1.195.418 1.099.405 71.512.698 78.121.016",
+     "instrument": "Notas JBS Lux",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.195.418",
+      "71.512.698"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 13,
+    "values": {
+     "amount": "72708116000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "Notas JBS Lux USD - 2026 - 2066 1.195.418 1.099.405 71.512.698 78.121.016",
+     "instrument": "Notas JBS Lux",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.195.418",
+      "71.512.698"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-32a207e739e3",
+   "table": "debt_line",
+   "A": {
+    "index": 14,
+    "values": {
+     "amount": "9607260000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": "The text layer prints the dash of 2024 before 153.368; the sum of the 2025 column needs 153.368 as the current amount of 2025.",
+     "picture_only": false,
+     "page": 21,
+     "quote": "Notas JBS USA USD - 2035 - 2055 - 153.368 9.453.892 -",
+     "instrument": "Notas JBS USA",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "153.368",
+      "9.453.892"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 14,
+    "values": {
+     "amount": "9607260000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "Notas JBS USA USD - 2035 - 2055 - 153.368 9.453.892 -",
+     "instrument": "Notas JBS USA",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "153.368",
+      "9.453.892"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-975840c3f251",
+   "table": "debt_line",
+   "A": {
+    "index": 15,
+    "values": {
+     "amount": "17214543000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "Notas PPC USD - 2031 - 2034 275.032 324.947 16.939.511 19.744.363",
+     "instrument": "Notas PPC",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "275.032",
+      "16.939.511"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 15,
+    "values": {
+     "amount": "17214543000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "Notas PPC USD - 2031 - 2034 275.032 324.947 16.939.511 19.744.363",
+     "instrument": "Notas PPC",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "275.032",
+      "16.939.511"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-caa42649dbda",
+   "table": "debt_line",
+   "A": {
+    "index": 16,
+    "values": {
+     "amount": "288884000",
+     "indexer": "EUR"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "Capital de giro - Euros 2,15% EUR Euribor 2026 - 2028 209.965 134.921 78.919 53.776",
+     "instrument": "Capital de giro - Euros",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "EUR",
+     "currency": "EUR",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "209.965",
+      "78.919"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 16,
+    "values": {
+     "amount": "288884000",
+     "indexer": "EUR"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "Capital de giro - Euros 2,15% EUR Euribor 2026 - 2028 209.965 134.921 78.919 53.776",
+     "instrument": "Capital de giro - Euros",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "EUR",
+     "currency": "EUR",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "209.965",
+      "78.919"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-1eadd8e26935",
+   "table": "debt_line",
+   "A": {
+    "index": 17,
+    "values": {
+     "amount": "10910485000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "Capital de giro - Reais 17,34% BRL CDI 2026 - 2030 4.553.475 3.055.298 6.357.010 5.270.961",
+     "instrument": "Capital de giro - Reais",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "4.553.475",
+      "6.357.010"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 17,
+    "values": {
+     "amount": "10910485000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "Capital de giro - Reais 17,34% BRL CDI 2026 - 2030 4.553.475 3.055.298 6.357.010 5.270.961",
+     "instrument": "Capital de giro - Reais",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "4.553.475",
+      "6.357.010"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-b65ee583507b",
+   "table": "debt_line",
+   "A": {
+    "index": 18,
+    "values": {
+     "amount": "52585000",
+     "indexer": "OTHER_FX"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "Capital de giro - Libra 5,65% GBP - 2026 52.585 - - -",
+     "instrument": "Capital de giro - Libra",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER_FX",
+     "currency": "GBP",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "52.585"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 18,
+    "values": {
+     "amount": "52585000",
+     "indexer": "OTHER_FX"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "Capital de giro - Libra 5,65% GBP - 2026 52.585 - - -",
+     "instrument": "Capital de giro - Libra",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER_FX",
+     "currency": "GBP",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "52.585"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-fbfdfb9351d2",
+   "table": "debt_line",
+   "A": {
+    "index": 19,
+    "values": {
+     "amount": "628826000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": "The name says 'Pré', but the index column prints CDI, and page 43 has the same 628.826 in the exposure to the CDI.",
+     "picture_only": false,
+     "page": 21,
+     "quote": "Custeio Pecuário - Pré 14,90% BRL CDI 2026 628.826 2.114.627 - -",
+     "instrument": "Custeio Pecuário - Pré",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "628.826"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 19,
+    "values": {
+     "amount": "628826000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": "The name says 'Pré', but the indexer column prints CDI, and page 43 lists this amount in the CDI exposure.",
+     "picture_only": false,
+     "page": 21,
+     "quote": "Custeio Pecuário - Pré 14,90% BRL CDI 2026 628.826 2.114.627 - -",
+     "instrument": "Custeio Pecuário - Pré",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "628.826"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-54dc589cf54b",
+   "table": "debt_line",
+   "A": {
+    "index": 21,
+    "values": {
+     "amount": "2325142000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "2 indexers in 1 line.",
+     "picture_only": false,
+     "page": 21,
+     "quote": "Debêntures 14,32% BRL IPCA e CDI 2026 - 2035 155.973 124.372 2.169.169 827.187",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "155.973",
+      "2.169.169"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 21,
+    "values": {
+     "amount": "2325142000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "Debêntures 14,32% BRL IPCA e CDI 2026 - 2035 155.973 124.372 2.169.169 827.187",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "155.973",
+      "2.169.169"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-78a1abac0f4e",
+   "table": "debt_line",
+   "A": {
+    "index": 22,
+    "values": {
+     "amount": "1629066000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "NCE - Nota de crédito de exportação 16,77% BRL CDI 2025 - 2030 39.416 15.512 1.589.650 37.136",
+     "instrument": "NCE - Nota de crédito de exportação",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "39.416",
+      "1.589.650"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 22,
+    "values": {
+     "amount": "1629066000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "NCE - Nota de crédito de exportação 16,77% BRL CDI 2025 - 2030 39.416 15.512 1.589.650 37.136",
+     "instrument": "NCE - Nota de crédito de exportação",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "39.416",
+      "1.589.650"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-5b307418b229",
+   "table": "debt_line",
+   "A": {
+    "index": 23,
+    "values": {
+     "amount": "64023000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "CDC - Crédito direto ao consumidor 17,87% BRL CDI 2026 - 2029 41.821 94.427 22.202 57.395",
+     "instrument": "CDC - Crédito direto ao consumidor",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "41.821",
+      "22.202"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 23,
+    "values": {
+     "amount": "64023000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "CDC - Crédito direto ao consumidor 17,87% BRL CDI 2026 - 2029 41.821 94.427 22.202 57.395",
+     "instrument": "CDC - Crédito direto ao consumidor",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "41.821",
+      "22.202"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-4bd70ce14668",
+   "table": "debt_line",
+   "A": {
+    "index": 24,
+    "values": {
+     "amount": "274878000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "CPR - Cédula de produto rural 16,78% BRL CDI 2026 328 - 274.550 -",
+     "instrument": "CPR - Cédula de produto rural",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "328",
+      "274.550"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 24,
+    "values": {
+     "amount": "274878000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "CPR - Cédula de produto rural 16,78% BRL CDI 2026 328 - 274.550 -",
+     "instrument": "CPR - Cédula de produto rural",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "328",
+      "274.550"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-870d6e955494",
+   "table": "debt_line",
+   "A": {
+    "index": 25,
+    "values": {
+     "amount": "14966846000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "2 indexers in 1 line.",
+     "picture_only": false,
+     "page": 21,
+     "quote": "CRA (2) 8,33% BRL IPCA e CDI 2026 - 2065 563.355 94.595 14.403.491 8.274.230",
+     "instrument": "CRA",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "563.355",
+      "14.403.491"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 25,
+    "values": {
+     "amount": "14966846000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "CRA (2) 8,33% BRL IPCA e CDI 2026 - 2065 563.355 94.595 14.403.491 8.274.230",
+     "instrument": "CRA",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "563.355",
+      "14.403.491"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-maturity_bucket-eefe37468e86",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 0,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2027",
+     "amount": "8961033000"
+    },
+    "item": {
+     "note": "Page 50 ('Risco de liquidez') prints the same balance in 4 relative periods. Its note says that interest is included, but its total is the balance of 155.423.126 and its parts are sums of this schedule, so it is a second carrying schedule and is not given. This schedule has only the non-current part.",
+     "picture_only": false,
+     "page": 21,
+     "quote": "2027 2.656.342 733.818 8.961.033 7.957.406",
+     "period_label": "2027",
+     "period_basis": "calendar",
+     "first_year": "2027",
+     "starts_after_first_year": false,
+     "last_year": "2027",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "8.961.033"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 0,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2027",
+     "amount": "8961033000"
+    },
+    "item": {
+     "note": "Page 50 has another schedule by relative periods; its amounts split the same balance (total 155.423.126), so only this one, with more periods, is given.",
+     "picture_only": false,
+     "page": 21,
+     "quote": "Vencimento\n31.12.25 31.12.24 31.12.25 31.12.24\n2026 - 3.434.570 - 6.800.486\n2027 2.656.342 733.818 8.961.033 7.957.406",
+     "period_label": "2027",
+     "period_basis": "calendar",
+     "first_year": "2027",
+     "starts_after_first_year": false,
+     "last_year": "2027",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "8.961.033"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-maturity_bucket-0ab83ffab2b4",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 1,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2028",
+     "amount": "9556102000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "2028 1.883.053 329.105 9.556.102 7.433.170",
+     "period_label": "2028",
+     "period_basis": "calendar",
+     "first_year": "2028",
+     "starts_after_first_year": false,
+     "last_year": "2028",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "9.556.102"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 1,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2028",
+     "amount": "9556102000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "Vencimento\n31.12.25 31.12.24 31.12.25 31.12.24\n2026 - 3.434.570 - 6.800.486\n2027 2.656.342 733.818 8.961.033 7.957.406\n2028 1.883.053 329.105 9.556.102 7.433.170",
+     "period_label": "2028",
+     "period_basis": "calendar",
+     "first_year": "2028",
+     "starts_after_first_year": false,
+     "last_year": "2028",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "9.556.102"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-maturity_bucket-b96b2f46b6c3",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 2,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2029",
+     "amount": "4851300000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "2029 780.406 76.816 4.851.300 4.562.428",
+     "period_label": "2029",
+     "period_basis": "calendar",
+     "first_year": "2029",
+     "starts_after_first_year": false,
+     "last_year": "2029",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "4.851.300"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 2,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2029",
+     "amount": "4851300000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "Vencimento\n31.12.25 31.12.24 31.12.25 31.12.24\n2026 - 3.434.570 - 6.800.486\n2027 2.656.342 733.818 8.961.033 7.957.406\n2028 1.883.053 329.105 9.556.102 7.433.170\n2029 780.406 76.816 4.851.300 4.562.428",
+     "period_label": "2029",
+     "period_basis": "calendar",
+     "first_year": "2029",
+     "starts_after_first_year": false,
+     "last_year": "2029",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "4.851.300"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-maturity_bucket-0bc8ed563911",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 3,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2030",
+     "amount": "1724884000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "2030 718.725 - 1.724.884 8.543.786",
+     "period_label": "2030",
+     "period_basis": "calendar",
+     "first_year": "2030",
+     "starts_after_first_year": false,
+     "last_year": "2030",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "1.724.884"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 3,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2030",
+     "amount": "1724884000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "Vencimento\n31.12.25 31.12.24 31.12.25 31.12.24\n2026 - 3.434.570 - 6.800.486\n2027 2.656.342 733.818 8.961.033 7.957.406\n2028 1.883.053 329.105 9.556.102 7.433.170\n2029 780.406 76.816 4.851.300 4.562.428\n2030 718.725 - 1.724.884 8.543.786",
+     "period_label": "2030",
+     "period_basis": "calendar",
+     "first_year": "2030",
+     "starts_after_first_year": false,
+     "last_year": "2030",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "1.724.884"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-maturity_bucket-fd310e3e44f7",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 4,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2031-",
+     "amount": "113497526000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "Vencimentos após 2030 - - 113.497.526 81.604.605",
+     "period_label": "Vencimentos após 2030",
+     "period_basis": "calendar",
+     "first_year": "2030",
+     "starts_after_first_year": true,
+     "last_year": null,
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "113.497.526"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 4,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2031-",
+     "amount": "113497526000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "Vencimentos após 2030 - - 113.497.526 81.604.605",
+     "period_label": "Vencimentos após 2030",
+     "period_basis": "calendar",
+     "first_year": "2030",
+     "starts_after_first_year": true,
+     "last_year": null,
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "113.497.526"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-covenant-ef2f25e116a6",
+   "table": "covenant",
+   "A": {
+    "index": 4,
+    "values": {
+     "metric": "net_debt_to_ebitda",
+     "comparator": "<=",
+     "threshold": "4.75 times"
+    },
+    "item": {
+     "note": "The page prints the limit with a dot ('4.75x'), and the number parser refuses it. The item is proved by the page.",
+     "picture_only": false,
+     "page": 25,
+     "quote": "Parâmetro: Dívida líquida(1) / EBITDA Ajustado(2) Limite: Até 4.75x",
+     "metric": "net_debt_to_ebitda",
+     "metric_as_written": "Dívida líquida(1) / EBITDA Ajustado(2)",
+     "comparator": "<=",
+     "threshold": "4.75",
+     "current_level": null,
+     "level_unit": "times",
+     "unit": null,
+     "unit_as_written": null,
+     "test_frequency": "quarterly",
+     "instrument": "A controlada Eldorado (the text layer does not tie the clause to 1 debt)",
+     "compliance_status": "complied"
+    }
+   },
+   "B": {
+    "index": 4,
+    "values": {
+     "metric": "net_debt_to_ebitda",
+     "comparator": "<=",
+     "threshold": "4.75 times"
+    },
+    "item": {
+     "note": "The page prints 4.75 with a dot.",
+     "picture_only": false,
+     "page": 25,
+     "quote": "Parâmetro: Dívida líquida(1) / EBITDA Ajustado(2) Limite: Até 4.75x",
+     "metric": "net_debt_to_ebitda",
+     "metric_as_written": "Dívida líquida / EBITDA Ajustado",
+     "comparator": "<=",
+     "threshold": "4.75",
+     "current_level": null,
+     "level_unit": "times",
+     "unit": null,
+     "unit_as_written": null,
+     "test_frequency": "quarterly",
+     "instrument": "CRA - Certificado de recebíveis do agronegócio Debêntures BOND",
+     "compliance_status": "complied"
+    }
+   }
+  }
+ ],
+ "groups": [
+  {
+   "id": "28142-group-6d969e2f058f",
+   "cd_cvm": 28142,
+   "company": "J&F S.A.",
+   "table": "debt_line",
+   "kind": "different_value",
+   "question": "A and B give another indexer for 1 debt line (A page 21, B page 21). Which one is right?",
+   "pages_A": [
+    21
+   ],
+   "pages_B": [
+    21
+   ],
+   "amount_A_brl": "9005000",
+   "amount_B_brl": "9005000",
+   "disagreements": [
+    "28142-debt_line-22927059d3a5"
+   ]
+  },
+  {
+   "id": "28142-group-f870391fdd79",
+   "cd_cvm": 28142,
+   "company": "J&F S.A.",
+   "table": "debt_line",
+   "kind": "different_value",
+   "question": "A and B give another indexer for 1 debt line (A page 21, B page 21). Which one is right?",
+   "pages_A": [
+    21
+   ],
+   "pages_B": [
+    21
+   ],
+   "amount_A_brl": "63417000",
+   "amount_B_brl": "63417000",
+   "disagreements": [
+    "28142-debt_line-440fa5e15215"
+   ]
+  },
+  {
+   "id": "28142-group-6d235a2d1205",
+   "cd_cvm": 28142,
+   "company": "J&F S.A.",
+   "table": "debt_line",
+   "kind": "different_value",
+   "question": "A and B give another indexer for 1 debt line (A page 21, B page 21). Which one is right?",
+   "pages_A": [
+    21
+   ],
+   "pages_B": [
+    21
+   ],
+   "amount_A_brl": "185438000",
+   "amount_B_brl": "185438000",
+   "disagreements": [
+    "28142-debt_line-f54b04866389"
+   ]
+  },
+  {
+   "id": "28142-group-a9c79aec6f68",
+   "cd_cvm": 28142,
+   "company": "J&F S.A.",
+   "table": "debt_line",
+   "kind": "different_value",
+   "question": "A and B give another indexer for 1 debt line (A page 21, B page 21). Which one is right?",
+   "pages_A": [
+    21
+   ],
+   "pages_B": [
+    21
+   ],
+   "amount_A_brl": "293000",
+   "amount_B_brl": "293000",
+   "disagreements": [
+    "28142-debt_line-9893ebf0f670"
+   ]
+  },
+  {
+   "id": "28142-group-a85334f9a230",
+   "cd_cvm": 28142,
+   "company": "J&F S.A.",
+   "table": "debt_line",
+   "kind": "different_value",
+   "question": "A and B give another indexer for 1 debt line (A page 21, B page 21). Which one is right?",
+   "pages_A": [
+    21
+   ],
+   "pages_B": [
+    21
+   ],
+   "amount_A_brl": "1015726000",
+   "amount_B_brl": "1015726000",
+   "disagreements": [
+    "28142-debt_line-44fed3ed9178"
+   ]
+  },
+  {
+   "id": "28142-group-d0b467958d41",
+   "cd_cvm": 28142,
+   "company": "J&F S.A.",
+   "table": "covenant",
+   "kind": "different_value",
+   "question": "A and B give another metric for 2 covenants (A page 23, 24, B page 23, 24). Which one is right?",
+   "pages_A": [
+    23,
+    24
+   ],
+   "pages_B": [
+    23,
+    24
+   ],
+   "amount_A_brl": null,
+   "amount_B_brl": null,
+   "disagreements": [
+    "28142-covenant-d6f5a47b54ea",
+    "28142-covenant-2cbba5eb9f95"
+   ]
+  },
+  {
+   "id": "28142-group-c7ee29245094",
+   "cd_cvm": 28142,
+   "company": "J&F S.A.",
+   "table": "covenant",
+   "kind": "different_value",
+   "question": "A and B give another metric for 1 covenant (A page 23, B page 23). Which one is right?",
+   "pages_A": [
+    23
+   ],
+   "pages_B": [
+    23
+   ],
+   "amount_A_brl": null,
+   "amount_B_brl": null,
+   "disagreements": [
+    "28142-covenant-5e3037418ae3"
+   ]
+  },
+  {
+   "id": "28142-group-05bc398b2576",
+   "cd_cvm": 28142,
+   "company": "J&F S.A.",
+   "table": "covenant",
+   "kind": "different_value",
+   "question": "A and B give another metric for 1 covenant (A page 24, B page 24). Which one is right?",
+   "pages_A": [
+    24
+   ],
+   "pages_B": [
+    24
+   ],
+   "amount_A_brl": null,
+   "amount_B_brl": null,
+   "disagreements": [
+    "28142-covenant-94caa6b2eb44"
+   ]
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "28142-debt_line-22927059d3a5",
+   "group": "28142-group-6d969e2f058f",
+   "cd_cvm": 28142,
+   "company": "J&F S.A.",
+   "table": "debt_line",
+   "page": 21,
+   "kind": "different_value",
+   "fields": [
+    "indexer"
+   ],
+   "A": {
+    "index": 12,
+    "values": {
+     "amount": "9005000",
+     "indexer": "FIXED"
+    },
+    "item": {
+     "note": "The index column is a dash and only a rate in percent is printed. The text layer prints the name 'FINAME (3)' away from this row.",
+     "picture_only": false,
+     "page": 21,
+     "quote": "7,92% BRL - 2026 - 2029 1.305 207 7.700 7.700",
+     "instrument": "FINAME",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "FIXED",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.305",
+      "7.700"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 12,
+    "values": {
+     "amount": "9005000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "7,92% BRL - 2026 - 2029 1.305 207 7.700 7.700",
+     "instrument": "FINAME",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.305",
+      "7.700"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-440fa5e15215",
+   "group": "28142-group-f870391fdd79",
+   "cd_cvm": 28142,
+   "company": "J&F S.A.",
+   "table": "debt_line",
+   "page": 21,
+   "kind": "different_value",
+   "fields": [
+    "indexer"
+   ],
+   "A": {
+    "index": 20,
+    "values": {
+     "amount": "63417000",
+     "indexer": "FIXED"
+    },
+    "item": {
+     "note": "The index column is a dash and only a rate in percent is printed.",
+     "picture_only": false,
+     "page": 21,
+     "quote": "Custeio Pecuário 11,95% BRL - 2035 3.417 - 60.000 -",
+     "instrument": "Custeio Pecuário",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "FIXED",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "3.417",
+      "60.000"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 20,
+    "values": {
+     "amount": "63417000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "Custeio Pecuário 11,95% BRL - 2035 3.417 - 60.000 -",
+     "instrument": "Custeio Pecuário",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "3.417",
+      "60.000"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-f54b04866389",
+   "group": "28142-group-6d235a2d1205",
+   "cd_cvm": 28142,
+   "company": "J&F S.A.",
+   "table": "debt_line",
+   "page": 21,
+   "kind": "different_value",
+   "fields": [
+    "indexer"
+   ],
+   "A": {
+    "index": 26,
+    "values": {
+     "amount": "185438000",
+     "indexer": "FIXED"
+    },
+    "item": {
+     "note": "The index column is a dash and only a rate in percent is printed; the currency column prints BRL.",
+     "picture_only": false,
+     "page": 21,
+     "quote": "PPC Term Loan Revolving Credit Facility 3,50% BRL - - 185.438 - - -",
+     "instrument": "PPC Term Loan Revolving Credit Facility",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "FIXED",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "185.438"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 26,
+    "values": {
+     "amount": "185438000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "The page prints BRL with no indexer for this line.",
+     "picture_only": false,
+     "page": 21,
+     "quote": "PPC Term Loan Revolving Credit Facility 3,50% BRL - - 185.438 - - -",
+     "instrument": "PPC Term Loan Revolving Credit Facility",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "185.438"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-9893ebf0f670",
+   "group": "28142-group-a9c79aec6f68",
+   "cd_cvm": 28142,
+   "company": "J&F S.A.",
+   "table": "debt_line",
+   "page": 21,
+   "kind": "different_value",
+   "fields": [
+    "indexer"
+   ],
+   "A": {
+    "index": 27,
+    "values": {
+     "amount": "293000",
+     "indexer": "FIXED"
+    },
+    "item": {
+     "note": "The index column is a dash and only a rate in percent is printed.",
+     "picture_only": false,
+     "page": 21,
+     "quote": "FGI (4) 19,80% BRL - 2027 270 302 23 327",
+     "instrument": "FGI",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "FIXED",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "270",
+      "23"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 27,
+    "values": {
+     "amount": "293000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 21,
+     "quote": "FGI (4) 19,80% BRL - 2027 270 302 23 327",
+     "instrument": "FGI",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "270",
+      "23"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-debt_line-44fed3ed9178",
+   "group": "28142-group-a85334f9a230",
+   "cd_cvm": 28142,
+   "company": "J&F S.A.",
+   "table": "debt_line",
+   "page": 21,
+   "kind": "different_value",
+   "fields": [
+    "indexer"
+   ],
+   "A": {
+    "index": 28,
+    "values": {
+     "amount": "1015726000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "The row is below 'Em moeda nacional' and prints 'Diversos' for the currency and the index.",
+     "picture_only": false,
+     "page": 21,
+     "quote": "Outros 4,52% Diversos Diversos - 245.618 271.134 770.108 891.839",
+     "instrument": "Outros",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "245.618",
+      "770.108"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 28,
+    "values": {
+     "amount": "1015726000",
+     "indexer": "OTHER_FX"
+    },
+    "item": {
+     "note": "The page prints 'Diversos' for the currency and for the indexer, but the heading of the group is 'Em moeda nacional'.",
+     "picture_only": false,
+     "page": 21,
+     "quote": "Outros 4,52% Diversos Diversos - 245.618 271.134 770.108 891.839",
+     "instrument": "Outros",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER_FX",
+     "currency": null,
+     "swapped_to_cdi": false,
+     "amounts": [
+      "245.618",
+      "770.108"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "28142-covenant-d6f5a47b54ea",
+   "group": "28142-group-d0b467958d41",
+   "cd_cvm": 28142,
+   "company": "J&F S.A.",
+   "table": "covenant",
+   "page": 23,
+   "kind": "different_value",
+   "fields": [
+    "metric"
+   ],
+   "A": {
+    "index": 0,
+    "values": {
+     "metric": "ebitda_to_interest",
+     "comparator": ">=",
+     "threshold": "3 times"
+    },
+    "item": {
+     "note": "The page does not define the ratio; interest coverage is read as EBITDA over interest. The text layer mixes the cells, so the name of the debt was matched by its content. Page 26 says that the company complied with all the clauses.",
+     "picture_only": false,
+     "page": 23,
+     "quote": "O contrato de crédito também exige o cumprimento de um limite mínimo de índice de cobertura de juros 3,0:1,0",
+     "metric": "ebitda_to_interest",
+     "metric_as_written": "índice de cobertura de juros",
+     "comparator": ">=",
+     "threshold": "3,0",
+     "current_level": null,
+     "level_unit": "times",
+     "unit": null,
+     "unit_as_written": null,
+     "test_frequency": "not_stated",
+     "instrument": "Linha de Crédito Sênior Garantida",
+     "compliance_status": "complied"
+    }
+   },
+   "B": {
+    "index": 0,
+    "values": {
+     "metric": "other",
+     "comparator": ">=",
+     "threshold": "3 times"
+    },
+    "item": {
+     "note": "The page does not say what is over the interest, so the metric is other and not ebitda_to_interest.",
+     "picture_only": false,
+     "page": 23,
+     "quote": "cobertura de juros 3,0:1,0 (o Acordo de Manutenção Financeira). Os Emissores podem",
+     "metric": "other",
+     "metric_as_written": "índice de cobertura de juros",
+     "comparator": ">=",
+     "threshold": "3,0",
+     "current_level": null,
+     "level_unit": "times",
+     "unit": null,
+     "unit_as_written": null,
+     "test_frequency": "not_stated",
+     "instrument": "Linha de Crédito Sênior Garantida",
+     "compliance_status": "complied"
+    }
+   }
+  },
+  {
+   "id": "28142-covenant-5e3037418ae3",
+   "group": "28142-group-c7ee29245094",
+   "cd_cvm": 28142,
+   "company": "J&F S.A.",
+   "table": "covenant",
+   "page": 23,
+   "kind": "different_value",
+   "fields": [
+    "metric"
+   ],
+   "A": {
+    "index": 1,
+    "values": {
+     "metric": "ebitda_to_interest",
+     "comparator": ">=",
+     "threshold": "3.5 times"
+    },
+    "item": {
+     "note": "The page does not define the ratio; interest coverage is read as EBITDA over interest.",
+     "picture_only": false,
+     "page": 23,
+     "quote": "O crédito rotativo também exige o cumprimento de um índice mínimo de cobertura de juros de 3,50",
+     "metric": "ebitda_to_interest",
+     "metric_as_written": "índice mínimo de cobertura de juros",
+     "comparator": ">=",
+     "threshold": "3,50",
+     "current_level": null,
+     "level_unit": "times",
+     "unit": null,
+     "unit_as_written": null,
+     "test_frequency": "not_stated",
+     "instrument": "Linha de crédito PPC - Crédito rotativo",
+     "compliance_status": "complied"
+    }
+   },
+   "B": {
+    "index": 1,
+    "values": {
+     "metric": "other",
+     "comparator": ">=",
+     "threshold": "3.5 times"
+    },
+    "item": {
+     "note": "The page does not say what is over the interest, so the metric is other and not ebitda_to_interest.",
+     "picture_only": false,
+     "page": 23,
+     "quote": "juros de 3,50 (o Acordo de Manutenção Financeira). Os Mutuários poderão notificar a",
+     "metric": "other",
+     "metric_as_written": "índice mínimo de cobertura de juros",
+     "comparator": ">=",
+     "threshold": "3,50",
+     "current_level": null,
+     "level_unit": "times",
+     "unit": null,
+     "unit_as_written": null,
+     "test_frequency": "not_stated",
+     "instrument": "Linha de crédito PPC - Crédito rotativo",
+     "compliance_status": "complied"
+    }
+   }
+  },
+  {
+   "id": "28142-covenant-2cbba5eb9f95",
+   "group": "28142-group-d0b467958d41",
+   "cd_cvm": 28142,
+   "company": "J&F S.A.",
+   "table": "covenant",
+   "page": 24,
+   "kind": "different_value",
+   "fields": [
+    "metric"
+   ],
+   "A": {
+    "index": 2,
+    "values": {
+     "metric": "ebitda_to_interest",
+     "comparator": ">=",
+     "threshold": "3 times"
+    },
+    "item": {
+     "note": "The page does not define the ratio; interest coverage is read as EBITDA over interest. The text layer mixes the cells; 'RCF' was matched with the only revolving line of the page.",
+     "picture_only": false,
+     "page": 24,
+     "quote": "A RCF exige o cumprimento de um índice mínimo de cobertura de juros de 3,00:1,00 e o índice de alavancagem não deve exceder 3,00:1,00.",
+     "metric": "ebitda_to_interest",
+     "metric_as_written": "índice mínimo de cobertura de juros",
+     "comparator": ">=",
+     "threshold": "3,00",
+     "current_level": null,
+     "level_unit": "times",
+     "unit": null,
+     "unit_as_written": null,
+     "test_frequency": "not_stated",
+     "instrument": "Linha de crédito Moy Park Holdings (Europe) Limited - Crédito rotativo",
+     "compliance_status": "complied"
+    }
+   },
+   "B": {
+    "index": 2,
+    "values": {
+     "metric": "other",
+     "comparator": ">=",
+     "threshold": "3 times"
+    },
+    "item": {
+     "note": "The page does not say what is over the interest, so the metric is other and not ebitda_to_interest.",
+     "picture_only": false,
+     "page": 24,
+     "quote": "A RCF exige o cumprimento de um índice mínimo de cobertura de juros de 3,00:1,00 e o",
+     "metric": "other",
+     "metric_as_written": "índice mínimo de cobertura de juros",
+     "comparator": ">=",
+     "threshold": "3,00",
+     "current_level": null,
+     "level_unit": "times",
+     "unit": null,
+     "unit_as_written": null,
+     "test_frequency": "not_stated",
+     "instrument": "Linha de crédito Moy Park Holdings (Europe) Limited - Crédito rotativo",
+     "compliance_status": "complied"
+    }
+   }
+  },
+  {
+   "id": "28142-covenant-94caa6b2eb44",
+   "group": "28142-group-05bc398b2576",
+   "cd_cvm": 28142,
+   "company": "J&F S.A.",
+   "table": "covenant",
+   "page": 24,
+   "kind": "different_value",
+   "fields": [
+    "metric"
+   ],
+   "A": {
+    "index": 3,
+    "values": {
+     "metric": "net_debt_to_ebitda",
+     "comparator": "<=",
+     "threshold": "3 times"
+    },
+    "item": {
+     "note": "This sentence does not define the ratio; pages 25 and 49 use 'alavancagem' for net debt over EBITDA.",
+     "picture_only": false,
+     "page": 24,
+     "quote": "A RCF exige o cumprimento de um índice mínimo de cobertura de juros de 3,00:1,00 e o índice de alavancagem não deve exceder 3,00:1,00.",
+     "metric": "net_debt_to_ebitda",
+     "metric_as_written": "índice de alavancagem",
+     "comparator": "<=",
+     "threshold": "3,00",
+     "current_level": null,
+     "level_unit": "times",
+     "unit": null,
+     "unit_as_written": null,
+     "test_frequency": "not_stated",
+     "instrument": "Linha de crédito Moy Park Holdings (Europe) Limited - Crédito rotativo",
+     "compliance_status": "complied"
+    }
+   },
+   "B": {
+    "index": 3,
+    "values": {
+     "metric": "other",
+     "comparator": "<=",
+     "threshold": "3 times"
+    },
+    "item": {
+     "note": "The page does not define this ratio, so the metric is other.",
+     "picture_only": false,
+     "page": 24,
+     "quote": "índice de alavancagem não deve exceder 3,00:1,00.",
+     "metric": "other",
+     "metric_as_written": "índice de alavancagem",
+     "comparator": "<=",
+     "threshold": "3,00",
+     "current_level": null,
+     "level_unit": "times",
+     "unit": null,
+     "unit_as_written": null,
+     "test_frequency": "not_stated",
+     "instrument": "Linha de crédito Moy Park Holdings (Europe) Limited - Crédito rotativo",
+     "compliance_status": "complied"
+    }
+   }
+  }
+ ],
+ "small_differences": [
+  {
+   "id": "28142-debt_line-44fed3ed9178",
+   "table": "debt_line",
+   "field": "currency",
+   "A": "BRL",
+   "B": null
+  },
+  {
+   "id": "28142-covenant-ef2f25e116a6",
+   "table": "covenant",
+   "field": "metric_as_written",
+   "A": "Dívida líquida(1) / EBITDA Ajustado(2)",
+   "B": "Dívida líquida / EBITDA Ajustado"
+  },
+  {
+   "id": "28142-covenant-ef2f25e116a6",
+   "table": "covenant",
+   "field": "instrument",
+   "A": "A controlada Eldorado (the text layer does not tie the clause to 1 debt)",
+   "B": "CRA - Certificado de recebíveis do agronegócio Debêntures BOND"
+  }
+ ]
+}

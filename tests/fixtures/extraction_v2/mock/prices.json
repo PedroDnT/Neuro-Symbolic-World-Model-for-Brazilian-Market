@@ -1,0 +1,22 @@
+{
+ "source": "invented",
+ "data": [
+  {
+   "id": "invented/model-1",
+   "pricing": {
+    "prompt": "0.0000003",
+    "completion": "0.0000012"
+   },
+   "supported_parameters": [
+    "max_tokens",
+    "structured_outputs"
+   ],
+   "architecture": {
+    "input_modalities": [
+     "text",
+     "image"
+    ]
+   }
+  }
+ ]
+}

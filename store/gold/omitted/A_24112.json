@@ -1,0 +1,23 @@
+[
+ {
+  "table": "covenants",
+  "page": 32,
+  "quote": "DIP Quinzenal Liquidez superior a US$90 milhões a cada quinzena, a partir de 13 de junho \nde 2025. Atingido",
+  "why": "Rule 24: the limit is in a foreign currency.",
+  "item": {
+   "page": 32,
+   "quote": "DIP Quinzenal Liquidez superior a US$90 milhões a cada quinzena, a partir de 13 de junho \nde 2025. Atingido",
+   "metric": "other",
+   "metric_as_written": "Liquidez",
+   "comparator": ">",
+   "threshold": "90",
+   "current_level": null,
+   "level_unit": "reais",
+   "unit": "million",
+   "unit_as_written": "milhões",
+   "test_frequency": "other",
+   "instrument": "DIP",
+   "compliance_status": "complied"
+  }
+ }
+]

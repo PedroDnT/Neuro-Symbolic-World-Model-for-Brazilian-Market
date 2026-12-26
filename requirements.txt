@@ -26,3 +26,12 @@ ipykernel==7.4.0
 # FIDC contagion test (docs/FIDC_CONTAGION.md).
 lightgbm==4.7.0
 scikit-learn==1.9.1
+
+# Round 1 warehouse (docs/waves/specs/F2.md).
+duckdb==1.5.6
+
+# XML of the CVM filing packages, untrusted input (src/pages/packages.py).
+defusedxml==0.7.1
+
+# HTTP layer of the openai SDK, imported by src/extraction_v2/client.py.
+httpx2==2.18.2

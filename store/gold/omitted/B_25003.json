@@ -1,0 +1,44 @@
+[
+ {
+  "table": "debt_lines",
+  "page": 42,
+  "quote": "de 180 dias. O saldo a pagar apresentado no balanço em 31 de dezembro de 2025 é de R$ 1.233.019 (R$",
+  "why": "Note 16 'Floor plan' (inventory credit of vehicle makers): only a sentence gives the balance, with no line in a table, and it is outside note 17 (rule 11).",
+  "item": {
+   "page": 42,
+   "quote": "de 180 dias. O saldo a pagar apresentado no balanço em 31 de dezembro de 2025 é de R$ 1.233.019 (R$",
+   "instrument": "Floor plan",
+   "lender": null,
+   "stated_rate": "100% do CDI mais juros de até 0,5% ao mês",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "1.233.019"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "table": "debt_lines",
+  "page": 45,
+  "quote": "Risco sacado no encerramento do exercício 17.897 32.860",
+  "why": "Note 18 'Risco sacado a pagar': supplier finance, outside the note of loans, financing and debentures and its total.",
+  "item": {
+   "page": 45,
+   "quote": "Risco sacado no encerramento do exercício 17.897 32.860",
+   "instrument": "Risco sacado",
+   "lender": null,
+   "stated_rate": null,
+   "indexer": "EUR",
+   "currency": "EUR",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "17.897"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ }
+]

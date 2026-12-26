@@ -1,0 +1,3313 @@
+{
+ "A_sha256": "68ddc2cbec7f4a928bfee1d830f9925e6f144d7f52a7a73e3a2265e2314eff41",
+ "B_sha256": "d263c0bb6a410aa8de466ded840052d081ad0584f77de3b727880d716e2712a0",
+ "cd_cvm": 24821,
+ "company": "REDE D'OR SÃO LUIZ S.A.",
+ "id_doc": 154910,
+ "agreed": [
+  {
+   "id": "24821-debt_line-dd6f46b9d35b",
+   "table": "debt_line",
+   "A": {
+    "index": 0,
+    "values": {
+     "amount": "333372000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": "The table of note 13 (pages 97 and 98) is the only one with a balance by line. Footnote (a) of page 99 says that these debts are swapped to a rate linked to CDI, so every line marked (a) is swapped_to_cdi true.",
+     "picture_only": false,
+     "page": 97,
+     "quote": "Citibank III (a) SOFR 0,99% US$ 304.158 abr/23 abr/27 Anual n/a 333.372 371.948 299.144 333.372 371.948 299.144",
+     "instrument": null,
+     "lender": "Citibank",
+     "stated_rate": "SOFR 0,99%",
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "333.372"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 0,
+    "values": {
+     "amount": "333372000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": "The table of note 13 (pages 97 and 98) is the only one with the balance of each line. Its line Outros (PRE/IPCA, 972) is left out because the check refuses OTHER for it. The mark (a) means a hedge to a floating rate linked to CDI (page 99).",
+     "picture_only": false,
+     "page": 97,
+     "quote": "Citibank III (a) SOFR 0,99% US$ 304.158 abr/23 abr/27 Anual n/a 333.372 371.948 299.144 333.372 371.948 299.144",
+     "instrument": "Citibank III",
+     "lender": "Citibank",
+     "stated_rate": "SOFR 0,99%",
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "333.372"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-6e0a4742ae73",
+   "table": "debt_line",
+   "A": {
+    "index": 1,
+    "values": {
+     "amount": "862383000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": "Footnotes (b) and (d): swapped to a fixed rate in reais, not to CDI.",
+     "picture_only": false,
+     "page": 97,
+     "quote": "BofA III (b) / (d) PRE 4,93% US$ 900.000 jan/25 fev/28 Bullet n/a - - - 862.383 - -",
+     "instrument": null,
+     "lender": "BofA",
+     "stated_rate": "PRE 4,93%",
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "862.383"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 1,
+    "values": {
+     "amount": "862383000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": "The mark (b)/(d) means a hedge to a fixed rate in reais, not to CDI.",
+     "picture_only": false,
+     "page": 97,
+     "quote": "BofA III (b) / (d) PRE 4,93% US$ 900.000 jan/25 fev/28 Bullet n/a - - - 862.383 - -",
+     "instrument": "BofA III",
+     "lender": "BofA",
+     "stated_rate": "PRE 4,93%",
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "862.383"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-8c291d4b94a2",
+   "table": "debt_line",
+   "A": {
+    "index": 2,
+    "values": {
+     "amount": "86763000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "CCB Bank of China 100% do DI 1,20% R$ 85.000 mai/20 mai/26 Bullet n/a 86.763 86.096 86.492 86.763 86.096 86.492",
+     "instrument": "CCB",
+     "lender": "Bank of China",
+     "stated_rate": "100% do DI 1,20%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "86.763"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 2,
+    "values": {
+     "amount": "86763000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "CCB Bank of China 100% do DI 1,20% R$ 85.000 mai/20 mai/26 Bullet n/a 86.763 86.096 86.492 86.763 86.096 86.492",
+     "instrument": "CCB Bank of China",
+     "lender": "Bank of China",
+     "stated_rate": "100% do DI 1,20%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "86.763"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-a955191d83aa",
+   "table": "debt_line",
+   "A": {
+    "index": 50,
+    "values": {
+     "amount": "972000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "The line prints 2 indexers, PRE and IPCA.",
+     "picture_only": false,
+     "page": 97,
+     "quote": "Outros (f) PRE/IPCA - R$ n/a n/a mar/28 Mensal Fiança - - - 972 30.809 3.577",
+     "instrument": "Outros",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "972"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 50,
+    "values": {
+     "amount": "972000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "The line prints 2 indexers, PRE/IPCA, so the indexer is OTHER.",
+     "picture_only": false,
+     "page": 97,
+     "quote": "Outros (f) PRE/IPCA - R$ n/a n/a mar/28 Mensal Fiança - - - 972 30.809 3.577",
+     "instrument": "Outros",
+     "lender": null,
+     "stated_rate": "PRE/IPCA",
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "972"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-1ed67bd92fb0",
+   "table": "debt_line",
+   "A": {
+    "index": 3,
+    "values": {
+     "amount": "1112251000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 5ª emissão - Esperança 100% do DI 1,35% R$ 1.100.000 dez/24 nov/34 Bullet n/a - - - 1.112.251 1.105.033 -",
+     "instrument": "Debêntures - 5ª emissão - Esperança",
+     "lender": null,
+     "stated_rate": "100% do DI 1,35%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.112.251"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 3,
+    "values": {
+     "amount": "1112251000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 5ª emissão - Esperança 100% do DI 1,35% R$ 1.100.000 dez/24 nov/34 Bullet n/a - - - 1.112.251 1.105.033 -",
+     "instrument": "Debêntures - 5ª emissão - Esperança",
+     "lender": null,
+     "stated_rate": "100% do DI 1,35%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.112.251"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-9d08c033cfca",
+   "table": "debt_line",
+   "A": {
+    "index": 4,
+    "values": {
+     "amount": "33397000",
+     "indexer": "FIXED"
+    },
+    "item": {
+     "note": "The parent-company column prints 1.617.996; the consolidated one prints 33.397.",
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 10ª emissão (a) PRE 11,82% R$ 1.628.100 jan/18 jan/28 Bullet n/a 1.617.996 1.476.975 1.723.193 33.397 33.397 33.407",
+     "instrument": "Debêntures - 10ª emissão",
+     "lender": null,
+     "stated_rate": "PRE 11,82%",
+     "indexer": "FIXED",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "33.397"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 4,
+    "values": {
+     "amount": "33397000",
+     "indexer": "FIXED"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 10ª emissão (a) PRE 11,82% R$ 1.628.100 jan/18 jan/28 Bullet n/a 1.617.996 1.476.975 1.723.193 33.397 33.397 33.407",
+     "instrument": "Debêntures - 10ª emissão",
+     "lender": null,
+     "stated_rate": "PRE 11,82%",
+     "indexer": "FIXED",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "33.397"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-0e4b495c09dd",
+   "table": "debt_line",
+   "A": {
+    "index": 5,
+    "values": {
+     "amount": "945391000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Nota Comercial (b) / (g) 104,52% do DI - R$ 900.000 ago/25 set/28 Bullet Aplic. Financeira - - - 945.391 - -",
+     "instrument": "Nota Comercial",
+     "lender": null,
+     "stated_rate": "104,52% do DI",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "945.391"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 5,
+    "values": {
+     "amount": "945391000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Nota Comercial (b) / (g) 104,52% do DI - R$ 900.000 ago/25 set/28 Bullet Aplic. Financeira - - - 945.391 - -",
+     "instrument": "Nota Comercial",
+     "lender": null,
+     "stated_rate": "104,52% do DI",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "945.391"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-50866ddd547f",
+   "table": "debt_line",
+   "A": {
+    "index": 6,
+    "values": {
+     "amount": "128369000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 14ª emissão (b) 106% do DI - R$ 500.000 out/18 out/26 Anual Imóvel 128.369 254.145 380.509 128.369 254.145 380.509",
+     "instrument": "Debêntures - 14ª emissão",
+     "lender": null,
+     "stated_rate": "106% do DI",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "128.369"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 6,
+    "values": {
+     "amount": "128369000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 14ª emissão (b) 106% do DI - R$ 500.000 out/18 out/26 Anual Imóvel 128.369 254.145 380.509 128.369 254.145 380.509",
+     "instrument": "Debêntures - 14ª emissão",
+     "lender": null,
+     "stated_rate": "106% do DI",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "128.369"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-8d03d2e15e69",
+   "table": "debt_line",
+   "A": {
+    "index": 7,
+    "values": {
+     "amount": "999530000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 17ª emissão 3ª série (b) 100% do DI 0,79% R$ 1.000.000 jun/19 jun/29 Anual n/a 999.530 998.592 995.788 999.530 998.592 995.788",
+     "instrument": "Debêntures - 17ª emissão 3ª série",
+     "lender": null,
+     "stated_rate": "100% do DI 0,79%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "999.530"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 7,
+    "values": {
+     "amount": "999530000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 17ª emissão 3ª série (b) 100% do DI 0,79% R$ 1.000.000 jun/19 jun/29 Anual n/a 999.530 998.592 995.788 999.530 998.592 995.788",
+     "instrument": "Debêntures - 17ª emissão 3ª série",
+     "lender": null,
+     "stated_rate": "100% do DI 0,79%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "999.530"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-415dfa353aad",
+   "table": "debt_line",
+   "A": {
+    "index": 8,
+    "values": {
+     "amount": "2639343000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 19ª emissão 2ª série 100% do DI 1,90% R$ 2.500.000 ago/21 ago/31 Anual n/a 2.639.343 2.602.930 2.605.127 2.639.343 2.602.930 2.605.127",
+     "instrument": "Debêntures - 19ª emissão 2ª série",
+     "lender": null,
+     "stated_rate": "100% do DI 1,90%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.639.343"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 8,
+    "values": {
+     "amount": "2639343000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 19ª emissão 2ª série 100% do DI 1,90% R$ 2.500.000 ago/21 ago/31 Anual n/a 2.639.343 2.602.930 2.605.127 2.639.343 2.602.930 2.605.127",
+     "instrument": "Debêntures - 19ª emissão 2ª série",
+     "lender": null,
+     "stated_rate": "100% do DI 1,90%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.639.343"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-259f54537796",
+   "table": "debt_line",
+   "A": {
+    "index": 9,
+    "values": {
+     "amount": "1583606000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 19ª emissão 3ª série 100% do DI 1,90% R$ 1.500.000 set/21 ago/31 Anual n/a 1.583.606 1.561.758 1.563.076 1.583.606 1.561.758 1.563.076",
+     "instrument": "Debêntures - 19ª emissão 3ª série",
+     "lender": null,
+     "stated_rate": "100% do DI 1,90%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.583.606"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 9,
+    "values": {
+     "amount": "1583606000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 19ª emissão 3ª série 100% do DI 1,90% R$ 1.500.000 set/21 ago/31 Anual n/a 1.583.606 1.561.758 1.563.076 1.583.606 1.561.758 1.563.076",
+     "instrument": "Debêntures - 19ª emissão 3ª série",
+     "lender": null,
+     "stated_rate": "100% do DI 1,90%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.583.606"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-bc9a29b569f4",
+   "table": "debt_line",
+   "A": {
+    "index": 10,
+    "values": {
+     "amount": "862683000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 23ª emissão 2ª série 100% do DI 1,90% R$ 850.000 mai/22 mai/32 Anual n/a 862.683 858.913 857.449 862.683 858.913 857.449",
+     "instrument": "Debêntures - 23ª emissão 2ª série",
+     "lender": null,
+     "stated_rate": "100% do DI 1,90%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "862.683"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 10,
+    "values": {
+     "amount": "862683000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 23ª emissão 2ª série 100% do DI 1,90% R$ 850.000 mai/22 mai/32 Anual n/a 862.683 858.913 857.449 862.683 858.913 857.449",
+     "instrument": "Debêntures - 23ª emissão 2ª série",
+     "lender": null,
+     "stated_rate": "100% do DI 1,90%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "862.683"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-d0c76ec8219e",
+   "table": "debt_line",
+   "A": {
+    "index": 11,
+    "values": {
+     "amount": "634326000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 23ª emissão 3ª série 100% do DI 1,90% R$ 625.000 mai/22 mai/32 Anual n/a 634.326 631.554 630.477 634.326 631.554 630.477",
+     "instrument": "Debêntures - 23ª emissão 3ª série",
+     "lender": null,
+     "stated_rate": "100% do DI 1,90%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "634.326"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 11,
+    "values": {
+     "amount": "634326000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 23ª emissão 3ª série 100% do DI 1,90% R$ 625.000 mai/22 mai/32 Anual n/a 634.326 631.554 630.477 634.326 631.554 630.477",
+     "instrument": "Debêntures - 23ª emissão 3ª série",
+     "lender": null,
+     "stated_rate": "100% do DI 1,90%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "634.326"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-6456cc12667a",
+   "table": "debt_line",
+   "A": {
+    "index": 12,
+    "values": {
+     "amount": "463432000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 25ª emissão 1ª série 100% do DI 2,00% R$ 450.000 out/22 out/32 Bullet n/a 463.432 459.870 459.220 463.432 459.870 459.220",
+     "instrument": "Debêntures - 25ª emissão 1ª série",
+     "lender": null,
+     "stated_rate": "100% do DI 2,00%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "463.432"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 12,
+    "values": {
+     "amount": "463432000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 25ª emissão 1ª série 100% do DI 2,00% R$ 450.000 out/22 out/32 Bullet n/a 463.432 459.870 459.220 463.432 459.870 459.220",
+     "instrument": "Debêntures - 25ª emissão 1ª série",
+     "lender": null,
+     "stated_rate": "100% do DI 2,00%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "463.432"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-eb25e2068f1d",
+   "table": "debt_line",
+   "A": {
+    "index": 13,
+    "values": {
+     "amount": "154461000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 25ª emissão 2ª série 100% do DI 1,95% R$ 150.000 out/22 out/32 Anual n/a 154.461 153.274 153.058 154.461 153.274 153.058",
+     "instrument": "Debêntures - 25ª emissão 2ª série",
+     "lender": null,
+     "stated_rate": "100% do DI 1,95%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "154.461"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 13,
+    "values": {
+     "amount": "154461000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 25ª emissão 2ª série 100% do DI 1,95% R$ 150.000 out/22 out/32 Anual n/a 154.461 153.274 153.058 154.461 153.274 153.058",
+     "instrument": "Debêntures - 25ª emissão 2ª série",
+     "lender": null,
+     "stated_rate": "100% do DI 1,95%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "154.461"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-4d6582199e06",
+   "table": "debt_line",
+   "A": {
+    "index": 14,
+    "values": {
+     "amount": "1160469000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 27ª emissão 100% do DI 1,70% R$ 1.100.000 fev/23 fev/30 Anual n/a 1.160.469 1.144.468 1.145.537 1.160.469 1.144.468 1.145.537",
+     "instrument": "Debêntures - 27ª emissão",
+     "lender": null,
+     "stated_rate": "100% do DI 1,70%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.160.469"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 14,
+    "values": {
+     "amount": "1160469000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 27ª emissão 100% do DI 1,70% R$ 1.100.000 fev/23 fev/30 Anual n/a 1.160.469 1.144.468 1.145.537 1.160.469 1.144.468 1.145.537",
+     "instrument": "Debêntures - 27ª emissão",
+     "lender": null,
+     "stated_rate": "100% do DI 1,70%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.160.469"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-38f8e590dc86",
+   "table": "debt_line",
+   "A": {
+    "index": 15,
+    "values": {
+     "amount": "1069311000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 29ª emissão 100% do DI 2,25% R$ 1.000.000 ago/23 jul/31 Anual n/a 1.069.311 1.051.540 1.050.067 1.069.311 1.051.540 1.050.067",
+     "instrument": "Debêntures - 29ª emissão",
+     "lender": null,
+     "stated_rate": "100% do DI 2,25%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.069.311"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 15,
+    "values": {
+     "amount": "1069311000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 29ª emissão 100% do DI 2,25% R$ 1.000.000 ago/23 jul/31 Anual n/a 1.069.311 1.051.540 1.050.067 1.069.311 1.051.540 1.050.067",
+     "instrument": "Debêntures - 29ª emissão",
+     "lender": null,
+     "stated_rate": "100% do DI 2,25%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.069.311"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-68bb9bec796b",
+   "table": "debt_line",
+   "A": {
+    "index": 16,
+    "values": {
+     "amount": "2039426000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 33ª emissão 100% do DI 1,70% R$ 2.000.000 mai/24 mai/34 Bullet n/a 2.039.426 2.028.319 - 2.039.426 2.028.319 -",
+     "instrument": "Debêntures - 33ª emissão",
+     "lender": null,
+     "stated_rate": "100% do DI 1,70%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.039.426"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 16,
+    "values": {
+     "amount": "2039426000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 33ª emissão 100% do DI 1,70% R$ 2.000.000 mai/24 mai/34 Bullet n/a 2.039.426 2.028.319 - 2.039.426 2.028.319 -",
+     "instrument": "Debêntures - 33ª emissão",
+     "lender": null,
+     "stated_rate": "100% do DI 1,70%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.039.426"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-2226cef3a105",
+   "table": "debt_line",
+   "A": {
+    "index": 17,
+    "values": {
+     "amount": "2860228000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 34ª emissão 1ª série 100% do DI 0,65% R$ 2.750.000 out/24 set/27 Bullet n/a 2.860.228 2.804.995 - 2.860.228 2.804.995 -",
+     "instrument": "Debêntures - 34ª emissão 1ª série",
+     "lender": null,
+     "stated_rate": "100% do DI 0,65%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.860.228"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 17,
+    "values": {
+     "amount": "2860228000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 34ª emissão 1ª série 100% do DI 0,65% R$ 2.750.000 out/24 set/27 Bullet n/a 2.860.228 2.804.995 - 2.860.228 2.804.995 -",
+     "instrument": "Debêntures - 34ª emissão 1ª série",
+     "lender": null,
+     "stated_rate": "100% do DI 0,65%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.860.228"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-ac1e1368c5cc",
+   "table": "debt_line",
+   "A": {
+    "index": 18,
+    "values": {
+     "amount": "1562197000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 34ª emissão 2ª série 100% do DI 1,10% R$ 1.500.000 out/24 set/31 Bullet n/a 1.562.197 1.531.460 - 1.562.197 1.531.460 -",
+     "instrument": "Debêntures - 34ª emissão 2ª série",
+     "lender": null,
+     "stated_rate": "100% do DI 1,10%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.562.197"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 18,
+    "values": {
+     "amount": "1562197000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 34ª emissão 2ª série 100% do DI 1,10% R$ 1.500.000 out/24 set/31 Bullet n/a 1.562.197 1.531.460 - 1.562.197 1.531.460 -",
+     "instrument": "Debêntures - 34ª emissão 2ª série",
+     "lender": null,
+     "stated_rate": "100% do DI 1,10%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.562.197"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-2702ee1ff07b",
+   "table": "debt_line",
+   "A": {
+    "index": 19,
+    "values": {
+     "amount": "1719428000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 34ª emissão 3ª série 100% do DI 1,30% R$ 1.650.000 out/24 set/34 Bullet n/a 1.719.428 1.685.320 - 1.719.428 1.685.320 -",
+     "instrument": "Debêntures - 34ª emissão 3ª série",
+     "lender": null,
+     "stated_rate": "100% do DI 1,30%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.719.428"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 19,
+    "values": {
+     "amount": "1719428000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 34ª emissão 3ª série 100% do DI 1,30% R$ 1.650.000 out/24 set/34 Bullet n/a 1.719.428 1.685.320 - 1.719.428 1.685.320 -",
+     "instrument": "Debêntures - 34ª emissão 3ª série",
+     "lender": null,
+     "stated_rate": "100% do DI 1,30%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.719.428"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-c30dffb52398",
+   "table": "debt_line",
+   "A": {
+    "index": 20,
+    "values": {
+     "amount": "1004258000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 35ª emissão (e) 100% do DI 0,90% R$ 1.000.000 jun/25 jun/33 Anual n/a 1.004.258 - - 1.004.258 - -",
+     "instrument": "Debêntures - 35ª emissão",
+     "lender": null,
+     "stated_rate": "100% do DI 0,90%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.004.258"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 20,
+    "values": {
+     "amount": "1004258000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 35ª emissão (e) 100% do DI 0,90% R$ 1.000.000 jun/25 jun/33 Anual n/a 1.004.258 - - 1.004.258 - -",
+     "instrument": "Debêntures - 35ª emissão",
+     "lender": null,
+     "stated_rate": "100% do DI 0,90%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.004.258"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-631ba29f7c16",
+   "table": "debt_line",
+   "A": {
+    "index": 21,
+    "values": {
+     "amount": "1213785000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 36ª emissão 1ª Série (h) 100% do DI 1,00% R$ 1.155.520 ago/25 ago/32 Bullet n/a 1.213.785 - - 1.213.785 - -",
+     "instrument": "Debêntures - 36ª emissão 1ª Série",
+     "lender": null,
+     "stated_rate": "100% do DI 1,00%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.213.785"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 21,
+    "values": {
+     "amount": "1213785000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 36ª emissão 1ª Série (h) 100% do DI 1,00% R$ 1.155.520 ago/25 ago/32 Bullet n/a 1.213.785 - - 1.213.785 - -",
+     "instrument": "Debêntures - 36ª emissão 1ª Série",
+     "lender": null,
+     "stated_rate": "100% do DI 1,00%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.213.785"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-c589269ae207",
+   "table": "debt_line",
+   "A": {
+    "index": 22,
+    "values": {
+     "amount": "558511000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 36ª emissão 2ª Série (h) 100% do DI 1,15% R$ 531.419 ago/25 ago/35 Anual n/a 558.511 - - 558.511 - -",
+     "instrument": "Debêntures - 36ª emissão 2ª Série",
+     "lender": null,
+     "stated_rate": "100% do DI 1,15%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "558.511"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 22,
+    "values": {
+     "amount": "558511000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 36ª emissão 2ª Série (h) 100% do DI 1,15% R$ 531.419 ago/25 ago/35 Anual n/a 558.511 - - 558.511 - -",
+     "instrument": "Debêntures - 36ª emissão 2ª Série",
+     "lender": null,
+     "stated_rate": "100% do DI 1,15%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "558.511"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-8053819b1693",
+   "table": "debt_line",
+   "A": {
+    "index": 23,
+    "values": {
+     "amount": "587800000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 36ª emissão 3ª Série(h) 100% do DI 1,55% R$ 558.500 ago/25 ago/40 Anual n/a 587.800 - - 587.800 - -",
+     "instrument": "Debêntures - 36ª emissão 3ª Série",
+     "lender": null,
+     "stated_rate": "100% do DI 1,55%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "587.800"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 23,
+    "values": {
+     "amount": "587800000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 36ª emissão 3ª Série(h) 100% do DI 1,55% R$ 558.500 ago/25 ago/40 Anual n/a 587.800 - - 587.800 - -",
+     "instrument": "Debêntures - 36ª emissão 3ª Série",
+     "lender": null,
+     "stated_rate": "100% do DI 1,55%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "587.800"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-1c7967301a11",
+   "table": "debt_line",
+   "A": {
+    "index": 24,
+    "values": {
+     "amount": "3542755000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 38ª emissão (n) 100% do DI 1,15% R$ 3.500.000 nov/25 nov/35 Anual n/a 3.542.755 - - 3.542.755 - -",
+     "instrument": "Debêntures - 38ª emissão",
+     "lender": null,
+     "stated_rate": "100% do DI 1,15%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "3.542.755"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 24,
+    "values": {
+     "amount": "3542755000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures - 38ª emissão (n) 100% do DI 1,15% R$ 3.500.000 nov/25 nov/35 Anual n/a 3.542.755 - - 3.542.755 - -",
+     "instrument": "Debêntures - 38ª emissão",
+     "lender": null,
+     "stated_rate": "100% do DI 1,15%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "3.542.755"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-c48adfe7eae6",
+   "table": "debt_line",
+   "A": {
+    "index": 25,
+    "values": {
+     "amount": "1013502000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures (Cia Saúde) - 1ª emissão (o) 100% do DI 1,10% R$ 1.000.000 nov/25 nov/33 Anual n/a - - - 1.013.502 - -",
+     "instrument": "Debêntures (Cia Saúde) - 1ª emissão",
+     "lender": null,
+     "stated_rate": "100% do DI 1,10%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.013.502"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 25,
+    "values": {
+     "amount": "1013502000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Debêntures (Cia Saúde) - 1ª emissão (o) 100% do DI 1,10% R$ 1.000.000 nov/25 nov/33 Anual n/a - - - 1.013.502 - -",
+     "instrument": "Debêntures (Cia Saúde) - 1ª emissão",
+     "lender": null,
+     "stated_rate": "100% do DI 1,10%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.013.502"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-501c4eaad769",
+   "table": "debt_line",
+   "A": {
+    "index": 26,
+    "values": {
+     "amount": "2717636000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Senior Notes I (a) PRE 4,95% US$ 1.596.400 jan/18 jan/28 Bullet n/a - - - 2.717.636 2.900.649 2.361.259",
+     "instrument": "Senior Notes I",
+     "lender": null,
+     "stated_rate": "PRE 4,95%",
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "2.717.636"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 26,
+    "values": {
+     "amount": "2717636000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Senior Notes I (a) PRE 4,95% US$ 1.596.400 jan/18 jan/28 Bullet n/a - - - 2.717.636 2.900.649 2.361.259",
+     "instrument": "Senior Notes I",
+     "lender": null,
+     "stated_rate": "PRE 4,95%",
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "2.717.636"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-542309ae7d49",
+   "table": "debt_line",
+   "A": {
+    "index": 27,
+    "values": {
+     "amount": "3660862000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Senior Notes II (a) PRE 4,50% US$ 5.062.504 jan/20 jan/30 Bullet n/a - - - 3.660.862 3.745.843 3.188.554",
+     "instrument": "Senior Notes II",
+     "lender": null,
+     "stated_rate": "PRE 4,50%",
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "3.660.862"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 27,
+    "values": {
+     "amount": "3660862000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 97,
+     "quote": "Senior Notes II (a) PRE 4,50% US$ 5.062.504 jan/20 jan/30 Bullet n/a - - - 3.660.862 3.745.843 3.188.554",
+     "instrument": "Senior Notes II",
+     "lender": null,
+     "stated_rate": "PRE 4,50%",
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "3.660.862"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-91d903225450",
+   "table": "debt_line",
+   "A": {
+    "index": 28,
+    "values": {
+     "amount": "2794721000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": "Footnote (a) says swapped to a rate linked to CDI; footnote (i) names a first swap to a fixed rate in reais of 15,40%.",
+     "picture_only": false,
+     "page": 97,
+     "quote": "Senior Notes III (a) / (i) PRE 6,45% US$ 2.740.100 set/25 set/35 Bullet n/a - - - 2.794.721 - -",
+     "instrument": "Senior Notes III",
+     "lender": null,
+     "stated_rate": "PRE 6,45%",
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "2.794.721"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 28,
+    "values": {
+     "amount": "2794721000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": "Footnote (a) says a hedge to CDI, and footnote (i) says a hedge to a fixed rate of 15,40% in reais, so swapped_to_cdi is not certain.",
+     "picture_only": false,
+     "page": 97,
+     "quote": "Senior Notes III (a) / (i) PRE 6,45% US$ 2.740.100 set/25 set/35 Bullet n/a - - - 2.794.721 - -",
+     "instrument": "Senior Notes III",
+     "lender": null,
+     "stated_rate": "PRE 6,45%",
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "2.794.721"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-b86d0829a6e2",
+   "table": "debt_line",
+   "A": {
+    "index": 29,
+    "values": {
+     "amount": "43894000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "Certificados de Recebíveis Imobiliários (CRI) - 4ª emissão 2ª série IPCA 3,93% R$ 30.100 fev/19 fev/26 Bullet n/a 43.894 41.233 39.406 43.894 41.233 39.406",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 4ª emissão 2ª série",
+     "lender": null,
+     "stated_rate": "IPCA 3,93%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "43.894"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 29,
+    "values": {
+     "amount": "43894000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "emissão 2ª série IPCA 3,93% R$ 30.100 fev/19 fev/26 Bullet n/a 43.894 41.233 39.406 43.894 41.233 39.406",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 4ª emissão 2ª série",
+     "lender": null,
+     "stated_rate": "IPCA 3,93%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "43.894"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-e618a5f0ec90",
+   "table": "debt_line",
+   "A": {
+    "index": 30,
+    "values": {
+     "amount": "755728000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "Certificados de Recebíveis Imobiliários (CRI) - 5ª emissão IPCA 3,45% R$ 538.328 set/19 ago/29 Anual n/a 755.728 721.601 689.664 755.728 721.601 689.664",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 5ª emissão",
+     "lender": null,
+     "stated_rate": "IPCA 3,45%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "755.728"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 30,
+    "values": {
+     "amount": "755728000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "emissão IPCA 3,45% R$ 538.328 set/19 ago/29 Anual n/a 755.728 721.601 689.664 755.728 721.601 689.664",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 5ª emissão",
+     "lender": null,
+     "stated_rate": "IPCA 3,45%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "755.728"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-078f03f2baf6",
+   "table": "debt_line",
+   "A": {
+    "index": 31,
+    "values": {
+     "amount": "1368340000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "Certificados de Recebíveis Imobiliários (CRI) - 6ª emissão (a) IPCA 4,93% R$ 1.500.000 mai/21 mai/36 Anual n/a 1.368.340 1.251.080 1.498.027 1.368.340 1.251.080 1.498.027",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 6ª emissão",
+     "lender": null,
+     "stated_rate": "IPCA 4,93%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "1.368.340"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 31,
+    "values": {
+     "amount": "1368340000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "emissão (a) IPCA 4,93% R$ 1.500.000 mai/21 mai/36 Anual n/a 1.368.340 1.251.080 1.498.027 1.368.340 1.251.080 1.498.027",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 6ª emissão",
+     "lender": null,
+     "stated_rate": "IPCA 4,93%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "1.368.340"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-cc69cbeeae70",
+   "table": "debt_line",
+   "A": {
+    "index": 32,
+    "values": {
+     "amount": "421157000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "Certificados de Recebíveis Imobiliários (CRI) - 7ª emissão 1ª série (a) IPCA 5,58% R$ 400.000 dez/21 dez/31 Anual n/a 421.157 391.767 432.387 421.157 391.767 432.387",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 7ª emissão 1ª série",
+     "lender": null,
+     "stated_rate": "IPCA 5,58%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "421.157"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 32,
+    "values": {
+     "amount": "421157000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "emissão 1ª série (a) IPCA 5,58% R$ 400.000 dez/21 dez/31 Anual n/a 421.157 391.767 432.387 421.157 391.767 432.387",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 7ª emissão 1ª série",
+     "lender": null,
+     "stated_rate": "IPCA 5,58%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "421.157"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-9109200c39be",
+   "table": "debt_line",
+   "A": {
+    "index": 33,
+    "values": {
+     "amount": "581304000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "Certificados de Recebíveis Imobiliários (CRI) - 7ª emissão 2ª série (a) IPCA 6,10% R$ 600.000 dez/21 dez/36 Anual n/a 581.304 541.243 643.616 581.304 541.243 643.616",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 7ª emissão 2ª série",
+     "lender": null,
+     "stated_rate": "IPCA 6,10%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "581.304"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 33,
+    "values": {
+     "amount": "581304000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "emissão 2ª série (a) IPCA 6,10% R$ 600.000 dez/21 dez/36 Anual n/a 581.304 541.243 643.616 581.304 541.243 643.616",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 7ª emissão 2ª série",
+     "lender": null,
+     "stated_rate": "IPCA 6,10%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "581.304"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-8d3a24e51bb6",
+   "table": "debt_line",
+   "A": {
+    "index": 34,
+    "values": {
+     "amount": "827695000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "Certificados de Recebíveis Imobiliários (CRI) - 8ª emissão 2ª série (a) IPCA 5,83% R$ 798.634 jun/22 jun/29 Bullet n/a 827.695 775.219 834.344 827.695 775.219 834.344",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 8ª emissão 2ª série",
+     "lender": null,
+     "stated_rate": "IPCA 5,83%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "827.695"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 34,
+    "values": {
+     "amount": "827695000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "emissão 2ª série (a) IPCA 5,83% R$ 798.634 jun/22 jun/29 Bullet n/a 827.695 775.219 834.344 827.695 775.219 834.344",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 8ª emissão 2ª série",
+     "lender": null,
+     "stated_rate": "IPCA 5,83%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "827.695"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-3746c458cb5e",
+   "table": "debt_line",
+   "A": {
+    "index": 35,
+    "values": {
+     "amount": "345053000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "Certificados de Recebíveis Imobiliários (CRI) - 8ª emissão 3ª série (a) IPCA 6,01% R$ 341.867 jun/22 jun/32 Anual n/a 345.053 322.852 358.827 345.053 322.852 358.827",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 8ª emissão 3ª série",
+     "lender": null,
+     "stated_rate": "IPCA 6,01%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "345.053"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 35,
+    "values": {
+     "amount": "345053000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "emissão 3ª série (a) IPCA 6,01% R$ 341.867 jun/22 jun/32 Anual n/a 345.053 322.852 358.827 345.053 322.852 358.827",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 8ª emissão 3ª série",
+     "lender": null,
+     "stated_rate": "IPCA 6,01%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "345.053"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-bd2326cf5d11",
+   "table": "debt_line",
+   "A": {
+    "index": 36,
+    "values": {
+     "amount": "32446000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "Certificados de Recebíveis Imobiliários (CRI) - 9ª emissão 1ª série (a) IPCA 6,38% R$ 30.000 ago/22 jul/29 Bullet n/a 32.446 30.538 32.878 32.446 30.538 32.878",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 9ª emissão 1ª série",
+     "lender": null,
+     "stated_rate": "IPCA 6,38%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "32.446"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 36,
+    "values": {
+     "amount": "32446000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "emissão 1ª série (a) IPCA 6,38% R$ 30.000 ago/22 jul/29 Bullet n/a 32.446 30.538 32.878 32.446 30.538 32.878",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 9ª emissão 1ª série",
+     "lender": null,
+     "stated_rate": "IPCA 6,38%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "32.446"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-83c39e158458",
+   "table": "debt_line",
+   "A": {
+    "index": 37,
+    "values": {
+     "amount": "73771000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "Certificados de Recebíveis Imobiliários (CRI) - 9ª emissão 2ª série (a) IPCA 6,54% R$ 70.000 ago/22 jul/32 Bullet n/a 73.771 69.346 77.891 73.771 69.346 77.891",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 9ª emissão 2ª série",
+     "lender": null,
+     "stated_rate": "IPCA 6,54%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "73.771"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 37,
+    "values": {
+     "amount": "73771000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "emissão 2ª série (a) IPCA 6,54% R$ 70.000 ago/22 jul/32 Bullet n/a 73.771 69.346 77.891 73.771 69.346 77.891",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 9ª emissão 2ª série",
+     "lender": null,
+     "stated_rate": "IPCA 6,54%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "73.771"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-29b1c0c1fda7",
+   "table": "debt_line",
+   "A": {
+    "index": 38,
+    "values": {
+     "amount": "409227000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "Certificados de Recebíveis Imobiliários (CRI) - 9ª emissão 3ª série (a) IPCA 6,77% R$ 400.000 ago/22 jul/37 Bullet n/a 409.227 386.124 455.707 409.227 386.124 455.707",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 9ª emissão 3ª série",
+     "lender": null,
+     "stated_rate": "IPCA 6,77%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "409.227"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 38,
+    "values": {
+     "amount": "409227000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "emissão 3ª série (a) IPCA 6,77% R$ 400.000 ago/22 jul/37 Bullet n/a 409.227 386.124 455.707 409.227 386.124 455.707",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 9ª emissão 3ª série",
+     "lender": null,
+     "stated_rate": "IPCA 6,77%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "409.227"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-524e95bed02a",
+   "table": "debt_line",
+   "A": {
+    "index": 39,
+    "values": {
+     "amount": "84412000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "Certificados de Recebíveis Imobiliários (CRI) - 10ª emissão 1ª série 100% do DI 0,75% R$ 86.186 dez/22 dez/27 Bullet n/a 84.412 83.985 84.389 84.412 83.985 84.389",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 10ª emissão 1ª série",
+     "lender": null,
+     "stated_rate": "100% do DI 0,75%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "84.412"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 39,
+    "values": {
+     "amount": "84412000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "emissão 1ª série 100% do DI 0,75% R$ 86.186 dez/22 dez/27 Bullet n/a 84.412 83.985 84.389 84.412 83.985 84.389",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 10ª emissão 1ª série",
+     "lender": null,
+     "stated_rate": "100% do DI 0,75%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "84.412"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-fed5c514581d",
+   "table": "debt_line",
+   "A": {
+    "index": 40,
+    "values": {
+     "amount": "256541000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "Certificados de Recebíveis Imobiliários (CRI) - 10ª emissão 2ª série 100% do DI 1,00% R$ 176.323 dez/22 dez/29 Bullet n/a 256.541 220.960 197.673 256.541 220.960 197.673",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 10ª emissão 2ª série",
+     "lender": null,
+     "stated_rate": "100% do DI 1,00%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "256.541"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 40,
+    "values": {
+     "amount": "256541000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "emissão 2ª série 100% do DI 1,00% R$ 176.323 dez/22 dez/29 Bullet n/a 256.541 220.960 197.673 256.541 220.960 197.673",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 10ª emissão 2ª série",
+     "lender": null,
+     "stated_rate": "100% do DI 1,00%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "256.541"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-5fa8511197fd",
+   "table": "debt_line",
+   "A": {
+    "index": 41,
+    "values": {
+     "amount": "85780000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "Certificados de Recebíveis Imobiliários (CRI) - 10ª emissão 3ª série (a) IPCA 6,79% R$ 82.487 dez/22 dez/29 Bullet n/a 85.780 80.247 88.031 85.780 80.247 88.031",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 10ª emissão 3ª série",
+     "lender": null,
+     "stated_rate": "IPCA 6,79%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "85.780"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 41,
+    "values": {
+     "amount": "85780000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "emissão 3ª série (a) IPCA 6,79% R$ 82.487 dez/22 dez/29 Bullet n/a 85.780 80.247 88.031 85.780 80.247 88.031",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 10ª emissão 3ª série",
+     "lender": null,
+     "stated_rate": "IPCA 6,79%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "85.780"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-cb8eaf83a3f4",
+   "table": "debt_line",
+   "A": {
+    "index": 42,
+    "values": {
+     "amount": "55896000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "Certificados de Recebíveis Imobiliários (CRI) - 10ª emissão 4ª série (a) IPCA 6,94% R$ 55.004 dez/22 dez/32 Anual n/a 55.896 52.203 59.112 55.896 52.203 59.112",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 10ª emissão 4ª série",
+     "lender": null,
+     "stated_rate": "IPCA 6,94%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "55.896"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 42,
+    "values": {
+     "amount": "55896000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "emissão 4ª série (a) IPCA 6,94% R$ 55.004 dez/22 dez/32 Anual n/a 55.896 52.203 59.112 55.896 52.203 59.112",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 10ª emissão 4ª série",
+     "lender": null,
+     "stated_rate": "IPCA 6,94%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "55.896"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-6caa29eac9f9",
+   "table": "debt_line",
+   "A": {
+    "index": 43,
+    "values": {
+     "amount": "442201000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "Certificados de Recebíveis Imobiliários (CRI) - 11ª emissão 1ª série 100% do DI 1,00% R$ 429.340 ago/23 ago/28 Bullet n/a 442.201 434.531 437.256 442.201 434.531 437.256",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 11ª emissão 1ª série",
+     "lender": null,
+     "stated_rate": "100% do DI 1,00%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "442.201"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 43,
+    "values": {
+     "amount": "442201000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "emissão 1ª série 100% do DI 1,00% R$ 429.340 ago/23 ago/28 Bullet n/a 442.201 434.531 437.256 442.201 434.531 437.256",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 11ª emissão 1ª série",
+     "lender": null,
+     "stated_rate": "100% do DI 1,00%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "442.201"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-22fdd814c451",
+   "table": "debt_line",
+   "A": {
+    "index": 44,
+    "values": {
+     "amount": "559487000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "Certificados de Recebíveis Imobiliários (CRI) - 11ª emissão 2ª série (a) IPCA 6,20% R$ 557.457 ago/23 ago/30 Bullet n/a 559.487 523.380 573.663 559.487 523.380 573.663",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 11ª emissão 2ª série",
+     "lender": null,
+     "stated_rate": "IPCA 6,20%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "559.487"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 44,
+    "values": {
+     "amount": "559487000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "emissão 2ª série (a) IPCA 6,20% R$ 557.457 ago/23 ago/30 Bullet n/a 559.487 523.380 573.663 559.487 523.380 573.663",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 11ª emissão 2ª série",
+     "lender": null,
+     "stated_rate": "IPCA 6,20%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "559.487"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-90b258d5fb1f",
+   "table": "debt_line",
+   "A": {
+    "index": 45,
+    "values": {
+     "amount": "513390000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "Certificados de Recebíveis Imobiliários (CRI) - 11ª emissão 3ª série (a) IPCA 6,55% R$ 524.038 ago/23 ago/33 Anual n/a 513.390 478.712 543.196 513.390 478.712 543.196",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 11ª emissão 3ª série",
+     "lender": null,
+     "stated_rate": "IPCA 6,55%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "513.390"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 45,
+    "values": {
+     "amount": "513390000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "emissão 3ª série (a) IPCA 6,55% R$ 524.038 ago/23 ago/33 Anual n/a 513.390 478.712 543.196 513.390 478.712 543.196",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 11ª emissão 3ª série",
+     "lender": null,
+     "stated_rate": "IPCA 6,55%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "513.390"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-21b0de10c274",
+   "table": "debt_line",
+   "A": {
+    "index": 46,
+    "values": {
+     "amount": "242728000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "Certificados de Recebíveis Imobiliários (CRI) - 12ª emissão 1ª série (a) IPCA 6,69% R$ 250.000 dez/23 dez/33 Anual n/a 242.728 227.625 244.414 242.728 227.625 244.414",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 12ª emissão 1ª série",
+     "lender": null,
+     "stated_rate": "IPCA 6,69%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "242.728"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 46,
+    "values": {
+     "amount": "242728000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "emissão 1ª série (a) IPCA 6,69% R$ 250.000 dez/23 dez/33 Anual n/a 242.728 227.625 244.414 242.728 227.625 244.414",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 12ª emissão 1ª série",
+     "lender": null,
+     "stated_rate": "IPCA 6,69%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "242.728"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-f79482893012",
+   "table": "debt_line",
+   "A": {
+    "index": 47,
+    "values": {
+     "amount": "469683000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "Certificados de Recebíveis Imobiliários (CRI) - 12ª emissão 2ª série (a) IPCA 6,95% R$ 500.000 dez/23 dez/38 Anual n/a 469.683 441.344 488.860 469.683 441.344 488.860",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 12ª emissão 2ª série",
+     "lender": null,
+     "stated_rate": "IPCA 6,95%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "469.683"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 47,
+    "values": {
+     "amount": "469683000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "emissão 2ª série (a) IPCA 6,95% R$ 500.000 dez/23 dez/38 Anual n/a 469.683 441.344 488.860 469.683 441.344 488.860",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 12ª emissão 2ª série",
+     "lender": null,
+     "stated_rate": "IPCA 6,95%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "469.683"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-f46d1a0bb67a",
+   "table": "debt_line",
+   "A": {
+    "index": 48,
+    "values": {
+     "amount": "111728000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "Certificados de Recebíveis Imobiliários (CRI) – 13ª emissão 1ª série (a) / (j) IPCA 7,22% R$ 115.114 set/25 set/35 Bullet n/a - - - 111.728 - -",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) – 13ª emissão 1ª série",
+     "lender": null,
+     "stated_rate": "IPCA 7,22%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "111.728"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 48,
+    "values": {
+     "amount": "111728000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "emissão 1ª série (a) / (j) IPCA 7,22% R$ 115.114 set/25 set/35 Bullet n/a - - - 111.728 - -",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 13ª emissão 1ª série",
+     "lender": null,
+     "stated_rate": "IPCA 7,22%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "111.728"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-debt_line-9bb639cd8c97",
+   "table": "debt_line",
+   "A": {
+    "index": 49,
+    "values": {
+     "amount": "208502000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "Certificados de Recebíveis Imobiliários (CRI) – 13ª emissão 2ª série (a) / (j) IPCA 7,10% R$ 214.886 set/25 set/45 Bullet n/a - - - 208.502 - -",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) – 13ª emissão 2ª série",
+     "lender": null,
+     "stated_rate": "IPCA 7,10%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "208.502"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 49,
+    "values": {
+     "amount": "208502000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 98,
+     "quote": "emissão 2ª série (a) / (j) IPCA 7,10% R$ 214.886 set/25 set/45 Bullet n/a - - - 208.502 - -",
+     "instrument": "Certificados de Recebíveis Imobiliários (CRI) - 13ª emissão 2ª série",
+     "lender": null,
+     "stated_rate": "IPCA 7,10%",
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": true,
+     "amounts": [
+      "208.502"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-maturity_bucket-785addaf5432",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 0,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2027",
+     "amount": "3526479000"
+    },
+    "item": {
+     "note": "Schedule of the non-current balance of note 13. Page 130 also has an undiscounted schedule of the same debt (note 24.2 d).",
+     "picture_only": false,
+     "page": 100,
+     "quote": "2027 3.526.479 2027 3.526.479",
+     "period_label": "2027",
+     "period_basis": "calendar",
+     "first_year": "2027",
+     "starts_after_first_year": false,
+     "last_year": "2027",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "3.526.479"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 0,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2027",
+     "amount": "3526479000"
+    },
+    "item": {
+     "note": "Page 100 splits only the non-current balance (44.521.391). It has no row for the current part, which only page 98 prints below the total. Page 130 prints also an undiscounted schedule (liquidity risk), which the check refuses for its broken column headings.",
+     "picture_only": false,
+     "page": 100,
+     "quote": "2027 3.526.479 2027 3.526.479",
+     "period_label": "2027",
+     "period_basis": "calendar",
+     "first_year": "2027",
+     "starts_after_first_year": false,
+     "last_year": "2027",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "3.526.479"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-maturity_bucket-48576f2a7034",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 1,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2028",
+     "amount": "5402369000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 100,
+     "quote": "2028 2.498.540 2028 5.402.369",
+     "period_label": "2028",
+     "period_basis": "calendar",
+     "first_year": "2028",
+     "starts_after_first_year": false,
+     "last_year": "2028",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "5.402.369"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 1,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2028",
+     "amount": "5402369000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 100,
+     "quote": "2028 2.498.540 2028 5.402.369",
+     "period_label": "2028",
+     "period_basis": "calendar",
+     "first_year": "2028",
+     "starts_after_first_year": false,
+     "last_year": "2028",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "5.402.369"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-maturity_bucket-db8debaa9221",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 2,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2029",
+     "amount": "4132332000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 100,
+     "quote": "2029 4.137.005 2029 4.132.332",
+     "period_label": "2029",
+     "period_basis": "calendar",
+     "first_year": "2029",
+     "starts_after_first_year": false,
+     "last_year": "2029",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "4.132.332"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 2,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2029",
+     "amount": "4132332000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 100,
+     "quote": "2029 4.137.005 2029 4.132.332",
+     "period_label": "2029",
+     "period_basis": "calendar",
+     "first_year": "2029",
+     "starts_after_first_year": false,
+     "last_year": "2029",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "4.132.332"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-maturity_bucket-4eb735309618",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 3,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2030",
+     "amount": "7106042000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 100,
+     "quote": "2030 5.979.388 2030 7.106.042",
+     "period_label": "2030",
+     "period_basis": "calendar",
+     "first_year": "2030",
+     "starts_after_first_year": false,
+     "last_year": "2030",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "7.106.042"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 3,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2030",
+     "amount": "7106042000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 100,
+     "quote": "2030 5.979.388 2030 7.106.042",
+     "period_label": "2030",
+     "period_basis": "calendar",
+     "first_year": "2030",
+     "starts_after_first_year": false,
+     "last_year": "2030",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "7.106.042"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-maturity_bucket-eb6fbb9d6bfa",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 4,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2031",
+     "amount": "4242784000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 100,
+     "quote": "2031 4.245.590 2031 4.242.784",
+     "period_label": "2031",
+     "period_basis": "calendar",
+     "first_year": "2031",
+     "starts_after_first_year": false,
+     "last_year": "2031",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "4.242.784"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 4,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2031",
+     "amount": "4242784000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 100,
+     "quote": "2031 4.245.590 2031 4.242.784",
+     "period_label": "2031",
+     "period_basis": "calendar",
+     "first_year": "2031",
+     "starts_after_first_year": false,
+     "last_year": "2031",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "4.242.784"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-maturity_bucket-a6f8a7e27fd7",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 5,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2032-2045",
+     "amount": "20111385000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 100,
+     "quote": "2032 a 2045 17.752.107 2032 a 2045 20.111.385",
+     "period_label": "2032 a 2045",
+     "period_basis": "calendar",
+     "first_year": "2032",
+     "starts_after_first_year": false,
+     "last_year": "2045",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "20.111.385"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 5,
+    "values": {
+     "amount_basis": "carrying",
+     "period": "2032-2045",
+     "amount": "20111385000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 100,
+     "quote": "2032 a 2045 17.752.107 2032 a 2045 20.111.385",
+     "period_label": "2032 a 2045",
+     "period_basis": "calendar",
+     "first_year": "2032",
+     "starts_after_first_year": false,
+     "last_year": "2045",
+     "from_months": null,
+     "to_months": null,
+     "amount_basis": "carrying",
+     "includes_leases": false,
+     "amounts": [
+      "20.111.385"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-maturity_bucket-020246a604d1",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 6,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 0-12",
+     "amount": "1779835000"
+    },
+    "item": {
+     "note": "The check refuses it (label_not_on_page). The heading is \"Até 1 ano\", but the text layer breaks it over 2 lines (\"Até Entre Entre Mais que\" / \"1 ano 1 e 2 anos 2 e 5 anos 5 anos\"), so the label is not 1 piece on the page. The amounts, the basis (\"consideram juros até o vencimento\") and the months are clear.",
+     "picture_only": false,
+     "page": 130,
+     "quote": "Empréstimos, financiamentos e debêntures 1.779.835 3.724.762 19.036.328 29.525.767 54.066.692",
+     "period_label": "Até 1 ano",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 0,
+     "to_months": 12,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "1.779.835"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 6,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 0-12",
+     "amount": "1779835000"
+    },
+    "item": {
+     "note": "Page 130 says that the amounts are projected by inflation and include interest until maturity, so the basis is undiscounted.",
+     "picture_only": false,
+     "page": 130,
+     "quote": "Empréstimos, financiamentos e debêntures 1.779.835 3.724.762 19.036.328 29.525.767 54.066.692",
+     "period_label": "Até 1 ano",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 0,
+     "to_months": 12,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "1.779.835"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-maturity_bucket-d4616228abbb",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 7,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 12-24",
+     "amount": "3724762000"
+    },
+    "item": {
+     "note": "The check refuses it (label_not_on_page). The heading is \"Entre 1 e 2 anos\", but the text layer breaks it over 2 lines (\"Até Entre Entre Mais que\" / \"1 ano 1 e 2 anos 2 e 5 anos 5 anos\"), so the label is not 1 piece on the page. The amounts, the basis (\"consideram juros até o vencimento\") and the months are clear.",
+     "picture_only": false,
+     "page": 130,
+     "quote": "Empréstimos, financiamentos e debêntures 1.779.835 3.724.762 19.036.328 29.525.767 54.066.692",
+     "period_label": "Entre 1 e 2 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 12,
+     "to_months": 24,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "3.724.762"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 7,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 12-24",
+     "amount": "3724762000"
+    },
+    "item": {
+     "note": "The check refuses it (label_not_on_page). The column heading is broken over 2 lines, and the text layer prints \"1 ano 1 e 2 anos 2 e 5 anos 5 anos\" as 1 line, apart from \"Até\", \"Entre\", \"Entre\" and \"Mais que\". The label in the image is the one given here. A label without its first word would not be the label as printed.",
+     "picture_only": false,
+     "page": 130,
+     "quote": "Empréstimos, financiamentos e debêntures 1.779.835 3.724.762 19.036.328 29.525.767 54.066.692",
+     "period_label": "Entre 1 e 2 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 12,
+     "to_months": 24,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "3.724.762"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-maturity_bucket-e577cc5627a3",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 8,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 24-60",
+     "amount": "19036328000"
+    },
+    "item": {
+     "note": "The check refuses it (label_not_on_page). The heading is \"Entre 2 e 5 anos\", but the text layer breaks it over 2 lines (\"Até Entre Entre Mais que\" / \"1 ano 1 e 2 anos 2 e 5 anos 5 anos\"), so the label is not 1 piece on the page. The amounts, the basis (\"consideram juros até o vencimento\") and the months are clear.",
+     "picture_only": false,
+     "page": 130,
+     "quote": "Empréstimos, financiamentos e debêntures 1.779.835 3.724.762 19.036.328 29.525.767 54.066.692",
+     "period_label": "Entre 2 e 5 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 24,
+     "to_months": 60,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "19.036.328"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 8,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 24-60",
+     "amount": "19036328000"
+    },
+    "item": {
+     "note": "The check refuses it (label_not_on_page). The column heading is broken over 2 lines, and the text layer prints \"1 ano 1 e 2 anos 2 e 5 anos 5 anos\" as 1 line, apart from \"Até\", \"Entre\", \"Entre\" and \"Mais que\". The label in the image is the one given here. A label without its first word would not be the label as printed.",
+     "picture_only": false,
+     "page": 130,
+     "quote": "Empréstimos, financiamentos e debêntures 1.779.835 3.724.762 19.036.328 29.525.767 54.066.692",
+     "period_label": "Entre 2 e 5 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 24,
+     "to_months": 60,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "19.036.328"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "24821-maturity_bucket-3559780999a2",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 9,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 60-",
+     "amount": "29525767000"
+    },
+    "item": {
+     "note": "The check refuses it (label_not_on_page). The heading is \"Mais que 5 anos\", but the text layer breaks it over 2 lines (\"Até Entre Entre Mais que\" / \"1 ano 1 e 2 anos 2 e 5 anos 5 anos\"), so the label is not 1 piece on the page. The amounts, the basis (\"consideram juros até o vencimento\") and the months are clear.",
+     "picture_only": false,
+     "page": 130,
+     "quote": "Empréstimos, financiamentos e debêntures 1.779.835 3.724.762 19.036.328 29.525.767 54.066.692",
+     "period_label": "Mais que 5 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 60,
+     "to_months": null,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "29.525.767"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 9,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 60-",
+     "amount": "29525767000"
+    },
+    "item": {
+     "note": "The check refuses it (label_not_on_page). The column heading is broken over 2 lines, and the text layer prints \"1 ano 1 e 2 anos 2 e 5 anos 5 anos\" as 1 line, apart from \"Até\", \"Entre\", \"Entre\" and \"Mais que\". The label in the image is the one given here. A label without its first word would not be the label as printed.",
+     "picture_only": false,
+     "page": 130,
+     "quote": "Empréstimos, financiamentos e debêntures 1.779.835 3.724.762 19.036.328 29.525.767 54.066.692",
+     "period_label": "Mais que 5 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 60,
+     "to_months": null,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "29.525.767"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Valores expressos em milhares de reais"
+    }
+   }
+  }
+ ],
+ "groups": [],
+ "disagreements": [],
+ "small_differences": [
+  {
+   "id": "24821-debt_line-dd6f46b9d35b",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": null,
+   "B": "Citibank III"
+  },
+  {
+   "id": "24821-debt_line-6e0a4742ae73",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": null,
+   "B": "BofA III"
+  },
+  {
+   "id": "24821-debt_line-8c291d4b94a2",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "CCB",
+   "B": "CCB Bank of China"
+  },
+  {
+   "id": "24821-debt_line-a955191d83aa",
+   "table": "debt_line",
+   "field": "stated_rate",
+   "A": null,
+   "B": "PRE/IPCA"
+  }
+ ]
+}

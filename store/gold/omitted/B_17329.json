@@ -1,0 +1,44 @@
+[
+ {
+  "table": "debt_line",
+  "page": 64,
+  "quote": "12 ª Emissão – Série 4 500.000 CDI + 0,55% 06.2026 06.2026 06.2026 606.276",
+  "why": "Section Controladora. The debenture is not in the consolidated debt: page 59 prints 1.444.441 for the 12ª emissão in the consolidated table against 1.944.184 in the parent table, and page 61 prints CDI debentures of 1.014.232 (consolidated) against 1.620.765 (parent). Without this line the sum is 257 above the consolidated total of 29.148.604; with it, 606.533 above.",
+  "item": {
+   "page": 64,
+   "quote": "12 ª Emissão – Série 4 500.000 CDI + 0,55% 06.2026 06.2026 06.2026 606.276",
+   "instrument": "Debêntures",
+   "lender": null,
+   "stated_rate": "CDI + 0,55%",
+   "indexer": "CDI",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "606.276"
+   ],
+   "unit": "not_stated",
+   "unit_as_written": null
+  }
+ },
+ {
+  "table": "covenant",
+  "page": 53,
+  "quote": "contratos 4,5 vezes a razão entre endividamento bruto e Ebitda.",
+  "why": "General sentence of the risk note that repeats the limit gross debt / Ebitda of 4,5 of the covenants table on page 69 (Scotiabank and 6ª, 7ª e 9ª Emissões); it is the same limit, not another one.",
+  "item": {
+   "page": 53,
+   "quote": "contratos 4,5 vezes a razão entre endividamento bruto e Ebitda.",
+   "metric": "other",
+   "metric_as_written": "endividamento bruto e Ebitda",
+   "comparator": "<=",
+   "threshold": "4,5",
+   "current_level": null,
+   "level_unit": "times",
+   "unit": null,
+   "unit_as_written": null,
+   "test_frequency": "not_stated",
+   "instrument": null,
+   "compliance_status": "not_stated"
+  }
+ }
+]

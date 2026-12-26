@@ -1,0 +1,23 @@
+[
+ {
+  "table": "covenant",
+  "page": 33,
+  "quote": "(v) As debêntures 11ª, 12ª, 13ª e 14ª emissões possuem covenant contratual de alavancagem limitada a 3,0x.",
+  "why": "The limit of 3,0x is not in force at the reference date: the same note says that a prior waiver allows 3,5x until 31 December 2027. The limit of 3,5x of the table is given.",
+  "item": {
+   "page": 33,
+   "quote": "(v) As debêntures 11ª, 12ª, 13ª e 14ª emissões possuem covenant contratual de alavancagem limitada a 3,0x.",
+   "metric": "net_debt_to_ebitda",
+   "metric_as_written": "alavancagem",
+   "comparator": "<=",
+   "threshold": "3,0",
+   "current_level": null,
+   "level_unit": "times",
+   "unit": null,
+   "unit_as_written": null,
+   "test_frequency": "not_stated",
+   "instrument": "Rumo S.A.: debêntures 11ª, 12ª, 13ª e 14ª emissões",
+   "compliance_status": "waived"
+  }
+ }
+]

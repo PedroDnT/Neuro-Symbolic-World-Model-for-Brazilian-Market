@@ -1,4 +1,4 @@
-.venv/
+.venv
 __pycache__/
 *.pyc
 .pytest_cache/
@@ -7,3 +7,7 @@ __pycache__/
 # Raw downloads, processed tables and model weights are rebuilt by the scripts.
 data/*
 !data/.gitkeep
+
+# Wave execution worktrees and the page-image and PDF cache.
+.worktrees/
+.cache/

@@ -1,0 +1,307 @@
+{
+ "reader": "B",
+ "channel": "image",
+ "cd_cvm": 4030,
+ "id_doc": 155288,
+ "pages": [
+  7,
+  8,
+  9,
+  51,
+  52,
+  53,
+  54,
+  58,
+  59,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  94,
+  95
+ ],
+ "debt_lines": [
+  {
+   "page": 51,
+   "quote": "Pré-Pagamento 3.236.980 2.331.452 5.601.328 7.585.516 1.639.533 1.223.673 1.331.581 1.991.444",
+   "instrument": "Pré-Pagamento",
+   "lender": null,
+   "stated_rate": null,
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "3.236.980",
+    "5.601.328"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "note": "Page 51 is the only table by type at the reference date. Page 7 also prints loans, but those of an acquired group at the acquisition date."
+  },
+  {
+   "page": 51,
+   "quote": "Bonds, Facility e ACC 4.034.971 2.804.036 20.152.704 24.162.280 2.437.801 2.464.054 1.332.774 1.263.229",
+   "instrument": "Bonds, Facility e ACC",
+   "lender": null,
+   "stated_rate": null,
+   "indexer": "USD",
+   "currency": "USD",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "4.034.971",
+    "20.152.704"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 51,
+   "quote": "Facility 637.083 657.980 234.411 305.556",
+   "instrument": "Facility",
+   "lender": null,
+   "stated_rate": null,
+   "indexer": "EUR",
+   "currency": "EUR",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "637.083",
+    "234.411"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 51,
+   "quote": "BNDES/FINAME/FINEP, Debêntures, CRI e NCE 2.613.940 3.109.090 17.081.203 16.602.668 1.944.326 715.567 8.920.480 10.602.270",
+   "instrument": "BNDES/FINAME/FINEP, Debêntures, CRI e NCE",
+   "lender": null,
+   "stated_rate": null,
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "2.613.940",
+    "17.081.203"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "note": "The heading is only \"Títulos com juros variáveis\" for several debts in 1 line, so the indexer is OTHER."
+  }
+ ],
+ "maturity_buckets": [
+  {
+   "page": 52,
+   "quote": "2026 7.909.035 2.613.938 10.522.973 4.270.989 1.944.325 6.215.314",
+   "period_label": "2026",
+   "period_basis": "calendar",
+   "first_year": "2026",
+   "starts_after_first_year": false,
+   "last_year": "2026",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "10.522.973"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "note": "Total column of the consolidated table 14.b; it adds up to the balance before transaction costs. Page 63 prints another split of the same debt."
+  },
+  {
+   "page": 52,
+   "quote": "2027 3.890.494 3.915.457 7.805.951 1.512.104 3.252.053 4.764.157",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "7.805.951"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 52,
+   "quote": "2028 8.891.443 2.509.911 11.401.354 3.553.699 1.860.022 5.413.721",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "11.401.354"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 52,
+   "quote": "2029 564.742 1.909.546 2.474.288 1.183.036 982.295 2.165.331",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "2.474.288"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 52,
+   "quote": "2030 4.319.384 1.632.412 5.951.796 2.967.600 761.299 3.728.899",
+   "period_label": "2030",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": false,
+   "last_year": "2030",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "5.951.796"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 52,
+   "quote": "2031 5.144.744 1.460.420 6.605.164 483.658 151.259 634.917",
+   "period_label": "2031",
+   "period_basis": "calendar",
+   "first_year": "2031",
+   "starts_after_first_year": false,
+   "last_year": "2031",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "6.605.164"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 52,
+   "quote": "Após 2031 3.177.635 5.653.459 8.831.094 2.771.929 1.913.553 4.685.482",
+   "period_label": "Após 2031",
+   "period_basis": "calendar",
+   "first_year": "2031",
+   "starts_after_first_year": true,
+   "last_year": null,
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "8.831.094"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 63,
+   "quote": "Empréstimos, financiamentos e debêntures © 14.b 10.522.974 14.615.628 12.949.869 15.504.149 53.592.620",
+   "period_label": "Menos de um ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "undiscounted",
+   "includes_leases": false,
+   "amounts": [
+    "10.522.974"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "note": "The page says \"vencimentos contratuais de passivos financeiros, incluindo juros\", so the basis is undiscounted, but the total (53.592.620) equals the balance of page 51 before costs."
+  },
+  {
+   "page": 63,
+   "quote": "Empréstimos, financiamentos e debêntures © 14.b 10.522.974 14.615.628 12.949.869 15.504.149 53.592.620",
+   "period_label": "Entre um e dois anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 24,
+   "amount_basis": "undiscounted",
+   "includes_leases": false,
+   "amounts": [
+    "14.615.628"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 63,
+   "quote": "Empréstimos, financiamentos e debêntures © 14.b 10.522.974 14.615.628 12.949.869 15.504.149 53.592.620",
+   "period_label": "Entre dois e cinco anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 24,
+   "to_months": 60,
+   "amount_basis": "undiscounted",
+   "includes_leases": false,
+   "amounts": [
+    "12.949.869"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 63,
+   "quote": "Empréstimos, financiamentos e debêntures © 14.b 10.522.974 14.615.628 12.949.869 15.504.149 53.592.620",
+   "period_label": "Acima de cinco anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": false,
+   "amounts": [
+    "15.504.149"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ ],
+ "covenants": []
+}

@@ -1,0 +1,265 @@
+[
+ {
+  "table": "maturity_bucket",
+  "page": 50,
+  "quote": "Menos de 1 ano Entre 2 e 3 anos Entre 4 e 5 anos Mais de 5 anos Total\n- - - 36.705.057 36.705.057\n- - - 6.307.236 6.307.236\n8.961.033 16.832.281 14.407.402 115.222.410 155.423.126",
+  "why": "Second schedule of the same balance as page 21: the total 155.423.126 is the balance of the loans table, with no future interest in it, although a footnote says that it includes interest. Its amounts are 2027 alone, 2028 with 2029, and 2030 with later years, so the labels do not fit them.",
+  "item": {
+   "page": 50,
+   "quote": "Menos de 1 ano Entre 2 e 3 anos Entre 4 e 5 anos Mais de 5 anos Total\n- - - 36.705.057 36.705.057\n- - - 6.307.236 6.307.236\n8.961.033 16.832.281 14.407.402 115.222.410 155.423.126",
+   "period_label": "Menos de 1 ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "16.832.281"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "table": "maturity_bucket",
+  "page": 50,
+  "quote": "Menos de 1 ano Entre 2 e 3 anos Entre 4 e 5 anos Mais de 5 anos Total\n- - - 36.705.057 36.705.057\n- - - 6.307.236 6.307.236\n8.961.033 16.832.281 14.407.402 115.222.410 155.423.126",
+  "why": "Second schedule of the same balance as page 21: the total 155.423.126 is the balance of the loans table, with no future interest in it, although a footnote says that it includes interest. Its amounts are 2027 alone, 2028 with 2029, and 2030 with later years, so the labels do not fit them.",
+  "item": {
+   "page": 50,
+   "quote": "Menos de 1 ano Entre 2 e 3 anos Entre 4 e 5 anos Mais de 5 anos Total\n- - - 36.705.057 36.705.057\n- - - 6.307.236 6.307.236\n8.961.033 16.832.281 14.407.402 115.222.410 155.423.126",
+   "period_label": "Entre 2 e 3 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 36,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "8.961.033"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "table": "maturity_bucket",
+  "page": 50,
+  "quote": "Menos de 1 ano Entre 2 e 3 anos Entre 4 e 5 anos Mais de 5 anos Total\n- - - 36.705.057 36.705.057\n- - - 6.307.236 6.307.236\n8.961.033 16.832.281 14.407.402 115.222.410 155.423.126",
+  "why": "Second schedule of the same balance as page 21: the total 155.423.126 is the balance of the loans table, with no future interest in it, although a footnote says that it includes interest. Its amounts are 2027 alone, 2028 with 2029, and 2030 with later years, so the labels do not fit them.",
+  "item": {
+   "page": 50,
+   "quote": "Menos de 1 ano Entre 2 e 3 anos Entre 4 e 5 anos Mais de 5 anos Total\n- - - 36.705.057 36.705.057\n- - - 6.307.236 6.307.236\n8.961.033 16.832.281 14.407.402 115.222.410 155.423.126",
+   "period_label": "Entre 4 e 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 36,
+   "to_months": 60,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "14.407.402"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "table": "maturity_bucket",
+  "page": 50,
+  "quote": "Menos de 1 ano Entre 2 e 3 anos Entre 4 e 5 anos Mais de 5 anos Total\n- - - 36.705.057 36.705.057\n- - - 6.307.236 6.307.236\n8.961.033 16.832.281 14.407.402 115.222.410 155.423.126",
+  "why": "Second schedule of the same balance as page 21: the total 155.423.126 is the balance of the loans table, with no future interest in it, although a footnote says that it includes interest. Its amounts are 2027 alone, 2028 with 2029, and 2030 with later years, so the labels do not fit them.",
+  "item": {
+   "page": 50,
+   "quote": "Menos de 1 ano Entre 2 e 3 anos Entre 4 e 5 anos Mais de 5 anos Total\n- - - 36.705.057 36.705.057\n- - - 6.307.236 6.307.236\n8.961.033 16.832.281 14.407.402 115.222.410 155.423.126",
+   "period_label": "Mais de 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "115.222.410"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "table": "debt_line",
+  "page": 26,
+  "quote": "Cessão de crédito 9.231.06 5.121.013 907.381 9 (142.023 (1.597.641 ) ) 13.519.799",
+  "why": "Note 17 records the assignment of energy receivables as a financial liability in its own line, outside note 16 (loans and financing). It is not a loan, debenture, note or bond.",
+  "item": {
+   "page": 26,
+   "quote": "Cessão de crédito 9.231.06 5.121.013 907.381 9 (142.023 (1.597.641 ) ) 13.519.799",
+   "instrument": "Cessão de crédito",
+   "lender": null,
+   "stated_rate": null,
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "13.519.799"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "table": "maturity_bucket",
+  "page": 26,
+  "quote": "Vencimento\n31.12.25 31.12.24\n2027 3.832.628 1.237.361",
+  "why": "Schedule of the assignment of receivables (note 17), not of loans, financing or debentures. Note 17 records the assignment of energy receivables as a financial liability in its own line, outside note 16 (loans and financing). It is not a loan, debenture, note or bond.",
+  "item": {
+   "page": 26,
+   "quote": "Vencimento\n31.12.25 31.12.24\n2027 3.832.628 1.237.361",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "3.832.628"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "table": "maturity_bucket",
+  "page": 26,
+  "quote": "Vencimento\n31.12.25 31.12.24\n2027 3.832.628 1.237.361\n2028 1.573.666 1.245.676",
+  "why": "Schedule of the assignment of receivables (note 17), not of loans, financing or debentures. Note 17 records the assignment of energy receivables as a financial liability in its own line, outside note 16 (loans and financing). It is not a loan, debenture, note or bond.",
+  "item": {
+   "page": 26,
+   "quote": "Vencimento\n31.12.25 31.12.24\n2027 3.832.628 1.237.361\n2028 1.573.666 1.245.676",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "1.573.666"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "table": "maturity_bucket",
+  "page": 26,
+  "quote": "Vencimento\n31.12.25 31.12.24\n2027 3.832.628 1.237.361\n2028 1.573.666 1.245.676\n2029 2.215.441 1.107.632",
+  "why": "Schedule of the assignment of receivables (note 17), not of loans, financing or debentures. Note 17 records the assignment of energy receivables as a financial liability in its own line, outside note 16 (loans and financing). It is not a loan, debenture, note or bond.",
+  "item": {
+   "page": 26,
+   "quote": "Vencimento\n31.12.25 31.12.24\n2027 3.832.628 1.237.361\n2028 1.573.666 1.245.676\n2029 2.215.441 1.107.632",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "2.215.441"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "table": "maturity_bucket",
+  "page": 26,
+  "quote": "Vencimentos após 2029 2.679.076 -",
+  "why": "Schedule of the assignment of receivables (note 17), not of loans, financing or debentures. Note 17 records the assignment of energy receivables as a financial liability in its own line, outside note 16 (loans and financing). It is not a loan, debenture, note or bond.",
+  "item": {
+   "page": 26,
+   "quote": "Vencimentos após 2029 2.679.076 -",
+   "period_label": "Vencimentos após 2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": true,
+   "last_year": null,
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": false,
+   "amounts": [
+    "2.679.076"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "table": "debt_line",
+  "page": 20,
+  "quote": "Total de fornecedores risco sacado - - 6.307.236 4.528.947",
+  "why": "Supplier finance that the company records in suppliers (note 15), not in loans and financing.",
+  "item": {
+   "page": 20,
+   "quote": "Total de fornecedores risco sacado - - 6.307.236 4.528.947",
+   "instrument": "Fornecedores risco sacado",
+   "lender": null,
+   "stated_rate": null,
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "6.307.236"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ },
+ {
+  "table": "debt_line",
+  "page": 50,
+  "quote": "Menos de 1 ano Entre 2 e 3 anos Entre 4 e 5 anos Mais de 5 anos Total\n- - - 36.705.057 36.705.057\n- - - 6.307.236 6.307.236\n8.961.033 16.832.281 14.407.402 115.222.410 155.423.126\n7.621.735 3.218.988 2.679.076 13.519.799\n876.490 - - - 876.490",
+  "why": "Debt with related parties that only another note and the liquidity table show.",
+  "item": {
+   "page": 50,
+   "quote": "Menos de 1 ano Entre 2 e 3 anos Entre 4 e 5 anos Mais de 5 anos Total\n- - - 36.705.057 36.705.057\n- - - 6.307.236 6.307.236\n8.961.033 16.832.281 14.407.402 115.222.410 155.423.126\n7.621.735 3.218.988 2.679.076 13.519.799\n876.490 - - - 876.490",
+   "instrument": "Débitos com empresas ligadas",
+   "lender": null,
+   "stated_rate": null,
+   "indexer": "OTHER",
+   "currency": "BRL",
+   "swapped_to_cdi": false,
+   "amounts": [
+    "876.490"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ }
+]

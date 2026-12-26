@@ -1,0 +1,721 @@
+{
+ "cd_cvm": 4170,
+ "company": "VALE S.A.",
+ "id_doc": 155313,
+ "A_sha256": "5e208523fd94b03ee6513e633b86ec4cbfb7f4c415b7e8b091392d0eca4311a0",
+ "B_sha256": "72682011f8a8fb9fe02929204ad51982e7c742a0d406d1bc7d8652d717835765",
+ "debt_lines": [
+  {
+   "id": "4170-debt_line-bf19c9b6909e",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "41859000000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "41859000000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "Consolidated table of note 21(a), page 50; the current part is a dash. The columns are current 2025 and 2024, then non-current 2025 and 2024. The rates printed are averages.",
+    "picture_only": false,
+    "page": 50,
+    "quote": "US$ Bonds 6,05% – – 41.859 44.502",
+    "instrument": "US$ Bonds",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "41.859"
+    ],
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Consolidated table of note 21(a), page 50; the current part is a dash. The columns are current 2025 and 2024, then non-current 2025 and 2024. The rates printed are averages.",
+     "B": "Table 21(a) (page 50), consolidated. Note 24 (page 56) prints only totals of the same debt. The table prints only an average rate ('Taxa de juros média'), so stated_rate is null.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "4170-debt_line-73f76a7adffc",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "12894000000",
+    "indexer": "OTHER"
+   },
+   "pairing": {
+    "amount_brl": "12894000000",
+    "indexer": "OTHER"
+   },
+   "item": {
+    "note": "The line and its heading name no indexer. Pages 57 and 58 say that the issues of 2024 and 2025 pay IPCA plus a coupon, but not that all the balance does.",
+    "picture_only": false,
+    "page": 50,
+    "quote": "R$ Debêntures 7,22% 313 419 12.581 7.375",
+    "instrument": "R$ Debêntures",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "OTHER",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "313",
+     "12.581"
+    ],
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "The line and its heading name no indexer. Pages 57 and 58 say that the issues of 2024 and 2025 pay IPCA plus a coupon, but not that all the balance does.",
+     "B": "The line gives no indexer, only the average rate 7,22%. Pages 57 and 58 say that the issues of R$6 billion in 2024 and of R$6 billion in 2025 pay IPCA plus a spread, which is not the whole line.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "4170-debt_line-96b08ec7885e",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "730000000",
+    "indexer": "OTHER"
+   },
+   "pairing": {
+    "amount_brl": "730000000",
+    "indexer": "OTHER"
+   },
+   "item": {
+    "note": "Several indexers in 1 line.",
+    "picture_only": false,
+    "page": 50,
+    "quote": "R$, indexados à TJLP, TR, IPCA, IGP-M e CDI 9,88% 240 253 490 887",
+    "instrument": "Contratos de dívida no Brasil",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "OTHER",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "240",
+     "490"
+    ],
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Contratos de dívida no Brasil",
+     "B": "R$, indexados à TJLP, TR, IPCA, IGP-M e CDI",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "4170-debt_line-d266b38d7cc3",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "825000000",
+    "indexer": "OTHER_FX"
+   },
+   "pairing": {
+    "amount_brl": "825000000",
+    "indexer": "OTHER_FX"
+   },
+   "item": {
+    "note": "The line joins a basket of currencies, which the page does not name, and securities in US$ indexed to SOFR.",
+    "picture_only": false,
+    "page": 50,
+    "quote": "Cesta de moedas e títulos em US$ indexados a SOFR 5,72% – – 825 929",
+    "instrument": "Cesta de moedas e títulos em US$",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "OTHER_FX",
+    "currency": null,
+    "swapped_to_cdi": false,
+    "amounts": [
+     "825"
+    ],
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "The line joins a basket of currencies, which the page does not name, and securities in US$ indexed to SOFR.",
+     "B": "The check refuses OTHER_FX (indexer_mismatch: the quote names USD). The line of table 21(a), page 50, mixes a basket of currencies ('cesta de moedas': OTHER_FX and null, rule 13) with US$ debt at SOFR (USD, rule 12), and the page does not split it. My reading is OTHER_FX; USD is the other possible answer, for the owner to decide.",
+     "took": "A"
+    },
+    "instrument": {
+     "A": "Cesta de moedas e títulos em US$",
+     "B": "Cesta de moedas e títulos em US$ indexados a SOFR",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "4170-debt_line-dbb0c87b4a74",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "39335000000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "39335000000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 50,
+    "quote": "US$, com juros variáveis e fixos 5,09% 1.128 4.433 38.207 31.222",
+    "instrument": "Contratos de dívida no mercado internacional",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "1.128",
+     "38.207"
+    ],
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Contratos de dívida no mercado internacional",
+     "B": "US$, com juros variáveis e fixos",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "4170-debt_line-77af5074cb3d",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "302000000",
+    "indexer": "OTHER_FX"
+   },
+   "pairing": {
+    "amount_brl": "302000000",
+    "indexer": "OTHER_FX"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 50,
+    "quote": "Outras moedas, com juros fixos 4,79% 66 71 236 312",
+    "instrument": "Contratos de dívida no mercado internacional",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "OTHER_FX",
+    "currency": null,
+    "swapped_to_cdi": false,
+    "amounts": [
+     "66",
+     "236"
+    ],
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Contratos de dívida no mercado internacional",
+     "B": "Outras moedas, com juros fixos",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "4170-debt_line-58d0c68703a8",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "2761000000",
+    "indexer": "OTHER_FX"
+   },
+   "pairing": {
+    "amount_brl": "2761000000",
+    "indexer": "OTHER_FX"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 50,
+    "quote": "Outras moedas, com juros variáveis 2,76% 27 – 2.734 55",
+    "instrument": "Contratos de dívida no mercado internacional",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "OTHER_FX",
+    "currency": null,
+    "swapped_to_cdi": false,
+    "amounts": [
+     "27",
+     "2.734"
+    ],
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Contratos de dívida no mercado internacional",
+     "B": "Outras moedas, com juros variáveis",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "4170-debt_line-38b886438203",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1073000000",
+    "indexer": "OTHER"
+   },
+   "pairing": {
+    "amount_brl": "1073000000",
+    "indexer": "OTHER"
+   },
+   "item": {
+    "note": "Accrued interest of all the debt, in reais and in foreign currency; no indexer or currency is given. 1.140 is the current balance of 2024.",
+    "picture_only": false,
+    "page": 50,
+    "quote": "Encargos incorridos 1.073 1.140 –",
+    "instrument": "Encargos incorridos",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "OTHER",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "1.073"
+    ],
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Accrued interest of all the debt, in reais and in foreign currency; no indexer or currency is given. 1.140 is the current balance of 2024.",
+     "B": "Accrued interest of all the lines, printed as a line of the table and part of its total. The page gives no indexer and no currency for it.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "4170-debt_line-422b13a08c91",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "4101000000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "4101000000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "Bond of US$750 million that the company presents in note 23, 'Outros passivos financeiros', page 54, outside the loans total of note 21. Page 56 adds it to the loans as financing debt (103.880). Given because it is a bond with a line in a table.",
+    "picture_only": false,
+    "page": 54,
+    "quote": "Títulos subordinados 23(a) 22 – 4.079 –",
+    "instrument": "Títulos subordinados",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "22",
+     "4.079"
+    ],
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Bond of US$750 million that the company presents in note 23, 'Outros passivos financeiros', page 54, outside the loans total of note 21. Page 56 adds it to the loans as financing debt (103.880). Given because it is a bond with a line in a table.",
+     "B": "Subordinated notes of US$750 million: in the table of note 23 (page 54), outside the table of note 21. Note 24 (page 56) adds their 4.101 to the loans of 99.779 in its total of 103.880.",
+     "took": "A"
+    }
+   }
+  }
+ ],
+ "maturity_buckets": [
+  {
+   "id": "4170-maturity_bucket-010a8ab495ab",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2026",
+    "amount": "1776000000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2026,
+    "last_year": 2026,
+    "amount_brl": "1776000000"
+   },
+   "item": {
+    "note": "Principal of the consolidated debt, note 21(b), page 50. The next column holds only the interest flows.",
+    "picture_only": false,
+    "page": 50,
+    "quote": "2026 1.776 5.443 580 1.992",
+    "period_label": "2026",
+    "period_basis": "calendar",
+    "first_year": "2026",
+    "starts_after_first_year": false,
+    "last_year": "2026",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "1.776"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Principal of the consolidated debt, note 21(b), page 50. The next column holds only the interest flows.",
+     "B": "Schedule 21(b) (page 50), column 'Principal' of the consolidated. The table prints the estimated interest in another column and no total of principal and interest, so there is no undiscounted schedule to give.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "4170-maturity_bucket-55ec8c98509b",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2027",
+    "amount": "9352000000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2027,
+    "last_year": 2027,
+    "amount_brl": "9352000000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 50,
+    "quote": "2027 9.352 5.116 4.165 1.859",
+    "period_label": "2027",
+    "period_basis": "calendar",
+    "first_year": "2027",
+    "starts_after_first_year": false,
+    "last_year": "2027",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "9.352"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4170-maturity_bucket-6ac157650e11",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2028",
+    "amount": "5426000000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2028,
+    "last_year": 2028,
+    "amount_brl": "5426000000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 50,
+    "quote": "2028 5.426 4.855 5.327 1.678",
+    "period_label": "2028",
+    "period_basis": "calendar",
+    "first_year": "2028",
+    "starts_after_first_year": false,
+    "last_year": "2028",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "5.426"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4170-maturity_bucket-8de160a5617f",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2029",
+    "amount": "19024000000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2029,
+    "last_year": 2029,
+    "amount_brl": "19024000000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 50,
+    "quote": "2029 19.024 4.644 4.806 1.433",
+    "period_label": "2029",
+    "period_basis": "calendar",
+    "first_year": "2029",
+    "starts_after_first_year": false,
+    "last_year": "2029",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "19.024"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4170-maturity_bucket-5172e8f9ef50",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2030-2032",
+    "amount": "19708000000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2030,
+    "last_year": 2032,
+    "amount_brl": "19708000000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 50,
+    "quote": "Entre 2030 e 2032 19.708 9.852 6.792 3.304",
+    "period_label": "Entre 2030 e 2032",
+    "period_basis": "calendar",
+    "first_year": "2030",
+    "starts_after_first_year": false,
+    "last_year": "2032",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "19.708"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4170-maturity_bucket-d37876e6fd1e",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2033-",
+    "amount": "43420000000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2033,
+    "last_year": null,
+    "amount_brl": "43420000000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 50,
+    "quote": "2033 em diante 43.420 21.466 14.044 4.073",
+    "period_label": "2033 em diante",
+    "period_basis": "calendar",
+    "first_year": "2033",
+    "starts_after_first_year": false,
+    "last_year": null,
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "43.420"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {}
+  }
+ ],
+ "covenants": [
+  {
+   "id": "4170-covenant-55409a89aa0b",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "other",
+    "comparator": "<=",
+    "threshold": "4.5 times"
+   },
+   "pairing": {
+    "metric": "other",
+    "comparator": "<=",
+    "threshold": "4.5",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": "The page says 'A dívida', not net debt, over adjusted EBITDA, so metric other.",
+    "picture_only": false,
+    "page": 51,
+    "quote": "• Alavancagem: A dívida não deve ser superior a 4,5x o LAJIDA (EBITDA) ajustado;",
+    "metric": "other",
+    "metric_as_written": "Alavancagem",
+    "comparator": "<=",
+    "threshold": "4,5",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "annual",
+    "instrument": null,
+    "compliance_status": "complied"
+   },
+   "unscored": {
+    "note": {
+     "A": "The page says 'A dívida', not net debt, over adjusted EBITDA, so metric other.",
+     "B": "The page says 'A dívida', not net debt, so the metric is gross debt over EBITDA: other.",
+     "took": "A"
+    },
+    "quote": {
+     "A": "• Alavancagem: A dívida não deve ser superior a 4,5x o LAJIDA (EBITDA) ajustado;",
+     "B": "Alavancagem: A dívida não deve ser superior a 4,5x o LAJIDA (EBITDA) ajustado",
+     "took": "A"
+    },
+    "instrument": {
+     "A": null,
+     "B": "certos passivos financeiros",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "4170-covenant-6c8a32a9866a",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "ebitda_to_interest",
+    "comparator": ">=",
+    "threshold": "2 times"
+   },
+   "pairing": {
+    "metric": "ebitda_to_interest",
+    "comparator": ">=",
+    "threshold": "2",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 51,
+    "quote": "• Cobertura de juros: O LAJIDA (EBITDA) ajustado não deve ser inferior a 2x as despesas com juros.",
+    "metric": "ebitda_to_interest",
+    "metric_as_written": "Cobertura de juros",
+    "comparator": ">=",
+    "threshold": "2",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "annual",
+    "instrument": null,
+    "compliance_status": "complied"
+   },
+   "unscored": {
+    "quote": {
+     "A": "• Cobertura de juros: O LAJIDA (EBITDA) ajustado não deve ser inferior a 2x as despesas com juros.",
+     "B": "Cobertura de juros: O LAJIDA (EBITDA) ajustado não deve ser inferior a 2x as despesas com juros",
+     "took": "A"
+    },
+    "instrument": {
+     "A": null,
+     "B": "certos passivos financeiros",
+     "took": "A"
+    }
+   }
+  }
+ ]
+}

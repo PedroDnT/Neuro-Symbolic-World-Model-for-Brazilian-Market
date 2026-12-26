@@ -1,0 +1,368 @@
+{
+ "cd_cvm": 18660,
+ "company": "CPFL ENERGIA S.A.",
+ "id_doc": 155108,
+ "A_sha256": "c4f5d7c485de590d5ac164e2a6a4f74e4f657cfe9700e16fc2a6b1b0525feccf",
+ "B_sha256": "990e0d705f5c6c28cf9add8f1ffe27198cff352548c76d5fbda03781e40a45dc",
+ "debt_lines": [],
+ "maturity_buckets": [],
+ "covenants": [
+  {
+   "id": "18660-covenant-39f97e6f387f",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<=",
+    "threshold": "3.75 times"
+   },
+   "pairing": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<=",
+    "threshold": "3.75",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": "The same limit is printed again for the debentures on page 53 and is a second item; page 66 prints the level of 2,30 in another sentence. The test is 'anualmente ou semestralmente, conforme o caso', given as other.",
+    "picture_only": false,
+    "page": 50,
+    "quote": "Dívida líquida dividida pelo EBITDA ajustado menor ou igual a 3,75",
+    "metric": "net_debt_to_ebitda",
+    "metric_as_written": "Dívida líquida dividida pelo EBITDA ajustado",
+    "comparator": "<=",
+    "threshold": "3,75",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "other",
+    "instrument": "empréstimos e financiamentos",
+    "compliance_status": "complied"
+   },
+   "unscored": {
+    "note": {
+     "A": "The same limit is printed again for the debentures on page 53 and is a second item; page 66 prints the level of 2,30 in another sentence. The test is 'anualmente ou semestralmente, conforme o caso', given as other.",
+     "B": "Tested 'anualmente ou semestralmente, conforme o caso', so test_frequency is other. Page 66 gives the level (2,30 vezes) in another sentence, so current_level is null. Page 53 prints the same limit again for the debentures.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "18660-covenant-0c4169e98e85",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "ebitda_to_interest",
+    "comparator": ">=",
+    "threshold": "2.25 times"
+   },
+   "pairing": {
+    "metric": "ebitda_to_interest",
+    "comparator": ">=",
+    "threshold": "2.25",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 50,
+    "quote": "EBITDA ajustado dividido pelo resultado financeiro maior ou igual a 2,25",
+    "metric": "ebitda_to_interest",
+    "metric_as_written": "EBITDA ajustado dividido pelo resultado financeiro",
+    "comparator": ">=",
+    "threshold": "2,25",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "other",
+    "instrument": "empréstimos e financiamentos",
+    "compliance_status": "complied"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "18660-covenant-830654d79d02",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "other",
+    "comparator": ">=",
+    "threshold": "0.28 times"
+   },
+   "pairing": {
+    "metric": "other",
+    "comparator": ">=",
+    "threshold": "0.28",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 50,
+    "quote": "Patrimônio líquido dividido pelo patrimônio líquido mais dívida líquida maior ou igual a 0,28.",
+    "metric": "other",
+    "metric_as_written": "Patrimônio líquido dividido pelo patrimônio líquido mais dívida líquida",
+    "comparator": ">=",
+    "threshold": "0,28",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "other",
+    "instrument": "empréstimos e financiamentos",
+    "compliance_status": "complied"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "18660-covenant-786556ac5e24",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "other",
+    "comparator": ">=",
+    "threshold": "1.2 times"
+   },
+   "pairing": {
+    "metric": "other",
+    "comparator": ">=",
+    "threshold": "1.2",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 50,
+    "quote": "Índice de Cobertura do Serviço da Dívida (ICSD) maior ou igual a 1,2",
+    "metric": "other",
+    "metric_as_written": "Índice de Cobertura do Serviço da Dívida (ICSD)",
+    "comparator": ">=",
+    "threshold": "1,2",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "other",
+    "instrument": "empréstimos e financiamentos",
+    "compliance_status": "complied"
+   },
+   "unscored": {
+    "note": {
+     "A": null,
+     "B": "Limit on the individual statements of subsidiaries of CPFL Renováveis that hold the contract.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "18660-covenant-31bd741c3aca",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "other",
+    "comparator": ">=",
+    "threshold": "30 percent"
+   },
+   "pairing": {
+    "metric": "other",
+    "comparator": ">=",
+    "threshold": "30",
+    "level_unit": "percent"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 50,
+    "quote": "Índice de Capitalização Própria maior ou igual a 30%.",
+    "metric": "other",
+    "metric_as_written": "Índice de Capitalização Própria",
+    "comparator": ">=",
+    "threshold": "30",
+    "current_level": null,
+    "level_unit": "percent",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "other",
+    "instrument": "empréstimos e financiamentos",
+    "compliance_status": "complied"
+   },
+   "unscored": {
+    "note": {
+     "A": null,
+     "B": "Limit on the individual statements of subsidiaries of CPFL Renováveis that hold the contract.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "18660-covenant-4daa3a893f2f",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<=",
+    "threshold": "4 times"
+   },
+   "pairing": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<=",
+    "threshold": "4",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": "Tested on the individual statements of the distribution subsidiaries.",
+    "picture_only": false,
+    "page": 50,
+    "quote": "Dívida líquida dividida pelo EBITDA ajustado menor ou igual a 4,00",
+    "metric": "net_debt_to_ebitda",
+    "metric_as_written": "Dívida líquida dividida pelo EBITDA ajustado",
+    "comparator": "<=",
+    "threshold": "4,00",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "other",
+    "instrument": "empréstimos e financiamentos",
+    "compliance_status": "complied"
+   },
+   "unscored": {
+    "note": {
+     "A": "Tested on the individual statements of the distribution subsidiaries.",
+     "B": "Limit on the individual statements of the distribution subsidiaries that hold the contract.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "18660-covenant-9610fb85b767",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "other",
+    "comparator": ">=",
+    "threshold": "0.3 times"
+   },
+   "pairing": {
+    "metric": "other",
+    "comparator": ">=",
+    "threshold": "0.3",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": "Tested on the consolidated statements of State Grid Brazil, the parent company.",
+    "picture_only": false,
+    "page": 51,
+    "quote": "Patrimônio líquido dividido pelo ativo total (desconsiderando os efeitos do IFRIC 12/OCPC 01) maior ou igual a 0,3.",
+    "metric": "other",
+    "metric_as_written": "Patrimônio líquido dividido pelo ativo total (desconsiderando os efeitos do IFRIC 12/OCPC 01)",
+    "comparator": ">=",
+    "threshold": "0,3",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "other",
+    "instrument": "empréstimos e financiamentos",
+    "compliance_status": "complied"
+   },
+   "unscored": {
+    "note": {
+     "A": "Tested on the consolidated statements of State Grid Brazil, the parent company.",
+     "B": "Limit on the consolidated statements of State Grid Brazil, the parent.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "18660-covenant-2e358a55de4b",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<=",
+    "threshold": "3.75 times"
+   },
+   "pairing": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<=",
+    "threshold": "3.75",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": "Same limit as the loans on page 50, printed on its own line for the debentures.",
+    "picture_only": false,
+    "page": 53,
+    "quote": "Dívida líquida dividida pelo EBITDA ajustado menor ou igual a 3,75.",
+    "metric": "net_debt_to_ebitda",
+    "metric_as_written": "Dívida líquida dividida pelo EBITDA ajustado",
+    "comparator": "<=",
+    "threshold": "3,75",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "other",
+    "instrument": "debêntures",
+    "compliance_status": "complied"
+   },
+   "unscored": {
+    "note": {
+     "A": "Same limit as the loans on page 50, printed on its own line for the debentures.",
+     "B": "Same limit as for the loans on page 50, printed again in the note of the debentures, so it is its own item. Page 82 repeats it for debentures issued in January 2026, which are left out as a subsequent event.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "18660-covenant-14031aa6fe05",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "ebitda_to_interest",
+    "comparator": ">=",
+    "threshold": "2.25 times"
+   },
+   "pairing": {
+    "metric": "ebitda_to_interest",
+    "comparator": ">=",
+    "threshold": "2.25",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": "Same limit as the loans on page 50, printed on its own line for the debentures.",
+    "picture_only": false,
+    "page": 53,
+    "quote": "EBITDA ajustado dividido pelo resultado financeiro maior ou igual a 2,25.",
+    "metric": "ebitda_to_interest",
+    "metric_as_written": "EBITDA ajustado dividido pelo resultado financeiro",
+    "comparator": ">=",
+    "threshold": "2,25",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "other",
+    "instrument": "debêntures",
+    "compliance_status": "complied"
+   },
+   "unscored": {
+    "note": {
+     "A": "Same limit as the loans on page 50, printed on its own line for the debentures.",
+     "B": null,
+     "took": "A"
+    }
+   }
+  }
+ ]
+}

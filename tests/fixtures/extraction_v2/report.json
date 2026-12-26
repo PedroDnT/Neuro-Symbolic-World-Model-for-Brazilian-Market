@@ -1,0 +1,90 @@
+{
+ "settings": {
+  "model": "invented/model-1",
+  "reader": "text",
+  "vision_model": null,
+  "effort": null,
+  "prompt_version": "debt-v2.4+retry-41813221+reader-1-e9c028c2"
+ },
+ "check_version": "3",
+ "total": {
+  "companies": 2,
+  "status": {
+   "no_sections": 1,
+   "ok": 1
+  },
+  "kept": {
+   "debt_line": 4,
+   "maturity_bucket": 7,
+   "covenant": 4
+  },
+  "dropped": 4,
+  "cost_usd": "0.014000"
+ },
+ "companies": [
+  {
+   "cd_cvm": 900101,
+   "name": "EMPRESA INVENTADA UM S.A.",
+   "status": "ok",
+   "error": null,
+   "retry_error": null,
+   "kept": {
+    "debt_line": 4,
+    "maturity_bucket": 7,
+    "covenant": 4
+   },
+   "dropped": {
+    "first_reply": {
+     "amount_not_in_quote": 1,
+     "no_amount": 1,
+     "quote_not_on_page": 1
+    },
+    "retry": {
+     "quote_not_on_page": 1
+    }
+   },
+   "repeated_in_retry": 1,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "2000000000",
+   "filed_debt_brl": "2000000000",
+   "calls": 2,
+   "cost_usd": "0.014000",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 3,
+   "picture_pages": [
+    12
+   ]
+  },
+  {
+   "cd_cvm": 900102,
+   "name": "EMPRESA INVENTADA DOIS S.A.",
+   "status": "no_sections",
+   "error": "no_located_page: no page meets the rule (invented)",
+   "retry_error": null,
+   "kept": {
+    "debt_line": 0,
+    "maturity_bucket": 0,
+    "covenant": 0
+   },
+   "dropped": {
+    "first_reply": {},
+    "retry": {}
+   },
+   "repeated_in_retry": 0,
+   "warnings": {},
+   "warning_details": [],
+   "inferred_unit_factor": null,
+   "debt_lines_brl": "0",
+   "filed_debt_brl": "2000000000",
+   "calls": 0,
+   "cost_usd": "0.000000",
+   "earlier_runs": 0,
+   "earlier_cost_usd": "0.000000",
+   "pages": 0,
+   "picture_pages": []
+  }
+ ]
+}

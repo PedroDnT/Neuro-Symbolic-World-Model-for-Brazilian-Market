@@ -1,0 +1,3664 @@
+{
+ "A_sha256": "e6eb8392b200cced8ea1ae60d4961a572de4920737b4a305df7577e7ade7ab62",
+ "B_sha256": "6c274231ea644ac1413dd87d4d65ff3d84a043bbdf293ff7cf2849566e767782",
+ "cd_cvm": 25003,
+ "company": "SIMPAR S.A.",
+ "id_doc": 155854,
+ "agreed": [
+  {
+   "id": "25003-debt_line-bd7a1030f528",
+   "table": "debt_line",
+   "A": {
+    "index": 0,
+    "values": {
+     "amount": "5287623000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": "Table 17.1, page 42 (balance by type of debt with the rate structure), and table 17.2, page 43, were used. Page 25 has the same debt only as a total. Null rate: the page prints only averages.",
+     "picture_only": false,
+     "page": 42,
+     "quote": "Certificados de Recebíveis do Agronegócio - CRA 16,80% CDI + spread mai-37 Real - - 5.287.623 6.040.273",
+     "instrument": "Certificados de Recebíveis do Agronegócio - CRA",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "5.287.623"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 0,
+    "values": {
+     "amount": "5287623000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": "Loans from table 17.1 (page 42) and debentures from table 17.2 (page 43): the only tables with each line. Page 42 prints only an average rate, so stated_rate is null.",
+     "picture_only": false,
+     "page": 42,
+     "quote": "Certificados de Recebíveis do Agronegócio - CRA 16,80% CDI + spread mai-37 Real - - 5.287.623 6.040.273",
+     "instrument": "Certificados de Recebíveis do Agronegócio - CRA",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "5.287.623"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-99cc2c5d3313",
+   "table": "debt_line",
+   "A": {
+    "index": 1,
+    "values": {
+     "amount": "3583560000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "2 indexers in 1 line: IPCA and Selic.",
+     "picture_only": false,
+     "page": 42,
+     "quote": "FINAME Direto 11,86% IPCA + spread / Selic + spread dez-29 Real - - 3.583.560 3.237.551",
+     "instrument": "FINAME Direto",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "3.583.560"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 1,
+    "values": {
+     "amount": "3583560000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "2 indexers in 1 line: IPCA + spread / Selic + spread.",
+     "picture_only": false,
+     "page": 42,
+     "quote": "FINAME Direto 11,86% IPCA + spread / Selic + spread dez-29 Real - - 3.583.560 3.237.551",
+     "instrument": "FINAME Direto",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "3.583.560"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-77c3c50a181c",
+   "table": "debt_line",
+   "A": {
+    "index": 2,
+    "values": {
+     "amount": "2382532000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "2 indexers in 1 line: IPCA and Selic.",
+     "picture_only": false,
+     "page": 42,
+     "quote": "Certificados de Recebíveis Imobiliários - CRI 14,30% IPCA + spread / Selic + spread out-33 Real - - 2.382.532 2.308.940",
+     "instrument": "Certificados de Recebíveis Imobiliários - CRI",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.382.532"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 2,
+    "values": {
+     "amount": "2382532000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "2 indexers in 1 line: IPCA + spread / Selic + spread.",
+     "picture_only": false,
+     "page": 42,
+     "quote": "Certificados de Recebíveis Imobiliários - CRI 14,30% IPCA + spread / Selic + spread out-33 Real - - 2.382.532 2.308.940",
+     "instrument": "Certificados de Recebíveis Imobiliários - CRI",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.382.532"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-66d3959771a7",
+   "table": "debt_line",
+   "A": {
+    "index": 3,
+    "values": {
+     "amount": "2082869000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 42,
+     "quote": "Notas comerciais 17,96% CDI + spread dez-30 Real - - 2.082.869 2.275.358",
+     "instrument": "Notas comerciais",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.082.869"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 3,
+    "values": {
+     "amount": "2082869000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 42,
+     "quote": "Notas comerciais 17,96% CDI + spread dez-30 Real - - 2.082.869 2.275.358",
+     "instrument": "Notas comerciais",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.082.869"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-d55adb035313",
+   "table": "debt_line",
+   "A": {
+    "index": 4,
+    "values": {
+     "amount": "2009284000",
+     "indexer": "FIXED"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 42,
+     "quote": "Certificados de Depósitos Bancários - CDB 14,24% Pré-fixada out/28 Real - - 2.009.284 1.756.203",
+     "instrument": "Certificados de Depósitos Bancários - CDB",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "FIXED",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.009.284"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 4,
+    "values": {
+     "amount": "2009284000",
+     "indexer": "FIXED"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 42,
+     "quote": "Certificados de Depósitos Bancários - CDB 14,24% Pré-fixada out/28 Real - - 2.009.284 1.756.203",
+     "instrument": "Certificados de Depósitos Bancários - CDB",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "FIXED",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.009.284"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-4e41b123feb5",
+   "table": "debt_line",
+   "A": {
+    "index": 5,
+    "values": {
+     "amount": "581335000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 42,
+     "quote": "Nota de Créditos à Exportação - NCE 17,35% CDI + spread set-30 Real - - 581.335 757.486",
+     "instrument": "Nota de Créditos à Exportação - NCE",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "581.335"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 5,
+    "values": {
+     "amount": "581335000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 42,
+     "quote": "Nota de Créditos à Exportação - NCE 17,35% CDI + spread set-30 Real - - 581.335 757.486",
+     "instrument": "Nota de Créditos à Exportação - NCE",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "581.335"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-70f600d6ab4c",
+   "table": "debt_line",
+   "A": {
+    "index": 6,
+    "values": {
+     "amount": "908191000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 42,
+     "quote": "Cédulas de Crédito Bancário - CCB 14,21% CDI + spread mar-30 Real 414.146 - 908.191 355.839",
+     "instrument": "Cédulas de Crédito Bancário - CCB",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "908.191"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 6,
+    "values": {
+     "amount": "908191000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 42,
+     "quote": "Cédulas de Crédito Bancário - CCB 14,21% CDI + spread mar-30 Real 414.146 - 908.191 355.839",
+     "instrument": "Cédulas de Crédito Bancário - CCB",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "908.191"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-12a7d973ead6",
+   "table": "debt_line",
+   "A": {
+    "index": 7,
+    "values": {
+     "amount": "705236000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 42,
+     "quote": "Fundo de Desenvolvimento do Nordeste - FNE 7,12% IPCA + spread mar-42 Real - - 705.236 684.507",
+     "instrument": "Fundo de Desenvolvimento do Nordeste - FNE",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "705.236"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 7,
+    "values": {
+     "amount": "705236000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 42,
+     "quote": "Fundo de Desenvolvimento do Nordeste - FNE 7,12% IPCA + spread mar-42 Real - - 705.236 684.507",
+     "instrument": "Fundo de Desenvolvimento do Nordeste - FNE",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "705.236"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-b2e19565e994",
+   "table": "debt_line",
+   "A": {
+    "index": 8,
+    "values": {
+     "amount": "175624000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 42,
+     "quote": "Fundo de Desenvolvimento do Norte - FNO 7,67% IPCA + spread out-31 Real - - 175.624 180.611",
+     "instrument": "Fundo de Desenvolvimento do Norte - FNO",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "175.624"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 8,
+    "values": {
+     "amount": "175624000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 42,
+     "quote": "Fundo de Desenvolvimento do Norte - FNO 7,67% IPCA + spread out-31 Real - - 175.624 180.611",
+     "instrument": "Fundo de Desenvolvimento do Norte - FNO",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "175.624"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-b695bd32dddf",
+   "table": "debt_line",
+   "A": {
+    "index": 9,
+    "values": {
+     "amount": "25997000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 42,
+     "quote": "Credíto Direto ao Consumidor - CDC 16,35% CDI + spread fev-28 Real - - 25.997 34.466",
+     "instrument": "Credíto Direto ao Consumidor - CDC",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "25.997"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 9,
+    "values": {
+     "amount": "25997000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 42,
+     "quote": "Credíto Direto ao Consumidor - CDC 16,35% CDI + spread fev-28 Real - - 25.997 34.466",
+     "instrument": "Credíto Direto ao Consumidor - CDC",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "25.997"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-11dc7ec78ea7",
+   "table": "debt_line",
+   "A": {
+    "index": 57,
+    "values": {
+     "amount": "96969000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "The line says only 'Pós-fixada' and names no index, so the indexer is OTHER (rule 12). 'CDI' in the line is the short name of the instrument (Certificado de Depósito Interbancário). The check reads it as the indexer and refuses OTHER with indexer_mismatch.",
+     "picture_only": false,
+     "page": 42,
+     "quote": "Certificados de Depósitos Interbancários - CDI 16,02% Pós-fixada abr/26 Real - - 96.969 77.932",
+     "instrument": "Certificados de Depósitos Interbancários - CDI",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "96.969"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 57,
+    "values": {
+     "amount": "96969000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "The page says only 'Pós-fixada', without the indexer. 'CDI' in this row is the name of the certificate.",
+     "picture_only": false,
+     "page": 42,
+     "quote": "Certificados de Depósitos Interbancários - CDI 16,02% Pós-fixada abr/26 Real - - 96.969 77.932",
+     "instrument": "Certificados de Depósitos Interbancários - CDI",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "96.969"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-a8d27f925dce",
+   "table": "debt_line",
+   "A": {
+    "index": 10,
+    "values": {
+     "amount": "18057000",
+     "indexer": "TJLP_TLP"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 42,
+     "quote": "Financiadora de Estudos e Projetos - FINEP 13,87% TJLP + spread jul-30 Real - - 18.057 21.447",
+     "instrument": "Financiadora de Estudos e Projetos - FINEP",
+     "lender": "Financiadora de Estudos e Projetos - FINEP",
+     "stated_rate": null,
+     "indexer": "TJLP_TLP",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "18.057"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 10,
+    "values": {
+     "amount": "18057000",
+     "indexer": "TJLP_TLP"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 42,
+     "quote": "Financiadora de Estudos e Projetos - FINEP 13,87% TJLP + spread jul-30 Real - - 18.057 21.447",
+     "instrument": "Financiadora de Estudos e Projetos - FINEP",
+     "lender": "Financiadora de Estudos e Projetos - FINEP",
+     "stated_rate": null,
+     "indexer": "TJLP_TLP",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "18.057"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-c816cda99006",
+   "table": "debt_line",
+   "A": {
+    "index": 11,
+    "values": {
+     "amount": "50000",
+     "indexer": "FIXED"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 42,
+     "quote": "Letras de Arrendamento Mercantil - LAM - Pré-fixada n/a Real - - 50 -",
+     "instrument": "Letras de Arrendamento Mercantil - LAM",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "FIXED",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "50"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 11,
+    "values": {
+     "amount": "50000",
+     "indexer": "FIXED"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 42,
+     "quote": "Letras de Arrendamento Mercantil - LAM - Pré-fixada n/a Real - - 50 -",
+     "instrument": "Letras de Arrendamento Mercantil - LAM",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "FIXED",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "50"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-3a32a70f3f53",
+   "table": "debt_line",
+   "A": {
+    "index": 12,
+    "values": {
+     "amount": "906337000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "2 indexers in 1 line: Pré-fixada and CDI.",
+     "picture_only": false,
+     "page": 42,
+     "quote": "Certificados de Direitos Creditórios do Agronegócio - CDCA 13,14% Pré-fixada / CDI + spread set-31 Real - - 906.337 859.228",
+     "instrument": "Certificados de Direitos Creditórios do Agronegócio - CDCA",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "906.337"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 12,
+    "values": {
+     "amount": "906337000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "2 indexers in 1 line: Pré-fixada / CDI + spread.",
+     "picture_only": false,
+     "page": 42,
+     "quote": "CDCA 13,14% Pré-fixada / CDI + spread set-31 Real - - 906.337 859.228",
+     "instrument": "Certificados de Direitos Creditórios do Agronegócio - CDCA",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "906.337"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-39b017be56c5",
+   "table": "debt_line",
+   "A": {
+    "index": 13,
+    "values": {
+     "amount": "51320000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 42,
+     "quote": "Fundo Constitucional do Centro-Oeste - FCO 6,21% IPCA + spread set-39 Real - - 51.320 23.348",
+     "instrument": "Fundo Constitucional do Centro-Oeste - FCO",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "51.320"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 13,
+    "values": {
+     "amount": "51320000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 42,
+     "quote": "Fundo Constitucional do Centro-Oeste - FCO 6,21% IPCA + spread set-39 Real - - 51.320 23.348",
+     "instrument": "Fundo Constitucional do Centro-Oeste - FCO",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "51.320"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-d6570148362b",
+   "table": "debt_line",
+   "A": {
+    "index": 14,
+    "values": {
+     "amount": "6303403000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 42,
+     "quote": "Senior Notes - BOND 9,50% Pré=fixada fev-31 Dólar - - 6.303.403 8.057.300",
+     "instrument": "Senior Notes - BOND",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "6.303.403"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 14,
+    "values": {
+     "amount": "6303403000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 42,
+     "quote": "Senior Notes - BOND 9,50% Pré=fixada fev-31 Dólar - - 6.303.403 8.057.300",
+     "instrument": "Senior Notes - BOND",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "6.303.403"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-2f98e49039a7",
+   "table": "debt_line",
+   "A": {
+    "index": 15,
+    "values": {
+     "amount": "5264336000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": "The line prints currency Dólar and rate CDI + spread. The page does not say in words that this line is swapped.",
+     "picture_only": false,
+     "page": 42,
+     "quote": "Crédito internacional 15,91% CDI + spread out-28 Dólar - - 5.264.336 2.715.339",
+     "instrument": "Crédito internacional",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "5.264.336"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 15,
+    "values": {
+     "amount": "5264336000",
+     "indexer": "USD"
+    },
+    "item": {
+     "note": "Currency 'Dólar' with 'CDI + spread' (probably after a swap that only a general sentence names): the currency gives the indexer.",
+     "picture_only": false,
+     "page": 42,
+     "quote": "Crédito internacional 15,91% CDI + spread out-28 Dólar - - 5.264.336 2.715.339",
+     "instrument": "Crédito internacional",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "USD",
+     "currency": "USD",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "5.264.336"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-5fe7d8a8d760",
+   "table": "debt_line",
+   "A": {
+    "index": 16,
+    "values": {
+     "amount": "669172000",
+     "indexer": "OTHER_FX"
+    },
+    "item": {
+     "note": "The line names 2 currencies, Dólar and Euro, with 1 amount.",
+     "picture_only": false,
+     "page": 42,
+     "quote": "Banco Interamericano de Desenvolvimento - BID 9,29% CDI + spread dez-31 Dólar e Euro - - 669.172 706.941",
+     "instrument": "Banco Interamericano de Desenvolvimento - BID",
+     "lender": "Banco Interamericano de Desenvolvimento - BID",
+     "stated_rate": null,
+     "indexer": "OTHER_FX",
+     "currency": null,
+     "swapped_to_cdi": false,
+     "amounts": [
+      "669.172"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 16,
+    "values": {
+     "amount": "669172000",
+     "indexer": "OTHER_FX"
+    },
+    "item": {
+     "note": "Currency 'Dólar e Euro': 2 foreign currencies in 1 line, so OTHER_FX and null.",
+     "picture_only": false,
+     "page": 42,
+     "quote": "Banco Interamericano de Desenvolvimento - BID 9,29% CDI + spread dez-31 Dólar e Euro - - 669.172 706.941",
+     "instrument": "Banco Interamericano de Desenvolvimento - BID",
+     "lender": "Banco Interamericano de Desenvolvimento - BID",
+     "stated_rate": null,
+     "indexer": "OTHER_FX",
+     "currency": null,
+     "swapped_to_cdi": false,
+     "amounts": [
+      "669.172"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-a93a9426b1b3",
+   "table": "debt_line",
+   "A": {
+    "index": 17,
+    "values": {
+     "amount": "176805000",
+     "indexer": "OTHER_FX"
+    },
+    "item": {
+     "note": "The line names Dólar and Real with 1 amount, inside the group Em moeda estrangeira.",
+     "picture_only": false,
+     "page": 42,
+     "quote": "Outros 15,94% \"Pré-fixada\" ago-28 Dólar e Real - - 176.805 24.426",
+     "instrument": "Outros",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER_FX",
+     "currency": null,
+     "swapped_to_cdi": false,
+     "amounts": [
+      "176.805"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 17,
+    "values": {
+     "amount": "176805000",
+     "indexer": "OTHER_FX"
+    },
+    "item": {
+     "note": "Currency 'Dólar e Real' below the heading 'Em moeda estrangeira': 2 currencies in 1 line, so OTHER_FX and null; USD is the other possible answer.",
+     "picture_only": false,
+     "page": 42,
+     "quote": "Outros 15,94% \"Pré-fixada\" ago-28 Dólar e Real - - 176.805 24.426",
+     "instrument": "Outros",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER_FX",
+     "currency": null,
+     "swapped_to_cdi": false,
+     "amounts": [
+      "176.805"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-e5dd0fbd03bb",
+   "table": "debt_line",
+   "A": {
+    "index": 18,
+    "values": {
+     "amount": "37113000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "1ª Emissão (antiga 13ª emissão) - - 105.060 CDI + 2,20% - - 105.060 20/05/2019 20/05/2026 Semestral Quirografárias JSMLB3 37.113 82.393",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI + 2,20%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "37.113"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 18,
+    "values": {
+     "amount": "37113000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "1ª Emissão (antiga 13ª emissão) - - 105.060 CDI + 2,20% - - 105.060 20/05/2019 20/05/2026 Semestral Quirografárias JSMLB3 37.113 82.393",
+     "instrument": "1ª Emissão (antiga 13ª emissão)",
+     "lender": null,
+     "stated_rate": "CDI + 2,20%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "37.113"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-c9c2d9c65f36",
+   "table": "debt_line",
+   "A": {
+    "index": 19,
+    "values": {
+     "amount": "1521537000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "The series have CDI and IPCA, and the line has 1 balance.",
+     "picture_only": false,
+     "page": 43,
+     "quote": "3ª Emissão 1.245.000 CDI+3,50% 255.000 IPCA+7,97% - - 1.500.000 15/09/2021 15/09/2031 Semestral Quirografárias JSMLA5/B5 1.521.537 1.505.703",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.521.537"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 19,
+    "values": {
+     "amount": "1521537000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "CDI and IPCA series in 1 line, so OTHER and no single rate.",
+     "picture_only": false,
+     "page": 43,
+     "quote": "3ª Emissão 1.245.000 CDI+3,50% 255.000 IPCA+7,97% - - 1.500.000 15/09/2021 15/09/2031 Semestral Quirografárias JSMLA5/B5 1.521.537 1.505.703",
+     "instrument": "3ª Emissão",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.521.537"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-647a1ba75628",
+   "table": "debt_line",
+   "A": {
+    "index": 20,
+    "values": {
+     "amount": "796229000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "5ª emissão 750.000 CDI+3,00% - - - - 750.000 15/08/2022 15/08/2029 Semestral Flutuantes SIMH15 796.229 784.112",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI+3,00%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "796.229"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 20,
+    "values": {
+     "amount": "796229000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "5ª emissão 750.000 CDI+3,00% - - - - 750.000 15/08/2022 15/08/2029 Semestral Flutuantes SIMH15 796.229 784.112",
+     "instrument": "5ª emissão",
+     "lender": null,
+     "stated_rate": "CDI+3,00%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "796.229"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-2dd04b3e2875",
+   "table": "debt_line",
+   "A": {
+    "index": 21,
+    "values": {
+     "amount": "845171000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "6ª emissão 850.000 CDI+3,20% - - - - 850.000 20/12/2022 20/12/2032 Semestral Quirografárias SIMH16 845.171 843.480",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI+3,20%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "845.171"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 21,
+    "values": {
+     "amount": "845171000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "6ª emissão 850.000 CDI+3,20% - - - - 850.000 20/12/2022 20/12/2032 Semestral Quirografárias SIMH16 845.171 843.480",
+     "instrument": "6ª emissão",
+     "lender": null,
+     "stated_rate": "CDI+3,20%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "845.171"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-fdca9e2e2eea",
+   "table": "debt_line",
+   "A": {
+    "index": 22,
+    "values": {
+     "amount": "53120000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "10ª Emissão 352.000 CDI+2,70% - - - - 352.000 20/03/2017 20/09/2028 Semestral Quirografárias JSML10 53.120 52.520",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI+2,70%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "53.120"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 22,
+    "values": {
+     "amount": "53120000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "10ª Emissão 352.000 CDI+2,70% - - - - 352.000 20/03/2017 20/09/2028 Semestral Quirografárias JSML10 53.120 52.520",
+     "instrument": "10ª Emissão",
+     "lender": null,
+     "stated_rate": "CDI+2,70%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "53.120"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-8ad6daafab81",
+   "table": "debt_line",
+   "A": {
+    "index": 23,
+    "values": {
+     "amount": "139117000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "11ª Emissão 400.000 CDI+2,70% - - - - 400.000 20/06/2017 20/09/2028 Semestral Flutuante JSMLA1 139.117 137.109",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI+2,70%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "139.117"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 23,
+    "values": {
+     "amount": "139117000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "11ª Emissão 400.000 CDI+2,70% - - - - 400.000 20/06/2017 20/09/2028 Semestral Flutuante JSMLA1 139.117 137.109",
+     "instrument": "11ª Emissão",
+     "lender": null,
+     "stated_rate": "CDI+2,70%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "139.117"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-f52a6a80c32e",
+   "table": "debt_line",
+   "A": {
+    "index": 24,
+    "values": {
+     "amount": "196325000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "12ª Emissão 600.000 CDI+2,70% - - - - 600.000 20/12/2018 20/09/2028 Semestral Flutuante JSMLA2 196.325 193.798",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI+2,70%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "196.325"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 24,
+    "values": {
+     "amount": "196325000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "12ª Emissão 600.000 CDI+2,70% - - - - 600.000 20/12/2018 20/09/2028 Semestral Flutuante JSMLA2 196.325 193.798",
+     "instrument": "12ª Emissão",
+     "lender": null,
+     "stated_rate": "CDI+2,70%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "196.325"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-a146a9595ebf",
+   "table": "debt_line",
+   "A": {
+    "index": 25,
+    "values": {
+     "amount": "700521000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "15ª Emissão 700.000 CDI+2,70% - - - - 700.000 20/10/2021 20/10/2028 Semestral Quirografária JSLGA5 700.521 715.070",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI+2,70%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "700.521"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 25,
+    "values": {
+     "amount": "700521000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "15ª Emissão 700.000 CDI+2,70% - - - - 700.000 20/10/2021 20/10/2028 Semestral Quirografária JSLGA5 700.521 715.070",
+     "instrument": "15ª Emissão",
+     "lender": null,
+     "stated_rate": "CDI+2,70%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "700.521"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-a2dced1e280d",
+   "table": "debt_line",
+   "A": {
+    "index": 26,
+    "values": {
+     "amount": "299435000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "17ª Emissão 300.000 CDI+2,35% - - - - 300.000 20/12/2023 20/12/2028 Semestral Quirografária JSLGA7 299.435 298.674",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI+2,35%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "299.435"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 26,
+    "values": {
+     "amount": "299435000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "17ª Emissão 300.000 CDI+2,35% - - - - 300.000 20/12/2023 20/12/2028 Semestral Quirografária JSLGA7 299.435 298.674",
+     "instrument": "17ª Emissão",
+     "lender": null,
+     "stated_rate": "CDI+2,35%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "299.435"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-133d5ca5dcfe",
+   "table": "debt_line",
+   "A": {
+    "index": 27,
+    "values": {
+     "amount": "207906000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "18ª Emissão 200.000 CDI+2,35% - - - - 200.000 20/03/2024 20/03/2029 Semestral Quirografária JSLGA8 207.906 205.433",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI+2,35%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "207.906"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 27,
+    "values": {
+     "amount": "207906000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "18ª Emissão 200.000 CDI+2,35% - - - - 200.000 20/03/2024 20/03/2029 Semestral Quirografária JSLGA8 207.906 205.433",
+     "instrument": "18ª Emissão",
+     "lender": null,
+     "stated_rate": "CDI+2,35%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "207.906"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-bd7b32c6f617",
+   "table": "debt_line",
+   "A": {
+    "index": 28,
+    "values": {
+     "amount": "294936000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "19ª Emissão 300.000 CDI+2,30% - - - - 300.000 20/06/2025 20/06/2030 Semestral Quirografária JSLGA9 294.936 -",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI+2,30%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "294.936"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 28,
+    "values": {
+     "amount": "294936000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "19ª Emissão 300.000 CDI+2,30% - - - - 300.000 20/06/2025 20/06/2030 Semestral Quirografária JSLGA9 294.936 -",
+     "instrument": "19ª Emissão",
+     "lender": null,
+     "stated_rate": "CDI+2,30%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "294.936"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-2097a7b92044",
+   "table": "debt_line",
+   "A": {
+    "index": 29,
+    "values": {
+     "amount": "150734000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "2ª Emissão 150.000 CDI+2,90% - - - - 150.000 15/12/2020 15/12/2026 Semestral Flutuantes CSBR 12 150.734 149.730",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI+2,90%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "150.734"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 29,
+    "values": {
+     "amount": "150734000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "2ª Emissão 150.000 CDI+2,90% - - - - 150.000 15/12/2020 15/12/2026 Semestral Flutuantes CSBR 12 150.734 149.730",
+     "instrument": "2ª Emissão",
+     "lender": null,
+     "stated_rate": "CDI+2,90%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "150.734"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-09ff7e8c3601",
+   "table": "debt_line",
+   "A": {
+    "index": 30,
+    "values": {
+     "amount": "68509000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "2ª Emissão 417.500 CDI + 2,00% - - 417.500 20/08/2019 20/08/2026 Semestral Quirografárias VAMO 22 68.509 174.219",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI + 2,00%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "68.509"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 30,
+    "values": {
+     "amount": "68509000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "2ª Emissão 417.500 CDI + 2,00% - - 417.500 20/08/2019 20/08/2026 Semestral Quirografárias VAMO 22 68.509 174.219",
+     "instrument": "2ª Emissão",
+     "lender": null,
+     "stated_rate": "CDI + 2,00%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "68.509"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-5d9652af7602",
+   "table": "debt_line",
+   "A": {
+    "index": 31,
+    "values": {
+     "amount": "1011592000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "The series have CDI and IPCA, and the line has 1 balance.",
+     "picture_only": false,
+     "page": 43,
+     "quote": "3ª Emissão 311.790 CDI + 2,30% 223.750 CDI + 2,75% 464.460 IPCA + 6,36% 1.000.000 15/06/2021 15/06/2031 Semestral Quirografárias VAMO13/23/33 1.011.592 943.548",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.011.592"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 31,
+    "values": {
+     "amount": "1011592000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "CDI and IPCA series in 1 line, so OTHER and no single rate.",
+     "picture_only": false,
+     "page": 43,
+     "quote": "3ª Emissão 311.790 CDI + 2,30% 223.750 CDI + 2,75% 464.460 IPCA + 6,36% 1.000.000 15/06/2021 15/06/2031 Semestral Quirografárias VAMO13/23/33 1.011.592 943.548",
+     "instrument": "3ª Emissão",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.011.592"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-d52e0886d669",
+   "table": "debt_line",
+   "A": {
+    "index": 32,
+    "values": {
+     "amount": "2006720000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "The series have CDI and IPCA, and the line has 1 balance.",
+     "picture_only": false,
+     "page": 43,
+     "quote": "4ª Emissão 1.000.000 CDI + 2,40% 432.961 CDI + 2,80% 567.039 IPCA + 7,69% 2.000.000 15/10/2021 15/10/2031 Semestral Quirografárias VAMO14/24/34 2.006.720 2.044.768",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.006.720"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 32,
+    "values": {
+     "amount": "2006720000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "CDI and IPCA series in 1 line, so OTHER and no single rate.",
+     "picture_only": false,
+     "page": 43,
+     "quote": "4ª Emissão 1.000.000 CDI + 2,40% 432.961 CDI + 2,80% 567.039 IPCA + 7,69% 2.000.000 15/10/2021 15/10/2031 Semestral Quirografárias VAMO14/24/34 2.006.720 2.044.768",
+     "instrument": "4ª Emissão",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.006.720"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-939ecaa48388",
+   "table": "debt_line",
+   "A": {
+    "index": 33,
+    "values": {
+     "amount": "250674000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "7ª Emissão 250.000 CDI + 2,17% - - - - 250.000 15/06/2023 15/06/2028 Semestral Quirografárias VAMO17 250.674 249.779",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI + 2,17%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "250.674"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 33,
+    "values": {
+     "amount": "250674000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "7ª Emissão 250.000 CDI + 2,17% - - - - 250.000 15/06/2023 15/06/2028 Semestral Quirografárias VAMO17 250.674 249.779",
+     "instrument": "7ª Emissão",
+     "lender": null,
+     "stated_rate": "CDI + 2,17%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "250.674"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-7b0541066169",
+   "table": "debt_line",
+   "A": {
+    "index": 34,
+    "values": {
+     "amount": "249218000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "9ª Emissão 550.000 CDI + 2,35% - - - - 550.000 20/12/2023 20/12/2028 Semestral Quirografárias VAMO19 249.218 549.466",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI + 2,35%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "249.218"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 34,
+    "values": {
+     "amount": "249218000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "9ª Emissão 550.000 CDI + 2,35% - - - - 550.000 20/12/2023 20/12/2028 Semestral Quirografárias VAMO19 249.218 549.466",
+     "instrument": "9ª Emissão",
+     "lender": null,
+     "stated_rate": "CDI + 2,35%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "249.218"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-1760146d318a",
+   "table": "debt_line",
+   "A": {
+    "index": 35,
+    "values": {
+     "amount": "528703000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "10ª Emissão 500.000 CDI + 2,35% - - - - 500.000 21/02/2024 21/02/2029 Semestral Quirografárias VAMOA0 528.703 521.374",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI + 2,35%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "528.703"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 35,
+    "values": {
+     "amount": "528703000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "10ª Emissão 500.000 CDI + 2,35% - - - - 500.000 21/02/2024 21/02/2029 Semestral Quirografárias VAMOA0 528.703 521.374",
+     "instrument": "10ª Emissão",
+     "lender": null,
+     "stated_rate": "CDI + 2,35%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "528.703"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-3f7c255bd396",
+   "table": "debt_line",
+   "A": {
+    "index": 36,
+    "values": {
+     "amount": "1043179000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "11ª Emissão 1.050.000 CDI + 2,35% - - - - 1.050.000 25/06/2024 25/06/2029 Semestral Quirografárias VAMOA1 1.043.179 1.039.601",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI + 2,35%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.043.179"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 36,
+    "values": {
+     "amount": "1043179000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "11ª Emissão 1.050.000 CDI + 2,35% - - - - 1.050.000 25/06/2024 25/06/2029 Semestral Quirografárias VAMOA1 1.043.179 1.039.601",
+     "instrument": "11ª Emissão",
+     "lender": null,
+     "stated_rate": "CDI + 2,35%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.043.179"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-d3cf1947eae1",
+   "table": "debt_line",
+   "A": {
+    "index": 37,
+    "values": {
+     "amount": "617381000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "13ª Emissão 600.000 CDI + 2,25% - - - - 600.000 20/09/2025 20/09/2030 Semestral Quirografárias VAMOA3 617.381 -",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI + 2,25%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "617.381"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 37,
+    "values": {
+     "amount": "617381000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "13ª Emissão 600.000 CDI + 2,25% - - - - 600.000 20/09/2025 20/09/2030 Semestral Quirografárias VAMOA3 617.381 -",
+     "instrument": "13ª Emissão",
+     "lender": null,
+     "stated_rate": "CDI + 2,25%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "617.381"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-9e9842c6465c",
+   "table": "debt_line",
+   "A": {
+    "index": 38,
+    "values": {
+     "amount": "558744000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "1° Emissão (Automob S.A.) 550.000 CDI+ 2,90% - - - - 550.000 09/05/2022 15/05/2028 Semestral Quirografárias OGHD11 558.744 555.580",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI+ 2,90%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "558.744"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 38,
+    "values": {
+     "amount": "558744000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "1° Emissão (Automob S.A.) 550.000 CDI+ 2,90% - - - - 550.000 09/05/2022 15/05/2028 Semestral Quirografárias OGHD11 558.744 555.580",
+     "instrument": "1° Emissão (Automob S.A.)",
+     "lender": null,
+     "stated_rate": "CDI+ 2,90%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "558.744"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-449c5dfaa92a",
+   "table": "debt_line",
+   "A": {
+    "index": 39,
+    "values": {
+     "amount": "125189000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "1ª Emissão da Ponto Veículos 125.000 CDI+ 2,50% - - - - 125.000 15/12/2023 15/12/2026 Semestral Quirografárias OGHD13 125.189 124.996",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI+ 2,50%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "125.189"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 39,
+    "values": {
+     "amount": "125189000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "1ª Emissão da Ponto Veículos 125.000 CDI+ 2,50% - - - - 125.000 15/12/2023 15/12/2026 Semestral Quirografárias OGHD13 125.189 124.996",
+     "instrument": "1ª Emissão da Ponto Veículos",
+     "lender": null,
+     "stated_rate": "CDI+ 2,50%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "125.189"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-2e9054d75f81",
+   "table": "debt_line",
+   "A": {
+    "index": 40,
+    "values": {
+     "amount": "349067000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "1ª Emissão da Original Veículos 350.000 CDI+ 2,50% - - - - 350.000 20/06/2024 20/06/2027 Semestral Quirografárias OGHD14 349.067 347.274",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI+ 2,50%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "349.067"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 40,
+    "values": {
+     "amount": "349067000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "1ª Emissão da Original Veículos 350.000 CDI+ 2,50% - - - - 350.000 20/06/2024 20/06/2027 Semestral Quirografárias OGHD14 349.067 347.274",
+     "instrument": "1ª Emissão da Original Veículos",
+     "lender": null,
+     "stated_rate": "CDI+ 2,50%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "349.067"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-4271730cc083",
+   "table": "debt_line",
+   "A": {
+    "index": 41,
+    "values": {
+     "amount": "191968000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "4ª Emissão - - - - 283.550 CDI+2,05% 283.550 27/06/2019 27/07/2027 Semestral Quirografárias MOVI 34 191.968 298.918",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI+2,05%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "191.968"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 41,
+    "values": {
+     "amount": "191968000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "4ª Emissão - - - - 283.550 CDI+2,05% 283.550 27/06/2019 27/07/2027 Semestral Quirografárias MOVI 34 191.968 298.918",
+     "instrument": "4ª Emissão",
+     "lender": null,
+     "stated_rate": "CDI+2,05%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "191.968"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-263a1e203edf",
+   "table": "debt_line",
+   "A": {
+    "index": 42,
+    "values": {
+     "amount": "874680000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "The series have CDI and IPCA, and the line has 1 balance.",
+     "picture_only": false,
+     "page": 43,
+     "quote": "7ª Emissão 1.150.000 CDI + 2,70% 250.000 CDI + 2,90% 350.000 IPCA + 7,63% 1.750.000 15/09/2021 15/09/2031 Semestral Quirografárias MOVI17/27/37 874.680 1.619.957",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "874.680"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 42,
+    "values": {
+     "amount": "874680000",
+     "indexer": "OTHER"
+    },
+    "item": {
+     "note": "CDI and IPCA series in 1 line, so OTHER and no single rate.",
+     "picture_only": false,
+     "page": 43,
+     "quote": "7ª Emissão 1.150.000 CDI + 2,70% 250.000 CDI + 2,90% 350.000 IPCA + 7,63% 1.750.000 15/09/2021 15/09/2031 Semestral Quirografárias MOVI17/27/37 874.680 1.619.957",
+     "instrument": "7ª Emissão",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "OTHER",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "874.680"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-5e2bfd101a06",
+   "table": "debt_line",
+   "A": {
+    "index": 43,
+    "values": {
+     "amount": "1067871000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "8ª Emissão 408.169 IPCA+ 8,05% 591.831 IPCA + 8,34% - - 1.000.000 15/06/2022 15/06/2032 Semestral Quirografárias MOVI18/28 1.067.871 1.070.089",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.067.871"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 43,
+    "values": {
+     "amount": "1067871000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": "The series have different rates, so stated_rate is null.",
+     "picture_only": false,
+     "page": 43,
+     "quote": "8ª Emissão 408.169 IPCA+ 8,05% 591.831 IPCA + 8,34% - - 1.000.000 15/06/2022 15/06/2032 Semestral Quirografárias MOVI18/28 1.067.871 1.070.089",
+     "instrument": "8ª Emissão",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.067.871"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-5e43a101ce39",
+   "table": "debt_line",
+   "A": {
+    "index": 44,
+    "values": {
+     "amount": "155564000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "12ª Emissão 1.000.000 CDI + 2,10% - - - - 1.000.000 30/10/2023 15/10/2026 Semestral Quirografárias MOVIA2 155.564 752.064",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI + 2,10%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "155.564"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 44,
+    "values": {
+     "amount": "155564000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "12ª Emissão 1.000.000 CDI + 2,10% - - - - 1.000.000 30/10/2023 15/10/2026 Semestral Quirografárias MOVIA2 155.564 752.064",
+     "instrument": "12ª Emissão",
+     "lender": null,
+     "stated_rate": "CDI + 2,10%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "155.564"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-1030da22933a",
+   "table": "debt_line",
+   "A": {
+    "index": 45,
+    "values": {
+     "amount": "604911000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "13ª Emissão 800.000 CDI + 2,50% - - - - 800.000 05/03/2024 05/03/2027 Semestral Quirografárias MOVIA3 604.911 827.523",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI + 2,50%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "604.911"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 45,
+    "values": {
+     "amount": "604911000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "13ª Emissão 800.000 CDI + 2,50% - - - - 800.000 05/03/2024 05/03/2027 Semestral Quirografárias MOVIA3 604.911 827.523",
+     "instrument": "13ª Emissão",
+     "lender": null,
+     "stated_rate": "CDI + 2,50%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "604.911"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-bc33a763dcd5",
+   "table": "debt_line",
+   "A": {
+    "index": 46,
+    "values": {
+     "amount": "2674846000",
+     "indexer": "FIXED"
+    },
+    "item": {
+     "note": "The line prints only 1 balance. It is the one of 31/12/2025, because the total of that column needs it.",
+     "picture_only": false,
+     "page": 43,
+     "quote": "14ª Emissão 2.573.720 8,20% - - - - 2.573.720 14/05/2024 09/04/2029 Semestral Quirografárias MOVIA4 2.674.846",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "8,20%",
+     "indexer": "FIXED",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.674.846"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 46,
+    "values": {
+     "amount": "2674846000",
+     "indexer": "FIXED"
+    },
+    "item": {
+     "note": "The table prints only a rate in percent and no currency.",
+     "picture_only": false,
+     "page": 43,
+     "quote": "14ª Emissão 2.573.720 8,20% - - - - 2.573.720 14/05/2024 09/04/2029 Semestral Quirografárias MOVIA4 2.674.846",
+     "instrument": "14ª Emissão",
+     "lender": null,
+     "stated_rate": "8,20%",
+     "indexer": "FIXED",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "2.674.846"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-d7d5618fd519",
+   "table": "debt_line",
+   "A": {
+    "index": 47,
+    "values": {
+     "amount": "362470000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "15ª Emissão 340.000 CDI + 2,30% - - - - 340.000 30/07/2024 30/07/2028 Semestral Quirografárias MOVIA5 362.470 354.586",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI + 2,30%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "362.470"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 47,
+    "values": {
+     "amount": "362470000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "15ª Emissão 340.000 CDI + 2,30% - - - - 340.000 30/07/2024 30/07/2028 Semestral Quirografárias MOVIA5 362.470 354.586",
+     "instrument": "15ª Emissão",
+     "lender": null,
+     "stated_rate": "CDI + 2,30%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "362.470"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-875b423185d2",
+   "table": "debt_line",
+   "A": {
+    "index": 48,
+    "values": {
+     "amount": "998087000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "16ª Emissão 500.000 CDI + 2,30% 500.000 CDI + 2,70% - - 1.000.000 27/11/2024 27/11/2031 Semestral Quirografárias MOVIA6/B6 998.087 981.726",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "998.087"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 48,
+    "values": {
+     "amount": "998087000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": "The series have different rates, so stated_rate is null.",
+     "picture_only": false,
+     "page": 43,
+     "quote": "16ª Emissão 500.000 CDI + 2,30% 500.000 CDI + 2,70% - - 1.000.000 27/11/2024 27/11/2031 Semestral Quirografárias MOVIA6/B6 998.087 981.726",
+     "instrument": "16ª Emissão",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "998.087"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-1ce627a27ada",
+   "table": "debt_line",
+   "A": {
+    "index": 49,
+    "values": {
+     "amount": "617823000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "17° Emissão (antiga 6ª Emissão RAC) 400.000 IPCA + 7,17% 300.000 IPCA + 7,24% - - 700.000 15/04/2021 15/06/2028 Semestral Flutuantes MVLV16/26 617.823 953.830",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "617.823"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 49,
+    "values": {
+     "amount": "617823000",
+     "indexer": "IPCA"
+    },
+    "item": {
+     "note": "The series have different rates, so stated_rate is null.",
+     "picture_only": false,
+     "page": 43,
+     "quote": "17° Emissão (antiga 6ª Emissão RAC) 400.000 IPCA + 7,17% 300.000 IPCA + 7,24% - - 700.000 15/04/2021 15/06/2028 Semestral Flutuantes MVLV16/26 617.823 953.830",
+     "instrument": "17° Emissão (antiga 6ª Emissão RAC)",
+     "lender": null,
+     "stated_rate": null,
+     "indexer": "IPCA",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "617.823"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-e757900a2215",
+   "table": "debt_line",
+   "A": {
+    "index": 50,
+    "values": {
+     "amount": "840922000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "18° Emissão (antiga 9ª Emissão RAC) 1.000.000 CDI + 2,95% - - - - 1.000.000 05/04/2022 05/04/2027 Semestral Flutuantes MVLV19 840.922 949.617",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI + 2,95%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "840.922"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 50,
+    "values": {
+     "amount": "840922000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "18° Emissão (antiga 9ª Emissão RAC) 1.000.000 CDI + 2,95% - - - - 1.000.000 05/04/2022 05/04/2027 Semestral Flutuantes MVLV19 840.922 949.617",
+     "instrument": "18° Emissão (antiga 9ª Emissão RAC)",
+     "lender": null,
+     "stated_rate": "CDI + 2,95%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "840.922"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-e2d00cf6f7d7",
+   "table": "debt_line",
+   "A": {
+    "index": 51,
+    "values": {
+     "amount": "272624000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "19° Emissão (antiga 11ª Emissão RAC) 600.000 CDI + 2,90% - - - - 600.000 22/12/2022 22/12/2027 Semestral Quirografárias MVLVA1 272.624 531.680",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI + 2,90%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "272.624"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 51,
+    "values": {
+     "amount": "272624000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "19° Emissão (antiga 11ª Emissão RAC) 600.000 CDI + 2,90% - - - - 600.000 22/12/2022 22/12/2027 Semestral Quirografárias MVLVA1 272.624 531.680",
+     "instrument": "19° Emissão (antiga 11ª Emissão RAC)",
+     "lender": null,
+     "stated_rate": "CDI + 2,90%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "272.624"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-fbed880317ae",
+   "table": "debt_line",
+   "A": {
+    "index": 52,
+    "values": {
+     "amount": "743959000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "20° Emissão (antiga 12ª Emissão RAC) 750.000 CDI + 2,30% - - - - 750.000 25/06/2024 25/06/2028 Semestral Quirografárias MVLVA2 743.959 740.726",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI + 2,30%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "743.959"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 52,
+    "values": {
+     "amount": "743959000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "20° Emissão (antiga 12ª Emissão RAC) 750.000 CDI + 2,30% - - - - 750.000 25/06/2024 25/06/2028 Semestral Quirografárias MVLVA2 743.959 740.726",
+     "instrument": "20° Emissão (antiga 12ª Emissão RAC)",
+     "lender": null,
+     "stated_rate": "CDI + 2,30%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "743.959"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-217e93b43f1c",
+   "table": "debt_line",
+   "A": {
+    "index": 53,
+    "values": {
+     "amount": "1477800000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "21° Emissão (antiga 13ª Emissão RAC) 260.000 CDI + 2,50% 1.140.000 CDI + 2,50% - - 1.400.000 29/08/2024 10/08/2028 Semestral Quirografárias MVLVA3/B3 1.477.800 1.439.999",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI + 2,50%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.477.800"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 53,
+    "values": {
+     "amount": "1477800000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "21° Emissão (antiga 13ª Emissão RAC) 260.000 CDI + 2,50% 1.140.000 CDI + 2,50% - - 1.400.000 29/08/2024 10/08/2028 Semestral Quirografárias MVLVA3/B3 1.477.800 1.439.999",
+     "instrument": "21° Emissão (antiga 13ª Emissão RAC)",
+     "lender": null,
+     "stated_rate": "CDI + 2,50%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.477.800"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-4e40b714f656",
+   "table": "debt_line",
+   "A": {
+    "index": 54,
+    "values": {
+     "amount": "734150000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "22º Emissão 750.000 CDI + 2,30% - - - - 750.000 15/06/2025 15/06/2030 Semestral Quirografárias MOVIB2 734.150 -",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI + 2,30%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "734.150"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 54,
+    "values": {
+     "amount": "734150000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "22º Emissão 750.000 CDI + 2,30% - - - - 750.000 15/06/2025 15/06/2030 Semestral Quirografárias MOVIB2 734.150 -",
+     "instrument": "22º Emissão",
+     "lender": null,
+     "stated_rate": "CDI + 2,30%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "734.150"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-e1afaa640944",
+   "table": "debt_line",
+   "A": {
+    "index": 55,
+    "values": {
+     "amount": "1018741000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "23ª Emissão 1.000.000 CDI + 2,30% - - - - 1.000.000 01/10/2025 15/03/2031 Semestral Quirografárias MOVIC2 1.018.741 -",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI + 2,30%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.018.741"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 55,
+    "values": {
+     "amount": "1018741000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "23ª Emissão 1.000.000 CDI + 2,30% - - - - 1.000.000 01/10/2025 15/03/2031 Semestral Quirografárias MOVIC2 1.018.741 -",
+     "instrument": "23ª Emissão",
+     "lender": null,
+     "stated_rate": "CDI + 2,30%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "1.018.741"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-debt_line-ab7a7527d7e4",
+   "table": "debt_line",
+   "A": {
+    "index": 56,
+    "values": {
+     "amount": "752437000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "24ª Emissão 750.000 CDI + 2,35% - - - - 750.000 13/10/2025 10/04/2031 Semestral Quirografárias MOVIB4 752.437 -",
+     "instrument": "Debêntures",
+     "lender": null,
+     "stated_rate": "CDI + 2,35%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "752.437"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 56,
+    "values": {
+     "amount": "752437000",
+     "indexer": "CDI"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 43,
+     "quote": "24ª Emissão 750.000 CDI + 2,35% - - - - 750.000 13/10/2025 10/04/2031 Semestral Quirografárias MOVIB4 752.437 -",
+     "instrument": "24ª Emissão",
+     "lender": null,
+     "stated_rate": "CDI + 2,35%",
+     "indexer": "CDI",
+     "currency": "BRL",
+     "swapped_to_cdi": false,
+     "amounts": [
+      "752.437"
+     ],
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-maturity_bucket-7e0ad1e22cca",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 0,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 0-12",
+     "amount": "13951998000"
+    },
+    "item": {
+     "note": "Consolidated table of page 25, contractual flows with estimated interest. No schedule of the balance by year is in the text of the pages.",
+     "picture_only": false,
+     "page": 25,
+     "quote": "Empréstimos, financiamentos e debêntures 56.668.673 90.505.660 13.951.998 19.513.151 57.040.511",
+     "period_label": "Até 1 ano",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 0,
+     "to_months": 12,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "13.951.998"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 0,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 0-12",
+     "amount": "13951998000"
+    },
+    "item": {
+     "note": "Consolidated table of 'c. Risco de liquidez' (page 25), 'incluindo pagamentos de juros estimados'. The pages print no carrying schedule.",
+     "picture_only": false,
+     "page": 25,
+     "quote": "Empréstimos, financiamentos e debêntures 56.668.673 90.505.660 13.951.998 19.513.151 57.040.511",
+     "period_label": "Até 1 ano",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 0,
+     "to_months": 12,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "13.951.998"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-maturity_bucket-ddd753d236bb",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 1,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 12-24",
+     "amount": "19513151000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 25,
+     "quote": "Empréstimos, financiamentos e debêntures 56.668.673 90.505.660 13.951.998 19.513.151 57.040.511",
+     "period_label": "Até 2 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 12,
+     "to_months": 24,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "19.513.151"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 1,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 12-24",
+     "amount": "19513151000"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 25,
+     "quote": "Empréstimos, financiamentos e debêntures 56.668.673 90.505.660 13.951.998 19.513.151 57.040.511",
+     "period_label": "Até 2 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 12,
+     "to_months": 24,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "19.513.151"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-maturity_bucket-366b5e0608ab",
+   "table": "maturity_bucket",
+   "A": {
+    "index": 2,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 24-",
+     "amount": "57040511000"
+    },
+    "item": {
+     "note": "Starts where the period before it ends (rule 20), although the label says 3 years.",
+     "picture_only": false,
+     "page": 25,
+     "quote": "Empréstimos, financiamentos e debêntures 56.668.673 90.505.660 13.951.998 19.513.151 57.040.511",
+     "period_label": "Acima de 3 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 24,
+     "to_months": null,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "57.040.511"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   },
+   "B": {
+    "index": 2,
+    "values": {
+     "amount_basis": "undiscounted",
+     "period": "months 24-",
+     "amount": "57040511000"
+    },
+    "item": {
+     "note": "The label says 3 years, but the period before it ends at 2 years, so it starts at 24 months.",
+     "picture_only": false,
+     "page": 25,
+     "quote": "Empréstimos, financiamentos e debêntures 56.668.673 90.505.660 13.951.998 19.513.151 57.040.511",
+     "period_label": "Acima de 3 anos",
+     "period_basis": "relative",
+     "first_year": null,
+     "starts_after_first_year": false,
+     "last_year": null,
+     "from_months": 24,
+     "to_months": null,
+     "amount_basis": "undiscounted",
+     "includes_leases": false,
+     "amounts": [
+      "57.040.511"
+     ],
+     "printed_as_outflow": false,
+     "unit": "thousand",
+     "unit_as_written": "Em milhares de reais"
+    }
+   }
+  },
+  {
+   "id": "25003-covenant-3b2e2ef7bde4",
+   "table": "covenant",
+   "A": {
+    "index": 0,
+    "values": {
+     "metric": "net_debt_to_ebitda",
+     "comparator": "<=",
+     "threshold": "3.5 times"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 45,
+     "quote": "Dívida Líquida / EBITDA Adicionado (Locais) Menor igual a 3,5 2,0 2,5",
+     "metric": "net_debt_to_ebitda",
+     "metric_as_written": "Dívida Líquida / EBITDA Adicionado (Locais)",
+     "comparator": "<=",
+     "threshold": "3,5",
+     "current_level": "2,0",
+     "level_unit": "times",
+     "unit": null,
+     "unit_as_written": null,
+     "test_frequency": "not_stated",
+     "instrument": "Locais",
+     "compliance_status": "complied"
+    }
+   },
+   "B": {
+    "index": 0,
+    "values": {
+     "metric": "net_debt_to_ebitda",
+     "comparator": "<=",
+     "threshold": "3.5 times"
+    },
+    "item": {
+     "note": "Compliance from page 44: 'Todos os compromissos descritos nos contratos foram cumpridos em 31 de dezembro de 2025'.",
+     "picture_only": false,
+     "page": 45,
+     "quote": "Dívida Líquida / EBITDA Adicionado (Locais) Menor igual a 3,5 2,0 2,5",
+     "metric": "net_debt_to_ebitda",
+     "metric_as_written": "Dívida Líquida / EBITDA Adicionado",
+     "comparator": "<=",
+     "threshold": "3,5",
+     "current_level": "2,0",
+     "level_unit": "times",
+     "unit": null,
+     "unit_as_written": null,
+     "test_frequency": "not_stated",
+     "instrument": "Locais",
+     "compliance_status": "complied"
+    }
+   }
+  },
+  {
+   "id": "25003-covenant-c4ea2bfb72e6",
+   "table": "covenant",
+   "A": {
+    "index": 1,
+    "values": {
+     "metric": "net_debt_to_ebitda",
+     "comparator": "<=",
+     "threshold": "4 times"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 45,
+     "quote": "Dívida Líquida / EBITDA (Bonds) Menor igual a 4,0 3,0 3,7",
+     "metric": "net_debt_to_ebitda",
+     "metric_as_written": "Dívida Líquida / EBITDA (Bonds)",
+     "comparator": "<=",
+     "threshold": "4,0",
+     "current_level": "3,0",
+     "level_unit": "times",
+     "unit": null,
+     "unit_as_written": null,
+     "test_frequency": "not_stated",
+     "instrument": "Bonds",
+     "compliance_status": "complied"
+    }
+   },
+   "B": {
+    "index": 1,
+    "values": {
+     "metric": "net_debt_to_ebitda",
+     "comparator": "<=",
+     "threshold": "4 times"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 45,
+     "quote": "Dívida Líquida / EBITDA (Bonds) Menor igual a 4,0 3,0 3,7",
+     "metric": "net_debt_to_ebitda",
+     "metric_as_written": "Dívida Líquida / EBITDA",
+     "comparator": "<=",
+     "threshold": "4,0",
+     "current_level": "3,0",
+     "level_unit": "times",
+     "unit": null,
+     "unit_as_written": null,
+     "test_frequency": "not_stated",
+     "instrument": "Bonds",
+     "compliance_status": "complied"
+    }
+   }
+  },
+  {
+   "id": "25003-covenant-a6f6ac6d7ed8",
+   "table": "covenant",
+   "A": {
+    "index": 2,
+    "values": {
+     "metric": "ebitda_to_interest",
+     "comparator": ">=",
+     "threshold": "2 times"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 45,
+     "quote": "EBITDA Adicionado / Despesas Financeiras Líquidas Maior igual que 2,0 3,1 2,9",
+     "metric": "ebitda_to_interest",
+     "metric_as_written": "EBITDA Adicionado / Despesas Financeiras Líquidas",
+     "comparator": ">=",
+     "threshold": "2,0",
+     "current_level": "3,1",
+     "level_unit": "times",
+     "unit": null,
+     "unit_as_written": null,
+     "test_frequency": "not_stated",
+     "instrument": null,
+     "compliance_status": "complied"
+    }
+   },
+   "B": {
+    "index": 2,
+    "values": {
+     "metric": "ebitda_to_interest",
+     "comparator": ">=",
+     "threshold": "2 times"
+    },
+    "item": {
+     "note": null,
+     "picture_only": false,
+     "page": 45,
+     "quote": "EBITDA Adicionado / Despesas Financeiras Líquidas Maior igual que 2,0 3,1 2,9",
+     "metric": "ebitda_to_interest",
+     "metric_as_written": "EBITDA Adicionado / Despesas Financeiras Líquidas",
+     "comparator": ">=",
+     "threshold": "2,0",
+     "current_level": "3,1",
+     "level_unit": "times",
+     "unit": null,
+     "unit_as_written": null,
+     "test_frequency": "not_stated",
+     "instrument": null,
+     "compliance_status": "complied"
+    }
+   }
+  }
+ ],
+ "groups": [],
+ "disagreements": [],
+ "small_differences": [
+  {
+   "id": "25003-debt_line-e5dd0fbd03bb",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "1ª Emissão (antiga 13ª emissão)"
+  },
+  {
+   "id": "25003-debt_line-c9c2d9c65f36",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "3ª Emissão"
+  },
+  {
+   "id": "25003-debt_line-647a1ba75628",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "5ª emissão"
+  },
+  {
+   "id": "25003-debt_line-2dd04b3e2875",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "6ª emissão"
+  },
+  {
+   "id": "25003-debt_line-fdca9e2e2eea",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "10ª Emissão"
+  },
+  {
+   "id": "25003-debt_line-8ad6daafab81",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "11ª Emissão"
+  },
+  {
+   "id": "25003-debt_line-f52a6a80c32e",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "12ª Emissão"
+  },
+  {
+   "id": "25003-debt_line-a146a9595ebf",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "15ª Emissão"
+  },
+  {
+   "id": "25003-debt_line-a2dced1e280d",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "17ª Emissão"
+  },
+  {
+   "id": "25003-debt_line-133d5ca5dcfe",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "18ª Emissão"
+  },
+  {
+   "id": "25003-debt_line-bd7b32c6f617",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "19ª Emissão"
+  },
+  {
+   "id": "25003-debt_line-2097a7b92044",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "2ª Emissão"
+  },
+  {
+   "id": "25003-debt_line-09ff7e8c3601",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "2ª Emissão"
+  },
+  {
+   "id": "25003-debt_line-5d9652af7602",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "3ª Emissão"
+  },
+  {
+   "id": "25003-debt_line-d52e0886d669",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "4ª Emissão"
+  },
+  {
+   "id": "25003-debt_line-939ecaa48388",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "7ª Emissão"
+  },
+  {
+   "id": "25003-debt_line-7b0541066169",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "9ª Emissão"
+  },
+  {
+   "id": "25003-debt_line-1760146d318a",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "10ª Emissão"
+  },
+  {
+   "id": "25003-debt_line-3f7c255bd396",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "11ª Emissão"
+  },
+  {
+   "id": "25003-debt_line-d3cf1947eae1",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "13ª Emissão"
+  },
+  {
+   "id": "25003-debt_line-9e9842c6465c",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "1° Emissão (Automob S.A.)"
+  },
+  {
+   "id": "25003-debt_line-449c5dfaa92a",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "1ª Emissão da Ponto Veículos"
+  },
+  {
+   "id": "25003-debt_line-2e9054d75f81",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "1ª Emissão da Original Veículos"
+  },
+  {
+   "id": "25003-debt_line-4271730cc083",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "4ª Emissão"
+  },
+  {
+   "id": "25003-debt_line-263a1e203edf",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "7ª Emissão"
+  },
+  {
+   "id": "25003-debt_line-5e2bfd101a06",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "8ª Emissão"
+  },
+  {
+   "id": "25003-debt_line-5e43a101ce39",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "12ª Emissão"
+  },
+  {
+   "id": "25003-debt_line-1030da22933a",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "13ª Emissão"
+  },
+  {
+   "id": "25003-debt_line-bc33a763dcd5",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "14ª Emissão"
+  },
+  {
+   "id": "25003-debt_line-d7d5618fd519",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "15ª Emissão"
+  },
+  {
+   "id": "25003-debt_line-875b423185d2",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "16ª Emissão"
+  },
+  {
+   "id": "25003-debt_line-1ce627a27ada",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "17° Emissão (antiga 6ª Emissão RAC)"
+  },
+  {
+   "id": "25003-debt_line-e757900a2215",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "18° Emissão (antiga 9ª Emissão RAC)"
+  },
+  {
+   "id": "25003-debt_line-e2d00cf6f7d7",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "19° Emissão (antiga 11ª Emissão RAC)"
+  },
+  {
+   "id": "25003-debt_line-fbed880317ae",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "20° Emissão (antiga 12ª Emissão RAC)"
+  },
+  {
+   "id": "25003-debt_line-217e93b43f1c",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "21° Emissão (antiga 13ª Emissão RAC)"
+  },
+  {
+   "id": "25003-debt_line-4e40b714f656",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "22º Emissão"
+  },
+  {
+   "id": "25003-debt_line-e1afaa640944",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "23ª Emissão"
+  },
+  {
+   "id": "25003-debt_line-ab7a7527d7e4",
+   "table": "debt_line",
+   "field": "instrument",
+   "A": "Debêntures",
+   "B": "24ª Emissão"
+  },
+  {
+   "id": "25003-covenant-3b2e2ef7bde4",
+   "table": "covenant",
+   "field": "metric_as_written",
+   "A": "Dívida Líquida / EBITDA Adicionado (Locais)",
+   "B": "Dívida Líquida / EBITDA Adicionado"
+  },
+  {
+   "id": "25003-covenant-c4ea2bfb72e6",
+   "table": "covenant",
+   "field": "metric_as_written",
+   "A": "Dívida Líquida / EBITDA (Bonds)",
+   "B": "Dívida Líquida / EBITDA"
+  }
+ ]
+}

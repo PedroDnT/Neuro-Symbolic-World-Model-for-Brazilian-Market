@@ -9,7 +9,7 @@
 
 ```yaml header
 design: none
-bootstrap: "test -x /home/user/.venvs/round1/bin/python || python3 -m venv /home/user/.venvs/round1; /home/user/.venvs/round1/bin/pip install -q -r requirements.txt; ln -sfn /home/user/.venvs/round1 .venv"
+bootstrap: "test -x /home/user/.venvs/round1/bin/python || python3.12 -m venv /home/user/.venvs/round1; /home/user/.venvs/round1/bin/pip install -q -r requirements.txt; ln -sfn /home/user/.venvs/round1 .venv"
 gates: {lint: "python3 -m compileall -q src tests", unit: ".venv/bin/pytest -q"}
 max_wave_width: 8
 ```
@@ -31,7 +31,7 @@ max_wave_width: 8
 id: P1
 spec: F1
 steps: [F1.1, F1.2, F1.3, F1.4]
-owns: [src/pages/**, tests/test_pages_universe.py, tests/test_pages_notes_pdf.py, tests/test_pages_images.py, tests/fixtures/pages/**, store/pages/**, store/universe_round1.csv]
+owns: [src/pages/**, tests/test_pages_universe.py, tests/test_pages_notes_pdf.py, tests/test_pages_images.py, tests/test_pages_groups.py, tests/test_pages_locate.py, tests/test_pages_warehouse_seam.py, tests/fixtures/pages/**, store/pages/**, store/universe_round1.csv]
 depends_on: []
 model: opus
 score: {scope: 1, ambiguity: 1, risk: 2, reasoning: 1}
@@ -42,7 +42,7 @@ rationale: "data risk: the selection rule and the page store feed every later st
 id: P2
 spec: F2
 steps: [F2.1, F2.2, F2.3]
-owns: [src/warehouse/**, tests/test_warehouse_schema.py, tests/test_warehouse_load.py, tests/fixtures/warehouse/**]
+owns: [src/warehouse/**, tests/test_warehouse_schema.py, tests/test_warehouse_load.py, tests/test_warehouse_periods.py, tests/fixtures/warehouse/**]
 depends_on: []
 model: opus
 score: {scope: 1, ambiguity: 1, risk: 2, reasoning: 1}
@@ -235,8 +235,8 @@ The feature rule moves phases with no phase dependency to later waves: P3b waits
 
 | Phase | Owns |
 |---|---|
-| P1 | src/pages/**, tests/test_pages_universe.py, tests/test_pages_notes_pdf.py, tests/test_pages_images.py, tests/fixtures/pages/**, store/pages/**, store/universe_round1.csv |
-| P2 | src/warehouse/**, tests/test_warehouse_schema.py, tests/test_warehouse_load.py, tests/fixtures/warehouse/** |
+| P1 | src/pages/**, tests/test_pages_universe.py, tests/test_pages_notes_pdf.py, tests/test_pages_images.py, tests/test_pages_groups.py, tests/test_pages_locate.py, tests/test_pages_warehouse_seam.py, tests/fixtures/pages/**, store/pages/**, store/universe_round1.csv |
+| P2 | src/warehouse/**, tests/test_warehouse_schema.py, tests/test_warehouse_load.py, tests/test_warehouse_periods.py, tests/fixtures/warehouse/** |
 | P3a | src/extraction_v2/schemas.py, tests/test_extraction_v2_schemas.py |
 | P3b | src/extraction_v2/client.py, src/extraction_v2/cost.py, tests/test_extraction_v2_cost.py |
 | P3c | src/extraction_v2/readers.py, tests/test_extraction_v2_readers.py |
@@ -279,8 +279,8 @@ P4a and P4d both write `docs/BENCHMARK_ROUND1.md`, and P6a and P6d both write `d
 
 | Phase | Shallow gate | Wave gate criteria |
 |---|---|---|
-| P1 | lint, unit | F1.AC1-AC5, F2.AC1-AC5 |
-| P2 | lint, unit | F1.AC1-AC5, F2.AC1-AC5 |
+| P1 | lint, unit | F1.AC1-AC7, F2.AC1-AC7 |
+| P2 | lint, unit | F1.AC1-AC7, F2.AC1-AC7 |
 | P3a | lint, unit | none (F3 gates in wave 3) |
 | P3b | lint, unit | none (F3 gates in wave 3) |
 | P3c | lint, unit | none (F3 gates in wave 3) |
@@ -302,8 +302,8 @@ P4a and P4d both write `docs/BENCHMARK_ROUND1.md`, and P6a and P6d both write `d
 wave: 1
 phases: [P1, P2]
 integration_owned: [requirements.txt, .gitignore]
-criteria: [F1.AC1, F1.AC2, F1.AC3, F1.AC4, F1.AC5, F2.AC1, F2.AC2, F2.AC3, F2.AC4, F2.AC5]
-integration_checks: []
+criteria: [F1.AC1, F1.AC2, F1.AC3, F1.AC4, F1.AC5, F1.AC6, F1.AC7, F2.AC1, F2.AC2, F2.AC3, F2.AC4, F2.AC5, F2.AC6, F2.AC7]
+integration_checks: ["test:tests/test_pages_warehouse_seam.py"]
 ```
 
 ```yaml wave
@@ -392,26 +392,26 @@ Manual gates the orchestrator must stop at:
 ```yaml status
 base_branch: main
 integration_branch: cclaude/magical-lovelace-0gx7qa
-integration_head: none
-W1: pending
-W2: pending
-W3: pending
-W4: pending
-W5: pending
+integration_head: 9277d81
+W1: done
+W2: done
+W3: done
+W4: done
+W5: done
 W6: pending
 W7: pending
 W8: pending
 W9: pending
 W10: pending
-P1: pending
-P2: pending
-P3a: pending
-P3b: pending
-P3c: pending
-P3d: pending
-P4a: pending
-P4b: pending
-P4c: pending
+P1: done
+P2: done
+P3a: done
+P3b: done
+P3c: done
+P3d: done
+P4a: done
+P4b: done
+P4c: done
 P4d: pending
 P5a: pending
 P5b: pending
