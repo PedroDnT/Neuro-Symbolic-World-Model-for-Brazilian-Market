@@ -6,7 +6,8 @@ quote, the numbers and the unit. "Drop" below means that the item is not written
 item is never corrected.
 
 Every item
-    page, quote           The normalized quote must be in the text layer of that page. It only finds the place: the
+    page, quote           The normalized quote must be in the text layer of that page, below no heading of a balance
+                          date before the reference date (debt lines and buckets). It only finds the place: the
                           record's quote is the span of the text layer, and the numbers are read from that span.
     cd_cvm, id_doc        from the document metadata.
     run_id                from the run.
@@ -20,18 +21,22 @@ Amounts (debt line, maturity bucket)
                           for 2 parts it is a number that the page does not print as such; the quote shows both.
     unit                  unit_factor = UNIT_FACTORS[unit], and amount_brl = amount_as_written * unit_factor.
     unit_as_written       proves the unit: it must be in the pages that the model read and name the same unit. Then
-                          unit_basis is "stated". If it does not, treat the unit as not_stated.
+                          unit_basis is "stated".
     unit of the page      the unit printed nearest to the amount counts. An item that says another one is dropped, and
-                          so is one that does not copy a unit that the pages print.
-    unit "not_stated"     when no page prints a unit, code may deduce the factor from the filed total debt, and then
-                          unit_basis is "inferred". Without one, a debt line keeps its other fields and has
-                          null in all 4 amount fields, and a bucket is dropped, because it always needs an amount.
-                          Never assume 1 or 1000.
+                          so is one that claims the printed unit and does not copy its words.
+    unit "not_stated"     when all pages that print a unit print the same one, code uses it; when none does, code may
+                          deduce the factor from the filed total debt. In both cases unit_basis is "inferred", and
+                          the filed debt must not contradict the unit. Without a unit, a debt line keeps its other
+                          fields and has null in all 4 amount fields, and a bucket is dropped, because it always
+                          needs an amount. Never assume 1 or 1000.
     amounts []            a debt line with null in all 4 amount fields. A bucket is dropped.
 
 DebtLineItem -> DebtLineRecord
-    indexer, currency, swapped_to_cdi, lender, instrument, stated_rate    the same field. The record refuses a
-                          currency that does not agree with the indexer: drop.
+    indexer, currency, swapped_to_cdi, lender, instrument    the same field. The record refuses a currency that
+                          does not agree with the indexer: drop. When the quote names exactly 1 indexer, another one
+                          is dropped, except a foreign currency beside "pré-fixado" or beside the CDI after a swap.
+    stated_rate           the same field when the quote prints it as 1 piece. Else null, with a warning: a rate that
+                          only a footnote or a heading prints does not cost the line its amount.
     a negative amount     drop: it is a deduction, not a debt.
 
 MaturityBucketItem -> MaturityBucketRecord
@@ -53,7 +58,9 @@ MaturityBucketItem -> MaturityBucketRecord
 
 CovenantItem -> CovenantRecord
     metric, metric_as_written, level_unit, test_frequency, instrument, compliance_status    the same field.
-    comparator            the same field. "not_stated": drop, because the record needs a direction.
+    comparator            the same field. "not_stated": drop, because the record needs a direction. Drop also when
+                          neither the quote nor the lines above it print a direction word or sign, and when they say
+                          the other direction. A printed sign must be the same one; words do not tell < from <=.
     threshold             parse_number, and it must be a number of the quote.
     current_level         the same, or null.
     times, percent        threshold and current_level are the parsed numbers (60 for "60%"). unit is null, and so
@@ -73,7 +80,7 @@ from pydantic import BaseModel, ConfigDict, Field
 from src.warehouse.records import CovenantRecord, DebtLineRecord, MaturityBucketRecord
 
 # Change it with every change of INSTRUCTIONS or of the schema. A test pins the hash of both.
-PROMPT_VERSION = "debt-v2.1"
+PROMPT_VERSION = "debt-v2.2"
 
 # The closed lists of the warehouse, taken from its contracts so that they cannot drift.
 Indexer = DebtLineRecord.model_fields["indexer"].annotation
@@ -267,7 +274,8 @@ Financial covenants ("covenants", "cláusulas restritivas", "índices financeiro
 26. comparator comes only from words or signs of the note: "não superior a", "menor ou igual a", "limite
     máximo" and "≤" are <=; "não inferior a", "igual ou superior a", "limite mínimo" and "≥" are >=;
     "inferior a" is <; "superior a" is >. When no word gives the direction, as in "o limite contratual é de
-    4,25x", use not_stated. Never deduce it from the type of the ratio.
+    4,25x", use not_stated. Never deduce it from the type of the ratio. The quote holds these words or
+    signs too, unless only a heading prints them.
 27. threshold and current_level are copied without "x", "%" or "R$". level_unit is times ("3,5x", or a ratio
     with no sign), percent ("%") or reais. For "3,0:1,0" copy "3,0". For reais, unit and unit_as_written
     follow rule 7: "R$ 500 milhões" is threshold "500", unit million, unit_as_written "milhões". For times

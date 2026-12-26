@@ -22,7 +22,10 @@ from src.warehouse.records import CovenantRecord, DebtLineRecord, MaturityBucket
 
 # When this test fails, you changed what the model reads: set a new PROMPT_VERSION and add its hash here. Never
 # change the hash of a version that a run used.
-PINNED = {"debt-v2.1": "28431efe1d007796d5d9f044c9af43e6ec00a757d1c8932cd0085a2f3b324e7f"}
+PINNED = {
+    "debt-v2.1": "28431efe1d007796d5d9f044c9af43e6ec00a757d1c8932cd0085a2f3b324e7f",
+    "debt-v2.2": "121ff9cd5852fbfdab5235d72fb1d69b82aa3dff89030cc2dbd7fa2aa36d6a1f",
+}
 
 SOURCE = {"cd_cvm": 1, "id_doc": 1, "run_id": "run"}
 DECEMBER = date(2025, 12, 31)

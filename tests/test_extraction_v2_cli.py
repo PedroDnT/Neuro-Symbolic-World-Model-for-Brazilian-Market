@@ -322,6 +322,15 @@ def test_the_list_of_failed_items_has_a_limit():
     assert len(cli.retry_text(drops).encode()) <= len(cli.RETRY_INSTRUCTIONS.encode()) + cli.MAX_RETRY_BYTES
 
 
+def test_the_list_of_failed_items_says_each_reason_once():
+    item = {**make.bucket("2027 5.000", "2027", "5.000", first_year="2027", last_year="2027"), "from_months": 0}
+    drops = [cli.Drop("maturity_bucket", 1, number, "unit_not_copied", "the pages print the unit", item) for number in range(50)]
+    text = cli.retry_text([*drops, cli.Drop("debt_line", 1, 0, "quote_not_on_page", "it is on page 3", {"quote": "x", "lender": None})])
+    assert text.count("unit_not_copied") == 1 and text.count('"quote":"2027 5.000"') == 50  # all of them are sent
+    assert 'reason quote_not_on_page: it is on page 3\n- debt_lines {"quote":"x"}\n' in text
+    assert '"from_months":0' in text and "null" not in text[len(cli.RETRY_INSTRUCTIONS):]
+
+
 # The directory
 
 

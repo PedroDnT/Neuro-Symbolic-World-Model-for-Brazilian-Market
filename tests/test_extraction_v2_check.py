@@ -30,7 +30,8 @@ def page(text, number=1, markdown=None):
 
 def debt(quote, *amounts, **changes):
     return {
-        "page": 1, "quote": quote, "instrument": None, "lender": None, "stated_rate": None, "indexer": "CDI",
+        "page": 1, "quote": quote, "instrument": None, "lender": None, "stated_rate": None,
+        "indexer": "TJLP_TLP" if "TJLP" in quote else "CDI",
         "currency": "BRL", "swapped_to_cdi": False, "amounts": list(amounts), "unit": "thousand",
         "unit_as_written": "Em milhares de reais", **changes,
     }
@@ -120,6 +121,13 @@ def test_a_quote_that_the_page_does_not_print_is_refused(quote, reason):
 
 def test_a_quote_of_nothing_but_the_amount_is_refused():
     refused(HEAD + "Total\r\n1.234.567.890\r\n", debt("1.234.567.890", "1.234.567.890"), "quote_too_short")
+
+
+def test_a_short_row_is_a_quote_when_it_has_text_beside_the_number():
+    text = HEAD + "Vencimento 2025 2024\r\n2032 99 100\r\nXP 75 80\r\nA 75 80\r\n"
+    assert kept(text, bucket("2032 99 100", "2032", "99")).amount_brl == 99_000
+    assert kept(text, debt("XP 75", "75")).amount_brl == 75_000
+    refused(text, debt("A 75", "75"), "quote_too_short")
 
 
 def test_a_quote_on_another_page_is_refused_and_the_detail_says_where():
@@ -231,6 +239,26 @@ def test_a_printed_zero_is_a_balance_and_a_dash_is_not():
     refused(text, debt("Banco Beta - no ano", "-"), "amount_is_a_dash")
 
 
+@pytest.mark.parametrize("line, amount", [
+    ("Recebíveis do Agronegócio - CRA CDI + spread mai-37 Real 5.287.623", "37"),
+    ("Debêntures da Segunda Série, com vencimento em 15 de agosto de 2027", "15"),
+    ("Bonds Nota 15 (c) 39.036 43.921", "15"),
+    ("Bonds Nota explicativa 15 39.036 43.921", "15"),
+    ("Debêntures (Lei 12.431) 5.102.678 2.956.899", "12.431"),
+    ("Debêntures (Lei nº 12.431) 5.102.678 2.956.899", "12.431"),
+    ("Loan 4.131 VC + 4,04% 828.619 2.695.565", "4.131"),
+    ("Empréstimo Lei 4.131 828.619 2.695.565", "4.131"),
+    ("Dívida líquida de 4,5x o LAJIDA", "4,5"),
+])
+def test_a_date_a_reference_or_a_ratio_is_no_amount(line, amount):
+    refused(HEAD + line, debt(line, amount), "not_an_amount")
+
+
+def test_an_amount_beside_such_words_is_one():
+    for line, amount in (("Notas 39.036 no ano", "39.036"), ("Syndicated Loan 14.131 no ano", "14.131"), ("Debêntures mai-37 5.287 no ano", "5.287")):
+        assert kept(HEAD + line, debt(line, amount)).amount_brl == int(amount.replace(".", "")) * 1000
+
+
 # 2 amounts
 
 
@@ -306,7 +334,6 @@ def test_a_printed_unit_is_stated(text, unit, words, factor):
     ("Banco Alfa 5.000 no ano, emissão de R$ 3 milhões", "million", "milhões", "unit_conflict"),
     ("Banco Alfa 5.000 no ano", "thousand", "Em milhares de euros", "unit_not_copied"),
     ("Banco Alfa 5.000 no ano", "thousand", None, "unit_not_copied"),
-    ("Banco Alfa 5.000 no ano", "not_stated", None, "unit_not_copied"),
     ("Banco Alfa, saldo de R$ 5.000 milhões", "thousand", "Em milhares de reais", "unit_conflict"),
     ("Banco Alfa, saldo de R$ 5.000 e R$ 6.000 milhões", "thousand", "Em milhares de reais", "unit_conflict"),
     ("Banco Alfa 5.000,00 no ano", "thousand", "Em milhares de reais", "unit_conflict"),
@@ -374,6 +401,27 @@ def test_no_unit_is_inferred_against_the_text_or_the_item():
     assert amounts["Banco Alfa 500.000 fim"] is None and amounts["Banco Beta 300.000 fim"] == 300_000_000
 
 
+def test_an_honest_not_stated_takes_the_unit_that_all_pages_declare():
+    pages = [page(LINES), page(HEAD, 2), page("(em milhares de reais)", 3)]
+    result = run(pages, THREE, filed=10**9)
+    assert {(record.unit_factor, record.unit_basis) for record in result.records["debt_line"]} == {(1000, "inferred")}
+    assert result.drops == []
+    # 1 item is too few for the filed debt to say anything: the declaration alone gives the unit.
+    assert kept(pages, THREE[0], filed=10**9).unit_basis == "inferred"
+    record = kept(HEAD + "2027 6.000 total", bucket("2027 6.000 total", "2027", "6.000", **UNSTATED))
+    assert (record.amount_brl, record.unit_basis) == (6_000_000, "inferred")
+
+
+def test_a_declared_unit_that_the_filed_debt_or_a_page_contradicts_is_not_used():
+    result = run([page(LINES), page(HEAD, 2)], THREE, filed=10**12)  # the sum fits only in millions
+    assert [record.amount_brl for record in result.records["debt_line"]] == [None] * 3
+    result = run([page(LINES), page(HEAD, 2), page("(em milhões de reais)", 3)], THREE, filed=10**9)
+    assert [record.amount_brl for record in result.records["debt_line"]] == [None] * 3
+    refused([page(HEAD + LINES), page("(em milhões de reais)", 2)], THREE[0], "unit_not_copied")
+    line = "Patrimônio líquido mínimo de R$ 500 no ano"
+    refused([page(line), page(HEAD, 2)], covenant(line, "500", level_unit="reais", comparator=">=", unit="not_stated"), "unit_unknown")
+
+
 def test_a_bucket_and_a_limit_need_a_unit():
     refused("2027 6.000 total", bucket("2027 6.000 total", "2027", "6.000", **UNSTATED), "unit_unknown")
     line = "Patrimônio líquido mínimo de R$ 500 no ano"
@@ -388,8 +436,55 @@ def test_an_amount_far_above_the_filed_debt_is_refused():
 # The other fields of a debt line
 
 
-def test_the_rate_and_the_names_bring_no_new_number():
-    refused(PAGE, debt(BNDES, "300.000", stated_rate="TJLP + 2,15% a.a."), "rate_not_in_quote")
+@pytest.mark.parametrize("line, amount, wrong, right", [
+    ("Debêntures IPCA + 5,75% 10,27% 452.845 433.499", "452.845", "CDI", "IPCA"),
+    ("Braskem 1ª nov-2029 CDI + 1,70 1.129 1.123", "1.129", "IPCA", "CDI"),
+    ("BNDES (Finem) URTJLP + 2,06% 1.428.087", "1.428.087", "OTHER", "TJLP_TLP"),
+    ("BNDES TLP 13,50% 5.740.737", "5.740.737", "FIXED", "TJLP_TLP"),
+    ("Debêntures Selic + 0,5% 452.845", "452.845", "CDI", "SELIC"),
+    ("Debêntures 99% do DI 452.845", "452.845", "SELIC", "CDI"),
+    ("BNDES TR 1,21% 27.005 no ano", "27.005", "IPCA", "OTHER"),
+    ("CRI pré-fixado 8,25% 2.785.877", "2.785.877", "CDI", "FIXED"),
+    ("Empréstimo SOFR + 2% 847.000", "847.000", "CDI", "USD"),
+    ("Financiamentos em Euro 847.000", "847.000", "USD", "EUR"),
+])
+def test_the_indexer_that_the_quote_names_decides(line, amount, wrong, right):
+    def item(indexer):
+        return debt(line, amount, indexer=indexer, currency=indexer if indexer in ("USD", "EUR") else "BRL")
+
+    refused(HEAD + line, item(wrong), "indexer_mismatch")
+    assert kept(HEAD + line, item(right)).indexer == right
+
+
+@pytest.mark.parametrize("line, indexer, more", [
+    ("Perpetual Notes pré-fixado 8,25% 2.785.877", "USD", {}),
+    ("Loan 4131 em dólar, CDI + 1,2% 2.785.877", "USD", {"swapped_to_cdi": True}),
+    ("Loan 4131, CDI + 1,2% 2.785.877", "USD", {"swapped_to_cdi": True}),
+    ("Loan 4131, CDI + 1,2% 2.785.877", "USD", {}),
+    ("Debêntures, CDI + 1,2% após o swap 2.785.877", "IPCA", {"swapped_to_cdi": True}),
+    ("CPR CDI/IPCA 14,20% 2.785.877", "OTHER", {}),
+    ("Bond (xiv) 2.785.877", "OTHER", {}),
+    ("BNDES TR 1,21% 2.785.877", "OTHER", {}),
+])
+def test_an_indexer_that_the_quote_does_not_contradict_passes(line, indexer, more):
+    currency = "USD" if indexer == "USD" else "BRL"
+    assert kept(HEAD + line, debt(line, "2.785.877", indexer=indexer, currency=currency, **more)).indexer == indexer
+
+
+def test_a_rate_that_the_quote_does_not_print_is_null_and_the_amount_stays():
+    line = "Safra (iv) 317.299 141.653 (38.941) 423.652"
+    text = f"{HEAD}{line}\r\n(iv) TERM SOFR+2,40% a.a.\r\nDebêntures IPCA + 5,75% 10,27% 452.845\r\n"
+    result = run(text, [debt(line, "423.652", indexer="USD", currency="USD", stated_rate="TERM SOFR+2,40% a.a.")])
+    record, = result.records["debt_line"]
+    assert (record.amount_brl, record.stated_rate) == (423_652_000, None)
+    assert result.warnings == [("rate_not_in_quote", "page 1, written as null: TERM SOFR+2,40% a.a.")]
+    line = "Debêntures IPCA + 5,75% 10,27% 452.845"
+    for wrong in ("IPCA + 5,57%", "IPCA + 10,27%", "0,27%"):  # a changed digit, 2 pieces, a cut number
+        assert kept(text, debt(line, "452.845", indexer="IPCA", stated_rate=wrong)).stated_rate is None
+    assert kept(text, debt(line, "452.845", indexer="IPCA", stated_rate="IPCA + 5,75%")).stated_rate == "IPCA + 5,75%"
+
+
+def test_the_names_bring_no_new_number():
     refused(PAGE, debt(BNDES, "300.000", instrument="13ª emissão"), "name_number_not_on_page")
     record = kept(PAGE, debt(BNDES, "300.000", stated_rate="TJLP + 2,10% a.a.", lender="BNDES", indexer="TJLP_TLP"))
     assert (record.stated_rate, record.lender) == ("TJLP + 2,10% a.a.", "BNDES")
@@ -398,7 +493,7 @@ def test_the_rate_and_the_names_bring_no_new_number():
 
 
 def test_the_contract_refuses_a_currency_that_does_not_agree():
-    refused(PAGE, debt(BNDES, "300.000", indexer="USD", currency="BRL"), "contract")
+    refused(PAGE, debt("Banco Alfa 2.027 em 2027", "2.027", indexer="USD", currency="BRL"), "contract")
 
 
 def test_a_line_that_starts_with_the_parent_company_is_refused():
@@ -421,11 +516,11 @@ def test_a_fact_is_written_once_unless_the_page_prints_it_twice():
 
 
 def test_1_printed_number_is_not_2_debts():
-    other = debt(BNDES, "300.000", indexer="IPCA")
+    other = debt(BNDES, "300.000", swapped_to_cdi=True)
     result = run(PAGE, [debt(BNDES, "300.000"), other])
     assert result.records["debt_line"] == [] and reasons(result) == ["number_already_used"] * 2
     # Also when the second item quotes a longer piece, or takes the same amount from another column.
-    result = run(PAGE, [debt(BNDES, "300.000"), debt("BNDES TJLP + 2,10% a.a. 50.000 250.000", "50.000", "250.000", indexer="IPCA")])
+    result = run(PAGE, [debt(BNDES, "300.000"), debt("BNDES TJLP + 2,10% a.a. 50.000 250.000", "50.000", "250.000", swapped_to_cdi=True)])
     assert reasons(result) == ["number_already_used"] * 2
 
 
@@ -554,6 +649,41 @@ def test_a_table_of_the_prior_year_is_refused():
     refused(text, bucket("Debêntures 7.000 8.000 15.000", "Até 1 ano", "7.000", months=(0, 12)), "prior_year_table")
 
 
+def test_a_later_period_does_not_take_a_number_between_those_of_another_one():
+    # 2 parts for the first period, and the second period between them.
+    first, second, _ = columns("610", "1.050", "1.900")
+    result = run(COLUMNS, [{**first, "amounts": ["610", "1.900"]}, second])
+    assert result.records["maturity_bucket"] == [] and reasons(result) == ["column_order"] * 2
+
+
+def test_an_older_bucket_that_a_new_one_crosses_stays():
+    first, second, _ = columns("610", "1.050", "1.900")
+    result = run(COLUMNS, [second], [{**first, "amounts": ["1.900"]}])
+    assert [record.amount_as_written for record in result.records["maturity_bucket"]] == [1050]
+    assert [(drop.attempt, drop.reason) for drop in result.drops] == [(2, "column_order")]
+
+
+@pytest.mark.parametrize("heading, reason", [
+    ("Consolidado Controladora\r\n31/12/2024 31/12/2024\r\nEm moeda \r\nestrangeira", "prior_year_table"),
+    ("Consolidado em 31 de dezembro de 2024", "prior_year_table"),
+    ("31.12.24", "prior_year_table"),
+    ("31/12/2025 31/12/2024", None),
+    ("31/12/2025\r\n31/12/2024", None),
+    ("Emissão em 15/08/2024", None),  # not a balance date
+    ("Vencimento", None),
+])
+def test_the_nearest_balance_date_above_a_year_row_decides(heading, reason):
+    row = "2026 3.743.647 2.451.482 6.195.129"
+    for item in (bucket(row, "2026", "6.195.129"), debt(row, "6.195.129")):
+        text = f"{HEAD}31 de dezembro de 2025\r\n2026 7.909.035\r\n{heading}\r\n2025 5.793.468\r\n{row}\r\n"
+        if reason:
+            refused(text, item, reason)
+        else:
+            kept(text, item)
+    march = f"{HEAD}{heading}\r\n{row}"  # 31 December is no balance date of a year that closes in March
+    kept(march, bucket(row, "2026", "6.195.129"), reference=MARCH)
+
+
 def test_outflows_in_parentheses():
     text = COLUMNS.replace("610 1.050 1.900 3.560", "(610) (1.050) (1.900) (3.560)")
     quote = "Empréstimos (610) (1.050) (1.900) (3.560)"
@@ -632,7 +762,7 @@ def test_a_ratio_a_percentage_and_an_amount():
     (covenant("Capital de terceiros ≤ 60% 48%", "60", level_unit="reais", unit="thousand", unit_as_written="Em milhares de reais"), "level_unit_mismatch"),
     (covenant("patrimônio líquido não inferior a R$ 500 milhões", "500", level_unit="times"), "level_unit_mismatch"),
     (covenant("patrimônio líquido não inferior a R$ 500 milhões", "500", level_unit="reais", unit="thousand",
-              unit_as_written="Em milhares de reais"), "unit_conflict"),
+              unit_as_written="Em milhares de reais", comparator=">="), "unit_conflict"),
     (covenant("patrimônio líquido não inferior a R$ 500 milhões em 2025", "2025"), "level_unit_mismatch"),
     (covenant("Liquidez superior a US$ 90 milhões", "90", level_unit="reais", unit="million", unit_as_written="milhões"), "level_unit_mismatch"),
     (covenant("medido em 2 (dois) trimestres, limite de 4,5 vezes", "2"), "level_unit_mismatch"),
@@ -646,6 +776,63 @@ def test_1_limit_read_in_2_ways_is_refused():
     item = covenant("Dívida líquida / EBITDA ≤ 3,50 2,10", "3,50", "2,10")
     result = run(LIMITS, [item, {**item, "metric": "net_debt_to_ebitda"}])
     assert result.records["covenant"] == [] and reasons(result) == ["number_already_used"] * 2
+
+
+DIRECTIONS = (
+    "Dívida líquida (xiii)/EBITDA (ii) não poderá ser superior a 3,5x 1,94\r\n"
+    "Dívida Líquida / EBITDA (Bonds) Menor igual a 4,0 3,0 3,7\r\n"
+    "O LAJIDA (EBITDA) ajustado não deve ser \r\ninferior a 2x as despesas com juros.\r\n"
+    "O limite máximo do índice é 2,5x, entretanto\r\n"
+    "EBITDA / Despesa Financeira Paga Igual ou superior a 2,35\r\n"
+    "Alavancagem Limite: Até 4,75x\r\nÍndice mínimo de cobertura de juros de 3,00:1,00\r\n"
+    "Dívida líquida ajustada / EBITDA Menor que 1,25 0,75\r\nAlavancagem de 5,5x no máximo\r\n"
+    "relação entre passivo não circulante e capital inferior a 0,8\r\n"
+    "O não atingimento do índice igual ou superior a 1,1 é informado\r\n"
+    "Índice não deve ser superior a 3,1 1,9\r\nICSD maior que 1,4 1,8\r\n"
+    "Índice anual Não atingido\r\nLiquidez Imediata superior a 0,9\r\n"
+)
+
+
+@pytest.mark.parametrize("quote, limit, right", [
+    ("Dívida líquida (xiii)/EBITDA (ii) não poderá ser superior a 3,5x 1,94", "3,5", "<="),
+    ("ser superior a 3,5x 1,94", "3,5", "<="),  # the quote leaves the negation out
+    ("Dívida Líquida / EBITDA (Bonds) Menor igual a 4,0 3,0 3,7", "4,0", "<="),
+    ("EBITDA) ajustado não deve ser inferior a 2x as despesas", "2", ">="),
+    ("O limite máximo do índice é 2,5x", "2,5", "<="),
+    ("EBITDA / Despesa Financeira Paga Igual ou superior a 2,35", "2,35", ">="),
+    ("Alavancagem Limite: Até 4,75x", "4,75", "<="),
+    ("Índice mínimo de cobertura de juros de 3,00", "3,00", ">="),
+    ("Dívida líquida ajustada / EBITDA Menor que 1,25 0,75", "1,25", "<="),  # strict words do not refuse <=
+    ("Dívida líquida ajustada / EBITDA Menor que 1,25 0,75", "1,25", "<"),
+    ("Alavancagem de 5,5x no máximo", "5,5", "<="),
+    ("passivo não circulante e capital inferior a 0,8", "0,8", "<="),
+    ("Liquidez Imediata superior a 0,9", "0,9", ">="),
+    ("ICSD maior que 1,4 1,8", "1,4", ">="),  # the negation is of the row above
+    ("não atingimento do índice igual ou superior a 1,1", "1,1", ">="),
+])
+def test_the_comparator_comes_from_the_words(quote, limit, right):
+    assert kept(DIRECTIONS, covenant(quote, limit, comparator=right)).comparator == right
+    refused(DIRECTIONS, covenant(quote, limit, comparator=">=" if right[0] == "<" else "<="), "comparator_mismatch")
+
+
+def test_a_direction_that_no_word_gives_is_refused():
+    line = "relação Dívida Líquida /EBITDA, cujo limite contratual é de 4,25X"
+    refused(line, covenant(line, "4,25"), "comparator_not_stated")
+    # The words of the covenant above are of its own limit. A heading has no number.
+    refused("Cobertura não inferior a 2,0x\r\n" + line, covenant(line, "4,25", comparator=">="), "comparator_not_stated")
+    table = "Índice Limite máximo 2025\r\nDívida líquida / EBITDA 3,50 2,10\r\nDívida bruta / EBITDA 4,50 3,10\r\n"
+    kept(table, covenant("Dívida bruta / EBITDA 4,50 3,10", "4,50", "3,10"))
+    refused(table, covenant("Dívida bruta / EBITDA 4,50 3,10", "4,50", "3,10", comparator=">="), "comparator_mismatch")
+
+
+def test_words_that_tell_a_breach_do_not_refuse_the_limit():
+    line = "vencimento antecipado caso o índice Dívida líquida/EBITDA seja superior a 3,5x"
+    assert kept(line, covenant(line, "3,5")).comparator == "<="
+
+
+def test_a_limit_and_a_level_that_change_places_are_refused():
+    refused(DIRECTIONS, covenant("(xiii)/EBITDA (ii) não poderá ser superior a 3,5x 1,94", "1,94", "3,5"), "limit_and_level_swapped")
+    refused(LIMITS, covenant("Dívida líquida / EBITDA ≤ 3,50 2,10", "2,10", "3,50"), "limit_and_level_swapped")
 
 
 # The retry
@@ -663,8 +850,8 @@ def test_the_retry_adds_and_never_removes():
 
 @pytest.mark.parametrize("second", [
     [],
-    [debt(BNDES, "300.000", indexer="IPCA")],
-    [debt(BNDES, "50.000", "250.000", indexer="IPCA")],
+    [debt(BNDES, "300.000", swapped_to_cdi=True)],
+    [debt(BNDES, "50.000", "250.000", swapped_to_cdi=True)],
     [bucket("2027 420 310", "2027", "310"), bucket("2027 420 310", "2027", "420", amount_basis="undiscounted")],
     [covenant("Dívida líquida / EBITDA ≤ 3,50 2,10", "3,50", "2,10", metric="debt_to_equity")],
     [covenant("Dívida líquida / EBITDA ≤ 3,50 2,10", "3,50")],
@@ -676,8 +863,13 @@ def test_a_retry_that_contradicts_a_kept_fact_changes_nothing(second):
 
 
 def test_only_reasons_that_the_model_can_fix_go_back():
-    result = run(LIMITS, [covenant("Dívida líquida / EBITDA ≤ 3,50 2,10", "3,50", comparator="not_stated")])
-    assert result.fixable(1) == [] and REASONS["comparator_not_stated"] is False
+    text = LIMITS + "relação Dívida Líquida /EBITDA, cujo limite contratual é de 4,25X.\r\n"
+    quote = "relação Dívida Líquida /EBITDA, cujo limite contratual é de 4,25X"
+    honest, invented = covenant(quote, "4,25", comparator="not_stated"), covenant(quote, "4,25")
+    result = run(text, [honest, invented, bucket("2027 420 310", "2027")])
+    assert reasons(result) == ["no_amount", "comparator_not_stated", "comparator_not_stated"]
+    assert [drop.item["comparator"] for drop in result.fixable(1)] == ["<="]
+    assert REASONS["no_amount"] is False
 
 
 # The real pages
