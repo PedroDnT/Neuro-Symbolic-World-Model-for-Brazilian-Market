@@ -399,7 +399,7 @@ W3: done
 W4: done
 W5: done
 W6: done
-W7: running
+W7: done
 W8: pending
 W9: pending
 W10: pending
@@ -413,7 +413,7 @@ P4a: done
 P4b: done
 P4c: done
 P4d: done
-P5a: running
+P5a: done
 P5b: pending
 P6a: pending
 P6b: pending

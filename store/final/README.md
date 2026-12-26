@@ -45,5 +45,5 @@ Do not trust these tables (F1 at or under 0.5, or no gold):
 `python -m src.evalset.check_rebuild store/final` builds everything again and compares the bytes. Use the
 DuckDB version of `requirements.txt`: another version can write other bytes.
 `src/warehouse` changed after the benchmark (the storage setting only), so its git tree is not the one that
-the rule of `docs/BENCHMARK_ROUND1.md` names, and the paid steps of `src.benchmark.run` refuse to start. The
-scores do not read the warehouse, and `check_winner` and `check_cost` still pass.
+the rule of `docs/BENCHMARK_ROUND1.md` names, and every step of `src.benchmark.run` but `report` refuses
+to start. The scores do not read the warehouse, and `check_winner` and `check_cost` still pass.
