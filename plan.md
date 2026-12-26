@@ -392,10 +392,10 @@ Manual gates the orchestrator must stop at:
 ```yaml status
 base_branch: main
 integration_branch: cclaude/magical-lovelace-0gx7qa
-integration_head: 7f8d510
+integration_head: e0e5010
 W1: done
 W2: done
-W3: running
+W3: done
 W4: pending
 W5: pending
 W6: pending
@@ -408,7 +408,7 @@ P2: done
 P3a: done
 P3b: done
 P3c: done
-P3d: running
+P3d: done
 P4a: pending
 P4b: pending
 P4c: pending
