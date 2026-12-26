@@ -1,0 +1,809 @@
+{
+ "cd_cvm": 9512,
+ "company": "PETROLEO BRASILEIRO S.A. PETROBRAS",
+ "id_doc": 155122,
+ "A_sha256": "689ef20902d50a82184f18a4673eb44748c4373b01bd96be7b83c6256dc1da3a",
+ "B_sha256": "640176f9635c2302be4dc5bd2e1bde2a4a4e81c2adf66c326a06d44c4729bb6b",
+ "debt_lines": [
+  {
+   "id": "9512-debt_line-677beecadf6c",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "22418000000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "22418000000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "Page 92 (30.1 Saldo por tipo de financiamento) shows the same 145.489 by type of debt but with no rate or indexer; page 94 (30.4) is chosen because it prints currency and fixed or floating, and its 2 rows per currency are given instead of the currency total (dollar 91.511).",
+    "picture_only": false,
+    "page": 94,
+    "quote": "Indexados a taxas flutuantes (2) 6.409 7.270 2.880 792 3.845 1.222 22.418",
+    "instrument": "Financiamentos",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "22.418"
+    ],
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Page 92 (30.1 Saldo por tipo de financiamento) shows the same 145.489 by type of debt but with no rate or indexer; page 94 (30.4) is chosen because it prints currency and fixed or floating, and its 2 rows per currency are given instead of the currency total (dollar 91.511).",
+     "B": "Table 30.4 (page 94) is the only one with the currency and the fixed or floating rate; the other table is 30.1 'Saldo por tipo de financiamento' (page 92), which names the type of debt but no rate, currency or indexer. The average rate 6,4% is printed only for the whole currency, so stated_rate is null.",
+     "took": "A"
+    },
+    "instrument": {
+     "A": "Financiamentos",
+     "B": "Financiamentos em Dólares",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "9512-debt_line-c03e3a488bbd",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "69093000000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "69093000000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 94,
+    "quote": "Indexados a taxas fixas 1.551 3.735 5.725 3.107 7.359 47.616 69.093",
+    "instrument": "Financiamentos",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "69.093"
+    ],
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Financiamentos",
+     "B": "Financiamentos em Dólares",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "9512-debt_line-05766931c8a2",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "31196000000",
+    "indexer": "OTHER"
+   },
+   "pairing": {
+    "amount_brl": "31196000000",
+    "indexer": "OTHER"
+   },
+   "item": {
+    "note": "The page says only 'indexador variável + spread fixo', so the indexer is not given.",
+    "picture_only": false,
+    "page": 94,
+    "quote": "Indexados a taxas flutuantes (3) 1.570 188 188 188 2.905 26.157 31.196",
+    "instrument": "Financiamentos",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "OTHER",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "31.196"
+    ],
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "The page says only 'indexador variável + spread fixo', so the indexer is not given.",
+     "B": "The pages say only 'indexador variável + spread fixo': the floating indexer in reais is not named, so OTHER.",
+     "took": "A"
+    },
+    "instrument": {
+     "A": "Financiamentos",
+     "B": "Financiamentos em Reais",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "9512-debt_line-b899715db1b5",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "11480000000",
+    "indexer": "FIXED"
+   },
+   "pairing": {
+    "amount_brl": "11480000000",
+    "indexer": "FIXED"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 94,
+    "quote": "Indexados a taxas fixas 2.122 623 570 5.104 589 2.472 11.480",
+    "instrument": "Financiamentos",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "FIXED",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "11.480"
+    ],
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Financiamentos",
+     "B": "Financiamentos em Reais",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "9512-debt_line-a5b0bb914dd8",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "3108000000",
+    "indexer": "EUR"
+   },
+   "pairing": {
+    "amount_brl": "3108000000",
+    "indexer": "EUR"
+   },
+   "item": {
+    "note": "The only rate printed is an average per currency ('Taxa média a.a.' 4,7%), so stated_rate is null.",
+    "picture_only": false,
+    "page": 94,
+    "quote": "Indexados a taxas fixas 117 − 576 142 285 1.988 3.108",
+    "instrument": "Financiamentos",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "EUR",
+    "currency": "EUR",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "3.108"
+    ],
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "The only rate printed is an average per currency ('Taxa média a.a.' 4,7%), so stated_rate is null.",
+     "B": "The line 'Financiamentos em Euro' above prints the same amount; only the detail line is given.",
+     "took": "A"
+    },
+    "instrument": {
+     "A": "Financiamentos",
+     "B": "Financiamentos em Euro",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "9512-debt_line-5a33ca7f8cc5",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "5462000000",
+    "indexer": "OTHER_FX"
+   },
+   "pairing": {
+    "amount_brl": "5462000000",
+    "indexer": "OTHER_FX"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 94,
+    "quote": "Indexados a taxas fixas 225 − − 2.179 − 3.058 5.462",
+    "instrument": "Financiamentos",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "OTHER_FX",
+    "currency": "GBP",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "5.462"
+    ],
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Financiamentos",
+     "B": "Financiamentos em Libras",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "9512-debt_line-8639706352cb",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "2732000000",
+    "indexer": "OTHER_FX"
+   },
+   "pairing": {
+    "amount_brl": "2732000000",
+    "indexer": "OTHER_FX"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 94,
+    "quote": "Indexados a taxas flutuantes 32 25 25 25 2.625 − 2.732",
+    "instrument": "Financiamentos",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "OTHER_FX",
+    "currency": "CNY",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "2.732"
+    ],
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Financiamentos",
+     "B": "Financiamentos em Renminbi",
+     "took": "A"
+    }
+   }
+  }
+ ],
+ "maturity_buckets": [
+  {
+   "id": "9512-maturity_bucket-703911e6123d",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2026",
+    "amount": "12026000000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2026,
+    "last_year": 2026,
+    "amount_brl": "12026000000"
+   },
+   "item": {
+    "note": "The row 'Principal' of the nominal table on the same page also splits principal (total 146.219); the total row of table 30.4 is used because it equals the balance of 145.489.",
+    "picture_only": false,
+    "page": 94,
+    "quote": "Total em 31 de dezembro de 2025 12.026 11.841 9.964 11.537 17.608 82.513 145.489 142.557",
+    "period_label": "2026",
+    "period_basis": "calendar",
+    "first_year": "2026",
+    "starts_after_first_year": false,
+    "last_year": "2026",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "12.026"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "The row 'Principal' of the nominal table on the same page also splits principal (total 146.219); the total row of table 30.4 is used because it equals the balance of 145.489.",
+     "B": "Table 30.4 splits the balance of 145.489 by year. The table of guaranteed operations of subsidiaries (page 117) also has years, but it shows only a part of the debt.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "9512-maturity_bucket-33d62a62154b",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2027",
+    "amount": "11841000000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2027,
+    "last_year": 2027,
+    "amount_brl": "11841000000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 94,
+    "quote": "Total em 31 de dezembro de 2025 12.026 11.841 9.964 11.537 17.608 82.513 145.489 142.557",
+    "period_label": "2027",
+    "period_basis": "calendar",
+    "first_year": "2027",
+    "starts_after_first_year": false,
+    "last_year": "2027",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "11.841"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "9512-maturity_bucket-8e8f934614a9",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2028",
+    "amount": "9964000000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2028,
+    "last_year": 2028,
+    "amount_brl": "9964000000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 94,
+    "quote": "Total em 31 de dezembro de 2025 12.026 11.841 9.964 11.537 17.608 82.513 145.489 142.557",
+    "period_label": "2028",
+    "period_basis": "calendar",
+    "first_year": "2028",
+    "starts_after_first_year": false,
+    "last_year": "2028",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "9.964"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "9512-maturity_bucket-902cb193e362",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2029",
+    "amount": "11537000000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2029,
+    "last_year": 2029,
+    "amount_brl": "11537000000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 94,
+    "quote": "Total em 31 de dezembro de 2025 12.026 11.841 9.964 11.537 17.608 82.513 145.489 142.557",
+    "period_label": "2029",
+    "period_basis": "calendar",
+    "first_year": "2029",
+    "starts_after_first_year": false,
+    "last_year": "2029",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "11.537"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "9512-maturity_bucket-827b7f18ed2c",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2030",
+    "amount": "17608000000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2030,
+    "last_year": 2030,
+    "amount_brl": "17608000000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 94,
+    "quote": "Total em 31 de dezembro de 2025 12.026 11.841 9.964 11.537 17.608 82.513 145.489 142.557",
+    "period_label": "2030",
+    "period_basis": "calendar",
+    "first_year": "2030",
+    "starts_after_first_year": false,
+    "last_year": "2030",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "17.608"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "9512-maturity_bucket-60f3a4eb2c3f",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2031-",
+    "amount": "82513000000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2031,
+    "last_year": null,
+    "amount_brl": "82513000000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 94,
+    "quote": "Total em 31 de dezembro de 2025 12.026 11.841 9.964 11.537 17.608 82.513 145.489 142.557",
+    "period_label": "2031 em diante",
+    "period_basis": "calendar",
+    "first_year": "2031",
+    "starts_after_first_year": false,
+    "last_year": null,
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "82.513"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "9512-maturity_bucket-b0b1f09fcbda",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2026",
+    "amount": "19890000000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2026,
+    "last_year": 2026,
+    "amount_brl": "19890000000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 94,
+    "quote": "Total (1) 19.890 21.885 19.407 20.455 25.775 163.635 271.047 271.600",
+    "period_label": "2026",
+    "period_basis": "calendar",
+    "first_year": "2026",
+    "starts_after_first_year": false,
+    "last_year": "2026",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "19.890"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": null,
+     "B": "Second schedule of page 94, 'fluxo nominal (não descontado) de principal e juros'; the total of principal and interest is used.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "9512-maturity_bucket-faebe9351d29",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2027",
+    "amount": "21885000000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2027,
+    "last_year": 2027,
+    "amount_brl": "21885000000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 94,
+    "quote": "Total (1) 19.890 21.885 19.407 20.455 25.775 163.635 271.047 271.600",
+    "period_label": "2027",
+    "period_basis": "calendar",
+    "first_year": "2027",
+    "starts_after_first_year": false,
+    "last_year": "2027",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "21.885"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "9512-maturity_bucket-611d960a3c20",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2028",
+    "amount": "19407000000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2028,
+    "last_year": 2028,
+    "amount_brl": "19407000000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 94,
+    "quote": "Total (1) 19.890 21.885 19.407 20.455 25.775 163.635 271.047 271.600",
+    "period_label": "2028",
+    "period_basis": "calendar",
+    "first_year": "2028",
+    "starts_after_first_year": false,
+    "last_year": "2028",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "19.407"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "9512-maturity_bucket-f3c5fb3f47f0",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2029",
+    "amount": "20455000000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2029,
+    "last_year": 2029,
+    "amount_brl": "20455000000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 94,
+    "quote": "Total (1) 19.890 21.885 19.407 20.455 25.775 163.635 271.047 271.600",
+    "period_label": "2029",
+    "period_basis": "calendar",
+    "first_year": "2029",
+    "starts_after_first_year": false,
+    "last_year": "2029",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "20.455"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "9512-maturity_bucket-608edd2b6133",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2030",
+    "amount": "25775000000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2030,
+    "last_year": 2030,
+    "amount_brl": "25775000000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 94,
+    "quote": "Total (1) 19.890 21.885 19.407 20.455 25.775 163.635 271.047 271.600",
+    "period_label": "2030",
+    "period_basis": "calendar",
+    "first_year": "2030",
+    "starts_after_first_year": false,
+    "last_year": "2030",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "25.775"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "9512-maturity_bucket-4a072ce19d09",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "2031-",
+    "amount": "163635000000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2031,
+    "last_year": null,
+    "amount_brl": "163635000000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 94,
+    "quote": "Total (1) 19.890 21.885 19.407 20.455 25.775 163.635 271.047 271.600",
+    "period_label": "2031 em diante",
+    "period_basis": "calendar",
+    "first_year": "2031",
+    "starts_after_first_year": false,
+    "last_year": null,
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "163.635"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Em milhões de reais"
+   },
+   "unscored": {}
+  }
+ ],
+ "covenants": []
+}

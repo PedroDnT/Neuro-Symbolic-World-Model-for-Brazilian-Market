@@ -1,0 +1,1695 @@
+{
+ "cd_cvm": 4820,
+ "company": "BRASKEM S.A.",
+ "id_doc": 155756,
+ "A_sha256": "c057259cf3231484fb5802af0a6418956e194827287b7f050eedfbdb44277ff7",
+ "B_sha256": "c6d4b769f60f746cb2d5d91a6394b41e852704d08993fb2febed350ed8580b82",
+ "debt_lines": [
+  {
+   "id": "4820-debt_line-8eb0cc425c4a",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "8986000000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "8986000000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "The page prints only an average rate.",
+    "picture_only": false,
+    "page": 57,
+    "quote": "Dívidas indexadas à SOFR (i) 1,93 jan/2026 a fev/2031 8.986 5.261",
+    "instrument": "Dívidas indexadas à SOFR",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "8.986"
+    ],
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "The page prints only an average rate.",
+     "B": "The page prints only an average rate (1,93). Footnote (i): it includes R$ 32 of a sale & leaseback.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "4820-debt_line-9bd6e9579bf0",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "243000000",
+    "indexer": "IPCA"
+   },
+   "pairing": {
+    "amount_brl": "243000000",
+    "indexer": "IPCA"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 57,
+    "quote": "Dívidas indexadas ao IPCA 6,04 jan/2026 a jan/2031 243 291",
+    "instrument": "Dívidas indexadas ao IPCA",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "IPCA",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "243"
+    ],
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4820-debt_line-bac9e02ac578",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "843000000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "843000000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 57,
+    "quote": "Dívidas indexadas ao CDI 3,41 jan/2026 a jul/2027 843 827",
+    "instrument": "Dívidas indexadas ao CDI",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "843"
+    ],
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4820-debt_line-550bb8da1234",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "2000000",
+    "indexer": "FIXED"
+   },
+   "pairing": {
+    "amount_brl": "2000000",
+    "indexer": "FIXED"
+   },
+   "item": {
+    "note": "Line of \"Moeda nacional\" with only a rate in percent. Page 73 agrees: \"Pré-fixado\" 39.038 is the bonds 39.036 and this 2.",
+    "picture_only": false,
+    "page": 57,
+    "quote": "Outros 6,5 jan/2026 a mai/2026 2 8",
+    "instrument": "Outros",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "FIXED",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "2"
+    ],
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Line of \"Moeda nacional\" with only a rate in percent. Page 73 agrees: \"Pré-fixado\" 39.038 is the bonds 39.036 and this 2.",
+     "B": "The line prints only a rate in percent (average 6,5), and page 73 gives pré-fixado 39.038 = bonds 39.036 + 2.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "4820-debt_line-f47d429248e3",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "3211000000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "3211000000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "Page 57 puts the bonds under \"Moeda estrangeira\", and page 75 shows that all foreign financing (48.022 = bonds 39.036 + SOFR debt 8.986) is in US$. The detail tables of bonds (page 58) and debentures (page 59) were used and not their totals on page 57.",
+    "picture_only": false,
+    "page": 58,
+    "quote": "jul-2011 e jul-2012 jul-2041 7,125 3.211 3.614",
+    "instrument": "Bonds",
+    "lender": null,
+    "stated_rate": "7,125",
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "3.211"
+    ],
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Page 57 puts the bonds under \"Moeda estrangeira\", and page 75 shows that all foreign financing (48.022 = bonds 39.036 + SOFR debt 8.986) is in US$. The detail tables of bonds (page 58) and debentures (page 59) were used and not their totals on page 57.",
+     "B": "Pages 57 (note 15a) prints the total 'Bonds' 39.036 and 'Debêntures' 3.123; the detail tables 15(c) page 58 and 15(d) page 59 print each issue with its own rate, so their lines are used and the 2 totals are not. Page 73 splits the same debt by indexer only.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "4820-debt_line-6b5ce56c0bb2",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "6590000000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "6590000000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 58,
+    "quote": "out-2017 jan-2028 4,500 6.590 7.417",
+    "instrument": "Bonds",
+    "lender": null,
+    "stated_rate": "4,500",
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "6.590"
+    ],
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4820-debt_line-578b6752fc40",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "8369000000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "8369000000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 58,
+    "quote": "nov-2019 jan-2030 4,500 8.369 9.418",
+    "instrument": "Bonds",
+    "lender": null,
+    "stated_rate": "4,500",
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "8.369"
+    ],
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4820-debt_line-51fb7fd59ed1",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "4228000000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "4228000000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 58,
+    "quote": "nov-2019 jan-2050 5,875 4.228 4.758",
+    "instrument": "Bonds",
+    "lender": null,
+    "stated_rate": "5,875",
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "4.228"
+    ],
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4820-debt_line-67b8de6bc80a",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1364000000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "1364000000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 58,
+    "quote": "jul-2020 (i) jan-2081 8,500 1.364 1.526",
+    "instrument": "Bonds",
+    "lender": null,
+    "stated_rate": "8,500",
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "1.364"
+    ],
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4820-debt_line-e9ec512c7737",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "5655000000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "5655000000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 58,
+    "quote": "fev-2023 fev-2033 7,250 5.655 6.364",
+    "instrument": "Bonds",
+    "lender": null,
+    "stated_rate": "7,250",
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "5.655"
+    ],
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4820-debt_line-4082ffff4004",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "4863000000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "4863000000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 58,
+    "quote": "set-2023 jan-2031 8,500 4.863 5.472",
+    "instrument": "Bonds",
+    "lender": null,
+    "stated_rate": "8,500",
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "4.863"
+    ],
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4820-debt_line-d76ae2b9f9a1",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "4756000000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "4756000000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 58,
+    "quote": "out-2024 out-2034 8,000 4.756 5.352",
+    "instrument": "Bonds",
+    "lender": null,
+    "stated_rate": "8,000",
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "4.756"
+    ],
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4820-debt_line-6059f665c81b",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "706000000",
+    "indexer": "IPCA"
+   },
+   "pairing": {
+    "amount_brl": "706000000",
+    "indexer": "IPCA"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 59,
+    "quote": "jan-2022 (i) Braskem 1ª dez-2028 IPCA + 5,54 706 676",
+    "instrument": "Debêntures",
+    "lender": null,
+    "stated_rate": "IPCA + 5,54",
+    "indexer": "IPCA",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "706"
+    ],
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4820-debt_line-cf898ed06484",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "169000000",
+    "indexer": "IPCA"
+   },
+   "pairing": {
+    "amount_brl": "169000000",
+    "indexer": "IPCA"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 59,
+    "quote": "jan-2022 (i) Braskem 2ª dez-2031 IPCA + 5,57 169 162",
+    "instrument": "Debêntures",
+    "lender": null,
+    "stated_rate": "IPCA + 5,57",
+    "indexer": "IPCA",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "169"
+    ],
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4820-debt_line-14d24cafe0de",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "772000000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "772000000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 59,
+    "quote": "mai-2022 (ii) Braskem 1ª mai-2029 CDI + 1,75 772 768",
+    "instrument": "Debêntures",
+    "lender": null,
+    "stated_rate": "CDI + 1,75",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "772"
+    ],
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4820-debt_line-0b029519b762",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "249000000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "249000000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 59,
+    "quote": "mai-2022 (ii) Braskem 2ª mai-2032 CDI + 2,00 249 248",
+    "instrument": "Debêntures",
+    "lender": null,
+    "stated_rate": "CDI + 2,00",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "249"
+    ],
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4820-debt_line-df32793a67e3",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1129000000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "1129000000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 59,
+    "quote": "nov-2022 (ii) Braskem 1ª nov-2029 CDI + 1,70 1.129 1.123",
+    "instrument": "Debêntures",
+    "lender": null,
+    "stated_rate": "CDI + 1,70",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "1.129"
+    ],
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4820-debt_line-71dadca47ea0",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "98000000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "98000000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 59,
+    "quote": "nov-2022 (ii) Braskem 2ª nov-2032 CDI + 1,95 98 98",
+    "instrument": "Debêntures",
+    "lender": null,
+    "stated_rate": "CDI + 1,95",
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "98"
+    ],
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4820-debt_line-b367a138cd9a",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "5185000000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "5185000000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "Note 16, financing of the subsidiary Braskem Idesa, is a line of the consolidated balance apart from note 15.",
+    "picture_only": false,
+    "page": 59,
+    "quote": "Bond I (i) nov-2029 Var cambial US$ + 7,45 5.185 5.497",
+    "instrument": "Bond I",
+    "lender": null,
+    "stated_rate": "Var cambial US$ + 7,45",
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "5.185"
+    ],
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Note 16, financing of the subsidiary Braskem Idesa, is a line of the consolidated balance apart from note 15.",
+     "B": null,
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "4820-debt_line-79a30c765511",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "6773000000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "6773000000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 59,
+    "quote": "Bond II (ii) fev-2032 Var cambial US$ + 6,99 6.773 7.446",
+    "instrument": "Bond II",
+    "lender": null,
+    "stated_rate": "Var cambial US$ + 6,99",
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "6.773"
+    ],
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4820-debt_line-b97dca94b833",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "534000000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "534000000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 59,
+    "quote": "(iii) abr-2029 Var cambial US$ + Term SOFR trimestral + 8,25 534 -",
+    "instrument": null,
+    "lender": null,
+    "stated_rate": "Var cambial US$ + Term SOFR trimestral + 8,25",
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "534"
+    ],
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": null,
+     "B": "Outros",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "4820-debt_line-b560d8a7dfe4",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1959000000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "1959000000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 59,
+    "quote": "(v) out-2028 Var cambial US$ + Term SOFR trimestral + 3,25 1.959 1.936",
+    "instrument": null,
+    "lender": null,
+    "stated_rate": "Var cambial US$ + Term SOFR trimestral + 3,25",
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "1.959"
+    ],
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": null,
+     "B": "Outros",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "4820-debt_line-e406bc36bec7",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "188000000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "188000000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "Page 60, footnote (iv), names the lender.",
+    "picture_only": false,
+    "page": 59,
+    "quote": "(iv) dez-2026 Var cambial US$ + Term SOFR trimestral + 4,50 188 -",
+    "instrument": null,
+    "lender": "Banco Inbursa",
+    "stated_rate": "Var cambial US$ + Term SOFR trimestral + 4,50",
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "188"
+    ],
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Page 60, footnote (iv), names the lender.",
+     "B": "Lender from footnote (iv), page 60.",
+     "took": "A"
+    },
+    "instrument": {
+     "A": null,
+     "B": "Outros",
+     "took": "A"
+    }
+   }
+  }
+ ],
+ "maturity_buckets": [
+  {
+   "id": "4820-maturity_bucket-3b6d4ede41c2",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2027",
+    "amount": "1617000000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2027,
+    "last_year": 2027,
+    "amount_brl": "1617000000"
+   },
+   "item": {
+    "note": "Note 15 and note 16 (Braskem Idesa) have separate schedules. This one holds only the non-current part.",
+    "picture_only": false,
+    "page": 58,
+    "quote": "2027 1.617 2.098",
+    "period_label": "2027",
+    "period_basis": "calendar",
+    "first_year": "2027",
+    "starts_after_first_year": false,
+    "last_year": "2027",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "1.617"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Note 15 and note 16 (Braskem Idesa) have separate schedules. This one holds only the non-current part.",
+     "B": "Schedule 15(b) covers only the long-term balance 43.553 (Financiamentos e debêntures, without Braskem Idesa); it has no row for the current part 8.268.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "4820-maturity_bucket-a1045325d1ff",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2028",
+    "amount": "7581000000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2028,
+    "last_year": 2028,
+    "amount_brl": "7581000000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 58,
+    "quote": "2028 7.581 8.495",
+    "period_label": "2028",
+    "period_basis": "calendar",
+    "first_year": "2028",
+    "starts_after_first_year": false,
+    "last_year": "2028",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "7.581"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4820-maturity_bucket-237b9cc85c6b",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2029",
+    "amount": "2184000000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2029,
+    "last_year": 2029,
+    "amount_brl": "2184000000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 58,
+    "quote": "2029 2.184 2.139",
+    "period_label": "2029",
+    "period_basis": "calendar",
+    "first_year": "2029",
+    "starts_after_first_year": false,
+    "last_year": "2029",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "2.184"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4820-maturity_bucket-760c75e42231",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2030",
+    "amount": "8524000000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2030,
+    "last_year": 2030,
+    "amount_brl": "8524000000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 58,
+    "quote": "2030 8.524 9.565",
+    "period_label": "2030",
+    "period_basis": "calendar",
+    "first_year": "2030",
+    "starts_after_first_year": false,
+    "last_year": "2030",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "8.524"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4820-maturity_bucket-3448d63bd005",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2031",
+    "amount": "4897000000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2031,
+    "last_year": 2031,
+    "amount_brl": "4897000000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 58,
+    "quote": "2031 4.897 5.490",
+    "period_label": "2031",
+    "period_basis": "calendar",
+    "first_year": "2031",
+    "starts_after_first_year": false,
+    "last_year": "2031",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "4.897"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4820-maturity_bucket-de5a8dae06fb",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2032",
+    "amount": "99000000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2032,
+    "last_year": 2032,
+    "amount_brl": "99000000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 58,
+    "quote": "2032 99 100",
+    "period_label": "2032",
+    "period_basis": "calendar",
+    "first_year": "2032",
+    "starts_after_first_year": false,
+    "last_year": "2032",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "99"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4820-maturity_bucket-4783814a0a37",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2033",
+    "amount": "5493000000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2033,
+    "last_year": 2033,
+    "amount_brl": "5493000000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 58,
+    "quote": "2033 5.493 6.184",
+    "period_label": "2033",
+    "period_basis": "calendar",
+    "first_year": "2033",
+    "starts_after_first_year": false,
+    "last_year": "2033",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "5.493"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4820-maturity_bucket-2051a8642005",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2034",
+    "amount": "4668000000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2034,
+    "last_year": 2034,
+    "amount_brl": "4668000000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 58,
+    "quote": "2034 4.668 5.256",
+    "period_label": "2034",
+    "period_basis": "calendar",
+    "first_year": "2034",
+    "starts_after_first_year": false,
+    "last_year": "2034",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "4.668"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4820-maturity_bucket-60e01d7f4cc5",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2037-",
+    "amount": "8490000000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2037,
+    "last_year": null,
+    "amount_brl": "8490000000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 58,
+    "quote": "2037 em diante 8.490 9.545",
+    "period_label": "2037 em diante",
+    "period_basis": "calendar",
+    "first_year": "2037",
+    "starts_after_first_year": false,
+    "last_year": null,
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "8.490"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4820-maturity_bucket-b0f86ef2943f",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2026",
+    "amount": "11865000000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2026,
+    "last_year": 2026,
+    "amount_brl": "11865000000"
+   },
+   "item": {
+    "note": "The table prints 2 schedules of the same debt: \"Reclassificados\" (after the default, as in the balance sheet) and \"Vencimentos contratuais\". The first was used.",
+    "picture_only": false,
+    "page": 60,
+    "quote": "2026 11.865 37 - 37",
+    "period_label": "2026",
+    "period_basis": "calendar",
+    "first_year": "2026",
+    "starts_after_first_year": false,
+    "last_year": "2026",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "11.865"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "The table prints 2 schedules of the same debt: \"Reclassificados\" (after the default, as in the balance sheet) and \"Vencimentos contratuais\". The first was used.",
+     "B": "The table prints 2 schedules of the same balance at 2025: 'Reclassificados' (used, it agrees with the balance sheet split of note 16) and 'Vencimentos contratuais' (2027 10, 2028 1.670, 2029 5.420, 2032 6.568).",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "4820-maturity_bucket-e31bfb245a50",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2027",
+    "amount": "72000000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2027,
+    "last_year": 2027,
+    "amount_brl": "72000000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 60,
+    "quote": "2027 72 11 10 11",
+    "period_label": "2027",
+    "period_basis": "calendar",
+    "first_year": "2027",
+    "starts_after_first_year": false,
+    "last_year": "2027",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "72"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4820-maturity_bucket-0c6cd1dbed0e",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2028",
+    "amount": "1732000000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2028,
+    "last_year": 2028,
+    "amount_brl": "1732000000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 60,
+    "quote": "2028 1.732 1.610 1.670 1.610",
+    "period_label": "2028",
+    "period_basis": "calendar",
+    "first_year": "2028",
+    "starts_after_first_year": false,
+    "last_year": "2028",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "1.732"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "4820-maturity_bucket-1b1376f5525b",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "months 0-12",
+    "amount": "13677000000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "relative",
+    "from_months": 0,
+    "to_months": 12,
+    "first_year": 2026,
+    "last_year": 2026,
+    "amount_brl": "13677000000"
+   },
+   "item": {
+    "note": "The check refuses it (label_not_on_page): the text layer mixes the 2 lines of the column headings (\"Até Entre um e Entre dois e Acima de / um ano dois anos cinco anos cinco anos\"), so no label is printed in 1 piece. The amounts, periods and basis are right: first table of page 68, the contractual maturities.",
+    "picture_only": false,
+    "page": 68,
+    "quote": "Financiamentos e debêntures 13.677 2.876 26.295 32.989 75.837",
+    "period_label": "Até um ano",
+    "period_basis": "relative",
+    "first_year": null,
+    "starts_after_first_year": false,
+    "last_year": null,
+    "from_months": 0,
+    "to_months": 12,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "13.677"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "The check refuses it (label_not_on_page): the text layer mixes the 2 lines of the column headings (\"Até Entre um e Entre dois e Acima de / um ano dois anos cinco anos cinco anos\"), so no label is printed in 1 piece. The amounts, periods and basis are right: first table of page 68, the contractual maturities.",
+     "B": "The page prints this row in 2 tables with the same amounts. Interest is deducted below ('Juros descontados para valor presente'), so the amounts are undiscounted.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "4820-maturity_bucket-0f05a5da466d",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "months 12-24",
+    "amount": "2876000000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "relative",
+    "from_months": 12,
+    "to_months": 24,
+    "first_year": 2027,
+    "last_year": 2027,
+    "amount_brl": "2876000000"
+   },
+   "item": {
+    "note": "The check refuses it (label_not_on_page): the text layer mixes the 2 lines of the column headings (\"Até Entre um e Entre dois e Acima de / um ano dois anos cinco anos cinco anos\"), so no label is printed in 1 piece. The amounts, periods and basis are right: first table of page 68, the contractual maturities.",
+    "picture_only": false,
+    "page": 68,
+    "quote": "Financiamentos e debêntures 13.677 2.876 26.295 32.989 75.837",
+    "period_label": "Entre um e dois anos",
+    "period_basis": "relative",
+    "first_year": null,
+    "starts_after_first_year": false,
+    "last_year": null,
+    "from_months": 12,
+    "to_months": 24,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "2.876"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "The check refuses it (label_not_on_page): the text layer mixes the 2 lines of the column headings (\"Até Entre um e Entre dois e Acima de / um ano dois anos cinco anos cinco anos\"), so no label is printed in 1 piece. The amounts, periods and basis are right: first table of page 68, the contractual maturities.",
+     "B": "The page proves the item (first table of note 18.5), but check refuses it (label_not_on_page): the column heading is broken over 2 lines, so the text layer does not print the label in 1 piece.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "4820-maturity_bucket-1df1b783dd45",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "months 24-60",
+    "amount": "26295000000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "relative",
+    "from_months": 24,
+    "to_months": 60,
+    "first_year": 2028,
+    "last_year": 2030,
+    "amount_brl": "26295000000"
+   },
+   "item": {
+    "note": "The check refuses it (label_not_on_page): the text layer mixes the 2 lines of the column headings (\"Até Entre um e Entre dois e Acima de / um ano dois anos cinco anos cinco anos\"), so no label is printed in 1 piece. The amounts, periods and basis are right: first table of page 68, the contractual maturities.",
+    "picture_only": false,
+    "page": 68,
+    "quote": "Financiamentos e debêntures 13.677 2.876 26.295 32.989 75.837",
+    "period_label": "Entre dois e cinco anos",
+    "period_basis": "relative",
+    "first_year": null,
+    "starts_after_first_year": false,
+    "last_year": null,
+    "from_months": 24,
+    "to_months": 60,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "26.295"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "The check refuses it (label_not_on_page): the text layer mixes the 2 lines of the column headings (\"Até Entre um e Entre dois e Acima de / um ano dois anos cinco anos cinco anos\"), so no label is printed in 1 piece. The amounts, periods and basis are right: first table of page 68, the contractual maturities.",
+     "B": "The page proves the item (first table of note 18.5), but check refuses it (label_not_on_page): the column heading is broken over 2 lines, so the text layer does not print the label in 1 piece.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "4820-maturity_bucket-f4853b3f5a58",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "months 60-",
+    "amount": "32989000000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "relative",
+    "from_months": 60,
+    "to_months": null,
+    "first_year": 2031,
+    "last_year": null,
+    "amount_brl": "32989000000"
+   },
+   "item": {
+    "note": "The check refuses it (label_not_on_page): the text layer mixes the 2 lines of the column headings (\"Até Entre um e Entre dois e Acima de / um ano dois anos cinco anos cinco anos\"), so no label is printed in 1 piece. The amounts, periods and basis are right: first table of page 68, the contractual maturities.",
+    "picture_only": false,
+    "page": 68,
+    "quote": "Financiamentos e debêntures 13.677 2.876 26.295 32.989 75.837",
+    "period_label": "Acima de cinco anos",
+    "period_basis": "relative",
+    "first_year": null,
+    "starts_after_first_year": false,
+    "last_year": null,
+    "from_months": 60,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "32.989"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "The check refuses it (label_not_on_page): the text layer mixes the 2 lines of the column headings (\"Até Entre um e Entre dois e Acima de / um ano dois anos cinco anos cinco anos\"), so no label is printed in 1 piece. The amounts, periods and basis are right: first table of page 68, the contractual maturities.",
+     "B": "The page proves the item (first table of note 18.5), but check refuses it (label_not_on_page): the column heading is broken over 2 lines, so the text layer does not print the label in 1 piece.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "4820-maturity_bucket-ca1372d7bd86",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "months 0-12",
+    "amount": "972000000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "relative",
+    "from_months": 0,
+    "to_months": 12,
+    "first_year": 2026,
+    "last_year": 2026,
+    "amount_brl": "972000000"
+   },
+   "item": {
+    "note": "The check refuses it (label_not_on_page): the text layer mixes the 2 lines of the column headings (\"Até Entre um e Entre dois e Acima de / um ano dois anos cinco anos cinco anos\"), so no label is printed in 1 piece. The amounts, periods and basis are right: first table of page 68, the contractual maturities.",
+    "picture_only": false,
+    "page": 68,
+    "quote": "Financiamentos Braskem Idesa 972 187 11.495 10.416 23.070",
+    "period_label": "Até um ano",
+    "period_basis": "relative",
+    "first_year": null,
+    "starts_after_first_year": false,
+    "last_year": null,
+    "from_months": 0,
+    "to_months": 12,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "972"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "The check refuses it (label_not_on_page): the text layer mixes the 2 lines of the column headings (\"Até Entre um e Entre dois e Acima de / um ano dois anos cinco anos cinco anos\"), so no label is printed in 1 piece. The amounts, periods and basis are right: first table of page 68, the contractual maturities.",
+     "B": "A second table on the page, for the hypothesis that the holders ask for early payment, prints 20.024 / 208 / 2.890; the first table is used.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "4820-maturity_bucket-09ba59947a07",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "months 12-24",
+    "amount": "187000000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "relative",
+    "from_months": 12,
+    "to_months": 24,
+    "first_year": 2027,
+    "last_year": 2027,
+    "amount_brl": "187000000"
+   },
+   "item": {
+    "note": "The check refuses it (label_not_on_page): the text layer mixes the 2 lines of the column headings (\"Até Entre um e Entre dois e Acima de / um ano dois anos cinco anos cinco anos\"), so no label is printed in 1 piece. The amounts, periods and basis are right: first table of page 68, the contractual maturities.",
+    "picture_only": false,
+    "page": 68,
+    "quote": "Financiamentos Braskem Idesa 972 187 11.495 10.416 23.070",
+    "period_label": "Entre um e dois anos",
+    "period_basis": "relative",
+    "first_year": null,
+    "starts_after_first_year": false,
+    "last_year": null,
+    "from_months": 12,
+    "to_months": 24,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "187"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "The check refuses it (label_not_on_page): the text layer mixes the 2 lines of the column headings (\"Até Entre um e Entre dois e Acima de / um ano dois anos cinco anos cinco anos\"), so no label is printed in 1 piece. The amounts, periods and basis are right: first table of page 68, the contractual maturities.",
+     "B": "The page proves the item (first table of note 18.5), but check refuses it (label_not_on_page): the column heading is broken over 2 lines, so the text layer does not print the label in 1 piece.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "4820-maturity_bucket-0bd7508eabd9",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "months 24-60",
+    "amount": "11495000000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "relative",
+    "from_months": 24,
+    "to_months": 60,
+    "first_year": 2028,
+    "last_year": 2030,
+    "amount_brl": "11495000000"
+   },
+   "item": {
+    "note": "The check refuses it (label_not_on_page): the text layer mixes the 2 lines of the column headings (\"Até Entre um e Entre dois e Acima de / um ano dois anos cinco anos cinco anos\"), so no label is printed in 1 piece. The amounts, periods and basis are right: first table of page 68, the contractual maturities.",
+    "picture_only": false,
+    "page": 68,
+    "quote": "Financiamentos Braskem Idesa 972 187 11.495 10.416 23.070",
+    "period_label": "Entre dois e cinco anos",
+    "period_basis": "relative",
+    "first_year": null,
+    "starts_after_first_year": false,
+    "last_year": null,
+    "from_months": 24,
+    "to_months": 60,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "11.495"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "The check refuses it (label_not_on_page): the text layer mixes the 2 lines of the column headings (\"Até Entre um e Entre dois e Acima de / um ano dois anos cinco anos cinco anos\"), so no label is printed in 1 piece. The amounts, periods and basis are right: first table of page 68, the contractual maturities.",
+     "B": "The page proves the item (first table of note 18.5), but check refuses it (label_not_on_page): the column heading is broken over 2 lines, so the text layer does not print the label in 1 piece.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "4820-maturity_bucket-5c5baf4e036f",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "months 60-",
+    "amount": "10416000000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "relative",
+    "from_months": 60,
+    "to_months": null,
+    "first_year": 2031,
+    "last_year": null,
+    "amount_brl": "10416000000"
+   },
+   "item": {
+    "note": "The check refuses it (label_not_on_page): the text layer mixes the 2 lines of the column headings (\"Até Entre um e Entre dois e Acima de / um ano dois anos cinco anos cinco anos\"), so no label is printed in 1 piece. The amounts, periods and basis are right: first table of page 68, the contractual maturities.",
+    "picture_only": false,
+    "page": 68,
+    "quote": "Financiamentos Braskem Idesa 972 187 11.495 10.416 23.070",
+    "period_label": "Acima de cinco anos",
+    "period_basis": "relative",
+    "first_year": null,
+    "starts_after_first_year": false,
+    "last_year": null,
+    "from_months": 60,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "10.416"
+    ],
+    "printed_as_outflow": false,
+    "unit": "million",
+    "unit_as_written": "Valores expressos em milhões de Reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "The check refuses it (label_not_on_page): the text layer mixes the 2 lines of the column headings (\"Até Entre um e Entre dois e Acima de / um ano dois anos cinco anos cinco anos\"), so no label is printed in 1 piece. The amounts, periods and basis are right: first table of page 68, the contractual maturities.",
+     "B": "The page proves the item (first table of note 18.5), but check refuses it (label_not_on_page): the column heading is broken over 2 lines, so the text layer does not print the label in 1 piece.",
+     "took": "A"
+    }
+   }
+  }
+ ],
+ "covenants": []
+}

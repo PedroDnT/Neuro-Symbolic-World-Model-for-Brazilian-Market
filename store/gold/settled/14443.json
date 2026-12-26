@@ -1,0 +1,1310 @@
+{
+ "cd_cvm": 14443,
+ "company": "CIA SANEAMENTO BASICO EST SAO PAULO",
+ "id_doc": 155830,
+ "A_sha256": "457bbbfa98e5f082fa2683795c48a7b07ba6c1d2c4a2543edd514a4dd71267a8",
+ "B_sha256": "a8c5531bf99777257eefcca086fd7c38de41dcb3b0b904a188ef91adabed06d3",
+ "debt_lines": [
+  {
+   "id": "14443-debt_line-b85f686fc4f2",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "20047009000",
+    "indexer": "OTHER"
+   },
+   "pairing": {
+    "amount_brl": "20047009000",
+    "indexer": "OTHER"
+   },
+   "item": {
+    "note": "Consolidated table of page 41. Page 8 has a table by indexer, but it is after the swaps and names no type of debt; the rates by lender are on page 52, without balances. Debentures there have CDI, IPCA and fixed rates, so OTHER.",
+    "picture_only": false,
+    "page": 41,
+    "quote": "Debêntures 2.764.582 17.282.427 20.047.009 1.323.040 10.373.183 11.696.223",
+    "instrument": "Debêntures",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "OTHER",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "20.047.009"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Consolidated table of page 41. Page 8 has a table by indexer, but it is after the swaps and names no type of debt; the rates by lender are on page 52, without balances. Debentures there have CDI, IPCA and fixed rates, so OTHER.",
+     "B": "No table prints a balance together with its contract rate: this is the consolidated balance table of note 17 (by lender), and the indexers come from the table 17(e) of page 52. Page 45 splits the same total with the interest inside each lender; page 8 splits it by index only after the derivatives, so it is not the contract indexer. Page 52 gives CDI, IPCA and fixed rates for this 1 line: several indexers, OTHER.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "14443-debt_line-0dd09ac9947e",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1629756000",
+    "indexer": "OTHER"
+   },
+   "pairing": {
+    "amount_brl": "1629756000",
+    "indexer": "OTHER"
+   },
+   "item": {
+    "note": "Indexer TR, from page 52.",
+    "picture_only": false,
+    "page": 41,
+    "quote": "Caixa Econômica Federal 134.275 1.495.481 1.629.756 123.495 1.559.847 1.683.342",
+    "instrument": null,
+    "lender": "Caixa Econômica Federal",
+    "stated_rate": null,
+    "indexer": "OTHER",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "1.629.756"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Indexer TR, from page 52.",
+     "B": "Rate and indexer (TR) from page 52.",
+     "took": "A"
+    },
+    "stated_rate": {
+     "A": null,
+     "B": "TR + 5% a 9.5%",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "14443-debt_line-fefb8194a14f",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "823842000",
+    "indexer": "TJLP_TLP"
+   },
+   "pairing": {
+    "amount_brl": "823842000",
+    "indexer": "TJLP_TLP"
+   },
+   "item": {
+    "note": "Indexer TJLP, from page 52.",
+    "picture_only": false,
+    "page": 41,
+    "quote": "BNDES 259.341 564.501 823.842 262.709 803.011 1.065.720",
+    "instrument": null,
+    "lender": "BNDES",
+    "stated_rate": null,
+    "indexer": "TJLP_TLP",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "823.842"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Indexer TJLP, from page 52.",
+     "B": "Rate and indexer from page 52.",
+     "took": "A"
+    },
+    "stated_rate": {
+     "A": null,
+     "B": "TJLP + 1.72% a 2.18%",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "14443-debt_line-471c31c69aba",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "2987833000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "2987833000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": "Indexer CDI, from the lines in Real of page 52.",
+    "picture_only": false,
+    "page": 41,
+    "quote": "BID 307.349 2.680.484 2.987.833 260.899 3.425.530 3.686.429",
+    "instrument": null,
+    "lender": "BID",
+    "stated_rate": null,
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "2.987.833"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Indexer CDI, from the lines in Real of page 52.",
+     "B": "Page 52 prints 2 lines in reais for this lender, both on CDI.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "14443-debt_line-106b8af3ab9e",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "2710332000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "2710332000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": "Indexer CDI, from the line in Real of page 52.",
+    "picture_only": false,
+    "page": 41,
+    "quote": "IFC 64.450 2.645.882 2.710.332 44.200 2.706.779 2.750.979",
+    "instrument": null,
+    "lender": "IFC",
+    "stated_rate": null,
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "2.710.332"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Indexer CDI, from the line in Real of page 52.",
+     "B": "Rate and indexer from page 52.",
+     "took": "A"
+    },
+    "stated_rate": {
+     "A": null,
+     "B": "CDI+0.3735% a 2%",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "14443-debt_line-9191bba839a4",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "944000",
+    "indexer": "OTHER"
+   },
+   "pairing": {
+    "amount_brl": "944000",
+    "indexer": "OTHER"
+   },
+   "item": {
+    "note": "The pages do not tie an indexer to this line.",
+    "picture_only": false,
+    "page": 41,
+    "quote": "Outros 616 328 944 1.868 931 2.799",
+    "instrument": "Outros",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "OTHER",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "944"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "The pages do not tie an indexer to this line.",
+     "B": "The pages do not say what 'Outros' is. Page 52 has a line Fehidro at 3.00% that can be this one (then FIXED), but nothing links them.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "14443-debt_line-2e8bf6a09414",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1033884000",
+    "indexer": "OTHER"
+   },
+   "pairing": {
+    "amount_brl": "1033884000",
+    "indexer": "OTHER"
+   },
+   "item": {
+    "note": "Accrued interest of all the debt in reais, a line of its own inside the debt total. No indexer is given.",
+    "picture_only": false,
+    "page": 41,
+    "quote": "Juros 1.033.884 - 1.033.884 548.372 - 548.372",
+    "instrument": "Juros",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "OTHER",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "1.033.884"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Accrued interest of all the debt in reais, a line of its own inside the debt total. No indexer is given.",
+     "B": "Accrued interest of all the debts in reais, printed as a separate line of the balance table and part of its total.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "14443-debt_line-b9564aee57ce",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1030406000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "1030406000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "Currency Dólar and SOFR, from page 52.",
+    "picture_only": false,
+    "page": 41,
+    "quote": "BID 56.573 973.833 1.030.406 89.222 919.189 1.008.411",
+    "instrument": null,
+    "lender": "BID",
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "1.030.406"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Currency Dólar and SOFR, from page 52.",
+     "B": "Currency and rate from page 52.",
+     "took": "A"
+    },
+    "stated_rate": {
+     "A": null,
+     "B": "SOFR + 0.85% a 1.20%",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "14443-debt_line-bd35c84f11d2",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1145580000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "1145580000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "Currency Dólar and SOFR, from page 52.",
+    "picture_only": false,
+    "page": 41,
+    "quote": "BIRD 33.453 1.112.127 1.145.580 37.707 793.697 831.404",
+    "instrument": null,
+    "lender": "BIRD",
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "1.145.580"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Currency Dólar and SOFR, from page 52.",
+     "B": "Currency and rate from page 52.",
+     "took": "A"
+    },
+    "stated_rate": {
+     "A": null,
+     "B": "SOFR + 0.74% e 1.84%",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "14443-debt_line-4c956b7096ac",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "2116467000",
+    "indexer": "OTHER_FX"
+   },
+   "pairing": {
+    "amount_brl": "2116467000",
+    "indexer": "OTHER_FX"
+   },
+   "item": {
+    "note": "Currency Iene, from page 52.",
+    "picture_only": false,
+    "page": 41,
+    "quote": "JICA 150.779 1.965.688 2.116.467 203.754 1.280.402 1.484.156",
+    "instrument": null,
+    "lender": "JICA",
+    "stated_rate": null,
+    "indexer": "OTHER_FX",
+    "currency": "JPY",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "2.116.467"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Currency Iene, from page 52.",
+     "B": "Page 50 names a swap to DI only for the new contract JICA 2025, a part of this line.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "14443-debt_line-bc92dc9529c0",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "3380431000",
+    "indexer": "OTHER_FX"
+   },
+   "pairing": {
+    "amount_brl": "3380431000",
+    "indexer": "OTHER_FX"
+   },
+   "item": {
+    "note": "2 loans of 2025, 1 in Dólar and 1 in Euro (page 48), with 1 balance. Page 48 prints a hedge cost in DI for both.",
+    "picture_only": false,
+    "page": 41,
+    "quote": "IFC - 3.380.431 3.380.431 - - -",
+    "instrument": null,
+    "lender": "IFC",
+    "stated_rate": null,
+    "indexer": "OTHER_FX",
+    "currency": null,
+    "swapped_to_cdi": true,
+    "amounts": [
+     "3.380.431"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "2 loans of 2025, 1 in Dólar and 1 in Euro (page 48), with 1 balance. Page 48 prints a hedge cost in DI for both.",
+     "B": "1 line with 2 currencies: page 48 prints a dollar part (SOFR) and a euro part (EURIBOR), each with a hedge cost in DI, so no single currency is right: OTHER_FX.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "14443-debt_line-6fbdcc49ca15",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "2828508000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "2828508000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "Swapped to IPCA and not to CDI (page 49).",
+    "picture_only": false,
+    "page": 41,
+    "quote": "Blue Bonds - 2.828.508 2.828.508 - - -",
+    "instrument": "Blue Bonds",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "2.828.508"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Swapped to IPCA and not to CDI (page 49).",
+     "B": "Page 49: swapped from 5,625% to IPCA + 9,28%, not to CDI.",
+     "took": "A"
+    },
+    "stated_rate": {
+     "A": null,
+     "B": "5.62%",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "14443-debt_line-51c2ef15c483",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "130860000",
+    "indexer": "OTHER_FX"
+   },
+   "pairing": {
+    "amount_brl": "130860000",
+    "indexer": "OTHER_FX"
+   },
+   "item": {
+    "note": "Accrued interest of all the debt in foreign currency, a line of its own inside the debt total.",
+    "picture_only": false,
+    "page": 41,
+    "quote": "Juros 130.860 - 130.860 32.394 - 32.394",
+    "instrument": "Juros",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "OTHER_FX",
+    "currency": null,
+    "swapped_to_cdi": false,
+    "amounts": [
+     "130.860"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Accrued interest of all the debt in foreign currency, a line of its own inside the debt total.",
+     "B": "Accrued interest of all the foreign debts (USD, EUR and JPY), printed as a separate line of the balance table.",
+     "took": "A"
+    }
+   }
+  }
+ ],
+ "maturity_buckets": [
+  {
+   "id": "14443-maturity_bucket-458a175b4050",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2026",
+    "amount": "5092816000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2026,
+    "last_year": 2026,
+    "amount_brl": "5092816000"
+   },
+   "item": {
+    "note": "Consolidated schedule 'saldos contábeis' of page 43. Page 11 prints the same balances in its principal row.",
+    "picture_only": false,
+    "page": 43,
+    "quote": "Total Geral 5.092.816 2.259.452 1.794.450 4.172.569 7.336.464 4.579.565 14.907.031 40.142.347",
+    "period_label": "2026",
+    "period_basis": "calendar",
+    "first_year": "2026",
+    "starts_after_first_year": false,
+    "last_year": "2026",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": true,
+    "amounts": [
+     "5.092.816"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Consolidated schedule 'saldos contábeis' of page 43. Page 11 prints the same balances in its principal row.",
+     "B": "The total holds the row 'Arrendamento Mercantil' (276.495 of 40.142.347), and the schedule prints no total without it.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "14443-maturity_bucket-fa6a12e21c3b",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2027",
+    "amount": "2259452000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2027,
+    "last_year": 2027,
+    "amount_brl": "2259452000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 43,
+    "quote": "Total Geral 5.092.816 2.259.452 1.794.450 4.172.569 7.336.464 4.579.565 14.907.031 40.142.347",
+    "period_label": "2027",
+    "period_basis": "calendar",
+    "first_year": "2027",
+    "starts_after_first_year": false,
+    "last_year": "2027",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": true,
+    "amounts": [
+     "2.259.452"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "14443-maturity_bucket-dfcc3e4c05c9",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2028",
+    "amount": "1794450000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2028,
+    "last_year": 2028,
+    "amount_brl": "1794450000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 43,
+    "quote": "Total Geral 5.092.816 2.259.452 1.794.450 4.172.569 7.336.464 4.579.565 14.907.031 40.142.347",
+    "period_label": "2028",
+    "period_basis": "calendar",
+    "first_year": "2028",
+    "starts_after_first_year": false,
+    "last_year": "2028",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": true,
+    "amounts": [
+     "1.794.450"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "14443-maturity_bucket-5622c8e63be5",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2029",
+    "amount": "4172569000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2029,
+    "last_year": 2029,
+    "amount_brl": "4172569000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 43,
+    "quote": "Total Geral 5.092.816 2.259.452 1.794.450 4.172.569 7.336.464 4.579.565 14.907.031 40.142.347",
+    "period_label": "2029",
+    "period_basis": "calendar",
+    "first_year": "2029",
+    "starts_after_first_year": false,
+    "last_year": "2029",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": true,
+    "amounts": [
+     "4.172.569"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "14443-maturity_bucket-5a730ec0b615",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2030",
+    "amount": "7336464000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2030,
+    "last_year": 2030,
+    "amount_brl": "7336464000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 43,
+    "quote": "Total Geral 5.092.816 2.259.452 1.794.450 4.172.569 7.336.464 4.579.565 14.907.031 40.142.347",
+    "period_label": "2030",
+    "period_basis": "calendar",
+    "first_year": "2030",
+    "starts_after_first_year": false,
+    "last_year": "2030",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": true,
+    "amounts": [
+     "7.336.464"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "14443-maturity_bucket-79a3fe390e11",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2031",
+    "amount": "4579565000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2031,
+    "last_year": 2031,
+    "amount_brl": "4579565000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 43,
+    "quote": "Total Geral 5.092.816 2.259.452 1.794.450 4.172.569 7.336.464 4.579.565 14.907.031 40.142.347",
+    "period_label": "2031",
+    "period_basis": "calendar",
+    "first_year": "2031",
+    "starts_after_first_year": false,
+    "last_year": "2031",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": true,
+    "amounts": [
+     "4.579.565"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "14443-maturity_bucket-8e2c2345715c",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2031-2048",
+    "amount": "14907031000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2031,
+    "last_year": 2048,
+    "amount_brl": "14907031000"
+   },
+   "item": {
+    "note": "The page prints both a column 2031 and a column '2031 até 2048'; the years are as printed.",
+    "picture_only": false,
+    "page": 43,
+    "quote": "Total Geral 5.092.816 2.259.452 1.794.450 4.172.569 7.336.464 4.579.565 14.907.031 40.142.347",
+    "period_label": "2031 até 2048",
+    "period_basis": "calendar",
+    "first_year": "2031",
+    "starts_after_first_year": false,
+    "last_year": "2048",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": true,
+    "amounts": [
+     "14.907.031"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "The page prints both a column 2031 and a column '2031 até 2048'; the years are as printed.",
+     "B": "The page prints '2031' and then '2031 até 2048', so 2031 is in 2 labels.",
+     "took": "A"
+    }
+   }
+  }
+ ],
+ "covenants": [
+  {
+   "id": "14443-covenant-de22bdba73c0",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<=",
+    "threshold": "3.5 times"
+   },
+   "pairing": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<=",
+    "threshold": "3.5",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": "Compliance comes from the sentence about all the contracts on page 51.",
+    "picture_only": false,
+    "page": 47,
+    "quote": "- Dívida líquida em relação ao EBITDA ajustado deve ser menor ou igual a 3,50;",
+    "metric": "net_debt_to_ebitda",
+    "metric_as_written": "Dívida líquida em relação ao EBITDA ajustado",
+    "comparator": "<=",
+    "threshold": "3,50",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "quarterly",
+    "instrument": "33ª Emissão de Debêntures",
+    "compliance_status": "complied"
+   },
+   "unscored": {
+    "note": {
+     "A": "Compliance comes from the sentence about all the contracts on page 51.",
+     "B": "Compliance from the sentence of page 51 about all loan contracts. Page 51 also prints the most restrictive limits of all contracts; each is given there again.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "14443-covenant-1d4481d2707a",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "ebitda_to_interest",
+    "comparator": ">=",
+    "threshold": "1.5 times"
+   },
+   "pairing": {
+    "metric": "ebitda_to_interest",
+    "comparator": ">=",
+    "threshold": "1.5",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 47,
+    "quote": "- EBITDA ajustado em relação às despesas financeiras pagas deve ser igual ou superior a 1,5;",
+    "metric": "ebitda_to_interest",
+    "metric_as_written": "EBITDA ajustado em relação às despesas financeiras pagas",
+    "comparator": ">=",
+    "threshold": "1,5",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "quarterly",
+    "instrument": "33ª Emissão de Debêntures",
+    "compliance_status": "complied"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "14443-covenant-6121b074edf0",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<=",
+    "threshold": "3.5 times"
+   },
+   "pairing": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<=",
+    "threshold": "3.5",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 48,
+    "quote": "- Dívida líquida em relação ao EBITDA ajustado deve ser menor ou igual a 3,50;",
+    "metric": "net_debt_to_ebitda",
+    "metric_as_written": "Dívida líquida em relação ao EBITDA ajustado",
+    "comparator": "<=",
+    "threshold": "3,50",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "quarterly",
+    "instrument": "IFC 2025",
+    "compliance_status": "complied"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "14443-covenant-617f6b07daf4",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "ebitda_to_interest",
+    "comparator": ">=",
+    "threshold": "2.35 times"
+   },
+   "pairing": {
+    "metric": "ebitda_to_interest",
+    "comparator": ">=",
+    "threshold": "2.35",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 48,
+    "quote": "- EBITDA ajustado em relação às despesas financeiras pagas deve ser igual ou superior a 2,35.",
+    "metric": "ebitda_to_interest",
+    "metric_as_written": "EBITDA ajustado em relação às despesas financeiras pagas",
+    "comparator": ">=",
+    "threshold": "2,35",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "quarterly",
+    "instrument": "IFC 2025",
+    "compliance_status": "complied"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "14443-covenant-4d91ead2b1ea",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<=",
+    "threshold": "3.5 times"
+   },
+   "pairing": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<=",
+    "threshold": "3.5",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 49,
+    "quote": "- Dívida líquida em relação ao EBITDA ajustado deve ser menor ou igual a 3,50;",
+    "metric": "net_debt_to_ebitda",
+    "metric_as_written": "Dívida líquida em relação ao EBITDA ajustado",
+    "comparator": "<=",
+    "threshold": "3,50",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "quarterly",
+    "instrument": "34ª e 35ª emissões",
+    "compliance_status": "complied"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "14443-covenant-0b6dc743e838",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "ebitda_to_interest",
+    "comparator": ">=",
+    "threshold": "1.5 times"
+   },
+   "pairing": {
+    "metric": "ebitda_to_interest",
+    "comparator": ">=",
+    "threshold": "1.5",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 49,
+    "quote": "- EBITDA ajustado em relação às despesas financeiras pagas deve ser igual ou superior a 1,5;",
+    "metric": "ebitda_to_interest",
+    "metric_as_written": "EBITDA ajustado em relação às despesas financeiras pagas",
+    "comparator": ">=",
+    "threshold": "1,5",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "quarterly",
+    "instrument": "34ª e 35ª emissões",
+    "compliance_status": "complied"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "14443-covenant-b955ed330c93",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<=",
+    "threshold": "3.5 times"
+   },
+   "pairing": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<=",
+    "threshold": "3.5",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 50,
+    "quote": "- Dívida líquida em relação ao EBITDA ajustado deve ser menor ou igual a 3,50;",
+    "metric": "net_debt_to_ebitda",
+    "metric_as_written": "Dívida líquida em relação ao EBITDA ajustado",
+    "comparator": "<=",
+    "threshold": "3,50",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "quarterly",
+    "instrument": "JICA 2025",
+    "compliance_status": "complied"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "14443-covenant-458bb0f592e4",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "ebitda_to_interest",
+    "comparator": ">=",
+    "threshold": "2.35 times"
+   },
+   "pairing": {
+    "metric": "ebitda_to_interest",
+    "comparator": ">=",
+    "threshold": "2.35",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 50,
+    "quote": "- EBITDA ajustado em relação às despesas financeiras pagas deve ser igual ou superior a 2,35.",
+    "metric": "ebitda_to_interest",
+    "metric_as_written": "EBITDA ajustado em relação às despesas financeiras pagas",
+    "comparator": ">=",
+    "threshold": "2,35",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "quarterly",
+    "instrument": "JICA 2025",
+    "compliance_status": "complied"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "14443-covenant-0cfbc75a85b4",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "ebitda_to_interest",
+    "comparator": ">=",
+    "threshold": "3.5 times"
+   },
+   "pairing": {
+    "metric": "ebitda_to_interest",
+    "comparator": ">=",
+    "threshold": "3.5",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": "Table of the most restrictive clauses of all the debt, page 51; it names no debt.",
+    "picture_only": false,
+    "page": 51,
+    "quote": "EBITDA Ajustado / Despesa Financeira Ajustada Igual ou superior a 3,50",
+    "metric": "ebitda_to_interest",
+    "metric_as_written": "EBITDA Ajustado / Despesa Financeira Ajustada",
+    "comparator": ">=",
+    "threshold": "3,50",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "not_stated",
+    "instrument": null,
+    "compliance_status": "complied"
+   },
+   "unscored": {
+    "note": {
+     "A": "Table of the most restrictive clauses of all the debt, page 51; it names no debt.",
+     "B": null,
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "14443-covenant-42f5c95bf497",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "ebitda_to_interest",
+    "comparator": ">=",
+    "threshold": "2.35 times"
+   },
+   "pairing": {
+    "metric": "ebitda_to_interest",
+    "comparator": ">=",
+    "threshold": "2.35",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 51,
+    "quote": "EBITDA / Despesa Financeira Paga Igual ou superior a 2,35",
+    "metric": "ebitda_to_interest",
+    "metric_as_written": "EBITDA / Despesa Financeira Paga",
+    "comparator": ">=",
+    "threshold": "2,35",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "not_stated",
+    "instrument": null,
+    "compliance_status": "complied"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "14443-covenant-9ff5971034ae",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<=",
+    "threshold": "3 times"
+   },
+   "pairing": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<=",
+    "threshold": "3",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 51,
+    "quote": "Dívida Líquida Ajustada / EBITDA Ajustado Igual ou inferior a 3,00",
+    "metric": "net_debt_to_ebitda",
+    "metric_as_written": "Dívida Líquida Ajustada / EBITDA Ajustado",
+    "comparator": "<=",
+    "threshold": "3,00",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "not_stated",
+    "instrument": null,
+    "compliance_status": "complied"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "14443-covenant-725f554e8929",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<=",
+    "threshold": "3.5 times"
+   },
+   "pairing": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<=",
+    "threshold": "3.5",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 51,
+    "quote": "Dívida Líquida / EBITDA Ajustado Igual ou inferior a 3,50",
+    "metric": "net_debt_to_ebitda",
+    "metric_as_written": "Dívida Líquida / EBITDA Ajustado",
+    "comparator": "<=",
+    "threshold": "3,50",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "not_stated",
+    "instrument": null,
+    "compliance_status": "complied"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "14443-covenant-93a55a730470",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "other",
+    "comparator": "<=",
+    "threshold": "1 times"
+   },
+   "pairing": {
+    "metric": "other",
+    "comparator": "<=",
+    "threshold": "1",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 51,
+    "quote": "Outras Dívidas Onerosas (1) / EBITDA Ajustado Igual ou inferior a 1,00",
+    "metric": "other",
+    "metric_as_written": "Outras Dívidas Onerosas (1) / EBITDA Ajustado",
+    "comparator": "<=",
+    "threshold": "1,00",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "not_stated",
+    "instrument": null,
+    "compliance_status": "complied"
+   },
+   "unscored": {}
+  }
+ ]
+}

@@ -1,0 +1,1389 @@
+{
+ "cd_cvm": 24112,
+ "company": "AZUL S.A.",
+ "id_doc": 155967,
+ "A_sha256": "8ae24ec0bc1ac50204d6c50e5c27752c27f46a903d96a580a3c145b5459ff2c1",
+ "B_sha256": "57253a843bcd22901d5e2b1711bc0bbadde12f3af60605878a3e39702641141f",
+ "debt_lines": [
+  {
+   "id": "24112-debt_line-7031970adf86",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "187585000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "187585000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "Table 19.2 (page 28) is the only one with balance and rate; the rate column is \"Taxa média nominal\", an average, so stated_rate is null in all its lines.",
+    "picture_only": false,
+    "page": 28,
+    "quote": "Senior notes – 2026 7,3% 7,8% jun/26 196.241 - - - - - 12.815 (22.119) - 648 187.585",
+    "instrument": "Senior notes – 2026",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "187.585"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Table 19.2 (page 28) is the only one with balance and rate; the rate column is \"Taxa média nominal\", an average, so stated_rate is null in all its lines.",
+     "B": "Table 19.2 Movimentação (page 28) is the only table with the balance and the rate of each line. The rate column is Taxa média nominal, an average rate, so stated_rate is null unless another page states the rate of the debt.",
+     "took": "A"
+    },
+    "instrument": {
+     "A": "Senior notes – 2026",
+     "B": "Senior notes",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "24112-debt_line-751037c44bb8",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "19259000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "19259000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 28,
+    "quote": "Senior notes – 2028 11,9% 13,3% ago/28 6.196.281 - - - - (555) 56.727 (307.514) (5.929.442) 3.762 19.259",
+    "instrument": "Senior notes – 2028",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "19.259"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Senior notes – 2028",
+     "B": "Senior notes",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "24112-debt_line-503ff5c9233c",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "29246000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "29246000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 28,
+    "quote": "Senior notes – 2029 11,5% 11,5% mai/29 1.533.659 - - - - (815) 15.635 (75.894) (1.443.339) - 29.246",
+    "instrument": "Senior notes – 2029",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "29.246"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Senior notes – 2029",
+     "B": "Senior notes",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "24112-debt_line-c2f769f6bf01",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "192422000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "192422000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 28,
+    "quote": "Senior notes – 2030 10,9% 10,9% mai/30 3.649.185 - - - - (5.096) 46.605 (188.650) (3.309.622) - 192.422",
+    "instrument": "Senior notes – 2030",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "192.422"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "instrument": {
+     "A": "Senior notes – 2030",
+     "B": "Senior notes",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "24112-debt_line-4d0a34c88b11",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "6348705000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "6348705000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 28,
+    "quote": "Senior notes 1L – 2028 (a) 11,9% 11,9% ago/28 - 396.779 - - (177.843) (182.960) 639.724 (411.731) 6.084.736 - 6.348.705",
+    "instrument": "Senior notes 1L – 2028",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "6.348.705"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": null,
+     "B": "The column heading is Taxa média nominal; another page states the same rate for this debt, so stated_rate is given. Page 30.",
+     "took": "A"
+    },
+    "instrument": {
+     "A": "Senior notes 1L – 2028",
+     "B": "Senior notes 1L",
+     "took": "A"
+    },
+    "stated_rate": {
+     "A": null,
+     "B": "11,9%",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "24112-debt_line-7fd104f3d133",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "933400000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "933400000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 28,
+    "quote": "Senior notes 2L – 2029 11,5% 11,5% mai/29 - 26.854 - (489.310) (40.281) (48.685) 104.196 (62.713) 1.443.339 - 933.400",
+    "instrument": "Senior notes 2L – 2029",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "933.400"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": null,
+     "B": "The column heading is Taxa média nominal; another page states the same rate for this debt, so stated_rate is given. Page 30.",
+     "took": "A"
+    },
+    "instrument": {
+     "A": "Senior notes 2L – 2029",
+     "B": "Senior notes 2L",
+     "took": "A"
+    },
+    "stated_rate": {
+     "A": null,
+     "B": "11,5%",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "24112-debt_line-fee58a2b9608",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "2133376000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "2133376000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 28,
+    "quote": "Senior notes 2L – 2030 10,9% 10,9% mai/30 - 58.290 - (1.123.740) (87.443) (105.702) 226.289 (143.940) 3.309.622 - 2.133.376",
+    "instrument": "Senior notes 2L – 2030",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "2.133.376"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": null,
+     "B": "The column heading is Taxa média nominal; another page states the same rate for this debt, so stated_rate is given. Page 30.",
+     "took": "A"
+    },
+    "instrument": {
+     "A": "Senior notes 2L – 2030",
+     "B": "Senior notes 2L",
+     "took": "A"
+    },
+    "stated_rate": {
+     "A": null,
+     "B": "10,9%",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "24112-debt_line-636c019c8156",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "9594861000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "9594861000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 28,
+    "quote": "DIP – 2026 15,0% 23,1% (b) fev/26 - 9.390.624 - - - (588.089) 589.039 (95.266) - 298.553 9.594.861",
+    "instrument": "DIP – 2026",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "9.594.861"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": null,
+     "B": "The column heading is Taxa média nominal; another page states the same rate for this debt, so stated_rate is given. Page 32.",
+     "took": "A"
+    },
+    "instrument": {
+     "A": "DIP – 2026",
+     "B": "DIP",
+     "took": "A"
+    },
+    "stated_rate": {
+     "A": null,
+     "B": "15,0%",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "24112-debt_line-a9223ba2132d",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "646364000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "646364000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 28,
+    "quote": "Aeronaves, motores e outros Sofr 1M + 4,6% 8,5% mai/26 729.110 - - - - (45.768) 43.311 (80.289) - - 646.364",
+    "instrument": "Aeronaves, motores e outros",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "646.364"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "24112-debt_line-b6bed1ee1e12",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "220330000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "220330000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 28,
+    "quote": "Sofr 3M + 2,6% 10,0% dez/27 116.145 284.671 - - (137.561) (42.547) 17.131 (22.620) - 5.111 220.330",
+    "instrument": "Aeronaves, motores e outros",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "220.330"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "24112-debt_line-73262e1d1c83",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "11694000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "11694000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 28,
+    "quote": "4,7% 4,7% jun/25 145.822 - - - (101.323) 10.576 7.626 (21.500) (29.985) 478 11.694",
+    "instrument": "Aeronaves, motores e outros",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "11.694"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "24112-debt_line-35d34382b627",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "1376106000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "1376106000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "Line of the foreign-currency (US$) block of table 19.2; the rates are being negotiated (note d).",
+    "picture_only": false,
+    "page": 28,
+    "quote": "Cartas de crédito executadas (d)\n- - - - 1.291.133 102.757 - - - - (17.784) - - 1.376.106",
+    "instrument": "Cartas de crédito executadas",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "1.376.106"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Line of the foreign-currency (US$) block of table 19.2; the rates are being negotiated (note d).",
+     "B": null,
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "24112-debt_line-4027ee0c5fbb",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "658473000",
+    "indexer": "CDI"
+   },
+   "pairing": {
+    "amount_brl": "658473000",
+    "indexer": "CDI"
+   },
+   "item": {
+    "note": "The column is an average rate (CDI + 4,0%), and page 31 prints CDI + 3% a.a. since September 2025, so stated_rate is null.",
+    "picture_only": false,
+    "page": 28,
+    "quote": "Debêntures (a) CDI + 4,0% 18,8% fev/31 841.858 - - - (210.379) (104.684) 134.564 - (9.635) 6.749 658.473",
+    "instrument": "Debêntures",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "CDI",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "658.473"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "The column is an average rate (CDI + 4,0%), and page 31 prints CDI + 3% a.a. since September 2025, so stated_rate is null.",
+     "B": "The table prints an average rate, CDI + 4,0%; page 31 says CDI + 3% a.a. from September 2025.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "24112-debt_line-dccecedb6a88",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "38241000",
+    "indexer": "OTHER"
+   },
+   "pairing": {
+    "amount_brl": "38241000",
+    "indexer": "OTHER"
+   },
+   "item": {
+    "note": "Kept as debt because table 19.2 prints it as a line of the loan balance (transferred from derivatives, note c); rule 11 excludes derivatives, so the owner may decide otherwise.",
+    "picture_only": false,
+    "page": 28,
+    "quote": "Derivativos executados (d)\n- - - - - 38.576 - (335) - - - - - 38.241",
+    "instrument": "Derivativos executados",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "OTHER",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "38.241"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Kept as debt because table 19.2 prints it as a line of the loan balance (transferred from derivatives, note c); rule 11 excludes derivatives, so the owner may decide otherwise.",
+     "B": "Balance moved from derivatives to loans and financing (footnote c); it is a line of the loans table and of its total.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "24112-debt_line-abacd12da340",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "669542000",
+    "indexer": "OTHER"
+   },
+   "pairing": {
+    "amount_brl": "669542000",
+    "indexer": "OTHER"
+   },
+   "item": {
+    "note": "The page gives no indexer; the rates are being negotiated (note d).",
+    "picture_only": false,
+    "page": 28,
+    "quote": "Cartas de crédito executadas (d)\n- - - - 704.757 - - (35.215) - - - - - 669.542",
+    "instrument": "Cartas de crédito executadas",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "OTHER",
+    "currency": "BRL",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "669.542"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "The page gives no indexer; the rates are being negotiated (note d).",
+     "B": "Footnote d: the rates and the maturities are under negotiation, so no indexer is given.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "24112-debt_line-ae351f1e9e0d",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount": "397366000",
+    "indexer": "USD"
+   },
+   "pairing": {
+    "amount_brl": "397366000",
+    "indexer": "USD"
+   },
+   "item": {
+    "note": "Convertible debentures of note 21.2, a separate note that is not in the total of table 19.2; the amount does not include the conversion right.",
+    "picture_only": false,
+    "page": 38,
+    "quote": "Debêntures 12,3% 12,3% out/28 1.182.368 84.884 (1.006.544) (351.581) (188.780) 405.207 22.097 249.715 397.366",
+    "instrument": "Debêntures conversíveis",
+    "lender": null,
+    "stated_rate": null,
+    "indexer": "USD",
+    "currency": "USD",
+    "swapped_to_cdi": false,
+    "amounts": [
+     "397.366"
+    ],
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Convertible debentures of note 21.2, a separate note that is not in the total of table 19.2; the amount does not include the conversion right.",
+     "B": "Convertible debentures of note 21.2, a separate note with its own total; the balance also holds the conversion right.",
+     "took": "A"
+    },
+    "instrument": {
+     "A": "Debêntures conversíveis",
+     "B": "Debêntures",
+     "took": "A"
+    }
+   }
+  }
+ ],
+ "maturity_buckets": [
+  {
+   "id": "24112-maturity_bucket-4acf502071c2",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2026",
+    "amount": "13783259000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2026,
+    "last_year": 2026,
+    "amount_brl": "13783259000"
+   },
+   "item": {
+    "note": "Schedule 19.3 of loans and financing splits the balance; page 39 has the schedule of the convertible debentures and page 63 the undiscounted one.",
+    "picture_only": false,
+    "page": 30,
+    "quote": "2026 13.783.259 1.211.585",
+    "period_label": "2026",
+    "period_basis": "calendar",
+    "first_year": "2026",
+    "starts_after_first_year": false,
+    "last_year": "2026",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "13.783.259"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Schedule 19.3 of loans and financing splits the balance; page 39 has the schedule of the convertible debentures and page 63 the undiscounted one.",
+     "B": "Schedule 19.3 of loans and financing; note 21.4 (page 39) prints a separate schedule for the convertible debentures.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "24112-maturity_bucket-effbb1128a23",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2027",
+    "amount": "187397000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2027,
+    "last_year": 2027,
+    "amount_brl": "187397000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 30,
+    "quote": "2027 187.397 160.172",
+    "period_label": "2027",
+    "period_basis": "calendar",
+    "first_year": "2027",
+    "starts_after_first_year": false,
+    "last_year": "2027",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "187.397"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "24112-maturity_bucket-5be2e0a9f805",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2028",
+    "amount": "5880851000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2028,
+    "last_year": 2028,
+    "amount_brl": "5880851000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 30,
+    "quote": "2028 5.880.851 6.267.806",
+    "period_label": "2028",
+    "period_basis": "calendar",
+    "first_year": "2028",
+    "starts_after_first_year": false,
+    "last_year": "2028",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "5.880.851"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "24112-maturity_bucket-95414bdb729d",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2029",
+    "amount": "970121000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2029,
+    "last_year": 2029,
+    "amount_brl": "970121000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 30,
+    "quote": "2029 970.121 1.520.407",
+    "period_label": "2029",
+    "period_basis": "calendar",
+    "first_year": "2029",
+    "starts_after_first_year": false,
+    "last_year": "2029",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "970.121"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "24112-maturity_bucket-a0d376260988",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2030-",
+    "amount": "2237976000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2030,
+    "last_year": null,
+    "amount_brl": "2237976000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 30,
+    "quote": "Após 2029 2.237.976 3.614.248",
+    "period_label": "Após 2029",
+    "period_basis": "calendar",
+    "first_year": "2029",
+    "starts_after_first_year": true,
+    "last_year": null,
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "2.237.976"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "24112-maturity_bucket-3c90cd4a6763",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2026",
+    "amount": "88996000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2026,
+    "last_year": 2026,
+    "amount_brl": "88996000"
+   },
+   "item": {
+    "note": "Schedule 21.4 of the convertible debentures, separate from the schedule of the loans.",
+    "picture_only": false,
+    "page": 39,
+    "quote": "2026 88.996 -",
+    "period_label": "2026",
+    "period_basis": "calendar",
+    "first_year": "2026",
+    "starts_after_first_year": false,
+    "last_year": "2026",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "88.996"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "Schedule 21.4 of the convertible debentures, separate from the schedule of the loans.",
+     "B": "Schedule 21.4 of the convertible debentures.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "24112-maturity_bucket-4ffc7cad53ff",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "carrying",
+    "period": "2028",
+    "amount": "308370000"
+   },
+   "pairing": {
+    "amount_basis": "carrying",
+    "period_basis": "calendar",
+    "from_months": null,
+    "to_months": null,
+    "first_year": 2028,
+    "last_year": 2028,
+    "amount_brl": "308370000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 39,
+    "quote": "2028 308.370 1.058.047",
+    "period_label": "2028",
+    "period_basis": "calendar",
+    "first_year": "2028",
+    "starts_after_first_year": false,
+    "last_year": "2028",
+    "from_months": null,
+    "to_months": null,
+    "amount_basis": "carrying",
+    "includes_leases": false,
+    "amounts": [
+     "308.370"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "24112-maturity_bucket-e00306d07dd0",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "months 0-12",
+    "amount": "13811356000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "relative",
+    "from_months": 0,
+    "to_months": 12,
+    "first_year": 2026,
+    "last_year": 2026,
+    "amount_brl": "13811356000"
+   },
+   "item": {
+    "note": "The table prints \"Fluxo de caixa contratual\"; loans and convertible debentures have separate rows and no common total.",
+    "picture_only": false,
+    "page": 63,
+    "quote": "Empréstimos e financiamentos 23.059.604 27.492.023 13.811.356 13.470.438 210.229",
+    "period_label": "Até 1 ano",
+    "period_basis": "relative",
+    "first_year": null,
+    "starts_after_first_year": false,
+    "last_year": null,
+    "from_months": 0,
+    "to_months": 12,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "13.811.356"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {
+    "note": {
+     "A": "The table prints \"Fluxo de caixa contratual\"; loans and convertible debentures have separate rows and no common total.",
+     "B": null,
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "24112-maturity_bucket-351373b4a1e1",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "months 12-60",
+    "amount": "13470438000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "relative",
+    "from_months": 12,
+    "to_months": 60,
+    "first_year": 2027,
+    "last_year": 2030,
+    "amount_brl": "13470438000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 63,
+    "quote": "Empréstimos e financiamentos 23.059.604 27.492.023 13.811.356 13.470.438 210.229",
+    "period_label": "De 2 a 5 anos",
+    "period_basis": "relative",
+    "first_year": null,
+    "starts_after_first_year": false,
+    "last_year": null,
+    "from_months": 12,
+    "to_months": 60,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "13.470.438"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "24112-maturity_bucket-89c9d9551076",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "months 60-",
+    "amount": "210229000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "relative",
+    "from_months": 60,
+    "to_months": null,
+    "first_year": 2031,
+    "last_year": null,
+    "amount_brl": "210229000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 63,
+    "quote": "Empréstimos e financiamentos 23.059.604 27.492.023 13.811.356 13.470.438 210.229",
+    "period_label": "Acima de 5 anos",
+    "period_basis": "relative",
+    "first_year": null,
+    "starts_after_first_year": false,
+    "last_year": null,
+    "from_months": 60,
+    "to_months": null,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "210.229"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "24112-maturity_bucket-4ecd779f8378",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "months 0-12",
+    "amount": "88996000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "relative",
+    "from_months": 0,
+    "to_months": 12,
+    "first_year": 2026,
+    "last_year": 2026,
+    "amount_brl": "88996000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 63,
+    "quote": "Instrumentos de dívida conversíveis 397.366 856.189 88.996 767.193 -",
+    "period_label": "Até 1 ano",
+    "period_basis": "relative",
+    "first_year": null,
+    "starts_after_first_year": false,
+    "last_year": null,
+    "from_months": 0,
+    "to_months": 12,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "88.996"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "24112-maturity_bucket-2db326ac2216",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "amount_basis": "undiscounted",
+    "period": "months 12-60",
+    "amount": "767193000"
+   },
+   "pairing": {
+    "amount_basis": "undiscounted",
+    "period_basis": "relative",
+    "from_months": 12,
+    "to_months": 60,
+    "first_year": 2027,
+    "last_year": 2030,
+    "amount_brl": "767193000"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 63,
+    "quote": "Instrumentos de dívida conversíveis 397.366 856.189 88.996 767.193 -",
+    "period_label": "De 2 a 5 anos",
+    "period_basis": "relative",
+    "first_year": null,
+    "starts_after_first_year": false,
+    "last_year": null,
+    "from_months": 12,
+    "to_months": 60,
+    "amount_basis": "undiscounted",
+    "includes_leases": false,
+    "amounts": [
+     "767.193"
+    ],
+    "printed_as_outflow": false,
+    "unit": "thousand",
+    "unit_as_written": "Em milhares de reais"
+   },
+   "unscored": {}
+  }
+ ],
+ "covenants": [
+  {
+   "id": "24112-covenant-445ba7395a8d",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "other",
+    "comparator": ">=",
+    "threshold": "1.2 times"
+   },
+   "pairing": {
+    "metric": "other",
+    "comparator": ">=",
+    "threshold": "1.2",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": null,
+    "picture_only": false,
+    "page": 32,
+    "quote": "(i) índice de cobertura do serviço da dívida ajustado (ICSD) igual ou superior \na 1,2;",
+    "metric": "other",
+    "metric_as_written": "índice de cobertura do serviço da dívida ajustado (ICSD)",
+    "comparator": ">=",
+    "threshold": "1,2",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "annual",
+    "instrument": "9° e 10° emissão de debêntures da ALAB",
+    "compliance_status": "waived"
+   },
+   "unscored": {}
+  },
+  {
+   "id": "24112-covenant-139728a1d4be",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "other",
+    "comparator": "<=",
+    "threshold": "5 times"
+   },
+   "pairing": {
+    "metric": "other",
+    "comparator": "<=",
+    "threshold": "5",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": "The line does not define \"alavancagem financeira\", so metric is other; only the covenant of another debt in the same table defines Alavancagem as dívida líquida / EBITDA.",
+    "picture_only": false,
+    "page": 32,
+    "quote": "(ii) alavancagem financeira menor ou igual a 6,5 em 2023; 5,0 em 2024 e \n2025; e 4,5 a partir de 2026.\nWaiver",
+    "metric": "other",
+    "metric_as_written": "alavancagem financeira",
+    "comparator": "<=",
+    "threshold": "5,0",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "annual",
+    "instrument": "9° e 10° emissão de debêntures da ALAB",
+    "compliance_status": "waived"
+   },
+   "unscored": {
+    "note": {
+     "A": "The line does not define \"alavancagem financeira\", so metric is other; only the covenant of another debt in the same table defines Alavancagem as dívida líquida / EBITDA.",
+     "B": "The limit in force in 2025. The row does not define alavancagem financeira; only the row of Aeronave, motores e outros defines its own index as net debt / EBITDA, so metric is other.",
+     "took": "A"
+    },
+    "quote": {
+     "A": "(ii) alavancagem financeira menor ou igual a 6,5 em 2023; 5,0 em 2024 e \n2025; e 4,5 a partir de 2026.\nWaiver",
+     "B": "(ii) alavancagem financeira menor ou igual a 6,5 em 2023; 5,0 em 2024 e 2025; e 4,5 a partir de 2026.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "24112-covenant-fa2314620947",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "cash",
+    "comparator": ">=",
+    "threshold": "1000000000 reais"
+   },
+   "pairing": {
+    "metric": "cash",
+    "comparator": ">=",
+    "threshold": "1000000000",
+    "level_unit": "reais"
+   },
+   "item": {
+    "note": "The text layer prints the name of this row (Aeronave, motores e outros) at the end of the table; it is the only row name with no limits beside it.",
+    "picture_only": false,
+    "page": 32,
+    "quote": "(i) O saldo total de caixa no último dia do trimestre não seja inferior a R$1 \nbilhão. Atingido",
+    "metric": "cash",
+    "metric_as_written": "saldo total de caixa",
+    "comparator": ">=",
+    "threshold": "1",
+    "current_level": null,
+    "level_unit": "reais",
+    "unit": "billion",
+    "unit_as_written": "bilhão",
+    "test_frequency": "quarterly",
+    "instrument": "Aeronave, motores e outros",
+    "compliance_status": "complied"
+   },
+   "unscored": {
+    "note": {
+     "A": "The text layer prints the name of this row (Aeronave, motores e outros) at the end of the table; it is the only row name with no limits beside it.",
+     "B": null,
+     "took": "A"
+    },
+    "quote": {
+     "A": "(i) O saldo total de caixa no último dia do trimestre não seja inferior a R$1 \nbilhão. Atingido",
+     "B": "(i) O saldo total de caixa no último dia do trimestre não seja inferior a R$1 bilhão.",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "24112-covenant-ce0af2e2a91f",
+   "decision": {
+    "kind": "agreed"
+   },
+   "values": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<=",
+    "threshold": "5.5 times"
+   },
+   "pairing": {
+    "metric": "net_debt_to_ebitda",
+    "comparator": "<=",
+    "threshold": "5.5",
+    "level_unit": "times"
+   },
+   "item": {
+    "note": "Same doubt about the name of the row as in the covenant on cash.",
+    "picture_only": false,
+    "page": 32,
+    "quote": "Anual (ii) Alavancagem: igual ou menor a 5,50, sendo o referido Índice obtido por \ndívida líquida / EBITDA no último dia do exercício. Não atingido",
+    "metric": "net_debt_to_ebitda",
+    "metric_as_written": "Alavancagem",
+    "comparator": "<=",
+    "threshold": "5,50",
+    "current_level": null,
+    "level_unit": "times",
+    "unit": null,
+    "unit_as_written": null,
+    "test_frequency": "annual",
+    "instrument": "Aeronave, motores e outros",
+    "compliance_status": "breached"
+   },
+   "unscored": {
+    "note": {
+     "A": "Same doubt about the name of the row as in the covenant on cash.",
+     "B": null,
+     "took": "A"
+    },
+    "quote": {
+     "A": "Anual (ii) Alavancagem: igual ou menor a 5,50, sendo o referido Índice obtido por \ndívida líquida / EBITDA no último dia do exercício. Não atingido",
+     "B": "(ii) Alavancagem: igual ou menor a 5,50, sendo o referido Índice obtido por dívida líquida / EBITDA no último dia do exercício.",
+     "took": "A"
+    },
+    "metric_as_written": {
+     "A": "Alavancagem",
+     "B": "dívida líquida / EBITDA",
+     "took": "A"
+    }
+   }
+  },
+  {
+   "id": "24112-covenant-f4ecd0c3321c",
+   "decision": {
+    "kind": "owner",
+    "id": "D5",
+    "took": "A"
+   },
+   "values": {
+    "metric": "other",
+    "comparator": ">",
+    "threshold": "500000000 reais"
+   },
+   "pairing": {
+    "metric": "other",
+    "comparator": ">",
+    "threshold": "500000000",
+    "level_unit": "reais"
+   },
+   "item": {
+    "note": "Metric is other because the page says \"Liquidez Imediata\" and not caixa; the limit of R$ 350 milhões was in force only on 31 March 2025.",
+    "picture_only": false,
+    "page": 32,
+    "quote": "(ii) Liquidez Imediata superior a R$ 500 milhões a partir de 30 de junho de \n2025.",
+    "metric": "other",
+    "metric_as_written": "Liquidez Imediata",
+    "comparator": ">",
+    "threshold": "500",
+    "current_level": null,
+    "level_unit": "reais",
+    "unit": "million",
+    "unit_as_written": "milhões",
+    "test_frequency": "quarterly",
+    "instrument": "Senior notes 1L e 2L",
+    "compliance_status": "complied"
+   }
+  }
+ ]
+}
