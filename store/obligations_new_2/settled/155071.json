@@ -1,0 +1,360 @@
+{
+ "id_doc": 155071,
+ "cd_cvm": 24953,
+ "company": "ALLPARK EMPREENDIMENTOS, PARTICIPAÇÕES E SERVIÇOS S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "958ff5e85b66d7f6500fa0fb961eb5ec0b39b53cf2266f9398ab22096cc75a28",
+ "B_sha256": "94014b1ca16e8ef3301049363a926b9a7a6f24c348af18e4a4f5130364e97608",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "found",
+  "share_financing": "found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "423234000"
+   ],
+   "page": 44,
+   "quote": "Saldo em 31 de dezembro de 2025 42.885 423.234",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "423.234"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em R$ mil",
+   "recorded": "other_liability",
+   "value": "423234000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "423000"
+   ],
+   "page": 24,
+   "quote": "(ii) R$423 mil até 31 de janeiro de 2026",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "preço de aquisição",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "423"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "mil",
+   "recorded": "not_stated",
+   "value": "423000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "507000"
+   ],
+   "page": 24,
+   "quote": "R$507 mil até 31 de janeiro de 2027",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "preço de aquisição",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "507"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "mil",
+   "recorded": "not_stated",
+   "value": "507000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "507000"
+   ],
+   "page": 24,
+   "quote": "(iv) R$507 mil até 31 de janeiro de 2028",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "preço de aquisição",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "507"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "mil",
+   "recorded": "not_stated",
+   "value": "507000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "494000"
+   ],
+   "page": 24,
+   "quote": "O montante remanescente de R$494 mil será \nliquidado em três parcelas anuais a partir de 31 de janeiro de 2026",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "montante remanescente",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "494"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "mil",
+   "recorded": "not_stated",
+   "value": "494000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "28577000"
+   ],
+   "page": 49,
+   "quote": "A Carta Fiança possui vencimento em 24 de junho de 2026 e abrange o montante de R$28.577.",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "Carta Fiança",
+   "counterparty": "BTG Pactual",
+   "measure": "balance",
+   "amounts": [
+    "28.577"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em R$ mil",
+   "recorded": "off_balance",
+   "value": "28577000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "85729000"
+   ],
+   "page": 44,
+   "quote": "Circulante 15.467 85.729",
+   "period_label": "Circulante",
+   "value": "85729000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2027,
+    2027,
+    "120111000"
+   ],
+   "page": 44,
+   "quote": "2027 15.469 120.111",
+   "period_label": "2027",
+   "value": "120111000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2028,
+    2028,
+    "111796000"
+   ],
+   "page": 44,
+   "quote": "2028 11.776 111.796",
+   "period_label": "2028",
+   "value": "111796000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2029,
+    2029,
+    "100652000"
+   ],
+   "page": 44,
+   "quote": "2029 8.176 100.652",
+   "period_label": "2029",
+   "value": "100652000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2030,
+    2030,
+    "75368000"
+   ],
+   "page": 44,
+   "quote": "2030 4.738 75.368",
+   "period_label": "2030",
+   "value": "75368000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2031,
+    2031,
+    "72986000"
+   ],
+   "page": 44,
+   "quote": "2031 4.337 72.986",
+   "period_label": "2031",
+   "value": "72986000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "share_financing",
+    "balance",
+    "1158000"
+   ],
+   "page": 48,
+   "quote": "Adiantamento para futuro aumento de capital - - 1.158 574",
+   "source": "table",
+   "kind": "share_financing",
+   "name_as_written": "Adiantamento para futuro aumento de capital",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.158"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em R$ mil",
+   "recorded": "other_liability",
+   "value": "1158000",
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "An advance for a future capital increase that is a liability."
+   }
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "1695000"
+   ],
+   "page": 48,
+   "quote": "Passivo circulante 2.164 6.236 1.695 1.585",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Partes relacionadas - passivo",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.695"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em R$ mil",
+   "recorded": "other_liability",
+   "value": "1695000",
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "The current part. The other part of the total is in share_financing (rule 17 of the instructions)."
+   }
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "2853000"
+   ],
+   "page": 48,
+   "quote": "Total 2.164 6.236 2.853 2.159",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Partes relacionadas - passivo",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "2.853"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "R$ mil",
+   "recorded": "other_liability",
+   "value": "2853000",
+   "decision": {
+    "take": "accept_instead",
+    "by": "page",
+    "instead_of": [
+     [
+      "other",
+      "balance",
+      "1695000"
+     ]
+    ],
+    "reason": "The total of the page, with the advance for a future capital increase."
+   }
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    null
+   ],
+   "page": 51,
+   "quote": "Além de depósitos, a Companhia possui apólices de seguro garantia para alguns processos judiciais.",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "apólices de seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": null,
+   "unit_as_written": null,
+   "recorded": "off_balance",
+   "value": null,
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "Insurance policies for lawsuits, with no amount."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    60,
+    null,
+    "420286000"
+   ],
+   "page": 44,
+   "quote": "Mais de 5 anos 8.346 420.286",
+   "value": "420286000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: the row before it is the year 2031, so they started the period at 72 months, and the label gives 60. Page 61 prints the same amount below \"> de 5 anos\"."
+   }
+  }
+ ]
+}

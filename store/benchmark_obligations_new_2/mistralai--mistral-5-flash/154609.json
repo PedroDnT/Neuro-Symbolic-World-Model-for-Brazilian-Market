@@ -1,0 +1,111 @@
+{
+ "id_doc": 154609,
+ "company": "MULTIPLAN - EMPREEND IMOBILIARIOS S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "6dd590b87e263e7d4ef9887f418763d21ed737b4073109626ed090329e436d11",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T10:54:46+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 94,
+      "quote": "Arrendamento 31.745 31.904 36.171 36.353",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "31.904"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 103,
+      "quote": "O valor total foi garantido por meio de seguro-garantia.",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "seguro-garantia",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": "not_stated",
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00812630016",
+   "cost_basis": "reported",
+   "input_tokens": 88956,
+   "output_tokens": 3067
+  }
+ ]
+}

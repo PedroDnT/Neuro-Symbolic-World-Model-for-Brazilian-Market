@@ -297,3 +297,71 @@ instructions and the check were corrected with these same companies in view. The
 **Cerradinho, page 20: 8 amounts of 2024 pass as amounts of 2025.** The text layer prints the title of each table below it, so the title above a table is that of
 the table before. Mistral reads the wrong table, and the check agrees and refuses the right one. The key is right: its leases add up to the balance of 2025
 (33.275 + 151.342 = 184.617). The check is not corrected here.
+
+## 30 more companies: rule
+
+The run above showed 2 problems, and both are corrected before other companies are read:
+
+- **Instructions** `obligations-v4`: only rule 17 changes. `other` needs words that show money given to the group, or more time for an old debt. A
+  name such as "outras obrigações" alone is no item, and taxes in instalments are none.
+- **Check**: a page can print the title of each table below it. When the title above an amount and the title below it have different years, the amount is
+  refused. In the stored readings and replies this removes the 8 wrong amounts of Cerradinho, and no right one. The right table of that
+  page is refused too.
+
+The test reads the next 30 companies of the same draw. Its rule is in `store/obligations_new_2/README.md`, and it was committed before their notes
+were opened. No model was called with `obligations-v4` before the test.
+
+## 30 more companies: result
+
+**Both models are good enough for the next step.** Each of the 3 numbers is above 0.800, on companies that nobody had in view when the
+instructions and the check were written. Key: 281 facts (`store/obligations_new_2/README.md`), committed in `5f35632` before the first call.
+
+| Model | Score | Questions F1 | Facts F1 | Lease maturities F1 | Cost |
+|---|---|---|---|---|---|
+| **`mistralai/mistral-5-flash`** | **0.925** | 0.916 | 0.861 | 0.997 | US$ 0.25 |
+| `meta/muse-ember-1.1` | 0.915 | 0.934 | 0.853 | 0.956 | US$ 0.15 |
+
+The 1st honest test, with `obligations-v2` and 30 other companies, gave 0.795 and 0.725. The companies are not the same, so a part of the
+difference can come from the sample.
+
+1 call of Mistral lost its connection and was repeated, as the rules allow. Without the repeat its score is 0.902. All calls cost US$ 0.40.
+
+Facts, with the 95 % interval:
+
+| | Precision | Recall |
+|---|---|---|
+| Mistral | 0.872 (0.785 to 0.948) | 0.850 (0.765 to 0.922) |
+| Muse Ember | 0.914 (0.828 to 0.976) | 0.800 (0.670 to 0.910) |
+| **Both models give the fact** | **0.968** (0.910 to 1.000) | 0.758 (0.636 to 0.867) |
+
+For lease maturities, what both models give is right in all cases, with a recall of 0.950.
+
+### What it means
+
+- **Facts that both models give** pass the 0.95 of the rule. The interval goes down to 0.910, so 30 companies do not prove that the real rate is
+  above 0.95.
+- **About 1 fact in 4 is not given by both models.** Those need a person or a 3rd reading.
+- **1 model alone does not pass** the 0.95 for facts.
+
+### Where the models fail
+
+- The 3 wrong facts that both give: the lease of OSX as its 2 parts and not as 1 sum (2 facts), and the option of Randoncorp (below).
+- `share_financing` and `share_repurchase` have 2 facts each in the key. Neither model gave the 2 of `share_financing`. This is too few for a rate.
+- `other` is better than before: Mistral has 14 of 15, with 4 wrong. Muse Ember gives 8 of 15.
+- `receivables_sold`: neither model took the 3 "FIDC" lines of Contax. The owner keeps them on their name only.
+
+### Limits
+
+- **The facts set aside help the lease numbers.** Without `set_aside.json`, each 2nd lease schedule counts as wrong. The scores are then 0.905 and 0.898, and
+  the maturities 0.946 and 0.908. Each number stays above 0.800.
+- Both readers of the key are models, and they can share an error with the 2 models of the test.
+
+### Errors of the check, not corrected yet
+
+1. **A wrong amount passes.** Randoncorp page 6 prints a price of R$ 1,00 in a filing in thousands. The check refuses 1 real and accepts R$ 1,000.
+   Both models gave the wrong one. The amount is small, but the same error can come with a large one.
+2. Periods in days ("Menos de 90 dias") are refused (Caramuru).
+3. The sign ">" is not read as a period with no end (Dimed, Allpark), and "1 a 5" with the word "anos" on another line is refused (Allpark).
+4. 1 table line cannot give 2 amounts for the same period, when it prints both the carrying and the undiscounted one (Azzas, Dimed).
+5. The schedule of Mangels page 32 is refused, because the title above it is of 2024. The same amounts are proven on page 49.
+6. The collection term of Magazine Luiza is refused, because the page prints the word "dias" only after the number of the parent company.

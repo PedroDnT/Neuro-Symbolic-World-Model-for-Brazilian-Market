@@ -1,0 +1,178 @@
+{
+ "id_doc": 155591,
+ "cd_cvm": 27715,
+ "company": "EPR INFRAESTRUTURA PR S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "4e09b0900c5fe47c436d5c1a9a2e58aefb7b1365e33abfe9a8cb3f2df073e8d2",
+ "B_sha256": "1c87b986d562afe3ecaec06fa6d748f2d1ac7198888cc3d5d2ee816c32bbab0a",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "46320000"
+   ],
+   "page": 35,
+   "quote": "Saldo no final do exercício 46.320 51.493",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "46.320"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "46320000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "760339000"
+   ],
+   "page": 59,
+   "quote": "Seguro garantia 21/02/2025 28/02/2027 760.339 22/01/2024 22/01/2025 707.181",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "760.339"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance",
+   "value": "760339000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    null
+   ],
+   "page": 44,
+   "quote": "As cartas de fiança bancária que garantem a 1ª emissão de debêntures da controlada Litoral Pioneiro",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "cartas de fiança bancária",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance",
+   "value": null
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2026,
+    2026,
+    "13741000"
+   ],
+   "page": 35,
+   "quote": "Circulante 13.741 11.086",
+   "period_label": "Circulante",
+   "value": "13741000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2027,
+    2027,
+    "14578000"
+   ],
+   "page": 35,
+   "quote": "2027 14.578 13.114",
+   "period_label": "2027",
+   "value": "14578000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2028,
+    2028,
+    "14296000"
+   ],
+   "page": 35,
+   "quote": "2028 14.296 12.714",
+   "period_label": "2028",
+   "value": "14296000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2029,
+    2029,
+    "3298000"
+   ],
+   "page": 35,
+   "quote": "2029 3.298 2.123",
+   "period_label": "2029",
+   "value": "3298000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2030,
+    2030,
+    "407000"
+   ],
+   "page": 35,
+   "quote": "2030 407",
+   "period_label": "2030",
+   "value": "407000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "share_financing",
+    "balance",
+    null
+   ],
+   "page": 49,
+   "quote": "serão resgatáveis por decisão da assembleia geral da\nCompanhia, independentemente de aprovação pelos titulares das referidas ações preferenciais",
+   "source": "text",
+   "kind": "share_financing",
+   "name_as_written": "ações preferenciais",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "not_stated",
+   "value": null,
+   "decision": {
+    "take": "keep",
+    "by": "owner",
+    "reason": "Preferred shares that the company can redeem. They are in equity, the company has no duty to redeem them, and the page prints no amount."
+   }
+  }
+ ]
+}

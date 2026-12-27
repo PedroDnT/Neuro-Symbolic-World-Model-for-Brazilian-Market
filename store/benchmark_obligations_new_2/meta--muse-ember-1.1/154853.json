@@ -1,0 +1,98 @@
+{
+ "id_doc": 154853,
+ "company": "KALLAS INCORPORAÇÕES E CONSTRUÇÕES S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "1e597f5e10c5e71be8c98f29d404ee75c347d4e7d6d70bf4ace9319496fdfe7b",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T10:54:38+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 40,
+      "quote": "Créditos a pagar com partes relacionadas 8.435 41.759 28.520 29.434 3 Custo amortizado",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Créditos a pagar com partes relacionadas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "28.520"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais - R$",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00318382812",
+   "cost_basis": "reported",
+   "input_tokens": 40835,
+   "output_tokens": 1815
+  }
+ ]
+}

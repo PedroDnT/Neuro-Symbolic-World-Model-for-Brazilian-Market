@@ -1,0 +1,178 @@
+{
+ "id_doc": 155317,
+ "cd_cvm": 14109,
+ "company": "RANDONCORP S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "fa8f73bc4345fcedba60318f10a1a47eeb5386defca079520187e42f096bd1b8",
+ "B_sha256": "b9884d130fe7acffab91ff58608f726b50b1df12fbeb19d8ce4e948b0ae1a279",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "stated_none",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "found",
+  "third_party_guarantee": "stated_none",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "541456000"
+   ],
+   "page": 41,
+   "quote": "Em 31 de dezembro de 2025 72.306 541.456",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivos de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "541.456"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de Reais",
+   "recorded": "other_liability",
+   "value": "541456000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "312378000"
+   ],
+   "page": 15,
+   "quote": "Total 1.177 1.028 312.378 207.372",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Contas a pagar por combinação de negócios",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "312.378"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de Reais",
+   "recorded": "other_liability",
+   "value": "312378000"
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "738857000"
+   ],
+   "page": 54,
+   "quote": "Captações de recursos de terceiros - - 738.857 721.210",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Captações de recursos de terceiros",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "738.857"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de Reais",
+   "recorded": "other_liability",
+   "value": "738857000"
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "3480000"
+   ],
+   "page": 54,
+   "quote": "Débitos com outras partes relacionadas 15 - - 3.480 5.618",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Débitos com outras partes relacionadas",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "3.480"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de Reais",
+   "recorded": "other_liability",
+   "value": "3480000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2026,
+    2026,
+    "102334000"
+   ],
+   "page": 41,
+   "quote": "2026 12.633 102.334",
+   "period_label": "2026",
+   "value": "102334000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2027,
+    2027,
+    "92625000"
+   ],
+   "page": 41,
+   "quote": "2027 14.341 92.625",
+   "period_label": "2027",
+   "value": "92625000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2028,
+    2028,
+    "90451000"
+   ],
+   "page": 41,
+   "quote": "2028 16.101 90.451",
+   "period_label": "2028",
+   "value": "90451000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2029,
+    null,
+    "256046000"
+   ],
+   "page": 41,
+   "quote": "2029 e após 29.231 256.046",
+   "period_label": "2029 e após",
+   "value": "256046000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "share_repurchase",
+    "balance",
+    "1"
+   ],
+   "page": 6,
+   "quote": "a) Opção de Venda: a KMP poderá vender à Randoncorp a totalidade de suas ações pelo valor de R$ 1,00",
+   "value": "1",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: it takes thousands for the unit, and the price is 1 real."
+   }
+  }
+ ]
+}

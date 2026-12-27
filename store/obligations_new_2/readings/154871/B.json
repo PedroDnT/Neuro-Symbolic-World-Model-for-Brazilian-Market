@@ -1,0 +1,258 @@
+{
+ "reader": "B",
+ "id_doc": 154871,
+ "notes": [
+  "Page 22: the lease schedule by due date (6.3.3) is a chart with no text, so its carrying amounts are not in the reading.",
+  "Page 21 prints Circulante 18.677 for the leases; I did not give it as a period, because the schedule of page 85 already covers the first year and the chart of page 22 has no text to stand beside it.",
+  "Page 20: no total of the guarantees is printed, so I gave the 4 lines of joint ventures; the line of IENNE (77.417) is left out because it is a wholly owned subsidiary.",
+  "Page 20: I used the balance guaranteed by the company, not the whole debt of the joint venture.",
+  "Page 87: Garantia judicial 1.430.336 is the insured amount of the policies that replace judicial deposits.",
+  "Page 51: Reserva Global de Reversão (RGR) 13.447 stands under regulatory charges, but footnote (ii) describes old resources used for investments, with interest of 5% and repayment until December 2026; I gave it as other, and this kind is doubtful because the total can also hold ordinary quotas of the charge.",
+  "Page 48: the debt contracts with Vivest (R$546.524 at the start) are part of the actuarial liability, so they are pensions and no item.",
+  "Pages 53 and 75: the R$58.837 due to Eletrobras is a disputed repayment of an indemnity, held as a provision, so it is no item.",
+  "Page 53: the minority shareholders of EPTE have a right to be paid for their shares by court decision; the R$60.096 was paid in June 2025 and the R$9.937 left is for legal fees, so I gave no share_repurchase, but further amounts are still in dispute.",
+  "Page 24: the R$285.544 of the joint ventures in the consolidated investment funds is equity of other owners, so it is no item.",
+  "Page 14 says that the group does not use supplier finance, so the answer is stated_none."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "stated_none",
+   "page": 14,
+   "quote": "A Companhia, suas controladas e controladas em conjunto não se financiam por meio de transações “forfait”, \n“confirming”, “reverse factoring”, “payables finance”, “supplier finance program obligations”, “risco sacado” ou \noutros mecanismos de financiamento a fornecedores."
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 21,
+   "quote": "Total de arrendamento 54.424 35.568 55.636 37.509",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Total de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "55.636"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 20,
+   "quote": "IEMadeira 51%\nBanco da \nAmazônia\nCédula de \ncrédito \nbancária 207.771 Penhor de ações 105.963 10.01.2033",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Penhor de ações",
+   "counterparty": "IEMadeira",
+   "measure": "balance",
+   "amounts": [
+    "105.963"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 20,
+   "quote": "IEMadeira 51% BNDES FINEM e PSI 471.373 Penhor de ações 240.400 15.02.2030",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Penhor de ações",
+   "counterparty": "IEMadeira",
+   "measure": "balance",
+   "amounts": [
+    "240.400"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 20,
+   "quote": "IEGaranhuns 51% BNDES FINEM e PSI 58.689 Penhor de ações 29.931 15.12.2028",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Penhor de ações",
+   "counterparty": "IEGaranhuns",
+   "measure": "balance",
+   "amounts": [
+    "29.931"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 20,
+   "quote": "IEIvaí 50% Itaú\nDebêntures de \ninfraestrutura 2.282.954 Penhor de Ações 1.141.477 15.12.2043",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Penhor de Ações",
+   "counterparty": "IEIvaí",
+   "measure": "balance",
+   "amounts": [
+    "1.141.477"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 87,
+   "quote": "Garantia judicial (f) 28/01/21 a 09/12/30 1.430.336 7.765",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Garantia judicial",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.430.336"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "R$ mil",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 51,
+   "quote": "Reserva Global de Reversão – RGR (ii) 4.210 6.691 13.447 6.691",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Reserva Global de Reversão – RGR",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "13.447"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 85,
+   "quote": "Arrendamento 1.560 4.750 31.042 36.961 - 74.313",
+   "period_label": "Até 1 mês",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 1,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "1.560"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 85,
+   "quote": "Arrendamento 1.560 4.750 31.042 36.961 - 74.313",
+   "period_label": "De 1 a 3 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 1,
+   "to_months": 3,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "4.750"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 85,
+   "quote": "Arrendamento 1.560 4.750 31.042 36.961 - 74.313",
+   "period_label": "De 3 meses a 1 ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 3,
+   "to_months": 12,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "31.042"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 85,
+   "quote": "Arrendamento 1.560 4.750 31.042 36.961 - 74.313",
+   "period_label": "De 1 a 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 60,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "36.961"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  }
+ ]
+}

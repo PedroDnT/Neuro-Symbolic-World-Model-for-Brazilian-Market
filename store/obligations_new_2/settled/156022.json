@@ -1,0 +1,234 @@
+{
+ "id_doc": 156022,
+ "cd_cvm": 19100,
+ "company": "CONTAX PARTICIPAÇÕES S.A. - EM RECUPERAÇÃO JUDICIAL",
+ "reference_date": "2025-12-31",
+ "A_sha256": "4973bf7c41d5e95c7d2e2e4daab61e51258056a44bbb5947f5ad1700049cf5d7",
+ "B_sha256": "062c2392a1294ec1f538ecb51df2c7fe529b04b4472328a7aad8a57991075e5b",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "stated_none",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "16890000"
+   ],
+   "page": 34,
+   "quote": "Edificações 19.118 4.169 (3.353) (5.682) 2.638 16.890",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivos de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "16.890"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "16890000"
+  },
+  {
+   "fact": [
+    "shareholder_loan",
+    "balance",
+    "7250000"
+   ],
+   "page": 37,
+   "quote": "Passivo não circulante (12.066) (408.986) (7.250) (6.283)",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Mútuo",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "(7.250)"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "7250000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "balance",
+    "54920000"
+   ],
+   "page": 33,
+   "quote": "FIDC 2025 10,70% a.a. 44.644 138 - 10.138 - 54.920",
+   "source": "table",
+   "kind": "receivables_sold",
+   "name_as_written": "FIDC",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "54.920"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "loan_note",
+   "value": "54920000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "balance",
+    "2334000"
+   ],
+   "page": 33,
+   "quote": "FIDC 2025 3,22% a.m. 2.025 - (8) 317 - 2.334",
+   "source": "table",
+   "kind": "receivables_sold",
+   "name_as_written": "FIDC",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "2.334"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "loan_note",
+   "value": "2334000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "balance",
+    "12799000"
+   ],
+   "page": 33,
+   "quote": "FIDC 2025 IPCA + 2,00% a.m. 3.117 3.250 - 6.432 - 12.799",
+   "source": "table",
+   "kind": "receivables_sold",
+   "name_as_written": "FIDC",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "12.799"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "loan_note",
+   "value": "12799000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    null
+   ],
+   "page": 36,
+   "quote": "Em agosto de 2023, a controlada Contax S.A. recebeu intimação a regresso de seguro garantia",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance",
+   "value": null
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2026,
+    2026,
+    "5190000"
+   ],
+   "page": 35,
+   "quote": "2026 5.190",
+   "period_label": "2026",
+   "value": "5190000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2027,
+    2027,
+    "5449000"
+   ],
+   "page": 35,
+   "quote": "2027 5.449",
+   "period_label": "2027",
+   "value": "5449000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2028,
+    2028,
+    "4803000"
+   ],
+   "page": 35,
+   "quote": "2028 4.803",
+   "period_label": "2028",
+   "value": "4803000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "other",
+    "balance",
+    "4880000"
+   ],
+   "page": 38,
+   "quote": "(iv) O novo saldo de dividendos a pagar em 31 de dezembro de 2025 no passivo não circulante no valor \nde R$ 4.880 (R$ 4.751 em 31 de dezembro de 2024)",
+   "source": "text",
+   "kind": "other",
+   "name_as_written": "dividendos a pagar",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "4.880"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "4880000",
+   "decision": {
+    "take": "leave_out",
+    "by": "page",
+    "reason": "Dividends are never an item (rule 17 of the instructions)."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    48,
+    null,
+    "6312000"
+   ],
+   "page": 35,
+   "quote": "Acima de 4 anos 6.312",
+   "period_label": "Acima de 4 anos",
+   "value": "6312000",
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "The label is \"Acima de 4 anos\"."
+   }
+  }
+ ]
+}

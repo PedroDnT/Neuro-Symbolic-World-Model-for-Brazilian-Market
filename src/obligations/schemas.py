@@ -15,7 +15,7 @@ from pydantic import BaseModel, ConfigDict, Field
 from src.extraction_v2.schemas import MaturityBucketItem, Unit
 
 # Change it with every change of INSTRUCTIONS or of the schema. A test pins the hash of both.
-PROMPT_VERSION = "obligations-v3"
+PROMPT_VERSION = "obligations-v4"
 
 Kind = Literal[
     "lease", "supplier_finance", "receivables_sold", "acquisition_payable", "share_financing", "shareholder_loan",
@@ -123,10 +123,15 @@ Kinds:
     of the lawsuit: when the page prints only the amount of the lawsuit, give the item with empty amounts. Not a guarantee
     or an insurance that protects the group when its clients do not pay, not the ordinary insurance of assets, and not a
     guarantee that a line of the loan table only names.
-17. other: another financing outside the loan note that fits no kind above, such as money of investors in a
-    partnership ("SCP"), notes given to suppliers, advances of customers that bear interest, debts to creditors of a
-    judicial recovery, or an old debt that is now paid in instalments with interest. Not the ordinary balances of suppliers, taxes, wages, provisions, pensions, dividends,
-    derivatives or concessions payable.
+17. other: another financing outside the loan note that fits no kind above. The pages must show that somebody gave money to
+    the group, or that a creditor gave it more time for an old debt. Examples: money of investors in a partnership
+    ("SCP"), notes given to suppliers, a consortium ("consórcios a pagar"), a current account with a partner or a related party
+    outside the group, advances of customers that bear interest, debts to creditors of a judicial recovery, or an old debt that
+    is now paid in instalments with interest. A name such as "outras obrigações", "outros passivos" or "outras contas a pagar"
+    alone does not show it: without an explanation it is no item. Not taxes, also when they are paid in instalments; not
+    advances of customers without interest; not the purchase of land, machines or a licence; not the ordinary balances of
+    suppliers, wages, provisions, pensions, dividends, derivatives or concessions payable. An amount that is already in an
+    item of another kind, or a debt of the loan note, is never other.
 
 Measures:
 18. balance is what is open at the reference date. period_total is a volume of the period: "no exercício foram

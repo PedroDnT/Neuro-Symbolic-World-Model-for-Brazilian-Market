@@ -1,0 +1,174 @@
+{
+ "id_doc": 154833,
+ "cd_cvm": 8656,
+ "company": "METALURGICA GERDAU S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "dedc3a8fd1fddbe1557d520d5655c1a7209f5878ffe7be3e08382b1dcbede18e",
+ "B_sha256": "c7051f3eaca3679df4ccb524cc58a39669d369d2f9f519af818087a9f42cde78",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "stated_none",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "1389161000"
+   ],
+   "page": 30,
+   "quote": "2030 em diante 321.689 - \n 1.389.161 1.280.669",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "arrendamento mercantil",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.389.161"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability",
+   "value": "1389161000"
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "381415000"
+   ],
+   "page": 31,
+   "quote": "Fornecedores risco sacado 381.415 459.899",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Fornecedores risco sacado",
+   "counterparty": "instituições financeiras",
+   "measure": "balance",
+   "amounts": [
+    "381.415"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability",
+   "value": "381415000"
+  },
+  {
+   "fact": [
+    "third_party_guarantee",
+    "balance",
+    "243023000"
+   ],
+   "page": 49,
+   "quote": "Gerdau Corsa S.A.P.I. de C.V.\nEmpresa controlada \nem conjunto\nContratos de \nFinanciamento 601.588 jun/28 243.023 610.245",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Contratos de Financiamento",
+   "counterparty": "Gerdau Corsa S.A.P.I. de C.V.",
+   "measure": "balance",
+   "amounts": [
+    "243.023"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance",
+   "value": "243023000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    null
+   ],
+   "page": 45,
+   "quote": "tendo as Companhia ofertado garantias judiciais, em sede de medida cautelar, mediante Seguro Garantia",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro Garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": null,
+   "unit_as_written": null,
+   "recorded": "off_balance",
+   "value": null
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2026,
+    2026,
+    "386472000"
+   ],
+   "page": 30,
+   "quote": "2026 386.472 285.711",
+   "period_label": "2026",
+   "value": "386472000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2027,
+    2027,
+    "324770000"
+   ],
+   "page": 30,
+   "quote": "2027 324.770 184.682",
+   "period_label": "2027",
+   "value": "324770000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2028,
+    2028,
+    "221401000"
+   ],
+   "page": 30,
+   "quote": "2028 221.401 130.349",
+   "period_label": "2028",
+   "value": "221401000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2029,
+    2029,
+    "134829000"
+   ],
+   "page": 30,
+   "quote": "2029 134.829 249.200",
+   "period_label": "2029",
+   "value": "134829000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2030,
+    null,
+    "321689000"
+   ],
+   "page": 30,
+   "quote": "2030 em diante 321.689",
+   "period_label": "2030 em diante",
+   "value": "321689000"
+  }
+ ],
+ "decided": []
+}

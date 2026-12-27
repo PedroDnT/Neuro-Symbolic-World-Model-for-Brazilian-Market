@@ -1,0 +1,231 @@
+{
+ "id_doc": 154871,
+ "cd_cvm": 18376,
+ "company": "ISA ENERGIA BRASIL",
+ "reference_date": "2025-12-31",
+ "A_sha256": "36a3348422ac0d9262a24dd0ad054e1283be237ca7cbb13aa2b89187eef6de2a",
+ "B_sha256": "e69f9768a5c575e0969db04888eb75eeaf7581085e1a4e68aecf8eb84b5cfc2f",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "stated_none",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "55636000"
+   ],
+   "page": 21,
+   "quote": "Total de arrendamento 54.424 35.568 55.636 37.509",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Total de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "55.636"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability",
+   "value": "55636000"
+  },
+  {
+   "fact": [
+    "third_party_guarantee",
+    "balance",
+    "105963000"
+   ],
+   "page": 20,
+   "quote": "bancária 207.771 Penhor de ações 105.963 10.01.2033",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Penhor de ações",
+   "counterparty": "Banco da Amazônia",
+   "measure": "balance",
+   "amounts": [
+    "105.963"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance",
+   "value": "105963000"
+  },
+  {
+   "fact": [
+    "third_party_guarantee",
+    "balance",
+    "240400000"
+   ],
+   "page": 20,
+   "quote": "IEMadeira 51% BNDES FINEM e PSI 471.373 Penhor de ações 240.400 15.02.2030",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Penhor de ações",
+   "counterparty": "BNDES",
+   "measure": "balance",
+   "amounts": [
+    "240.400"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance",
+   "value": "240400000"
+  },
+  {
+   "fact": [
+    "third_party_guarantee",
+    "balance",
+    "29931000"
+   ],
+   "page": 20,
+   "quote": "IEGaranhuns 51% BNDES FINEM e PSI 58.689 Penhor de ações 29.931 15.12.2028",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Penhor de ações",
+   "counterparty": "BNDES",
+   "measure": "balance",
+   "amounts": [
+    "29.931"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance",
+   "value": "29931000"
+  },
+  {
+   "fact": [
+    "third_party_guarantee",
+    "balance",
+    "1141477000"
+   ],
+   "page": 20,
+   "quote": "infraestrutura 2.282.954 Penhor de Ações 1.141.477 15.12.2043",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Penhor de Ações",
+   "counterparty": "Itaú",
+   "measure": "balance",
+   "amounts": [
+    "1.141.477"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance",
+   "value": "1141477000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "1430336000"
+   ],
+   "page": 87,
+   "quote": "Garantia judicial (f) 28/01/21 a 09/12/30 1.430.336 7.765",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Garantia judicial",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.430.336"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "R$ mil",
+   "recorded": "off_balance",
+   "value": "1430336000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    0,
+    1,
+    "1560000"
+   ],
+   "page": 85,
+   "quote": "Arrendamento 1.560 4.750 31.042 36.961 - 74.313",
+   "period_label": "Até 1 mês",
+   "value": "1560000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    1,
+    3,
+    "4750000"
+   ],
+   "page": 85,
+   "quote": "Arrendamento 1.560 4.750 31.042 36.961 - 74.313",
+   "period_label": "De 1 a 3 \r\nmeses",
+   "value": "4750000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    3,
+    12,
+    "31042000"
+   ],
+   "page": 85,
+   "quote": "Arrendamento 1.560 4.750 31.042 36.961 - 74.313",
+   "period_label": "De 3 meses \r\na 1 ano",
+   "value": "31042000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    12,
+    60,
+    "36961000"
+   ],
+   "page": 85,
+   "quote": "Arrendamento 1.560 4.750 31.042 36.961 - 74.313",
+   "period_label": "De 1 a 5 \r\nanos",
+   "value": "36961000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "other",
+    "balance",
+    "13447000"
+   ],
+   "page": 51,
+   "quote": "Reserva Global de Reversão – RGR (ii) 4.210 6.691 13.447 6.691",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Reserva Global de Reversão – RGR",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "13.447"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability",
+   "value": "13447000",
+   "decision": {
+    "take": "leave_out",
+    "by": "page",
+    "reason": "A line of the regulatory charges. A part of it is an old debt with interest, and the page does not split it."
+   }
+  }
+ ]
+}

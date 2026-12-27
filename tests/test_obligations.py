@@ -22,6 +22,7 @@ PINNED = {
     "obligations-v1": "0850abf489d50c5488de7fe89228198da6794e60de25ca5d35e77b8c319c6635",
     "obligations-v2": "9cf91af8ff8bf9cd9b20418d6c37b351b8b1642625724025838474b1da9b6ad1",
     "obligations-v3": "b30bb391364a1324c58503d4d3292095cdbf808cc61958f0cc7e7849ed903c0f",
+    "obligations-v4": "752c2a4d9bbb2a0fdfc5bfce0c6d2b8c46f49308ad31773dbf0ee8cc1a2159d3",
 }
 KLABIN, KLABIN_QUARTER = 154693, 152627
 SOLD = "realizadas operações de desconto de recebíveis com clientes específicos no montante de R$ 7.766.203 na controladora de R$ 12.157.012 no consolidado"
@@ -282,3 +283,14 @@ def test_the_amount_of_the_prior_year_in_a_sentence_is_refused():
     quote = "exercício findo em 31 de dezembro de 2025, o montante é de R$651.384 (R$444.771 em 31"
     assert new(154722, [one | dict(quote=quote, amounts=["651.384"])]) == ([651_384_000], [])
     assert new(154722, [one | dict(quote=quote, amounts=["444.771"])])[0] == [], "the amount of 2024"
+
+
+@pytest.mark.parametrize("quote, label, amount, months", [
+    ("Arrendamentos a pagar 45.629 43.211 97.999 151.272 338.111 260.514", "menos de 1 ano", "45.629", (0, 12)),  # 2024
+    ("Parcerias agrícolas a pagar 113.597 105.897 278.314 161.428 659.236 461.094", "acima de 5 anos", "161.428", (60, None)),  # 2024
+])
+def test_a_table_with_its_title_below_does_not_give_the_prior_year(quote, label, amount, months):
+    """The text layer of this page prints "Consolidado 2025" below the table of 2025, so above the table of 2024."""
+    values, problems = new(149619, leases=[dict(page=20, quote=quote, period_label=label, from_months=months[0], to_months=months[1],
+                                                amounts=[amount])])
+    assert values == [] and len(problems) == 1 and "prior_year_table" in problems[0]

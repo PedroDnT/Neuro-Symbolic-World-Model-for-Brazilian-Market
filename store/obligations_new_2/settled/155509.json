@@ -1,0 +1,160 @@
+{
+ "id_doc": 155509,
+ "cd_cvm": 9342,
+ "company": "DIMED S.A. DISTRIBUIDORA DE MEDICAMENTOS",
+ "reference_date": "2025-12-31",
+ "A_sha256": "5f121b9f6b8b3f4c0a8acd5a803427cc7748604eb3b80d4dbd676372b81095b7",
+ "B_sha256": "b4c126284da18df02a13058ba451fc170f891a234fb9a62c9603fbda0b06929f",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "794291000"
+   ],
+   "page": 36,
+   "quote": "Saldo em 31 de dezembro 2025 790.309 3.982 794.291",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "794.291"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "794291000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "136889000"
+   ],
+   "page": 16,
+   "quote": "Arrendamento mercantil 794.291 136.889 194.135 288.927 174.340",
+   "period_label": "Menos de \r\num ano",
+   "value": "136889000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    12,
+    36,
+    "194135000"
+   ],
+   "page": 16,
+   "quote": "Arrendamento mercantil 794.291 136.889 194.135 288.927 174.340",
+   "period_label": "De um a \r\ntrês anos",
+   "value": "194135000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    36,
+    60,
+    "288927000"
+   ],
+   "page": 16,
+   "quote": "Arrendamento mercantil 794.291 136.889 194.135 288.927 174.340",
+   "period_label": "De três a \r\ncinco anos",
+   "value": "288927000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    60,
+    null,
+    "174340000"
+   ],
+   "page": 16,
+   "quote": "Arrendamento mercantil 794.291 136.889 194.135 288.927 174.340",
+   "period_label": "Mais de \r\ncinco anos",
+   "value": "174340000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    0,
+    12,
+    "212268000"
+   ],
+   "page": 37,
+   "quote": "<1 ano 212.268 45.337 166.931",
+   "period_label": "<1 ano",
+   "value": "212268000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    12,
+    24,
+    "367562000"
+   ],
+   "page": 37,
+   "quote": "1 a 2 anos 367.562 86.878 280.684",
+   "period_label": "1 a 2 anos",
+   "value": "367562000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    24,
+    48,
+    "255779000"
+   ],
+   "page": 37,
+   "quote": "3 a 4 anos 255.779 70.667 185.112",
+   "period_label": "3 a 4 anos",
+   "value": "255779000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    60,
+    null,
+    "247319000"
+   ],
+   "page": 37,
+   "quote": ">5 anos 247.319 85.755 161.564",
+   "value": "247319000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: it does not read the sign \">\" as a period with no end."
+   }
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "id_doc": 154609,
+ "cd_cvm": 20982,
+ "company": "MULTIPLAN - EMPREEND IMOBILIARIOS S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "dd402215807f6db2b0622080620c96e4020955e1b11faee6953ae2bb5821f5da",
+ "B_sha256": "15e6050b81d97611ede8849e011bc08d9253b40eadd24cb8c4dfd75c70063bbd",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "31904000"
+   ],
+   "page": 94,
+   "quote": "Arrendamento 31.745 31.904 36.171 36.353",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "31.904"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "(Em milhares de reais, exceto quando indicado de outra forma)",
+   "recorded": "other_liability",
+   "value": "31904000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    null
+   ],
+   "page": 103,
+   "quote": "O valor total foi garantido por meio de seguro-garantia.",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "seguro-garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance",
+   "value": null,
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "The amount of R$ 30.600 thousand is that of the charges in dispute."
+   }
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "30600000"
+   ],
+   "page": 103,
+   "quote": "totalizando R$ 30.600, \r\nemitidas pela Procuradoria-Geral da Fazenda Nacional em 1º de fevereiro de 2023, referentes \r\nao imóvel do BarraShopping. O valor total foi garantido por meio de seguro-garantia.",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "seguro-garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "30.600"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "(Em milhares de reais, exceto quando indicado de outra forma)",
+   "recorded": "off_balance",
+   "value": "30600000",
+   "decision": {
+    "take": "accept_instead",
+    "by": "page",
+    "instead_of": [
+     [
+      "bank_guarantee",
+      "balance",
+      null
+     ]
+    ],
+    "reason": "The page says that the insurance covers the whole amount of the charges."
+   }
+  }
+ ]
+}

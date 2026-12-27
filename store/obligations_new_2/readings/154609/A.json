@@ -1,0 +1,100 @@
+{
+ "reader": "A",
+ "id_doc": 154609,
+ "notes": [
+  "Page 103: the text prints R$ 30.600 as the total of the charges under dispute and says that this total amount was guaranteed by seguro-garantia, so I give 30.600 as the amount of the guarantee; a strict reading gives empty amounts.",
+  "Page 94: the note prints the lease balance (31.904 consolidated) with no split into current and non-current, and no page prints a maturity schedule of the leases, so lease_maturities is empty.",
+  "Page 100: 'Obrigações por aquisição de bens' (Jockey land, Ribeirão Shopping interest) has a dash for 31/12/2025 and the notes say that each debt was settled in 2025; it is the purchase of land and property, not of a company, so acquisition_payable is not_found and not stated_none.",
+  "Page 53: 'Valores a pagar a partes relacionadas' is a dash in 2025 and 4.286 in 2024, so shareholder_loan has no item.",
+  "Page 94: 'Indenizações a pagar' of 81.238 has no explanation that shows financing, so it is no item."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 94,
+   "quote": "Arrendamento 31.745 31.904 36.171 36.353",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "31.904"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "(Em milhares de reais, exceto quando indicado de outra forma)",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 103,
+   "quote": "totalizando R$ 30.600, \r\nemitidas pela Procuradoria-Geral da Fazenda Nacional em 1º de fevereiro de 2023, referentes \r\nao imóvel do BarraShopping. O valor total foi garantido por meio de seguro-garantia.",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "seguro-garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "30.600"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "(Em milhares de reais, exceto quando indicado de outra forma)",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": []
+}

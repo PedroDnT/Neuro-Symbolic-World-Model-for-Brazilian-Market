@@ -1,0 +1,226 @@
+{
+ "reader": "B",
+ "id_doc": 155591,
+ "notes": [
+  "p49: the preferred shares of Perfin Voyager can be redeemed by a decision of the shareholders' meeting, so I gave share_financing with empty amounts; they are in equity and the redemption is a choice of the company, so the kind is a judgement.",
+  "p49: the redemption price is the paid-in value less the payments made and no amount is printed; the 2.226 in the capital table is only the share in capital and the capital reserve of 508.117 is not split by holder.",
+  "p44: the page prints no amount for the bank guarantee letters of the 1st debenture issue of Litoral Pioneiro, so the item has empty amounts.",
+  "p59: the seguro garantia of 760.339 is the limit of cover in the insurance table; I read it as the guarantee of the concession contract.",
+  "p60: the guarantee of 610.940 that the concession contract requires is a requirement and is probably covered by the seguro garantia of p59, so it is no separate item.",
+  "p44: the guarantee of EPR Participações S.A. for the 1st issue comes from the parent company, not from a bank, so it is no item.",
+  "p40: the 10.143 payable to related parties is cost sharing and services, not financing, so it is no item.",
+  "p55: the liquidity table repeats the lease liability in wider periods (13.741 and 32.579), so I gave only the schedule of p35.",
+  "p36: the undiscounted lease total of 55.931 has no schedule by period."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 35,
+   "quote": "Saldo no final do exercício 46.320 51.493",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "46.320"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 59,
+   "quote": "Seguro garantia 21/02/2025 28/02/2027 760.339 22/01/2024 22/01/2025 707.181",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "760.339"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 44,
+   "quote": "As cartas de fiança bancária que garantem a 1ª emissão de debêntures da controlada Litoral Pioneiro",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "cartas de fiança bancária",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance"
+  },
+  {
+   "page": 49,
+   "quote": "serão resgatáveis por decisão da assembleia geral da\nCompanhia, independentemente de aprovação pelos titulares das referidas ações preferenciais",
+   "source": "text",
+   "kind": "share_financing",
+   "name_as_written": "ações preferenciais",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "not_stated"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 35,
+   "quote": "Circulante 13.741 11.086",
+   "period_label": "Circulante",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "13.741"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 35,
+   "quote": "2027 14.578 13.114",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "14.578"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 35,
+   "quote": "2028 14.296 12.714",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "14.296"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 35,
+   "quote": "2029 3.298 2.123",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "3.298"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 35,
+   "quote": "2030 407 -",
+   "period_label": "2030",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": false,
+   "last_year": "2030",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "407"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ ]
+}

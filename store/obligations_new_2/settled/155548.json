@@ -1,0 +1,261 @@
+{
+ "id_doc": 155548,
+ "cd_cvm": 2461,
+ "company": "CENTRAIS ELET DE SANTA CATARINA S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "2fe25311e1f160ef278d017d2244cf6e51c9d006a175d26cd2d7a8e49f09764a",
+ "B_sha256": "20b5408aeb61f9c8694971172f9570426bc2acd66dee74dd761a3d3dd9bfaa32",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "13113000"
+   ],
+   "page": 47,
+   "quote": "Saldo em 31.12.2025 190 13.113",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivos de Arrendamentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "13.113"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability",
+   "value": "13113000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    null
+   ],
+   "page": 42,
+   "quote": "Em 20 de outubro de 2023, a Companhia propôs ação anulatória do crédito tributário mantido na esfera \nadministrativa, oferecendo em garantia apólice de seguro, a qual foi aceita pelo fisco federal.",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "apólice de seguro",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance",
+   "value": null
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    null
+   ],
+   "page": 64,
+   "quote": "A Companhia apresentou Embargos \nà Execução, com a apresentação de seguro-garantia judicial",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "seguro-garantia judicial",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance",
+   "value": null
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "2863000"
+   ],
+   "page": 47,
+   "quote": "Circulante 190 2.863",
+   "period_label": "Circulante",
+   "value": "2863000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2027,
+    2027,
+    "4325000"
+   ],
+   "page": 48,
+   "quote": "2027 4.325",
+   "period_label": "2027",
+   "value": "4325000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2028,
+    2028,
+    "1056000"
+   ],
+   "page": 48,
+   "quote": "2028 1.056",
+   "period_label": "2028",
+   "value": "1056000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2029,
+    2029,
+    "1122000"
+   ],
+   "page": 48,
+   "quote": "2029 1.122",
+   "period_label": "2029",
+   "value": "1122000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2030,
+    2030,
+    "1103000"
+   ],
+   "page": 48,
+   "quote": "2030 1.103",
+   "period_label": "2030",
+   "value": "1103000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2031,
+    null,
+    "2644000"
+   ],
+   "page": 48,
+   "quote": "2031+ 2.644",
+   "period_label": "2031+",
+   "value": "2644000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    1,
+    "561000"
+   ],
+   "page": 22,
+   "quote": "Passivo de Arrendamento 561 1.071 1.231 8.521 1.729 13.113 13.113",
+   "period_label": "Menos de \r\num mês",
+   "value": "561000",
+   "decision": {
+    "take": "leave_out",
+    "by": "page",
+    "reason": "A 2nd schedule of the same basis. The schedule of the note on leases is in the key."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    1,
+    3,
+    "1071000"
+   ],
+   "page": 22,
+   "quote": "Passivo de Arrendamento 561 1.071 1.231 8.521 1.729 13.113 13.113",
+   "period_label": "De um a \r\ntrês \r\nmeses",
+   "value": "1071000",
+   "decision": {
+    "take": "leave_out",
+    "by": "page",
+    "reason": "A 2nd schedule of the same basis. The schedule of the note on leases is in the key."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    3,
+    12,
+    "1231000"
+   ],
+   "page": 22,
+   "quote": "Passivo de Arrendamento 561 1.071 1.231 8.521 1.729 13.113 13.113",
+   "period_label": "De três \r\nmeses a \r\num ano",
+   "value": "1231000",
+   "decision": {
+    "take": "leave_out",
+    "by": "page",
+    "reason": "A 2nd schedule of the same basis. The schedule of the note on leases is in the key."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    12,
+    60,
+    "8521000"
+   ],
+   "page": 22,
+   "quote": "Passivo de Arrendamento 561 1.071 1.231 8.521 1.729 13.113 13.113",
+   "period_label": "Entre um e \r\ncinco anos",
+   "value": "8521000",
+   "decision": {
+    "take": "leave_out",
+    "by": "page",
+    "reason": "A 2nd schedule of the same basis. The schedule of the note on leases is in the key."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    60,
+    null,
+    "1729000"
+   ],
+   "page": 22,
+   "quote": "Passivo de Arrendamento 561 1.071 1.231 8.521 1.729 13.113 13.113",
+   "period_label": "Acima de \r\ncinco anos",
+   "value": "1729000",
+   "decision": {
+    "take": "leave_out",
+    "by": "page",
+    "reason": "A 2nd schedule of the same basis. The schedule of the note on leases is in the key."
+   }
+  }
+ ]
+}

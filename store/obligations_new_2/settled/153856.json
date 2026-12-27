@@ -1,0 +1,253 @@
+{
+ "id_doc": 153856,
+ "cd_cvm": 28002,
+ "company": "COMPANHIA BRASILEIRA DE EDUCAÇÃO E SISTEMA DE ENSINO S.A.",
+ "reference_date": "2025-09-30",
+ "A_sha256": "7f0e35ff40c00e547d2549f35898ce003fb9c2ebe95cc83e5429591601366df1",
+ "B_sha256": "3a63fbb77bed851a011c4af251193ae7554b5cceb1b8b02a6623fca5f69858bd",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "79318000"
+   ],
+   "page": 51,
+   "quote": "Saldo em 30 de setembro de 2025 76.865 79.318",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "79.318"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "79318000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "362000"
+   ],
+   "page": 60,
+   "quote": "Me Salva! 362 4.680 362 4.680",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Contas a pagar de aquisição societária",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "362"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "362000"
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "5920000"
+   ],
+   "page": 36,
+   "quote": "Achieve Holdings (b) 1.614 - 1.614 -\n5.920 5.003 5.920 3.580",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Conta corrente",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "5.920"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "5920000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2025,
+    2025,
+    "11129000"
+   ],
+   "page": 52,
+   "quote": "2025 10.888 2025 11.129",
+   "period_label": "2025",
+   "value": "11129000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2026,
+    2026,
+    "35280000"
+   ],
+   "page": 52,
+   "quote": "2026 34.416 2026 35.280",
+   "period_label": "2026",
+   "value": "35280000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2027,
+    2027,
+    "19185000"
+   ],
+   "page": 52,
+   "quote": "2027 18.322 2027 19.185",
+   "period_label": "2027",
+   "value": "19185000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2028,
+    2028,
+    "11442000"
+   ],
+   "page": 52,
+   "quote": "2028 10.753 2028 11.442",
+   "period_label": "2028",
+   "value": "11442000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2029,
+    2029,
+    "6812000"
+   ],
+   "page": 52,
+   "quote": "2029 6.641 2029 6.812",
+   "period_label": "2029",
+   "value": "6812000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2030,
+    2030,
+    "1164000"
+   ],
+   "page": 52,
+   "quote": "2030 1.164 2030 1.164",
+   "period_label": "2030",
+   "value": "1164000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2031,
+    2031,
+    "945000"
+   ],
+   "page": 52,
+   "quote": "2031 945 2031 945",
+   "period_label": "2031",
+   "value": "945000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2032,
+    2032,
+    "394000"
+   ],
+   "page": 52,
+   "quote": "2032 394 2032 394",
+   "period_label": "2032",
+   "value": "394000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    3,
+    "10239000"
+   ],
+   "page": 76,
+   "quote": "Arrendamento 10.239 25.027 42.702 1.350 79.318",
+   "period_label": "Menos de\r\n3 meses",
+   "value": "10239000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    3,
+    12,
+    "25027000"
+   ],
+   "page": 76,
+   "quote": "Arrendamento 10.239 25.027 42.702 1.350 79.318",
+   "period_label": "De 3 a 12\r\nmeses",
+   "value": "25027000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    12,
+    60,
+    "42702000"
+   ],
+   "page": 76,
+   "quote": "Arrendamento 10.239 25.027 42.702 1.350 79.318",
+   "period_label": "De 1 a 5 anos",
+   "value": "42702000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    60,
+    null,
+    "1350000"
+   ],
+   "page": 76,
+   "quote": "Arrendamento 10.239 25.027 42.702 1.350 79.318",
+   "period_label": "A vencer\r\napós 5\r\nanos",
+   "value": "1350000"
+  }
+ ],
+ "decided": []
+}

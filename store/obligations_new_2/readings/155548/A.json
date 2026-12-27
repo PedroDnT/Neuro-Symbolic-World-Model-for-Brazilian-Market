@@ -1,0 +1,228 @@
+{
+ "reader": "A",
+ "id_doc": 155548,
+ "notes": [
+  "Page 22: the liquidity table prints a 2nd schedule of the lease liability (561, 1.071, 1.231, 8.521, 1.729, total 13.113); it adds up to the recorded liability, so it is carrying too, and I gave only the schedule of the lease note (pages 47 and 48).",
+  "Page 42: the page prints only the updated amount of the tax (R$282,78 milhões), not that of the insurance policy, so the guarantee has empty amounts.",
+  "Page 64: the page prints only the amount of the tax claim (R$40,7 milhões), not that of the seguro-garantia, so the guarantee has empty amounts.",
+  "Page 65: the debt contracted with the pension fund Celos, which is also a shareholder, is part of the pension liability, so I left it out.",
+  "Page 84: the mútuo of 113.334 is between Celesc D and Celesc G, so it is inside the group and I left it out.",
+  "Pages 53 to 56: the fiança of the holding for the debentures of its subsidiaries is inside the group, so it is no third_party_guarantee.",
+  "Page 75: \"Partes Relacionadas/Celos\" 25 and \"Partes Relacionadas/Governo de SC\" 178 have no explanation that shows a financing, so I left them out."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 47,
+   "quote": "Saldo em 31.12.2025 190 13.113",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivos de Arrendamentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "13.113"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 42,
+   "quote": "Em 20 de outubro de 2023, a Companhia propôs ação anulatória do crédito tributário mantido na esfera \nadministrativa, oferecendo em garantia apólice de seguro, a qual foi aceita pelo fisco federal.",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "apólice de seguro",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance"
+  },
+  {
+   "page": 64,
+   "quote": "A Companhia apresentou Embargos \nà Execução, com a apresentação de seguro-garantia judicial",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "seguro-garantia judicial",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 47,
+   "quote": "Circulante 190 2.863",
+   "period_label": "Circulante",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "2.863"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 48,
+   "quote": "2027 4.325",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "4.325"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 48,
+   "quote": "2028 1.056",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "1.056"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 48,
+   "quote": "2029 1.122",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "1.122"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 48,
+   "quote": "2030 1.103",
+   "period_label": "2030",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": false,
+   "last_year": "2030",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "1.103"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 48,
+   "quote": "2031+ 2.644",
+   "period_label": "2031+",
+   "period_basis": "calendar",
+   "first_year": "2031",
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "2.644"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  }
+ ]
+}

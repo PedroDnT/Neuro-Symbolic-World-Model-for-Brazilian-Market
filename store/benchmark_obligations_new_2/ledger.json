@@ -1,0 +1,857 @@
+{
+ "version": 1,
+ "total_usd": "0.40231873740",
+ "calls": [
+  {
+   "time": "2026-12-27T10:54:26+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 41070,
+   "output_tokens": 2018,
+   "cost_usd": "0.003545388",
+   "worst_usd": "0.02914044",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:26+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 92547,
+   "output_tokens": 1635,
+   "cost_usd": "0.0069800346",
+   "worst_usd": "0.03685150",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:27+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 43342,
+   "output_tokens": 3198,
+   "cost_usd": "0.0041117076",
+   "worst_usd": "0.02935919",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:27+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 68325,
+   "output_tokens": 2686,
+   "cost_usd": "0.0056656215",
+   "worst_usd": "0.03325924",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:28+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 49549,
+   "output_tokens": 4204,
+   "cost_usd": "0.00470166642",
+   "worst_usd": "0.03029775",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:28+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 58631,
+   "output_tokens": 2920,
+   "cost_usd": "0.0050749083",
+   "worst_usd": "0.03140452",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:29+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 72267,
+   "output_tokens": 3438,
+   "cost_usd": "0.0061993701",
+   "worst_usd": "0.03347134",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:30+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 74891,
+   "output_tokens": 4052,
+   "cost_usd": "0.00631902942",
+   "worst_usd": "0.03353007",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:30+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 97730,
+   "output_tokens": 3630,
+   "cost_usd": "0.008030484",
+   "worst_usd": "0.03677996",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:30+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 70674,
+   "output_tokens": 3246,
+   "cost_usd": "0.00574751232",
+   "worst_usd": "0.03317748",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:31+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 41276,
+   "output_tokens": 2066,
+   "cost_usd": "0.00081967644",
+   "worst_usd": "0.02917313",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:32+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 59924,
+   "output_tokens": 5051,
+   "cost_usd": "0.0059029047",
+   "worst_usd": "0.03184559",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:32+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 69325,
+   "output_tokens": 3432,
+   "cost_usd": "0.00571847562",
+   "worst_usd": "0.03335129",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:33+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 50427,
+   "output_tokens": 2064,
+   "cost_usd": "0.00393483222",
+   "worst_usd": "0.03054765",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:34+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 43759,
+   "output_tokens": 3203,
+   "cost_usd": "0.00123061356",
+   "worst_usd": "0.02942240",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:35+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 33198,
+   "output_tokens": 3583,
+   "cost_usd": "0.00326719602",
+   "worst_usd": "0.02803962",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:36+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 44238,
+   "output_tokens": 2598,
+   "cost_usd": "0.00369096552",
+   "worst_usd": "0.02956590",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:38+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 70911,
+   "output_tokens": 2874,
+   "cost_usd": "0.00115421922",
+   "worst_usd": "0.03321549",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:38+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 53992,
+   "output_tokens": 4694,
+   "cost_usd": "0.00509318172",
+   "worst_usd": "0.03128125",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:38+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 38339,
+   "output_tokens": 3180,
+   "cost_usd": "0.00348382782",
+   "worst_usd": "0.02863763",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:38+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 48822,
+   "output_tokens": 2639,
+   "cost_usd": "0.00402284322",
+   "worst_usd": "0.03014158",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:39+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 67543,
+   "output_tokens": 4375,
+   "cost_usd": "0.00592173252",
+   "worst_usd": "0.03313933",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:39+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 43630,
+   "output_tokens": 2358,
+   "cost_usd": "0.00356567112",
+   "worst_usd": "0.02938439",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:39+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 42181,
+   "output_tokens": 2684,
+   "cost_usd": "0.00357821442",
+   "worst_usd": "0.02952012",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:41+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 40219,
+   "output_tokens": 4535,
+   "cost_usd": "0.00408361932",
+   "worst_usd": "0.02893457",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:42+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 31820,
+   "output_tokens": 3945,
+   "cost_usd": "0.00329713362",
+   "worst_usd": "0.02756390",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:42+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 54693,
+   "output_tokens": 5536,
+   "cost_usd": "0.00543351402",
+   "worst_usd": "0.03091459",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:42+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 61260,
+   "output_tokens": 3540,
+   "cost_usd": "0.00143999856",
+   "worst_usd": "0.03205972",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:43+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 40835,
+   "output_tokens": 1815,
+   "cost_usd": "0.00318382812",
+   "worst_usd": "0.02879870",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:44+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 31856,
+   "output_tokens": 4076,
+   "cost_usd": "0.00334501992",
+   "worst_usd": "0.02779469",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:44+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 38922,
+   "output_tokens": 1984,
+   "cost_usd": "0.0008090874",
+   "worst_usd": "0.02873024",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:45+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 51238,
+   "output_tokens": 2713,
+   "cost_usd": "0.00421591302",
+   "worst_usd": "0.03046470",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:46+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 51078,
+   "output_tokens": 3182,
+   "cost_usd": "0.00436733352",
+   "worst_usd": "0.03081708",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:47+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 44037,
+   "output_tokens": 2606,
+   "cost_usd": "0.00102578454",
+   "worst_usd": "0.02945180",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:48+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 35620,
+   "output_tokens": 3690,
+   "cost_usd": "0.00347211612",
+   "worst_usd": "0.02823030",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:48+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 32451,
+   "output_tokens": 3556,
+   "cost_usd": "0.00134481006",
+   "worst_usd": "0.02766099",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:49+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 63296,
+   "output_tokens": 4062,
+   "cost_usd": "0.00551896092",
+   "worst_usd": "0.03195710",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:52+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 40641,
+   "output_tokens": 6083,
+   "cost_usd": "0.0022192632",
+   "worst_usd": "0.02899981",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:54:59+00:00",
+   "method": "extract",
+   "model": "meta/muse-ember-1.1",
+   "input_tokens": 55234,
+   "output_tokens": 6732,
+   "cost_usd": "0.00248172012",
+   "worst_usd": "0.03099572",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:55:13+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 88956,
+   "output_tokens": 3067,
+   "cost_usd": "0.00812630016",
+   "worst_usd": "0.032701800",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:55:21+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 40134,
+   "output_tokens": 4997,
+   "cost_usd": "0.00452483064",
+   "worst_usd": "0.023448528",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:55:24+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 57139,
+   "output_tokens": 6464,
+   "cost_usd": "0.00628752564",
+   "worst_usd": "0.026165424",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:55:38+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 72769,
+   "output_tokens": 6951,
+   "cost_usd": "0.00770302764",
+   "worst_usd": "0.028716084",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:55:42+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 66571,
+   "output_tokens": 8862,
+   "cost_usd": "0.00764165556",
+   "worst_usd": "0.028391088",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:55:46+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": null,
+   "output_tokens": null,
+   "cost_usd": "0.026017500",
+   "worst_usd": "0.026017500",
+   "basis": "worst_case"
+  },
+  {
+   "time": "2026-12-27T10:55:48+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 32315,
+   "output_tokens": 4153,
+   "cost_usd": "0.0036740682",
+   "worst_usd": "0.022127544",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:55:48+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 94474,
+   "output_tokens": 8631,
+   "cost_usd": "0.00990718344",
+   "worst_usd": "0.032615952",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:56:05+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 70486,
+   "output_tokens": 9128,
+   "cost_usd": "0.00803042856",
+   "worst_usd": "0.028645608",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:56:06+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 48939,
+   "output_tokens": 2669,
+   "cost_usd": "0.00470392164",
+   "worst_usd": "0.025137180",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:56:08+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 57986,
+   "output_tokens": 9011,
+   "cost_usd": "0.00696312936",
+   "worst_usd": "0.026694708",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:56:12+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 40341,
+   "output_tokens": 5085,
+   "cost_usd": "0.0016372422",
+   "worst_usd": "0.023487756",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:56:12+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 43285,
+   "output_tokens": 3618,
+   "cost_usd": "0.0044592174",
+   "worst_usd": "0.023959080",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:56:15+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 72988,
+   "output_tokens": 5569,
+   "cost_usd": "0.00206658144",
+   "worst_usd": "0.028759260",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:56:17+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 48400,
+   "output_tokens": 14071,
+   "cost_usd": "0.0073682136",
+   "worst_usd": "0.024837300",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:56:20+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 66604,
+   "output_tokens": 8758,
+   "cost_usd": "0.00761968944",
+   "worst_usd": "0.028501548",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:56:24+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 49035,
+   "output_tokens": 3017,
+   "cost_usd": "0.0012312234",
+   "worst_usd": "0.025154988",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:56:26+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 69178,
+   "output_tokens": 14045,
+   "cost_usd": "0.00908993448",
+   "worst_usd": "0.028292976",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:56:31+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 42535,
+   "output_tokens": 13958,
+   "cost_usd": "0.0068536314",
+   "worst_usd": "0.023711028",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:56:34+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 43381,
+   "output_tokens": 3916,
+   "cost_usd": "0.00138723948",
+   "worst_usd": "0.023976888",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:56:42+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 47118,
+   "output_tokens": 3479,
+   "cost_usd": "0.00474494328",
+   "worst_usd": "0.024649896",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:56:50+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 65175,
+   "output_tokens": 9248,
+   "cost_usd": "0.0076172778",
+   "worst_usd": "0.028247196",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:56:58+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 42435,
+   "output_tokens": 4686,
+   "cost_usd": "0.0046422882",
+   "worst_usd": "0.023741268",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:57:04+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 70719,
+   "output_tokens": 9223,
+   "cost_usd": "0.0029336274",
+   "worst_usd": "0.028693908",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:57:10+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 37235,
+   "output_tokens": 8226,
+   "cost_usd": "0.0050509602",
+   "worst_usd": "0.022845156",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:57:20+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 53318,
+   "output_tokens": 13745,
+   "cost_usd": "0.00769973688",
+   "worst_usd": "0.025577508",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:57:21+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 69414,
+   "output_tokens": 6787,
+   "cost_usd": "0.00232132824",
+   "worst_usd": "0.028338756",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:57:29+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 50826,
+   "output_tokens": 9254,
+   "cost_usd": "0.00289958328",
+   "worst_usd": "0.025280652",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:57:29+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 31155,
+   "output_tokens": 7207,
+   "cost_usd": "0.004303233",
+   "worst_usd": "0.021556680",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:57:30+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 39160,
+   "output_tokens": 10986,
+   "cost_usd": "0.0058668192",
+   "worst_usd": "0.023201484",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:57:34+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 59348,
+   "output_tokens": 9905,
+   "cost_usd": "0.00305027712",
+   "worst_usd": "0.026947044",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:57:35+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 39749,
+   "output_tokens": 4175,
+   "cost_usd": "0.00429750684",
+   "worst_usd": "0.023038440",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:57:47+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 40977,
+   "output_tokens": 10412,
+   "cost_usd": "0.00588153852",
+   "worst_usd": "0.023904144",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:57:51+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 39948,
+   "output_tokens": 2487,
+   "cost_usd": "0.00102478464",
+   "worst_usd": "0.023076408",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:57:52+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 42976,
+   "output_tokens": 6720,
+   "cost_usd": "0.00209480832",
+   "worst_usd": "0.023844084",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:57:53+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 49761,
+   "output_tokens": 5114,
+   "cost_usd": "0.00535321116",
+   "worst_usd": "0.025037640",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:57:55+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 30947,
+   "output_tokens": 7457,
+   "cost_usd": "0.00434533572",
+   "worst_usd": "0.021833628",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:58:05+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 42978,
+   "output_tokens": 13280,
+   "cost_usd": "0.00361612152",
+   "worst_usd": "0.023790996",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:58:16+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 38311,
+   "output_tokens": 8517,
+   "cost_usd": "0.00250892532",
+   "worst_usd": "0.023042388",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:58:25+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 39380,
+   "output_tokens": 7762,
+   "cost_usd": "0.00226839888",
+   "worst_usd": "0.023242308",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:58:29+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 48982,
+   "output_tokens": 9133,
+   "cost_usd": "0.00624334392",
+   "worst_usd": "0.025460496",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:58:50+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 34521,
+   "output_tokens": 11494,
+   "cost_usd": "0.00560174076",
+   "worst_usd": "0.022356360",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:59:07+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 61777,
+   "output_tokens": 14527,
+   "cost_usd": "0.00858899052",
+   "worst_usd": "0.026828520",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:59:14+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 53705,
+   "output_tokens": 15168,
+   "cost_usd": "0.00416907612",
+   "worst_usd": "0.025645632",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T10:59:35+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 31042,
+   "output_tokens": 14698,
+   "cost_usd": "0.00382315032",
+   "worst_usd": "0.021851436",
+   "basis": "reported"
+  },
+  {
+   "time": "2026-12-27T11:01:03+00:00",
+   "method": "extract",
+   "model": "mistralai/mistral-5-flash",
+   "input_tokens": 52331,
+   "output_tokens": 6545,
+   "cost_usd": "0.00208100772",
+   "worst_usd": "0.026017500",
+   "basis": "reported"
+  }
+ ],
+ "reservations": {}
+}

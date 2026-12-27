@@ -1,0 +1,232 @@
+{
+ "reader": "A",
+ "id_doc": 155377,
+ "notes": [
+  "Page 30: the balance of 43.119 owed to MAHLE Holding Austria comes from a daily cash management contract with a related party that the pages do not name as an owner, so it is given as other and not as shareholder_loan, although the table of page 28 has it in the column Mútuo.",
+  "Page 64: the text says that the lease liability is presented in 'empréstimos e financiamentos' in the balance sheet, but pages 58, 62 and 89 print it apart from the loans of 1.613.990, so recorded is other_liability.",
+  "Page 62: the periods add up to the recorded liability of 43.582, so the schedule is carrying; page 92 prints the same amounts in wider periods under the heading Fluxo de Caixa and is not repeated.",
+  "Page 62: the first period prints 18.372 and the row Circulante prints 18.374; the row Circulante is not given because the schedule covers the whole liability.",
+  "Page 57: the last line of the table of bank guarantees has no name but is the sum of its 2 parts (2.861 for lawsuits and 77.000 for loans), so only 79.861 is given.",
+  "Pages 27, 42 and 57: the payable of 459.899 for MAHLE Compressores and MAHLE Thermal is of 2024 and was paid in April and October 2025, so it is no item.",
+  "Pages 2 and 43: of the price of 31.800 for 33,33% of Arco Climatização, 27.030 was paid in 2024; the pages do not print whether the rest was still open at 31/12/2025, so there is no item."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 62,
+   "quote": "Saldo em 31 de dezembro de 2025 36.234 43.582",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "43.582"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 57,
+   "quote": "Processos judiciais 2.861 2.860\nEmpréstimos 77.000 -\n79.861 2.860",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "fianças bancárias",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "79.861"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 30,
+   "quote": "Em 31 de dezembro de 2025, a controlada possui saldo a pagar no passivo \ncirculante decorrente dessas operações, no montante de R$ 43.119",
+   "source": "text",
+   "kind": "other",
+   "name_as_written": "contrato de gestão de suas \ndisponibilidades financeiras diária",
+   "counterparty": "MAHLE Holding Áustria GmbH",
+   "measure": "balance",
+   "amounts": [
+    "43.119"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 62,
+   "quote": "Até 12 meses 15.640 18.372",
+   "period_label": "Até 12 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "18.372"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 62,
+   "quote": "13 a 24 meses 15.872 18.770",
+   "period_label": "13 a 24 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 24,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "18.770"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 62,
+   "quote": "25 a 36 meses 1.600 2.943",
+   "period_label": "25 a 36 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 24,
+   "to_months": 36,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "2.943"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 62,
+   "quote": "37 a 48 meses 361 705",
+   "period_label": "37 a 48 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 36,
+   "to_months": 48,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "705"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 62,
+   "quote": "49 a 60 meses 347 378",
+   "period_label": "49 a 60 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 48,
+   "to_months": 60,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "378"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 62,
+   "quote": "Acima 60 meses 2.414 2.414",
+   "period_label": "Acima 60 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "2.414"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  }
+ ]
+}

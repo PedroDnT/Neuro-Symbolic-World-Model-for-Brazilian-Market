@@ -1,0 +1,382 @@
+{
+ "reader": "B",
+ "id_doc": 158625,
+ "notes": [
+  "p18: the advance of receivables of R$ 82.740 (consolidated) is dated 31 de dezembro de 2024, the prior year, so it is not given, although the text explains the 2025 change with it and p43 prints interest on these advances in both years.",
+  "p30: the sentence on the 'Contrato de Fiança' with BTG Pactual does not say clearly if R$ 31.141 is the amount of the fiança or of the collateral; it is read as the fiança, because 70% of the inventory of p18 is far larger.",
+  "p48: the note issue of 17.919 is held by Polo Capital Fundo de Investimento, and p47 says that Polo Capital manages the fund that controls the company, so it is given as shareholder_loan although the holder is not the controlling fund itself.",
+  "p35: the undiscounted schedule by year covers only the non-current part, so 'Circulante' 123.853, which is a carrying amount, is given beside it.",
+  "p52: the liquidity table prints a second, complete undiscounted lease schedule (729.306), whose period of 1 to 2 years (164.387) differs a little from 2027 on p35 (164.184); both schedules are given.",
+  "p19: R$ 22.845 of tax credits will go to the original controlling shareholders under an agreement, but the page shows no liability for a purchase of shares, so it is not given as acquisition_payable.",
+  "p2 and p56: the DIP financing of up to R$ 75 million from the shareholder comes after the reference date and is not given.",
+  "p38: tax instalments of 147.897 are taxes and are not given.",
+  "p48: the mútuo and the balances with CVLB Brasil S.A. and CVTRJ are inside the group."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 35,
+   "quote": "Em 31 de Dezembro de 2025 123.853 438.228 562.081",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "arrendamentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "562.081"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 29,
+   "quote": "Mercado interno (a) 47.995 68.514 74.846 120.175",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "obrigações com compras de mercadorias (Risco Sacado)",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "74.846"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 48,
+   "quote": "Polo Capital Fundo de Investimento (d) 17.919",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Emissão de Notas Comerciais Escriturais Polo Capital",
+   "counterparty": "Polo Capital Fundo de Investimento",
+   "measure": "balance",
+   "amounts": [
+    "17.919"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais",
+   "recorded": "loan_note"
+  },
+  {
+   "page": 30,
+   "quote": "Contrato de Fiança firmado com o Banco BTG Pactual S.A., \nmantendo como garantias a cessão de 30% dos recebíveis provenientes de operações com cartões de crédito \n(NE 6) e 70% do estoque de produtos (NE 7), relativos ao montante de R$ 31.141",
+   "source": "footnote",
+   "kind": "bank_guarantee",
+   "name_as_written": "Contrato de Fiança",
+   "counterparty": "Banco BTG Pactual S.A.",
+   "measure": "balance",
+   "amounts": [
+    "31.141"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 35,
+   "quote": "Em 31 de Dezembro de 2025 123.853 438.228 562.081",
+   "period_label": "Circulante",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "123.853"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais"
+  },
+  {
+   "page": 35,
+   "quote": "2027 112.216 164.184 2028 92.072 129.561",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "164.184"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais"
+  },
+  {
+   "page": 35,
+   "quote": "2027 112.216 164.184 2028 92.072 129.561",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "129.561"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais"
+  },
+  {
+   "page": 35,
+   "quote": "2029 86.106 111.966",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "111.966"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais"
+  },
+  {
+   "page": 35,
+   "quote": "2030 51.774 71.439 2031 20.879 36.929",
+   "period_label": "2030",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": false,
+   "last_year": "2030",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "71.439"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais"
+  },
+  {
+   "page": 35,
+   "quote": "2030 51.774 71.439 2031 20.879 36.929",
+   "period_label": "2031",
+   "period_basis": "calendar",
+   "first_year": "2031",
+   "starts_after_first_year": false,
+   "last_year": "2031",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "36.929"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais"
+  },
+  {
+   "page": 35,
+   "quote": "2032 a 2042 21.954 32.513",
+   "period_label": "2032 a 2042",
+   "period_basis": "calendar",
+   "first_year": "2032",
+   "starts_after_first_year": false,
+   "last_year": "2042",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "32.513"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais"
+  },
+  {
+   "page": 52,
+   "quote": "Passivo de arrendamento 16 (729.306) (43.986) (43.976) (94.122) (164.387) (313.290) (69.545)",
+   "period_label": "Menos de 3 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 3,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "(43.986)"
+   ],
+   "printed_as_outflow": true,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais"
+  },
+  {
+   "page": 52,
+   "quote": "Passivo de arrendamento 16 (729.306) (43.986) (43.976) (94.122) (164.387) (313.290) (69.545)",
+   "period_label": "Entre 3 e 6 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 3,
+   "to_months": 6,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "(43.976)"
+   ],
+   "printed_as_outflow": true,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais"
+  },
+  {
+   "page": 52,
+   "quote": "Passivo de arrendamento 16 (729.306) (43.986) (43.976) (94.122) (164.387) (313.290) (69.545)",
+   "period_label": "Entre 6 e 12 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 6,
+   "to_months": 12,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "(94.122)"
+   ],
+   "printed_as_outflow": true,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais"
+  },
+  {
+   "page": 52,
+   "quote": "Passivo de arrendamento 16 (729.306) (43.986) (43.976) (94.122) (164.387) (313.290) (69.545)",
+   "period_label": "Entre 1 e 2 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 24,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "(164.387)"
+   ],
+   "printed_as_outflow": true,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais"
+  },
+  {
+   "page": 52,
+   "quote": "Passivo de arrendamento 16 (729.306) (43.986) (43.976) (94.122) (164.387) (313.290) (69.545)",
+   "period_label": "Entre 2 e 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 24,
+   "to_months": 60,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "(313.290)"
+   ],
+   "printed_as_outflow": true,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais"
+  },
+  {
+   "page": 52,
+   "quote": "Passivo de arrendamento 16 (729.306) (43.986) (43.976) (94.122) (164.387) (313.290) (69.545)",
+   "period_label": "Mais de 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "(69.545)"
+   ],
+   "printed_as_outflow": true,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais"
+  }
+ ]
+}

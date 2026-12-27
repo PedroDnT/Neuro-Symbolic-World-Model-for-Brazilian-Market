@@ -1,0 +1,358 @@
+{
+ "reader": "B",
+ "id_doc": 155564,
+ "notes": [
+  "Page 52: the text prints R$145.386 for the securitisation and the loan table on page 49 prints 145.387; I used the text.",
+  "Page 52: the securitisation sells future receivables to a special purpose company and stands inside the loan note, so it can also be read as a plain loan and not as receivables_sold.",
+  "Page 69: the 2 guarantees for the joint ventures are given together with the other shareholder, and the page does not say which part belongs to the company, so I gave the full amounts.",
+  "Page 92: the 11 lines \"Seguro garantia\" have no printed total, so each one is an item.",
+  "Page 53: bank guarantees (\"fianças bancárias\") are named only as collateral of the loans, without an amount, so there is no item.",
+  "Page 56: the lease liability includes a land lease with shareholders, which I did not give as a shareholder_loan.",
+  "Page 86: the text about the table (page 85) says undiscounted cash flows, but the lease periods add up to the recorded 60.629, so the basis is carrying.",
+  "Page 86, lease maturity, carrying, amount 4.044, label \"Menos de 90 dias\" (0 to 3 months), quote \"Passivo de arrendamento 60.629 - 4.044 5.774 9.818 23.580 20.762 6.469 50.811\": the page proves it, but the check refuses every label in days (label_months_mismatch), so I left it out.",
+  "Page 86, lease maturity, carrying, amount 5.774, label \"Mais de 90 dias\" (3 to 12 months), quote \"Passivo de arrendamento 60.629 - 4.044 5.774 9.818 23.580 20.762 6.469 50.811\": the page proves it, but the check refuses every label in days (label_months_mismatch), so I left it out.",
+  "Page 86: the same line prints the column \"Circulante\" with 9.818 (0 to 12 months), the sum of the 2 periods in days; I did not give it, because the instructions ask for it only when the schedule has no current part, but it can replace them."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 56,
+   "quote": "Total 60.629 22.250 60.629 22.250",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "60.629"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 52,
+   "quote": "montante de US$40.000 mil, denominada Securitização, o saldo devedor em 31 de dezembro de 2025 é de R$145.386",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "Securitização de Recebíveis",
+   "counterparty": "Intergrain Trading Limited",
+   "measure": "balance",
+   "amounts": [
+    "145.386"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "loan_note"
+  },
+  {
+   "page": 69,
+   "quote": "A Companhia é garantidora em conjunto com a Rumo S.A. (por aval dos acionistas) na \ntransação de empréstimo de capital de giro no montante de R$143.803, posição de 31 de \ndezembro de 2025",
+   "source": "text",
+   "kind": "third_party_guarantee",
+   "name_as_written": "garantidora",
+   "counterparty": "Terminal XXXIX de Santos S.A.",
+   "measure": "balance",
+   "amounts": [
+    "143.803"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 69,
+   "quote": "A Companhia é garantidora em conjunto com a Três Tentos Agroindustrial S.A. (por aval dos \nacionistas) na transação de empréstimo de capital de giro no montante de R$112.731, \nposição de 31 de dezembro de 2025, contratado pela sua controlada em conjunto Via Maris \nNavegação e Portos S.A.",
+   "source": "text",
+   "kind": "third_party_guarantee",
+   "name_as_written": "garantidora",
+   "counterparty": "Via Maris Navegação e Portos S.A.",
+   "measure": "balance",
+   "amounts": [
+    "112.731"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 92,
+   "quote": "Seguro garantia Garantia judicial \n(Mandado Segurança) R$89.467 Setembro/2030",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "89.467"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 92,
+   "quote": "Seguro garantia Garantia de contrato ANTAQ - Itaituba R$316 Dezembro/2027",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "316"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 92,
+   "quote": "Seguro garantia Garantia judicial ANTAQ(Portuária) R$294 Março/2029",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "294"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 92,
+   "quote": "Seguro garantia Garantia de contrato ANTAQ - São Simão R$76 Março/2027",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "76"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 92,
+   "quote": "Seguro garantia Seguro garantia judicial - unidade \nPiracanjuba R$588 Agosto/2030",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "588"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 92,
+   "quote": "Seguro garantia Garantia contrato energia - COPEL R$81 Janeiro/2027",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "81"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 92,
+   "quote": "Seguro garantia Garantia de execução contrato ANTAQ -\n(Porto Santana-AP) R$17.559 Fevereiro/2027",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "17.559"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 92,
+   "quote": "Seguro garantia Garantia de fiança locatícia R$99 Novembro/2027",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "99"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 92,
+   "quote": "Seguro garantia Garantia judicial – Água Boa-MT R$12.761 Abril/2030",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "12.761"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 92,
+   "quote": "Seguro garantia Garantia contrato energia Armazéns R$112 Janeiro/2027",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "112"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 92,
+   "quote": "Seguro garantia Garantia contrato energia Santana - AP R$16 Janeiro/2027",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "16"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 86,
+   "quote": "Passivo de arrendamento 60.629 - 4.044 5.774 9.818 23.580 20.762 6.469 50.811",
+   "period_label": "Mais de 1 até 3 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 36,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "23.580"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 86,
+   "quote": "Passivo de arrendamento 60.629 - 4.044 5.774 9.818 23.580 20.762 6.469 50.811",
+   "period_label": "Mais de 3 até 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 36,
+   "to_months": 60,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "20.762"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 86,
+   "quote": "Passivo de arrendamento 60.629 - 4.044 5.774 9.818 23.580 20.762 6.469 50.811",
+   "period_label": "Acima de 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "6.469"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  }
+ ]
+}

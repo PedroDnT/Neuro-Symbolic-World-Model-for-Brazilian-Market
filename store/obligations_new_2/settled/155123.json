@@ -1,0 +1,161 @@
+{
+ "id_doc": 155123,
+ "cd_cvm": 24902,
+ "company": "MITRE REALTY EMPREENDIMENTOS E PARTICIPAÇÕES S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "8e52ec40d6ad2ba0d6adbfd9f9d01b0c8126db1065830595e6e8359aa7c87b8e",
+ "B_sha256": "10bb8008d3fc3e49f8bafd13ecf1813c22827670b88cf18145c67fe806f6304a",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "found",
+  "acquisition_payable": "found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "stated_none",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "8067000"
+   ],
+   "page": 72,
+   "quote": "Passivos de arrendamento 3.599 4.468 - 8.067",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivos de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "8.067"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability",
+   "value": "8067000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "balance",
+    "260000"
+   ],
+   "page": 47,
+   "quote": "Coobrigação (Nota Explicativa n 4) - - 260 283",
+   "source": "table",
+   "kind": "receivables_sold",
+   "name_as_written": "Coobrigação",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "260"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "loan_note",
+   "value": "260000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "10947000"
+   ],
+   "page": 46,
+   "quote": "adquirindo 35% das quotas da SPE MTR-40 Administração de Bens Ltda, pelo montante de R$10.947. Tal montante será pago em 4 parcelas, sendo a primeira parcela paga em janeiro de 2026",
+   "source": "footnote",
+   "kind": "acquisition_payable",
+   "name_as_written": "parcelas a pagar",
+   "counterparty": "Lucio Empreendimentos e Participações Ltda",
+   "measure": "balance",
+   "amounts": [
+    "10.947"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability",
+   "value": "10947000",
+   "differs": {
+    "source": [
+     "footnote",
+     "text"
+    ]
+   }
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "31449000"
+   ],
+   "page": 53,
+   "quote": "Total 30.579 12.740 31.449 17.713",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Outros débitos com terceiros – SCPs",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "31.449"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability",
+   "value": "31449000"
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "125588000"
+   ],
+   "page": 54,
+   "quote": "Total 125.588 82.984",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Contas correntes de consórcios",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "125.588"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability",
+   "value": "125588000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "3599000"
+   ],
+   "page": 72,
+   "quote": "Passivos de arrendamento 3.599 4.468 - 8.067",
+   "period_label": "Menos de 1 \r\nano",
+   "value": "3599000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    12,
+    60,
+    "4468000"
+   ],
+   "page": 72,
+   "quote": "Passivos de arrendamento 3.599 4.468 - 8.067",
+   "period_label": "de 1 a 5 anos",
+   "value": "4468000"
+  }
+ ],
+ "decided": []
+}

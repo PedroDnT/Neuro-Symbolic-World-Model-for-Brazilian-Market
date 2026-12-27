@@ -1,0 +1,173 @@
+{
+ "id_doc": 154724,
+ "cd_cvm": 27090,
+ "company": "TIM BRASIL SERVIÇOS E PARTICIPAÇÕES S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "907082af264a2bd9d468ba174f2c4adc6df6652d27826380febb5da681c1011a",
+ "B_sha256": "f34dd8cfac6393e14293a259a380b2d7412e69785bf41a785abf5cb8ac0230e1",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "13764868000"
+   ],
+   "page": 38,
+   "quote": "Total 13.764.868 12.575.846",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "13.764.868"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "13764868000"
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "590646000"
+   ],
+   "page": 42,
+   "quote": "Saldo relativo a faturas incluídas nos Acordos – fornecedores pagos 590.646 428.609",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "operação de risco sacado",
+   "counterparty": "instituições financeiras",
+   "measure": "balance",
+   "amounts": [
+    "590.646"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "590646000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    null
+   ],
+   "page": 78,
+   "quote": "financeiras relacionadas a seguro garantias, aval e encargos",
+   "source": "footnote",
+   "kind": "bank_guarantee",
+   "name_as_written": "seguro garantias",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance",
+   "value": null,
+   "differs": {
+    "source": [
+     "footnote",
+     "text"
+    ]
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2026,
+    2026,
+    "3303623000"
+   ],
+   "page": 39,
+   "quote": "2026 80.402 316.388 47.043 1.386.393 336.472 553.926 582.999 3.303.623",
+   "period_label": "2026",
+   "value": "3303623000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2027,
+    2027,
+    "3134099000"
+   ],
+   "page": 39,
+   "quote": "2027 64.641 307.188 31.919 1.353.724 317.652 510.368 548.607 3.134.099",
+   "period_label": "2027",
+   "value": "3134099000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2028,
+    2028,
+    "2993484000"
+   ],
+   "page": 39,
+   "quote": "2028 64.641 307.188 24.203 1.305.258 286.969 491.641 513.584 2.993.484",
+   "period_label": "2028",
+   "value": "2993484000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2029,
+    2029,
+    "2600616000"
+   ],
+   "page": 39,
+   "quote": "2029 64.641 307.188 14.350 1.198.114 252.704 449.504 314.115 2.600.616",
+   "period_label": "2029",
+   "value": "2600616000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2030,
+    2030,
+    "2020721000"
+   ],
+   "page": 39,
+   "quote": "2030 64.641 307.188 5.615 987.892 214.759 382.304 58.322 2.020.721",
+   "period_label": "2030",
+   "value": "2020721000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2031,
+    null,
+    "8521713000"
+   ],
+   "page": 39,
+   "quote": "2031 em diante 171.124 1.417.540 4.652 3.945.934 1.318.551 1.663.912 ‐ 8.521.713",
+   "period_label": "2031 em diante",
+   "value": "8521713000"
+  }
+ ],
+ "decided": []
+}

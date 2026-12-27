@@ -1,0 +1,221 @@
+{
+ "reader": "B",
+ "id_doc": 155509,
+ "notes": [
+  "p16: the text says undiscounted, but the lease line adds to the recorded liability of 794.291, so it is carrying.",
+  "p37: the 1st column (total 1.082.928) is undiscounted and the last column adds to 794.291; the headings look shifted (the last one is called Fluxo inflacionado).",
+  "p37: the last column (166.931, 280.684, 185.112, 161.564) is a 2nd carrying schedule that disagrees with p16 (136.889 below 1 year); I kept p16 because it agrees with the current part on p36.",
+  "p37: the labels leave gaps (2 to 3 years and 4 to 5 years): '3 a 4 anos' starts at 24 months, where the period before it ends.",
+  "p37: left out because the check refuses it: lease maturity, undiscounted, label '>5 anos', amount 247.319 (thousand), quote '>5 anos 247.319 85.755 161.564', from 48 or 60 months with no end; the check gives label_months_mismatch because it does not read the sign '>' as an open period, so the undiscounted schedule given here is incomplete (total 1.082.928).",
+  "The mútuo of 27.000 with the subsidiary Dimesul is inside the group, so it is no item.",
+  "p47: the insurance is ordinary insurance of assets and p39 describes voluntary share buying for the share plan, so neither is an item."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 36,
+   "quote": "Saldo em 31 de dezembro 2025 790.309 3.982 794.291",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "794.291"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 16,
+   "quote": "Arrendamento mercantil 794.291 136.889 194.135 288.927 174.340",
+   "period_label": "Menos de um ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "136.889"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 16,
+   "quote": "Arrendamento mercantil 794.291 136.889 194.135 288.927 174.340",
+   "period_label": "De um a três anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 36,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "194.135"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 16,
+   "quote": "Arrendamento mercantil 794.291 136.889 194.135 288.927 174.340",
+   "period_label": "De três a cinco anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 36,
+   "to_months": 60,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "288.927"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 16,
+   "quote": "Arrendamento mercantil 794.291 136.889 194.135 288.927 174.340",
+   "period_label": "Mais de cinco anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "174.340"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 37,
+   "quote": "<1 ano 212.268 45.337 166.931",
+   "period_label": "<1 ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "212.268"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 37,
+   "quote": "1 a 2 anos 367.562 86.878 280.684",
+   "period_label": "1 a 2 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 24,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "367.562"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 37,
+   "quote": "3 a 4 anos 255.779 70.667 185.112",
+   "period_label": "3 a 4 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 24,
+   "to_months": 48,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "255.779"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ ]
+}

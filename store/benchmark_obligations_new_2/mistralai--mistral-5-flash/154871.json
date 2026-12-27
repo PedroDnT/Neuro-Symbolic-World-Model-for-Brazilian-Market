@@ -1,0 +1,546 @@
+{
+ "id_doc": 154871,
+ "company": "ISA ENERGIA BRASIL",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "d40b4890800db9b7b0bb998791104890ac886b88ef615263b1df2e0baaa9eac7",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T10:54:46+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "stated_none",
+      "page": 14,
+      "quote": "A Companhia, suas controladas e controladas em conjunto não se financiam por meio de transações “forfait”, “confirming”, “reverse factoring”, “payables finance”, “supplier finance program obligations”, “risco sacado” ou outros mecanismos de financiamento a fornecedores."
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 21,
+      "quote": "Total de arrendamento 54.424 35.568 55.636 37.509",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Total de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "55.636"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 53,
+      "quote": "ou, de forma subsidiária, a declaração de seu direito de recesso e determinação do pagamento do valor de reembolso de suas ações.",
+      "source": "text",
+      "kind": "share_repurchase",
+      "name_as_written": "direito de recesso e determinación do pagamento do valor de reembolso de suas ações",
+      "counterparty": "acionistas minoritários",
+      "measure": "balance",
+      "amounts": [],
+      "unit": "not_stated",
+      "unit_as_written": null,
+      "recorded": "not_stated"
+     },
+     {
+      "page": 20,
+      "quote": "IEMadeira 51% Banco da Amazônia Cédula de crédito bancária 207.771 Penhor de ações 105.963 10.01.2033",
+      "source": "table",
+      "kind": "third_party_guarantee",
+      "name_as_written": "IEMadeira",
+      "counterparty": "Banco da Amazônia",
+      "measure": "balance",
+      "amounts": [
+       "105.963"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 20,
+      "quote": "IEMadeira 51% BNDES FINEM e PSI 471.373 Penhor de ações 240.400 15.02.2030",
+      "source": "table",
+      "kind": "third_party_guarantee",
+      "name_as_written": "IEMadeira",
+      "counterparty": "BNDES",
+      "measure": "balance",
+      "amounts": [
+       "240.400"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 20,
+      "quote": "IEGaranhuns 51% BNDES FINEM e PSI 58.689 Penhor de ações 29.931 15.12.2028",
+      "source": "table",
+      "kind": "third_party_guarantee",
+      "name_as_written": "IEGaranhuns",
+      "counterparty": "BNDES",
+      "measure": "balance",
+      "amounts": [
+       "29.931"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 20,
+      "quote": "IEIvaí 50% Itaú Debêntures de infraestrutura 2.282.954 Penhor de Ações 1.141.477 15.12.2043",
+      "source": "table",
+      "kind": "third_party_guarantee",
+      "name_as_written": "IEIvaí",
+      "counterparty": "Itaú",
+      "measure": "balance",
+      "amounts": [
+       "1.141.477"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 87,
+      "quote": "Garantia judicial (f) 28/01/21 a 09/12/30 1.430.336 7.765",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia judicial (f)",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.430.336"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "R$ mil",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 85,
+      "quote": "Arrendamento 1.560 4.750 31.042 36.961 - 74.313",
+      "period_label": "Até 1 mês",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 1,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "1.560"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 85,
+      "quote": "Arrendamento 1.560 4.750 31.042 36.961 - 74.313",
+      "period_label": "De 1 a 3 meses",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 1,
+      "to_months": 3,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "4.750"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 85,
+      "quote": "Arrendamento 1.560 4.750 31.042 36.961 - 74.313",
+      "period_label": "De 3 meses a 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 3,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "31.042"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 85,
+      "quote": "Arrendamento 1.560 4.750 31.042 36.961 - 74.313",
+      "period_label": "De 1 a 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "36.961"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00803042856",
+   "cost_basis": "reported",
+   "input_tokens": 70486,
+   "output_tokens": 9128
+  },
+  {
+   "time": "2026-12-27T10:56:05+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "stated_none",
+      "page": 14,
+      "quote": "A Companhia, suas controladas e controladas em conjunto não se financiam por meio de transações “forfait”, “confirming”, “reverse factoring”, “payables finance”, “supplier finance program obligations”, “risco sacado” ou outros mecanismos de financiamento a fornecedores."
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 21,
+      "quote": "Total de arrendamento 54.424 35.568 55.636 37.509",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Total de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "55.636"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 53,
+      "quote": "ou, de forma subsidiária, a declaração de seu direito de recesso e determinação do pagamento do valor de reembolso de suas ações.",
+      "source": "text",
+      "kind": "share_repurchase",
+      "name_as_written": "direito de recesso e determinação do pagamento do valor de reembolso de suas ações",
+      "counterparty": "acionistas minoritários",
+      "measure": "balance",
+      "amounts": [],
+      "unit": "not_stated",
+      "unit_as_written": null,
+      "recorded": "other_liability"
+     },
+     {
+      "page": 20,
+      "quote": "IEMadeira 51% Banco da Amazônia Cédula de crédito bancária 207.771 Penhor de ações 105.963 10.01.2033",
+      "source": "table",
+      "kind": "third_party_guarantee",
+      "name_as_written": "IEMadeira",
+      "counterparty": "Banco da Amazônia",
+      "measure": "balance",
+      "amounts": [
+       "105.963"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 20,
+      "quote": "IEMadeira 51% BNDES FINEM e PSI 471.373 Penhor de ações 240.400 15.02.2030",
+      "source": "table",
+      "kind": "third_party_guarantee",
+      "name_as_written": "IEMadeira",
+      "counterparty": "BNDES",
+      "measure": "balance",
+      "amounts": [
+       "240.400"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 20,
+      "quote": "IEGaranhuns 51% BNDES FINEM e PSI 58.689 Penhor de ações 29.931 15.12.2028",
+      "source": "table",
+      "kind": "third_party_guarantee",
+      "name_as_written": "IEGaranhuns",
+      "counterparty": "BNDES",
+      "measure": "balance",
+      "amounts": [
+       "29.931"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 20,
+      "quote": "IEIvaí 50% Itaú Debêntures de infraestrutura 2.282.954 Penhor de Ações 1.141.477 15.12.2043",
+      "source": "table",
+      "kind": "third_party_guarantee",
+      "name_as_written": "IEIvaí",
+      "counterparty": "Itaú",
+      "measure": "balance",
+      "amounts": [
+       "1.141.477"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 87,
+      "quote": "Garantia judicial (f) 28/01/21 a 09/12/30 1.430.336 7.765",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia judicial (f)",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.430.336"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "R$ mil",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 51,
+      "quote": "Reserva Global de Reversão – RGR (ii) 4.210 6.691 13.447 6.691",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Reserva Global de Reversão – RGR (ii)",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "13.447"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 85,
+      "quote": "Arrendamento 1.560 4.750 31.042 36.961 - 74.313",
+      "period_label": "Até 1 mês",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 1,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "1.560"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 85,
+      "quote": "Arrendamento 1.560 4.750 31.042 36.961 - 74.313",
+      "period_label": "De 1 a 3 meses",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 1,
+      "to_months": 3,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "4.750"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 85,
+      "quote": "Arrendamento 1.560 4.750 31.042 36.961 - 74.313",
+      "period_label": "De 3 meses a 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 3,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "31.042"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 85,
+      "quote": "Arrendamento 1.560 4.750 31.042 36.961 - 74.313",
+      "period_label": "De 1 a 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "36.961"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 85,
+      "quote": "Arrendamento 1.560 4.750 31.042 36.961 - 74.313",
+      "period_label": "Mais de 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.0029336274",
+   "cost_basis": "reported",
+   "input_tokens": 70719,
+   "output_tokens": 9223
+  }
+ ]
+}

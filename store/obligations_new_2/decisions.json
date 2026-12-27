@@ -1,0 +1,354 @@
+{
+ "154871": [
+  {
+   "fact": [
+    "other",
+    "balance",
+    "13447000"
+   ],
+   "take": "leave_out",
+   "by": "page",
+   "reason": "A line of the regulatory charges. A part of it is an old debt with interest, and the page does not split it."
+  }
+ ],
+ "154609": [
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    null
+   ],
+   "take": "keep",
+   "by": "page",
+   "reason": "The amount of R$ 30.600 thousand is that of the charges in dispute."
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "30600000"
+   ],
+   "take": "accept_instead",
+   "by": "page",
+   "instead_of": [
+    [
+     "bank_guarantee",
+     "balance",
+     null
+    ]
+   ],
+   "reason": "The page says that the insurance covers the whole amount of the charges."
+  }
+ ],
+ "155548": [
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    1,
+    "561000"
+   ],
+   "take": "leave_out",
+   "by": "page",
+   "reason": "A 2nd schedule of the same basis. The schedule of the note on leases is in the key."
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    1,
+    3,
+    "1071000"
+   ],
+   "take": "leave_out",
+   "by": "page",
+   "reason": "A 2nd schedule of the same basis. The schedule of the note on leases is in the key."
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    3,
+    12,
+    "1231000"
+   ],
+   "take": "leave_out",
+   "by": "page",
+   "reason": "A 2nd schedule of the same basis. The schedule of the note on leases is in the key."
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    12,
+    60,
+    "8521000"
+   ],
+   "take": "leave_out",
+   "by": "page",
+   "reason": "A 2nd schedule of the same basis. The schedule of the note on leases is in the key."
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    60,
+    null,
+    "1729000"
+   ],
+   "take": "leave_out",
+   "by": "page",
+   "reason": "A 2nd schedule of the same basis. The schedule of the note on leases is in the key."
+  }
+ ],
+ "155566": [
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "9693000"
+   ],
+   "take": "keep",
+   "by": "page",
+   "reason": "A row \"Circulante\" is a period of 0 to 12 months (rule 23 of the instructions)."
+  }
+ ],
+ "155923": [
+  {
+   "fact": [
+    "other",
+    "balance",
+    "20536000"
+   ],
+   "take": "leave_out",
+   "by": "page",
+   "reason": "The page does not say what the non-current part holds. It can hold the balances of the 2 owners, which are in the key."
+  }
+ ],
+ "155530": [
+  {
+   "kind": "shareholder_loan",
+   "answer": "stated_none",
+   "by": "page",
+   "reason": "Page 34: the only loan from a related party was paid in January 2024."
+  }
+ ],
+ "155071": [
+  {
+   "fact": [
+    "share_financing",
+    "balance",
+    "1158000"
+   ],
+   "take": "keep",
+   "by": "page",
+   "reason": "An advance for a future capital increase that is a liability."
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "1695000"
+   ],
+   "take": "keep",
+   "by": "page",
+   "reason": "The current part. The other part of the total is in share_financing (rule 17 of the instructions)."
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "2853000"
+   ],
+   "take": "accept_instead",
+   "by": "page",
+   "instead_of": [
+    [
+     "other",
+     "balance",
+     "1695000"
+    ]
+   ],
+   "reason": "The total of the page, with the advance for a future capital increase."
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    null
+   ],
+   "take": "keep",
+   "by": "page",
+   "reason": "Insurance policies for lawsuits, with no amount."
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    60,
+    null,
+    "420286000"
+   ],
+   "take": "add",
+   "by": "page",
+   "page": 44,
+   "quote": "Mais de 5 anos 8.346 420.286",
+   "reason": "Both readers saw it. They left it out because the check refuses it: the row before it is the year 2031, so they started the period at 72 months, and the label gives 60. Page 61 prints the same amount below \"> de 5 anos\"."
+  }
+ ],
+ "155564": [
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "9818000"
+   ],
+   "take": "accept_instead",
+   "by": "page",
+   "instead_of": [
+    [
+     "lease_maturity",
+     "carrying",
+     "relative",
+     0,
+     3,
+     "4044000"
+    ],
+    [
+     "lease_maturity",
+     "carrying",
+     "relative",
+     3,
+     12,
+     "5774000"
+    ]
+   ],
+   "reason": "The sum of the 2 periods in days."
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    3,
+    "4044000"
+   ],
+   "take": "add",
+   "by": "page",
+   "page": 86,
+   "quote": "Passivo de arrendamento 60.629 - 4.044 5.774 9.818 23.580 20.762 6.469 50.811",
+   "reason": "Both readers saw it. They left it out because the check refuses it: it does not read a label in days (\"Menos de 90 dias\", \"Mais de 90 dias\")."
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    3,
+    12,
+    "5774000"
+   ],
+   "take": "add",
+   "by": "page",
+   "page": 86,
+   "quote": "Passivo de arrendamento 60.629 - 4.044 5.774 9.818 23.580 20.762 6.469 50.811",
+   "reason": "Both readers saw it. They left it out because the check refuses it: it does not read a label in days (\"Menos de 90 dias\", \"Mais de 90 dias\")."
+  }
+ ],
+ "155591": [
+  {
+   "fact": [
+    "share_financing",
+    "balance",
+    null
+   ],
+   "take": "keep",
+   "by": "owner",
+   "reason": "Preferred shares that the company can redeem. They are in equity, the company has no duty to redeem them, and the page prints no amount."
+  }
+ ],
+ "156022": [
+  {
+   "fact": [
+    "other",
+    "balance",
+    "4880000"
+   ],
+   "take": "leave_out",
+   "by": "page",
+   "reason": "Dividends are never an item (rule 17 of the instructions)."
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    48,
+    null,
+    "6312000"
+   ],
+   "take": "keep",
+   "by": "page",
+   "reason": "The label is \"Acima de 4 anos\"."
+  }
+ ],
+ "155509": [
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    60,
+    null,
+    "247319000"
+   ],
+   "take": "add",
+   "by": "page",
+   "page": 37,
+   "quote": ">5 anos 247.319 85.755 161.564",
+   "reason": "Both readers saw it. They left it out because the check refuses it: it does not read the sign \">\" as a period with no end."
+  }
+ ],
+ "155317": [
+  {
+   "fact": [
+    "share_repurchase",
+    "balance",
+    "1"
+   ],
+   "take": "add",
+   "by": "page",
+   "page": 6,
+   "quote": "a) Opção de Venda: a KMP poderá vender à Randoncorp a totalidade de suas ações pelo valor de R$ 1,00",
+   "reason": "Both readers saw it. They left it out because the check refuses it: it takes thousands for the unit, and the price is 1 real."
+  }
+ ],
+ "155314": [
+  {
+   "fact": [
+    "receivables_sold",
+    "term_days",
+    "47"
+   ],
+   "take": "add",
+   "by": "page",
+   "page": 10,
+   "quote": "O prazo médio de recebimento das contas a receber de clientes é de 37 dias na controladora\r\ne 47 no consolidado em 31 de dezembro de 2025",
+   "reason": "Both readers saw it. They left it out because the check refuses it: the page prints the word \"dias\" only after the number of the parent company."
+  }
+ ]
+}

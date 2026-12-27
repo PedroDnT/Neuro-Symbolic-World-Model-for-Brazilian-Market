@@ -1,0 +1,288 @@
+{
+ "id_doc": 158625,
+ "cd_cvm": 25542,
+ "company": "CVLB BRASIL S.A EM RECUPERAÇÃO JUDICAL",
+ "reference_date": "2025-12-31",
+ "A_sha256": "ab713ffeb0d09113d2988cfcd0d049bf1682e128e2f58e0a5f032b170fdbb609",
+ "B_sha256": "a668f2866f3c0590d5f1789677b41f91403871556992d4c3dd5b0470b9748888",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "562081000"
+   ],
+   "page": 35,
+   "quote": "Em 31 de Dezembro de 2025 123.853 438.228 562.081",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "arrendamentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "562.081"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability",
+   "value": "562081000"
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "74846000"
+   ],
+   "page": 29,
+   "quote": "Mercado interno (a) 47.995 68.514 74.846 120.175",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "obrigações com compra de mercadorias (risco sacado)",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "74.846"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability",
+   "value": "74846000"
+  },
+  {
+   "fact": [
+    "shareholder_loan",
+    "balance",
+    "17919000"
+   ],
+   "page": 48,
+   "quote": "Polo Capital Fundo de Investimento (d) 17.919",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Notas Comerciais Escriturais",
+   "counterparty": "Polo Capital Fundo de Investimento",
+   "measure": "balance",
+   "amounts": [
+    "17.919"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "loan_note",
+   "value": "17919000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "31141000"
+   ],
+   "page": 30,
+   "quote": "A Companhia celebrou o 4° aditamento ao Contrato de Fiança firmado com o Banco BTG Pactual S.A., \nmantendo como garantias a cessão de 30% dos recebíveis provenientes de operações com cartões de crédito \n(NE 6) e 70% do estoque de produtos (NE 7), relativos ao montante de R$ 31.141.",
+   "source": "footnote",
+   "kind": "bank_guarantee",
+   "name_as_written": "Contrato de Fiança",
+   "counterparty": "Banco BTG Pactual S.A.",
+   "measure": "balance",
+   "amounts": [
+    "31.141"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance",
+   "value": "31141000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "123853000"
+   ],
+   "page": 35,
+   "quote": "Em 31 de Dezembro de 2025 123.853 438.228 562.081",
+   "period_label": "Circulante",
+   "value": "123853000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2027,
+    2027,
+    "164184000"
+   ],
+   "page": 35,
+   "quote": "2027 112.216 164.184",
+   "period_label": "2027",
+   "value": "164184000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2028,
+    2028,
+    "129561000"
+   ],
+   "page": 35,
+   "quote": "2028 92.072 129.561",
+   "period_label": "2028",
+   "value": "129561000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2029,
+    2029,
+    "111966000"
+   ],
+   "page": 35,
+   "quote": "2029 86.106 111.966",
+   "period_label": "2029",
+   "value": "111966000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2030,
+    2030,
+    "71439000"
+   ],
+   "page": 35,
+   "quote": "2030 51.774 71.439",
+   "period_label": "2030",
+   "value": "71439000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2031,
+    2031,
+    "36929000"
+   ],
+   "page": 35,
+   "quote": "2031 20.879 36.929",
+   "period_label": "2031",
+   "value": "36929000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2032,
+    2042,
+    "32513000"
+   ],
+   "page": 35,
+   "quote": "2032 a 2042 21.954 32.513",
+   "period_label": "2032 a 2042",
+   "value": "32513000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    0,
+    3,
+    "43986000"
+   ],
+   "page": 52,
+   "quote": "Passivo de arrendamento 16 (729.306) (43.986) (43.976) (94.122) (164.387) (313.290) (69.545)",
+   "period_label": "Menos de 3 meses",
+   "value": "43986000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    3,
+    6,
+    "43976000"
+   ],
+   "page": 52,
+   "quote": "Passivo de arrendamento 16 (729.306) (43.986) (43.976) (94.122) (164.387) (313.290) (69.545)",
+   "period_label": "Entre 3 e 6 meses",
+   "value": "43976000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    6,
+    12,
+    "94122000"
+   ],
+   "page": 52,
+   "quote": "Passivo de arrendamento 16 (729.306) (43.986) (43.976) (94.122) (164.387) (313.290) (69.545)",
+   "period_label": "Entre 6 e 12 meses",
+   "value": "94122000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    12,
+    24,
+    "164387000"
+   ],
+   "page": 52,
+   "quote": "Passivo de arrendamento 16 (729.306) (43.986) (43.976) (94.122) (164.387) (313.290) (69.545)",
+   "period_label": "Entre 1 e 2 anos",
+   "value": "164387000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    24,
+    60,
+    "313290000"
+   ],
+   "page": 52,
+   "quote": "Passivo de arrendamento 16 (729.306) (43.986) (43.976) (94.122) (164.387) (313.290) (69.545)",
+   "period_label": "Entre 2 e 5 anos",
+   "value": "313290000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    60,
+    null,
+    "69545000"
+   ],
+   "page": 52,
+   "quote": "Passivo de arrendamento 16 (729.306) (43.986) (43.976) (94.122) (164.387) (313.290) (69.545)",
+   "period_label": "Mais de 5 anos",
+   "value": "69545000"
+  }
+ ],
+ "decided": []
+}

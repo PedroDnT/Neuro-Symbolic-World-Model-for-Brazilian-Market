@@ -1,0 +1,326 @@
+{
+ "reader": "A",
+ "id_doc": 155071,
+ "notes": [
+  "Page 48: the related-party liabilities total 2.853; I split it into the current part 1.695 (other) and the advance for future capital increase 1.158 (share_financing), because the 2 parts are different kinds and add up to that total.",
+  "Page 48: the 1.158 of 'Adiantamento para futuro aumento de capital' is a non-current liability and the page does not say who paid it or whether shares are certain, so share_financing fits with doubt.",
+  "Page 46 says that balances with related parties are for cash needs and bear no interest, and that some transactions are commercial, so a part of the 1.695 can be commercial and not financing.",
+  "Page 24: the instalments of Asteroide are open at 31/12/2025 because they fall due from 31 January 2026; no page prints their balance at that date or a correction of the amounts.",
+  "Page 25: the price of Rota Park is R$4.294, of which R$2.000 was paid in cash at the purchase; the remaining amount (kind acquisition_payable) is not printed and the page does not say if it is still open, so there is no item.",
+  "Pages 53 and 63 name 'contas a pagar por aquisição de investimentos' without a balance.",
+  "Page 49: the Carta Fiança of BTG Pactual (R$28.577) guarantees a loan of the subsidiary EWS; the page prints R$ without 'mil', and I used thousands, the unit of the filing.",
+  "Page 51: the company has 'apólices de seguro garantia' for lawsuits, without any amount, so that item has empty amounts.",
+  "Page 44: the check refuses the last lease period (kind lease, undiscounted, consolidated amount 420.286, label 'Mais de 5 anos', quote 'Mais de 5 anos 8.346 420.286') because I start it at 72 months: it comes after the year 2031, but the check wants the 60 months of the label (label_months_mismatch), so I left it out.",
+  "Page 61: the liquidity table prints the leases again (85.729, 480.913 and 420.286, total 986.928); these repeat the current part, the sum of 2027 to 2031 and the last period of page 44, so I gave only page 44.",
+  "Page 61 calls the 85.729 of 1 to 12 months undiscounted, but page 44 shows that it is the current part of the discounted liability, so I marked it carrying.",
+  "Page 45: the obligations with the granting authority (383.141) are concessions payable and are left out.",
+  "Page 23: the 47.553 of receivables 'cedidos como garantia' are pledged for loans, not sold."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 44,
+   "quote": "Saldo em 31 de dezembro de 2025 42.885 423.234",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "423.234"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em R$ mil",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 24,
+   "quote": "(ii) R$423 mil até 31 de janeiro de 2026",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "preço de aquisição",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "423"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "mil",
+   "recorded": "not_stated"
+  },
+  {
+   "page": 24,
+   "quote": "R$507 mil até 31 de janeiro de 2027",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "preço de aquisição",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "507"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "mil",
+   "recorded": "not_stated"
+  },
+  {
+   "page": 24,
+   "quote": "(iv) R$507 mil até 31 de janeiro de 2028",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "preço de aquisição",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "507"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "mil",
+   "recorded": "not_stated"
+  },
+  {
+   "page": 24,
+   "quote": "O montante remanescente de R$494 mil será \nliquidado em três parcelas anuais a partir de 31 de janeiro de 2026",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "montante remanescente",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "494"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "mil",
+   "recorded": "not_stated"
+  },
+  {
+   "page": 48,
+   "quote": "Adiantamento para futuro aumento de capital - - 1.158 574",
+   "source": "table",
+   "kind": "share_financing",
+   "name_as_written": "Adiantamento para futuro aumento de capital",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.158"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em R$ mil",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 48,
+   "quote": "Passivo circulante 2.164 6.236 1.695 1.585",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Partes relacionadas - passivo",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.695"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em R$ mil",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 49,
+   "quote": "A Carta Fiança possui vencimento em 24 de junho de 2026 e abrange o montante de R$28.577.",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "Carta Fiança",
+   "counterparty": "BTG Pactual",
+   "measure": "balance",
+   "amounts": [
+    "28.577"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em R$ mil",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 51,
+   "quote": "Além de depósitos, a Companhia possui apólices de seguro garantia para alguns processos judiciais.",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "apólices de seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": null,
+   "unit_as_written": null,
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 44,
+   "quote": "Circulante 15.467 85.729",
+   "period_label": "Circulante",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "85.729"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em R$ mil"
+  },
+  {
+   "page": 44,
+   "quote": "2027 15.469 120.111",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "120.111"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em R$ mil"
+  },
+  {
+   "page": 44,
+   "quote": "2028 11.776 111.796",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "111.796"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em R$ mil"
+  },
+  {
+   "page": 44,
+   "quote": "2029 8.176 100.652",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "100.652"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em R$ mil"
+  },
+  {
+   "page": 44,
+   "quote": "2030 4.738 75.368",
+   "period_label": "2030",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": false,
+   "last_year": "2030",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "75.368"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em R$ mil"
+  },
+  {
+   "page": 44,
+   "quote": "2031 4.337 72.986",
+   "period_label": "2031",
+   "period_basis": "calendar",
+   "first_year": "2031",
+   "starts_after_first_year": false,
+   "last_year": "2031",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "72.986"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em R$ mil"
+  }
+ ]
+}

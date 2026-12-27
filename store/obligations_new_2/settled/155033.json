@@ -1,0 +1,113 @@
+{
+ "id_doc": 155033,
+ "cd_cvm": 11762,
+ "company": "VULCABRAS S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "fbe122dafa5a23d5ed4a9b5a947b62df174c5e26ae0de0115927549b411510ce",
+ "B_sha256": "a6ea1da0df83ee7e47d0a0ed9159f5b6397cdd1d58c391b26c4ff4b91f5a056f",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "38430000"
+   ],
+   "page": 51,
+   "quote": "Saldo final 38.430 30.288",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "38.430"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "38430000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2026,
+    2026,
+    "9769000"
+   ],
+   "page": 51,
+   "quote": "Circulante 9.769 7.855",
+   "period_label": "Circulante",
+   "value": "9769000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2027,
+    2027,
+    "7801000"
+   ],
+   "page": 51,
+   "quote": "2027 7.801 27% 4.265 19%",
+   "period_label": "2027",
+   "value": "7801000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2028,
+    2028,
+    "7093000"
+   ],
+   "page": 51,
+   "quote": "2028 7.093 25% 3.888 17%",
+   "period_label": "2028",
+   "value": "7093000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2029,
+    2029,
+    "7475000"
+   ],
+   "page": 51,
+   "quote": "2029 7.475 26% 4.522 20%",
+   "period_label": "2029",
+   "value": "7475000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2030,
+    2030,
+    "6292000"
+   ],
+   "page": 51,
+   "quote": "2030 6.292 22% 3.830 17%",
+   "period_label": "2030",
+   "value": "6292000"
+  }
+ ],
+ "decided": []
+}
