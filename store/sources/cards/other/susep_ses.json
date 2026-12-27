@@ -1,0 +1,58 @@
+{
+ "id": "susep_ses",
+ "name": "SUSEP: estatísticas das seguradoras (SES)",
+ "group": "other",
+ "covers": [
+  "other:sector_regulators"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the insurer",
+   "printed": true,
+   "fill_rate": null,
+   "basis": "not checked: SILO-BZ notes a company code (coenti) in 2 tables"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "Not counted"
+ },
+ "access": {
+  "status": "open",
+  "note": "www2.susep.gov.br answered HTTP 500 on 2026-12-27; no refusal."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "planned",
+  "tables": [],
+  "pointer": "docs/planning/OPEN_ITEMS.md:868: listed under the federal sources, each is a decision of the owner; docs/reference/research/pension-plan-data.md:55-56 describes some tables"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: the site answered with an error. It is on the list of federal sources of SILO-BZ.",
+ "question": "Como estão a sinistralidade e as reservas das seguradoras fechadas?",
+ "feeds": {
+  "entities": [
+   "company",
+   "document"
+  ],
+  "relations": []
+ },
+ "value": {
+  "score": 2,
+  "reason": "Monthly accounts of insurers, also of the closed ones."
+ },
+ "effort": {
+  "score": 2,
+  "reason": "Many tables with their own codes."
+ }
+}

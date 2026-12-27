@@ -1,0 +1,105 @@
+{
+ "id": "aneel_ownership",
+ "name": "ANEEL: composição societária dos agentes do setor elétrico (Polímero)",
+ "group": "other",
+ "covers": [
+  "other:sector_regulators"
+ ],
+ "facts": [
+  {
+   "fact": "shareholder",
+   "quote": "IBERDROLA ENERGIA S.A.",
+   "column": "NomRazaoSocialSocio",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/cb79864b-0cfd-475a-8b7a-f8f23d86cf31/resource/958af64f-863b-4557-a404-5729c4a06a09/download/composicao-societaria-polimero.parquet",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "shareholder",
+   "quote": "82.01",
+   "column": "PctParticipacaoNivelAcima",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/cb79864b-0cfd-475a-8b7a-f8f23d86cf31/resource/958af64f-863b-4557-a404-5729c4a06a09/download/composicao-societaria-polimero.parquet",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "subsidiary",
+   "quote": "NEOENERGIA S.A.",
+   "column": "NomRazSocPaiCadeiaSocietaria",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/cb79864b-0cfd-475a-8b7a-f8f23d86cf31/resource/958af64f-863b-4557-a404-5729c4a06a09/download/composicao-societaria-polimero.parquet",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the shareholder, when it is a company",
+   "printed": true,
+   "fill_rate": 0.7345,
+   "basis": "25,353 of the 34,515 rows of companies in the 3rd quarter of 2026"
+  },
+  {
+   "key": "cnpj",
+   "of": "any shareholder",
+   "printed": true,
+   "fill_rate": 0.4066,
+   "basis": "25,353 of the 62,346 rows of the 3rd quarter of 2026; the number of a person is masked"
+  }
+ ],
+ "format": [
+  "csv",
+  "pdf"
+ ],
+ "documents": {
+  "count": 1173901,
+  "basis": "rows of the file of 2026-10-27, quarters from 2018 to 2026; 2,953 companies at the top of a chain in the 3rd quarter of 2026"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login and no key. The files are renewed often."
+ },
+ "terms": {
+  "read": true,
+  "quote": "Open Data Commons Open Database License (ODbL)",
+  "url": "https://dadosabertos.aneel.gov.br/api/3/action/package_show?id=composicao-societaria-polimero"
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Not found: searched docs/reference/DATA_INVENTORY.md, docs/planning/OPEN_ITEMS.md:857-868, src/ and docs/reference/research/ of SILO-BZ. cia_fre tables and credit_entity_graph have shareholders from other sources"
+ },
+ "opened": [
+  {
+   "url": "https://dadosabertos.aneel.gov.br/dataset/cb79864b-0cfd-475a-8b7a-f8f23d86cf31/resource/958af64f-863b-4557-a404-5729c4a06a09/download/composicao-societaria-polimero.parquet",
+   "layout": "1 row for each shareholder of each level of the chain, by quarter; Parquet",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://dadosabertos.aneel.gov.br/dataset/cb79864b-0cfd-475a-8b7a-f8f23d86cf31/resource/3e48fa49-8dcb-44aa-9a7c-7673fff1c74b/download/dm-composicao-societaria-polimero.pdf",
+   "layout": "Dictionary of the fields, 4 pages",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "It links closed issuers of the power sector to their groups by CNPJ, each quarter since 2018.",
+ "question": "Quem controla cada empresa de energia, incluindo as SPEs fechadas que emitem debêntures?",
+ "feeds": {
+  "entities": [
+   "company",
+   "share"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "controls",
+    "object": "company"
+   }
+  ]
+ },
+ "value": {
+  "score": 3,
+  "reason": "The full chain of owners with the stake, also for the closed companies that own plants and lines and issue debentures."
+ },
+ "effort": {
+  "score": 2,
+  "reason": "1 file of 1.2 million rows; in the Parquet file a CNPJ is a number and lost its zeros at the left, so read the CSV; the rows of persons have to be dropped."
+ }
+}

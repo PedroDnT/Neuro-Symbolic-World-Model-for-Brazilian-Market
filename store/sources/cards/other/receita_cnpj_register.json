@@ -1,0 +1,57 @@
+{
+ "id": "receita_cnpj_register",
+ "name": "Receita Federal: cadastro CNPJ (empresas, estabelecimentos, CNAE)",
+ "group": "other",
+ "covers": [
+  "other:sector_regulators"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company",
+   "printed": true,
+   "fill_rate": null,
+   "basis": "it is the register of the key; the file was not opened here"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": 37,
+  "basis": "docs/reference/research/quantilica_sources_and_efficiency.md:37: files each month"
+ },
+ "access": {
+  "status": "open",
+  "note": "arquivos.receitafederal.gov.br answered with a page that needs a browser; no file was asked for."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "planned",
+  "tables": [],
+  "pointer": "docs/planning/OPEN_ITEMS.md:867: listed under the federal sources, each is a decision of the owner"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: too large for this probe. It is on the list of federal sources of SILO-BZ.",
+ "question": "Que empresa é este CNPJ, de que setor, e está ativa?",
+ "feeds": {
+  "entities": [
+   "company"
+  ],
+  "relations": []
+ },
+ "value": {
+  "score": 3,
+  "reason": "The base of the ontology: name, group, sector and state of each CNPJ."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "About 1.2 GB packed a month (docs/planning/OPEN_ITEMS.md:136); it does not fit the present database."
+ }
+}

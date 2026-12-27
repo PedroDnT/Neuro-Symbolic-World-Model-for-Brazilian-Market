@@ -1,0 +1,64 @@
+{
+ "id": "antaq_open_data",
+ "name": "ANTAQ: multas, processos julgados e outorgas portuárias",
+ "group": "other",
+ "covers": [
+  "other:sector_regulators"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company",
+   "printed": true,
+   "fill_rate": null,
+   "basis": "not checked"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "Not counted. A notice of ANTAQ of 2026, seen in a search index, names 18 open data bases"
+ },
+ "access": {
+  "status": "open",
+  "note": "Not asked for in this session; no refusal is known."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Not found: searched docs/reference/DATA_INVENTORY.md, docs/planning/OPEN_ITEMS.md:857-868, src/ and docs/reference/research/ of SILO-BZ"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: known only from a search index (bases \"Gestão de Multas\", \"Processos Sancionadores Julgados\", \"Painel de Outorgas da Navegação\").",
+ "question": "Quais operadores portuários têm outorga perto do fim ou multas?",
+ "feeds": {
+  "entities": [
+   "company",
+   "lawsuit"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "sued_in",
+    "object": "lawsuit"
+   }
+  ]
+ },
+ "value": {
+  "score": 1,
+  "reason": "Port operators; few issuers."
+ },
+ "effort": {
+  "score": 2,
+  "reason": "Not known; panels are named beside files."
+ }
+}

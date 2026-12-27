@@ -1,0 +1,104 @@
+{
+ "id": "sec_xbrl_facts",
+ "name": "Fatos XBRL da SEC (companyfacts)",
+ "group": "other",
+ "covers": [
+  "other:sec_20f"
+ ],
+ "facts": [
+  {
+   "fact": "annual_report",
+   "quote": "20-F",
+   "column": "form",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001119639.json",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "annual_report",
+   "quote": "20-F",
+   "column": "form",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000917851.json",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "share_capital",
+   "quote": "EntityCommonStockSharesOutstanding",
+   "column": "dei",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001119639.json",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cik",
+   "of": "the filer",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "2 of the 2 files that were opened"
+  },
+  {
+   "key": "cnpj",
+   "of": "the filer",
+   "printed": false,
+   "fill_rate": 0.0,
+   "basis": "not printed: a table CIK to CNPJ has to be made by hand"
+  }
+ ],
+ "format": [
+  "json"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "Not counted. 1 file for each filer; the file of Petrobras has 397 IFRS and 266 US GAAP concepts"
+ },
+ "access": {
+  "status": "open",
+  "note": "data.sec.gov answered a plain client with a generic name. www.sec.gov answered 403 to a plain client (\"Automated access to our sites must comply with SEC.gov's Privacy and Security Policy\"), and the policy page was refused too, so the terms were not read. No contact address was sent."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Not found: searched docs/reference/DATA_INVENTORY.md, docs/planning/OPEN_ITEMS.md:857-868, src/ and docs/reference/research/ of SILO-BZ"
+ },
+ "opened": [
+  {
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001119639.json",
+   "layout": "Petrobras: concept, unit, then a list with end, val, accn, fy, fp, form and filed",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000917851.json",
+   "layout": "Vale: the same layout",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "An open table with the date of each filing, so a restatement can be seen; the last data of both companies is the 20-F of 2025.",
+ "question": "O que a companhia informou à SEC em dólares difere do que informou à CVM em reais, e quando mudou?",
+ "feeds": {
+  "entities": [
+   "issuer",
+   "document"
+  ],
+  "relations": [
+   {
+    "subject": "document",
+    "relation": "restates",
+    "object": "document"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "Statements in dollars as filed with the SEC, with the filing number; mostly the same statements that the open data of CVM has in reais."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "1 JSON file for each company, with the concept, the period, the value and the filing."
+ }
+}

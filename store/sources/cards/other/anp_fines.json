@@ -1,0 +1,86 @@
+{
+ "id": "anp_fines",
+ "name": "ANP: multas aplicadas",
+ "group": "other",
+ "covers": [
+  "other:sector_regulators"
+ ],
+ "facts": [
+  {
+   "fact": "lawsuit",
+   "quote": "693450,00",
+   "column": "Valor da Multa",
+   "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/mav/multas-aplicadas-2024.csv/@@download/file",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "lawsuit",
+   "quote": "Aguardando análise de recurso",
+   "column": "Status Processo",
+   "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/mav/multas-aplicadas-2024.csv/@@download/file",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the punished company",
+   "printed": true,
+   "fill_rate": 0.9967,
+   "basis": "2,994 of 3,004 rows of the file of 2024; the other 10 have the CPF of a person and must be dropped"
+  }
+ ],
+ "format": [
+  "csv",
+  "xlsx"
+ ],
+ "documents": {
+  "count": 3004,
+  "basis": "rows of the file of the fines due in 2024; the page has files from 2016 to 2025"
+ },
+ "access": {
+  "status": "open",
+  "note": "Files on gov.br without login. The status is a picture of the day of the extraction, once a year."
+ },
+ "terms": {
+  "read": true,
+  "quote": "Todo o conteúdo deste site está publicado sob a licença Creative Commons Atribuição-SemDerivações 3.0 Não Adaptada",
+  "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/multas-aplicadas-com-vencimento-a-partir-de-2016"
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "docs/reference/research/quantilica_sources_and_efficiency.md:43 names ANP for production and prices only, as context"
+ },
+ "opened": [
+  {
+   "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/mav/multas-aplicadas-2024.csv/@@download/file",
+   "layout": "1 row for each fine: status, process, CNPJ, name, due date, value, paid value",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "An open table with the CNPJ, the value and the state of the process.",
+ "question": "Quais petroleiras têm multas altas em recurso na ANP?",
+ "feeds": {
+  "entities": [
+   "company",
+   "lawsuit"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "sued_in",
+    "object": "lawsuit"
+   }
+  ]
+ },
+ "value": {
+  "score": 1,
+  "reason": "Most rows are fuel stations; a few are oil companies."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "1 CSV for each year, with title lines before the header."
+ }
+}

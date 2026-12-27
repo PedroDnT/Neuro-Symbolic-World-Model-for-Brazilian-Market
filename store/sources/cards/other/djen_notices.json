@@ -1,0 +1,74 @@
+{
+ "id": "djen_notices",
+ "name": "CNJ DJEN: publicações judiciais",
+ "group": "other",
+ "covers": [
+  "other:courts"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "process_number",
+   "of": "the lawsuit",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "src/store/schema.sql:4097-4108: required, 20 digits"
+  },
+  {
+   "key": "cnpj",
+   "of": "a company that the text names",
+   "printed": true,
+   "fill_rate": null,
+   "basis": "a match with a watch list, without a role"
+  }
+ ],
+ "format": [
+  "json"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "Not counted"
+ },
+ "access": {
+  "status": "blocked",
+  "note": "SILO-BZ notes that the service refuses requests from outside Brazil, and uses a relay in São Paulo. It was not asked here."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "read",
+  "tables": [
+   "legal_djen_notice",
+   "rj_case"
+  ],
+  "pointer": "docs/agents/dataset-notes.md:323-348: a watch list in 5 courts, and the discovery of judicial reorganisations"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "SILO-BZ already reads it for a watch list.",
+ "question": "Que publicações judiciais citam o emissor hoje?",
+ "feeds": {
+  "entities": [
+   "company",
+   "lawsuit"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "sued_in",
+    "object": "lawsuit"
+   }
+  ]
+ },
+ "value": {
+  "score": 3,
+  "reason": "New lawsuits and reorganisations on the day."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "It needs a Brazilian address."
+ }
+}

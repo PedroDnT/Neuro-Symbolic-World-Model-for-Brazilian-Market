@@ -1,0 +1,157 @@
+{
+ "id": "trustee_sites",
+ "name": "Sites dos agentes fiduciários (relatórios de emissores fechados, CRI, CRA e notas comerciais)",
+ "group": "other",
+ "covers": [
+  "other:trustees"
+ ],
+ "facts": [
+  {
+   "fact": "outstanding_amount",
+   "quote": "R$ 54.066.790,87146 em 31 de dezembro de 2025",
+   "page": 4,
+   "url": "https://oslodtvm.com/wp-content/uploads/2025/06/2025_RELATORIO-ANUAL_NOTA-COMERCIAL_VORTX-SERVICOS-FIDUCIARIOS-LTDA.-_1E_1S.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "payment_event",
+   "quote": "R$ 4.500.955,18746 realizado ao longo de 2025",
+   "page": 4,
+   "url": "https://oslodtvm.com/wp-content/uploads/2025/06/2025_RELATORIO-ANUAL_NOTA-COMERCIAL_VORTX-SERVICOS-FIDUCIARIOS-LTDA.-_1E_1S.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "outstanding_amount",
+   "quote": "R$ 5.105.708,19152 em 31 de dezembro de 2025",
+   "page": 4,
+   "url": "https://oslodtvm.com/wp-content/uploads/2024/11/2025_RELATORIO-ANUAL_CRA_GAIA-IMPACTO-SECURITIZADORA_CONEXSUS_34E_1S-2S-3S-4S-vFINAL.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "debt_terms",
+   "quote": "IPCA + 10%",
+   "page": 3,
+   "url": "https://hfsaneamento.com.br/wp-content/uploads/2026/04/RA_2025_DEB_HIDRO_FORTE_1E_1S_E_2S.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "outstanding_amount",
+   "quote": "R$97.337.282,88",
+   "page": 5,
+   "url": "https://hfsaneamento.com.br/wp-content/uploads/2026/04/RA_2025_DEB_HIDRO_FORTE_1E_1S_E_2S.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "offer",
+   "quote": "Res CVM 160",
+   "page": 3,
+   "url": "https://hfsaneamento.com.br/wp-content/uploads/2026/04/RA_2025_DEB_HIDRO_FORTE_1E_1S_E_2S.pdf",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "asset_code",
+   "of": "the security",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "3 of the 3 reports that were opened print it"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer",
+   "printed": true,
+   "fill_rate": 0.33,
+   "basis": "1 of the 3 reports that were opened (the layout of Vórtx)"
+  },
+  {
+   "key": "isin",
+   "of": "the security",
+   "printed": true,
+   "fill_rate": 0.33,
+   "basis": "1 of the 3 reports that were opened (the layout of Vórtx)"
+  }
+ ],
+ "format": [
+  "pdf",
+  "html"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "Not counted. The page of Oslo alone has 177 links to PDF files"
+ },
+ "access": {
+  "status": "open",
+  "note": "oslodtvm.com, pentagonotrustee.com.br and vortx.com.br answered a plain client; the lists of Pentágono and Vórtx are filled by a script and were not read. fiduciario.com.br (Trustee DTVM) refused with 403. Oliveira Trust refused with 403 in an earlier probe of the same day. No sentence on automated access was found on the home page of Pentágono or on the page of Oslo: not found is not allowed."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "docs/reference/research/issue-document-sites.md:30-58 lists the sites; no fetcher and no table reads them. The register cia_event has only the reports that listed companies send to CVM"
+ },
+ "opened": [
+  {
+   "url": "https://oslodtvm.com/wp-content/uploads/2025/06/2025_RELATORIO-ANUAL_NOTA-COMERCIAL_VORTX-SERVICOS-FIDUCIARIOS-LTDA.-_1E_1S.pdf",
+   "layout": "Oslo, commercial note: the 12 items of art. 15 as headings, 5 pages, text layer with lost accents",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://oslodtvm.com/wp-content/uploads/2024/11/2025_RELATORIO-ANUAL_CRA_GAIA-IMPACTO-SECURITIZADORA_CONEXSUS_34E_1S-2S-3S-4S-vFINAL.pdf",
+   "layout": "Oslo, agribusiness certificate with 4 series: the same headings, 1 payment table for each series",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://hfsaneamento.com.br/wp-content/uploads/2026/04/RA_2025_DEB_HIDRO_FORTE_1E_1S_E_2S.pdf",
+   "layout": "Vórtx, debenture of a closed sanitation company, copy on the site of the issuer: field and value, 12 pages",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "It is the only public document found for closed issuers. The measured covenant is often not there: Vórtx points to another tab of its site and Oslo gives only a sentence.",
+ "question": "Qual é o saldo devedor e a garantia dos papéis de emissores fechados que os fundos têm em carteira?",
+ "feeds": {
+  "entities": [
+   "issuer",
+   "debenture",
+   "certificate",
+   "trustee",
+   "guarantee",
+   "document"
+  ],
+  "relations": [
+   {
+    "subject": "trustee",
+    "relation": "represents_holders_of",
+    "object": "debenture"
+   },
+   {
+    "subject": "trustee",
+    "relation": "represents_holders_of",
+    "object": "certificate"
+   },
+   {
+    "subject": "issuer",
+    "relation": "issued",
+    "object": "debenture"
+   },
+   {
+    "subject": "debenture",
+    "relation": "guaranteed_by",
+    "object": "issuer"
+   }
+  ]
+ },
+ "value": {
+  "score": 3,
+  "reason": "The outstanding balance, the payments and the guarantees of securities of companies that send nothing to CVM; funds hold them."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "1 layout and 1 site for each trustee, some lists need a browser, 1 of the 4 sites asked in this session refused, and the CNPJ is often missing."
+ }
+}

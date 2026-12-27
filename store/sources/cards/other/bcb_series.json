@@ -1,0 +1,61 @@
+{
+ "id": "bcb_series",
+ "name": "Banco Central: séries (SGS), PTAX e expectativas Focus",
+ "group": "other",
+ "covers": [
+  "other:central_bank"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "nobody",
+   "printed": false,
+   "fill_rate": null,
+   "basis": "the series are not about a company"
+  }
+ ],
+ "format": [
+  "json"
+ ],
+ "documents": {
+  "count": 35,
+  "basis": "docs/reference/DATA_INVENTORY.md:124: configured codes of SGS"
+ },
+ "access": {
+  "status": "open",
+  "note": "Public API without a key."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "read",
+  "tables": [
+   "bacen_sgs",
+   "bacen_ptax",
+   "bacen_expectativas"
+  ],
+  "pointer": "docs/reference/DATA_INVENTORY.md:116-168"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "SILO-BZ already reads it.",
+ "question": "Como estão juros, inflação e câmbio?",
+ "feeds": {
+  "entities": [
+   "document"
+  ],
+  "relations": []
+ },
+ "value": {
+  "score": 2,
+  "reason": "Context for rates and inflation."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "Open API."
+ }
+}
