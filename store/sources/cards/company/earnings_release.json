@@ -1,0 +1,130 @@
+{
+ "id": "earnings_release",
+ "name": "Release e apresentação de resultados",
+ "group": "company",
+ "covers": [
+  "ipe:dados_economico_financeiros/press_release",
+  "ipe:comunicado_ao_mercado/apresentacoes_a_analistas_agentes_do_mercado",
+  "ipe:dados_economico_financeiros/relatorio_de_analise_gerencial"
+ ],
+ "facts": [
+  {
+   "fact": "covenant_limit",
+   "quote": "frente ao limite contratual de 3,75x",
+   "page": 16,
+   "url": "https://filemanager-cdn.mziq.com/published/462fb86b-9204-4615-b834-120f3d454792/050f050b-c7f0-4b44-ae30-9b64cd92b445",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "covenant_level",
+   "quote": "registrando alavancagem de 3,36x",
+   "page": 16,
+   "url": "https://filemanager-cdn.mziq.com/published/462fb86b-9204-4615-b834-120f3d454792/050f050b-c7f0-4b44-ae30-9b64cd92b445",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "operating_metric",
+   "quote": "4.224 leitos totais e 3.736 leitos operacionais",
+   "page": 13,
+   "url": "https://filemanager-cdn.mziq.com/published/462fb86b-9204-4615-b834-120f3d454792/050f050b-c7f0-4b44-ae30-9b64cd92b445",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "covenant_level",
+   "quote": "Dívida Bancária Líquida 1,74 0,30 0,76 ≤ 3,0",
+   "page": 20,
+   "url": "https://ri.sanepar.com.br/docs/Sanepar-2026-11-13-bGw678td.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "covenant_status",
+   "quote": "CONFORMIDADE",
+   "page": 20,
+   "url": "https://ri.sanepar.com.br/docs/Sanepar-2026-11-13-bGw678td.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "operating_metric",
+   "quote": "3.474 3.518 3.570",
+   "page": 8,
+   "url": "https://ri.sanepar.com.br/docs/Sanepar-2026-11-13-bGw678td.pdf",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company, in the release",
+   "printed": false,
+   "fill_rate": 0.0,
+   "basis": "0 of the 2 documents that were opened print it"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 0.9987,
+   "basis": "3,164 of 3,168 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 3155,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+ },
+ "opened": [
+  {
+   "url": "https://filemanager-cdn.mziq.com/published/462fb86b-9204-4615-b834-120f3d454792/050f050b-c7f0-4b44-ae30-9b64cd92b445",
+   "layout": "Release of the third quarter of 2026 with a table of covenant leverage by quarter; text layer",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://ri.sanepar.com.br/docs/Sanepar-2026-11-13-bGw678td.pdf",
+   "layout": "Slides of the third quarter of 2026 with 1 page of covenants by contract; text layer",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "Operating numbers that the statements do not have, and in both documents the covenant level of the quarter, 5 months or more before the report of the trustee.",
+ "question": "Como evoluíram o covenant e os indicadores operacionais do emissor no último trimestre?",
+ "feeds": {
+  "entities": [
+   "company",
+   "covenant",
+   "document"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "has_covenant",
+    "object": "covenant"
+   }
+  ]
+ },
+ "value": {
+  "score": 3,
+  "reason": "The freshest covenant level and the operating numbers; providers sell them and no open table has them."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "1 layout for each company, slides with charts, no key in the text."
+ }
+}

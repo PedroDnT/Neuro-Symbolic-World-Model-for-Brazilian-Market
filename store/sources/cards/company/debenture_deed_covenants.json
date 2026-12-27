@@ -1,0 +1,185 @@
+{
+ "id": "debenture_deed_covenants",
+ "name": "Escritura de debêntures: covenants, garantias e fiadores",
+ "group": "company",
+ "covers": [
+  "ipe:escrituras_e_aditamentos_de_debentures"
+ ],
+ "facts": [
+  {
+   "fact": "covenant_limit",
+   "quote": "ou inferior a 3,50x (três inteiros e cinquenta centésimos)",
+   "page": 33,
+   "url": "https://www.loga.com.br/wp-content/uploads/2026/07/Terceira-Emissao-de-Debentures-Simples-Escritura-de-Emissao.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "guarantee",
+   "quote": "presta fiança em favor dos Debenturistas",
+   "page": 18,
+   "url": "https://www.loga.com.br/wp-content/uploads/2026/07/Terceira-Emissao-de-Debentures-Simples-Escritura-de-Emissao.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "guarantor",
+   "quote": "SOLVI ESSENCIS AMBIENTAL S.A.",
+   "page": 1,
+   "url": "https://www.loga.com.br/wp-content/uploads/2026/07/Terceira-Emissao-de-Debentures-Simples-Escritura-de-Emissao.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "use_of_proceeds",
+   "quote": "destinada para fins gerais corporativos",
+   "page": 10,
+   "url": "https://www.loga.com.br/wp-content/uploads/2026/07/Terceira-Emissao-de-Debentures-Simples-Escritura-de-Emissao.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "covenant_limit",
+   "quote": "deverá ser inferior ou igual a 3,5x",
+   "page": 35,
+   "url": "https://cimedremedios.com.br/wp-content/uploads/2026/09/Cimed-CO-6a-Debs-Escritura-de-Emissao-2026.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "guarantee",
+   "quote": "3.27. Garantia Fidejussória: A Fiadora constitui garantia fidejussória",
+   "page": 17,
+   "url": "https://cimedremedios.com.br/wp-content/uploads/2026/09/Cimed-CO-6a-Debs-Escritura-de-Emissao-2026.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "debt_terms",
+   "quote": "as Debêntures terão prazo de vencimento de 5 (cinco) anos contados da Data de Emissão",
+   "page": 10,
+   "url": "https://cimedremedios.com.br/wp-content/uploads/2026/09/Cimed-CO-6a-Debs-Escritura-de-Emissao-2026.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "covenant_limit",
+   "quote": "razão entre a Dívida Líquida e o EBITDA deverá ser sempre igual ou inferior a 4,0 (quatro)",
+   "page": 43,
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/8bdb3906-0618-4e78-bbe3-a0be9f02d8cc/19d5d25b-86f0-672e-b57c-94ac3be8dee1?origin=2",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "offer",
+   "quote": "O valor total da Emissão é de R$ 450.000.000,00",
+   "page": 7,
+   "url": "https://www.loga.com.br/wp-content/uploads/2026/07/Terceira-Emissao-de-Debentures-Simples-Escritura-de-Emissao.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "trustee",
+   "quote": "PENTÁGONO S.A. DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS, instituição financeira",
+   "page": 2,
+   "url": "https://www.loga.com.br/wp-content/uploads/2026/07/Terceira-Emissao-de-Debentures-Simples-Escritura-de-Emissao.pdf",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the issuer, the trustee and the guarantor, in the deed",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "3 of the 3 deeds that were opened"
+  },
+  {
+   "key": "asset_code",
+   "of": "the debenture",
+   "printed": false,
+   "fill_rate": 0.0,
+   "basis": "0 of the 3 deeds print it"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "456 of 456 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 456,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/escritura_debt_terms.py:5: the reader takes only the rate and the indexer; the rest of the deed stays a link in cia_event"
+ },
+ "opened": [
+  {
+   "url": "https://www.loga.com.br/wp-content/uploads/2026/07/Terceira-Emissao-de-Debentures-Simples-Escritura-de-Emissao.pdf",
+   "layout": "Deed of 72 pages: net debt covenant of the guarantor; text layer",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://cimedremedios.com.br/wp-content/uploads/2026/09/Cimed-CO-6a-Debs-Escritura-de-Emissao-2026.pdf",
+   "layout": "Deed of 74 pages: covenant with 2 cases; text layer",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/8bdb3906-0618-4e78-bbe3-a0be9f02d8cc/19d5d25b-86f0-672e-b57c-94ac3be8dee1?origin=2",
+   "layout": "Deed of a listed state company in 2 series, index IPCA in series 2, 2 ratios in 1 clause; text layer",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "The definition of the covenant, the guarantee and the guarantor are only here. The reader of SILO-BZ takes the rate and the indexer from the same files and leaves the rest.",
+ "question": "Qual é o limite, a definição de EBITDA e o fiador de cada debênture da carteira?",
+ "feeds": {
+  "entities": [
+   "issuer",
+   "debenture",
+   "covenant",
+   "guarantee",
+   "trustee"
+  ],
+  "relations": [
+   {
+    "subject": "issuer",
+    "relation": "issued",
+    "object": "debenture"
+   },
+   {
+    "subject": "debenture",
+    "relation": "has_covenant",
+    "object": "covenant"
+   },
+   {
+    "subject": "debenture",
+    "relation": "guaranteed_by",
+    "object": "company"
+   },
+   {
+    "subject": "trustee",
+    "relation": "represents_holders_of",
+    "object": "debenture"
+   }
+  ]
+ },
+ "value": {
+  "score": 3,
+  "reason": "The clause decides if a breach is a default, and only paid services sell it as data."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "70 pages or more of legal text for each deed, amendments change it, and there is no asset code."
+ }
+}

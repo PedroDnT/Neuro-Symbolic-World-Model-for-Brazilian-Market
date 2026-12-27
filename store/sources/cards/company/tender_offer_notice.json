@@ -1,0 +1,67 @@
+{
+ "id": "tender_offer_notice",
+ "name": "Edital de OPA",
+ "group": "company",
+ "covers": [
+  "ipe:opa_edital_de_oferta_publica_de_acoes"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "19 of 19 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 19,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: 19 documents of 14 companies in 2026. The name says that it has the price, the date of the auction and the buyer; the open table of offers lists tender offers by type.",
+ "question": "Qual o preço e a data do leilão de cada OPA?",
+ "feeds": {
+  "entities": [
+   "company",
+   "share",
+   "document"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "issued",
+    "object": "share"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "The price of the offer sets the price of the share."
+ },
+ "effort": {
+  "score": 2,
+  "reason": "Few documents."
+ }
+}

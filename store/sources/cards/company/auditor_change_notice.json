@@ -1,0 +1,87 @@
+{
+ "id": "auditor_change_notice",
+ "name": "Comunicado de mudança de auditor",
+ "group": "company",
+ "covers": [
+  "ipe:comunicado_ao_mercado/mudanca_de_auditor_art_28_instr_cvm_no308_99"
+ ],
+ "facts": [
+  {
+   "fact": "auditor",
+   "quote": "Ernst & Young Auditores Independentes S/S Ltda.",
+   "page": 1,
+   "url": "https://www.brq.com/documentos/comunicados-ao-mercado/2026/34._Comunicado_ao_Mercado_-_Mudanca_Auditor.pdf",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company, in the notice",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "1 of the 1 notice that was opened"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "93 of 93 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 92,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+ },
+ "opened": [
+  {
+   "url": "https://www.brq.com/documentos/comunicados-ao-mercado/2026/34._Comunicado_ao_Mercado_-_Mudanca_Auditor.pdf",
+   "layout": "1 page: old auditor, new auditor, reason and consent; text layer",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": false,
+ "reason": "The open tables of the reference form and of the registration form have the auditor, the CNPJ, the start date and the reason (cards fre_auditor and registration_form). The notice is only some weeks faster.",
+ "question": "Quem trocou de auditor fora do rodízio?",
+ "feeds": {
+  "entities": [
+   "company",
+   "auditor"
+  ],
+  "relations": [
+   {
+    "subject": "auditor",
+    "relation": "audits",
+    "object": "company"
+   }
+  ]
+ },
+ "value": {
+  "score": 1,
+  "reason": "The same fact is in an open table."
+ },
+ "effort": {
+  "score": 2,
+  "reason": "1 page each with a text layer."
+ }
+}

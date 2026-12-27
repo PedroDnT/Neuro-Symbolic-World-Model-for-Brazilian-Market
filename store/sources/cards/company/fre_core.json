@@ -1,0 +1,77 @@
+{
+ "id": "fre_core",
+ "name": "Formulário de referência: capital, free float e valores mobiliários de dívida",
+ "group": "company",
+ "covers": [
+  "cvm:cia_aberta-doc-fre",
+  "fre:capital_social",
+  "fre:distribuicao_capital",
+  "fre:outro_valor_mobiliario"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "2,255 of 2,255 rows of the 2026 file"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": 5468,
+  "basis": "fre_tables.json: rows of the files of 2026 (reference form), not documents"
+ },
+ "access": {
+  "status": "open",
+  "note": "Open file under dados.cvm.gov.br/dados/, no login, 1 download was enough. The licence page (ODbL) was seen only in a search index and not read."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "read",
+  "tables": [
+   "cia_fre_capital",
+   "cia_fre_free_float",
+   "cvm_fre_outro_valor_mobiliario"
+  ],
+  "pointer": "docs/reference/CIA_DATA_MAP.md:53; field maps cia_fre_capital_social.py, cia_fre_distribuicao_capital.py and cia_fre_outro_valor_mobiliario.py"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "SILO-BZ reads these 3 tables.",
+ "question": "Qual o capital, o free float e a dívida emitida da companhia?",
+ "feeds": {
+  "entities": [
+   "company",
+   "share",
+   "debenture"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "issued",
+    "object": "debenture"
+   },
+   {
+    "subject": "company",
+    "relation": "issued",
+    "object": "share"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "Base data of a company."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "Already read."
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "id": "crowdfunding_offers",
+ "name": "Ofertas de crowdfunding e cadastro das plataformas",
+ "group": "company",
+ "covers": [
+  "cvm:crowdfunding-cad"
+ ],
+ "facts": [
+  {
+   "fact": "offer",
+   "quote": "ICVM 588",
+   "column": "Rito_Oferta",
+   "url": "https://dados.cvm.gov.br/dados/OFERTA/DISTRIB/DADOS/oferta_distribuicao.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "offer",
+   "quote": "800000.00",
+   "column": "Valor_Total",
+   "url": "https://dados.cvm.gov.br/dados/OFERTA/DISTRIB/DADOS/oferta_distribuicao.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the issuer",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "2,660 of 2,660 rows"
+  },
+  {
+   "key": "cnpj",
+   "of": "the platform",
+   "printed": true,
+   "fill_rate": 0.9011,
+   "basis": "2,397 of 2,660 rows have CNPJ_Lider"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": 2660,
+  "basis": "Rows of oferta_plataforma_crowdfunding.csv on 2026-12-27"
+ },
+ "access": {
+  "status": "open",
+  "note": "Open file under dados.cvm.gov.br/dados/, no login, 1 download was enough. The licence page (ODbL) was seen only in a search index and not read."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "src/fetchers/cvm_config.py:722: 2 members are read, and oferta_plataforma_crowdfunding.csv is not one of them; no table in src/store"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/OFERTA/DISTRIB/DADOS/oferta_distribuicao.zip",
+   "layout": "New member of the open file of offers: 1 row for each offer, with the platform, the target and the money raised",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "CVM added this table on 2026-12-10 (its news page was seen in a search index) to a file that SILO-BZ downloads. It names 710 issuers that are in no other set.",
+ "question": "Que empresas menores captaram por plataforma, quanto e com quantos investidores?",
+ "feeds": {
+  "entities": [
+   "issuer",
+   "document"
+  ],
+  "relations": [
+   {
+    "subject": "issuer",
+    "relation": "issued",
+    "object": "document"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "Small and private issuers with a CNPJ, also tokenised debt."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "1 more member of a file that is already downloaded."
+ }
+}

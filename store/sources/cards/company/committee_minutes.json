@@ -1,0 +1,63 @@
+{
+ "id": "committee_minutes",
+ "name": "Ata de comitê de auditoria, conselho fiscal e conselho consultivo",
+ "group": "company",
+ "covers": [
+  "ipe:reuniao_da_administracao/comite_de_auditoria",
+  "ipe:reuniao_da_administracao/conselho_fiscal",
+  "ipe:reuniao_da_administracao/conselho_consultivo"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "979 of 979 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 975,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: the opinions of the fiscal council and of the audit committee on the yearly accounts are in the open table of opinions (card audit_opinion). The minutes of the other months can hold a dissent.",
+ "question": "Algum conselheiro fiscal votou contra as contas?",
+ "feeds": {
+  "entities": [
+   "company",
+   "document",
+   "person_role"
+  ],
+  "relations": []
+ },
+ "value": {
+  "score": 1,
+  "reason": "The yearly opinion is in an open table."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "Free text."
+ }
+}

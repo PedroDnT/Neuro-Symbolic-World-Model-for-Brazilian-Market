@@ -1,0 +1,73 @@
+{
+ "id": "dividend_form",
+ "name": "Relatório Proventos (formulário de provento da companhia)",
+ "group": "company",
+ "covers": [
+  "ipe:relatorio_proventos"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "isin",
+   "of": "the share",
+   "printed": true,
+   "fill_rate": null,
+   "basis": "Not opened. A third party (dadosb3.com) says that the form has the ISIN, the gross value per share and the dates"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "688 of 688 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 687,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "blocked",
+  "note": "Only on the document server of CVM, which refused us in earlier work. No request was made."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/pipeline/ingest_cia.py:155 drops a row with no protocol; docs/reference/DATA_INVENTORY.md:362 describes the key. Status by the list of tables, not by a query"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: the form is on the document servers that we do not use, and no company site with it was found. In the open file, 685 of the 687 documents of 2026 have no protocol number, and the key of cia_event is (protocolo, versao), so its ingest drops such rows. SILO-BZ describes this gap for the years to 2015; the open file shows that it is live in 2026. The table was not queried.",
+ "question": "Qual o provento aprovado, com data-com e pagamento, antes de a B3 publicar?",
+ "feeds": {
+  "entities": [
+   "company",
+   "share"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "issued",
+    "object": "share"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "The date and the value before the exchange shows them; the past is in b3_cash_dividend."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "A standard form, but the access is blocked for us and the register has no protocol."
+ }
+}

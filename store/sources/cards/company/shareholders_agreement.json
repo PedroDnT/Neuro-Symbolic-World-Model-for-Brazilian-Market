@@ -1,0 +1,114 @@
+{
+ "id": "shareholders_agreement",
+ "name": "Acordo de acionistas",
+ "group": "company",
+ "covers": [
+  "ipe:acordo_de_acionistas",
+  "ipe:informacoes_sobre_acordos_de_acionistas_previstas_no_art_30_xix_in_480_09"
+ ],
+ "facts": [
+  {
+   "fact": "shareholder",
+   "quote": "titular de 106.825.145 ações ordinárias",
+   "page": 4,
+   "url": "https://www.cvccorp.com.br/wp-content/uploads/2026/04/Acordo-de-Acionistas-Celebracao-de-Acordo-de-Acionistas.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "shareholder",
+   "quote": "% posição 15,2161%",
+   "page": 36,
+   "url": "https://www.cvccorp.com.br/wp-content/uploads/2026/04/Acordo-de-Acionistas-Celebracao-de-Acordo-de-Acionistas.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "shareholder",
+   "quote": "KAIRÓS FUNDO DE INVESTIMENTO EM AÇÕES – INVESTIMENTO NO EXTERIOR, inscrito no CNPJ/MF sob o n° 26.123.764/0001-68",
+   "page": 6,
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/9e61d5ff-4641-4ec3-97a5-3595f938bb75/0c310cbb-3969-acd8-0bec-4e9ed438a867?origin=2",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the funds and companies that sign",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "2 of the 2 agreements that were opened print the CNPJ of the funds that sign"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "96 of 96 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 95,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+ },
+ "opened": [
+  {
+   "url": "https://www.cvccorp.com.br/wp-content/uploads/2026/04/Acordo-de-Acionistas-Celebracao-de-Acordo-de-Acionistas.pdf",
+   "layout": "2 groups of funds, table of shares by fund in an annex; text layer",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/9e61d5ff-4641-4ec3-97a5-3595f938bb75/0c310cbb-3969-acd8-0bec-4e9ed438a867?origin=2",
+   "layout": "Amendment with the full text, family shareholders and funds; text layer; it prints documents of private persons",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "Who votes together, with how many shares, and the right of first refusal. The text prints CPF numbers: keep only legal entities.",
+ "question": "Quem forma o bloco de controle, com quantas ações, e até quando?",
+ "feeds": {
+  "entities": [
+   "company",
+   "share",
+   "fund",
+   "document"
+  ],
+  "relations": [
+   {
+    "subject": "fund",
+    "relation": "holds",
+    "object": "share"
+   },
+   {
+    "subject": "company",
+    "relation": "controls",
+    "object": "company"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "The control group is a relation of the ontology; the reference form has only a yes or no flag."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "Long contracts with their own layout, and personal data to filter."
+ }
+}

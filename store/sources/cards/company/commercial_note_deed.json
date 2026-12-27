@@ -1,0 +1,121 @@
+{
+ "id": "commercial_note_deed",
+ "name": "Termo de emissão de nota comercial",
+ "group": "company",
+ "covers": [
+  "ipe:termo_de_emissao_de_nota_comercial"
+ ],
+ "facts": [
+  {
+   "fact": "offer",
+   "quote": "O valor total da Emissão será de R$ 550.000.000,00",
+   "page": 6,
+   "url": "https://filemanager-cdn.mziq.com/published/7f70f37b-33a7-497d-8a97-914a19f54edd/2982acbb-1c7b-4d78-884f-bebf6e1f5a01_copel_distribuicao_1o_emissao_de_notas_comerciais_jan26.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "use_of_proceeds",
+   "quote": "serão destinados pela Emitente para usos gerais corporativos e/ou reperfilamento de dívidas da Emitente",
+   "page": 6,
+   "url": "https://filemanager-cdn.mziq.com/published/7f70f37b-33a7-497d-8a97-914a19f54edd/2982acbb-1c7b-4d78-884f-bebf6e1f5a01_copel_distribuicao_1o_emissao_de_notas_comerciais_jan26.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "debt_terms",
+   "quote": "vencendo-se, portanto, em 20 de janeiro de 2031",
+   "page": 10,
+   "url": "https://tecnomyl.com.br/wp-content/uploads/2026/01/NCTECN_1.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "trustee",
+   "quote": "PENTÁGONO S.A. DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS",
+   "page": 1,
+   "url": "https://filemanager-cdn.mziq.com/published/7f70f37b-33a7-497d-8a97-914a19f54edd/2982acbb-1c7b-4d78-884f-bebf6e1f5a01_copel_distribuicao_1o_emissao_de_notas_comerciais_jan26.pdf",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the issuer and the trustee, in the deed",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "2 of the 2 deeds that were opened"
+  },
+  {
+   "key": "asset_code",
+   "of": "the note",
+   "printed": false,
+   "fill_rate": 0.0,
+   "basis": "0 of the 2 deeds print it"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "33 of 33 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 33,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+ },
+ "opened": [
+  {
+   "url": "https://filemanager-cdn.mziq.com/published/7f70f37b-33a7-497d-8a97-914a19f54edd/2982acbb-1c7b-4d78-884f-bebf6e1f5a01_copel_distribuicao_1o_emissao_de_notas_comerciais_jan26.pdf",
+   "layout": "Listed distributor, note of 45 days; text layer",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://tecnomyl.com.br/wp-content/uploads/2026/01/NCTECN_1.pdf",
+   "layout": "Limited company that is not listed, note of 5 years; text layer",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "Short debt that no debenture table shows. The reader of the deeds would read it with small changes.",
+ "question": "Quanto cada emissor deve em notas comerciais, com qual prazo e garantia?",
+ "feeds": {
+  "entities": [
+   "issuer",
+   "document",
+   "trustee"
+  ],
+  "relations": [
+   {
+    "subject": "trustee",
+    "relation": "represents_holders_of",
+    "object": "document"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "Only 33 documents of 20 companies in 2026, but it is refinancing debt."
+ },
+ "effort": {
+  "score": 2,
+  "reason": "The same structure as a debenture deed, and few documents."
+ }
+}

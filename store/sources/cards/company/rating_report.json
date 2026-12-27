@@ -1,0 +1,144 @@
+{
+ "id": "rating_report",
+ "name": "Relatório de agência de rating",
+ "group": "company",
+ "covers": [
+  "ipe:dados_economico_financeiros/relatorio_de_agencia_de_rating"
+ ],
+ "facts": [
+  {
+   "fact": "rating",
+   "quote": "‘AAA(bra)’",
+   "page": 1,
+   "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590882&numSequencia=1115588&numVersao=1",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "offer",
+   "quote": "A emissão será no montante de BRL1,0 bilhão",
+   "page": 1,
+   "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590882&numSequencia=1115588&numVersao=1",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "rating",
+   "quote": "brAA+/Positiva/--",
+   "page": 1,
+   "url": "https://ri.cemig.com.br/docs/Relatorio-de-Agencia-de-Rating-Cemig-2026-01-19-gFf6CfwJ.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "rating",
+   "quote": "brAA+",
+   "page": 6,
+   "url": "https://ri.cemig.com.br/docs/Relatorio-de-Agencia-de-Rating-Cemig-2026-01-19-gFf6CfwJ.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "rating",
+   "quote": "AA-.br",
+   "page": 1,
+   "url": "https://ri.vitasertao.com.br/wp-content/uploads/2026/10/Rating_Vita-Sertao-Concessionaria-de-Rodovias-S.A._-MOODYS_2026.10.27.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "guarantee",
+   "quote": "garantia real",
+   "page": 1,
+   "url": "https://ri.vitasertao.com.br/wp-content/uploads/2026/10/Rating_Vita-Sertao-Concessionaria-de-Rodovias-S.A._-MOODYS_2026.10.27.pdf",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the report",
+   "printed": false,
+   "fill_rate": 0.0,
+   "basis": "0 of the 3 reports that were opened print a CNPJ"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 0.9977,
+   "basis": "438 of 439 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 439,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+ },
+ "opened": [
+  {
+   "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590882&numSequencia=1115588&numVersao=1",
+   "layout": "Fitch: rating action, a print of the web page; text layer, 8 pages",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://ri.cemig.com.br/docs/Relatorio-de-Agencia-de-Rating-Cemig-2026-01-19-gFf6CfwJ.pdf",
+   "layout": "S&P: updated analysis with a table of issue ratings; text layer, 8 pages",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://ri.vitasertao.com.br/wp-content/uploads/2026/10/Rating_Vita-Sertao-Concessionaria-de-Rodovias-S.A._-MOODYS_2026.10.27.pdf",
+   "layout": "Moody's Local: credit report with a table of ratings and outlook on page 1; text layer",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "The grade, the outlook, the agency and the date of 184 companies, earlier than the yearly report of the trustee. Store only these fields: the terms of the agencies restrict the copy of their text and were read only in a search index.",
+ "question": "Quais emissores tiveram o rating rebaixado neste trimestre, por qual agência?",
+ "feeds": {
+  "entities": [
+   "issuer",
+   "rating",
+   "rating_agency",
+   "debenture"
+  ],
+  "relations": [
+   {
+    "subject": "debenture",
+    "relation": "has_rating",
+    "object": "rating"
+   },
+   {
+    "subject": "issuer",
+    "relation": "has_rating",
+    "object": "rating"
+   },
+   {
+    "subject": "rating_agency",
+    "relation": "issued",
+    "object": "rating"
+   }
+  ]
+ },
+ "value": {
+  "score": 3,
+  "reason": "A rating change moves the price and the limits of funds, and there is no free table of all agencies."
+ },
+ "effort": {
+  "score": 2,
+  "reason": "Few agencies and a text layer, but no CNPJ in the text, so the key is that of the register row."
+ }
+}

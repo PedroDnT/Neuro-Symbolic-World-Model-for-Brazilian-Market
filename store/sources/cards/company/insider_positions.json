@@ -1,0 +1,95 @@
+{
+ "id": "insider_positions",
+ "name": "Negociação de administradores e controladores (VLMO)",
+ "group": "company",
+ "covers": [
+  "cvm:cia_aberta-doc-vlmo",
+  "ipe:valores_mobiliarios_negociados_e_detidos_art_11_da_instr_cvm_no_358/posicao_consolidada"
+ ],
+ "facts": [
+  {
+   "fact": "insider_trade",
+   "quote": "Controlador ou Vinculado",
+   "column": "Tipo_Cargo",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/VLMO/DADOS/vlmo_cia_aberta_2026.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "insider_trade",
+   "quote": "Compra à vista",
+   "column": "Tipo_Movimentacao",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/VLMO/DADOS/vlmo_cia_aberta_2026.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company, in the table",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "53,775 of 53,775 rows of the 2026 file"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 0.9975,
+   "basis": "5,700 of 5,714 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "csv",
+  "pdf"
+ ],
+ "documents": {
+  "count": 53775,
+  "basis": "Rows of vlmo_cia_aberta_con_2026.csv, months 2026-01 to 2026-11"
+ },
+ "access": {
+  "status": "open",
+  "note": "Open file under dados.cvm.gov.br/dados/, no login, 1 download was enough. The licence page (ODbL) was seen only in a search index and not read."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "planned",
+  "tables": [],
+  "pointer": "docs/waves/specs/F3.md: tables cvm_vlmo_filing and cvm_vlmo_movement, not built in the commit of the list"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/VLMO/DADOS/vlmo_cia_aberta_2026.zip",
+   "layout": "Open table of movements by role, 53,775 rows for 457 companies; no name of a person",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": false,
+ "reason": "Planned in SILO-BZ (feature F3). The PDF of the register holds the same data as the open table.",
+ "question": "Os controladores e diretores compraram ou venderam ações neste mês?",
+ "feeds": {
+  "entities": [
+   "company",
+   "person_role",
+   "share"
+  ],
+  "relations": [
+   {
+    "subject": "person_role",
+    "relation": "holds",
+    "object": "share"
+   }
+  ]
+ },
+ "value": {
+  "score": 3,
+  "reason": "A price signal; providers sell it."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "Open table."
+ }
+}
