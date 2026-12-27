@@ -27,7 +27,7 @@ TABLE = re.compile(r"^ÍNDICE((?: [A-ZÇ]+)+)\**$", re.M)
 CONTACT = r"\*Conforme disposto nos documentos da operação\..*?@pentagonotrustee\.com\.br\n"
 LATE = r"Não (?:recebid|enviad|disponibilizad)[oa]s?|(?:Pendente de|Aguardando) (?:recebimento|envio)"
 CELL = re.compile(
-    rf"N/A(?=\s)|Limite ?=? ?(?P<sign>{SIGN})? ?(?P<limit>{NUMBER})\n"
+    rf"N/A(?=\s)|Limite ?(?:(?P<sign>{SIGN})|=)? ?(?P<limit>{NUMBER})\n"
     rf"(?:Apurado ?= ?(?P<level>{NUMBER})\n(?P<result>(?:Não )?[Aa]tendido)|(?:Apurado ?= ?)?(?P<late>{LATE}))\**$"
     rf"|(?P<only_late>{LATE})$", re.M,
 )
@@ -79,7 +79,8 @@ def _ratings(report: Text, code: Optional[str], start: int, end: int) -> list[Ro
         return [rating(code, "no_rating", report.quote(label.start(), none.end()))]
     rows, place = [], label.end()
     while found := re.compile(rf"({GRADE}) ({AGENCY})\n").match(report.text, place, end):
-        rows.append(rating(code, "read", report.quote(label.start(), found.end()), grade=found[1], agency_name=found[2]))
+        quote = report.quote(label.start(), found.end())
+        rows.append(rating(code, "read", quote, grade=found[1], agency_name=found[2]))
         place = found.end()
     return rows or [rating(code, "unknown_layout")]
 
@@ -118,11 +119,11 @@ def _table(report: Text, table: re.Match, end: int, year: int) -> tuple[list[tup
     rows, place, cells = [], table.end(), list(CELL.finditer(report.text, table.end(), end))
     if not cells or len(cells) % len(columns):
         raise UnknownLayout(f"{len(cells)} cells do not fill {len(columns)} columns")
-    for number_of_cell, cell in enumerate(cells):
-        column = number_of_cell % len(columns)
+    for index, cell in enumerate(cells):
+        column = index % len(columns)
         between = report.text[place:cell.start()].strip()
         if column == 0:
-            label_start = place + len(report.text[place:cell.start()]) - len(report.text[place:cell.start()].lstrip())
+            label_start = report.text.index(between, place)
             name = " ".join(between.split())
             mark = re.search(r"\**$", name)[0]
             name = name.rstrip("* ")
@@ -137,9 +138,10 @@ def _table(report: Text, table: re.Match, end: int, year: int) -> tuple[list[tup
         quote = report.quote(label_start, cell.end())
         if not quote["quote"].endswith(" ".join(cell[0].split())):
             quote = report.quote(*cell.span())
-        rows.append((*_cell(cell, name), {"period_end": month_end(year, MONTHS[columns[column]])}
-                     | {"breach_condition": breach}, quote))
-    return [(state, quote, values | more) for state, values, more, quote in rows], place
+        state, values = _cell(cell, name)
+        values |= {"period_end": month_end(year, MONTHS[columns[column]]), "breach_condition": breach}
+        rows.append((state, quote, values))
+    return rows, place
 
 
 def _cell(cell: re.Match, name: str) -> tuple[str, dict[str, Any]]:

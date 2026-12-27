@@ -19,7 +19,8 @@ from src.trustee.readers.common import (
 COVER = r"^(\d+)ª Emissão de "
 SERIES_TABLE = r"^CARACTERÍSTICAS DA\(S\) SÉRIE\(S\) "
 COLUMNS = re.compile(
-    SERIES_TABLE + r"(?P<series>[^\n]+)\nCÓDIGO DO ATIVO (?P<codes>.+?)\nCÓDIGO DO ISIN (?P<isins>.+?)\nDATA DE EMISSÃO ",
+    SERIES_TABLE + r"(?P<series>[^\n]+)\nCÓDIGO DO ATIVO (?P<codes>.+?)\n"
+    r"CÓDIGO DO ISIN (?P<isins>.+?)\nDATA DE EMISSÃO ",
     re.M | re.S,
 )
 NONE = r"Não há\.?"
@@ -53,7 +54,7 @@ def _report(report: Text, year: int) -> list[Row]:
     if not tables or len(tables) != len(re.findall(SERIES_TABLE, report.text, re.M)):
         raise UnknownLayout("no table of the series")
     rows, codes = [], []
-    for table in tables:
+    for table, following in zip(tables, [*tables[1:], None]):
         series = re.findall(r"(\d+)ª|Única", table["series"])
         found = re.findall(rf"{NONE}|[A-Z0-9]{{4,}}", table["codes"])
         isins = re.findall(rf"{NONE}|{ISIN}", table["isins"])
@@ -64,20 +65,22 @@ def _report(report: Text, year: int) -> list[Row]:
         for code, number_of_series, isin in zip(here, series, isins):
             isin = None if re.fullmatch(NONE, isin) else isin
             rows.append(instrument(code, issue, number_of_series or "1", place, isin))
-        rows += _ratings(report, here, table.end())
+        rows += _ratings(report, here, table.end(), following.start() if following else len(report.text))
         codes += here
     rows += services(report, codes, r"^A Oliveira Trust declara .*?Agente Fiduciário")
     return rows + tests(codes, lambda: _covenants(report, year))
 
 
-def _ratings(report: Text, codes: list[Optional[str]], start: int) -> list[Row]:
-    line = re.compile(r"^RATING (.+?)\n(?=PAGAMENTOS EFETUADOS|CARACTERÍSTICAS)", re.M | re.S).search(report.text, start)
+def _ratings(report: Text, codes: list[Optional[str]], start: int, end: int) -> list[Row]:
+    line = re.compile(r"^RATING (.+?)\n(?=PAGAMENTOS EFETUADOS|\Z)", re.M | re.S).search(report.text, start, end)
     if not line:
         return [rating(code, "not_stated") for code in codes]
     if len(codes) == 1 and (both := re.fullmatch(OF_BOTH, line[1])):
         same = {"agency_name": both[3], "rating_date": iso_date(both[4])}
         place = report.quote(*line.span())
-        return [rating(None, "read", place, grade=both[1], **same), rating(codes[0], "read", place, grade=both[2], **same)]
+        return [
+            rating(code, "read", place, grade=grade, **same) for code, grade in ((None, both[1]), (codes[0], both[2]))
+        ]
     cells = list(re.finditer(rf"{CLAIM}|{NONE}", line[1]))
     if len(cells) != len(codes) or re.sub(rf"{CLAIM}|{NONE}|[\s.]", "", line[1]):
         return [rating(code, "unknown_layout") for code in codes]

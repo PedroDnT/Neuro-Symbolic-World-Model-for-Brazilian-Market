@@ -7,8 +7,9 @@ The covenant table numbers its lines, and a covenant is written with these numbe
     2 EBITDA Ajustado 50 50 50 50
     (i) (1) / (2) ≤ 3,50 2,00 2,20 2,40 2,60
 
-Each line must have 1 number for each quarter, or the table is refused. The text of a page can come in another order
-than on the page, so the rating table is looked for in the whole report.
+Each line must have 1 number for each quarter, and each level must be the ratio of the 2 lines that it names, or the
+table is refused. The text of a page can come in another order than on the page, so the rating table is looked for in
+the whole report.
 """
 from __future__ import annotations
 
@@ -95,17 +96,19 @@ def _covenants(report: Text, year: int) -> list[tuple[str, dict, dict]]:
     if quarters != sorted(set(quarters) & {1, 2, 3, 4}):
         raise UnknownLayout(f"quarters {quarters}")
     values = rf"((?: {NUMBER}){{{len(quarters)}}})"
-    names, rows, place = {}, [], tables[0].end()
+    lines, rows, place = {}, [], tables[0].end()
     while part := re.compile(rf"(\d+) ([^\d\n].*?){values}\n").match(report.text, place):
-        names[part[1]] = part[2]
+        lines[part[1]] = part[2], [number(one) for one in re.findall(NUMBER, part[3])]
         place = part.end()
     test = re.compile(rf"\([ivx]+\) \((\d+)\) / \((\d+)\) ({SIGN}) ({NUMBER}){values}\n")
     while found := test.match(report.text, place):
-        if not {found[1], found[2]} <= names.keys():
+        if not {found[1], found[2]} <= lines.keys():
             raise UnknownLayout("a covenant of a line that is not in the table")
-        name = f"{names[found[1]]} / {names[found[2]]}"
+        (top, tops), (bottom, bottoms) = lines[found[1]], lines[found[2]]
+        name = f"{top} / {bottom}"
         metric = metric_of(name)
-        for quarter, level in zip(quarters, re.findall(NUMBER, found[5])):
+        for quarter, level, above, below in zip(quarters, re.findall(NUMBER, found[5]), tops, bottoms):
+            _check(level, above, below)
             rows.append(("read", report.quote(*found.span()), {
                 "metric": metric, "metric_as_written": name, "comparator": COMPARATORS[found[3]],
                 "limit_value": number(found[4]), "level": number(level), "level_unit": unit(metric, found[4], level),
@@ -115,3 +118,10 @@ def _covenants(report: Text, year: int) -> list[tuple[str, dict, dict]]:
     if not rows or not report.text.startswith("GARANTIA\n", place):
         raise UnknownLayout("a line of the covenant table does not fit its columns")
     return rows
+
+
+def _check(level: str, above: float, below: float) -> None:
+    """The printed level must be the one of the 2 lines that it names, or a number is in the wrong column or line."""
+    scale = 100 if "%" in level else 1
+    if not below or abs(above / below * scale - number(level)) > max(0.02 * scale, abs(number(level)) * 0.01):
+        raise UnknownLayout(f"the level {level} is not {above} / {below}")

@@ -42,7 +42,8 @@ def _report(report: Text) -> list[Row]:
         rows.append(rating(None, "not_stated"))
     for block, following in zip(blocks, [*blocks[1:], None]):
         end = following.start() if following else limits[1]
-        found = re.compile(rf"\nIF ([A-Z0-9]{{4,}})\nISIN ({ISIN}|-|Não há)$", re.M).match(report.text, block.end(), end)
+        keys = re.compile(rf"\nIF ([A-Z0-9]{{4,}})\nISIN ({ISIN}|-|Não há)$", re.M)
+        found = keys.match(report.text, block.end(), end)
         if not found:
             raise UnknownLayout("a series without its asset code and ISIN")
         code, isin = found[1], found[2] if re.fullmatch(ISIN, found[2]) else None
