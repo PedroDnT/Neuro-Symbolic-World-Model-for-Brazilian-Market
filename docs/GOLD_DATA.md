@@ -26,6 +26,7 @@ go to SILO.
 | `store/obligations/settled/<id_doc>.json` | 12 filings: 154 facts and 2 other accepted answers | The answer key of the obligations, with 1 answer for each of 9 fixed questions | 142 facts are in both readings and 14 follow `decisions.json` (the page or the owner). `store/obligations/README.md` lists the limits |
 | `store/obligations_new/` | 30 filings of 30 other companies, drawn at random: 255 facts | The same as `store/obligations/`, for an honest rate on new companies | 207 facts are in both readings, and `decisions.json` settles the rest. It holds 38 facts that the check refuses and a page proves |
 | `store/obligations_new_2/` | 30 filings of 30 more companies, the next ones of the same draw: 281 facts | The same, for a 2nd honest rate after the instructions and the check were corrected | Both readings gave the same 270 items, and `decisions.json` settles the rest. It holds 6 facts that the check refuses and a page proves |
+| `store/obligations_all/readings/` | 10 filings drawn from the 30 largest companies | The control of stage 1 of the scale: how many `agreed` facts of the models are right (61 of 63) | 2 independent AI readers, without the replies of the models. The differences are not settled into a key |
 
 ## What is not here
 

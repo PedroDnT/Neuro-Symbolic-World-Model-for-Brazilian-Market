@@ -1,0 +1,231 @@
+{
+ "reader": "B",
+ "id_doc": 156081,
+ "notes": [
+  "NOT GIVEN p58, supplier_finance, period_total, 3.258.004 thousand, quote \"Os pagamentos dessas transações impactaram o fluxo de caixa da Companhia em R$ 3.258.004 para 31 de dezembro de 2025\", reason: the check refuses it (prior_year_table: the heading above the line is of 2024), although the sentence is of 2025.",
+  "p101: share_repurchase stated_none rests on the sentence about the preferred shares held by Itaú (only Equatorial holds a call option); the filing says nothing on the other minority holders, such as the buyers of stakes in the solar SPEs (p2).",
+  "p99: AICs Ressarcíveis of R$ 14.948 thousand, owed to AXIA Energia, is left out: it may be a contingent part of the Piauí acquisition price, but the page calls it payment for assets under construction.",
+  "p73: the judicial recovery debt (kind other) is 1 item at its total of 1.031.945, which includes 652.421 owed to AXIA Energia as a related party.",
+  "p57: the Itaipu instalment debt (58.012, adjusted by SELIC) stands inside Fornecedores and is taken as kind other; the non-current part is a dash.",
+  "p58: the text says the supplier finance balance of 458.432 was wholly settled by the FIDC, in which the group holds quotas; it is kept as the balance owed by the group.",
+  "p109: the table says the flows are undiscounted, but the lease periods add to the carrying value of 100.132, so the basis is carrying.",
+  "p60, p65: bank guarantees (fiança bancária) may secure loans and debentures, but no amount or sure instance is printed, so bank_guarantee is not_found.",
+  "p35: Equatorial S.A. guarantees only its subsidiaries; it says it has no more responsibility for Equatorial Transmissão guarantees, but does not state that no third-party guarantee exists.",
+  "p67, p78: tax instalments (ICMS) and labour court settlements are not items."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "stated_none",
+   "page": 101,
+   "quote": "O acionista minoritário não detém a opção de venda das ações, estando no controle da Companhia o exercício ou não deste direito."
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 99,
+   "quote": "Passivo de arrendamento - Custo amortizado 100.132 112.884 103.855 116.300",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "100.132"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 58,
+   "quote": "Em 31 de dezembro de 2025, o saldo de fornecedores - risco sacado é de R$ 458.432",
+   "source": "text",
+   "kind": "supplier_finance",
+   "name_as_written": "risco sacado",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "458.432"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 57,
+   "quote": "Parcelamento Itaipu (a) 58.012 116.024",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Parcelamento Itaipu",
+   "counterparty": "AXIA Energia",
+   "measure": "balance",
+   "amounts": [
+    "58.012"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 99,
+   "quote": "Valores a pagar da recuperação judicial - Custo amortizado 1.031.945 1.170.608",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Valores a pagar da recuperação judicial",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.031.945"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 109,
+   "quote": "Passivo de arrendamento financeiro 100.132 100.132 2.163 11.227 12.989 16.000 57.753",
+   "period_label": "2 meses ou menos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 2,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "2.163"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais"
+  },
+  {
+   "page": 109,
+   "quote": "Passivo de arrendamento financeiro 100.132 100.132 2.163 11.227 12.989 16.000 57.753",
+   "period_label": "2-12 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 2,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "11.227"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais"
+  },
+  {
+   "page": 109,
+   "quote": "Passivo de arrendamento financeiro 100.132 100.132 2.163 11.227 12.989 16.000 57.753",
+   "period_label": "1-2 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 24,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "12.989"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais"
+  },
+  {
+   "page": 109,
+   "quote": "Passivo de arrendamento financeiro 100.132 100.132 2.163 11.227 12.989 16.000 57.753",
+   "period_label": "2-5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 24,
+   "to_months": 60,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "16.000"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais"
+  },
+  {
+   "page": 109,
+   "quote": "Passivo de arrendamento financeiro 100.132 100.132 2.163 11.227 12.989 16.000 57.753",
+   "period_label": "Mais que 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "57.753"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais"
+  }
+ ]
+}

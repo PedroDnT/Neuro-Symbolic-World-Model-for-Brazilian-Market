@@ -1,0 +1,230 @@
+{
+ "reader": "A",
+ "id_doc": 155753,
+ "notes": [
+  "Page 38: the 60 days is the average turnover of both receipts and payments, so it is not a pure collection term; page 5 prints 30 days for third-party receivables.",
+  "Pages 37-38: the consolidated liability \"Partes relacionadas (4.271.591)\" is not explained by the related-party table of page 30 and the creditor is not named, so no item was given.",
+  "Page 38: the Albacora Leste earn-out (1.194.206) is open only at 31/12/2024 and is a dash in 2025.",
+  "Pages 26 and 37: the 2 undiscounted lease schedules print different totals (673.603 and 584.110); both are given.",
+  "Pages 23-24 and 30: the debenture guarantees, PPE and debentures with PrioAustria are inside the group and give no item."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "stated_none",
+   "page": 20,
+   "quote": "A Companhia não possui operações de risco sacado junto aos seus fornecedores."
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 26,
+   "quote": "Saldo passivo arrendamento (554.741)",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Saldo passivo arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "(554.741)"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 5,
+   "quote": "Em 31 de dezembro de 2025 o prazo médio de recebimento das contas a receber de terceiros é de \naproximadamente 30 dias da conclusão da venda",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "prazo médio de recebimento das contas a receber de terceiros",
+   "counterparty": null,
+   "measure": "term_days",
+   "amounts": [
+    "30"
+   ],
+   "unit": null,
+   "unit_as_written": null,
+   "recorded": "not_stated"
+  },
+  {
+   "page": 38,
+   "quote": "(i) Os valores relacionados aos saldos de contas a receber e fornecedores não possuem diferenças \nsignificativas ao seu valor justo devido ao giro de recebimento/pagamento destes saldos ser em média de 60 dias.",
+   "source": "footnote",
+   "kind": "receivables_sold",
+   "name_as_written": "contas a receber",
+   "counterparty": null,
+   "measure": "term_days",
+   "amounts": [
+    "60"
+   ],
+   "unit": null,
+   "unit_as_written": null,
+   "recorded": "not_stated"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 26,
+   "quote": "2026 (345.238) (31.935)",
+   "period_label": "2026",
+   "period_basis": "calendar",
+   "first_year": "2026",
+   "starts_after_first_year": false,
+   "last_year": "2026",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "(345.238)"
+   ],
+   "printed_as_outflow": true,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 26,
+   "quote": "2027 (183.171) (16.943)",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "(183.171)"
+   ],
+   "printed_as_outflow": true,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 26,
+   "quote": "2028 (131.597) (12.173)",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "(131.597)"
+   ],
+   "printed_as_outflow": true,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 26,
+   "quote": "2029 (13.597) (1.258)",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "(13.597)"
+   ],
+   "printed_as_outflow": true,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 37,
+   "quote": "Arrendamentos (554.741) (288.519) (295.591) (584.110)",
+   "period_label": "até 12 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "(288.519)"
+   ],
+   "printed_as_outflow": true,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 37,
+   "quote": "Arrendamentos (554.741) (288.519) (295.591) (584.110)",
+   "period_label": "acima de 12 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "(295.591)"
+   ],
+   "printed_as_outflow": true,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ ]
+}

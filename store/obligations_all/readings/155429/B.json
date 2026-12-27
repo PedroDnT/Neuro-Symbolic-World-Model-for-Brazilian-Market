@@ -1,0 +1,83 @@
+{
+ "reader": "B",
+ "id_doc": 155429,
+ "notes": [
+  "The pages prove 4 items (lease, supplier finance x2, bank guarantee) and 8 lease maturities, but the check refuses all of them for the unit, so answers for these kinds are not_found only because no proven item is possible.",
+  "The supplier finance balance of R$27.624 (p23) is with FIDC_ECO, a fund in which the group itself invests (p23 note 6 shows R$50.899 of its quotas); I kept it because the group presents it as supplier advance financing.",
+  "The Bradesco risco sacado balance at 31/12/2025 is printed as R$0 (p94), so only the 2025 payment total of R$4.579 is an item for it.",
+  "Infinita Highway fines agreed in 3 instalments, balance R$35.338 in 'outras contas a pagar' (p79), are not an item: they are penalties and the page states no interest or financing.",
+  "The BNB loan has a Fiança Bancária of Banco Bradesco for 100% of the debt (p43), with no guarantee amount; it is part of the loan note, so no item.",
+  "The Seguro Garantia total of 5.743.105 (p73) mixes concession performance policies and tax-enforcement policies; only the total is given.",
+  "The lease has 2 undiscounted schedules that total the same 329.026, with different buckets (p52 and p91); both are given.",
+  "NOT GIVEN p52, kind lease, measure balance, amount 293.224, quote 'Passivo de arrendamento: 3.362 4.745 293.224 242.195': unit_unknown: the page prints no unit and the pages of the filing give no single unit; unit would be thousand.",
+  "NOT GIVEN p23, kind supplier_finance, measure balance, amount 27.624, quote 'antecipado em favor dos fornecedores é de R$27.624 (R$6.217 em 31 de dezembro de 2024)': unit_unknown: the page prints no unit and the pages of the filing give no single unit; unit would be thousand.",
+  "NOT GIVEN p94, kind supplier_finance, measure period_total, amount 4.579, quote 'Os pagamentos totais efetuados pelas instituições financeiras aos fornecedores que participam do acordo de \\nfinanciamento de fornecedor – risco sacado, em 2025, foram de R$4.579': unit_unknown: the page prints no unit and the pages of the filing give no single unit; unit would be thousand.",
+  "NOT GIVEN p73, kind bank_guarantee, measure balance, amount 5.743.105, quote 'Seguro Garantia Execução Fiscal /\\nAtualização Monetária Ecovias Raposo Castello 29/3/2026 Pottencial 797.978 \\n 5.743.105': unit_unknown: the page prints no unit and the pages of the filing give no single unit; unit would be thousand.",
+  "NOT GIVEN p52, lease maturity 'Menos de 1 ano' (months 0-12, undiscounted), amount 183.821, quote 'Menos de 1 ano 1.879 2.014 183.821 113.524': unit_unknown: the page prints no unit and the pages of the filing give no single unit; unit would be thousand.",
+  "NOT GIVEN p52, lease maturity 'Entre 1 e 2 anos' (months 12-24, undiscounted), amount 83.467, quote 'Entre 1 e 2 anos 836 1.756 83.467 83.688': unit_unknown: the page prints no unit and the pages of the filing give no single unit; unit would be thousand.",
+  "NOT GIVEN p52, lease maturity 'Entre 2 e 5 anos' (months 24-60, undiscounted), amount 58.935, quote 'Entre 2 e 5 anos 1.317 2.154 58.935 78.189': unit_unknown: the page prints no unit and the pages of the filing give no single unit; unit would be thousand.",
+  "NOT GIVEN p52, lease maturity 'Acima de 5 anos' (months 60-None, undiscounted), amount 2.803, quote 'Acima de 5 anos - - 2.803 4.672': unit_unknown: the page prints no unit and the pages of the filing give no single unit; unit would be thousand.",
+  "NOT GIVEN p91, lease maturity '1 ano' (months 0-12, undiscounted), amount 183.821, quote 'Passivo de arrendamento 183.821 83.467 37.760 23.978': unit_unknown: the page prints no unit and the pages of the filing give no single unit; unit would be thousand.",
+  "NOT GIVEN p91, lease maturity '2 anos' (months 12-24, undiscounted), amount 83.467, quote 'Passivo de arrendamento 183.821 83.467 37.760 23.978': unit_unknown: the page prints no unit and the pages of the filing give no single unit; unit would be thousand.",
+  "NOT GIVEN p91, lease maturity '3 anos' (months 24-36, undiscounted), amount 37.760, quote 'Passivo de arrendamento 183.821 83.467 37.760 23.978': unit_unknown: the page prints no unit and the pages of the filing give no single unit; unit would be thousand.",
+  "NOT GIVEN p91, lease maturity '4 anos em\\ndiante' (months 36-None, undiscounted), amount 23.978, quote 'Passivo de arrendamento 183.821 83.467 37.760 23.978': unit_unknown: the page prints no unit and the pages of the filing give no single unit; unit would be thousand."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [],
+ "lease_maturities": []
+}
