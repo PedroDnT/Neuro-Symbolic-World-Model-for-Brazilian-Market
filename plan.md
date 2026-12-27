@@ -631,7 +631,7 @@ W7: done
 W8: done
 W9: done
 W10: done
-W11: pending
+W11: running
 W12: pending
 W13: pending
 W14: pending
@@ -661,7 +661,7 @@ P8a: done
 P8b: done
 P9: done
 P10: done
-P11a: pending
-P11b: pending
+P11a: running
+P11b: running
 P11c: pending
 ```
