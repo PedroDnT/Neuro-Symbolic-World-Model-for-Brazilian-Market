@@ -1,0 +1,41 @@
+{
+ "id": "certificate_issue_deeds",
+ "name": "Escrituras e instrumentos de emissão de outros títulos de securitização",
+ "group": "fund",
+ "covers": [
+  "fnet:aditamentos",
+  "fnet:escritura_instrumento_de_emissao",
+  "fnet:instrumento_de_emissao_e_aditamentos",
+  "fnet:outros_titulos_de_securitizacao"
+ ],
+ "facts": [],
+ "keys": [{"key": "cnpj", "of": "the securitizer", "printed": false, "fill_rate": null, "basis": "not opened"}],
+ "format": ["pdf"],
+ "documents": {
+  "count": null,
+  "basis": "category of the certificate page with no document in the fund register in 6 months (fnet_types.json); the types inside it are not known"
+ },
+ "access": {
+  "status": "blocked",
+  "note": "Files of Fundos.NET. Its server refuses programs (HTTP 403 on 2026-12-27, see fnet_types.json), so no request was made to it; the counts of the certificate page are not known."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "searched src/ and docs/: only the monthly form of these securities is read (cvm:securit-doc-inf_mensal_ots)"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: by the names, the deeds of the securities that are not CRI or CRA. They would have the same facts as the deed of securitization: covenants, guarantees and rates.",
+ "question": "Que garantias têm os outros títulos de securitização?",
+ "feeds": {
+  "entities": ["certificate", "issuer", "covenant", "guarantee"],
+  "relations": [
+   {"subject": "issuer", "relation": "issued", "object": "certificate"},
+   {"subject": "certificate", "relation": "has_covenant", "object": "covenant"}
+  ]
+ },
+ "value": {"score": 3, "reason": "The terms of these securities are in no table."},
+ "effort": {"score": 3, "reason": "Long PDF on a server that refuses programs."}
+}

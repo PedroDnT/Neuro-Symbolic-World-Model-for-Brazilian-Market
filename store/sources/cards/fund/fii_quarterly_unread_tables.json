@@ -1,0 +1,77 @@
+{
+ "id": "fii_quarterly_unread_tables",
+ "name": "Informe trimestral de FII: ativos, inquilinos, compras, vendas e resultado",
+ "group": "fund",
+ "covers": ["cvm:fii-doc-inf_trimestral"],
+ "facts": [
+  {
+   "fact": "fund_portfolio",
+   "quote": "CRI/CRA",
+   "column": "inf_trimestral_fii_ativo_2026.csv: Tipo",
+   "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_TRIMESTRAL/DADOS/inf_trimestral_fii_2026.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "corporate_event",
+   "quote": "PQ CULTURAL PAULISTA",
+   "column": "inf_trimestral_fii_alienacao_imovel_2026.csv: Nome_Imovel",
+   "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_TRIMESTRAL/DADOS/inf_trimestral_fii_2026.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "guarantor",
+   "quote": "LESATH EMPREENDIMENTOS E PARTICIPAÇÕES",
+   "column": "inf_trimestral_fii_ativo_garantia_rentabilidade_2026.csv: Garantidor",
+   "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_TRIMESTRAL/DADOS/inf_trimestral_fii_2026.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the FII",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "38,617 of the 38,617 rows of inf_trimestral_fii_ativo_2026.csv fill CNPJ_Fundo_Classe"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer of the asset (the zeros on the left are missing in some rows)",
+   "printed": true,
+   "fill_rate": 0.993,
+   "basis": "38,331 of the 38,617 rows of inf_trimestral_fii_ativo_2026.csv fill CNPJ_Emissor"
+  }
+ ],
+ "format": ["csv"],
+ "documents": {"count": 3944, "basis": "filings of 2026 in the member geral; the member ativo has 38,617 rows"},
+ "access": {
+  "status": "open",
+  "note": "Open files under dados.cvm.gov.br/dados, no login: every download of 2026-12-27 answered."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "registered_only",
+  "tables": ["cvm_fii_periodic"],
+  "pointer": "PARTIAL: the archive is downloaded and other members are read; these are not. src/fetchers/cvm_config.py:259: only geral, complemento and imovel of the 16 members have a configuration"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_TRIMESTRAL/DADOS/inf_trimestral_fii_2026.zip",
+   "layout": "CVM: 16 members; 13 have no reader",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "The member ativo lists each CRI, FII and share that an FII holds, with the CNPJ of the issuer, the issue and the series (21,495 rows of CRI and CRA). Nothing in SILO-BZ has the portfolio of an FII.",
+ "question": "Que FII têm CRI de uma mesma securitizadora ou emissão, e quanto?",
+ "feeds": {
+  "entities": ["fund", "issuer", "certificate", "share"],
+  "relations": [
+   {"subject": "fund", "relation": "holds", "object": "certificate"},
+   {"subject": "fund", "relation": "holds", "object": "fund"},
+   {"subject": "fund", "relation": "holds", "object": "share"}
+  ]
+ },
+ "value": {"score": 2, "reason": "It is the relation holds of all FII, each quarter; it is an open table."},
+ "effort": {"score": 1, "reason": "Members of an archive with a reader; the CNPJ needs zeros on the left."}
+}

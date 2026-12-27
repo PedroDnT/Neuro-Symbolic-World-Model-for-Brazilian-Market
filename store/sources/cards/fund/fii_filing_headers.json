@@ -1,0 +1,49 @@
+{
+ "id": "fii_filing_headers",
+ "name": "Cabeçalhos dos informes trimestral e anual e das demonstrações de FII",
+ "group": "fund",
+ "covers": ["cvm:fii-doc-inf_trimestral", "cvm:fii-doc-inf_anual", "cvm:fii-doc-dfin"],
+ "facts": [
+  {
+   "fact": "audit_opinion",
+   "quote": "Abstenção de opinião",
+   "column": "Parecer_Auditor",
+   "url": "https://dados.cvm.gov.br/dados/FII/DOC/DFIN/DADOS/dfin_fii_2026.csv",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the FII",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "455 of the 455 rows of dfin_fii_2026.csv fill CNPJ_Fundo_Classe"
+  }
+ ],
+ "format": ["csv"],
+ "documents": {"count": 455, "basis": "rows of dfin_fii_2026.csv"},
+ "access": {
+  "status": "open",
+  "note": "Open files under dados.cvm.gov.br/dados, no login: every download of 2026-12-27 answered."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "stopped",
+  "tables": ["cvm_fii_periodic"],
+  "pointer": "docs/reference/DATA_INVENTORY.md:514: the load was stopped on 2026-10-18 and the rows were kept"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/FII/DOC/DFIN/DADOS/dfin_fii_2026.csv",
+   "layout": "CVM: 1 row for each statement, with the opinion and the link",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": false,
+ "reason": "The owner stopped the load because no reader used it. The audit opinion of FII is worth a second look: 47 of the 455 statements of 2026 have no opinion and 31 have a reservation.",
+ "question": "Que FII tiveram abstenção de opinião do auditor?",
+ "feeds": {"entities": ["fund", "auditor"], "relations": [{"subject": "auditor", "relation": "audits", "object": "fund"}]},
+ "value": {"score": 2, "reason": "The opinion is a clear sign; cvm:fi-doc-eventual has it for all types of fund."},
+ "effort": {"score": 1, "reason": "The code is there, only the call was removed."}
+}

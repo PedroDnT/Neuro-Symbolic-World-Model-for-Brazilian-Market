@@ -1,0 +1,33 @@
+{
+ "id": "certificate_insolvency_filings",
+ "name": "Falência e recuperação na página de certificados",
+ "group": "fund",
+ "covers": ["fnet:falencia", "fnet:recuperacao_judicial", "fnet:recuperacao_extrajudicial"],
+ "facts": [],
+ "keys": [{"key": "cnpj", "of": "the securitizer", "printed": false, "fill_rate": null, "basis": "not opened"}],
+ "format": ["pdf"],
+ "documents": {
+  "count": null,
+  "basis": "category of the certificate page with no document in the fund register in 6 months (fnet_types.json); the types inside it are not known"
+ },
+ "access": {
+  "status": "blocked",
+  "note": "Files of Fundos.NET. Its server refuses programs (HTTP 403 on 2026-12-27, see fnet_types.json), so no request was made to it; the counts of the certificate page are not known."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "searched src/pipeline/ingest_rj.py and ingest_rj_djen.py: no reading of Fundos.NET"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: by the names, the notices on the insolvency of a securitizer or of a debtor. SILO-BZ collects court reorganisations from other sources (src/pipeline/ingest_rj.py), but not from this page.",
+ "question": "Que devedores de CRI e CRA pediram recuperação judicial?",
+ "feeds": {
+  "entities": ["issuer", "company", "lawsuit", "certificate"],
+  "relations": [{"subject": "company", "relation": "sued_in", "object": "lawsuit"}]
+ },
+ "value": {"score": 3, "reason": "The insolvency of a debtor decides the price of the certificate."},
+ "effort": {"score": 3, "reason": "Not known, on a server that refuses programs."}
+}

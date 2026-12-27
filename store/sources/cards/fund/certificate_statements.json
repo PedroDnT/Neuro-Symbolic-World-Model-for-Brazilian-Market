@@ -1,0 +1,62 @@
+{
+ "id": "certificate_statements",
+ "name": "Demonstrações financeiras do patrimônio separado de CRI e CRA",
+ "group": "fund",
+ "covers": ["cvm:securit-doc-dfin_cri", "cvm:securit-doc-dfin_cra"],
+ "facts": [
+  {
+   "fact": "audit_opinion",
+   "quote": "Sem ressalva e com ênfase",
+   "column": "Parecer_Auditor",
+   "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/DFIN_CRI/DADOS/dfin_cri_2026.csv",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "isin",
+   "of": "the certificate",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "1,512 of the 1,512 rows of dfin_cri_2026.csv fill Codigo_Identificacao_Certificado"
+  },
+  {
+   "key": "cnpj",
+   "of": "the securitizer",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "1,512 of the 1,512 rows of dfin_cri_2026.csv fill CNPJ_Emissora"
+  }
+ ],
+ "format": ["csv", "pdf"],
+ "documents": {"count": 1512, "basis": "rows of dfin_cri_2026.csv; CRA was not counted"},
+ "access": {
+  "status": "open",
+  "note": "Open files under dados.cvm.gov.br/dados, no login: every download of 2026-12-27 answered. The CSV is open; the statements are links to Fundos.NET, which refuses programs."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "registered_only",
+  "tables": ["cvm_securit_dfin"],
+  "pointer": "src/pipeline/ingest_securit.py:195: the row with the opinion and the link is stored, the statement is not read"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/DFIN_CRI/DADOS/dfin_cri_2026.csv",
+   "layout": "CVM: 1 row for each statement, with the opinion and the link",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": false,
+ "reason": "NOT OPENED: the opinion is stored already, and no statement of a separate estate was opened. 1,461 of the 1,512 opinions of 2026 are clean with an emphasis, so the opinion separates little.",
+ "question": "O auditor aponta perda nos créditos de um CRI?",
+ "feeds": {
+  "entities": ["certificate", "auditor", "issuer"],
+  "relations": [
+   {"subject": "auditor", "relation": "audits", "object": "certificate"},
+   {"subject": "issuer", "relation": "issued", "object": "certificate"}
+  ]
+ },
+ "value": {"score": 2, "reason": "The notes may have the provision for each certificate."},
+ "effort": {"score": 3, "reason": "PDF on a server that refuses programs."}
+}

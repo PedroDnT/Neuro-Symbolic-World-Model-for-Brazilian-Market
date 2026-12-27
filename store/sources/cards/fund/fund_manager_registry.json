@@ -1,0 +1,74 @@
+{
+ "id": "fund_manager_registry",
+ "name": "Cadastro de administradores de carteira e de FII",
+ "group": "fund",
+ "covers": ["cvm:adm_cart-cad", "cvm:adm_fii-cad"],
+ "facts": [
+  {
+   "fact": "fund_provider",
+   "quote": "Gestor de Carteira",
+   "column": "cad_adm_cart_pj.csv: CATEG_REG",
+   "url": "https://dados.cvm.gov.br/dados/ADM_CART/CAD/DADOS/cad_adm_cart.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "fund_provider",
+   "quote": "ACTUAL DISTRIBUIDORA DE TITULOS E VALO",
+   "column": "DENOM_SOCIAL",
+   "url": "https://dados.cvm.gov.br/dados/ADM_FII/CAD/DADOS/cad_adm_fii.csv",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the manager or the administrator (firms)",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "3,087 of the 3,087 rows of cad_adm_cart_pj.csv fill CNPJ"
+  },
+  {
+   "key": "cnpj",
+   "of": "the administrator of FII",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "135 of the 135 rows of cad_adm_fii.csv fill CNPJ"
+  }
+ ],
+ "format": ["csv"],
+ "documents": {"count": 3222, "basis": "firms: 3,087 rows of cad_adm_cart_pj.csv and 135 rows of cad_adm_fii.csv, all situations"},
+ "access": {
+  "status": "open",
+  "note": "Open files under dados.cvm.gov.br/dados, no login: every download of 2026-12-27 answered."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "docs/reference/research/basedosdados-br-cvm-fi.md: \"no ADM_CART reference in src/ or docs/\"; cvm_fund_registry has only the name and the CNPJ on the side of the fund"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/ADM_CART/CAD/DADOS/cad_adm_cart.zip",
+   "layout": "CVM: 5 tables (firms, persons, directors, responsible persons, partners)",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://dados.cvm.gov.br/dados/ADM_FII/CAD/DADOS/cad_adm_fii.csv",
+   "layout": "CVM: 1 table with 18 columns",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "It says if a manager is active or cancelled, since when, with what category and equity. Read only the 2 tables of firms: the tables of persons, directors and partners have names of private persons.",
+ "question": "Que gestores e administradores de fundos perderam o registro na CVM, e que fundos eles ainda têm?",
+ "feeds": {
+  "entities": ["fund_manager", "administrator", "fund"],
+  "relations": [
+   {"subject": "fund_manager", "relation": "manages", "object": "fund"},
+   {"subject": "administrator", "relation": "manages", "object": "fund"}
+  ]
+ },
+ "value": {"score": 2, "reason": "It makes the manager an entity with its own state, which the ontology needs."},
+ "effort": {"score": 1, "reason": "2 open tables with a CNPJ in every row."}
+}

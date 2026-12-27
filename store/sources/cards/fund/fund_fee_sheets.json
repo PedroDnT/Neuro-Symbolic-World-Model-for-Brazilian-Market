@@ -1,0 +1,49 @@
+{
+ "id": "fund_fee_sheets",
+ "name": "Lâmina e extrato de fundos",
+ "group": "fund",
+ "covers": ["cvm:fi-doc-lamina", "cvm:fi-doc-extrato"],
+ "facts": [
+  {
+   "fact": "fund_terms",
+   "quote": "0.500000",
+   "column": "lamina_fi_202611.csv: TAXA_ADM",
+   "url": "https://dados.cvm.gov.br/dados/FI/DOC/LAMINA/DADOS/lamina_fi_202611.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the fund or the class",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "1,043 of the 1,043 rows of lamina_fi_202611.csv fill CNPJ_FUNDO_CLASSE"
+  }
+ ],
+ "format": ["csv"],
+ "documents": {"count": 1043, "basis": "rows of the main table of the lâmina of November 2026"},
+ "access": {
+  "status": "open",
+  "note": "Open files under dados.cvm.gov.br/dados, no login: every download of 2026-12-27 answered."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "read",
+  "tables": ["cvm_fi_lamina", "cvm_fi_extrato"],
+  "pointer": "src/pipeline/ingest_fi.py:498 and 562; the 3 other members of the lâmina (return by month and year, assets) repeat the daily file and the CDA"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/FI/DOC/LAMINA/DADOS/lamina_fi_202611.zip",
+   "layout": "CVM: 4 members, main table with 78 columns",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": false,
+ "reason": "SILO-BZ reads the fees, the minimums and the redemption terms.",
+ "question": "Quanto cobra e em quantos dias paga cada fundo?",
+ "feeds": {"entities": ["fund"], "relations": []},
+ "value": {"score": 1, "reason": "SILO-BZ has it."},
+ "effort": {"score": 1, "reason": "Done."}
+}

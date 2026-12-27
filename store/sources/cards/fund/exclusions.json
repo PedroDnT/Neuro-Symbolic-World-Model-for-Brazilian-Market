@@ -1,0 +1,8 @@
+{
+ "cvm:fi-doc-compl": "The files stop at April 2019 (last file of https://dados.cvm.gov.br/dados/FI/DOC/COMPL/DADOS/ on 2026-12-27: compl_fi_201904.zip). Free text on risk and voting policy.",
+ "cvm:fie-doc-balanco": "The files stop at 2020, and balanco_fie_2020.zip has 48 rows (directory https://dados.cvm.gov.br/dados/FIE/DOC/BALANCO/DADOS/ on 2026-12-27).",
+ "cvm:fie-medidas": "Same data as the monthly forms that SILO-BZ reads: in November 2026 the equity of the 4,600 FIDC rows is equal to table IV of cvm:fidc-doc-inf_mensal in all 4,600. The other 1,409 rows are FII, whose equity is in cvm:fii-doc-inf_mensal (not compared).",
+ "fnet:informes_periodicos/informe_trimestral_estruturado": "The form that CVM publishes as the open tables of cvm:fii-doc-inf_trimestral (16 members, 3,944 filings of 2026). The XML was not opened.",
+ "fnet:informes_periodicos/informe_anual_estruturado": "The form that CVM publishes as the open tables of cvm:fii-doc-inf_anual (10 members, 417 filings of 2026). The XML was not opened, and the 587 documents of 6 months were not reconciled with the 417 rows.",
+ "fnet:informe_mensal_de_outros_titulos_de_securitizacao": "By its name, the form that CVM publishes as the open tables of cvm:securit-doc-inf_mensal_ots, which SILO-BZ reads."
+}
