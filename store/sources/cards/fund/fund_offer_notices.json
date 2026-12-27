@@ -1,0 +1,50 @@
+{
+ "id": "fund_offer_notices",
+ "name": "Anúncios, lâminas e formulários de oferta de cotas",
+ "group": "fund",
+ "covers": [
+  "fnet:oferta_publica_de_distribuicao_de_cotas/anuncio_de_inicio",
+  "fnet:oferta_publica_de_distribuicao_de_cotas/anuncio_de_encerramento",
+  "fnet:oferta_publica_de_distribuicao_de_cotas/aviso_ao_mercado",
+  "fnet:oferta_publica_de_distribuicao_de_cotas/aviso_de_modificacao_de_oferta",
+  "fnet:oferta_publica_de_distribuicao_de_cotas/lamina_de_oferta_de_fidc",
+  "fnet:oferta_publica_de_distribuicao_de_cotas/lamina_de_oferta_de_fundos_fechados",
+  "fnet:oferta_publica_de_distribuicao_de_cotas/outros_documentos",
+  "fnet:oferta_publica_de_distribuicao_de_cotas/formulario_de_liberacao_para_negociacao_das_cotas",
+  "fnet:oferta_publica_de_distribuicao_de_cotas/formulario_de_subscricao_de_cotas_estruturado",
+  "fnet:oferta_publica_de_distribuicao_de_cotas/anexo_39_v_art_10_1o_inciso_i_da_icvm_472",
+  "fnet:oferta_publica_de_distribuicao_de_cotas/informe_anual_followon"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the fund",
+   "printed": false,
+   "fill_rate": null,
+   "basis": "not opened: the register of the fund site gives the CNPJ as a search filter (SILO-BZ: fnet_document_filter)"
+  }
+ ],
+ "format": ["pdf"],
+ "documents": {"count": 2706, "basis": "fnet_types.json: documents of these 11 types, delivered from 2026-06-01 to 2026-11-30"},
+ "access": {
+  "status": "blocked",
+  "note": "Files of Fundos.NET. Its server refuses programs (HTTP 403 on 2026-12-27, see fnet_types.json), so no request was made to it; no other public copy was looked for."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "registered_only",
+  "tables": ["fnet_document"],
+  "pointer": "src/store/schema.sql:1490: fnet_document holds the row of the register with its id, never the content; the offer itself is in cvm_oferta_distrib_160 (src/store/schema.sql:3174)"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: the amount, the leader, the dates of registration and closing and the status of an offer are columns of cvm_oferta_distrib_160, which SILO-BZ reads. What the notices add is the number of investors by type at the end, and the offer sheet of a FIDC (44 in 6 months) may have the limits.",
+ "question": "Quem comprou as cotas da oferta: pessoas físicas, fundos ou partes ligadas?",
+ "feeds": {
+  "entities": ["fund", "share", "document"],
+  "relations": [{"subject": "fund", "relation": "issued", "object": "share"}]
+ },
+ "value": {"score": 1, "reason": "The main numbers of the offer are open data."},
+ "effort": {"score": 2, "reason": "Short documents with headings of the rule, on a server that refuses programs."}
+}

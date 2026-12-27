@@ -1,0 +1,81 @@
+{
+ "id": "fund_offer_prospectus",
+ "name": "Prospecto de oferta de cotas",
+ "group": "fund",
+ "covers": ["fnet:oferta_publica_de_distribuicao_de_cotas/prospecto"],
+ "facts": [
+  {
+   "fact": "offer",
+   "quote": "com preço unitário de emissão de R$ 100,00 (cem reais) por Cota",
+   "page": 1,
+   "url": "https://manaticm.com/wp-content/uploads/2026/09/Manati-Value-Opportunities-Prospecto-Definitivo.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "fund_terms",
+   "quote": "A Classe está sujeita à taxa global de 1,20%",
+   "page": 98,
+   "url": "https://manaticm.com/wp-content/uploads/2026/09/Manati-Value-Opportunities-Prospecto-Definitivo.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "offer",
+   "quote": "inicialmente, 1.280.000 (um milhão, duzentas e oitenta mil cotas) de cotas",
+   "page": 1,
+   "url": "https://lifecapitalpartners.com.br/wp-content/uploads/2026/07/FII-LCP-IBBA-Feeder-Prospecto-Definitivo.pdf",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the fund",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "2 of the 2 prospectuses that were opened"
+  },
+  {
+   "key": "isin",
+   "of": "the quota",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "2 of the 2 prospectuses that were opened"
+  }
+ ],
+ "format": ["pdf"],
+ "documents": {"count": 225, "basis": "fnet_types.json: documents of this type, delivered from 2026-06-01 to 2026-11-30"},
+ "access": {
+  "status": "open",
+  "note": "Files of Fundos.NET. Its server refuses programs (HTTP 403 on 2026-12-27, see fnet_types.json), so no request was made to it; the 2 files come from the sites of the managers. The site of 1 coordinator refused (HTTP 403)."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "registered_only",
+  "tables": ["fnet_document"],
+  "pointer": "src/store/schema.sql:1490: fnet_document holds the row of the register with its id, never the content; cvm_oferta_distrib_160 has the amount, the leader and the status of the offer"
+ },
+ "opened": [
+  {
+   "url": "https://manaticm.com/wp-content/uploads/2026/09/Manati-Value-Opportunities-Prospecto-Definitivo.pdf",
+   "layout": "Manatí with XP: 227 pages, headings of the rule",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://lifecapitalpartners.com.br/wp-content/uploads/2026/07/FII-LCP-IBBA-Feeder-Prospecto-Definitivo.pdf",
+   "layout": "LCP with Itaú BBA: 204 pages, with a feasibility study",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "It has the fees, the use of the money, the conflicts of interest and the feasibility study, under headings that CVM Resolution 160 fixes. The amount and the leader are already in an open table.",
+ "question": "Que ofertas de FII compram ativos de uma parte relacionada ao gestor?",
+ "feeds": {
+  "entities": ["fund", "fund_manager", "administrator", "document"],
+  "relations": [
+   {"subject": "fund", "relation": "issued", "object": "share"},
+   {"subject": "fund_manager", "relation": "manages", "object": "fund"}
+  ]
+ },
+ "value": {"score": 2, "reason": "Useful at the date of the offer; the main numbers are open."},
+ "effort": {"score": 3, "reason": "More than 200 pages, with the regulation inside."}
+}

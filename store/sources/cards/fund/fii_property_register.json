@@ -1,0 +1,45 @@
+{
+ "id": "fii_property_register",
+ "name": "Informe trimestral de FII: imóveis",
+ "group": "fund",
+ "covers": ["cvm:fii-doc-inf_trimestral"],
+ "facts": [
+  {
+   "fact": "operating_metric",
+   "quote": "0.103933",
+   "column": "inf_trimestral_fii_imovel_2026.csv: Percentual_Vacancia",
+   "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_TRIMESTRAL/DADOS/inf_trimestral_fii_2026.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the FII",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "16,797 of the 16,797 rows of inf_trimestral_fii_imovel_2026.csv fill CNPJ_Fundo_Classe"
+  }
+ ],
+ "format": ["csv"],
+ "documents": {"count": 16797, "basis": "rows of the member imovel of 2026"},
+ "access": {
+  "status": "open",
+  "note": "Open files under dados.cvm.gov.br/dados, no login: every download of 2026-12-27 answered."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {"status": "read", "tables": ["cvm_fii_imovel"], "pointer": "src/pipeline/ingest_fii.py:163"},
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_TRIMESTRAL/DADOS/inf_trimestral_fii_2026.zip",
+   "layout": "CVM: member imovel, 1 row for each building and quarter",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": false,
+ "reason": "SILO-BZ reads the buildings with vacancy and delinquency.",
+ "question": "Que imóveis de FII estão vagos?",
+ "feeds": {"entities": ["fund"], "relations": []},
+ "value": {"score": 1, "reason": "SILO-BZ has it."},
+ "effort": {"score": 1, "reason": "Done."}
+}

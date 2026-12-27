@@ -1,0 +1,90 @@
+{
+ "id": "fund_material_fact",
+ "name": "Fato relevante e comunicado ao mercado de fundo",
+ "group": "fund",
+ "covers": [
+  "fnet:fato_relevante",
+  "fnet:comunicado_ao_mercado/outros_comunicados_nao_considerados_fatos_relevantes",
+  "fnet:comunicado_ao_mercado/esclarecimentos_de_consulta_b3_cvm"
+ ],
+ "facts": [
+  {
+   "fact": "material_fact",
+   "quote": "cujo objeto é a rescisão contratual dos conjuntos comerciais nº 32B-2, 161 e 162",
+   "page": 1,
+   "url": "https://www.hedgeinvest.com.br/arquivos/HAAA/Documentos_Legais/2026_10_06_HAAA_Fato_Relevante.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "material_fact",
+   "quote": "aproximadamente 4,7% da receita atual do Fundo",
+   "page": 1,
+   "url": "https://filemanager-cdn.mziq.com/published/8b8ee4ee-9b35-4ad7-ae05-eb56ef67bc27/e7e46328-010a-4f49-a3f5-1f0934d8a71a_14410722000129-FRV04022026V01-001100885.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "corporate_event",
+   "quote": "O valor total da Transação é de R$ 103.489.505,35",
+   "page": 1,
+   "url": "https://www.trxf11.com.br/wp-content/uploads/2026/09/TRXF11-Fato-Relevante-BRF-Curitiba.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "operating_metric",
+   "quote": "cap rate de 10,25% ao ano",
+   "page": 1,
+   "url": "https://www.trxf11.com.br/wp-content/uploads/2026/09/TRXF11-Fato-Relevante-BRF-Curitiba.pdf",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the fund",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "3 of the 3 documents that were opened"
+  }
+ ],
+ "format": ["pdf"],
+ "documents": {"count": 3784, "basis": "fnet_types.json: documents of these 3 types, delivered from 2026-06-01 to 2026-11-30"},
+ "access": {
+  "status": "open",
+  "note": "Files of Fundos.NET. Its server refuses programs (HTTP 403 on 2026-12-27, see fnet_types.json), so no request was made to it; the 3 files come from the sites and the file host of the managers."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "registered_only",
+  "tables": ["fnet_document"],
+  "pointer": "src/store/schema.sql:1490: fnet_document holds the row of the register with its id, never the content"
+ },
+ "opened": [
+  {
+   "url": "https://www.hedgeinvest.com.br/arquivos/HAAA/Documentos_Legais/2026_10_06_HAAA_Fato_Relevante.pdf",
+   "layout": "Hedge: letter of 1 page",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://filemanager-cdn.mziq.com/published/8b8ee4ee-9b35-4ad7-ae05-eb56ef67bc27/e7e46328-010a-4f49-a3f5-1f0934d8a71a_14410722000129-FRV04022026V01-001100885.pdf",
+   "layout": "Tivio, administrator BEM: letter with a table of the buildings, 2 pages",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://www.trxf11.com.br/wp-content/uploads/2026/09/TRXF11-Fato-Relevante-BRF-Curitiba.pdf",
+   "layout": "TRX: letter and presentation of the building, 16 pages",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "It is the first notice of a tenant that leaves, a sale, a default or a change of manager, with the effect on the income of each quota.",
+ "question": "Que FII perderam um inquilino neste mês, e quanto da receita ele pagava?",
+ "feeds": {
+  "entities": ["fund", "document", "administrator"],
+  "relations": [
+   {"subject": "fund", "relation": "issued", "object": "document"},
+   {"subject": "administrator", "relation": "manages", "object": "fund"}
+  ]
+ },
+ "value": {"score": 3, "reason": "It moves the price on the same day, and no open table has the content."},
+ "effort": {"score": 2, "reason": "Short letters with a text layer; the type of the event must be classified."}
+}

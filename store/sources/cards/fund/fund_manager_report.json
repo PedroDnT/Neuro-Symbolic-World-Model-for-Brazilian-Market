@@ -1,0 +1,124 @@
+{
+ "id": "fund_manager_report",
+ "name": "Relatório gerencial",
+ "group": "fund",
+ "covers": ["fnet:relatorios/relatorio_gerencial", "fnet:outras_informacoes/relatorio_gerencial_em_ingles"],
+ "facts": [
+  {
+   "fact": "fund_portfolio",
+   "quote": "24I1345178 Opea Sec. BGR Birmann 32 359/1 208.650 158,47 3,6 3,73% set/30 IPCA + 8,98% Mensal",
+   "page": 11,
+   "url": "https://filemanager-cdn.mziq.com/published/15312117-8e09-410c-96b1-c1ba3a159171/d35fd708-3f81-4db0-a19a-b2e5003b56b2_97521225000125-REL05082026V01-001277999.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "covenant_limit",
+   "quote": "O CRI conta ainda com três covenants: (i) LTV máximo de 70%",
+   "page": 15,
+   "url": "https://filemanager-cdn.mziq.com/published/15312117-8e09-410c-96b1-c1ba3a159171/d35fd708-3f81-4db0-a19a-b2e5003b56b2_97521225000125-REL05082026V01-001277999.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "insolvency",
+   "quote": "CRI Urbplan Mezzanino (11L0005713): Em abril de 2018, a Urbplan entrou com um pedido de recuperação",
+   "page": 13,
+   "url": "https://filemanager-cdn.mziq.com/published/15312117-8e09-410c-96b1-c1ba3a159171/d35fd708-3f81-4db0-a19a-b2e5003b56b2_97521225000125-REL05082026V01-001277999.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "operating_metric",
+   "quote": "Faria Lima Plaza São Paulo 7 16.589 68,7% 40% 68,8% 2,7% 3,7",
+   "page": 7,
+   "url": "https://capitaniafii.com.br/wp-content/uploads/CPOF11/rl_mensal/2026/CPOF11_RMG_06_2026.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "operating_metric",
+   "quote": "a vacância física reduziu de 6,6% para 5,9%",
+   "page": 5,
+   "url": "https://filemanager-cdn.mziq.com/published/22813545-0169-4c1e-af90-f31a1ee88661/8c354c23-cd7a-47d4-b3c3-8904fc50af87_09072017000129-REL13102026V01-001348103.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "debt_terms",
+   "quote": "CRI Chucri Zaidan R$ 35,2 CDI 16L0194496 1,22%",
+   "page": 10,
+   "url": "https://filemanager-cdn.mziq.com/published/22813545-0169-4c1e-af90-f31a1ee88661/8c354c23-cd7a-47d4-b3c3-8904fc50af87_09072017000129-REL13102026V01-001348103.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "covenant_level",
+   "quote": "Subordinação Sênior - 30% 37.8%",
+   "page": 2,
+   "url": "https://valorainvest.com.br/wp-content/uploads/2026/05/Relatorio_Mensal_Valora_FIDC_C_abril_2026.pdf",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the fund",
+   "printed": true,
+   "fill_rate": 0.75,
+   "basis": "3 of the 4 reports that were opened print it"
+  },
+  {
+   "key": "asset_code",
+   "of": "the CRI in the portfolio",
+   "printed": true,
+   "fill_rate": 0.5,
+   "basis": "2 of the 4 reports print codes: 83 different codes in 1 and 1 in the other"
+  }
+ ],
+ "format": ["pdf"],
+ "documents": {"count": 2856, "basis": "fnet_types.json: documents of these 2 types, delivered from 2026-06-01 to 2026-11-30"},
+ "access": {
+  "status": "open",
+  "note": "Files of Fundos.NET. Its server refuses programs (HTTP 403 on 2026-12-27, see fnet_types.json), so no request was made to it; the 4 files come from the sites and the file host of the managers."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "planned",
+  "tables": ["fnet_document"],
+  "pointer": "docs/planning/FILING_SOURCE_GRAPH.md:1-34: a local pilot reads the holdings of 2 layouts, and no table has them; src/pipeline/filing_source_graph.py"
+ },
+ "opened": [
+  {
+   "url": "https://filemanager-cdn.mziq.com/published/15312117-8e09-410c-96b1-c1ba3a159171/d35fd708-3f81-4db0-a19a-b2e5003b56b2_97521225000125-REL05082026V01-001277999.pdf",
+   "layout": "XP, a paper fund: tables of CRI with code, rate, guarantee and a comment for each; 31 pages",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://capitaniafii.com.br/wp-content/uploads/CPOF11/rl_mensal/2026/CPOF11_RMG_06_2026.pdf",
+   "layout": "Capitânia, an office fund: table of buildings, tenants and vacancy; 37 pages",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://filemanager-cdn.mziq.com/published/22813545-0169-4c1e-af90-f31a1ee88661/8c354c23-cd7a-47d4-b3c3-8904fc50af87_09072017000129-REL13102026V01-001348103.pdf",
+   "layout": "Patria, an office fund: vacancy, debt with the CRI code; 20 pages",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://valorainvest.com.br/wp-content/uploads/2026/05/Relatorio_Mensal_Valora_FIDC_C_abril_2026.pdf",
+   "layout": "Valora, a FIDC: subordination limit and level by month, delinquency; 5 pages",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "The manager says each month what the forms do not: the state of each CRI in trouble, the LTV, the covenants, the tenant that leaves, and for a FIDC the subordination limit beside the level.",
+ "question": "Que CRI em carteira de FII estão em renegociação, e o que o gestor diz da garantia?",
+ "feeds": {
+  "entities": ["fund", "certificate", "guarantee", "covenant", "fund_manager"],
+  "relations": [
+   {"subject": "fund", "relation": "holds", "object": "certificate"},
+   {"subject": "certificate", "relation": "has_covenant", "object": "covenant"},
+   {"subject": "certificate", "relation": "guaranteed_by", "object": "guarantee"},
+   {"subject": "fund_manager", "relation": "manages", "object": "fund"}
+  ]
+ },
+ "value": {
+  "score": 3,
+  "reason": "News on the credit of each CRI and on vacancy moves the price of an FII, and no open table has it."
+ },
+ "effort": {"score": 3, "reason": "Each manager has its own layout, with charts and tables in columns."}
+}

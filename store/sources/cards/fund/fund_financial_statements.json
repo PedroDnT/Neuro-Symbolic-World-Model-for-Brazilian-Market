@@ -1,0 +1,106 @@
+{
+ "id": "fund_financial_statements",
+ "name": "Demonstrações financeiras auditadas de fundo",
+ "group": "fund",
+ "covers": [
+  "fnet:informes_periodicos/demonstracoes_financeiras",
+  "fnet:outras_demonstracoes_financeiras/demonstracoes_financeiras_encerramento_de_atividades",
+  "fnet:outras_demonstracoes_financeiras/demonstracoes_financeiras_fusao_cisao_e_incorporacao",
+  "fnet:outras_demonstracoes_financeiras/demonstracoes_financeiras_substituicao_de_administrador",
+  "fnet:outras_informacoes/demonstracoes_financeiras_em_ingles"
+ ],
+ "facts": [
+  {
+   "fact": "annual_report",
+   "quote": "Relatório dos Auditores Independentes sobre as demonstrações contábeis",
+   "page": 1,
+   "url": "https://site-idsf-files.s3.amazonaws.com/Documents/420231122025%20-%20BOREAL%20I%20-%20DF.pdf?versionId=ZRm0b94PSHBQPYFRXuZAdP7sUxeDhn_X",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "delinquency",
+   "quote": "Devedor 1 42 41.401 587 41.988 -40 21,32%",
+   "page": 20,
+   "url": "https://site-idsf-files.s3.amazonaws.com/Documents/420231122025%20-%20BOREAL%20I%20-%20DF.pdf?versionId=ZRm0b94PSHBQPYFRXuZAdP7sUxeDhn_X",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "fund_portfolio",
+   "quote": "Coteminas 21G0785091 20/07/2031 78.081 74.910",
+   "page": 18,
+   "url": "https://filemanager-cdn.mziq.com/published/76cc1bcf-2c73-43ec-aedb-71ae579cdfcd/08b59f6c-7264-469c-8dc4-9333c1bbe224_32400250000105-IFP26092026V01-001329255.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "auditor",
+   "quote": "ERNST & YOUNG",
+   "page": 6,
+   "url": "https://filemanager-cdn.mziq.com/published/76cc1bcf-2c73-43ec-aedb-71ae579cdfcd/08b59f6c-7264-469c-8dc4-9333c1bbe224_32400250000105-IFP26092026V01-001329255.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "appraisal_value",
+   "quote": "valor justo no montante de R$98.010 mil",
+   "page": 4,
+   "url": "https://www.hedgeinvest.com.br/arquivos/HOFC/Demonstracoes_Financeiras/2025_12_HOFC_Demonstracao_Financeira.pdf",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the fund",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "3 of the 3 statements that were opened"
+  },
+  {
+   "key": "asset_code",
+   "of": "the CRI in the portfolio",
+   "printed": true,
+   "fill_rate": 0.33,
+   "basis": "1 of the 3 statements: 52 different codes"
+  }
+ ],
+ "format": ["pdf"],
+ "documents": {"count": 2706, "basis": "fnet_types.json: documents of these 5 types, delivered from 2026-06-01 to 2026-11-30"},
+ "access": {
+  "status": "open",
+  "note": "Files of Fundos.NET. Its server refuses programs (HTTP 403 on 2026-12-27, see fnet_types.json), so no request was made to it; the 3 files come from the sites and the file host of the administrators and the managers."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "registered_only",
+  "tables": ["fnet_document"],
+  "pointer": "src/store/schema.sql:1490: fnet_document holds the row of the register with its id, never the content"
+ },
+ "opened": [
+  {
+   "url": "https://site-idsf-files.s3.amazonaws.com/Documents/420231122025%20-%20BOREAL%20I%20-%20DF.pdf?versionId=ZRm0b94PSHBQPYFRXuZAdP7sUxeDhn_X",
+   "layout": "A FIDC of the administrator ID: 47 pages, provision table and largest debtors without a name",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://filemanager-cdn.mziq.com/published/76cc1bcf-2c73-43ec-aedb-71ae579cdfcd/08b59f6c-7264-469c-8dc4-9333c1bbe224_32400250000105-IFP26092026V01-001329255.pdf",
+   "layout": "An FII of CRI, administrator Intrag, auditor EY: each CRI with code and debtor",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://www.hedgeinvest.com.br/arquivos/HOFC/Demonstracoes_Financeiras/2025_12_HOFC_Demonstracao_Financeira.pdf",
+   "layout": "An FII of offices, administrator Hedge: value and discount rate of each building",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "The notes have the provision, the largest debtors, the guarantee of each CRI and the related parties. The audit opinion alone does not need the PDF: cvm:fi-doc-eventual has it as a column.",
+ "question": "Que fundos têm ressalva do auditor sobre o valor da carteira, e por quê?",
+ "feeds": {
+  "entities": ["fund", "auditor", "certificate", "document"],
+  "relations": [
+   {"subject": "auditor", "relation": "audits", "object": "fund"},
+   {"subject": "fund", "relation": "holds", "object": "certificate"}
+  ]
+ },
+ "value": {"score": 2, "reason": "Once a year and late; the monthly forms have the main numbers."},
+ "effort": {"score": 3, "reason": "30 to 60 pages, with 1 layout for each auditor and administrator."}
+}

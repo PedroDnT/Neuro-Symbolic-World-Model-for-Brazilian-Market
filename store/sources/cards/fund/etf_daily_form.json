@@ -1,0 +1,38 @@
+{
+ "id": "etf_daily_form",
+ "name": "Informe diário de ETF",
+ "group": "fund",
+ "covers": ["fnet:informes_periodicos/informe_diario"],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the fund",
+   "printed": false,
+   "fill_rate": null,
+   "basis": "not opened: the register of the fund site gives the CNPJ as a search filter (SILO-BZ: fnet_document_filter)"
+  }
+ ],
+ "format": ["xml"],
+ "documents": {"count": 29450, "basis": "fnet_types.json: documents of this type, delivered from 2026-06-01 to 2026-11-30"},
+ "access": {
+  "status": "blocked",
+  "note": "Files of Fundos.NET. Its server refuses programs (HTTP 403 on 2026-12-27, see fnet_types.json), so no request was made to it; no other public copy was found."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "registered_only",
+  "tables": ["fnet_document"],
+  "pointer": "src/store/schema.sql:1490: fnet_document holds the row of the register with its id, never the content"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: the form is only on Fundos.NET. What is known: the open delivery table has 4,541 first deliveries of the daily form by index funds (CLASSES FIIM) on Fundos.NET in November 2026, and the open daily file of that month has no row of that class (486,579 FIF, 247 FAPI, 98 FI). So this is where the daily equity of the ETF is, and why etf_daily is empty in SILO-BZ (docs/reference/ETF_AND_PERFORMANCE.md:44 gives another cause).",
+ "question": "Qual é a cota patrimonial e a captação diária de cada ETF?",
+ "feeds": {"entities": ["fund"], "relations": []},
+ "value": {"score": 2, "reason": "The daily equity and flow of about 250 ETF, which SILO-BZ takes from a web site today."},
+ "effort": {
+  "score": 3,
+  "reason": "A structured form, but only on a server that refuses programs; 1 document for each fund and day."
+ }
+}

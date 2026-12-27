@@ -1,0 +1,104 @@
+{
+ "id": "certificate_form_unread_tables",
+ "name": "Informe mensal de CRI, CRA e outros títulos: dados gerais, créditos e desembolso",
+ "group": "fund",
+ "covers": ["cvm:securit-doc-inf_mensal_cri", "cvm:securit-doc-inf_mensal_cra", "cvm:securit-doc-inf_mensal_ots"],
+ "facts": [
+  {
+   "fact": "trustee",
+   "quote": "PENTAGONO S A DTVM",
+   "column": "inf_mensal_cri_geral_2026.csv: Agente_Fiduciario",
+   "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "guarantee",
+   "quote": "Fundo - Reserva Fiança  Penhor - Outros.",
+   "column": "inf_mensal_cri_geral_2026.csv: Sobrecolateralizacao",
+   "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "collateral",
+   "quote": "Contrato de PPP",
+   "column": "inf_mensal_cri_geral_2026.csv: Detalhamento_Lastro",
+   "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "delinquency",
+   "quote": "3300590.54",
+   "column": "inf_mensal_cri_creditos_2026.csv: Nao_Pagos_Acima361Dias",
+   "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "rating",
+   "quote": "AUSTIN RATING SERVICOS FINANCEIROS LTDA",
+   "column": "inf_mensal_cri_geral_2026.csv: Agencia_Classificadora",
+   "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "isin",
+   "of": "the certificate",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "24,027 of the 24,027 rows of inf_mensal_cri_geral_2026.csv fill Codigo_Identificacao_Certificado"
+  },
+  {
+   "key": "cnpj",
+   "of": "the securitizer",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "24,027 of the 24,027 rows of inf_mensal_cri_geral_2026.csv fill CNPJ_Emissora"
+  },
+  {
+   "key": "cnpj",
+   "of": "the trustee",
+   "printed": false,
+   "fill_rate": 0.0,
+   "basis": "0 of the 24,027 rows of the member geral fill CNPJ_Agente_Fiduciario: only the name"
+  }
+ ],
+ "format": ["csv"],
+ "documents": {
+  "count": 24027,
+  "basis": "monthly forms of 2,713 CRI in 2026 (member geral); CRA and the other titles were not counted"
+ },
+ "access": {
+  "status": "open",
+  "note": "Open files under dados.cvm.gov.br/dados, no login: every download of 2026-12-27 answered."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "registered_only",
+  "tables": ["cvm_securit_serie"],
+  "pointer": "PARTIAL: the archive is downloaded and other members are read; these are not. src/fetchers/cvm_config.py:645-707: classe, fluxo_caixa, cedente_devedor and ativo_passivo have a reader; geral, creditos, carteira, desembolso and derivativos do not"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
+   "layout": "CVM: 9 members, the archive of CRI; the archives of CRA and of other titles were not opened",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "The trustee (2,707 of 2,713 CRI), the guarantees in words, the rating agency and the age of the unpaid credits are open data. In their last form of 2026, 456 CRI had unpaid credits.",
+ "question": "Que CRI têm créditos vencidos há mais de 180 dias, quem é o agente fiduciário e que garantia existe?",
+ "feeds": {
+  "entities": ["certificate", "trustee", "guarantee", "rating_agency", "issuer"],
+  "relations": [
+   {"subject": "issuer", "relation": "issued", "object": "certificate"},
+   {"subject": "trustee", "relation": "represents_holders_of", "object": "certificate"},
+   {"subject": "certificate", "relation": "guaranteed_by", "object": "guarantee"}
+  ]
+ },
+ "value": {"score": 2, "reason": "Trustee, guarantee and delinquency of each certificate, every month; it is an open table."},
+ "effort": {
+  "score": 1,
+  "reason": "Members of an archive with a reader and the same key; the texts are free text of the securitizer."
+ }
+}
