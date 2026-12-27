@@ -61,12 +61,19 @@ def test_check_cnpj(value, expected):
     ("cvm", "audit_opinion", {"company_cnpj": None}, "company_cnpj: cnpj_missing"),
     ("rating", "rating_claim", {"company_cnpj": ZEROS}, "company_cnpj: cnpj_zeros"),
     ("trustee", "document", {"source_id": "", "company_cnpj": None}, "source_id: blank_text"),
+    ("trustee", "instrument", {"asset_code": "NC00EXMP00001"}, "asset_code: string_pattern_mismatch"),
+    ("trustee", "instrument", {"asset_code": CPF}, "asset_code: string_pattern_mismatch"),
 ])
 def test_a_bad_key_refuses_the_row(one, place, table, changes, reason):
     report, _ = one(place, table, **changes)
     assert dict(report.refused(table)) == {reason: 1} and len(report.refusals) == 1
     assert report.read[table] == report.loaded[table] + report.repeated[table] + 1
     assert f"refused 1 x {reason}" in str(report)
+
+
+def test_the_code_of_a_commercial_note_has_11_characters(one):
+    report, stored = one("trustee", "instrument", asset_code="NC00EXMP001")
+    assert report.refusals == [] and "NC00EXMP001" in stored
 
 
 @pytest.mark.parametrize("place, table, changes, why", [
