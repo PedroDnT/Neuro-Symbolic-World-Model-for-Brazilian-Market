@@ -1,0 +1,111 @@
+{
+ "report": "004030IPE300420260151885213-96_1",
+ "trustee": "Oliveira Trust",
+ "is_annual_report": true,
+ "note": null,
+ "instruments": [
+  {
+   "asset_code": "CSNAA4",
+   "isin": null,
+   "issue": "14",
+   "series": "1",
+   "page": 1,
+   "quote": "SÉRIE(S) 1ª 2ª CÓDIGO DO ATIVO CSNAA4 CSNAB4 CÓDIGO DO ISIN Não há Não há"
+  },
+  {
+   "asset_code": "CSNAB4",
+   "isin": null,
+   "issue": "14",
+   "series": "2",
+   "page": 1,
+   "quote": "SÉRIE(S) 1ª 2ª CÓDIGO DO ATIVO CSNAA4 CSNAB4 CÓDIGO DO ISIN Não há Não há"
+  },
+  {
+   "asset_code": "CSNAC4",
+   "isin": null,
+   "issue": "14",
+   "series": "3",
+   "page": 2,
+   "quote": "SÉRIE(S) 3ª CÓDIGO DO ATIVO CSNAC4 CÓDIGO DO ISIN Não há"
+  }
+ ],
+ "covenant_tests": [
+  {
+   "asset_code": "CSNAA4",
+   "state": "read",
+   "metric": "net_debt_to_ebitda",
+   "metric_as_written": "Dívida líquida/EBITDA",
+   "comparator": "<=",
+   "limit_value": 4.5,
+   "level": 3.49,
+   "level_unit": "times",
+   "period_end": "2025-12-31",
+   "result_as_printed": "Ok",
+   "index_owner": "issuer",
+   "breach_condition": null,
+   "page": 3,
+   "quote": "ÍNDICE 2025 Dívida líquida/EBITDA Limite Resultado 3,490 <=4,500 Ok"
+  },
+  {
+   "asset_code": "CSNAB4",
+   "state": "read",
+   "metric": "net_debt_to_ebitda",
+   "metric_as_written": "Dívida líquida/EBITDA",
+   "comparator": "<=",
+   "limit_value": 4.5,
+   "level": 3.49,
+   "level_unit": "times",
+   "period_end": "2025-12-31",
+   "result_as_printed": "Ok",
+   "index_owner": "issuer",
+   "breach_condition": null,
+   "page": 3,
+   "quote": "ÍNDICE 2025 Dívida líquida/EBITDA Limite Resultado 3,490 <=4,500 Ok"
+  },
+  {
+   "asset_code": "CSNAC4",
+   "state": "read",
+   "metric": "net_debt_to_ebitda",
+   "metric_as_written": "Dívida líquida/EBITDA",
+   "comparator": "<=",
+   "limit_value": 4.5,
+   "level": 3.49,
+   "level_unit": "times",
+   "period_end": "2025-12-31",
+   "result_as_printed": "Ok",
+   "index_owner": "issuer",
+   "breach_condition": null,
+   "page": 3,
+   "quote": "ÍNDICE 2025 Dívida líquida/EBITDA Limite Resultado 3,490 <=4,500 Ok"
+  }
+ ],
+ "rating_claims": [
+  {
+   "asset_code": "CSNAA4",
+   "state": "read",
+   "agency": "Fitch Rating",
+   "grade": "AAA(bra)",
+   "rating_date": "2024-08-07",
+   "page": 2,
+   "quote": "AAA(bra) emitida pela Fitch Rating em 07/08/2024"
+  },
+  {
+   "asset_code": "CSNAB4",
+   "state": "read",
+   "agency": "Fitch Ratings",
+   "grade": "BB-",
+   "rating_date": "2025-08-04",
+   "page": 2,
+   "quote": "BB- emitida pela Fitch Ratings em 04/08/2025"
+  },
+  {
+   "asset_code": "CSNAC4",
+   "state": "no_rating",
+   "agency": null,
+   "grade": null,
+   "rating_date": null,
+   "page": 2,
+   "quote": "RATING Não há. PAGAMENTOS EFETUADOS"
+  }
+ ]
+}

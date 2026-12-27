@@ -1,0 +1,78 @@
+{
+ "report": "014443IPE300420260118098262-76_1",
+ "trustee": "Pentágono",
+ "is_annual_report": true,
+ "note": null,
+ "instruments": [
+  {
+   "asset_code": "SBSPD7",
+   "isin": null,
+   "issue": "37",
+   "series": "1",
+   "page": 2,
+   "quote": "1ª SÉRIE CÓDIGO DO ATIVO SBSPD7"
+  },
+  {
+   "asset_code": "SBSPE7",
+   "isin": null,
+   "issue": "37",
+   "series": "2",
+   "page": 4,
+   "quote": "2ª SÉRIE CÓDIGO DO ATIVO SBSPE7"
+  }
+ ],
+ "covenant_tests": [
+  {
+   "asset_code": "SBSPD7",
+   "state": "no_covenant",
+   "metric": null,
+   "metric_as_written": null,
+   "comparator": null,
+   "limit_value": null,
+   "level": null,
+   "level_unit": null,
+   "period_end": null,
+   "result_as_printed": null,
+   "index_owner": null,
+   "breach_condition": null,
+   "page": 7,
+   "quote": "Gestaodivida@pentagonotrustee.com.br Não aplicável. 7. GARANTIAS DO ATIVO"
+  },
+  {
+   "asset_code": "SBSPE7",
+   "state": "no_covenant",
+   "metric": null,
+   "metric_as_written": null,
+   "comparator": null,
+   "limit_value": null,
+   "level": null,
+   "level_unit": null,
+   "period_end": null,
+   "result_as_printed": null,
+   "index_owner": null,
+   "breach_condition": null,
+   "page": 7,
+   "quote": "Gestaodivida@pentagonotrustee.com.br Não aplicável. 7. GARANTIAS DO ATIVO"
+  }
+ ],
+ "rating_claims": [
+  {
+   "asset_code": "SBSPD7",
+   "state": "stated",
+   "agency": "Fitch Ratings",
+   "grade": "AAA. (bra)",
+   "rating_date": null,
+   "page": 3,
+   "quote": "CLASSIFICAÇÃO DE RISCO (RATING) VIGENTE DA EMISSÃO* AAA. (bra) Fitch Ratings"
+  },
+  {
+   "asset_code": "SBSPE7",
+   "state": "stated",
+   "agency": "Fitch Ratings",
+   "grade": "AAA. (bra)",
+   "rating_date": null,
+   "page": 5,
+   "quote": "CLASSIFICAÇÃO DE RISCO (RATING) VIGENTE DA EMISSÃO* AAA. (bra) Fitch Ratings"
+  }
+ ]
+}
