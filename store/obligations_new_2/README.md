@@ -51,4 +51,5 @@ it, so it is in `set_aside.json`: it gives no point and costs no point. Where bo
 
 **Pictures:** the carrying schedule of ISA Energia is a chart with no text. It is not in the key.
 
-**Limit:** both readers are models, and they can share an error. The 270 items on which they agree were read once more only where a reader had a doubt.
+**Limit:** both readers are models, and they can share an error. The 270 items on which they agree were not all read again: only the doubts that the
+readers wrote were reviewed, and some of them on the page.
