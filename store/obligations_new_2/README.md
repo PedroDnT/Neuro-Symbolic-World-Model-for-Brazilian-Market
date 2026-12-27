@@ -45,6 +45,7 @@ For Randoncorp, the page prints only the name of the line. That it is funding of
 
 **Facts that the check refuses are in the key.** The readers saw 6 facts that a page proves and `src/obligations/check.py` refuses, in 5 of the 30
 filings. They have `take: add`. A model that reads them right still loses them, as in the 1st test.
+This was the check of the test. It was corrected afterwards and now proves all 6 (`docs/BENCHMARK_OBLIGATIONS.md`, last section).
 
 **A 2nd lease schedule of the same basis** is often printed in the note on liquidity risk. The instructions do not ask for it and do not forbid
 it, so it is in `set_aside.json`: it gives no point and costs no point. Where both readers gave the 2 schedules, both are in the key.

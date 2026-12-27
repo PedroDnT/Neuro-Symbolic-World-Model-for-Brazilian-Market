@@ -356,7 +356,7 @@ For lease maturities, what both models give is right in all cases, with a recall
   the maturities 0.946 and 0.908. Each number stays above 0.800.
 - Both readers of the key are models, and they can share an error with the 2 models of the test.
 
-### Errors of the check, not corrected yet
+### Errors of the check, found by this test
 
 1. **A wrong amount passes.** Randoncorp page 6 prints a price of R$ 1,00 in a filing in thousands. The check refuses 1 real and accepts R$ 1,000.
    Both models gave the wrong one. The amount is small, but the same error can come with a large one.
@@ -365,3 +365,32 @@ For lease maturities, what both models give is right in all cases, with a recall
 4. 1 table line cannot give 2 amounts for the same period, when it prints both the carrying and the undiscounted one (Azzas, Dimed).
 5. The schedule of Mangels page 32 is refused, because the title above it is of 2024. The same amounts are proven on page 49.
 6. The collection term of Magazine Luiza is refused, because the page prints the word "dias" only after the number of the parent company.
+
+## The check after the 2nd test
+
+The 6 errors above are corrected in `src/obligations/check.py`. No model was called: the stored replies were checked again.
+
+| Error | Now |
+|---|---|
+| R$ 1,00 passed as R$ 1,000 | An amount with "R$" and cents, and no unit beside it, is in reais. In a filing in millions it is refused, because it can be millions |
+| Periods in days | 30 days are 1 month. "Mais de 90 dias" ends at 12 months only when the next column is "Circulante" and prints the sum |
+| ">5 anos", and "1 a 5" with "anos" on another line | Both are read |
+| 2 amounts for 1 period in 1 line | Accepted as 1 carrying and 1 undiscounted amount, when they are 2 numbers and the undiscounted one is not the smaller. Refused when the columns are with and without future inflation |
+| Schedule below a table of 2024 | Accepted when it starts with the year after the reference date and its total is an amount of a table of the reference date above it |
+| Collection term with "dias" only after the 1st number | "37 dias na controladora e 47 no consolidado" proves 47 |
+
+Effect on all stored replies and readings: 41 right facts are gained, no right fact is lost, and the 2 wrong facts of R$ 1,000 are gone. 1 gained fact does not agree with
+the key: Mistral starts ">5 anos" of Dimed at 48 months, where the period before it ends, and the key says 60. The amount is right.
+
+All 6 facts of the key that the check refused are now proven when a model gives them.
+
+| Model | Result of the test | Same replies, corrected check |
+|---|---|---|
+| `mistralai/mistral-5-flash` | **0.925** | 0.929 |
+| `meta/muse-ember-1.1` | **0.915** | 0.924 |
+| Facts that both give: precision and recall | **0.968 and 0.758** | 0.979 and 0.767 |
+
+**The result of the test stays the 1st column.** The check was corrected with these companies in view, so the 2nd column is optimistic. `score.json` and
+`interval.json` of `store/benchmark_obligations_new_2/` hold the result of the test. A new `--score` gives the later one.
+
+Still refused: the label "1º ano", which rule 23 of the instructions reads as 0 to 12 months. It was seen in 1 table with future inflation (filing 155189).

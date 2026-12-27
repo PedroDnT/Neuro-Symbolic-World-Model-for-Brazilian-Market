@@ -2,9 +2,10 @@
 
 The quote, the numbers and the unit follow the rules of src/extraction_v2/check.py, and the same code applies them.
 Added here:
-- names and periods: a plural in a name, "2031+", "fev/26", "mais de 1 ano e menos de 5 anos", headings that break over 2 lines;
+- names and periods: a plural in a name, "2031+", "fev/26", "mais de 1 ano e menos de 5 anos", ">5 anos", periods in days, headings
+  that break over 2 lines, and 1 table line with the carrying and the undiscounted amount of the same period;
 - units: the unit that the filing uses, amounts in words and results per share that declare none, and a refusal of a
-  page that declares a larger unit than the rest of the filing;
+  page that declares a larger unit than the rest of the filing. "R$ 1,00" with cents and no unit beside it is in reais;
 - years: the last line of a table of movements, a sentence below a table, a heading of bare years, and a refusal of an
   amount that stands in the column of the prior year, or on a page that can print the titles of its tables below them;
 - liabilities printed in parentheses, the average term in days, and the fixed questions with their 3 answers.
@@ -57,6 +58,9 @@ _TITLE = re.compile(r"(?:(?:consolidado|controladora)\s+)?(20[0-9]{2})", re.I)  
 _OPENING = re.compile(rf"{debt._OPENING.pattern}(?:\s+{debt._COUNT}(?!\s*(?:a|e|at[ée]|anos?|m[eê]s(?:es)?)\b))?", re.I)
 _ENDING = re.compile(rf"{debt._DISTANCE.pattern}|\b(?:anos?|m[eê]s(?:es)?)\b", re.I)
 _WHOLE = re.compile(rf"(?:{debt._OPENING.pattern}\s+)?{debt._DISTANCE.pattern}\s*$", re.I)
+_DAYS = re.compile(r"(?:(?P<up>at[ée]|em at[ée]|menos (?:de|que)|inferior a)|(?P<open>mais (?:de|que)|acima de|superior a|ap[óo]s)|(?:de |entre )?"
+                   r"(?P<first>[0-9]+)(?: dias)? (?:a|at[ée]|e))\s?(?P<last>[0-9]+) dias", re.I)
+_CENTS = re.compile(r",[0-9]{2}$")
 _MONTH_YEAR = re.compile(r"(ap[óo]s\s+)?([a-zç]{3,9})\.?/([0-9]{2})", re.I)
 
 
@@ -113,6 +117,8 @@ class _PageText(debt.PageText):
         month = debt._MONTHS.split("|")[reference.month - 1]
         day = re.compile(rf"(?<![0-9]){reference.day}(?:/{reference.month:02d}/|\s+de\s+{month}\s+de\s+)(20[0-9]{{2}})(?![0-9])", re.I)
         end = self.text.find("\n", at)
+        if self._schedule_of_the_year(at, reference):
+            return [reference.year]
         dates = list(day.finditer(self.text, 0, len(self.text) if end < 0 else end))
         if dates and int(dates[-1][1]) == reference.year:
             start = self.text.rfind("\n", 0, dates[-1].start()) + 1
@@ -132,6 +138,37 @@ class _PageText(debt.PageText):
             if not dates or dates[-1].start() < heading:
                 return [reference.year]
         return above
+
+    def _schedule_of_the_year(self, at: int, reference: date) -> bool:
+        """A schedule by year with no date of its own, below a table of the prior year. It is of the reference date when it starts with
+        the year after it, and when its total is also an amount of a table of the reference date above it on this page."""
+        lines = list(re.finditer("[^\n]+", self.text))
+        here = next((number for number, line in enumerate(lines) if line.start() <= at < line.end()), None)
+        if here is None or not (row := re.compile(r"\s*20[0-9]{2}\b")).match(lines[here][0]):
+            return False
+        first, last = here, here
+        while first and row.match(lines[first - 1][0]):
+            first -= 1
+        while last + 1 < len(lines) and row.match(lines[last + 1][0]):
+            last += 1
+        if int(lines[first][0].split()[0][:4]) != reference.year + 1 or last + 1 == len(lines) or not re.match(r"\s*total\b", lines[last + 1][0], re.I):
+            return False
+        totals = {self.text[slice(*cell)] for cell in self.cells(lines[last + 1].span())}
+        return any(super(_PageText, self).balance_years_above(line.start(), reference) == [reference.year]
+                   and any(self.text[slice(*cell)] in totals for cell in self.cells(line.span()))
+                   for line in lines[:first] if any("." in total and total in line[0] for total in totals))
+
+    def heading_names_inflation(self, at: int) -> bool:
+        """The column headings of the table at a position name inflation: 1 column has it and the other has not, so neither is discounted."""
+        lines = self.text[:self.text.rfind("\n", 0, at) + 1].split("\n")[:-1]
+        while lines and re.search(r"[0-9]\.[0-9]{3}", lines[-1]):
+            lines.pop()
+        for line in reversed(lines):
+            if line.rstrip().endswith((".", ":")):
+                return False
+            if re.search(r"\binfla[çc][ãa]o\b", line, re.I):
+                return True
+        return False
 
     def _years_of_the_sentence(self, at: int, amount: debt.Number, day: re.Pattern, reference: date) -> list[int]:
         """An amount in a sentence: the date before it, or the one right after it. The heading of a table above does not count.
@@ -210,10 +247,15 @@ class _Checker(debt._Checker):
         larger unit than the general one is refused: it can be a misprint, and a wrong unit makes an amount 1,000 times
         too large. "R$ 3,2 bilhões" is no such case, because the unit stands beside the number.
         """
-        beside = any(number.unit for _, usable in places for numbers in usable for number in numbers)
+        numbers = [number for _, usable in places for numbers in usable for number in numbers]
+        beside = any(number.unit for number in numbers)
         general = self._general_unit
         if not beside and general and len(page.units) == 1 and UNIT_FACTORS[max(page.units)] > UNIT_FACTORS[general]:
             raise debt.Rejected("unit_conflict", f"the page declares {max(page.units)} and the filing {general}")
+        if not beside and numbers and all(number.in_reais and _CENTS.search(number.raw) for number in numbers):
+            if item.unit != "reais" or general == "million":  # in a filing in millions, "R$ 3,25" can be millions
+                raise debt.Rejected("unit_conflict", "an amount with R$ and cents, and no unit beside it, is in reais")
+            return 1, "stated"
         factor, basis = super()._unit(item, page, places)
         if factor or page.units:
             return factor, basis
@@ -249,6 +291,13 @@ class _Checker(debt._Checker):
 
     def _relative(self, item: MaturityBucketItem, label: str, ends: set[int]) -> tuple[int, Optional[int]]:
         """Also reads "fev/26" in a filing of February 2025: 0 to 12 months. "Após fevereiro/30" is open."""
+        plain = " ".join(item.period_label.split())
+        if days := _DAYS.fullmatch(plain):
+            if (item.from_months, item.to_months) not in self._months_of_days(item, days):
+                raise debt.Rejected("label_months_mismatch", f"months {item.from_months} to {item.to_months} for the label {label[:60]}")
+            return calendar_years(self.reference, item.from_months, item.to_months)
+        if re.fullmatch(r"[0-9]+ a [0-9]+", plain) and (unit := self._unit_below(item.page, plain)):
+            item = item.model_copy(update={"period_label": f"{plain} {unit}"})
         found = _MONTH_YEAR.fullmatch(item.period_label.strip())
         month = debt._MONTHS.split("|")[self.reference.month - 1]
         if not found or found[2].casefold() not in (month, month[:3]):
@@ -258,8 +307,46 @@ class _Checker(debt._Checker):
             raise debt.Rejected("label_months_mismatch", f"months {item.from_months} to {item.to_months} for the label {label[:60]}")
         return calendar_years(self.reference, item.from_months, item.to_months)
 
+    def _months_of_days(self, item: MaturityBucketItem, days: re.Match) -> list[tuple[int, Optional[int]]]:
+        """The months that a label in days allows: 30 days are 1 month. "De 31 a 90 dias" starts at 1 month.
+
+        "Mais de 90 dias" has no end. It ends at 12 months when the next column is "Circulante" and prints the sum of the
+        period before and of this one.
+        """
+        last = 12 if days["last"] in ("360", "365") else int(days["last"]) / 30
+        if last != int(last):
+            return []
+        if days["up"]:
+            return [(0, int(last))]
+        if days["first"]:
+            first = int(days["first"])
+            return [(first // 30, int(last))] if first % 30 in (0, 1) else []
+        allowed = [(int(last), None)]
+        page = self.pages[item.page]
+        for span in page.matches(normalize(item.quote)) if len(item.amounts) == 1 else []:
+            cells = [page.text[slice(*cell)] for cell in page.cells(span)]
+            block = page.heading_above(span[0], self.reference.year)
+            values = [Decimal(text) if (text := re.sub("[^0-9]", "", cell)) else Decimal(0) for cell in cells]
+            at = [number for number, cell in enumerate(cells) if cell.strip("()") == item.amounts[0].strip("()")]
+            heading = normalize(page.text[slice(*block)]) if block else ""
+            if last < 12 and len(at) == 1 and 0 < at[0] < len(cells) - 1 and normalize(item.period_label) + "circulante" in heading \
+                    and values[at[0] - 1] + values[at[0]] == values[at[0] + 1]:
+                allowed.append((int(last), 12))
+        return allowed
+
+    def _unit_below(self, number: int, label: str) -> Optional[str]:
+        """The unit of a heading "1 a 5" that stands on a line below it: a line that prints only "anos anos"."""
+        lines = [" ".join(line.split()) for line in self.pages[number].text.split("\n")]
+        units = set()
+        for at, line in enumerate(lines):
+            if line == label:
+                below = next((one.split() for one in lines[at + 1:at + 9] if re.fullmatch(r"(anos|meses)(?: \1)+", one)), [])
+                units |= set(below) or {""}
+        return units.pop() if len(units) == 1 else None
+
     @staticmethod
     def _months_agree(label: str, start: int, end: Optional[int], ends: set[int]) -> bool:
+        label = re.sub(r"^\s*>\s*(?:de\s+)?", "mais de ", re.sub(r"^\s*<\s*(?:de\s+)?", "menos de ", label))
         if start == 0 and re.fullmatch(rf"\s*(?:de\s+)?1\s+a\s+{end}\s+meses\s*", label, re.I):
             return True  # "De 1 a 12 meses", like "De 13 a 24 meses" that starts at 12
         between = re.fullmatch(r"\s*mais\s+de\s+(.+?)\s+(?:e|at[ée])\s+(?:menos\s+de\s+)?(.+)", label, re.I | re.S)
@@ -282,8 +369,10 @@ class _Checker(debt._Checker):
             raise debt.Rejected("contract", "term_days: 1 number, no unit, only for receivables_sold")
         page, spans = self._locate(item, item.amounts)
         days = self._parse(item.amounts[0], "amount_is_a_dash", "amount_not_a_number")
-        if not any(number.value == days and re.match(r"\s*dias\b", page.text[number.end:number.end + 8], re.I)
-                   for span in spans for number in page.numbers_in(span)):
+        # "37 dias na controladora e 47 no consolidado": the word "dias" also counts for the 2nd number.
+        shared = re.compile(rf"[0-9]+\s+dias\s+na\s+controladora,?\s+e\s+(?:de\s+)?{re.escape(item.amounts[0])}\s+no\s+consolidado\b", re.I)
+        if not any((number.value == days and re.match(r"\s*dias\b", page.text[number.end:number.end + 8], re.I))
+                   or shared.search(page.text, *span) for span in spans for number in page.numbers_in(span)):
             raise debt.Rejected("amount_not_in_quote", f"the quote does not print {item.amounts[0]} dias")
         return days
 
@@ -306,6 +395,44 @@ def _answers(reading: Obligations, pages: dict[int, debt.PageText], proven: set[
     return problems
 
 
+def _leases(checker: _Checker, items: list[MaturityBucketItem], pages: list[Page], reference: date) -> tuple[list[MaturityBucketRecord], list[str]]:
+    """The proven maturities of the leases, and the problems.
+
+    The debt check allows 1 amount for each period of a table line. A lease table can print 2, the undiscounted and the carrying one,
+    so the carrying items of such a line go through a check of their own. The 2 amounts of a period must be 2 numbers of the
+    page, and the undiscounted one cannot be the smaller.
+    """
+    def period(item):
+        return (item.page, normalize(item.quote), item.period_basis, item.from_months, item.to_months, item.first_year, item.last_year)
+
+    undiscounted = {period(item) for item in items if item.amount_basis == "undiscounted"}
+    apart = [index for index, item in enumerate(items) if item.amount_basis == "carrying" and period(item) in undiscounted]
+    parts = [(checker, [index for index in range(len(items)) if index not in apart])]
+    if apart:
+        parts.append((_Checker(pages, run_id="check", reference_date=reference, reader="text", filed_debt=None), apart))
+    for one, indexes in parts:
+        one.read(Extraction(debt_lines=[], maturity_buckets=[items[index] for index in indexes], covenants=[]), 1, defaultdict(set))
+    if apart:
+        kept = [one.kept["maturity_bucket"] for one, _ in parts]
+        for carrying in list(kept[1]):
+            for other in list(kept[0]):
+                if other.item.page != carrying.item.page:
+                    continue
+                inflation = period(other.item) == period(carrying.item) and other.page.heading_names_inflation(other.span[0])
+                same = {number.start for number in other.chosen} & {number.start for number in carrying.chosen}
+                if same or inflation or (period(other.item) == period(carrying.item) and other.total() < carrying.total()):
+                    detail = "2 items claim the same number" if same else "the 2 columns are with and without future inflation" if inflation \
+                        else "the undiscounted amount is smaller than the carrying one"
+                    parts[0][0]._remove([other], 1, "period_given_twice", detail)
+                    parts[1][0]._remove([carrying], 1, "period_given_twice", detail)
+    records, problems = [], []
+    for one, indexes in parts:
+        result = one.finish()
+        records += result.records["maturity_bucket"]
+        problems += [(indexes[drop.index], f"lease maturity {indexes[drop.index]}: {drop.reason}: {drop.detail}") for drop in result.drops]
+    return records, [text for _, text in sorted(problems)]
+
+
 def check(reading: Obligations, pages: Iterable[Page], *, reference_date: date) -> Checked:
     pages, result = list(pages), Checked()
     checker = _Checker(pages, run_id="check", reference_date=reference_date, reader="text", filed_debt=None)
@@ -320,10 +447,8 @@ def check(reading: Obligations, pages: Iterable[Page], *, reference_date: date) 
             result.problems.append(f"item {index} ({item.kind}, page {item.page}): the same item twice")
             continue
         result.obligations.append(found)
-    checker.read(Extraction(debt_lines=[], maturity_buckets=reading.lease_maturities, covenants=[]), 1, defaultdict(set))
-    leases = checker.finish()
-    result.lease_maturities = leases.records["maturity_bucket"]
-    result.problems += [f"lease maturity {drop.index}: {drop.reason}: {drop.detail}" for drop in leases.drops]
+    result.lease_maturities, problems = _leases(checker, reading.lease_maturities, pages, reference_date)
+    result.problems += problems
     result.problems += [f"lease maturity {index}: includes_leases is false"
                         for index, item in enumerate(reading.lease_maturities) if not item.includes_leases]
     proven = {found.item.kind for found in result.obligations if found.item.measure != "term_days"}

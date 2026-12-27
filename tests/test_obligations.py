@@ -211,14 +211,14 @@ def test_the_stored_pages_are_whole():
 NEW = gold.STORE.parent / "obligations_new"
 
 
-def new(id_doc: int, items=(), leases=()):
-    filing = gold.filings(NEW)[id_doc]
-    given = reading([item(source="table", measure="balance", recorded="other_liability", **one) for one in items])
+def new(id_doc: int, items=(), leases=(), store=NEW):
+    filing = gold.filings(store)[id_doc]
+    given = reading([item(**dict(source="table", measure="balance", recorded="other_liability") | one) for one in items])
     given = Obligations.model_validate(given.model_dump() | {"lease_maturities": [{
         "unit": "thousand", "unit_as_written": "Em milhares de reais", "period_basis": "relative", "from_months": None,
         "to_months": None, "first_year": None, "last_year": None, "starts_after_first_year": False,
         "amount_basis": "undiscounted", "includes_leases": True, "printed_as_outflow": False} | one for one in leases]})
-    found = check(given, gold.read_pages(filing, NEW / "pages"), reference_date=filing.reference_date)
+    found = check(given, gold.read_pages(filing, store / "pages"), reference_date=filing.reference_date)
     return [one.value for one in found.obligations] + [one.amount_brl for one in found.lease_maturities], \
         [problem for problem in found.problems if not problem.startswith("answer ")]
 
@@ -294,3 +294,79 @@ def test_a_table_with_its_title_below_does_not_give_the_prior_year(quote, label,
     values, problems = new(149619, leases=[dict(page=20, quote=quote, period_label=label, from_months=months[0], to_months=months[1],
                                                 amounts=[amount])])
     assert values == [] and len(problems) == 1 and "prior_year_table" in problems[0]
+
+
+# The pages of the 30 companies of the 2nd test: what the check refused by mistake, and wrong amounts that it let pass.
+NEW_2 = gold.STORE.parent / "obligations_new_2"
+CARAMURU = "Passivo de arrendamento 60.629 - 4.044 5.774 9.818 23.580 20.762 6.469 50.811"
+CARAMURU_UNIT = "milhares de reais"
+
+
+def lease(page, quote, label, amount, months, basis="undiscounted", **more):
+    return dict(page=page, quote=quote, period_label=label, amounts=[amount], from_months=months[0], to_months=months[1], amount_basis=basis) | more
+
+
+def year(page, quote, label, amount, years, basis):
+    return lease(page, quote, label, amount, (None, None), basis, period_basis="calendar", first_year=years[0], last_year=years[1])
+
+
+def test_a_price_with_cents_is_in_reais_and_not_in_thousands():
+    one = dict(page=6, kind="share_repurchase", name_as_written="Opção de Venda", amounts=["1,00"], recorded="off_balance",
+               quote="a) Opção de Venda: a KMP poderá vender à Randoncorp a totalidade de suas ações pelo valor de R$ 1,00")
+    assert new(155317, [one | dict(unit="reais", unit_as_written="R$")], store=NEW_2) == ([1], [])
+    values, problems = new(155317, [one], store=NEW_2)
+    assert values == [] and "unit_conflict" in problems[0]
+
+
+@pytest.mark.parametrize("id_doc, one, value", [
+    (155564, lease(86, CARAMURU, "Menos de \n90 dias", "4.044", (0, 3), "carrying", unit_as_written=CARAMURU_UNIT), 4_044_000),
+    (155564, lease(86, CARAMURU, "Mais de \n90 dias", "5.774", (3, 12), "carrying", unit_as_written=CARAMURU_UNIT), 5_774_000),
+    (155509, lease(37, ">5 anos 247.319 85.755 161.564", ">5 anos", "247.319", (60, None)), 247_319_000),
+    (155071, lease(61, "Passivo de arrendamento 42.885 15.467 44.496 8.346 68.309 423.234 85.729 480.913 420.286 986.928", "1 a 5",
+                   "480.913", (12, 60), unit_as_written="em R$ mil"), 480_913_000),
+    (155071, lease(61, "Passivo de arrendamento 42.885 15.467 44.496 8.346 68.309 423.234 85.729 480.913 420.286 986.928", "> de 5 anos",
+                   "420.286", (60, None), unit_as_written="em R$ mil"), 420_286_000),
+    (155850, year(32, "2026 1.153 1.280", "2026", "1.280", ("2026", "2026"), "carrying"), 1_280_000),
+    (155850, year(32, "2028 em diante 730 879", "2028 em diante", "879", ("2028", None), "carrying"), 879_000),
+])
+def test_a_right_period_of_the_2nd_test_is_no_longer_refused(id_doc, one, value):
+    assert new(id_doc, leases=[one], store=NEW_2) == ([value], [])
+
+
+@pytest.mark.parametrize("id_doc, one, reason", [
+    (155564, lease(86, CARAMURU, "Mais de \n90 dias", "5.774", (3, 24), "carrying", unit_as_written=CARAMURU_UNIT), "label_months_mismatch"),
+    (155564, lease(86, CARAMURU, "Menos de \n90 dias", "4.044", (0, 12), "carrying", unit_as_written=CARAMURU_UNIT), "label_months_mismatch"),
+    (155509, lease(37, ">5 anos 247.319 85.755 161.564", ">5 anos", "247.319", (48, 60)), "label_months_mismatch"),
+    # the same page, in the table of movements of 2024
+    (155850, lease(32, "Circulante 489 (648) 154 19 533 547", "Circulante", "547", (0, 12), "carrying"), "prior_year_table"),
+])
+def test_a_wrong_period_of_the_2nd_test_is_refused(id_doc, one, reason):
+    values, problems = new(id_doc, leases=[one], store=NEW_2)
+    assert values == [] and len(problems) == 1 and reason in problems[0]
+
+
+def test_a_line_can_give_the_carrying_and_the_undiscounted_amount_of_1_period():
+    quote = "2026 29.147 207.061 44.163 277.938"
+    both = [year(46, quote, "2026", "207.061", ("2026", "2026"), "carrying"), year(46, quote, "2026", "277.938", ("2026", "2026"), "undiscounted")]
+    values, problems = new(155271, leases=both, store=NEW_2)
+    assert sorted(values) == [207_061_000, 277_938_000] and problems == []
+    swapped = [both[0] | dict(amount_basis="undiscounted"), both[1] | dict(amount_basis="carrying")]
+    same = [both[0], both[0] | dict(amount_basis="undiscounted")]
+    for wrong in (swapped, same):
+        values, problems = new(155271, leases=wrong, store=NEW_2)
+        assert values == [] and len(problems) == 2 and all("period_given_twice" in one for one in problems)
+
+
+def test_the_word_days_can_stand_only_after_the_number_of_the_parent_company():
+    quote = "O prazo médio de recebimento das contas a receber de clientes é de 37 dias na controladora\ne 47 no consolidado em 31 de dezembro de 2025"
+    one = dict(page=10, quote=quote, kind="receivables_sold", name_as_written="contas a receber de clientes", measure="term_days", unit=None,
+               unit_as_written=None, recorded="not_stated")
+    assert new(155314, [one | dict(amounts=["47"])], store=NEW_2) == ([47], [])
+    assert new(155314, [one | dict(amounts=["31"])], store=NEW_2)[0] == []
+
+
+def test_a_table_with_and_without_future_inflation_is_no_discounted_and_undiscounted_pair():
+    quote = "2026 21.606 886 22.492"
+    both = [year(18, quote, "2026", "21.606", ("2026", "2026"), "carrying"), year(18, quote, "2026", "22.492", ("2026", "2026"), "undiscounted")]
+    values, problems = new(155691, leases=both)
+    assert values == [] and len(problems) == 2 and all("inflation" in one for one in problems)
