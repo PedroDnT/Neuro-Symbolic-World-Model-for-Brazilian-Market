@@ -20,7 +20,7 @@ from typing import Annotated, Any, ClassVar, Literal, Optional
 from pydantic import AfterValidator, BeforeValidator, ConfigDict, Field, ValidationInfo, model_validator
 from pydantic_core import PydanticCustomError
 
-from src.warehouse.records import MAX_INT, Date, Level, Positive
+from src.warehouse.records import MAX_INT, Date, Level, Positive, _exact
 from src.warehouse.records import Record as StrictRecord
 from src.warehouse.records import Text as AnyText
 
@@ -116,7 +116,8 @@ SourceName = Annotated[str, Field(pattern=r"^[a-z0-9_]+$")]
 Metric = Literal[
     "net_debt_to_ebitda", "ebitda_to_interest", "current_ratio", "debt_to_equity", "equity", "cash", "other"
 ]
-Percent = Annotated[Level, Field(ge=0, le=100)]
+# CVM prints a stake with 8 decimals, and the column has them.
+Percent = Annotated[Decimal, BeforeValidator(_exact), Field(ge=0, le=100, max_digits=11, decimal_places=8)]
 
 
 def _canonical(value: Any) -> Any:

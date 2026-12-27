@@ -15,14 +15,13 @@
    "sha256": "24d9f1312d96aac2a306256e7b3fa509349e90f7116540d592ed92c6d7c29dbc",
    "table": "company_control",
    "rows": 6465,
-   "loaded": 5607,
+   "loaded": 5609,
    "repeated": {
     "same_as_a_row_before": 17
    },
    "refused": {
     "child: cnpj_zeros": 836,
-    "same_company": 3,
-    "stake_percent: decimal_max_places": 2
+    "same_company": 3
    }
   },
   "fre_cia_aberta_auditor_2026.csv": {
@@ -53,10 +52,10 @@
   }
  },
  "rows": {
-  "company": 5917,
+  "company": 5918,
   "provider": 68,
   "document": 1332,
-  "company_control": 5607,
+  "company_control": 5609,
   "service": 961,
   "audit_opinion": 676
  }

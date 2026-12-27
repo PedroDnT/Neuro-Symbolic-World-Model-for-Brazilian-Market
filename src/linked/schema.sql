@@ -139,7 +139,7 @@ CREATE TABLE IF NOT EXISTS company_control (
     parent_cnpj TEXT NOT NULL,
     child_cnpj TEXT NOT NULL,
     reference_date DATE NOT NULL,
-    stake_percent NUMERIC(9, 6),
+    stake_percent NUMERIC(11, 8),
     source TEXT,
     source_id TEXT,
     version INTEGER,

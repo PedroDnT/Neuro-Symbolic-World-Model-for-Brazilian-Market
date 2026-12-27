@@ -57,6 +57,7 @@ def test_check_cnpj(value, expected):
     ("cvm", "company_control", {"child_cnpj": ZEROS}, "child_cnpj: cnpj_zeros"),
     ("cvm", "company_control", {"child_cnpj": BAD_DIGITS}, "child_cnpj: cnpj_check_digits"),
     ("cvm", "company_control", {"stake_percent": "100.5"}, "stake_percent: less_than_equal"),
+    ("cvm", "company_control", {"stake_percent": "99.999999999"}, "stake_percent: decimal_max_places"),
     ("cvm", "audit_opinion", {"company_cnpj": None}, "company_cnpj: cnpj_missing"),
     ("rating", "rating_claim", {"company_cnpj": ZEROS}, "company_cnpj: cnpj_zeros"),
     ("trustee", "document", {"source_id": "", "company_cnpj": None}, "source_id: blank_text"),
