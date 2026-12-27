@@ -628,7 +628,7 @@ W4: done
 W5: done
 W6: done
 W7: done
-W8: pending
+W8: running
 W9: pending
 W10: pending
 W11: pending
@@ -652,15 +652,15 @@ P6a: pending
 P6b: pending
 P6c: pending
 P6d: pending
-P7a: pending
+P7a: running
 P7b: pending
 P7c: pending
 P7d: pending
 P7e: pending
-P8a: pending
+P8a: running
 P8b: pending
 P9: pending
-P10: pending
+P10: running
 P11a: pending
 P11b: pending
 P11c: pending
