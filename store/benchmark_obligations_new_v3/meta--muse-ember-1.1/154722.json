@@ -1,0 +1,626 @@
+{
+ "id_doc": 154722,
+ "company": "TOTVS S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v3",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "aa8ef9ad08b0837c7ef3cf34e735b3523b0523bd898a89f37d62920fda8fc33e",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T10:01:35+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 52,
+      "quote": "Arrendamento mercantil (i) 223.596 98.090 258.933 126.418",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamento mercantil",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "258.933"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 55,
+      "quote": "Total 10.386 177.102 187.488 106.517 237.391 343.908",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Obrigações por aquisição de investimentos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "187.488"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 59,
+      "quote": "Refere-se a opção de compra pela Companhia e a opção de venda da B3 S.A. - Brasil, Bolsa, Balcão referente a participação minoritária de 37,5% da controlada Dimensa S.A.. No exercício findo em 31 de dezembro de 2025, o montante é de R$651.384",
+      "source": "text",
+      "kind": "share_repurchase",
+      "name_as_written": "Opção de compra de participação de não controladores",
+      "counterparty": "B3 S.A. - Brasil, Bolsa, Balcão",
+      "measure": "balance",
+      "amounts": [
+       "651.384"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 52,
+      "quote": "Passivo circulante 33.840 45.663 42.493 58.133",
+      "period_label": "Passivo circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "42.493"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 52,
+      "quote": "2027 42.354 9.070 49.734 11.317",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "49.734"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 52,
+      "quote": "2028 33.409 2.017 40.586 3.954",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "40.586"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 52,
+      "quote": "2029 32.132 1.000 38.684 2.763",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "38.684"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 52,
+      "quote": "2030 25.202 - 27.872 4.182",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "27.872"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 52,
+      "quote": "2031 em diante 56.659 - 59.564 -",
+      "period_label": "2031 em diante",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "59.564"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 31,
+      "quote": "Arrendamentos 59.010 108.665 80.198 72.221",
+      "period_label": "Menos de um ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "59.010"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 31,
+      "quote": "Arrendamentos 59.010 108.665 80.198 72.221",
+      "period_label": "Entre um e dois anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "108.665"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 31,
+      "quote": "Arrendamentos 59.010 108.665 80.198 72.221",
+      "period_label": "Entre dois e cinco anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "80.198"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 31,
+      "quote": "Arrendamentos 59.010 108.665 80.198 72.221",
+      "period_label": "Mais de cinco anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "72.221"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00474504228",
+   "cost_basis": "reported",
+   "input_tokens": 54059,
+   "output_tokens": 3651
+  },
+  {
+   "time": "2026-12-27T10:01:43+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 52,
+      "quote": "Arrendamento mercantil (i) 223.596 98.090 258.933 126.418",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamento mercantil",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "258.933"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 33,
+      "quote": "Obrigações por aquisição de investimentos 20 978 7.643 187.488 343.908",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Obrigações por aquisição de investimentos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "187.488"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 27,
+      "quote": "Opção de compra de participação de não controladores (ii) 22 Valor justo por meio do resultado 651.384 444.771",
+      "source": "table",
+      "kind": "share_repurchase",
+      "name_as_written": "Opção de compra de participação de não controladores",
+      "counterparty": "B3 S.A. - Brasil, Bolsa, Balcão",
+      "measure": "balance",
+      "amounts": [
+       "651.384"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 52,
+      "quote": "Passivo circulante 33.840 45.663 42.493 58.133",
+      "period_label": "Passivo circulante",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "42.493"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 52,
+      "quote": "2027 42.354 9.070 49.734 11.317",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "49.734"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 52,
+      "quote": "2028 33.409 2.017 40.586 3.954",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "40.586"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 52,
+      "quote": "2029 32.132 1.000 38.684 2.763",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "38.684"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 52,
+      "quote": "2030 25.202 - 27.872 4.182",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "27.872"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 52,
+      "quote": "2031 em diante 56.659 - 59.564 -",
+      "period_label": "2031 em diante",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "59.564"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 31,
+      "quote": "Arrendamentos 59.010 108.665 80.198 72.221",
+      "period_label": "Menos de um ano (i)",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "59.010"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 31,
+      "quote": "Arrendamentos 59.010 108.665 80.198 72.221",
+      "period_label": "Entre um e dois anos (i)",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "108.665"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 31,
+      "quote": "Arrendamentos 59.010 108.665 80.198 72.221",
+      "period_label": "Entre dois e cinco anos (i)",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "80.198"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 31,
+      "quote": "Arrendamentos 59.010 108.665 80.198 72.221",
+      "period_label": "Mais de cinco anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "72.221"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00230401512",
+   "cost_basis": "reported",
+   "input_tokens": 54408,
+   "output_tokens": 6260
+  }
+ ]
+}

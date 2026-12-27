@@ -1,0 +1,229 @@
+{
+ "id_doc": 155819,
+ "company": "TEXTIL RENAUXVIEW S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v3",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "2b50105d9402193aee2ce810ce59e88dc202538ead8fdb2b6cae1aae2bda6fda",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T10:03:15+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 24,
+      "quote": "TOTAL 12.759 10.643",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "OBRIGAÇÕES COM PARTES RELACIONADAS",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "12.759"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 19,
+      "quote": "CRÉDITOS NEGOCIADOS (originados de Debêntures extintas)** 3.218 2.991",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "CRÉDITOS NEGOCIADOS (originados de Debêntures extintas)",
+      "counterparty": "Debenturistas",
+      "measure": "balance",
+      "amounts": [
+       "3.218"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 21,
+      "quote": "CRÉDITOS NEGOCIADOS (originados de Debêntures extintas)** 112.874 106.740",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "CRÉDITOS NEGOCIADOS (originados de Debêntures extintas)",
+      "counterparty": "Debenturistas",
+      "measure": "balance",
+      "amounts": [
+       "112.874"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 32,
+      "quote": "O valor da dívida em 31 de dezembro de 2025 é de R$ 159.057mil e integralmente reconhecido no Passivo Não Circulante (Ver nota 33).",
+      "source": "text",
+      "kind": "other",
+      "name_as_written": "D&D Administradora de Bens Ltda",
+      "counterparty": "D&D Administradora de Bens Ltda",
+      "measure": "balance",
+      "amounts": [
+       "159.057"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "mil",
+      "recorded": "loan_note"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00368537796",
+   "cost_basis": "reported",
+   "input_tokens": 24971,
+   "output_tokens": 6771
+  },
+  {
+   "time": "2026-12-27T10:04:05+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 20,
+      "quote": "D&D Administradora de Bens Ltda.* 159.057 138.105",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "D&D Administradora de Bens Ltda.",
+      "counterparty": "D&D Administradora de Bens Ltda.",
+      "measure": "balance",
+      "amounts": [
+       "159.057"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "loan_note"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00204398964",
+   "cost_basis": "reported",
+   "input_tokens": 25195,
+   "output_tokens": 7362
+  }
+ ]
+}
