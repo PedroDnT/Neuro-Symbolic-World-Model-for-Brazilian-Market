@@ -6,7 +6,7 @@
 | File | What it holds |
 |---|---|
 | `filings.csv` | The file of each filing: its hash, its address when it is known, and the pages of the file that count. Page 1 of a filing is `first_page` of the file |
-| `pages/<id_doc>.jsonl` | The text layer of the pages that matter: a page that the filter of the loan note keeps, that names an obligation, that declares a unit, or that a reading cites |
+| `pages/<id_doc>.jsonl` | The text layer of every page of the notes that has text |
 | `readings/<id_doc>/A.json`, `B.json` | 2 independent readings of the whole notes. `notes` holds the doubts of the reader |
 | `decisions.json` | How each difference was settled: `by` page (the page answers it) or owner, with the reason |
 | `settled/<id_doc>.json` | The answer key. `agreed`: the facts of both readings. `decided`: the facts of a decision. `leave_out` is not in the key; `accept_instead` is another right answer for the facts in `instead_of` |
@@ -31,9 +31,10 @@ Of the 154 facts in the key, 74 are maturities of leases. The other 80 are balan
 - The check found every quote and number on its page. It does not prove that the kind is right. The notes of the
   readings name the weak cases, such as the letters of credit of Braskem and the insured amounts of Hapvida.
 - The page filter of the loan note (`src/pages/locate.py`) misses 14 pages of the key, in 8 of the 12 filings.
-  A run on the obligations needs a wider filter.
+  So a run on the obligations reads the whole notes.
 - Page 25 of Assaí prints the lease liability by period (461, 1.787 and 8.230). It is not in the key, because the text layer
-  puts the labels too far from the amounts for 1 quote.
+  puts the labels too far from the amounts for 1 quote. `set_aside.json` holds the 3 periods, so that a score does not count
+  them as wrong.
 
 ## Commands
 

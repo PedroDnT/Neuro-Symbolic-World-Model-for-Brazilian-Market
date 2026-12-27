@@ -13,7 +13,6 @@ import argparse
 import csv
 import hashlib
 import json
-import re
 import sys
 from dataclasses import dataclass
 from datetime import date
@@ -23,25 +22,14 @@ from typing import Any, Literal, Optional
 
 from pydantic import ConfigDict, ValidationError
 
-from src.extraction_v2.check import declared_units
 from src.extraction_v2.readers import Page
 from src.extraction_v2.writer import write_json
 from src.obligations.check import Checked, check
 from src.obligations.schemas import QUESTIONS, Obligations
-from src.pages.locate import locate
 from src.pages.store import text_hash
 
 STORE = Path(__file__).resolve().parents[2] / "store" / "obligations"
 READERS = ("A", "B")
-# Wider than src/pages/locate.py on purpose: the key must also show what the page filter misses.
-CANDIDATE = re.compile(
-    r"arrendament|risco sacado|for[fj]ait|confirming|conv[êe]nios?\b|receb[íi]veis|direitos credit[óo]rios|\bFIDC|"
-    r"(?:cess[ãa]o|desconto|antecipa[çc][ãa]o) de (?:cr[ée]dito|duplicata|cart|t[íi]tulo)|"
-    r"m[úu]tuo|fian[çc]a|\bava(?:l|is)\b|seguros?[ -]garantia|garantias? (?:prestad|concedid|corporativ|banc[áa]ri)|"
-    r"garantidora|contraprestaç[ãa]o contingente|(?:pagar|obriga[çc]).{0,40}aquisi[çc]|parcelas? (?:retid|contingente)|"
-    r"op[çc][ãa]o de venda|recompra|a[çc][õo]es preferenciais|convers[íi]ve|total return|participa[çc][ãa]o \(SCP|\bSCPs?\b",
-    re.I | re.S,
-)
 
 
 @dataclass(frozen=True)
@@ -83,39 +71,28 @@ def read_pages(filing: Filing, directory: Path) -> list[Page]:
     return pages
 
 
-def cited(store: Path, id_doc: int) -> set[int]:
-    """The pages that the readings of a filing name."""
-    found = set()
-    for path in (store / "readings").glob(f"{id_doc}/[AB].json"):
-        reading = json.loads(path.read_text(encoding="utf-8"))
-        found |= {one["page"] for name in ("answers", "items", "lease_maturities") for one in reading[name] if one["page"]}
-    return found
-
-
-def store_pages(files: Path, store: Path = STORE, out: Optional[Path] = None, everything: bool = False) -> None:
+def store_pages(files: Path, store: Path = STORE) -> None:
     from src.extraction.sources import _pdf_pages
 
-    out = out or store / "pages"
+    out = store / "pages"
     out.mkdir(parents=True, exist_ok=True)
     for filing in filings(store).values():
         data = (files / f"{filing.id_doc}.pdf").read_bytes()
         if hashlib.sha256(data).hexdigest() != filing.sha256:
             raise ValueError(f"{filing.id_doc}.pdf is not the file of filings.csv")
         texts = _pdf_pages(data)[filing.first_page - 1:filing.last_page]
-        keep = set(locate(texts, filing.reference_date.year)) | cited(store, filing.id_doc) | {
-            number for number, text in enumerate(texts, start=1) if CANDIDATE.search(text) or declared_units(text)}
         lines = [json.dumps({"id_doc": filing.id_doc, "cd_cvm": filing.cd_cvm, "page": number, "text": text,
                              "text_sha256": text_hash(text)}, ensure_ascii=False) + "\n"
-                 for number, text in enumerate(texts, start=1) if text.strip() and (everything or number in keep)]
+                 for number, text in enumerate(texts, start=1) if text.strip()]
         (out / f"{filing.id_doc}.jsonl").write_text("".join(lines), encoding="utf-8", newline="\n")
         print(f"{filing.id_doc} {filing.name}: {len(lines)} of {len(texts)} pages")
 
 
-def check_file(path: Path, store: Path = STORE, pages: Optional[Path] = None) -> tuple[Reading, Checked]:
+def check_file(path: Path, store: Path = STORE) -> tuple[Reading, Checked]:
     reading = Reading.model_validate_json(path.read_text(encoding="utf-8"))
     filing = filings(store)[reading.id_doc]
     return reading, check(Obligations(**{name: getattr(reading, name) for name in Obligations.model_fields}),
-                          read_pages(filing, pages or store / "pages"), reference_date=filing.reference_date)
+                          read_pages(filing, store / "pages"), reference_date=filing.reference_date)
 
 
 # --- the comparison ------------------------------------------------------------------------------
@@ -227,14 +204,12 @@ def main(arguments: Optional[list[str]] = None) -> int:
     commands = parser.add_subparsers(dest="command", required=True)
     pages = commands.add_parser("pages")
     pages.add_argument("directory", type=Path)
-    pages.add_argument("--all", type=Path, metavar="OUT", help="write every page to OUT, not to the store")
     checks = commands.add_parser("check")
     checks.add_argument("files", nargs="+", type=Path)
-    checks.add_argument("--pages", type=Path, help="a directory that `pages --all` wrote")
     commands.add_parser("compare")
     given = parser.parse_args(arguments)
     if given.command == "pages":
-        store_pages(given.directory, out=given.all, everything=given.all is not None)
+        store_pages(given.directory)
         return 0
     problems = []
     if given.command == "compare":
@@ -242,7 +217,7 @@ def main(arguments: Optional[list[str]] = None) -> int:
     else:
         for path in given.files:
             try:
-                _, checked = check_file(path, pages=given.pages)
+                _, checked = check_file(path)
             except (ValidationError, ValueError, KeyError) as error:
                 problems.append(f"{path}: {error}")
                 continue
