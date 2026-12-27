@@ -1,0 +1,93 @@
+{
+ "id": "corporate_calendar",
+ "name": "Calendário de eventos corporativos",
+ "group": "company",
+ "covers": [
+  "ipe:calendario_de_eventos_corporativos"
+ ],
+ "facts": [
+  {
+   "fact": "scheduled_date",
+   "quote": "Referentes ao 1º trimestre 07/05/2026",
+   "page": 1,
+   "url": "https://ri.magazineluiza.com.br/Download/MGLU3_2026_Calendario-Eventos-Corporativos?=Lte6eFVmfz46wZ3E8hb78w%3D%3D",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "scheduled_date",
+   "quote": "Informe sobre o Código Brasileiro de Governança Corporativa - Companhias Abertas 17/07/2026",
+   "page": 1,
+   "url": "https://ri.sanepar.com.br/docs/Calendario-de-Eventos-Corporativos-Sanepar-2026-12-31-fHrh7CNj.pdf",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company, in the form",
+   "printed": false,
+   "fill_rate": 0.0,
+   "basis": "0 of the 2 forms that were opened print it; they print the name"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "841 of 841 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 839,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+ },
+ "opened": [
+  {
+   "url": "https://ri.magazineluiza.com.br/Download/MGLU3_2026_Calendario-Eventos-Corporativos?=Lte6eFVmfz46wZ3E8hb78w%3D%3D",
+   "layout": "Standard form of 1 year: accounts, quarterly reports, meeting and public presentations; text layer",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://ri.sanepar.com.br/docs/Calendario-de-Eventos-Corporativos-Sanepar-2026-12-31-fHrh7CNj.pdf",
+   "layout": "The same standard form; text layer",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "The dates of the results and of the yearly meeting, months before they happen. 299 companies filed in 2026, and 261 already have a calendar for 2027. 562 of the 841 rows are a new version, so a change of date is visible. It prints the name and the contact of a person: do not store them.",
+ "question": "Quando cada companhia divulga o resultado, e quem adiou a data?",
+ "feeds": {
+  "entities": [
+   "company",
+   "document"
+  ],
+  "relations": []
+ },
+ "value": {
+  "score": 2,
+  "reason": "An agenda that analysts use each quarter; a delay is a signal. No table of SILO-BZ has the date before the event."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "The 2 forms that were opened have the same standard layout, with 1 date for each line."
+ }
+}

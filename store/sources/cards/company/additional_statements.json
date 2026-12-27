@@ -1,0 +1,60 @@
+{
+ "id": "additional_statements",
+ "name": "Demonstrações adicionais: pro forma, regulatórias e SUSEP",
+ "group": "company",
+ "covers": [
+  "ipe:dados_economico_financeiros/demonstracoes_financeiras_adicionais"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "550 of 550 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 550,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: most of the 550 subjects are translations or IFRS copies of accounts that are in the open tables. By a word search in the subjects, 5 are regulatory accounts, 5 are pro forma accounts of a merger, 4 are SUSEP GAAP and 1 is combined accounts: these numbers are in no table.",
+ "question": "Como fica o balanço depois da incorporação, e qual o lucro pela regra do regulador?",
+ "feeds": {
+  "entities": [
+   "company",
+   "document"
+  ],
+  "relations": []
+ },
+ "value": {
+  "score": 2,
+  "reason": "Pro forma accounts show a merger before the first consolidated balance sheet; about 15 documents in 2026."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "Few documents, each with its own layout; the subject must separate them from the translations."
+ }
+}

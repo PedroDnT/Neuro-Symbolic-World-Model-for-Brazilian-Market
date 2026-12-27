@@ -1,0 +1,67 @@
+{
+ "id": "foreign_exchange_filing",
+ "name": "Documentos entregues às bolsas estrangeiras (20-F, formulários 3 e 4)",
+ "group": "company",
+ "covers": [
+  "ipe:informacao_prestada_as_bolsas_estrangeiras"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "84 of 84 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 84,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: 27 of the 84 subjects name the form 20-F and 27 name the forms 3 or 4 of the SEC (holdings and trades of insiders). The first source is the SEC (card sec_20f_report of the group other), but the SEC refused our client, so this register is a second route to the same documents.",
+ "question": "O que a companhia declarou no 20-F, e que administradores negociaram os ADRs?",
+ "feeds": {
+  "entities": [
+   "company",
+   "document",
+   "person_role"
+  ],
+  "relations": [
+   {
+    "subject": "person_role",
+    "relation": "holds",
+    "object": "share"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "The 20-F has risk factors and debt tables; only 18 companies file here."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "Long documents, and forms with names of persons that need a filter."
+ }
+}

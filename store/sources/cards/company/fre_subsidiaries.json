@@ -66,7 +66,7 @@
   }
  ],
  "candidate": true,
- "reason": "The CNPJ and the stake of 6,465 subsidiaries of 405 companies: it links the debt, the lawsuits and the funds of a subsidiary to the listed group.",
+ "reason": "6,465 rows of 405 companies: 5,629 rows have a valid CNPJ, which are 5,411 distinct CNPJ, and 67 of them are companies of this same table. With the stake, it links the debt, the lawsuits and the funds of a subsidiary to the listed group.",
  "question": "A que grupo pertence este CNPJ, e com qual participação?",
  "feeds": {
   "entities": [
