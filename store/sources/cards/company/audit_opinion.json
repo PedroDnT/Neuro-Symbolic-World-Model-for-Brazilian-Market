@@ -69,7 +69,7 @@
   }
  ],
  "candidate": true,
- "reason": "The type of opinion is already a code. In the DFP file of 2025: 1,623 rows clean (644 companies), 51 with a reservation (20 companies), 19 denied (9) and 5 adverse (2). A company has more than 1 row, for its versions and reports. SILO-BZ downloads this file each day and drops it.",
+ "reason": "The type of opinion is already a code. The DFP file of 2025 has 676 auditor reports of 675 companies: 645 clean, 20 with a reservation, 9 denied and 2 adverse. The file cuts each report into parts of about 8,000 characters and repeats the type on each part (1,698 rows), so count part 1 only. SILO-BZ downloads this file each day and drops it.",
  "question": "Quais companhias tiveram ressalva, opinião adversa ou negativa de opinião?",
  "feeds": {
   "entities": [
