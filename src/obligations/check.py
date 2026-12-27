@@ -241,6 +241,8 @@ class _Checker(debt._Checker):
 
     @staticmethod
     def _months_agree(label: str, start: int, end: Optional[int], ends: set[int]) -> bool:
+        if start == 0 and re.fullmatch(rf"\s*(?:de\s+)?1\s+a\s+{end}\s+meses\s*", label, re.I):
+            return True  # "De 1 a 12 meses", like "De 13 a 24 meses" that starts at 12
         between = re.fullmatch(r"\s*mais\s+de\s+(.+?)\s+(?:e|at[ée])\s+(?:menos\s+de\s+)?(.+)", label, re.I | re.S)
         if between and end is not None:
             first, last = (re.findall(rf"\b({debt._COUNT})\b\s*(anos?|m[eê]s(?:es)?)?", part, re.I) for part in between.groups())

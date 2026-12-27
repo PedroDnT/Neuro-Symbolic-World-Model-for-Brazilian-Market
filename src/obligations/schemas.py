@@ -15,7 +15,7 @@ from pydantic import BaseModel, ConfigDict, Field
 from src.extraction_v2.schemas import MaturityBucketItem, Unit
 
 # Change it with every change of INSTRUCTIONS or of the schema. A test pins the hash of both.
-PROMPT_VERSION = "obligations-v2"
+PROMPT_VERSION = "obligations-v3"
 
 Kind = Literal[
     "lease", "supplier_finance", "receivables_sold", "acquisition_payable", "share_financing", "shareholder_loan",
@@ -74,7 +74,8 @@ General rules:
    amounts holds only the number: "3,2" for "R$ 3,2 bilhões", never the sign R$ or the word of the unit.
    A table can print its liabilities in parentheses: copy the parentheses too. A deduction is no item.
 3. Use the consolidated amounts ("Consolidado") at the reference date, or of the period that ends on it. Never
-   use the parent-company column ("Controladora") or the prior year.
+   use the parent-company column ("Controladora") or the prior year. Read the headings of the columns before you copy a
+   number: below "2025 2024 2025 2024", the consolidated amount of 2025 is the 3rd one, and a dash there means nothing is open.
 4. quote is 1 table line, 1 sentence, or a part of a sentence, copied exactly from 1 page, at most 300
    characters, and it holds every number of the item. Many of these facts are only in a sentence or in a
    footnote: read the text as carefully as the tables. source says where the quote stands. When a number stands
@@ -85,7 +86,9 @@ General rules:
    than the tables. Never take the unit from the size of the number.
 6. Give amounts in reais only. When the page prints only another currency, give the item with empty amounts.
 7. Each obligation is in 1 item for each measure. When several tables or sentences print the same balance, use
-   the note about that obligation. Give the printed total, not its parts. When no total is printed, give each part.
+   the note about that obligation. Before you give several items of 1 kind, look for a line "Total", a last line without a
+   name or a sentence that prints their sum. When there is one, give only that total and none of its parts: a list of
+   guarantees by project, of loans by lender or of leases by asset is 1 item. When no total is printed, give each part.
    A kind can have several obligations, for example the programme of a subsidiary beside that of the company, or
    3 purchases of businesses. Give each one that no printed total holds, also a small one.
    A dash or a zero at the reference date is no item.
@@ -102,11 +105,13 @@ Kinds:
 11. acquisition_payable: what the company still owes for a business or for shares that it bought ("aquisição de
     controlada", "contas a pagar por aquisição", "contraprestação contingente"), contingent part included. The text about a
     purchase of the year often prints what is paid later: give each instalment and each earn-out that was still open at the
-    reference date. Not the purchase of machines, land or a licence.
+    reference date. Not the price of a contract that was signed but not completed at the reference date, not a price that is
+    already paid, and not the purchase of machines, land or a licence.
 12. share_financing: money raised with shares as its basis: a sale of shares that the company must or can undo,
     preferred shares that are a liability, or a debt that is settled in shares, outside the loan note.
     Not the equity of other owners of a subsidiary, when the group has no duty to pay them back.
 13. shareholder_loan: a loan from an owner outside the consolidated group, controlling or not ("mútuo com acionista").
+    Debentures that an owner holds are one too: look in the note on related parties, and recorded is then loan_note.
     Not a loan between companies of the group.
 14. share_repurchase: a duty to buy shares back or to buy out other holders ("opção de venda de não
     controladores", "obrigação de recompra de ações"), also when the duty depends on an event and the company records no
@@ -119,7 +124,8 @@ Kinds:
     or an insurance that protects the group when its clients do not pay, not the ordinary insurance of assets, and not a
     guarantee that a line of the loan table only names.
 17. other: another financing outside the loan note that fits no kind above, such as money of investors in a
-    partnership ("SCP") or notes given to suppliers. Not suppliers, taxes, wages, provisions, pensions, dividends,
+    partnership ("SCP"), notes given to suppliers, advances of customers that bear interest, debts to creditors of a
+    judicial recovery, or an old debt that is now paid in instalments with interest. Not the ordinary balances of suppliers, taxes, wages, provisions, pensions, dividends,
     derivatives or concessions payable.
 
 Measures:
@@ -146,12 +152,20 @@ Answers:
 Maturity schedule of the leases:
 22. lease_maturities has 1 item for each period of the schedule of the lease liability. The fields are those of a
     debt schedule. includes_leases is always true. amount_basis is undiscounted for payments with future interest
-    and carrying for parts of the liability. When both are printed, give both. A schedule that mixes leases
-    with other debt is not one of them.
+    and carrying for parts of the liability. When the periods add up to the recorded liability, the schedule is carrying,
+    also when the text above the table says undiscounted. When both are printed, give both: the undiscounted one is often
+    in the note on liquidity risk, as the lease line of a table of all liabilities. A schedule that mixes leases
+    with other debt in 1 line is not one of them.
+    The note on leases often prints the current part ("Circulante") in the table of movements or below it, and a schedule
+    of the non-current part only. Then give the row "Circulante" as the 1st period, beside the periods of the schedule.
 23. period_basis is calendar when the label prints years, copied in first_year and last_year: "2031 em diante" is
     "2031" and null. For "Após 2029" write "2029" and null, with starts_after_first_year true; it is false in every
     other case. period_basis is relative for a distance from the reference date, in from_months and to_months:
-    "Até 1 ano" is 0 to 12, "De 1 a 2 anos" is 12 to 24, "Acima de 5 anos" is 60 to null. A row "Circulante" is
+    "Até 1 ano" is 0 to 12, "De 1 a 2 anos" is 12 to 24, "Acima de 5 anos" is 60 to null. A period starts where the one before
+    it ends: "De 13 a 24 meses" is 12 to 24, "De 3 a 5 anos" after "Até 2 anos" is 24 to 60, and "Mais de 1 ano e menos de 5
+    anos" is 12 to 60. "1º ano" is 0 to 12 and "2º ano" is 12 to 24. In a filing of February 2025, "fev/26" is relative, 0 to 12,
+    "fev/27" is 12 to 24 and "Após fev/30" is 60 to null. A row "Circulante" is
     relative, 0 to 12. Do not use it when the schedule prints that part as a year. Never use "Não circulante".
 24. When the periods are column headings, period_label is the heading and the quote is the table line with the
-    amounts. printed_as_outflow is true only when the table prints all its payments as negative numbers."""
+    amounts. A heading can break over 2 lines: "Entre 1 e | Mais de 2" above "2 anos | anos" is "Entre 1 e 2 anos" and "Mais de 2
+    anos". Join its 2 parts in period_label. printed_as_outflow is true only when the table prints all its payments as negative numbers."""

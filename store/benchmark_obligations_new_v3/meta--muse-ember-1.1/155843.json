@@ -1,0 +1,229 @@
+{
+ "id_doc": 155843,
+ "company": "PDG REALTY S.A. EMPREEND E PARTICIPACOES",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v3",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "3067a1d6b0b3ca05e510ec00c004a5fd53d0bede5abd3de97dd41f8f617548f6",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T10:01:46+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 46,
+      "quote": "Coobrigação na cessão de recebíveis 27.065 - 37.162 6.963 Custo amortizado",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "Coobrigação na cessão de recebíveis",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "37.162"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 26,
+      "quote": "A Companhia totaliza R$ 118.641 de avais e garantias em 31 de dezembro de 2025 (2024: R$ 148.093).",
+      "source": "text",
+      "kind": "third_party_guarantee",
+      "name_as_written": "avais e garantias",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "118.641"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 35,
+      "quote": "Saldo à pagar ajustado ao valor justo: 342.222 1.223.268 (453.427) 58.474 1.170.537 73.470 (219.864) (25.592) 998.551",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Obrigações com credores do plano de Recuperação Judicial",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "998.551"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 27,
+      "quote": "Total no Passivo Não Circulante: 701.710 681.184 17.461 16.583",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Contas correntes com parceiros nos empreendimentos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "17.461"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00440921448",
+   "cost_basis": "reported",
+   "input_tokens": 52988,
+   "output_tokens": 2896
+  },
+  {
+   "time": "2026-12-27T10:01:55+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 35,
+      "quote": "Saldo à pagar ajustado ao valor justo: 342.222 1.223.268 (453.427) 58.474 1.170.537 73.470 (219.864) (25.592) 998.551",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Saldo à pagar ajustado ao valor justo",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "998.551"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00155133",
+   "cost_basis": "reported",
+   "input_tokens": 53227,
+   "output_tokens": 4125
+  }
+ ]
+}

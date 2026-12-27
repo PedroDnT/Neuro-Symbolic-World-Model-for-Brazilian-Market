@@ -21,6 +21,7 @@ from src.obligations.schemas import INSTRUCTIONS, PROMPT_VERSION, QUESTIONS, Obl
 PINNED = {
     "obligations-v1": "0850abf489d50c5488de7fe89228198da6794e60de25ca5d35e77b8c319c6635",
     "obligations-v2": "9cf91af8ff8bf9cd9b20418d6c37b351b8b1642625724025838474b1da9b6ad1",
+    "obligations-v3": "b30bb391364a1324c58503d4d3292095cdbf808cc61958f0cc7e7849ed903c0f",
 }
 KLABIN, KLABIN_QUARTER = 154693, 152627
 SOLD = "realizadas operações de desconto de recebíveis com clientes específicos no montante de R$ 7.766.203 na controladora de R$ 12.157.012 no consolidado"
@@ -251,6 +252,8 @@ def test_a_right_amount_is_no_longer_refused(id_doc, one, value):
     (154722, dict(page=53, quote="Mais de um ano e menos de cinco anos 161.727 51.651 188.863 60.602", from_months=12, to_months=60,
                   period_label="Mais de um ano e menos de cinco anos", amounts=["188.863"],
                   unit_as_written="Em milhares de Reais"), 188_863_000),
+    (154922, dict(page=46, quote="De 1 a 12 meses 5.131 2.978 25.730 26.861", period_label="De 1 a 12 meses", from_months=0,
+                  to_months=12, amounts=["25.730"], amount_basis="carrying"), 25_730_000),
 ])
 def test_a_right_period_is_no_longer_refused(id_doc, one, value):
     assert new(id_doc, leases=[one]) == ([value], [])

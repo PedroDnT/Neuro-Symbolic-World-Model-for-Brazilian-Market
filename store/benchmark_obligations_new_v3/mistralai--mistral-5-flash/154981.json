@@ -1,0 +1,98 @@
+{
+ "id_doc": 154981,
+ "company": "SANSUY S.A. INDUSTRIA DE PLASTICOS",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v3",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "ce93430ec62821734b3bde50848b1df2f79cb299ce8df044bc69a45c19dcdd83",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T10:02:49+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 6,
+      "quote": "e R$ 97.554 mil, referentes a débitos tributários objeto de parcelamento.",
+      "source": "text",
+      "kind": "other",
+      "name_as_written": "débitos tributários objeto de parcelamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "97.554"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "mil",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00169630956",
+   "cost_basis": "reported",
+   "input_tokens": 10601,
+   "output_tokens": 3429
+  }
+ ]
+}

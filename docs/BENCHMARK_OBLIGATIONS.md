@@ -246,3 +246,54 @@ Of the 38 facts of the key that the check refused, it now proves 23 when they ar
 - Cerradinho, page 20 (8): the text above the table prints 2024, and the readers say that it is of 2025.
 
 What the check cannot repair: the models give "fev/26" (Camil) as a year and not as months. That needs a change of the instructions.
+
+## The 30 companies with new instructions: rule
+
+**This rule was committed before the first call.** The filings, the key, the scorer and the 2 models are those of the test. The replies go to
+`store/benchmark_obligations_new_v3/`, with a new cap of US$ 2. These things changed:
+
+- **Instructions** `obligations-v3`: the total instead of its parts, the headings of the columns, a purchase that was signed but not completed,
+  debentures that an owner holds, financing of the kind `other`, the current part of the leases, where a period starts, and headings that break over 2 lines.
+- **Check**: the corrections of the section above, and "De 1 a 12 meses" as 0 to 12 months.
+
+The base of the comparison is the test scored again with the same check: Mistral 0.834 and Muse Ember 0.759.
+
+The instructions were corrected with these same 30 companies in view, and some examples of labels come from their pages. **The numbers will be too good**, and only other companies
+can give an honest rate. The 12 filings of the first rounds are not read again.
+
+## The 30 companies with new instructions: result
+
+Run on 2026-12-27, with the rule of commit `418f9ac`. The run cost US$ 0.3849, under the cap of US$ 2. 1 call failed (HTTP 503 for Hypera with
+Mistral), and that filing was started again.
+
+| Model | Test, scored again | With `obligations-v3` | Questions F1 | Facts F1 | Lease maturities F1 | US$ |
+|---|---|---|---|---|---|---|
+| **`mistralai/mistral-5-flash`** | 0.834 | **0.869** | 0.917 | 0.816 | 0.875 | 0.2418 |
+| `meta/muse-ember-1.1` | 0.759 | 0.851 | 0.908 | 0.779 | 0.865 | 0.1431 |
+
+Mistral has each number above 0.800, and Muse Ember misses it with the facts. **This does not show that Mistral is good enough**, because the
+instructions and the check were corrected with these same companies in view. The honest rate stays 0.795 and 0.725, until other companies are read.
+
+| | Facts, precision | Facts, recall | Maturities, precision | Maturities, recall |
+|---|---|---|---|---|
+| Mistral | 0.787 (0.686 to 0.880) | 0.847 (0.756 to 0.931) | 0.881 (0.796 to 0.969) | 0.869 (0.766 to 0.956) |
+| Muse Ember | 0.874 (0.788 to 0.948) | 0.703 (0.610 to 0.802) | 0.891 (0.760 to 1.000) | 0.839 (0.724 to 0.955) |
+| Given by both | 0.927 (0.837 to 0.988) | 0.644 (0.540 to 0.752) | 0.934 (0.844 to 1.000) | 0.825 (0.711 to 0.945) |
+
+### What is better
+
+- **The leases.** Mistral finds 119 of 137 maturities (94 before), and Muse Ember 115 (83 before).
+- **The total instead of its parts.** The wrong facts of Muse Ember go from 36 to 12.
+
+### What is worse
+
+- **The kind `other`.** Rule 17 is now too wide. Mistral has 15 wrong facts of this kind, before 4, and its facts F1 goes down from 0.842 to 0.816.
+- **Facts that both models give** are right in 0.927 of the cases, before 0.950, so they are under the limit of 0.95. 6 are wrong. 5 of these 6 are in the
+  doubts about the key of the sections above: 3 of Lupatech, 1 of João Fortes and the sum of CVC.
+- **OceanPact**: the rule "periods that add up to the liability are carrying" goes against the key, which follows the text of the page.
+
+### A hole in the check
+
+**Cerradinho, page 20: 8 amounts of 2024 pass as amounts of 2025.** The text layer prints the title of each table below it, so the title above a table is that of
+the table before. Mistral reads the wrong table, and the check agrees and refuses the right one. The key is right: its leases add up to the balance of 2025
+(33.275 + 151.342 = 184.617). The check is not corrected here.

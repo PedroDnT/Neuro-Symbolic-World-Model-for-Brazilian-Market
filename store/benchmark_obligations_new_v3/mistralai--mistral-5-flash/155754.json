@@ -1,0 +1,143 @@
+{
+ "id_doc": 155754,
+ "company": "DOTZ S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v3",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "fac3b8b8fdc22f0ce28170417608ca6d2b9f4a51918ed330b80b094b9f6945cf",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T10:02:44+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 44,
+      "quote": "Passivo de arrendamento Wacc 3.063 479 570 685",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "3.063"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 29,
+      "quote": "Risco Sacado (c) - - 2.836 1.636",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Risco Sacado",
+      "counterparty": "Banco do Brasil",
+      "measure": "balance",
+      "amounts": [
+       "2.836"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 23,
+      "quote": "Total 1.145 5.458 7.865 21.422",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Contas a pagar por aquisições",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "7.865"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 48,
+      "quote": "A Companhia firmou um termo de ajuste com a Elo Serviços S.A. para a devolução de R$ \n11.092. O acordo, cujos valores estão registrados na rubrica “Adiantamento de clientes”,",
+      "source": "text",
+      "kind": "other",
+      "name_as_written": "Adiantamento de clientes",
+      "counterparty": "Elo Serviços S.A.",
+      "measure": "balance",
+      "amounts": [
+       "11.092"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.0051254478",
+   "cost_basis": "reported",
+   "input_tokens": 33025,
+   "output_tokens": 10013
+  }
+ ]
+}

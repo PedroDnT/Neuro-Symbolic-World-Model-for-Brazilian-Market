@@ -1,0 +1,128 @@
+{
+ "id_doc": 155851,
+ "company": "JOAO FORTES ENGENHARIA S.A. - EM RECUPERAÇÃO JUDICIAL",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v3",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "2e5593bf7e41b4b8ffc86bcd087549a5da37012640b472836704eada2791eae2",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T10:01:48+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 38,
+      "quote": "Em 31/12/2025, o valor contábil do respectivo passivo no consolidado é de R$3.886 (31/12/2024 - R$18.780).",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "cessão de recebíveis",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "3.886"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 41,
+      "quote": "Devido a isso, a cessão está classificada na conta de “Empréstimos e Financiamentos” (Nota Explicativa nº 14), e está registrada pelo valor líquido recebido de R$2.353 em 31/12/2025 (R$6.870 em 31/12/2024).",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "cessão",
+      "counterparty": "RB Capital Companhia de Securitização",
+      "measure": "balance",
+      "amounts": [
+       "2.353"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 39,
+      "quote": "Mútuo com acionistas 1 1 1 1",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Mútuo com acionistas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00377844588",
+   "cost_basis": "reported",
+   "input_tokens": 47421,
+   "output_tokens": 2189
+  }
+ ]
+}
