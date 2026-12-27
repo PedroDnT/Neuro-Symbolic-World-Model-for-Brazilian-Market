@@ -1,0 +1,579 @@
+{
+ "id_doc": 155756,
+ "company": "BRASKEM S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v1",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "ef02ec7ebcb560784eb3f003305a7302b48c256422e9859023bd9b1f0b580dbb",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T03:30:41+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 55,
+      "quote": "Saldo no final do exercício (iii) 4.151 4.306 1.878 2.414",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivos de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "4.151"
+      ],
+      "unit": "million",
+      "unit_as_written": "Valores expressos em milhões de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 56,
+      "quote": "Terceiros (risco sacado) (i) 3 688 3 581",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Terceiros (risco sacado)",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "3"
+      ],
+      "unit": "million",
+      "unit_as_written": "Valores expressos em milhões de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 31,
+      "quote": "Em 31 de dezembro de 2025, os montantes dos títulos cedidos e desreconhecidos com vencimentos posteriores a 31 de dezembro de 2025, correspondem a R$ 2,4 bilhões na Controladora e R$ 3,2 bilhões no Consolidado (2024: R$ 2,9",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "títulos cedidos e desreconhecidos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "R$ 3,2 bilhões"
+      ],
+      "unit": "billion",
+      "unit_as_written": "bilhões",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 31,
+      "quote": "O prazo médio de recebimento da Companhia é de 22 dias (2024: 21 dias) para o mercado interno e 50 dias (2024:",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "prazo médio de recebimento",
+      "counterparty": null,
+      "measure": "term_days",
+      "amounts": [
+       "22"
+      ],
+      "unit": null,
+      "unit_as_written": null,
+      "recorded": "not_stated"
+     },
+     {
+      "page": 31,
+      "quote": "O prazo médio de recebimento da Companhia é de 22 dias (2024: 21 dias) para o mercado interno e 50 dias (2024:",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "prazo médio de recebimento",
+      "counterparty": null,
+      "measure": "term_days",
+      "amounts": [
+       "50"
+      ],
+      "unit": null,
+      "unit_as_written": null,
+      "recorded": "not_stated"
+     },
+     {
+      "page": 8,
+      "quote": "Mútuo de acionista não controlador da Braskem Idesa 8(a) 1.037 1.050 - -",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Mútuo de acionista não controlador da Braskem Idesa",
+      "counterparty": "acionista não controlador da Braskem Idesa",
+      "measure": "balance",
+      "amounts": [
+       "1.037"
+      ],
+      "unit": "million",
+      "unit_as_written": "Valores expressos em milhões de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 94,
+      "quote": "a Companhia ofereceu fianças bancárias e seguros garantia no montante integral.  89 81",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "fianças bancárias e seguros garantia",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "89"
+      ],
+      "unit": "million",
+      "unit_as_written": "Valores expressos em milhões de Reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 55,
+      "quote": "2026 1.103 996 592 601",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "1.103"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Valores expressos em milhões de Reais"
+     },
+     {
+      "page": 55,
+      "quote": "2027 897 762 445 444",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "897"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Valores expressos em milhões de Reais"
+     },
+     {
+      "page": 55,
+      "quote": "2028 697 543 279 257",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "697"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Valores expressos em milhões de Reais"
+     },
+     {
+      "page": 55,
+      "quote": "2029 493 355 214 192",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "493"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Valores expressos em milhões de Reais"
+     },
+     {
+      "page": 55,
+      "quote": "2030 403 280 178 163",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "403"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Valores expressos em milhões de Reais"
+     },
+     {
+      "page": 55,
+      "quote": "2031+ 2.001 1.279 759 787",
+      "period_label": "2031+",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "2.001"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Valores expressos em milhões de Reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.0076423347",
+   "cost_basis": "reported",
+   "input_tokens": 87339,
+   "output_tokens": 4588
+  },
+  {
+   "time": "2026-12-27T03:30:51+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 55,
+      "quote": "Saldo no final do exercício (iii) 4.151 4.306 1.878 2.414",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivos de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "4.151"
+      ],
+      "unit": "million",
+      "unit_as_written": "milhões de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 56,
+      "quote": "Terceiros (risco sacado) (i) 3 688 3 581",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Terceiros (risco sacado)",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "3"
+      ],
+      "unit": "million",
+      "unit_as_written": "milhões de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 31,
+      "quote": "Em 31 de dezembro de 2025, os montantes dos títulos cedidos e desreconhecidos com vencimentos posteriores a 31 de dezembro de 2025, correspondem a R$ 2,4 bilhões na Controladora e R$ 3,2 bilhões no Consolidado (2024: R$ 2,9",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "títulos cedidos e desreconhecidos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "3,2"
+      ],
+      "unit": "billion",
+      "unit_as_written": "bilhões",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 31,
+      "quote": "O prazo médio de recebimento da Companhia é de 22 dias (2024: 21 dias) para o mercado interno e 50 dias (2024: 42 dias) para o mercado externo",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "prazo médio de recebimento",
+      "counterparty": null,
+      "measure": "term_days",
+      "amounts": [
+       "22"
+      ],
+      "unit": null,
+      "unit_as_written": null,
+      "recorded": "not_stated"
+     },
+     {
+      "page": 31,
+      "quote": "O prazo médio de recebimento da Companhia é de 22 dias (2024: 21 dias) para o mercado interno e 50 dias (2024: 42 dias) para o mercado externo",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "prazo médio de recebimento",
+      "counterparty": null,
+      "measure": "term_days",
+      "amounts": [
+       "50"
+      ],
+      "unit": null,
+      "unit_as_written": null,
+      "recorded": "not_stated"
+     },
+     {
+      "page": 8,
+      "quote": "Mútuo de acionista não controlador da Braskem Idesa 8(a) 1.037 1.050 - -",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Mútuo de acionista não controlador da Braskem Idesa",
+      "counterparty": "acionista não controlador da Braskem Idesa",
+      "measure": "balance",
+      "amounts": [
+       "1.037"
+      ],
+      "unit": "million",
+      "unit_as_written": "milhões de Reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 55,
+      "quote": "2026 1.103 996 592 601",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "1.103"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "milhões de Reais"
+     },
+     {
+      "page": 55,
+      "quote": "2027 897 762 445 444",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "897"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "milhões de Reais"
+     },
+     {
+      "page": 55,
+      "quote": "2028 697 543 279 257",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "697"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "milhões de Reais"
+     },
+     {
+      "page": 55,
+      "quote": "2029 493 355 214 192",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "493"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "milhões de Reais"
+     },
+     {
+      "page": 55,
+      "quote": "2030 403 280 178 163",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "403"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "milhões de Reais"
+     },
+     {
+      "page": 55,
+      "quote": "2031+ 2.001 1.279 759 787",
+      "period_label": "2031+",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "2.001"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "milhões de Reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.0071460774",
+   "cost_basis": "reported",
+   "input_tokens": 87613,
+   "output_tokens": 3101
+  }
+ ]
+}

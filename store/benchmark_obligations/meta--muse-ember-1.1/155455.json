@@ -1,0 +1,400 @@
+{
+ "id_doc": 155455,
+ "company": "MARFRIG GLOBAL FOODS S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v1",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "8a517e072b7806a45992ab380cc73284cdd91775a1cdbacee0c17a54547cefd0",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T03:30:59+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 49,
+      "quote": "Total 5.913.224 4.896.200",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamentos a pagar",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "5.913.224"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 53,
+      "quote": "O saldo de faturas incluídas no Risco Sacado era de R$ 982.923 na Controladora e R$ 5.486.761 no Consolidado",
+      "source": "text",
+      "kind": "supplier_finance",
+      "name_as_written": "Risco Sacado",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "5.486.761"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 29,
+      "quote": "Em 31 de dezembro de 2025, possuía o saldo de R$ 895.299 (R$ 959.434 em 31 de dezembro de 2024) em aberto referente",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "cessões de créditos ao FIDC BRF ll",
+      "counterparty": "Fundo de Investimento em Direitos Creditórios Clientes BRF (FIDC BRF ll)",
+      "measure": "balance",
+      "amounts": [
+       "895.299"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de Reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 66,
+      "quote": "Investimentos (b) - - 500.717 257.262",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Investimentos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "500.717"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 66,
+      "quote": "Aquisição de participação societária (c) - - 774.412 -",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Aquisição de participação societária",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "774.412"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 41,
+      "quote": "O saldo, estimado em R$ 32.664, refere-se ao valor justo apurado referente a earnout (determinado em até USD 13.600)",
+      "source": "text",
+      "kind": "acquisition_payable",
+      "name_as_written": "earnout",
+      "counterparty": "Vendedoras da Gelprime",
+      "measure": "balance",
+      "amounts": [
+       "32.664"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de Reais",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 96,
+      "quote": "Acionistas controladores - 1 - - 146 - 1 - - - - -",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Títulos a pagar",
+      "counterparty": "Acionistas controladores",
+      "measure": "balance",
+      "amounts": [
+       "1"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 29,
+      "quote": "a controlada BRF possuía seguro, carta de crédito e outras garantias para as vendas no mercado externo a prazo, no montante de R$ 1.338.987",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "seguro, carta de crédito e outras garantias",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.338.987"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de Reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 50,
+      "quote": "2026 36.970 35.498 1.319.550 887.189",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "1.319.550"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de Reais"
+     },
+     {
+      "page": 50,
+      "quote": "2027 38.684 36.975 1.048.247 721.530",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "1.048.247"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de Reais"
+     },
+     {
+      "page": 50,
+      "quote": "2028 39.068 37.224 801.688 498.349",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "801.688"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de Reais"
+     },
+     {
+      "page": 50,
+      "quote": "2029 38.021 36.355 682.415 414.049",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "682.415"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de Reais"
+     },
+     {
+      "page": 50,
+      "quote": "2030 em diante 221.223 198.799 2.061.324 1.170.563",
+      "period_label": "2030 em diante",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "2.061.324"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de Reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.0067297527",
+   "cost_basis": "reported",
+   "input_tokens": 82538,
+   "output_tokens": 3509
+  },
+  {
+   "time": "2026-12-27T03:31:07+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 29,
+      "quote": "Em 31 de dezembro de 2025, possuía o saldo de R$ 895.299 (R$ 959.434 em 31 de dezembro de 2024) em aberto referente a tais direitos creditórios, os quais foram desreconhecidos do balanço no momento da cessão.",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "cessões de créditos ao Fundo de Investimento em Direitos Creditórios Clientes BRF (FIDC BRF ll)",
+      "counterparty": "Fundo de Investimento em Direitos Creditórios Clientes BRF (FIDC BRF ll)",
+      "measure": "balance",
+      "amounts": [
+       "895.299"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de Reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 28,
+      "quote": "Em 31 de dezembro de 2025, havia R$ 127.446 de faturas negociadas com o fundo MRFG (R$ 106.196 em 31 de dezembro de 2024).",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "faturas negociadas com o fundo MRFG",
+      "counterparty": "fundo MRFG",
+      "measure": "balance",
+      "amounts": [
+       "127.446"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de Reais",
+      "recorded": "not_stated"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.0010999197",
+   "cost_basis": "reported",
+   "input_tokens": 82807,
+   "output_tokens": 2626
+  }
+ ]
+}

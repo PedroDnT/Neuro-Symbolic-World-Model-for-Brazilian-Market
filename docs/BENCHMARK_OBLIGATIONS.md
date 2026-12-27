@@ -1,0 +1,94 @@
+# Benchmark of the obligations outside the loan note
+
+Which model reads best what a company owes outside its loan note? The key is `store/obligations/` (its README
+gives the counts and the limits). **This rule was committed before the first call of a model.**
+
+## Rule
+
+| | |
+|---|---|
+| Models | `mistralai/mistral-5-flash` and `meta/muse-ember-1.1`, the best 2 of `BENCHMARK_ROUND1B.md` |
+| Filings | the 12 of `store/obligations/filings.csv` |
+| Input | the whole notes, as text. The page filter of the loan note misses 14 pages of the key |
+| Instructions | `obligations-v1`, effort low, 64,000 output tokens |
+| Calls | 1 for a filing, and a 2nd one when the check refused something |
+| Cap | US$ 2 for all calls together. The worst case is US$ 1.66 at the prices of 2026-12-26 |
+
+Only what the check proves on the page counts. A failed filing has no fact and only the answer `not_found`. It can be
+started again while the cap allows it.
+
+3 numbers, each an F1 of all 12 filings together:
+
+1. **Questions**: the kinds that the company has. A kind is found when the check proved an amount of it.
+2. **Facts**: balances, volumes of the period and terms. Kind, measure and value must be equal. There is no
+   tolerance, because a value is copied from the page. The same fact twice counts once.
+3. **Lease maturities**: basis and period must be equal, and the amount can differ by 1 %.
+
+**The score is the average of the 3.** The best score wins; when 2 scores are equal, the cheaper model wins. A model is
+good enough for the next step when each of the 3 numbers is at least 0.800.
+
+- An answer that the key accepts in place of another one (`accept_instead`) counts as right.
+- A fact of `store/obligations/set_aside.json` gives no point and costs no point.
+- Not scored: `recorded`, the source, the creditor, the name, the page and the quote.
+
+The report gives the numbers of each kind and every difference (`score.json`). The key does not change after the first call.
+When a difference shows an error of the key, the report says so and the score stays.
+
+12 filings can compare 2 models and show their errors. They cannot prove a rate of 95 % on new companies.
+
+## Result
+
+Run on 2026-12-27, with the rule of commit `0d5f307`. No call failed. All calls together cost US$ 0.2586.
+
+| Model | Score | Questions F1 | Facts F1 | Lease maturities F1 | US$ |
+|---|---|---|---|---|---|
+| **`meta/muse-ember-1.1`** | **0.914** | 0.960 | 0.803 | 0.980 | 0.1055 |
+| `mistralai/mistral-5-flash` | 0.893 | 0.907 | 0.797 | 0.974 | 0.1531 |
+
+**Muse Ember 1.1 wins.** It is also the only one with each number at 0.800 or more, with a margin of 0.003 for the facts.
+1 fact more or less changes that, so the 2 models are close.
+
+The weak part is the facts: 80 are in the key.
+
+| | Right in the key | Missed | Wrong | Precision | Recall |
+|---|---|---|---|---|---|
+| Muse Ember | 57 | 23 | 5 | 0.919 | 0.713 |
+| Mistral | 61 | 19 | 12 | 0.836 | 0.762 |
+| Given by at least 1 of them | 68 | 12 | 15 | 0.819 | 0.850 |
+| Given by both | 50 | 30 | 2 | 0.962 | 0.625 |
+
+The last 2 rows were not in the rule. They say that a fact that both give is nearly always in the key, and that 2 models together
+miss half as many facts as Muse Ember alone.
+
+Facts of Muse Ember, for each kind:
+
+| Kind | In the key | Found | Wrong |
+|---|---|---|---|
+| Leases | 13 | 11 | 0 |
+| Supplier finance | 14 | 8 | 0 |
+| Receivables sold | 15 | 14 | 0 |
+| Acquisitions payable | 11 | 7 | 1 |
+| Share financing | 3 | 2 | 0 |
+| Shareholder loans | 3 | 3 | 0 |
+| Share repurchase | 4 | 2 | 0 |
+| Guarantees for third parties | 1 | 1 | 0 |
+| Bank guarantees | 12 | 7 | 4 |
+| Other | 4 | 2 | 0 |
+
+## Why facts are missing or wrong
+
+- **The check refuses a right number.** Both models gave the lease liability of Klabin in both filings (1.737.531 and 1.747.970),
+  and the check refused it with `prior_year_table`. Other refusals are about the form only: a plural in the name, or
+  "R$ 3,2 bilhões" where the number alone was expected.
+- **A 2nd amount of the same kind is left out.** Muse Ember gives the balance of the supplier finance and not the volume that was
+  settled in the year, or the 2nd programme of a subsidiary (Comgás, 84.105).
+- **Bank guarantees are not clear in the instructions.** Both models gave the amount of a lawsuit (Klabin, 368.537 or 364.863),
+  or guarantees that clients give to the company (Marfrig, 1.338.987).
+
+## Errors of the key that the run shows
+
+The scores above stay as they are. Both readers of the key missed these:
+
+- Marfrig, page 41: 53.955 paid on 05/01/2026 and an earn-out of 32.664 for the purchase of Gelprime. The models are right.
+- The row "Circulante" of a lease table is in the key for Rede D'Or and not for Cosan, Petrobras, Azul and Localiza.
+  Rule 23 of the instructions counts it, so 5 maturities that are booked as wrong are right.
