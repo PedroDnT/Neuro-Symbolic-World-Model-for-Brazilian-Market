@@ -246,3 +246,17 @@ Of the 38 facts of the key that the check refused, it now proves 23 when they ar
 - Cerradinho, page 20 (8): the text above the table prints 2024, and the readers say that it is of 2025.
 
 What the check cannot repair: the models give "fev/26" (Camil) as a year and not as months. That needs a change of the instructions.
+
+## The 30 companies with new instructions: rule
+
+**This rule was committed before the first call.** The filings, the key, the scorer and the 2 models are those of the test. The replies go to
+`store/benchmark_obligations_new_v3/`, with a new cap of US$ 2. These things changed:
+
+- **Instructions** `obligations-v3`: the total instead of its parts, the headings of the columns, a purchase that was signed but not completed,
+  debentures that an owner holds, financing of the kind `other`, the current part of the leases, where a period starts, and headings that break over 2 lines.
+- **Check**: the corrections of the section above, and "De 1 a 12 meses" as 0 to 12 months.
+
+The base of the comparison is the test scored again with the same check: Mistral 0.834 and Muse Ember 0.759.
+
+The instructions were corrected with these same 30 companies in view, and some examples of labels come from their pages. **The numbers will be too good**, and only other companies
+can give an honest rate. The 12 filings of the first rounds are not read again.
