@@ -219,3 +219,30 @@ The score stays as it is. These facts of the models can be right, or the key tre
 `together` in `src/obligations/run.py` did not use `set_aside.json`, against the rule. It gave 8 wrong facts and a precision of 0.899 for the
 facts that both models give. With the rule, 5 of these 8 give no point and cost no point. The scores of the models never had this error, and round 2 does
 not change.
+
+## After the test: the check is corrected
+
+The replies are the same, so this step cost nothing. Only `src/obligations/check.py` changed. The key, the instructions and the scorer did not change.
+
+| 30 companies | Score before | Score after | Questions F1 | Facts F1 | Lease maturities F1 |
+|---|---|---|---|---|---|
+| `mistralai/mistral-5-flash` | 0.795 | 0.834 | 0.901 | 0.842 | 0.758 |
+| `meta/muse-ember-1.1` | 0.725 | 0.758 | 0.890 | 0.672 | 0.712 |
+
+**These new scores are too good**, because the check was corrected with these companies in view. The honest rate stays that of the section above. Even so,
+no model is good enough: the lease maturities stay under 0.800.
+
+- **No right fact is lost**, in this set or in the 12 filings of the first rounds. 21 right facts are new.
+- **24 wrong facts are gone** (19 different ones): the amounts of CVC that were 1,000 times too large, and 12 amounts of Mistral that stand in the column of
+  the prior year (11 of Cerradinho and 1 of TOTVS). The section above names only the 1 of TOTVS.
+- **8 more facts count as wrong.** The amounts are on the page. The kind, the basis or the parts are not those of the key. 2 of them are the 2.967 of CVC,
+  and there the key is not right: it has 1.432 and 1.535 apart, but the instructions ask for their sum.
+- The 12 filings: Mistral goes from 0.952 to 0.947, because 1 more item without an amount is accepted. Muse Ember stays at 0.938.
+- Facts that both models give: precision 0.950 (0.886 to 1.000) and recall 0.644.
+
+Of the 38 facts of the key that the check refused, it now proves 23 when they are stated right. The other 15 stay refused on purpose:
+
+- CVC, page 31 (7): the page declares millions and the filing thousands. The check cannot know which is right, so a person must look.
+- Cerradinho, page 20 (8): the text above the table prints 2024, and the readers say that it is of 2025.
+
+What the check cannot repair: the models give "fev/26" (Camil) as a year and not as months. That needs a change of the instructions.
