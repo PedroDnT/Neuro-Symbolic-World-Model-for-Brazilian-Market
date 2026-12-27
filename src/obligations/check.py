@@ -6,7 +6,7 @@ Added here:
 - units: the unit that the filing uses, amounts in words and results per share that declare none, and a refusal of a
   page that declares a larger unit than the rest of the filing;
 - years: the last line of a table of movements, a sentence below a table, a heading of bare years, and a refusal of an
-  amount that stands in the column of the prior year;
+  amount that stands in the column of the prior year, or on a page that can print the titles of its tables below them;
 - liabilities printed in parentheses, the average term in days, and the fixed questions with their 3 answers.
 """
 from __future__ import annotations
@@ -53,6 +53,7 @@ _NUMBER_IN_WORDS = re.compile(
     r"|setecent\w+|oitocent\w+|novecent\w+|mil)\b)[^()0-9]{3,200}\)", re.I)  # "R$ 7.000.000,00 (sete milhões de reais)"
 _PER_SHARE = re.compile(r"(\bpor\s+a[çc](?:[ãa]o|[õo]es)\b[^\n(]{0,60})\((?:em )?(?:reais|r\$)[^)\n]*\)", re.I)
 _BARE_YEARS = re.compile(r"(?:20[0-9]{2}\s+)*20[0-9]{2}")
+_TITLE = re.compile(r"(?:(?:consolidado|controladora)\s+)?(20[0-9]{2})", re.I)  # the title of a table that has 1 year
 _OPENING = re.compile(rf"{debt._OPENING.pattern}(?:\s+{debt._COUNT}(?!\s*(?:a|e|at[ée]|anos?|m[eê]s(?:es)?)\b))?", re.I)
 _ENDING = re.compile(rf"{debt._DISTANCE.pattern}|\b(?:anos?|m[eê]s(?:es)?)\b", re.I)
 _WHOLE = re.compile(rf"(?:{debt._OPENING.pattern}\s+)?{debt._DISTANCE.pattern}\s*$", re.I)
@@ -89,6 +90,22 @@ class _PageText(debt.PageText):
             if _BARE_YEARS.fullmatch(line.strip()):
                 return [int(year) for year in line.split()]
         return []
+
+    @cached_property
+    def _titles(self) -> list[tuple[int, int]]:
+        """The lines that are the title of a table of 1 year, when the page can print each title below its table: rows of a
+        table stand above the first title and none stands below the last. Empty for every other page."""
+        lines = list(re.finditer("[^\n]+", self.text))
+        titles = [(line.start(), int(found[1])) for line in lines if (found := _TITLE.fullmatch(line[0].strip()))]
+        if len({year for _, year in titles}) < 2:
+            return []
+        rows = [line.start() for line in lines if len(self.cells(line.span())) >= 2 and re.search(r"[0-9]\.[0-9]{3}", line[0])]
+        return titles if rows and rows[0] < titles[0][0] and rows[-1] < titles[-1][0] else []
+
+    def title_years(self, at: int) -> set[int]:
+        """The years of the title above and of the title below a position. 2 years: the page does not say which one counts."""
+        above = [year for start, year in self._titles if start < at][-1:]
+        return {*above, *[year for start, year in self._titles if start > at][:1]}
 
     def balance_years_above(self, at: int, reference: date) -> list[int]:
         """A table of movements ends with a line "Em 31 de dezembro de 2025 1.737.531", and its total can follow. The debt
@@ -167,6 +184,8 @@ class _Checker(debt._Checker):
         if given and not any(number.not_an_amount() is None for number in numbers) and len(numbers) < len(given):
             raise debt.Rejected("prior_year_table", "the text gives the amount for a prior year")
         years, cells = page.bare_years_above(span[0]), page.cells(span)
+        if len(cells) >= 2 and page.title_years(span[0]) - {self.reference.year}:
+            raise debt.Rejected("prior_year_table", "the title of this table can stand above it or below it, with different years")
         if cells and re.fullmatch("20[0-9]{2}", page.text[slice(*cells[0])]) and len(cells) == len(years) + 1:
             cells = cells[1:]  # the year of the period at the start of the line
         periods = any(re.fullmatch("20[0-9]{2}", page.text[slice(*cell)]) for cell in cells)  # "2027 593.401 2027 691.503"

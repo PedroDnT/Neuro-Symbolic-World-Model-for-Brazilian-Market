@@ -297,3 +297,16 @@ instructions and the check were corrected with these same companies in view. The
 **Cerradinho, page 20: 8 amounts of 2024 pass as amounts of 2025.** The text layer prints the title of each table below it, so the title above a table is that of
 the table before. Mistral reads the wrong table, and the check agrees and refuses the right one. The key is right: its leases add up to the balance of 2025
 (33.275 + 151.342 = 184.617). The check is not corrected here.
+
+## 30 other companies: rule
+
+The run above showed 2 problems, and both are corrected before other companies are read:
+
+- **Instructions** `obligations-v4`: only rule 17 changes. `other` needs words that show money given to the group, or more time for an old debt. A
+  name such as "outras obrigações" alone is no item, and taxes in instalments are none.
+- **Check**: a page can print the title of each table below it. When the title above an amount and the title below it have different years, the amount is
+  refused. In the stored readings and replies this removes the 8 wrong amounts of Cerradinho, and no right one. The right table of that
+  page is refused too.
+
+The test reads the next 30 companies of the same draw. Its rule is in `store/obligations_new_2/README.md`, and it was committed before their notes
+were opened. No model was called with `obligations-v4` before the test.
