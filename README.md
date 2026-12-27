@@ -10,6 +10,7 @@ The contagion project is frozen. The work now is on market data that nobody read
 
 - [`store/sources/README.md`](store/sources/README.md) (in Portuguese): a map of 137 sources, with 62 that are worth reading and the order to do it.
 - [`docs/SILO_TRUSTEE_REPORTS.md`](docs/SILO_TRUSTEE_REPORTS.md): the plan to load the reports of the trustees in SILO-BZ. It is a proposal.
+- [`docs/PLAN_OBLIGATIONS_SCALE.md`](docs/PLAN_OBLIGATIONS_SCALE.md): the plan and the price to read what 272 more companies owe outside the loan note. It is a proposal.
 - [`src/linked/`](src/linked/): a store that links companies, instruments, documents and facts, each fact with its evidence.
 - [`plan.md`](plan.md): the plan and its state.
 
