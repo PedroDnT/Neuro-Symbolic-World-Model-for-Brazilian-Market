@@ -91,7 +91,7 @@ def read_gold(gold: Path, reports: list[str]) -> dict[str, dict[str, list[Row]]]
     """Report -> kind -> rows of settled/, which must have exactly the gold reports of split.csv."""
     files = {path.stem: path for path in (gold / "settled").glob("*.json")}
     if not files or sorted(files) != sorted(reports):
-        raise ScoreError(f"{gold}/settled has {len(files)} reports, not the {len(reports)} gold reports of {SPLIT_NAME}")
+        raise ScoreError(f"{gold}/settled has {len(files)} files, not the {len(reports)} gold reports of {SPLIT_NAME}")
     found = {}
     for report, path in files.items():
         content = json.loads(path.read_text(encoding="utf-8"))
