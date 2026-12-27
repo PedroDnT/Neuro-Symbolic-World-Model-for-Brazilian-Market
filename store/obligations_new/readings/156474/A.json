@@ -1,0 +1,91 @@
+{
+ "reader": "A",
+ "id_doc": 156474,
+ "notes": [
+  "Page 37: the line of 27.033 mixes discounted receivables with recourse, cessão fiduciária and secured credits; no page prints the discounted part alone.",
+  "Page 37 also prints the market value 28.215; the item uses the consolidated book value 27.033.",
+  "Page 37 does not print the unit; page 1 declares thousands of reais.",
+  "Page 13 says that receivables are also sold without recourse, and prints no amount for them.",
+  "Page 24: the table of the loan note has no text in the file, so a separate line for discounted receivables cannot be read.",
+  "Page 28: 'Outras obrigações' under court reorganization, 5.488 current and 43.258 non-current, are not an item because the page does not say that they are a financing.",
+  "Page 23: 'Fornecedores - créditos concursais' 25.056 are restructured supplier debts and are not an item.",
+  "Pages 25 and 26: the mútuos of 145.166 are inside the group (Controladora only) and are not a shareholder_loan.",
+  "Page 25: the FGI guarantee of 234 is only named in the table of loan guarantees and is not an item.",
+  "Page 45: the table of court-reorganization payments has no text in the file.",
+  "No page mentions a lease liability."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 37,
+   "quote": "Títulos descontados com coobrigação, cessão \nfiduciária de recebíveis e créditos com garantia \nfiduciária\n 26.308 28.045 27.033 28.215",
+   "source": "table",
+   "kind": "receivables_sold",
+   "name_as_written": "Títulos descontados com coobrigação, cessão \nfiduciária de recebíveis e créditos com garantia \nfiduciária",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "27.033"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "loan_note"
+  }
+ ],
+ "lease_maturities": []
+}

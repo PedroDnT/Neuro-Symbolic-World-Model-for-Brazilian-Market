@@ -87,3 +87,11 @@ def test_a_pair_needs_the_same_value_except_for_1_percent_of_a_maturity():
     assert (len(parts["right"]), len(parts["wrong"]), len(parts["missing"])) == (1, 1, 1)
     skipped = run.pair(set(), {("other", "balance", "5")}, aside=[("other", "balance", "5")])
     assert not skipped["wrong"] and not skipped["right"]
+
+
+def test_the_interval_holds_the_value_and_is_a_point_when_all_companies_are_equal():
+    from src.obligations.interval import interval
+
+    assert interval([(8, 2, 8, 2)] * 5, 200) == {name: [0.8, 0.8, 0.8] for name in ("precision", "recall", "f1")}
+    mixed = interval([(9, 0, 9, 1), (2, 6, 2, 8), (5, 1, 5, 0)], 500)
+    assert all(low < value < high for value, low, high in mixed.values())

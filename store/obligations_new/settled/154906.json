@@ -1,0 +1,148 @@
+{
+ "id_doc": 154906,
+ "cd_cvm": 27022,
+ "company": "V. TAL - REDE NEUTRA DE TELECOMUNICAÇÕES S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "022be7592a963cadb852483a409370613c63d8cc09eef4b9b0870443efc662ca",
+ "B_sha256": "41686693c92e508a5b32ab8bf9e8f1c4251c24685da672eef26910a99a206938",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "99198000"
+   ],
+   "page": 51,
+   "quote": "Total 94.631 85.647 99.198 91.192",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivos de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "99.198"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "99198000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "1925942000"
+   ],
+   "page": 55,
+   "quote": "O valor atualizado de fianças, seguro garantia contratadas e vigentes em 31 de dezembro\nde 2025 corresponde a R$1.925.942 (R$1.770.542 em 31 de dezembro de 2024).",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "fianças, seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.925.942"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance",
+   "value": "1925942000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "24003000"
+   ],
+   "page": 51,
+   "quote": "Circulante 22.026 19.538 24.003 21.830",
+   "period_label": "Circulante",
+   "value": "24003000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2027,
+    2027,
+    "31751000"
+   ],
+   "page": 51,
+   "quote": "2027 28.205 31.751",
+   "period_label": "2027",
+   "value": "31751000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2028,
+    2028,
+    "20748000"
+   ],
+   "page": 51,
+   "quote": "2028 20.748 20.748",
+   "period_label": "2028",
+   "value": "20748000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2029,
+    2029,
+    "10098000"
+   ],
+   "page": 51,
+   "quote": "2029 10.098 10.098",
+   "period_label": "2029",
+   "value": "10098000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2030,
+    2030,
+    "8722000"
+   ],
+   "page": 51,
+   "quote": "2030 8.722 8.722",
+   "period_label": "2030",
+   "value": "8722000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2032,
+    null,
+    "29448000"
+   ],
+   "page": 51,
+   "quote": "Após 2031 29.448 29.448",
+   "period_label": "Após 2031",
+   "value": "29448000"
+  }
+ ],
+ "decided": []
+}

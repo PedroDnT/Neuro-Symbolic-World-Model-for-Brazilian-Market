@@ -1,0 +1,134 @@
+{
+ "id_doc": 157378,
+ "cd_cvm": 24627,
+ "company": "BLAU FARMACÊUTICA S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "b3e122bd3a71751e56edfd3b2aeccbc31fbe4229fac41fb9cf7ba49b60344386",
+ "B_sha256": "b19bc95ebe5cb52994faa13803e05552a838891196c52cb5305da3f3e10e0a38",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "37280000"
+   ],
+   "page": 25,
+   "quote": "Total (10.971) (37.280)",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "(37.280)"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "37280000"
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "1432000"
+   ],
+   "page": 30,
+   "quote": "Consórcios a pagar 1.432 3.907 1.432 3.908",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Consórcios a pagar",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.432"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "1432000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2026,
+    2026,
+    "7072000"
+   ],
+   "page": 26,
+   "quote": "2026 2.771 7.072",
+   "period_label": "2026",
+   "value": "7072000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2027,
+    2027,
+    "6054000"
+   ],
+   "page": 26,
+   "quote": "2027 2.036 6.054",
+   "period_label": "2027",
+   "value": "6054000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2028,
+    2028,
+    "5275000"
+   ],
+   "page": 26,
+   "quote": "2028 1.701 5.275",
+   "period_label": "2028",
+   "value": "5275000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2029,
+    2029,
+    "5153000"
+   ],
+   "page": 26,
+   "quote": "2029 1.678 5.153",
+   "period_label": "2029",
+   "value": "5153000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    60,
+    null,
+    "13477000"
+   ],
+   "page": 26,
+   "quote": "Mais de 5 anos 2.784 13.477",
+   "period_label": "Mais de 5 anos",
+   "value": "13477000"
+  }
+ ],
+ "decided": []
+}

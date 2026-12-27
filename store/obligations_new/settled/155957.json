@@ -1,0 +1,48 @@
+{
+ "id_doc": 155957,
+ "cd_cvm": 4448,
+ "company": "COBRASMA S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "2621d0ce94f7bdd8c09ac7f9f7d315d10b70fd53bb54b958ff6069f396a6a59c",
+ "B_sha256": "5d6db29c55dfaa02bb5448b27fdfbdb910b1cfac1d2e341bbd4cf861a545f5d8",
+ "answers": {
+  "lease": "not_found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [],
+ "decided": [
+  {
+   "fact": [
+    "third_party_guarantee",
+    "balance",
+    "656857000"
+   ],
+   "page": 13,
+   "quote": "Avais concedidos 111.074 656.857 111.074 656.857",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Avais concedidos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "656.857"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "EM R$ MIL",
+   "recorded": "off_balance",
+   "value": "656857000",
+   "decision": {
+    "take": "leave_out",
+    "by": "owner",
+    "reason": "The page does not say whose debt is guaranteed. It can be that of a company of the group."
+   }
+  }
+ ]
+}

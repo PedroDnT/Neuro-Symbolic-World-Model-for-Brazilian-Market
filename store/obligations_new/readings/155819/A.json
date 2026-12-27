@@ -1,0 +1,71 @@
+{
+ "reader": "A",
+ "id_doc": 155819,
+ "notes": [
+  "Refused by the check: page 19, kind lease, measure balance, amount 486 thousand, recorded loan_note, counterparty BANCO DAYCOVAL, quote \"Leasing 486 1.486\"; reason: unit_unknown; page 1 prints (Em milhares de reais), pages 19 and 24 print no unit for the table, and the check reads (sete milhões de reais) of page 23 as a second unit of the pages.",
+  "Refused by the check: page 24, kind other, measure balance, amount 12.759 thousand, recorded other_liability, name OBRIGAÇÕES COM PARTES RELACIONADAS, quote \"TOTAL 12.759 10.643\"; reason: unit_unknown; page 1 prints (Em milhares de reais), pages 19 and 24 print no unit for the table, and the check reads (sete milhões de reais) of page 23 as a second unit of the pages.",
+  "The answer lease is not_found only because the check refuses the item of page 19; the page proves a lease balance.",
+  "Page 24: the 3 loans (mútuo) from Armando C. Hess de Souza, L.A. Admins. De Bens and Márcio L. Bertoldi are kind other, because the pages never call the lenders shareholders; shareholder_loan is the alternative.",
+  "Page 20: the non-current part of Leasing is a dash for 2025.",
+  "Page 19: Operação Antecipação 2.108 under CREDITISE is left out of receivables_sold, because the pages do not say what is advanced.",
+  "Pages 18 to 20: FIDC lenders (ATF, BMA, Sicoob, Valorem) are in the loan table as Empréstimos de capital de giro, so they are not given as receivables_sold."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [],
+ "lease_maturities": []
+}

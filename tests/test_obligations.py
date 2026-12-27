@@ -127,13 +127,15 @@ def test_the_opening_balance_and_another_name_are_still_refused(changes, reason)
     assert any(reason in problem for problem in checked([lease]).problems)
 
 
-def test_a_fact_that_both_readers_missed_is_on_its_page():
-    decisions = json.loads((gold.STORE / "decisions.json").read_text(encoding="utf-8"))
-    added = [(int(id_doc), one) for id_doc, several in decisions.items() for one in several if one["take"] == "add"]
+@pytest.mark.parametrize("name", ["obligations", "obligations_new"])
+def test_a_fact_that_the_readers_left_out_is_on_its_page(name):
+    store = gold.STORE.parent / name
+    decisions = json.loads((store / "decisions.json").read_text(encoding="utf-8"))
+    added = [(int(id_doc), one) for id_doc, several in decisions.items() for one in several if one.get("take") == "add"]
     assert added
     for id_doc, one in added:
-        page = next(page for page in pages(id_doc) if page.page == one["page"])
-        assert normalize(one["quote"]) in normalize(page.text_layer)
+        page = next(page for page in gold.read_pages(gold.filings(store)[id_doc], store / "pages") if page.page == one["page"])
+        assert normalize(one["quote"]) in normalize(page.text_layer), one
 
 
 def test_each_question_has_1_answer_that_agrees_with_the_items():

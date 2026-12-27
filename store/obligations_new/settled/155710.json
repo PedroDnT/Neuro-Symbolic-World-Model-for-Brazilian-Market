@@ -1,0 +1,260 @@
+{
+ "id_doc": 155710,
+ "cd_cvm": 25550,
+ "company": "ORIZON VALORIZAÇÃO DE RESÍDUOS S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "9797946d90ef23457833e5092ec1533ac83d2785c1f4fa82c32f4446bf525d06",
+ "B_sha256": "e6682cb50032aa9e8152c11c38d23bb7068947b7f2e08fd4d9e9f2fa6e485569",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "104077000"
+   ],
+   "page": 78,
+   "quote": "Saldo em 31 de dezembro de 2025 104.077",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "arrendamentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "104.077"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "104077000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "1714000"
+   ],
+   "page": 59,
+   "quote": "Aquisições a pagar (1) - - 1.714 3.269",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Aquisições a pagar",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.714"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "1714000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "973000"
+   ],
+   "page": 86,
+   "quote": "Adicionalmente, nesta rubrica há montante de R$973 em 31 de dezembro de 2025, referente a \nsaldo residual da CTR Santa Luzia.",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "Aquisição de empresas",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "973"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "973000"
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "12267000"
+   ],
+   "page": 56,
+   "quote": "Total 64.513 42.485 12.267 3.426",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Partes relacionadas - Passivo",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "12.267"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "12267000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    null
+   ],
+   "page": 71,
+   "quote": "Como garantia, foi emitida carta de fiança bancária junto ao Banco Itaú S.A., em benefício do \nBNB.",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "carta de fiança bancária",
+   "counterparty": "BNB",
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance",
+   "value": null
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "49243000"
+   ],
+   "page": 78,
+   "quote": "Circulante 49.243",
+   "period_label": "Circulante",
+   "value": "49243000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2027,
+    2027,
+    "21330000"
+   ],
+   "page": 79,
+   "quote": "2027 21.330",
+   "period_label": "2027",
+   "value": "21330000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2028,
+    2028,
+    "14112000"
+   ],
+   "page": 79,
+   "quote": "2028 14.112",
+   "period_label": "2028",
+   "value": "14112000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2029,
+    2029,
+    "1674000"
+   ],
+   "page": 79,
+   "quote": "2029 1.674",
+   "period_label": "2029",
+   "value": "1674000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2030,
+    2030,
+    "1356000"
+   ],
+   "page": 79,
+   "quote": "2030 1.356",
+   "period_label": "2030",
+   "value": "1356000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2030,
+    null,
+    "16362000"
+   ],
+   "page": 79,
+   "quote": "2030 em diante 16.362",
+   "period_label": "2030 em diante",
+   "value": "16362000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    null
+   ],
+   "page": 18,
+   "quote": "Transação incluiu ainda uma parcela variável do preço de aquisição (earn-out), sujeita a \nmétricas específicas definidas nos documentos da operação",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "parcela variável do preço de aquisição (earn-out)",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "not_stated",
+   "value": null,
+   "decision": {
+    "take": "leave_out",
+    "by": "page",
+    "reason": "An earn-out with no amount."
+   }
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "6259000"
+   ],
+   "page": 59,
+   "quote": "Outros títulos a pagar (2) 14 12 6.259 3.694",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Outros títulos a pagar",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "6.259"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "6259000",
+   "decision": {
+    "take": "leave_out",
+    "by": "owner",
+    "reason": "Mostly court settlements with suppliers, in a line that mixes several items."
+   }
+  }
+ ]
+}

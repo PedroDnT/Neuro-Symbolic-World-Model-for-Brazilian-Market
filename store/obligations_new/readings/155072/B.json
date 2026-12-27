@@ -1,0 +1,180 @@
+{
+ "reader": "B",
+ "id_doc": 155072,
+ "notes": [
+  "Page 36: the heading says '(não descontado)', but the lease periods add to 113.223, which is exactly the non-current carrying part of page 21; the basis follows the printed heading.",
+  "Page 36: because of that total, 'Até 1 ano' 20.235 can be the first year after the current part, but the label is copied as printed.",
+  "Page 10: left out because the check refuses it with prior_year_table (it takes the 31/12/24 heading of the investments table above for that of the sentence): acquisition_payable, balance, 950 thousand, other_liability, quote 'parcela de R$ 950, registrada em “Outras Obrigações”, a ser paga em 2027, reajustada por CDI.'",
+  "Page 22: the line 'Aquisição investimento' of 183 is smaller than the 950 of page 10 and also stands in the parent column, so it does not seem to hold the second instalment of Aiuká.",
+  "Page 22: the counter-guarantee for the bank debt of Servmar was settled in September 2025 and has a dash at the reference date; the answer is not_found, because no sentence says that the group has no guarantee at all.",
+  "Page 24: a subsidiary assigned disputed credit rights in June 2023 for R$100 milhões without recourse; this is neither a volume of 2025 nor a balance, so it gives no item.",
+  "Page 28: the loans between related parties are only with a subsidiary and only in the parent column.",
+  "Page 41: the redeemable preferred shares are part of a transaction agreed after the reference date, so they give no item."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "stated_none",
+   "page": 17,
+   "quote": "A Companhia não realizou operações nem apresenta valores contratados em operações de risco sacado"
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 21,
+   "quote": "Total do passivo de arrendamento 144.675 29.739 201.720 153.242",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "144.675"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 22,
+   "quote": "Aquisição investimento 183 1.356 183 1.356",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Aquisição investimento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "183"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 36,
+   "quote": "Até 1 ano 20.235 4.260 32.640 63.595",
+   "period_label": "Até 1 ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "20.235"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 36,
+   "quote": "De 1 a 5 anos 30.997 14.242 25.323 72.169",
+   "period_label": "De 1 a 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 60,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "30.997"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 36,
+   "quote": "Após 5 anos 61.991 55.084 16.648 55.084",
+   "period_label": "Após 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "61.991"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 21,
+   "quote": "Passivo de arrendamento - circulante 31.451 2.775 127.109 66.231",
+   "period_label": "circulante",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "31.451"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "reader": "B",
+ "id_doc": 154999,
+ "notes": [
+  "p4: the unit (milhares de reais) is printed here and not on pages 32, 33 and 40, where the amounts stand.",
+  "p40: the related-party table prints 160.899 of loans, financing and debentures owed to the Ultra group, and the footnote says that they are debentures; I gave it as shareholder_loan with recorded loan_note, but it can be a part of the public debentures of the loan note and so not an obligation outside it.",
+  "p40: the line 'Ultra (*)' prints 163.764, which is the 160.899 plus the guarantee fee of 2.865; I used 160.899.",
+  "p40: the AFAC of 500.000 from Ultra Logística was open only at the end of 2024 and became capital in May 2025, so it is no item.",
+  "p36: the fiança of Ultrapar for the 4th debenture issue comes from the owner and not from a bank or an insurer, so it is not a bank_guarantee.",
+  "p52 and p56: 'Outros passivos' of 110.000 has no explanation in the notes, so I left it out.",
+  "p56: the liquidity table repeats the undiscounted lease payments (46.569, 27.855, 27.411 and 374.344) with a last period of more than 3 years; I used only the schedule of page 33, which has more periods.",
+  "p33: the lease liability with inflation (284.818) is only information for the CVM and not the recorded balance."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 32,
+   "quote": "Saldos líquidos em 31 de dezembro de 2025 247.140",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "247.140"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 40,
+   "quote": "Empréstimos, financiamentos e debêntures - - 160.899 -",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Empréstimos, financiamentos e debêntures",
+   "counterparty": "Ultra",
+   "measure": "balance",
+   "amounts": [
+    "160.899"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "loan_note"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 33,
+   "quote": "Até 1 ano 46.569",
+   "period_label": "Até 1 ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "46.569"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 33,
+   "quote": "De 1 a 2 anos 27.855",
+   "period_label": "De 1 a 2 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 24,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "27.855"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 33,
+   "quote": "De 2 a 3 anos 27.411",
+   "period_label": "De 2 a 3 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 24,
+   "to_months": 36,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "27.411"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 33,
+   "quote": "De 3 a 4 anos 22.832",
+   "period_label": "De 3 a 4 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 36,
+   "to_months": 48,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "22.832"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 33,
+   "quote": "De 4 a 5 anos 22.887",
+   "period_label": "De 4 a 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 48,
+   "to_months": 60,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "22.887"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 33,
+   "quote": "Mais de 5 anos 328.625",
+   "period_label": "Mais de 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "328.625"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "reader": "A",
+ "id_doc": 155072,
+ "notes": [
+  "Page 36: the table says 'não descontado', but its lease total (113.223) is equal to the non-current book value of page 21, so the amounts can be carrying values without the current part; I followed the printed word.",
+  "Page 21: I also gave the row 'Passivo de arrendamento - circulante' (31.451) as carrying, 0 to 12 months, which does not agree with 'Até 1 ano' (20.235) of page 36.",
+  "Page 10, acquisition_payable, balance, 950 (thousand), text, other_liability, left out because the check refuses it: 'a segunda parcela de R$ 950, registrada em “Outras Obrigações”, a ser paga em 2027, reajustada por CDI.'; the page proves it, and the refusal (prior_year_table) comes from an unrelated 2024 table of investments above this text.",
+  "Page 10 against page 22: the 950 is due in 2027, but the non-current line 'Aquisição investimento' prints only 183, equal in the parent company, so the 183 is probably another purchase and the 950 stands in another line.",
+  "Page 24: a subsidiary sold disputed claims without recourse and received R$100 milhões in July 2023 ('Em razão da cessão de direitos, a UP Offshore recebeu em 4 de julho de 2023 o valor, de R$100 milhões'); it is no balance and no volume of 2025, so I gave no receivables_sold item.",
+  "Page 22: the guarantee for the bank debt of Servmar was 9.203 in 2024 and is a dash in 2025; I answered stated_none from the footnote that says it was settled in September 2025.",
+  "Pages 4 to 6: the guarantees for BNDES and CEF and the R$ 30.064 for lawsuits are the company's own deposits, so there is no bank_guarantee.",
+  "Page 41: the redeemable preferred shares belong to an operation after the reference date, so there is no share_financing.",
+  "Pages 27 and 28: the related-party loans are inside the group, so there is no shareholder_loan.",
+  "Pages 30 and 31: the buyback programme is voluntary, so there is no share_repurchase.",
+  "Page 42: the pro forma table of the CBO operation has no text."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "stated_none",
+   "page": 17,
+   "quote": "A Companhia não realizou operações nem apresenta valores contratados em operações de risco sacado (também \nconhecidas como “Forfait”, “Confirming”, “Reverse Factoring”"
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "stated_none",
+   "page": 22,
+   "quote": "Garantia firmada pela Companhia pelo pagamento da dívida bancária da Servmar junto ao BBM, no escopo do \ncontrato de alienação da antiga controlada Servmar e liquidada em setembro de 2025."
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 21,
+   "quote": "Total do passivo de arrendamento 144.675 29.739 201.720 153.242",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "144.675"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 22,
+   "quote": "Aquisição investimento 183 1.356 183 1.356",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Aquisição investimento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "183"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 21,
+   "quote": "Passivo de arrendamento - circulante 31.451 2.775 127.109 66.231",
+   "period_label": "circulante",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "31.451"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 36,
+   "quote": "Até 1 ano 20.235 4.260 32.640 63.595",
+   "period_label": "Até 1 ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "20.235"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 36,
+   "quote": "De 1 a 5 anos 30.997 14.242 25.323 72.169",
+   "period_label": "De 1 a 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 60,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "30.997"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 36,
+   "quote": "Após 5 anos 61.991 55.084 16.648 55.084",
+   "period_label": "Após 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "61.991"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ ]
+}

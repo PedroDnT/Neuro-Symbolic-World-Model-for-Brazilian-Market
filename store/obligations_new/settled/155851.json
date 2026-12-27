@@ -1,0 +1,106 @@
+{
+ "id_doc": 155851,
+ "cd_cvm": 7811,
+ "company": "JOAO FORTES ENGENHARIA S.A. - EM RECUPERAÇÃO JUDICIAL",
+ "reference_date": "2025-12-31",
+ "A_sha256": "90e03cd3c7a27bb8fcd95ee83894e005373df148c0552150376604d2399eca42",
+ "B_sha256": "397185a901be36870090c0b2e99f06154847b9598b098ad0a1b705f8cbb64cf5",
+ "answers": {
+  "lease": "not_found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "found",
+  "acquisition_payable": "found",
+  "share_financing": "not_found",
+  "shareholder_loan": "found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "receivables_sold",
+    "balance",
+    "3886000"
+   ],
+   "page": 38,
+   "quote": "Em 31/12/2025, o valor contábil do respectivo passivo no \nconsolidado é de R$3.886",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "cessão de \nrecebíveis",
+   "counterparty": "instituições financeiras",
+   "measure": "balance",
+   "amounts": [
+    "3.886"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "loan_note",
+   "value": "3886000"
+  },
+  {
+   "fact": [
+    "shareholder_loan",
+    "balance",
+    "1000"
+   ],
+   "page": 39,
+   "quote": "Mútuo com acionistas 1 1 1 1",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Mútuo com acionistas",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "1000"
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "12895000"
+   ],
+   "page": 39,
+   "quote": "Demais partes relacionadas não consolidadas (b) 12.865 14.442 12.895 14.471",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Demais partes relacionadas não consolidadas",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "12.895"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "12895000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "7495000"
+   ],
+   "page": 57,
+   "quote": "Outras contas a pagar (b) 1.432 1.415 7.495 7.464",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Outras contas a pagar",
+   "counterparty": "antigas partes relacionadas",
+   "measure": "balance",
+   "amounts": [
+    "7.495"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "7495000"
+  }
+ ],
+ "decided": []
+}

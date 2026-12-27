@@ -1,0 +1,112 @@
+{
+ "id_doc": 155754,
+ "cd_cvm": 25836,
+ "company": "DOTZ S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "65e8a7a7b1756c2b4f9c1dd02e915e6c7c5b4b97e94b31e1712efab142ab86e4",
+ "B_sha256": "45d488e72efd2ec11a69d54aa6e65736488eb92e13153e7ed2ebee7c2f9cb249",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "3063000"
+   ],
+   "page": 44,
+   "quote": "Passivo de arrendamento Wacc 3.063 479 570 685",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "3.063"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "(Em milhares de reais, exceto quando de outra forma mencionado)",
+   "recorded": "other_liability",
+   "value": "3063000"
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "2836000"
+   ],
+   "page": 29,
+   "quote": "Risco Sacado (c) - - 2.836 1.636",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Risco Sacado",
+   "counterparty": "Banco do Brasil",
+   "measure": "balance",
+   "amounts": [
+    "2.836"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "(Em milhares de reais, exceto quando de outra forma mencionado)",
+   "recorded": "loan_note",
+   "value": "2836000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "7865000"
+   ],
+   "page": 23,
+   "quote": "Total 1.145 5.458 7.865 21.422",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Contas a pagar por aquisições",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "7.865"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "(Em milhares de reais, exceto quando de outra forma mencionado)",
+   "recorded": "other_liability",
+   "value": "7865000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "other",
+    "balance",
+    "11092000"
+   ],
+   "page": 48,
+   "quote": "A Companhia firmou um termo de ajuste com a Elo Serviços S.A. para a devolução de R$ \n11.092. O acordo, cujos valores estão registrados na rubrica “Adiantamento de clientes”",
+   "source": "text",
+   "kind": "other",
+   "name_as_written": "termo de ajuste",
+   "counterparty": "Elo Serviços S.A.",
+   "measure": "balance",
+   "amounts": [
+    "11.092"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "11092000",
+   "decision": {
+    "take": "keep",
+    "by": "owner",
+    "reason": "A refund in instalments until 2027, indexed to the IPCA. The page calls it a longer term of the debt."
+   }
+  }
+ ]
+}

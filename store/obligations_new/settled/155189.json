@@ -1,0 +1,428 @@
+{
+ "id_doc": 155189,
+ "cd_cvm": 21350,
+ "company": "DIRECIONAL ENGENHARIA S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "78f96a05f3008c923cd14eee85de99735abcbbbcfc38cb943708065f6c7e2f32",
+ "B_sha256": "a24abe70b24ab896bd2bc19ec8a304c1b7ea916025fe4280651992d787505f81",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "found",
+  "receivables_sold": "found",
+  "acquisition_payable": "found",
+  "share_financing": "not_found",
+  "shareholder_loan": "found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "88976000"
+   ],
+   "page": 43,
+   "quote": "Saldo em 31/12/2025 88.874 88.976",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "88.976"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "88976000"
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "12949000"
+   ],
+   "page": 45,
+   "quote": "Fornecedores Convênio – Risco sacado (a) 65 362 12.949 7.576",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Fornecedores Convênio – Risco sacado",
+   "counterparty": "bancos parceiros",
+   "measure": "balance",
+   "amounts": [
+    "12.949"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "12949000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "balance",
+    "1197150000"
+   ],
+   "page": 51,
+   "quote": "Cessão de recebíveis 52.637 53.341 1.197.150 694.299",
+   "source": "table",
+   "kind": "receivables_sold",
+   "name_as_written": "Cessão de recebíveis",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.197.150"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "1197150000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "period_total",
+    "283000000"
+   ],
+   "page": 22,
+   "quote": "O valor da cessão foi de \nR$283.000, recebido integralmente em 06 de junho de 2025.",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "Cessão de Recebíveis de Direitos Creditórios",
+   "counterparty": "Virgo Companhia de Securitização",
+   "measure": "period_total",
+   "amounts": [
+    "283.000"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "283000000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "period_total",
+    "220695000"
+   ],
+   "page": 22,
+   "quote": "o valor cedido total das operações realizadas por meio do fundo totaliza R$220.695.",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "cessões através do fundo",
+   "counterparty": "Direcional Recebíveis FIDC",
+   "measure": "period_total",
+   "amounts": [
+    "220.695"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "220695000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "period_total",
+    "257900000"
+   ],
+   "page": 22,
+   "quote": "O valor da cessão \nfoi de R$257.900.",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "Cessão de Recebíveis de Direitos Creditórios",
+   "counterparty": "Virgo Companhia de Securitização",
+   "measure": "period_total",
+   "amounts": [
+    "257.900"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "257900000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "period_total",
+    "24818000"
+   ],
+   "page": 27,
+   "quote": "Em 19 de dezembro de 2025, realizou nova operação de cessão \nno valor de R$24.818.",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "operação de cessão",
+   "counterparty": null,
+   "measure": "period_total",
+   "amounts": [
+    "24.818"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "24818000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "92019000"
+   ],
+   "page": 48,
+   "quote": "Contas a pagar por aquisições de participações societárias (c) 14.132 28 92.019 70.841",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Contas a pagar por aquisições de participações societárias",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "92.019"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "92019000"
+  },
+  {
+   "fact": [
+    "shareholder_loan",
+    "balance",
+    "130880000"
+   ],
+   "page": 30,
+   "quote": "Passivo junto a sócios de empreendimentos (a) 684 - 130.880 55.581",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Passivo junto a sócios de empreendimentos",
+   "counterparty": "sócios de empreendimentos",
+   "measure": "balance",
+   "amounts": [
+    "130.880"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "130880000"
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "83654000"
+   ],
+   "page": 30,
+   "quote": "Conta corrente com empreendimentos (b) 102.540 116.229 83.654 45.513",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Conta corrente com empreendimentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "83.654"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "83654000"
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "11082000"
+   ],
+   "page": 48,
+   "quote": "Débitos com parceiros (b) - - 11.082 11.081",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Débitos com parceiros",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "11.082"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "11082000"
+  },
+  {
+   "fact": [
+    "third_party_guarantee",
+    "balance",
+    "1186554000"
+   ],
+   "page": 42,
+   "quote": "out/25 178770376630 Financiamento à Produção Vargem Bonita Empreendimentos Imobiliários Ltda 108.710\n1.186.554",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Garantias e fianças oferecidas em operações de coligadas",
+   "counterparty": "Lago da Pedra Participações S.A.",
+   "measure": "balance",
+   "amounts": [
+    "1.186.554"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance",
+   "value": "1186554000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "454773000"
+   ],
+   "page": 73,
+   "quote": "Seguro garantia pós entrega Garante a manutenção e resolução de problemas em obras entregue \npor até 5 anos, sobre os danos previstos no código do consumidor\n \n454.773",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia pós entrega",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "454.773"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance",
+   "value": "454773000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "438808000"
+   ],
+   "page": 73,
+   "quote": "Seguro infreaestrutura Garantir às Prefeituras a execução das obras de infraestrutura que são \nexigidas para ao processos de licenciamento dos empreendimentos \nem construção\n \n438.808",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro infreaestrutura",
+   "counterparty": "Prefeituras",
+   "measure": "balance",
+   "amounts": [
+    "438.808"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance",
+   "value": "438808000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "12686000"
+   ],
+   "page": 44,
+   "quote": "Vencimento até 1 ano 12.584 12.686",
+   "period_label": "Vencimento até 1 ano",
+   "value": "12686000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    12,
+    24,
+    "8655000"
+   ],
+   "page": 44,
+   "quote": "Vencimento entre 1 e 2 anos 8.655 8.655",
+   "period_label": "Vencimento entre 1 e 2 anos",
+   "value": "8655000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    24,
+    36,
+    "7245000"
+   ],
+   "page": 44,
+   "quote": "Vencimento entre 2 e 3 anos 7.245 7.245",
+   "period_label": "Vencimento entre 2 e 3 anos",
+   "value": "7245000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    36,
+    null,
+    "60390000"
+   ],
+   "page": 44,
+   "quote": "Vencimento acima de 3 anos 60.390 60.390",
+   "period_label": "Vencimento acima de 3 anos",
+   "value": "60390000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    0,
+    12,
+    "13041000"
+   ],
+   "page": 63,
+   "quote": "Arrendamentos (Nota 9.2) 13.041 9.543 8.499 113.420 144.503",
+   "period_label": "Menos de\r\num ano",
+   "value": "13041000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    12,
+    24,
+    "9543000"
+   ],
+   "page": 63,
+   "quote": "Arrendamentos (Nota 9.2) 13.041 9.543 8.499 113.420 144.503",
+   "period_label": "Entre um e \r\ndois anos",
+   "value": "9543000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    24,
+    36,
+    "8499000"
+   ],
+   "page": 63,
+   "quote": "Arrendamentos (Nota 9.2) 13.041 9.543 8.499 113.420 144.503",
+   "period_label": "Entre dois e \r\ntrês anos",
+   "value": "8499000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    36,
+    null,
+    "113420000"
+   ],
+   "page": 63,
+   "quote": "Arrendamentos (Nota 9.2) 13.041 9.543 8.499 113.420 144.503",
+   "period_label": "Acima de\r\ntrês anos",
+   "value": "113420000"
+  }
+ ],
+ "decided": []
+}

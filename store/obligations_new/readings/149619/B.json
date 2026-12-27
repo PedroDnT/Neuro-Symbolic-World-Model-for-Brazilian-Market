@@ -1,0 +1,363 @@
+{
+ "reader": "B",
+ "id_doc": 149619,
+ "notes": [
+  "Left out, refused by the check: page 20, lease maturity, undiscounted, consolidated 2025, amounts 45.185, 41.124, 100.765, 181.073 thousand for 0 to 12, 12 to 24, 24 to 60 and 60 or more months, quote 'Arrendamentos a pagar 45.185 41.124 100.765 181.073 368.147 184.617'; the headings 'menos de 1 ano', 'entre 1 e 2 anos', 'entre 2 e 5 anos', 'acima de 5 anos' break over 2 lines and the check answers label_not_on_page.",
+  "Left out, refused by the check: page 20, lease maturity, undiscounted, consolidated 2025, amounts 114.382, 105.866, 280.841, 261.487 thousand for 0 to 12, 12 to 24, 24 to 60 and 60 or more months, quote 'Parcerias agrícolas a pagar 114.382 105.866 280.841 261.487 762.576 507.728'; the headings 'menos de 1 ano', 'entre 1 e 2 anos', 'entre 2 e 5 anos', 'acima de 5 anos' break over 2 lines and the check answers label_not_on_page.",
+  "Page 55: the item is the printed total of leases and agricultural partnerships (692.345); note 18 prints only its 2 parts, 184.617 (page 39) and 507.728 (page 40).",
+  "Pages 39 and 40: leases and agricultural partnerships have separate schedules, so each period has 2 items.",
+  "Page 40: the periods are fiscal years from April to March, written as calendar with the 2 printed years.",
+  "Page 51: customer advances of tradings for sugar (819.990) carry financial charges (page 58) and are given as other, but the company calls them obligations of contracts with clients; pages 20 and 55 print 821.940.",
+  "Page 66: the table of insurance prints 'Seguro Garantia' for the subsidiary and for the parent with no total and no insurer; the unit is that of the page heading.",
+  "Page 44: 'Carta de fiança' for the FINEP loan is only named by a line of the loan table, so it is no item.",
+  "Page 26: guarantees given by the shareholders for a fee, and guarantees between the company and its subsidiary, fit no kind."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 55,
+   "quote": "Arrendamentos e parcerias a pagar 692.345 - - 692.345 721.608 - - 721.608",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamentos e parcerias a pagar",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "692.345"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 66,
+   "quote": "Seguro Garantia - Controlada 2.286",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro Garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "2.286"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 66,
+   "quote": "Seguro Garantia - Controladora 2.723",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro Garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "2.723"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 51,
+   "quote": "818.487 873.431 819.990 910.492",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Adiantamentos de clientes",
+   "counterparty": "tradings",
+   "measure": "balance",
+   "amounts": [
+    "819.990"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 39,
+   "quote": "Circulante 32.873 33.275",
+   "period_label": "Circulante",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "33.275"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 40,
+   "quote": "Circulante 70.271 72.344",
+   "period_label": "Circulante",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "72.344"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 40,
+   "quote": "de 1 º/04/2026 a 31 /03/2027 17.626 32.989 18.083 33.971",
+   "period_label": "de 1 º/04/2026 a 31 /03/2027",
+   "period_basis": "calendar",
+   "first_year": "2026",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "18.083"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 40,
+   "quote": "de 1 º/04/2027 a 31 /03/2028 21.969 26.712 22.490 27.613",
+   "period_label": "de 1 º/04/2027 a 31 /03/2028",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "22.490"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 40,
+   "quote": "de 1 º/04/2028 a 31 /03/2029 12.327 14.580 12.924 15.407",
+   "period_label": "de 1 º/04/2028 a 31 /03/2029",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "12.924"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 40,
+   "quote": "de 1 º/04/2029 a 31 /03/2030 9.458 12.104 10.159 1 2.912",
+   "period_label": "de 1 º/04/2029 a 31 /03/2030",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2030",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "10.159"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 40,
+   "quote": "Abril de 2030 em diante 80.739 61.026 87.685 64.896",
+   "period_label": "Abril de 2030 em diante",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "87.685"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 40,
+   "quote": "de 1 º/04/2026 a 31 /03/2027 58.917 59.312 61.254 65.917",
+   "period_label": "de 1 º/04/2026 a 31 /03/2027",
+   "period_basis": "calendar",
+   "first_year": "2026",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "61.254"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 40,
+   "quote": "de 1 º/04/2027 a 31 /03/2028 60.037 49.554 62.672 55.615",
+   "period_label": "de 1 º/04/2027 a 31 /03/2028",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "62.672"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 40,
+   "quote": "de 1 º/04/2028 a 31 /03/2029 60.469 40.245 63.503 45.805",
+   "period_label": "de 1 º/04/2028 a 31 /03/2029",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "63.503"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 40,
+   "quote": "de 1 º/04/2029 a 31 /03/2030 52.404 68.396 56.157 74.013",
+   "period_label": "de 1 º/04/2029 a 31 /03/2030",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2030",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "56.157"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 40,
+   "quote": "Abril de 2030 em diante 157.433 - 191.796 26.229",
+   "period_label": "Abril de 2030 em diante",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "191.796"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ ]
+}

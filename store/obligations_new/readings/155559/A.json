@@ -1,0 +1,178 @@
+{
+ "reader": "A",
+ "id_doc": 155559,
+ "notes": [
+  "Page 81: the schedule in note 23.2 holds only the non-current part (total 297.386); the check refuses the current part as a lease maturity (label_months_mismatch), so it is left out: page 81, kind lease, carrying, 0 to 12 months, amount 78.421 thousand, quote 'Passivo circulante 78.421', from the table of movements above the schedule.",
+  "Page 81: the liability with future inflation (414.446) is also printed, but the carrying amount 375.807 is used.",
+  "Page 74: a carta de fiança bancária secures the lawsuit about the ANEEL fine, and only the amount of the lawsuit (40.391) is printed, so amounts is empty.",
+  "Page 53: 'Fianças bancárias diversas' (46 and -13) are lines of the loan table, so they are not items.",
+  "Page 56: the corporate guarantees of R$1.356.498 are given 'em favor de suas controladas ou controladas em conjunto'; the guaranteed loans are those of consolidated subsidiaries, so I read them as guarantees inside the group and give no third_party_guarantee.",
+  "Page 60: the guarantee of R$5.027.103 is for debentures of the subsidiary Light SESA, so it is inside the group.",
+  "Pages 53 and 57: the convertible bonds and debentures are settled in shares under conditions, but they stand inside the loan note, so they are not share_financing.",
+  "Page 51: the overdue payable to UTE Norte Fluminense (777.569) is in suppliers and is not a financing, so it is no item."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 81,
+   "quote": "Saldo em 31 de dezembro de 2025 33.469 563 341.775 375.807",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Obrigações por arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "375.807"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 74,
+   "quote": "a Companhia contratou carta de fiança bancária para garantia do Juízo",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "carta de fiança bancária",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 81,
+   "quote": "2027 85.077",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "85.077"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 81,
+   "quote": "2028 94.681",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "94.681"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 81,
+   "quote": "2029 96.458",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "96.458"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 81,
+   "quote": "Após 2029 21.170",
+   "period_label": "Após 2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": true,
+   "last_year": null,
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "21.170"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  }
+ ]
+}

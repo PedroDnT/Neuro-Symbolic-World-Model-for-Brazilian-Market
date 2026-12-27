@@ -1,0 +1,98 @@
+{
+ "reader": "A",
+ "id_doc": 154981,
+ "notes": [
+  "Page 5: the headings CURTO PRAZO and LONGO PRAZO stand apart from the 2 loan tables, so I read the first table as current and the second as non-current by their order.",
+  "Page 5: the leasing is a line of the loan note, so it is recorded as loan_note; no lease note and no total of the 2 parts are printed, so each part is 1 item.",
+  "Page 6: R$ 40.074 mil is a provision for a lawsuit of a debenture holder, so it is no item."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 5,
+   "quote": "Nacional Equipamentos Leasing 1.499 273 3.492 1.601",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Leasing",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "3.492"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais",
+   "recorded": "loan_note"
+  },
+  {
+   "page": 5,
+   "quote": "Nacional Equipamentos Leasing 3.221 377 5.538 2.494",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Leasing",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "5.538"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais",
+   "recorded": "loan_note"
+  }
+ ],
+ "lease_maturities": []
+}

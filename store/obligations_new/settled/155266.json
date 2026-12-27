@@ -1,0 +1,276 @@
+{
+ "id_doc": 155266,
+ "cd_cvm": 21016,
+ "company": "YDUQS PARTICIPACOES S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "c159b09c710f68e551ae6f7509ba8ffc04ca6d2a3a4f43c2ab7a9a0f78633d37",
+ "B_sha256": "8f25981082b85169ddb5d81576a9d6e9068224c5c73fc333a3210716ea665bd1",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "found",
+  "acquisition_payable": "found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "1580772000"
+   ],
+   "page": 34,
+   "quote": "Juros de arrendamento (822.942) (860.864)\n1.580.772 1.654.883",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.580.772"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "1580772000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "period_total",
+    "642857000"
+   ],
+   "page": 25,
+   "quote": "Valor bruto da carteira 642.857",
+   "source": "table",
+   "kind": "receivables_sold",
+   "name_as_written": "carteira",
+   "counterparty": null,
+   "measure": "period_total",
+   "amounts": [
+    "642.857"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance",
+   "value": "642857000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "85404000"
+   ],
+   "page": 37,
+   "quote": "OUTROS 6.703 6.737\n85.404 137.744",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Preço de aquisição a pagar",
+   "counterparty": "antigos proprietários",
+   "measure": "balance",
+   "amounts": [
+    "85.404"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "85404000"
+  },
+  {
+   "fact": [
+    "share_repurchase",
+    "balance",
+    "7869000"
+   ],
+   "page": 42,
+   "quote": "A opção está avaliada em R$ 7.869 em 31 de dezembro de 2025",
+   "source": "text",
+   "kind": "share_repurchase",
+   "name_as_written": "Opção de compra e venda com acionistas não controladores",
+   "counterparty": "acionistas não controladores",
+   "measure": "balance",
+   "amounts": [
+    "7.869"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "7869000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2026,
+    2026,
+    "413186000"
+   ],
+   "page": 35,
+   "quote": "2026 413.186 366.003",
+   "period_label": "2026",
+   "value": "413186000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2027,
+    2027,
+    "358418000"
+   ],
+   "page": 35,
+   "quote": "2027 358.418 327.663",
+   "period_label": "2027",
+   "value": "358418000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2028,
+    null,
+    "1632110000"
+   ],
+   "page": 35,
+   "quote": "2028 em diante 1.632.110",
+   "period_label": "2028 em diante",
+   "value": "1632110000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    0,
+    12,
+    "254569000"
+   ],
+   "page": 46,
+   "quote": "Obrigações com arrendamento financeiro 254.569 474.588 372.348 1.285.000",
+   "period_label": "Menos de \r\num ano",
+   "value": "254569000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    12,
+    24,
+    "474588000"
+   ],
+   "page": 46,
+   "quote": "Obrigações com arrendamento financeiro 254.569 474.588 372.348 1.285.000",
+   "period_label": "Entre um e \r\ndois anos",
+   "value": "474588000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    24,
+    60,
+    "372348000"
+   ],
+   "page": 46,
+   "quote": "Obrigações com arrendamento financeiro 254.569 474.588 372.348 1.285.000",
+   "period_label": "Entre dois e \r\ncinco anos",
+   "value": "372348000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    60,
+    null,
+    "1285000000"
+   ],
+   "page": 46,
+   "quote": "Obrigações com arrendamento financeiro 254.569 474.588 372.348 1.285.000",
+   "period_label": "Acima de\r\ncinco anos",
+   "value": "1285000000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "62000000"
+   ],
+   "page": 2,
+   "quote": "O valor acordado da transação foi de R$ 62 milhões, a serem pagos da seguinte forma: (i) R$ 31 milhões à \nvista; e (ii) R$ 31 milhões pagos em cinco anos, com reajuste pelo CDI.",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "valor acordado da transação",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "62"
+   ],
+   "unit": "million",
+   "unit_as_written": "milhões",
+   "recorded": "not_stated",
+   "value": "62000000",
+   "decision": {
+    "take": "leave_out",
+    "by": "owner",
+    "reason": "The purchase of Unifametro was signed in 2025 and closed in February 2026, so the price was not owed at the reference date."
+   }
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "31000000"
+   ],
+   "page": 2,
+   "quote": "(ii) R$ 31 milhões pagos em cinco anos, com reajuste pelo CDI.",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "aquisição de 100% das quotas representativas do capital social",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "31"
+   ],
+   "unit": "million",
+   "unit_as_written": "milhões",
+   "recorded": "not_stated",
+   "value": "31000000",
+   "decision": {
+    "take": "leave_out",
+    "by": "owner",
+    "reason": "The purchase of Unifametro was signed in 2025 and closed in February 2026, so the price was not owed at the reference date."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "254569000"
+   ],
+   "page": 35,
+   "quote": "Circulante 243.642 10.927 254.569",
+   "period_label": "Circulante",
+   "value": "254569000",
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "A row \"Circulante\" is a period of 0 to 12 months (rule 23 of the instructions)."
+   }
+  }
+ ]
+}

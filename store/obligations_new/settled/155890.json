@@ -1,0 +1,110 @@
+{
+ "id_doc": 155890,
+ "cd_cvm": 26395,
+ "company": "ALMEIDA JUNIOR SHOPPING CENTERS S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "759adb36f7120b94ab2b5fe5104b8f67b3dee5fcfd580b55e763a50007408c77",
+ "B_sha256": "d51f71ece7e29072ae08860bc8292cb09e25c761f711a1c4ac849ceac3bb2aba",
+ "answers": {
+  "lease": "not_found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "shareholder_loan",
+    "balance",
+    "50302000"
+   ],
+   "page": 47,
+   "quote": "Saldo líquido (c) 50.302 -",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Jaimes Bento de Almeida Junior",
+   "counterparty": "Jaimes Bento de Almeida Junior",
+   "measure": "balance",
+   "amounts": [
+    "50.302"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "50302000"
+  },
+  {
+   "fact": [
+    "shareholder_loan",
+    "period_total",
+    "54344000"
+   ],
+   "page": 47,
+   "quote": "Refere-se a recursos disponibilizados pelo acionista Jaimes Bento de Almeida Junior no montante total de R$54.344",
+   "source": "footnote",
+   "kind": "shareholder_loan",
+   "name_as_written": "recursos disponibilizados pelo acionista",
+   "counterparty": "Jaimes Bento de Almeida Junior",
+   "measure": "period_total",
+   "amounts": [
+    "54.344"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "54344000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    null
+   ],
+   "page": 51,
+   "quote": "todas as obrigações em que houve intimação das partes para pagamento encontram-se\nintegralmente garantidas por seguro-garantia ou fiança bancária",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "seguro-garantia ou fiança bancária",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance",
+   "value": null
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "731000"
+   ],
+   "page": 59,
+   "quote": "Em 31 de dezembro de 2025 a Almeida Junior Shopping Centers possuía R$731 em compromissos\ncom arrendamentos, relacionados exclusivamente ao imóvel alugado pela Companhia",
+   "source": "text",
+   "kind": "lease",
+   "name_as_written": "compromissos com arrendamentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "731"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "not_stated",
+   "value": "731000",
+   "decision": {
+    "take": "leave_out",
+    "by": "page",
+    "reason": "A commitment for a rented property, not a lease liability."
+   }
+  }
+ ]
+}

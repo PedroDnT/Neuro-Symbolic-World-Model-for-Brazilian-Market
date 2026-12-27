@@ -1,0 +1,83 @@
+{
+ "reader": "B",
+ "id_doc": 155957,
+ "notes": [
+  "Page 13: 'Avais concedidos' of 656.857 (consolidated) does not say whose debt is guaranteed; it was given as third_party_guarantee because the column is the consolidated one, but the guarantees can be for loans inside the group.",
+  "Page 7: the 'Operação de mútuo' of 988.546 is with the subsidiary Fornasa and is eliminated in the consolidation, so it is no shareholder_loan.",
+  "Page 5: 'Os contratos de mútuo' are named as an accounting policy, with no lender outside the group and no other amount."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 13,
+   "quote": "Avais concedidos 111.074 656.857 111.074 656.857",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Avais concedidos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "656.857"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "EM R$ MIL",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": []
+}

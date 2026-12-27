@@ -1,0 +1,130 @@
+{
+ "reader": "B",
+ "id_doc": 155890,
+ "notes": [
+  "Page 47: the sentence prints R$54.344 made available by the shareholder and the table prints 54.641 less 4.339 of present value; the balance is the net 50.302, and 54.344 is given as the period volume because the prior-year balance is a dash.",
+  "Page 59: R$731 is called 'compromissos com arrendamentos', so it can be a commitment and not the discounted lease liability; it is the only lease amount in the notes, and recorded is not_stated.",
+  "Page 51: the guarantees for the Marialva case (seguro-garantia ou fiança bancária) have no amount, so the item has empty amounts.",
+  "Page 51: the Marialva agreement of R$61.972 is the settlement of a lawsuit and is no item.",
+  "Page 48: guarantees given are for the debt of the group, so there is no third_party_guarantee.",
+  "Page 26: the partners of the SCPs are shown as non-controlling interest and no duty to pay them back is printed, so there is no item.",
+  "Page 70: the lease schedule is of rents that the company receives, so lease_maturities is empty."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 47,
+   "quote": "Jaimes Bento de Almeida Junior 54.641 - 54.641 -\n(-) Ajuste a valor presente (4.339) - (4.339) -\nSaldo líquido (c) 50.302 - 50.302 -",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Jaimes Bento de Almeida Junior",
+   "counterparty": "Jaimes Bento de Almeida Junior",
+   "measure": "balance",
+   "amounts": [
+    "50.302"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 47,
+   "quote": "Refere-se a recursos disponibilizados pelo acionista Jaimes Bento de Almeida Junior no montante total de R$54.344",
+   "source": "footnote",
+   "kind": "shareholder_loan",
+   "name_as_written": "recursos disponibilizados pelo acionista",
+   "counterparty": "Jaimes Bento de Almeida Junior",
+   "measure": "period_total",
+   "amounts": [
+    "54.344"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 59,
+   "quote": "Em 31 de dezembro de 2025 a Almeida Junior Shopping Centers possuía R$731 em compromissos\ncom arrendamentos, relacionados exclusivamente ao imóvel alugado pela Companhia",
+   "source": "text",
+   "kind": "lease",
+   "name_as_written": "compromissos com arrendamentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "731"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "not_stated"
+  },
+  {
+   "page": 51,
+   "quote": "todas as obrigações em que houve intimação das partes para pagamento encontram-se\nintegralmente garantidas por seguro-garantia ou fiança bancária",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "seguro-garantia ou fiança bancária",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": []
+}

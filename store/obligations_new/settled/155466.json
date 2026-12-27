@@ -1,0 +1,341 @@
+{
+ "id_doc": 155466,
+ "cd_cvm": 23310,
+ "company": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "46317019bfb6dcf13d13703b0eb33ee251285198c34054165463dbeb16b8b54f",
+ "B_sha256": "4edcd6caaaa08ab908662a17831d37da909ea43e4867b0af73f4a9a355a6ee57",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "found",
+  "acquisition_payable": "found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    null
+   ],
+   "page": 17,
+   "quote": "A redução para 2025 \ndecorre da troca da garantia ao IATA através de cartas fianças.",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "cartas fianças",
+   "counterparty": "IATA",
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance",
+   "value": null
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2026,
+    2026,
+    "51258000000"
+   ],
+   "page": 31,
+   "quote": "Consolidado 51.258 25.036 6.607 2.514 191 85.607",
+   "period_label": "2026",
+   "value": "51258000000",
+   "decision": {
+    "take": "leave_out",
+    "by": "page",
+    "reason": "The table prints millions, which is a misprint: page 14 prints thousands for the same leases."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2026,
+    2026,
+    "51258000"
+   ],
+   "page": 31,
+   "quote": "Consolidado 51.258 25.036 6.607 2.514 191 85.607",
+   "value": "51258000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: the page prints millions by mistake."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2027,
+    2027,
+    "25036000000"
+   ],
+   "page": 31,
+   "quote": "Consolidado 51.258 25.036 6.607 2.514 191 85.607",
+   "period_label": "2027",
+   "value": "25036000000",
+   "decision": {
+    "take": "leave_out",
+    "by": "page",
+    "reason": "The table prints millions, which is a misprint: page 14 prints thousands for the same leases."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2027,
+    2027,
+    "25036000"
+   ],
+   "page": 31,
+   "quote": "Consolidado 51.258 25.036 6.607 2.514 191 85.607",
+   "value": "25036000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: the page prints millions by mistake."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2028,
+    2028,
+    "6607000000"
+   ],
+   "page": 31,
+   "quote": "Consolidado 51.258 25.036 6.607 2.514 191 85.607",
+   "period_label": "2028",
+   "value": "6607000000",
+   "decision": {
+    "take": "leave_out",
+    "by": "page",
+    "reason": "The table prints millions, which is a misprint: page 14 prints thousands for the same leases."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2028,
+    2028,
+    "6607000"
+   ],
+   "page": 31,
+   "quote": "Consolidado 51.258 25.036 6.607 2.514 191 85.607",
+   "value": "6607000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: the page prints millions by mistake."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2029,
+    2029,
+    "2514000000"
+   ],
+   "page": 31,
+   "quote": "Consolidado 51.258 25.036 6.607 2.514 191 85.607",
+   "period_label": "2029",
+   "value": "2514000000",
+   "decision": {
+    "take": "leave_out",
+    "by": "page",
+    "reason": "The table prints millions, which is a misprint: page 14 prints thousands for the same leases."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2029,
+    2029,
+    "2514000"
+   ],
+   "page": 31,
+   "quote": "Consolidado 51.258 25.036 6.607 2.514 191 85.607",
+   "value": "2514000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: the page prints millions by mistake."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2030,
+    2030,
+    "191000000"
+   ],
+   "page": 31,
+   "quote": "Consolidado 51.258 25.036 6.607 2.514 191 85.607",
+   "period_label": "2030",
+   "value": "191000000",
+   "decision": {
+    "take": "leave_out",
+    "by": "page",
+    "reason": "The table prints millions, which is a misprint: page 14 prints thousands for the same leases."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2030,
+    2030,
+    "191000"
+   ],
+   "page": 31,
+   "quote": "Consolidado 51.258 25.036 6.607 2.514 191 85.607",
+   "value": "191000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: the page prints millions by mistake."
+   }
+  },
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "67788000"
+   ],
+   "page": 31,
+   "quote": "Em 30 de dezembro de 2025 5.975 30.030 36.005 29.828 37.960 67.788",
+   "value": "67788000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: page 1 declares thousands and 1 table of page 31 declares millions."
+   }
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "1432000"
+   ],
+   "page": 38,
+   "quote": "Total contas a pagar de aquisição de controlada e investida 1.432 1.535 96.885 1.994",
+   "value": "1432000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: page 1 declares thousands and 1 table of page 31 declares millions."
+   }
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "1535000"
+   ],
+   "page": 38,
+   "quote": "Total contas a pagar de aquisição de controlada e investida 1.432 1.535 96.885 1.994",
+   "value": "1535000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: page 1 declares thousands and 1 table of page 31 declares millions."
+   }
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "period_total",
+    "1166450000"
+   ],
+   "page": 19,
+   "quote": "R$ 1.166.450 (R$ 1.063.970 em 31 de dezembro de 2024) no consolidado",
+   "value": "1166450000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: page 1 declares thousands and 1 table of page 31 declares millions."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    0,
+    12,
+    "51161000"
+   ],
+   "page": 14,
+   "quote": "Passivo de arrendamento 51.161 34.281 85.442 67.788",
+   "value": "51161000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: page 1 declares thousands and 1 table of page 31 declares millions."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    12,
+    60,
+    "34281000"
+   ],
+   "page": 14,
+   "quote": "Passivo de arrendamento 51.161 34.281 85.442 67.788",
+   "value": "34281000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: page 1 declares thousands and 1 table of page 31 declares millions."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "36406000"
+   ],
+   "page": 31,
+   "quote": "Circulante 21.686 36.406",
+   "value": "36406000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: page 1 declares thousands and 1 table of page 31 declares millions."
+   }
+  }
+ ]
+}

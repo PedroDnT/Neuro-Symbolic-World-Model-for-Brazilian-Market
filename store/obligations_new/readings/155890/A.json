@@ -1,0 +1,116 @@
+{
+ "reader": "A",
+ "id_doc": 155890,
+ "notes": [
+  "p47: the shareholder loan is printed as 54.641 nominal, (4.339) present value adjustment and 50.302 net; the net balance of the balance sheet was chosen.",
+  "p47: the footnote prints R$54.344 as the money provided, but the table prints 54.641 nominal, and the pages do not explain the difference.",
+  "p51: the insurance or bank guarantees for the Marialva lawsuit are printed with no amount, so amounts is empty.",
+  "p59: R$731 is a commitment with leases (\"compromissos com arrendamentos\") for the rented office, not a lease liability at present value, so lease is not_found.",
+  "p70: the minimum future rents are rents to receive as a lessor, so they are no lease maturities.",
+  "p43 and p48: the sureties for the debentures are inside the group, so they are no third-party guarantee.",
+  "p26: outside partners hold 13,5% to 15% of the parking partnerships (SCP), but the pages treat them as non-controlling interest and print no liability.",
+  "p38: the balance with FII AJ Malls is an amount to receive for shares sold, so it is no acquisition payable."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 47,
+   "quote": "Saldo líquido (c) 50.302 -",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Jaimes Bento de Almeida Junior",
+   "counterparty": "Jaimes Bento de Almeida Junior",
+   "measure": "balance",
+   "amounts": [
+    "50.302"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 47,
+   "quote": "Refere-se a recursos disponibilizados pelo acionista Jaimes Bento de Almeida Junior no montante total de R$54.344",
+   "source": "footnote",
+   "kind": "shareholder_loan",
+   "name_as_written": "recursos disponibilizados pelo acionista",
+   "counterparty": "Jaimes Bento de Almeida Junior",
+   "measure": "period_total",
+   "amounts": [
+    "54.344"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 51,
+   "quote": "todas as obrigações em que houve intimação das partes para pagamento encontram-se\nintegralmente garantidas por seguro-garantia ou fiança bancária",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "seguro-garantia ou fiança bancária",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": []
+}

@@ -1,0 +1,173 @@
+{
+ "id_doc": 154999,
+ "cd_cvm": 22675,
+ "company": "HIDROVIAS DO BRASIL S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "2e923a96ef2499446bfdfcf27a9bb2178901be7a810bb3a574b8254e9122c5b9",
+ "B_sha256": "cf738914ada4d6153e59608e6fd4bc58de2ac86bec42c9b34d5310b3e93ff757",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "247140000"
+   ],
+   "page": 32,
+   "quote": "Saldos líquidos em 31 de dezembro de 2025 247.140",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "247.140"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability",
+   "value": "247140000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    0,
+    12,
+    "46569000"
+   ],
+   "page": 33,
+   "quote": "Até 1 ano 46.569",
+   "period_label": "Até 1 ano",
+   "value": "46569000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    12,
+    24,
+    "27855000"
+   ],
+   "page": 33,
+   "quote": "De 1 a 2 anos 27.855",
+   "period_label": "De 1 a 2 anos",
+   "value": "27855000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    24,
+    36,
+    "27411000"
+   ],
+   "page": 33,
+   "quote": "De 2 a 3 anos 27.411",
+   "period_label": "De 2 a 3 anos",
+   "value": "27411000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    36,
+    48,
+    "22832000"
+   ],
+   "page": 33,
+   "quote": "De 3 a 4 anos 22.832",
+   "period_label": "De 3 a 4 anos",
+   "value": "22832000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    48,
+    60,
+    "22887000"
+   ],
+   "page": 33,
+   "quote": "De 4 a 5 anos 22.887",
+   "period_label": "De 4 a 5 anos",
+   "value": "22887000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    60,
+    null,
+    "328625000"
+   ],
+   "page": 33,
+   "quote": "Mais de 5 anos 328.625",
+   "period_label": "Mais de 5 anos",
+   "value": "328625000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "23341000"
+   ],
+   "page": 32,
+   "quote": "Circulante 23.341",
+   "period_label": "Circulante",
+   "value": "23341000",
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "A row \"Circulante\" is a period of 0 to 12 months (rule 23 of the instructions)."
+   }
+  },
+  {
+   "fact": [
+    "shareholder_loan",
+    "balance",
+    "160899000"
+   ],
+   "page": 40,
+   "quote": "Empréstimos, financiamentos e debêntures - - 160.899 -",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Empréstimos, financiamentos e debêntures",
+   "counterparty": "Ultra",
+   "measure": "balance",
+   "amounts": [
+    "160.899"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "loan_note",
+   "value": "160899000",
+   "decision": {
+    "take": "keep",
+    "by": "owner",
+    "reason": "Debentures held by an owner. The same amount is also in the loan note (recorded: loan_note), so it must not be added to the debt."
+   }
+  }
+ ]
+}

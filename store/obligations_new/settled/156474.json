@@ -1,0 +1,43 @@
+{
+ "id_doc": 156474,
+ "cd_cvm": 20060,
+ "company": "LUPATECH S.A",
+ "reference_date": "2025-12-31",
+ "A_sha256": "ebe79585ee889da637d5290e5a5d33836143a26199a8bb9ef481751970c54444",
+ "B_sha256": "238a5c5ce38f27f57567d9e3194cbecbbae9c1ad17ed185aed99da63f2c6d48e",
+ "answers": {
+  "lease": "not_found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "receivables_sold",
+    "balance",
+    "27033000"
+   ],
+   "page": 37,
+   "quote": "Títulos descontados com coobrigação, cessão \nfiduciária de recebíveis e créditos com garantia \nfiduciária\n 26.308 28.045 27.033 28.215",
+   "source": "table",
+   "kind": "receivables_sold",
+   "name_as_written": "Títulos descontados com coobrigação, cessão \nfiduciária de recebíveis e créditos com garantia \nfiduciária",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "27.033"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "loan_note",
+   "value": "27033000"
+  }
+ ],
+ "decided": []
+}

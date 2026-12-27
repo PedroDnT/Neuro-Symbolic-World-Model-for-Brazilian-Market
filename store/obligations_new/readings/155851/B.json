@@ -1,0 +1,131 @@
+{
+ "reader": "B",
+ "id_doc": 155851,
+ "notes": [
+  "Page 41: the assignment of rent receivables to RB Capital (R$2.353, loan note) is not a separate item, because the loan table of page 48 shows it inside the 3.886 of 'Cessão de recebíveis' (1.533 + 2.353).",
+  "Page 57: footnote (b) says that 'Outras contas a pagar' (7.495) comes 'principalmente' from purchases of shares of companies, so the line can hold small amounts of another nature.",
+  "Page 39: 'Demais partes relacionadas não consolidadas' (12.895) is owed to a credit fund (11.137) and to MNR 6 (1.758); the pages do not say that it is a loan, only that part of the related-party liabilities bears interest (page 32), so the kind other fits badly.",
+  "Pages 1, 57 and 62: creditors of the judicial recovery were paid with shares (capital increase of R$42.610 in July 2025, against indemnities and suppliers); it is not given as share_financing because no money was raised and the part still payable in shares is not printed.",
+  "Page 50: 'Contas a pagar por aquisição de imóveis' (34.553) is the purchase of land and is left out.",
+  "Pages 43, 44 and 45: the tables of investments have no text."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 38,
+   "quote": "Em 31/12/2025, o valor contábil do respectivo passivo no \nconsolidado é de R$3.886",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "cessão de \nrecebíveis",
+   "counterparty": "instituições financeiras",
+   "measure": "balance",
+   "amounts": [
+    "3.886"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "loan_note"
+  },
+  {
+   "page": 39,
+   "quote": "Mútuo com acionistas 1 1 1 1",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Mútuo com acionistas",
+   "counterparty": "acionistas",
+   "measure": "balance",
+   "amounts": [
+    "1"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 57,
+   "quote": "Outras contas a pagar (b) 1.432 1.415 7.495 7.464",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Outras contas a pagar",
+   "counterparty": "antigas partes relacionadas",
+   "measure": "balance",
+   "amounts": [
+    "7.495"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 39,
+   "quote": "Demais partes relacionadas não consolidadas (b) 12.865 14.442 12.895 14.471",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Demais partes relacionadas não consolidadas",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "12.895"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": []
+}

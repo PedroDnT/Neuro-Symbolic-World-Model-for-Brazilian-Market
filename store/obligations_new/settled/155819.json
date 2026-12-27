@@ -1,0 +1,52 @@
+{
+ "id_doc": 155819,
+ "cd_cvm": 7544,
+ "company": "TEXTIL RENAUXVIEW S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "9eefbf61343fe6e943066530e5c1d1f6ec420fd8497a7c81bcf632f0974c4f27",
+ "B_sha256": "1eb022ee0a3ff804313bc8348e57dd9c20fc071d5eb33fc3f0e07dbdc38e3796",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [],
+ "decided": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "486000"
+   ],
+   "page": 19,
+   "quote": "Leasing 486 1.486",
+   "value": "486000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: it takes \"sete milhões de reais\" of page 23 for a unit."
+   }
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "12759000"
+   ],
+   "page": 24,
+   "quote": "TOTAL 12.759 10.643",
+   "value": "12759000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: it takes \"sete milhões de reais\" of page 23 for a unit."
+   }
+  }
+ ]
+}

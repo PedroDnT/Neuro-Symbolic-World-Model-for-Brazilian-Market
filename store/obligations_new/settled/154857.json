@@ -1,0 +1,174 @@
+{
+ "id_doc": 154857,
+ "cd_cvm": 26980,
+ "company": "BORRACHAS VIPAL S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "47fffb5599422b3044282ac09421f122235bd82dbd745c603f83f59af294949e",
+ "B_sha256": "3bfee0df88d4537238f79fd468a49b8187a99759eb2119ea2639106d56c0ef4c",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "stated_none",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "19711000"
+   ],
+   "page": 53,
+   "quote": "Saldo em 31 de dezembro de 2025 13.745 19.711",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "19.711"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "19711000"
+  },
+  {
+   "fact": [
+    "shareholder_loan",
+    "balance",
+    "35151000"
+   ],
+   "page": 68,
+   "quote": "Débitos com partes relacionadas Custo amortizado 35.151 36.202 35.151 36.202",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Débitos com partes relacionadas",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "35.151"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "35151000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "133299000"
+   ],
+   "page": 46,
+   "quote": "Seguros garantias e cartas fianças - 133.299",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguros garantias e cartas fianças",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "133.299"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance",
+   "value": "133299000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    null
+   ],
+   "page": 52,
+   "quote": "Ofertada garantia de apólice de seguro para garantir/caucionar previamente o\ncrédito tributário em discussão.",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "apólice de seguro",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance",
+   "value": null
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "8056000"
+   ],
+   "page": 53,
+   "quote": "Passivo circulante 5.426 8.056",
+   "period_label": "circulante",
+   "value": "8056000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2027,
+    2027,
+    "5552000"
+   ],
+   "page": 54,
+   "quote": "2027 3.774 5.552",
+   "period_label": "2027",
+   "value": "5552000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2028,
+    2028,
+    "3008000"
+   ],
+   "page": 54,
+   "quote": "2028 2.151 3.008",
+   "period_label": "2028",
+   "value": "3008000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2029,
+    2029,
+    "2490000"
+   ],
+   "page": 54,
+   "quote": "2029 2.394 2.490",
+   "period_label": "2029",
+   "value": "2490000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2031,
+    null,
+    "605000"
+   ],
+   "page": 54,
+   "quote": "Acima de 2030 - 605",
+   "period_label": "Acima de 2030",
+   "value": "605000"
+  }
+ ],
+ "decided": []
+}

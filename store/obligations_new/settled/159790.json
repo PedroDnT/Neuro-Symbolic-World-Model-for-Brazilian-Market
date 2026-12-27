@@ -1,0 +1,186 @@
+{
+ "id_doc": 159790,
+ "cd_cvm": 24058,
+ "company": "ALLIANÇA SAÚDE E PARTICIPAÇÕES S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "20f89f262624d08a13f4283fc72dd8b6ea71ba91a246cc119344c6d8f19ddf83",
+ "B_sha256": "8a0dea2d0abf3067a9428514f517a226d91f829d4334c3116bbb848145a239dc",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "stated_none",
+  "receivables_sold": "found",
+  "acquisition_payable": "found",
+  "share_financing": "not_found",
+  "shareholder_loan": "found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "228478000"
+   ],
+   "page": 38,
+   "quote": "Saldo no fim do período 15.912 16.160 228.478 229.349",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "arrendamento mercantil",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "228.478"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "228478000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "balance",
+    "44285000"
+   ],
+   "page": 21,
+   "quote": "Em 31 de dezembro de 2025, a Companhia mantinha operações de cessão de direitos creditórios sem direito \nde regresso, que totalizavam o montante líquido de R$ 44.285",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "cessão de direitos creditórios",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "44.285"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance",
+   "value": "44285000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "19420000"
+   ],
+   "page": 38,
+   "quote": "Total 19.420 15.476 19.420 15.476",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Contas a pagar – aquisição de empresas",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "19.420"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "19420000"
+  },
+  {
+   "fact": [
+    "shareholder_loan",
+    "balance",
+    "532615000"
+   ],
+   "page": 48,
+   "quote": "Lormont Participações S.A - - - 532.615 - -",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Partes relacionadas",
+   "counterparty": "Lormont Participações S.A",
+   "measure": "balance",
+   "amounts": [
+    "532.615"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "532615000"
+  },
+  {
+   "fact": [
+    "shareholder_loan",
+    "balance",
+    "1085000"
+   ],
+   "page": 48,
+   "quote": "Outros valores a receber/ pagar de acionistas - 17.060 - - 1.085 -",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Outros valores a receber/ pagar de acionistas",
+   "counterparty": "acionistas",
+   "measure": "balance",
+   "amounts": [
+    "1.085"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "1085000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "38626000"
+   ],
+   "page": 54,
+   "quote": "Arrendamento mercantil 38.626 189.852 - 228.478",
+   "period_label": "Até 1 ano",
+   "value": "38626000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "other",
+    "balance",
+    "2429000"
+   ],
+   "page": 56,
+   "quote": "Empréstimos, Financiamentos e arrendamentos 2.429",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Empréstimos, Financiamentos e arrendamentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "2.429"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "2429000",
+   "decision": {
+    "take": "leave_out",
+    "by": "page",
+    "reason": "A line of a discontinued operation that mixes loans and leases."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    12,
+    24,
+    "189852000"
+   ],
+   "page": 54,
+   "quote": "Arrendamento mercantil 38.626 189.852 - 228.478",
+   "value": "189852000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: the column headings break over 2 lines."
+   }
+  }
+ ]
+}

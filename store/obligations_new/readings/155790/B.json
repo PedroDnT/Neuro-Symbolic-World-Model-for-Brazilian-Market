@@ -1,0 +1,118 @@
+{
+ "reader": "B",
+ "id_doc": 155790,
+ "notes": [
+  "Pages 39 and 44: the debentures of the parent (359.120) are given as shareholder_loan, because page 44 says that only shareholders (Previ, Petros, Funcef) stay as creditors after 31/12/2025; they stand in the loan note and are no mútuo, so the kind can be wrong.",
+  "Page 44: the tables by shareholder print 87.476 and 271.643 with no date, and page 39 prints the total 359.120, which is the item.",
+  "Page 58: the policies 'Garantia ao Poder Concedente' and 'Garantia de obrigações públicas' are read as the seguro-garantia that the text above names; the amounts are the maximum cover, and no total is printed.",
+  "Page 58: the unit is that of the page heading (thousand), but a footnote prints the R$ 100.000,00 limit of another policy as if the table were in reais.",
+  "Page 43: the last lease instalment was paid on 28/08/2025 and page 39 prints a dash for 2025, so lease is stated_none and there is no lease schedule.",
+  "Pages 17 and 19: the company is paid for a guarantee to the associate VIARIO (income 1.671, receivable 139), but no page prints the amount that is guaranteed, so third_party_guarantee has no item.",
+  "Page 59: 'Outros passivos' of 16.279 has no description, so it is no item.",
+  "Page 43: the shareholders of GRU Airport must pay in the money for the yearly concession fee (Equity Support Agreement); no amount is printed and it fits no kind."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "stated_none",
+   "page": 43,
+   "quote": "Em 28 de agosto de 2025, a Concessionária efetuou a liquidação da última parcela do arrendamento \nMercantil junto ao Banco Daycoval."
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 39,
+   "quote": "INVEPAR Debêntures Real ago/26 IPCA 6,50% (a) 359.120 - 359.120 650.747",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Debêntures",
+   "counterparty": "debenturistas acionistas",
+   "measure": "balance",
+   "amounts": [
+    "359.120"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "loan_note"
+  },
+  {
+   "page": 58,
+   "quote": "VIA040 Garantia ao Poder Concedente BRL 443.207 20/03/2025 20/03/2026 Pottencial",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Garantia ao Poder Concedente",
+   "counterparty": "Pottencial",
+   "measure": "balance",
+   "amounts": [
+    "443.207"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 58,
+   "quote": "GRU Garantia de obrigações públicas BRL 936.207 04/06/2025 04/06/2026 Junto Seguros",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Garantia de obrigações públicas",
+   "counterparty": "Junto Seguros",
+   "measure": "balance",
+   "amounts": [
+    "936.207"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": []
+}

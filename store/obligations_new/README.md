@@ -33,3 +33,16 @@ Written before the key and before the first call.
   facts that both models give, with a 95 % interval from 10,000 random draws of the companies (seed 20261227).
 - **What the result means:** a model is good enough for the next step when each of the 3 numbers is at least 0.800. Facts can be
   used without a person only where the precision is at least 0.95. The interval says how sure each of these is.
+
+## The key
+
+255 facts: 118 balances, volumes and terms, and 137 maturities of leases. Both readings gave 207 facts, and 35 differences were left.
+The owner settled 6 facts of 5 companies, and the pages settled the others (`decisions.json`).
+
+**Facts that the check refuses are in the key.** The readers saw 38 facts that a page proves and `src/obligations/check.py` refuses, in 9
+of the 30 filings. They have `take: add`. A model that reads them right still loses them, so the score is that of the
+whole pipeline and not only of the model.
+
+What is too unclear to be right or wrong is in `set_aside.json`: it gives no point and costs no point.
+
+Pictures: 3 tables of Lupatech, several of Armac and some of Camil and João Fortes have no text. Their facts are not in the key.

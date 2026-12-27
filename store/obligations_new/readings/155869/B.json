@@ -1,0 +1,163 @@
+{
+ "reader": "B",
+ "id_doc": 155869,
+ "notes": [
+  "Page 34 to 36, lease: note 19 describes a lease liability (41 contracts), but the balance and the undiscounted maturity table have no text, so there is no lease item and no lease maturity; not_found means only that no amount can be read.",
+  "Page 17, receivables_sold: the company assigns receivables to the FIDC Máquinas e Serviços without recourse and removes them from the balance sheet, but no page prints the amount, so no item is given and the answer is not_found.",
+  "Page 7, acquisition_payable: the Terram earn-out of R$ 32.500 still depends on the profit of 2026, but its liability of R$ 14.827 was fully reversed at the reference date, so it is left out as a zero balance.",
+  "Page 39, acquisition_payable: the table of note 22 (Contas a pagar por aquisição de empresas) has no text, so the 3 open instalments of Termov are given at their contract amounts of page 5, without the CDI correction.",
+  "Page 28, supplier_finance: the R$ 42.931 paid with corporate credit cards are inside suppliers, with a longer term and interest paid to banks; the kind is a judgement, and other would be the alternative.",
+  "Page 8, share_repurchase: the put of the other holders of Terram is recorded under Contas a pagar por aquisição de empresas; it is given only as share_repurchase.",
+  "Page 53, acquisition_payable: the purchases of Engelog (R$ 10 milhões and R$ 5 milhões) and Braslift were signed in 2025 but not closed at the reference date, so they are left out.",
+  "Page 33 and 34: the equity swap with Banco Santander has no duty to buy shares back and is a derivative, so it is left out."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 24,
+   "quote": "operações de risco sacado com seus principais fornecedores de máquinas no montante de R$273.916 (R$372.367 \nem 31 de dezembro de 2024)",
+   "source": "footnote",
+   "kind": "supplier_finance",
+   "name_as_written": "operações de risco sacado",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "273.916"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais - R$",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 28,
+   "quote": "Adicionalmente, o montante de R$ 42.931 refere-se a pagamentos a fornecedores por meio de cartões de \ncrédito corporativos",
+   "source": "footnote",
+   "kind": "supplier_finance",
+   "name_as_written": "pagamentos a fornecedores por meio de cartões de \ncrédito corporativos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "42.931"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais - R$",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 5,
+   "quote": "ii) dezembro de 2026 no montante de R$ 5.000 corrigidos pelo \nCDI",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "preço de compra",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "5.000"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais - R$",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 5,
+   "quote": "iii) dezembro de 2027 no montante de R$ 5.000 corrigidos pelo CDI",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "preço de compra",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "5.000"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais - R$",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 5,
+   "quote": "iv) dezembro de 2028 \nno montante de R$ 4.500 corrigidos pelo CDI",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "preço de compra",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "4.500"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais - R$",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 8,
+   "quote": "Em 31 de \ndezembro de 2025, o valor total da put é de R$ 48.675 (R$56.567 no exercício findo em 31 de \ndezembro de 2024)",
+   "source": "text",
+   "kind": "share_repurchase",
+   "name_as_written": "Opção de venda (“put”)",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "48.675"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais - R$",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": []
+}

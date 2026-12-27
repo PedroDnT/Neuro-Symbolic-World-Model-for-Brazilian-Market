@@ -1,0 +1,206 @@
+{
+ "reader": "A",
+ "id_doc": 155869,
+ "notes": [
+  "Pages 18, 21-24, 28-30, 32, 34-36, 39, 44 and 50-52 have tables without text, among them the supplier finance, lease, lease maturity, acquisition payable and liquidity tables.",
+  "Pages 34-36: the lease liability exists but its tables have no text, so the item has empty amounts and lease_maturities is empty.",
+  "Page 17: receivables were sold to a FIDC without recourse and left the balance sheet, but no amount is printed, so the item has empty amounts.",
+  "Page 28: R$ 42.931 paid to suppliers with corporate credit cards of banks on longer terms fits supplier_finance in substance, but 'other' is also possible.",
+  "Page 28: note 16.2 on supplier finance has no text in its table, so the balance comes from the footnote of the consolidated asset table on page 24, and page 23 prints the same amount.",
+  "Page 8: the put of R$ 48.675 is booked in 'Contas a pagar por aquisição de empresas', so it can also be read as acquisition_payable; I give it once, as share_repurchase.",
+  "Page 7: the Terram earn-out of R$ 32.500 was still open by contract, but its liability of R$ 14.827 was fully reversed, so I give the contract amount as off_balance.",
+  "Page 5: the Termov instalment of R$ 5.500 was due in December 2025, so it is no item; the pages do not say directly where the 3 open instalments are recorded, and note 22 on page 39 has a table without text.",
+  "Page 53: the purchases of Engelog and Braslift were signed but not closed at the reference date, so they are no items.",
+  "Page 33: the equity swap with Banco Santander is a derivative, so it is no item."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 24,
+   "quote": "operações de risco sacado com seus principais fornecedores de máquinas no montante de R$273.916",
+   "source": "footnote",
+   "kind": "supplier_finance",
+   "name_as_written": "risco sacado",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "273.916"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 28,
+   "quote": "o montante de R$ 42.931 refere-se a pagamentos a fornecedores por meio de cartões de \ncrédito corporativos",
+   "source": "footnote",
+   "kind": "supplier_finance",
+   "name_as_written": "pagamentos a fornecedores por meio de cartões de \ncrédito corporativos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "42.931"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 8,
+   "quote": "Em 31 de \ndezembro de 2025, o valor total da put é de R$ 48.675",
+   "source": "text",
+   "kind": "share_repurchase",
+   "name_as_written": "Opção de venda (“put”)",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "48.675"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 5,
+   "quote": "ii) dezembro de 2026 no montante de R$ 5.000 corrigidos pelo \nCDI",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "preço de compra",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "5.000"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "not_stated"
+  },
+  {
+   "page": 5,
+   "quote": "iii) dezembro de 2027 no montante de R$ 5.000 corrigidos pelo CDI",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "preço de compra",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "5.000"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "not_stated"
+  },
+  {
+   "page": 5,
+   "quote": "iv) dezembro de 2028 \nno montante de R$ 4.500 corrigidos pelo CDI",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "preço de compra",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "4.500"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "not_stated"
+  },
+  {
+   "page": 7,
+   "quote": "o earn-out prevê o pagamento do montante de R$ \n32.500",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "earn-out",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "32.500"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 17,
+   "quote": "os direitos creditórios \ncedidos são baixados do ativo na data da cessão",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "direitos creditórios",
+   "counterparty": "FIDC",
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance"
+  },
+  {
+   "page": 35,
+   "quote": "Os respectivos valores estão registrados na conta de passivo de arrendamento",
+   "source": "text",
+   "kind": "lease",
+   "name_as_written": "passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": []
+}

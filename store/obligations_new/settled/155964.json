@@ -1,0 +1,162 @@
+{
+ "id_doc": 155964,
+ "cd_cvm": 26352,
+ "company": "RODOVIAS DO BRASIL HOLDING S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "0c9ab98791a0c8954578a1c2a48c3c1b38309ba417812817be51f4c38d11d2f8",
+ "B_sha256": "8eb98997d38e3be09b383e15ca397690363f0cfa152219d59d099014985459ae",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "48076000"
+   ],
+   "page": 53,
+   "quote": "Saldos em 31 de dezembro de 2025 1.305 44.528 2.341 48.076",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "48.076"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "48076000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "9963000"
+   ],
+   "page": 68,
+   "quote": "Seguro Garantia Judicial\nFairf Ax Brasil Seguros Corporativos \nS.A. 20/09/2022 10/07/2030 9.963",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro Garantia Judicial",
+   "counterparty": "Fairf Ax Brasil Seguros Corporativos \nS.A.",
+   "measure": "balance",
+   "amounts": [
+    "9.963"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "off_balance",
+   "value": "9963000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "333750000"
+   ],
+   "page": 68,
+   "quote": "Seguro Garantia Judicial Fator Seguradora S. A. 06/04/2023 20/10/2030 333.750",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro Garantia Judicial",
+   "counterparty": "Fator Seguradora S. A.",
+   "measure": "balance",
+   "amounts": [
+    "333.750"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "off_balance",
+   "value": "333750000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "6692000"
+   ],
+   "page": 68,
+   "quote": "Seguro Garantia Judicial Avla Seguros Brasil S.A. 23/04/2025 06/05/2030 6.692",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro Garantia Judicial",
+   "counterparty": "Avla Seguros Brasil S.A.",
+   "measure": "balance",
+   "amounts": [
+    "6.692"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "off_balance",
+   "value": "6692000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "18560000"
+   ],
+   "page": 24,
+   "quote": "Passivo de arrendamento 48.076 48.076 18.560 28.866 145 505",
+   "period_label": "Menos de \r\num ano (ii)",
+   "value": "18560000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    12,
+    24,
+    "28866000"
+   ],
+   "page": 24,
+   "quote": "Passivo de arrendamento 48.076 48.076 18.560 28.866 145 505",
+   "period_label": "Entre um e \r\ndois anos \r\n(ii)",
+   "value": "28866000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    24,
+    60,
+    "145000"
+   ],
+   "page": 24,
+   "quote": "Passivo de arrendamento 48.076 48.076 18.560 28.866 145 505",
+   "period_label": "Entre dois e \r\ncinco anos \r\n(ii)",
+   "value": "145000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    60,
+    null,
+    "505000"
+   ],
+   "page": 24,
+   "quote": "Passivo de arrendamento 48.076 48.076 18.560 28.866 145 505",
+   "period_label": "Acima de \r\ncinco anos \r\n(ii)",
+   "value": "505000"
+  }
+ ],
+ "decided": []
+}

@@ -1,0 +1,279 @@
+{
+ "id_doc": 154922,
+ "cd_cvm": 8451,
+ "company": "MARCOPOLO S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "930b74a247526d7369b1e01e21088cbbdff71da7e52fbddd2be7474102b841cd",
+ "B_sha256": "33c9016c2d92958f7d23220dc2f4ac7f30768c37bfe4658521ed6a9fed6f8ef2",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "69708000"
+   ],
+   "page": 46,
+   "quote": "Valor presente dos contratos 22.134 17.166 69.708 82.501",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "69.708"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "69708000"
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "21251000"
+   ],
+   "page": 12,
+   "quote": "a Companhia divulga os valores contabilizados pelo fornecedor \nno contas a pagar, no valor de R$ 21.251 em 31 de dezembro de 2025",
+   "source": "text",
+   "kind": "supplier_finance",
+   "name_as_written": "convênio de cessão de crédito",
+   "counterparty": "banco",
+   "measure": "balance",
+   "amounts": [
+    "21.251"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "21251000"
+  },
+  {
+   "fact": [
+    "third_party_guarantee",
+    "balance",
+    "77734000"
+   ],
+   "page": 56,
+   "quote": "avais e/ou fianças no montante de R$ \n77.734 (R$ 95.271 em 31 de dezembro de 2024), concedidos a bancos em operações de financiamento \na clientes",
+   "source": "text",
+   "kind": "third_party_guarantee",
+   "name_as_written": "avais e/ou fianças",
+   "counterparty": "clientes",
+   "measure": "balance",
+   "amounts": [
+    "77.734"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance",
+   "value": "77734000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "217648000"
+   ],
+   "page": 56,
+   "quote": "A companhia possuía seguros garantia \nvigentes em 31 de dezembro de 2025 no montante de R$ 217.648",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "seguros garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "217.648"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance",
+   "value": "217648000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    12,
+    24,
+    "24185000"
+   ],
+   "page": 46,
+   "quote": "De 13 a 24 meses 2.911 806 24.185 19.045",
+   "period_label": "De 13 a 24 meses",
+   "value": "24185000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    24,
+    36,
+    "6353000"
+   ],
+   "page": 46,
+   "quote": "De 25 a 36 meses 2.402 885 6.353 18.895",
+   "period_label": "De 25 a 36 meses",
+   "value": "6353000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    36,
+    48,
+    "3578000"
+   ],
+   "page": 46,
+   "quote": "De 37 a 48 meses 1.846 317 3.578 3.749",
+   "period_label": "De 37 a 48 meses",
+   "value": "3578000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    48,
+    60,
+    "1786000"
+   ],
+   "page": 46,
+   "quote": "De 49 a 60 meses 1.768 888 1.786 2.660",
+   "period_label": "De 49 a 60 meses",
+   "value": "1786000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    60,
+    null,
+    "8076000"
+   ],
+   "page": 46,
+   "quote": "Acima de 60 meses 8.076 11.292 8.076 11.291",
+   "period_label": "Acima de 60 meses",
+   "value": "8076000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "25730000"
+   ],
+   "page": 46,
+   "quote": "Circulante 5.131 2.978 25.730 26.861",
+   "period_label": "Circulante",
+   "value": "25730000",
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "A row \"Circulante\" is a period of 0 to 12 months (rule 23 of the instructions)."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    1,
+    12,
+    "25730000"
+   ],
+   "page": 46,
+   "quote": "De 1 a 12 meses 5.131 2.978 25.730 26.861",
+   "period_label": "De 1 a 12 meses",
+   "value": "25730000",
+   "decision": {
+    "take": "accept_instead",
+    "by": "page",
+    "instead_of": [
+     [
+      "lease_maturity",
+      "carrying",
+      "relative",
+      0,
+      12,
+      "25730000"
+     ]
+    ],
+    "reason": "The label is \"De 1 a 12 meses\", for the same amount."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    12,
+    24,
+    "55094000"
+   ],
+   "page": 20,
+   "quote": "Obrigações com arrendamento 69.708 73.916 55.094 15.865 2.957",
+   "value": "55094000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: it takes a date of 2024 in the text above for the heading of the table."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    24,
+    60,
+    "15865000"
+   ],
+   "page": 20,
+   "quote": "Obrigações com arrendamento 69.708 73.916 55.094 15.865 2.957",
+   "value": "15865000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: it takes a date of 2024 in the text above for the heading of the table."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    60,
+    null,
+    "2957000"
+   ],
+   "page": 20,
+   "quote": "Obrigações com arrendamento 69.708 73.916 55.094 15.865 2.957",
+   "value": "2957000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: it takes a date of 2024 in the text above for the heading of the table."
+   }
+  }
+ ]
+}

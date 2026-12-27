@@ -1,0 +1,303 @@
+{
+ "reader": "B",
+ "id_doc": 155266,
+ "notes": [
+  "Page 37: the total of 85.404 of the acquisition note also holds some real estate ('e imóveis'), which the page does not split.",
+  "Page 2: Unifametro was signed in August 2025 and closed only in February 2026 (page 60), so the instalments of 31 million are not in the 85.404; only the part paid over 5 years is an item, and not_stated is the choice for where it is recorded.",
+  "Page 2: the Unifametro earn-out prints only a price for each place (R$ 1,2 milhão por vaga) and no total, so it gives no item; page 61 prints instalments of 74.745 at the closing in 2026, after the reference date.",
+  "Page 8: the earn-out of Edufor was valued at zero, so it gives no item.",
+  "Page 25: the assigned portfolio has a gross value of 642.857 and a net amount received of 15.375; the gross value is the volume here.",
+  "Page 25: the mean duration of the portfolio is in years and months, not in days, so it gives no term_days.",
+  "Page 42: the value of 7.869 is for a contract of call and put options on 49% of Hardwork, and page 46 shows it as a financial liability.",
+  "Page 46: the lease row is called undiscounted on page 45, but its first amount equals the current carrying part (254.569) and its amounts do not agree with the schedule of page 35.",
+  "Page 35: the schedule adds to 2.403.714 before embedded interest, so it is undiscounted; the 'Circulante' row of 254.569 is given beside it as a carrying part.",
+  "Page 23: a provision for the share of the group in the risk of FIES credits looks near to a guarantee for third parties, but it is a provision for losses, so it gives no item."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 35,
+   "quote": "Em 31 de dezembro de 2025 1.558.184 22.588 1.580.772",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.580.772"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 37,
+   "quote": "OUTROS 6.703 6.737\n85.404 137.744",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Preço de aquisição a pagar",
+   "counterparty": "antigos proprietários",
+   "measure": "balance",
+   "amounts": [
+    "85.404"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 2,
+   "quote": "(ii) R$ 31 milhões pagos em cinco anos, com reajuste pelo CDI.",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "aquisição de 100% das quotas representativas do capital social",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "31"
+   ],
+   "unit": "million",
+   "unit_as_written": "milhões",
+   "recorded": "not_stated"
+  },
+  {
+   "page": 42,
+   "quote": "A opção está avaliada em R$ 7.869 em 31 de dezembro de 2025",
+   "source": "text",
+   "kind": "share_repurchase",
+   "name_as_written": "Opção de compra e venda com acionistas não controladores",
+   "counterparty": "acionistas não controladores",
+   "measure": "balance",
+   "amounts": [
+    "7.869"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 25,
+   "quote": "Valor bruto da carteira 642.857",
+   "source": "table",
+   "kind": "receivables_sold",
+   "name_as_written": "Valor bruto da carteira",
+   "counterparty": null,
+   "measure": "period_total",
+   "amounts": [
+    "642.857"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 35,
+   "quote": "2026 413.186 366.003",
+   "period_label": "2026",
+   "period_basis": "calendar",
+   "first_year": "2026",
+   "starts_after_first_year": false,
+   "last_year": "2026",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "413.186"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 35,
+   "quote": "2027 358.418 327.663",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "358.418"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 35,
+   "quote": "2028 em diante 1.632.110 1.412.849",
+   "period_label": "2028 em diante",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "1.632.110"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 46,
+   "quote": "Obrigações com arrendamento financeiro 254.569 474.588 372.348 1.285.000",
+   "period_label": "Menos de \num ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "254.569"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 46,
+   "quote": "Obrigações com arrendamento financeiro 254.569 474.588 372.348 1.285.000",
+   "period_label": "Entre um e \ndois anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 24,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "474.588"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 46,
+   "quote": "Obrigações com arrendamento financeiro 254.569 474.588 372.348 1.285.000",
+   "period_label": "Entre dois e \ncinco anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 24,
+   "to_months": 60,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "372.348"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 46,
+   "quote": "Obrigações com arrendamento financeiro 254.569 474.588 372.348 1.285.000",
+   "period_label": "Acima de\ncinco anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "1.285.000"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 35,
+   "quote": "Circulante 243.642 10.927 254.569",
+   "period_label": "Circulante",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "254.569"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ ]
+}

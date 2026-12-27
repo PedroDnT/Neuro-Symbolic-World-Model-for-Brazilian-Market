@@ -1,0 +1,253 @@
+{
+ "id_doc": 155752,
+ "cd_cvm": 19623,
+ "company": "DIAGNOSTICOS DA AMERICA S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "e454594ad2a6a890aa7bddf079b31d4953aee22f0a5c884438ff4bf76d175e4c",
+ "B_sha256": "db904f3a91d199a98fe04f56ba93cd20b0cc0d0cad8873480d98937d3110bb9d",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "found",
+  "acquisition_payable": "found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "stated_none",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "1207404000"
+   ],
+   "page": 33,
+   "quote": "Saldo em 31 de dezembro de 2025 838.694 1.207.404",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.207.404"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "1207404000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "balance",
+    "5680000"
+   ],
+   "page": 13,
+   "quote": "mantinham operação de antecipação de recebíveis \nde cartão de crédito junto às respectivas adquirentes, sem coobrigação, no montante de R$ 5.680",
+   "source": "footnote",
+   "kind": "receivables_sold",
+   "name_as_written": "antecipação de recebíveis",
+   "counterparty": "adquirentes",
+   "measure": "balance",
+   "amounts": [
+    "5.680"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "not_stated",
+   "value": "5680000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "289558000"
+   ],
+   "page": 41,
+   "quote": "Saldo em 31 de dezembro de 2025 212.202 - 2.301 75.055 289.558",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Contas a pagar por aquisição de controladas",
+   "counterparty": "antigos proprietários",
+   "measure": "balance",
+   "amounts": [
+    "289.558"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "289558000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "16879000"
+   ],
+   "page": 70,
+   "quote": "R$ 16.879 para processos tributárias, trabalhistas e \ncíveis",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "cobertura de seguros",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "16.879"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "off_balance",
+   "value": "16879000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "454105000"
+   ],
+   "page": 33,
+   "quote": "Circulante 320.214 454.105",
+   "period_label": "Circulante",
+   "value": "454105000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    12,
+    24,
+    "97928000"
+   ],
+   "page": 34,
+   "quote": "de 1 a 2 anos 139.990 96.691 97.928 151.148",
+   "period_label": "de 1 a 2 anos",
+   "value": "97928000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    24,
+    36,
+    "143127000"
+   ],
+   "page": 34,
+   "quote": "de 2 a 3 anos 82.957 211.032 143.127 312.163",
+   "period_label": "de 2 a 3 anos",
+   "value": "143127000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    36,
+    48,
+    "180792000"
+   ],
+   "page": 34,
+   "quote": "de 3 a 4 anos 103.696 215.921 180.792 999.685",
+   "period_label": "de 3 a 4 anos",
+   "value": "180792000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    48,
+    null,
+    "331452000"
+   ],
+   "page": 34,
+   "quote": "mais de 4 anos 191.837 109.131 331.452 789.998",
+   "period_label": "mais de 4 anos",
+   "value": "331452000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    12,
+    24,
+    "97928000"
+   ],
+   "page": 57,
+   "quote": "Arrendamentos 13 97.928 143.127 180.792 331.452 753.299",
+   "period_label": "de 1 a 2 \r\nanos",
+   "value": "97928000",
+   "decision": {
+    "take": "leave_out",
+    "by": "page",
+    "reason": "The page says undiscounted, but the amounts are those of the carrying schedule. The basis is not clear."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    24,
+    36,
+    "143127000"
+   ],
+   "page": 57,
+   "quote": "Arrendamentos 13 97.928 143.127 180.792 331.452 753.299",
+   "period_label": "de 2 a 3 \r\nanos",
+   "value": "143127000",
+   "decision": {
+    "take": "leave_out",
+    "by": "page",
+    "reason": "The page says undiscounted, but the amounts are those of the carrying schedule. The basis is not clear."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    36,
+    48,
+    "180792000"
+   ],
+   "page": 57,
+   "quote": "Arrendamentos 13 97.928 143.127 180.792 331.452 753.299",
+   "period_label": "de 3 a 4 \r\nanos",
+   "value": "180792000",
+   "decision": {
+    "take": "leave_out",
+    "by": "page",
+    "reason": "The page says undiscounted, but the amounts are those of the carrying schedule. The basis is not clear."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    48,
+    null,
+    "331452000"
+   ],
+   "page": 57,
+   "quote": "Arrendamentos 13 97.928 143.127 180.792 331.452 753.299",
+   "period_label": "mais de 4 \r\nanos",
+   "value": "331452000",
+   "decision": {
+    "take": "leave_out",
+    "by": "page",
+    "reason": "The page says undiscounted, but the amounts are those of the carrying schedule. The basis is not clear."
+   }
+  }
+ ]
+}

@@ -143,6 +143,11 @@ def settle(found: dict[str, Any], decisions: list[dict[str, Any]]) -> list[str]:
     """Move every decided question of `compare` into the key. Returns the decisions that decide nothing."""
     unused, questions, taken = [], found["questions"], []
     for decision in decisions:
+        if "answer" in decision:  # an answer without a fact: stated_none or not_found
+            if questions["answers"].pop(decision["kind"], None) is None:
+                unused.append(decision["kind"])
+            found["answers"][decision["kind"]] = decision["answer"]
+            continue
         fact, take = decision["fact"], decision["take"]
         if take == "add":  # a fact that both readers missed
             taken.append({"fact": fact, "page": decision["page"], "quote": decision["quote"], "value": fact[-1], "decision": {
@@ -172,6 +177,9 @@ def settle(found: dict[str, Any], decisions: list[dict[str, Any]]) -> list[str]:
         given = questions["answers"].pop(kind)
         found["answers"][kind] = "found" if any(one["fact"][0] == kind for one in kept) else next(
             one["answer"] for one in given if one["answer"] != "found")
+    for one in taken:  # a fact that both readers left out can change an answer that they share
+        if one["decision"]["take"] == "add" and one["fact"][0] in found["answers"]:
+            found["answers"][one["fact"][0]] = "found"
     found["decided"] = taken
     return unused
 
@@ -186,7 +194,9 @@ def compare_files(store: Path = STORE) -> list[str]:
             problems.append(f"{filing.id_doc}: no {' and no '.join(missing)}")
             continue
         both = [check_file(path, store) for path in paths]
-        if bad := [f"{path.name} has {len(one[1].problems)} problems" for path, one in zip(paths, both) if one[1].problems]:
+        # "found" with no proven item is an answer that the page supports and the check cannot prove: a decision adds the fact.
+        left = [[problem for problem in one[1].problems if "a proven item is missing" not in problem] for one in both]
+        if bad := [f"{path.name} has {len(one)} problems" for path, one in zip(paths, left) if one]:
             problems.append(f"{filing.id_doc}: not compared, {' and '.join(bad)}")
             continue
         found = compare(*both)
