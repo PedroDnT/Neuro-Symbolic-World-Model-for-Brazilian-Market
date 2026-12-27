@@ -1,0 +1,114 @@
+{
+ "id": "relevant_stake_notice",
+ "name": "Aquisição ou alienação de participação relevante (5%)",
+ "group": "company",
+ "covers": [
+  "ipe:comunicado_ao_mercado/aquisicao_alienacao_de_participacao_acionaria_art_12_da_instr_cvm_no_358"
+ ],
+ "facts": [
+  {
+   "fact": "shareholder",
+   "quote": "relevante de 5,10% do total de ações ordinárias emitidas pela Companhia",
+   "page": 1,
+   "url": "https://filemanager-cdn.mziq.com/published/19ddbe1a-5e78-40e3-b7c8-28ff664cc1ed/6920e860-23f7-4e90-a638-92cfad6d92b6",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "shareholder",
+   "quote": "7.236.400 ações",
+   "page": 1,
+   "url": "https://filemanager-cdn.mziq.com/published/19ddbe1a-5e78-40e3-b7c8-28ff664cc1ed/6920e860-23f7-4e90-a638-92cfad6d92b6",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "shareholder",
+   "quote": "passou a deter 5,07% do total de ações dessa classe",
+   "page": 1,
+   "url": "https://filemanager-cdn.mziq.com/published/abb77a17-3348-4bc7-849a-154998e06ca3/5aa94a20-71ad-403a-8ee9-30e2499dc614",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company, in the notice",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "2 of the 2 notices that were opened"
+  },
+  {
+   "key": "cnpj",
+   "of": "the shareholder",
+   "printed": true,
+   "fill_rate": null,
+   "basis": "Not counted; it is sometimes in the letter that is attached"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "728 of 728 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 722,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+ },
+ "opened": [
+  {
+   "url": "https://filemanager-cdn.mziq.com/published/19ddbe1a-5e78-40e3-b7c8-28ff664cc1ed/6920e860-23f7-4e90-a638-92cfad6d92b6",
+   "layout": "Notice of 1 page with the letter of the manager attached; text layer",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://filemanager-cdn.mziq.com/published/abb77a17-3348-4bc7-849a-154998e06ca3/5aa94a20-71ad-403a-8ee9-30e2499dc614",
+   "layout": "Notice of 1 page; text layer",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "Who crossed 5 % and when, some days after the trade. The reference form shows the stake later and with no date of the trade.",
+ "question": "Que gestora passou de 5% do capital de uma companhia nesta semana?",
+ "feeds": {
+  "entities": [
+   "company",
+   "share",
+   "fund_manager"
+  ],
+  "relations": [
+   {
+    "subject": "fund_manager",
+    "relation": "holds",
+    "object": "share"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "A price signal, but the later position is in the reference form."
+ },
+ "effort": {
+  "score": 2,
+  "reason": "1 page each with a text layer, but the sentence changes and the holder has no key in most."
+ }
+}

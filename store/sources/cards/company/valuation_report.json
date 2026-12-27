@@ -1,0 +1,107 @@
+{
+ "id": "valuation_report",
+ "name": "Laudo de avaliação",
+ "group": "company",
+ "covers": [
+  "ipe:dados_economico_financeiros/laudo_de_avaliacao"
+ ],
+ "facts": [
+  {
+   "fact": "fair_value",
+   "quote": "FLUXO DE CAIXA DESCONTADO 30/09/2025 R$ 160,80",
+   "page": 11,
+   "url": "https://teknokroma.com.br/wp-content/uploads/2026/01/23.01-Laudo-de-Avaliacao-OPA.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "fair_value",
+   "quote": "um valor por ação entre R$29,42 e R$32,36",
+   "page": 34,
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/af0b07a8-e6ab-4a8b-9a06-2330d4bf7d1f/d1992d07-ca62-d6cc-44bb-1f3a01909daf?origin=2",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "corporate_event",
+   "quote": "no contexto de oferta pública para aquisição das AÇÕES DA TEKNO",
+   "page": 2,
+   "url": "https://teknokroma.com.br/wp-content/uploads/2026/01/23.01-Laudo-de-Avaliacao-OPA.pdf",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company that is valued, in the report",
+   "printed": true,
+   "fill_rate": 0.5,
+   "basis": "1 of the 2 reports that were opened"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "109 of 109 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 109,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+ },
+ "opened": [
+  {
+   "url": "https://teknokroma.com.br/wp-content/uploads/2026/01/23.01-Laudo-de-Avaliacao-OPA.pdf",
+   "layout": "Independent appraiser, tender offer, cash flow, book value and market price; text layer",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/af0b07a8-e6ab-4a8b-9a06-2330d4bf7d1f/d1992d07-ca62-d6cc-44bb-1f3a01909daf?origin=2",
+   "layout": "Investment bank, slides, range of the value per share; text layer",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "The value per share by method, the discount rate and the projections in a merger or a tender offer.",
+ "question": "Quanto o avaliador disse que a ação vale, e quanto o controlador ofereceu?",
+ "feeds": {
+  "entities": [
+   "company",
+   "share",
+   "document"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "issued",
+    "object": "share"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "Decides a tender offer, but it touches few companies in a year."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "Each appraiser has its own layout, and the value is in tables or slides."
+ }
+}

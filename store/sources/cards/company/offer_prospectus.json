@@ -1,0 +1,69 @@
+{
+ "id": "offer_prospectus",
+ "name": "Prospecto e lâmina de oferta",
+ "group": "company",
+ "covers": [
+  "ipe:documentos_de_oferta_de_distribuicao_publica/prospecto_de_distribuicao_publica",
+  "ipe:documentos_de_oferta_de_distribuicao_publica/lamina_de_oferta_de_acoes_units",
+  "ipe:documentos_de_oferta_de_distribuicao_publica/lamina_de_oferta_de_divida"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "32 of 32 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 32,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: no prospectus was opened. The size, the coordinator, the use of proceeds and the investors are in the open table of offers that SILO-BZ reads; the risk factors and the capital structure are only in the document.",
+ "question": "Que riscos e garantias o emissor declarou na oferta?",
+ "feeds": {
+  "entities": [
+   "company",
+   "document",
+   "debenture"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "issued",
+    "object": "debenture"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "Risk factors and guarantees at the issue date; most offers now have no prospectus."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "Hundreds of pages in each document."
+ }
+}

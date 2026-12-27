@@ -1,0 +1,62 @@
+{
+ "id": "small_company_regime",
+ "name": "Regime FÁCIL: formulário, informações semestrais e dispensas",
+ "group": "company",
+ "covers": [
+  "ipe:formulario_facil",
+  "ipe:formulario_de_informacoes_semestrais_isem",
+  "ipe:relacao_de_dispensa_de_obrigacoes_regulatorias"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "20 of 20 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 20,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: the subjects name CVM Resolution 232/25 and half-yearly accounts. If these companies stop the quarterly form, the ITR tables of SILO-BZ will have no row for them, and this is the only source. This was not checked.",
+ "question": "Quais companhias menores deixaram de entregar o trimestral, e onde estão os números?",
+ "feeds": {
+  "entities": [
+   "company",
+   "document"
+  ],
+  "relations": []
+ },
+ "value": {
+  "score": 2,
+  "reason": "Few companies now, but it is a new regime and a hole in the quarterly tables."
+ },
+ "effort": {
+  "score": 2,
+  "reason": "20 documents in 2026; the layout is not known."
+ }
+}

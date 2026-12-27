@@ -1,0 +1,92 @@
+{
+ "id": "fre_subsidiaries",
+ "name": "FRE: participação em sociedades (controladas e coligadas)",
+ "group": "company",
+ "covers": [
+  "fre:participacao_sociedade"
+ ],
+ "facts": [
+  {
+   "fact": "subsidiary",
+   "quote": "ALIANÇA GERAÇÃO DE ENERGIA S.A.",
+   "column": "Razao_Social",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "subsidiary",
+   "quote": "46.00000000",
+   "column": "Participacao_Emissor",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "6,465 of 6,465 rows of the 2026 file"
+  },
+  {
+   "key": "cnpj",
+   "of": "the subsidiary",
+   "printed": true,
+   "fill_rate": 0.8707,
+   "basis": "5,629 of 6,465 rows; the other 836 have a CNPJ of zeros (most should be companies abroad: not checked)"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": 6465,
+  "basis": "fre_tables.json: rows of the files of 2026 (reference form), not documents"
+ },
+ "access": {
+  "status": "open",
+  "note": "Open file under dados.cvm.gov.br/dados/, no login, 1 download was enough. The licence page (ODbL) was seen only in a search index and not read."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Looked in docs/reference/DATA_INVENTORY.md, docs/reference/CIA_DATA_MAP.md section 2, docs/waves/specs/F4.md (\"The other 29 FRE tables\" are out of scope) and src/store: no table"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "layout": "Open table: subsidiary, CNPJ and stake; 13 other columns (country, activity, book value) are empty in all rows",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "The CNPJ and the stake of 6,465 subsidiaries of 405 companies: it links the debt, the lawsuits and the funds of a subsidiary to the listed group.",
+ "question": "A que grupo pertence este CNPJ, e com qual participação?",
+ "feeds": {
+  "entities": [
+   "company",
+   "issuer"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "controls",
+    "object": "company"
+   }
+  ]
+ },
+ "value": {
+  "score": 3,
+  "reason": "It makes the link between issuer and group, which every credit question of a group needs, and SILO-BZ has it in no table."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "1 table of an open file that SILO-BZ already downloads."
+ }
+}

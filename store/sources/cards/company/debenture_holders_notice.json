@@ -1,0 +1,121 @@
+{
+ "id": "debenture_holders_notice",
+ "name": "Aviso aos debenturistas (resgate, amortização, repactuação)",
+ "group": "company",
+ "covers": [
+  "ipe:aviso_aos_debenturistas"
+ ],
+ "facts": [
+  {
+   "fact": "payment_event",
+   "quote": "Data do Resgate Antecipado Facultativo Total: 13 de outubro de 2026",
+   "page": 1,
+   "url": "https://filemanager-cdn.mziq.com/published/7bc412b4-7c9b-4fab-8074-fa57f164a3da/f5612bab-229a-42ce-8039-49ffffdf21d1",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "payment_event",
+   "quote": "R$ 261.007.360,04",
+   "page": 1,
+   "url": "https://filemanager-cdn.mziq.com/published/7bc412b4-7c9b-4fab-8074-fa57f164a3da/f5612bab-229a-42ce-8039-49ffffdf21d1",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "debt_terms",
+   "quote": "equivalente a 0,70% (“Prêmio de Resgate”)",
+   "page": 1,
+   "url": "https://filemanager-cdn.mziq.com/published/7bc412b4-7c9b-4fab-8074-fa57f164a3da/f5612bab-229a-42ce-8039-49ffffdf21d1",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "payment_event",
+   "quote": "27 de julho de 2026",
+   "page": 1,
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/5ecded6f-d02b-4439-bd60-b78400f01f1e/a26d2b1c-318b-f452-ccc6-293f9a6b54a9?origin=2",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the notice",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "2 of the 2 notices that were opened"
+  },
+  {
+   "key": "asset_code",
+   "of": "the debenture",
+   "printed": true,
+   "fill_rate": 0.5,
+   "basis": "1 of the 2 notices that were opened (RDORD9)"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "382 of 382 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 382,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+ },
+ "opened": [
+  {
+   "url": "https://filemanager-cdn.mziq.com/published/7bc412b4-7c9b-4fab-8074-fa57f164a3da/f5612bab-229a-42ce-8039-49ffffdf21d1",
+   "layout": "1 notice with date, premium and estimated value; text layer",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/5ecded6f-d02b-4439-bd60-b78400f01f1e/a26d2b1c-318b-f452-ccc6-293f9a6b54a9?origin=2",
+   "layout": "1 notice with the asset code and the formula of the premium; text layer",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "Early redemptions with date, value and premium. 119 of the subjects are only the payment of interest, which SILO-BZ can already read in anbima_debenture_event, so filter by subject first.",
+ "question": "Quais debêntures serão resgatadas antes do vencimento, em que data e com qual prêmio?",
+ "feeds": {
+  "entities": [
+   "issuer",
+   "debenture",
+   "document"
+  ],
+  "relations": [
+   {
+    "subject": "issuer",
+    "relation": "issued",
+    "object": "debenture"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "Useful for the cash flow of a holder, but part of it is in the event table of the debentures."
+ },
+ "effort": {
+  "score": 2,
+  "reason": "Short documents with a text layer; the subject of the register filters most of them."
+ }
+}

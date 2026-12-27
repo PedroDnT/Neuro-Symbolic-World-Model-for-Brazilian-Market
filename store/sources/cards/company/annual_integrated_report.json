@@ -1,0 +1,110 @@
+{
+ "id": "annual_integrated_report",
+ "name": "Relatório anual, relato integrado e relatório de sustentabilidade",
+ "group": "company",
+ "covers": [
+  "ipe:dados_economico_financeiros/relatorio_anual",
+  "ipe:relato_integrado",
+  "ipe:relatorio_de_sustentabilidade",
+  "ipe:relatorio_de_informacoes_financeiras_relacionadas_a_sustentabilidade_padrao_issb"
+ ],
+ "facts": [
+  {
+   "fact": "annual_report",
+   "quote": "o Relato Integrado 2025",
+   "page": 7,
+   "url": "https://www.eneva.com.br/media/documents/RI_Eneva2025_PT_31Jul26.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "sustainability_metric",
+   "quote": "as emissões de Escopo 1 da Eneva atingiram 5,8 milhões de tCO2e",
+   "page": 70,
+   "url": "https://www.eneva.com.br/media/documents/RI_Eneva2025_PT_31Jul26.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "sustainability_metric",
+   "quote": "Total de emissões de Escopo 1 122.992 109.602 106.224",
+   "page": 32,
+   "url": "https://www.enel.com.br/content/dam/enel-br/quemsomos/relatorios-anuais/2025/Relat%C3%B3rio%20Sustentabilidade%20Enel%20Brasil_2025.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "annual_report",
+   "quote": "referentes ao período de 1º de janeiro a 31 de dezembro de 2025",
+   "page": 2,
+   "url": "https://www.enel.com.br/content/dam/enel-br/quemsomos/relatorios-anuais/2025/Relat%C3%B3rio%20Sustentabilidade%20Enel%20Brasil_2025.pdf",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company, in the report",
+   "printed": false,
+   "fill_rate": 0.0,
+   "basis": "0 of the 2 reports that were opened print it"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "257 of 257 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 256,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+ },
+ "opened": [
+  {
+   "url": "https://www.eneva.com.br/media/documents/RI_Eneva2025_PT_31Jul26.pdf",
+   "layout": "Integrated report with an inventory of emissions and an assurance letter; text layer",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://www.enel.com.br/content/dam/enel-br/quemsomos/relatorios-anuais/2025/Relat%C3%B3rio%20Sustentabilidade%20Enel%20Brasil_2025.pdf",
+   "layout": "Sustainability report with GRI tables, of a holding of electricity distributors; text layer",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "Emissions, energy and people by year. The index of GRI codes makes the tables easier to find. The type for the ISSB standard was not opened.",
+ "question": "Quanto cada companhia emite por escopo, e a emissão caiu?",
+ "feeds": {
+  "entities": [
+   "company",
+   "document"
+  ],
+  "relations": []
+ },
+ "value": {
+  "score": 2,
+  "reason": "Useful context for a sector or ESG study; the financial part is in the open tables."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "Reports of 100 pages or more with graphic layouts."
+ }
+}

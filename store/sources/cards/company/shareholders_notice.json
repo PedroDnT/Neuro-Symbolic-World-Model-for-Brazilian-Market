@@ -1,0 +1,95 @@
+{
+ "id": "shareholders_notice",
+ "name": "Aviso aos acionistas (proventos e aumento de capital)",
+ "group": "company",
+ "covers": [
+  "ipe:aviso_aos_acionistas/outros_avisos",
+  "ipe:aviso_aos_acionistas/aumento_de_capital_por_subscricao_privada_deliberado_em_rca"
+ ],
+ "facts": [
+  {
+   "fact": "share_capital",
+   "quote": "R$8.918.701,31",
+   "page": 1,
+   "url": "https://ri.casan.com.br/wp-content/uploads/2026/08/Aviso-aos-Acionistas-Aumento-de-Capital-08.2026.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "offer",
+   "quote": "O preço de subscrição de cada ação Ordinária e Preferencial corresponde ao valor de R$1,177839737",
+   "page": 2,
+   "url": "https://ri.casan.com.br/wp-content/uploads/2026/08/Aviso-aos-Acionistas-Aumento-de-Capital-08.2026.pdf",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company, in the notice",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "1 of the 1 notice that was opened"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "1,234 of 1,234 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 1224,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+ },
+ "opened": [
+  {
+   "url": "https://ri.casan.com.br/wp-content/uploads/2026/08/Aviso-aos-Acionistas-Aumento-de-Capital-08.2026.pdf",
+   "layout": "Annex E of Resolution 80: private capital increase with minimum, maximum and price; text layer",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": false,
+ "reason": "Most subjects are dividends, which SILO-BZ reads in b3_cash_dividend, and events of the share, which it reads in b3_corporate_event. The private capital increase is the part that is new, in few documents.",
+ "question": "Qual o preço e o mínimo de um aumento de capital privado?",
+ "feeds": {
+  "entities": [
+   "company",
+   "share"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "issued",
+    "object": "share"
+   }
+  ]
+ },
+ "value": {
+  "score": 1,
+  "reason": "The dividends and the events are already in tables."
+ },
+ "effort": {
+  "score": 2,
+  "reason": "Short notices; the annex has fixed items."
+ }
+}

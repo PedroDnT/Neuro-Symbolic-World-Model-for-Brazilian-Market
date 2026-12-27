@@ -1,0 +1,87 @@
+{
+ "id": "fre_pay_detail",
+ "name": "FRE: remuneração máxima, média, variável e em ações",
+ "group": "company",
+ "covers": [
+  "fre:remuneracao_maxima_minima_media",
+  "fre:remuneracao_variavel",
+  "fre:remuneracao_acao",
+  "fre:acao_entregue"
+ ],
+ "facts": [
+  {
+   "fact": "management_pay",
+   "quote": "163937.58",
+   "column": "Valor_Maior_Remuneracao",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "management_pay",
+   "quote": "33445883.67",
+   "column": "Bonus_Valor_Efetivo",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "3,689 of 3,689 rows of the 2026 file"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": 9581,
+  "basis": "fre_tables.json: rows of the files of 2026 (reference form), not documents"
+ },
+ "access": {
+  "status": "open",
+  "note": "Open file under dados.cvm.gov.br/dados/, no login, 1 download was enough. The licence page (ODbL) was seen only in a search index and not read."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Looked in docs/reference/DATA_INVENTORY.md, docs/reference/CIA_DATA_MAP.md section 2, docs/waves/specs/F4.md (\"The other 29 FRE tables\" are out of scope) and src/store: no table"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "layout": "Open table by body and year",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "layout": "Open table: minimum, maximum, target and paid bonus",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "The highest pay, the bonus target and the bonus paid by body. The plan F4 of SILO-BZ takes only the total by body.",
+ "question": "O bônus pago seguiu a meta, e quanto ganhou o executivo mais bem pago?",
+ "feeds": {
+  "entities": [
+   "company",
+   "person_role"
+  ],
+  "relations": []
+ },
+ "value": {
+  "score": 2,
+  "reason": "A governance fact that is quoted often; the total is planned."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "4 tables of an open file that SILO-BZ already downloads."
+ }
+}
