@@ -1,0 +1,121 @@
+{
+ "id": "board_minutes",
+ "name": "Ata do conselho de administração e da diretoria",
+ "group": "company",
+ "covers": [
+  "ipe:reuniao_da_administracao/conselho_de_administracao",
+  "ipe:reuniao_da_administracao/diretoria"
+ ],
+ "facts": [
+  {
+   "fact": "meeting_decision",
+   "quote": "Constituição e outorga de fiança",
+   "page": 1,
+   "url": "https://ri.cemig.com.br/docs/Ata-de-Reuniao-do-Conselho-de-Administracao-Cemig-2026-08-13-GzbtPKzd.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "guarantor",
+   "quote": "Aprovar a constituição e outorga da Fiança",
+   "page": 1,
+   "url": "https://ri.cemig.com.br/docs/Ata-de-Reuniao-do-Conselho-de-Administracao-Cemig-2026-08-13-GzbtPKzd.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "offer",
+   "quote": "R$ 1.000.000.000,00 (um bilhão de reais)",
+   "page": 1,
+   "url": "https://ri.cemig.com.br/docs/Ata-de-Reuniao-do-Conselho-de-Administracao-Cemig-2026-08-13-GzbtPKzd.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "offer",
+   "quote": "200.000.000,00 (duzentos milhões de reais)",
+   "page": 1,
+   "url": "https://cimedremedios.com.br/wp-content/uploads/2026/09/Ata-de-Reuniao-do-Conselho-de-Administracao-6a-emissao-de-debentures-Cimed-CO.pdf",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company, in the minutes",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "2 of the 2 minutes that were opened"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 0.9993,
+   "basis": "5,964 of 5,968 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 5957,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+ },
+ "opened": [
+  {
+   "url": "https://ri.cemig.com.br/docs/Ata-de-Reuniao-do-Conselho-de-Administracao-Cemig-2026-08-13-GzbtPKzd.pdf",
+   "layout": "State company, 1 decision over 10 pages: surety for a debenture of a subsidiary; text layer",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://cimedremedios.com.br/wp-content/uploads/2026/09/Ata-de-Reuniao-do-Conselho-de-Administracao-6a-emissao-de-debentures-Cimed-CO.pdf",
+   "layout": "Approval of a debenture with all its terms; text layer; the company is not in the CVM list of listed companies",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "New debt and guarantees given to subsidiaries are approved here before the deed exists.",
+ "question": "Que dívidas e garantias os conselhos aprovaram neste mês?",
+ "feeds": {
+  "entities": [
+   "company",
+   "debenture",
+   "guarantee",
+   "document"
+  ],
+  "relations": [
+   {
+    "subject": "debenture",
+    "relation": "guaranteed_by",
+    "object": "company"
+   },
+   {
+    "subject": "company",
+    "relation": "issued",
+    "object": "debenture"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "An early sign of new debt, but the deed and the offer table come soon after."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "5,957 documents in 2026 with free text; most hold routine decisions."
+ }
+}

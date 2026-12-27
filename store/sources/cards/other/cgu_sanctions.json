@@ -1,0 +1,97 @@
+{
+ "id": "cgu_sanctions",
+ "name": "CGU: empresas inidôneas, suspensas e punidas (CEIS e CNEP)",
+ "group": "other",
+ "covers": [
+  "other:sector_regulators"
+ ],
+ "facts": [
+  {
+   "fact": "lawsuit",
+   "quote": "Declaração de Inidoneidade com prazo determinado",
+   "column": "CATEGORIA DA SANÇÃO",
+   "url": "https://portaldatransparencia.gov.br/download-de-dados/ceis/20261225",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "lawsuit",
+   "quote": "894984,97",
+   "column": "VALOR DA MULTA",
+   "url": "https://portaldatransparencia.gov.br/download-de-dados/cnep/20261225",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the punished company, in CNEP",
+   "printed": true,
+   "fill_rate": 0.9779,
+   "basis": "1,856 of 1,898 rows have 14 digits"
+  },
+  {
+   "key": "cnpj",
+   "of": "the punished company, in CEIS",
+   "printed": true,
+   "fill_rate": 0.6195,
+   "basis": "14,573 of 23,524 rows have 14 digits; the others are persons and must be dropped"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": 25422,
+  "basis": "rows of 2026-12-25: 23,524 in CEIS and 1,898 in CNEP"
+ },
+ "access": {
+  "status": "open",
+  "note": "Daily files without login. The page of the terms of use answered 405 and was not read."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Not found: searched docs/reference/DATA_INVENTORY.md, docs/planning/OPEN_ITEMS.md:857-868, src/ and docs/reference/research/ of SILO-BZ"
+ },
+ "opened": [
+  {
+   "url": "https://portaldatransparencia.gov.br/download-de-dados/ceis/20261225",
+   "layout": "CEIS: 24 columns, 1 row for each sanction",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://portaldatransparencia.gov.br/download-de-dados/cnep/20261225",
+   "layout": "CNEP: the same columns and the value of the fine",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "2 open tables with the CNPJ, the sanction, its dates and the fine.",
+ "question": "Quais emissores, cedentes ou sacados estão impedidos de contratar com o governo?",
+ "feeds": {
+  "entities": [
+   "company",
+   "lawsuit"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "sued_in",
+    "object": "lawsuit"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "A company that cannot sell to the government, or a fine of the anti-corruption law, is a credit fact."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "2 daily CSV files."
+ }
+}

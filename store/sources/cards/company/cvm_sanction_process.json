@@ -1,0 +1,94 @@
+{
+ "id": "cvm_sanction_process",
+ "name": "Processos sancionadores da CVM",
+ "group": "company",
+ "covers": [
+  "cvm:processo-sancionador"
+ ],
+ "facts": [
+  {
+   "fact": "lawsuit",
+   "quote": "Recurso CRSFN",
+   "column": "Fase_Atual",
+   "url": "https://dados.cvm.gov.br/dados/PROCESSO/SANCIONADOR/DADOS/processo_sancionador.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "lawsuit",
+   "quote": "19957021703202486",
+   "column": "NUP",
+   "url": "https://dados.cvm.gov.br/dados/PROCESSO/SANCIONADOR/DADOS/processo_sancionador.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "process_number",
+   "of": "the process",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "609 of 609 rows (NUP)"
+  },
+  {
+   "key": "cnpj",
+   "of": "the accused",
+   "printed": false,
+   "fill_rate": 0.0,
+   "basis": "The table of the accused has only the name"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": 609,
+  "basis": "Rows of processo_sancionador.csv on 2026-12-27"
+ },
+ "access": {
+  "status": "open",
+  "note": "Open file under dados.cvm.gov.br/dados/, no login, 1 download was enough. The licence page (ODbL) was seen only in a search index and not read."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Looked in docs/reference/DATA_INVENTORY.md, src/fetchers/cvm_config.py, docs/waves/specs/ and src/store: no table"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/PROCESSO/SANCIONADOR/DADOS/processo_sancionador.zip",
+   "layout": "2 open tables: 609 processes with subject and phase, and 2,159 rows of accused (1,672 distinct names)",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "The subject, the phase and the dates of 609 processes. The accused have a name and no key, and many are private persons: load only legal entities.",
+ "question": "Que emissores, gestoras e auditores respondem a processo da CVM, e em que fase?",
+ "feeds": {
+  "entities": [
+   "company",
+   "fund_manager",
+   "auditor",
+   "lawsuit"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "sued_in",
+    "object": "lawsuit"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "A reputation fact for managers, auditors and issuers."
+ },
+ "effort": {
+  "score": 2,
+  "reason": "Open tables, but the accused must be matched by name."
+ }
+}

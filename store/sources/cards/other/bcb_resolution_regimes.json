@@ -1,0 +1,58 @@
+{
+ "id": "bcb_resolution_regimes",
+ "name": "Banco Central: instituições em intervenção ou liquidação",
+ "group": "other",
+ "covers": [
+  "other:central_bank"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the institution",
+   "printed": true,
+   "fill_rate": null,
+   "basis": "not checked: only the catalogue page was read"
+  }
+ ],
+ "format": [
+  "json"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "Not counted"
+ },
+ "access": {
+  "status": "blocked",
+  "note": "The data is on olinda.bcb.gov.br, which rejected a request before. The catalogue page was read."
+ },
+ "terms": {
+  "read": true,
+  "quote": "Open Data Commons Open Database License (ODbL)",
+  "url": "https://dadosabertos.bcb.gov.br/api/3/action/package_show?id=instituicoes-submetidas-a-regimes-de-resolucao"
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Not found: searched docs/reference/DATA_INVENTORY.md, docs/planning/OPEN_ITEMS.md:857-868, src/ and docs/reference/research/ of SILO-BZ"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: the host had rejected a request. The catalogue describes the list of institutions under intervention, liquidation and special administration. Open it first from the network of SILO-BZ.",
+ "question": "Quais bancos entraram em liquidação, e quais fundos têm papéis deles?",
+ "feeds": {
+  "entities": [
+   "issuer",
+   "company"
+  ],
+  "relations": []
+ },
+ "value": {
+  "score": 3,
+  "reason": "A liquidation is the default of a bank: letters, funds and guarantees that depend on it change at once."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "1 small open API, from the catalogue."
+ }
+}

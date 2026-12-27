@@ -1,0 +1,97 @@
+{
+ "id": "fii_annual_unread_tables",
+ "name": "Informe anual de FII: processos, transações, valor dos imóveis e prestadores",
+ "group": "fund",
+ "covers": ["cvm:fii-doc-inf_anual"],
+ "facts": [
+  {
+   "fact": "lawsuit",
+   "quote": "4002315-15.2026.8.26.0650",
+   "column": "inf_anual_fii_processo_2026.csv: Numero_Processo",
+   "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_ANUAL/DADOS/inf_anual_fii_2026.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "appraisal_value",
+   "quote": "4050000",
+   "column": "inf_anual_fii_ativo_valor_contabil_2026.csv: Valor",
+   "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_ANUAL/DADOS/inf_anual_fii_2026.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "auditor",
+   "quote": "ERNST & YOUNG AUDITORES INDEPENDENTES",
+   "column": "inf_anual_fii_complemento_2026.csv: Nome_Auditor_Independente",
+   "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_ANUAL/DADOS/inf_anual_fii_2026.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "corporate_event",
+   "quote": "AQUISIÇÃO",
+   "column": "inf_anual_fii_ativo_transacao_2026.csv: Natureza_Transacao",
+   "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_ANUAL/DADOS/inf_anual_fii_2026.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the FII",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "193 of the 193 rows of inf_anual_fii_processo_2026.csv fill CNPJ_Fundo_Classe"
+  },
+  {
+   "key": "process_number",
+   "of": "the lawsuit",
+   "printed": true,
+   "fill_rate": 0.995,
+   "basis": "192 of the 193 rows of inf_anual_fii_processo_2026.csv fill Numero_Processo"
+  },
+  {
+   "key": "cnpj",
+   "of": "the auditor",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "417 of the 417 rows of inf_anual_fii_complemento_2026.csv fill CNPJ_Auditor_Independente"
+  }
+ ],
+ "format": ["csv"],
+ "documents": {
+  "count": 417,
+  "basis": "filings of 2026 in the member geral; 193 rows of lawsuits, 26,835 transactions and 5,622 asset values"
+ },
+ "access": {
+  "status": "open",
+  "note": "Open files under dados.cvm.gov.br/dados, no login: every download of 2026-12-27 answered."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "stopped",
+  "tables": ["cvm_fii_periodic"],
+  "pointer": "src/pipeline/cvm_pipeline.py:2482 and 2711: the load of cvm_fii_periodic is not run (#877), so the archive is not downloaded now; docs/reference/DATA_INVENTORY.md:50: stopped on 2026-10-18, rows kept. Before that only the member geral was read (src/fetchers/cvm_config.py:310); the other 9 members never had a reader"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_ANUAL/DADOS/inf_anual_fii_2026.zip",
+   "layout": "CVM: 10 members; 9 have no reader",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "It has the lawsuits with number, value and chance of loss, each purchase and sale with the counterparty, the fair value of each asset, and the CNPJ of the auditor, the manager and the custodian. Do not read the member diretor_responsavel: it has the CPF of a person.",
+ "question": "Que FII respondem a processos com perda provável, e de que valor?",
+ "feeds": {
+  "entities": ["fund", "lawsuit", "auditor", "fund_manager"],
+  "relations": [
+   {"subject": "fund", "relation": "sued_in", "object": "lawsuit"},
+   {"subject": "auditor", "relation": "audits", "object": "fund"},
+   {"subject": "fund_manager", "relation": "manages", "object": "fund"}
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "Lawsuits with the process number join to the court data that SILO-BZ has; it is an open table."
+ },
+ "effort": {"score": 1, "reason": "Open CSV tables with a CNPJ in every row, and the address is still in the configuration of SILO-BZ; the download must be turned on again."}
+}

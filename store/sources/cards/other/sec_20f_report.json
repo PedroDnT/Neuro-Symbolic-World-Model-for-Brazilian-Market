@@ -1,0 +1,169 @@
+{
+ "id": "sec_20f_report",
+ "name": "Formulário 20-F de emissores brasileiros",
+ "group": "other",
+ "covers": [
+  "other:sec_20f"
+ ],
+ "facts": [
+  {
+   "fact": "covenant_limit",
+   "quote": "Net debt / Ebitda 3.0 or less",
+   "page": 137,
+   "url": "https://ri.cemig.com.br/docs/Cemig-2026-04-17-7bKhDn7D.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "covenant_limit",
+   "quote": "the financial indicator Net Debt/EBITDA must be less than or equal to 3.5x",
+   "page": 264,
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/24165f81-24d6-4648-bf9f-66712905d5a2/27b9cb96-727c-f7be-2816-792ec83db123?origin=2",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "covenant_status",
+   "quote": "On December 31, 2025, the applicable covenants have been met by FiBrasil.",
+   "page": 264,
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/24165f81-24d6-4648-bf9f-66712905d5a2/27b9cb96-727c-f7be-2816-792ec83db123?origin=2",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "rating",
+   "quote": "Standard & Poor’s BB BB estável",
+   "page": 198,
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/25fdf098-34f5-4608-b7fa-17d60b2de47d/4abb8cf7-7fbb-ae58-ed1c-1223f10e2d5f?origin=2",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "rating",
+   "quote": "‘AAA (bra)’",
+   "page": 325,
+   "url": "https://ri.cemig.com.br/docs/Cemig-2026-04-17-7bKhDn7D.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "debt_terms",
+   "quote": "The interest on the debentures will accrue at a rate of 7.36% per year",
+   "page": 264,
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/24165f81-24d6-4648-bf9f-66712905d5a2/27b9cb96-727c-f7be-2816-792ec83db123?origin=2",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "annual_report",
+   "quote": "RELATÓRIO ANUAL E FORM 20-F 2025",
+   "page": 198,
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/25fdf098-34f5-4608-b7fa-17d60b2de47d/4abb8cf7-7fbb-ae58-ed1c-1223f10e2d5f?origin=2",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the text",
+   "printed": true,
+   "fill_rate": 0.33,
+   "basis": "1 of the 3 reports that were opened prints the CNPJ of the issuer (Cemig, page 232)"
+  },
+  {
+   "key": "cik",
+   "of": "the issuer, in the filing index of data.sec.gov",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "the index is organised by CIK (Petrobras 1119639, Vale 917851)"
+  },
+  {
+   "key": "ticker",
+   "of": "the ADS on the New York exchange, on the cover",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "3 of the 3 reports that were opened"
+  }
+ ],
+ "format": [
+  "pdf",
+  "html"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "The number of Brazilian filers was not counted; data.sec.gov lists 4 filings of the form 20-F for Petrobras between 2023 and 2026"
+ },
+ "access": {
+  "status": "open",
+  "note": "The archive of the SEC is blocked: www.sec.gov answered 403 to a plain client (\"Automated access to our sites must comply with SEC.gov's Privacy and Security Policy\"), and the policy page was refused too, so the terms were not read. No contact address was sent. The issuers publish the same report on their investor pages: 3 of 3 downloads worked (api.mziq.com and ri.cemig.com.br). Another way in: the register of CVM has 23 forms 20-F among the 84 documents of the type ipe:informacao_prestada_as_bolsas_estrangeiras, with a link in cia_event; no document was opened that way."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Not found: searched docs/reference/DATA_INVENTORY.md, docs/planning/OPEN_ITEMS.md:857-868, src/ and docs/reference/research/ of SILO-BZ"
+ },
+ "opened": [
+  {
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/25fdf098-34f5-4608-b7fa-17d60b2de47d/4abb8cf7-7fbb-ae58-ed1c-1223f10e2d5f?origin=2",
+   "layout": "Petrobras: free translation to Portuguese, designed report plus notes, 474 pages, text layer; covenants in words, without a ratio (page 430)",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/24165f81-24d6-4648-bf9f-66712905d5a2/27b9cb96-727c-f7be-2816-792ec83db123?origin=2",
+   "layout": "Telefônica Brasil: English, plain layout, 317 pages, text layer; covenants in the text of note 21",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://ri.cemig.com.br/docs/Cemig-2026-04-17-7bKhDn7D.pdf",
+   "layout": "Cemig: English, 385 pages, text layer; a table of covenants by issue (page 137) and again in the notes (page 329)",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "The covenant limits by issue, the ratings of the company and of each issue and the credit lines are in 1 document, and only the sites of the issuers have to be used.",
+ "question": "Quais emissores brasileiros listados nos EUA têm limites de covenant que mudam nos próximos anos, e em qual emissão?",
+ "feeds": {
+  "entities": [
+   "issuer",
+   "debenture",
+   "covenant",
+   "rating",
+   "document",
+   "guarantee"
+  ],
+  "relations": [
+   {
+    "subject": "issuer",
+    "relation": "issued",
+    "object": "debenture"
+   },
+   {
+    "subject": "debenture",
+    "relation": "has_covenant",
+    "object": "covenant"
+   },
+   {
+    "subject": "issuer",
+    "relation": "has_rating",
+    "object": "rating"
+   },
+   {
+    "subject": "debenture",
+    "relation": "has_rating",
+    "object": "rating"
+   },
+   {
+    "subject": "debenture",
+    "relation": "guaranteed_by",
+    "object": "issuer"
+   }
+  ]
+ },
+ "value": {
+  "score": 3,
+  "reason": "The covenant table by issue, with the limits of issuer and guarantor and their future steps, is in no open table."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "300 to 470 pages, 1 layout for each company, in English or Portuguese, and the archive of the SEC refused a plain client."
+ }
+}

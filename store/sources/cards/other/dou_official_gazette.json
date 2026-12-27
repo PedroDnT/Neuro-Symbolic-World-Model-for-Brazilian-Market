@@ -1,0 +1,100 @@
+{
+ "id": "dou_official_gazette",
+ "name": "Diário Oficial da União",
+ "group": "other",
+ "covers": [
+  "other:official_gazettes"
+ ],
+ "facts": [
+  {
+   "fact": "shareholder",
+   "quote": "Contratada: CALDAS NOVAS TRANSMISSÃO S.A., inscrita no CNPJ sob o nº 13.317.273/0001-06; Acionistas: AXIA ENERGIA S.A., e CEL ENGENHARIA LTDA.",
+   "column": "content",
+   "url": "https://www.in.gov.br/leiturajornal?data=23-12-2026&secao=do3",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "lawsuit",
+   "quote": "AVISO DE PENALIDADE",
+   "column": "title",
+   "url": "https://www.in.gov.br/leiturajornal?data=23-12-2026&secao=do3",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "lawsuit",
+   "quote": "com a aplicação da sanção de SUSPENSÃO TEMPORÁRIA DE PARTICIPAR EM LICITAÇÃO",
+   "column": "content",
+   "url": "https://www.in.gov.br/leiturajornal?data=23-12-2026&secao=do3",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "a company that the act names",
+   "printed": true,
+   "fill_rate": 0.4332,
+   "basis": "1,100 of the 2,539 acts of section 3 on 2026-12-23 print a CNPJ in the first 403 characters, which is all that the list page gives"
+  }
+ ],
+ "format": [
+  "html",
+  "xml",
+  "pdf"
+ ],
+ "documents": {
+  "count": 2539,
+  "basis": "acts of section 3 on 1 day, 2026-12-23"
+ },
+ "access": {
+  "status": "open",
+  "note": "The list of a day opens without login. The full text by file (INLABS) needs a free account, as its own code page says in a search index."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Not found: searched docs/reference/DATA_INVENTORY.md, docs/planning/OPEN_ITEMS.md:857-868, src/ and docs/reference/research/ of SILO-BZ. The gazette of the courts (DJEN) is another source"
+ },
+ "opened": [
+  {
+   "url": "https://www.in.gov.br/leiturajornal?data=23-12-2026&secao=do3",
+   "layout": "HTML page with a JSON list: title, type, body that signs, date, start of the text",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "The CNPJ is printed in 43 % of the acts of 1 day, so a filter by the companies of SILO-BZ is cheap. 1 act of that day amends a transmission concession and names the shareholders of the concessionaire. Only 1 day and 1 section were read, and most acts have no market fact.",
+ "question": "Que contratos, penalidades e concessões do governo federal citam hoje um emissor?",
+ "feeds": {
+  "entities": [
+   "company",
+   "document",
+   "lawsuit"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "controls",
+    "object": "company"
+   },
+   {
+    "subject": "company",
+    "relation": "sued_in",
+    "object": "lawsuit"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "Contracts, penalties, concessions and licences with the CNPJ on the day; much is not about an issuer."
+ },
+ "effort": {
+  "score": 2,
+  "reason": "1 page for each day and section, with JSON inside; the type of the act is a field, the content is free text."
+ }
+}

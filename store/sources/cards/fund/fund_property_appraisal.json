@@ -1,0 +1,86 @@
+{
+ "id": "fund_property_appraisal",
+ "name": "Laudo de avaliação de imóvel de FII",
+ "group": "fund",
+ "covers": ["fnet:laudo_de_avaliacao_conclusao_de_negocio"],
+ "facts": [
+  {
+   "fact": "appraisal_value",
+   "quote": "Conclusão: R$ 270.000.000,00",
+   "page": 6,
+   "url": "https://www.hedgeinvest.com.br/arquivos/HGBS/Outros%5FMateriais/HGBS%5FLaudo%5Fde%5FAvaliacao%5FBauru%5F2025%5F11.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "appraisal_value",
+   "quote": "Taxa de Desconto: 11,25%",
+   "page": 6,
+   "url": "https://www.hedgeinvest.com.br/arquivos/HGBS/Outros%5FMateriais/HGBS%5FLaudo%5Fde%5FAvaliacao%5FBauru%5F2025%5F11.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "operating_metric",
+   "quote": "taxa de ocupação física de 92%",
+   "page": 7,
+   "url": "https://www.hedgeinvest.com.br/arquivos/HGBS/Outros%5FMateriais/HGBS%5FLaudo%5Fde%5FAvaliacao%5FBauru%5F2025%5F11.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "appraisal_value",
+   "quote": "Cap Rate Ano 1 8,21%",
+   "page": 19,
+   "url": "https://apicatalog.mziq.com/filemanager/v2/d/6c9024d6-373a-4a14-843a-ef5dd645d6be/89888eca-667f-8cf8-64d9-8f993d9746d2?origin=1",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the fund",
+   "printed": true,
+   "fill_rate": 0.5,
+   "basis": "1 of the 2 reports that were opened prints it"
+  },
+  {
+   "key": "ticker",
+   "of": "the fund",
+   "printed": true,
+   "fill_rate": 0.5,
+   "basis": "1 of the 2 reports that were opened prints it (HGBS11)"
+  }
+ ],
+ "format": ["pdf"],
+ "documents": {"count": 42, "basis": "fnet_types.json: documents of this type, delivered from 2026-06-01 to 2026-11-30"},
+ "access": {
+  "status": "open",
+  "note": "Files of Fundos.NET. Its server refuses programs (HTTP 403 on 2026-12-27, see fnet_types.json), so no request was made to it; the 2 files come from the site and the file host of the managers."
+ },
+ "terms": {
+  "read": true,
+  "quote": "A publicação ou divulgação, total ou parcial do presente estudo a terceiros não é permitida",
+  "url": "https://www.hedgeinvest.com.br/arquivos/HGBS/Outros%5FMateriais/HGBS%5FLaudo%5Fde%5FAvaliacao%5FBauru%5F2025%5F11.pdf"
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": ["fnet_document"],
+  "pointer": "src/store/schema.sql:1490: fnet_document holds the row of the register with its id, never the content"
+ },
+ "opened": [
+  {
+   "url": "https://www.hedgeinvest.com.br/arquivos/HGBS/Outros%5FMateriais/HGBS%5FLaudo%5Fde%5FAvaliacao%5FBauru%5F2025%5F11.pdf",
+   "layout": "Capright for a shopping centre: 63 pages, summary with the rates",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://apicatalog.mziq.com/filemanager/v2/d/6c9024d6-373a-4a14-843a-ef5dd645d6be/89888eca-667f-8cf8-64d9-8f993d9746d2?origin=1",
+   "layout": "Investor for a warehouse: 103 pages, comparison and discounted cash flow",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "It gives the discount rate and the exit rate behind the value of a building. The value itself is in an open table (the member ativo_valor_contabil of cvm:fii-doc-inf_anual).",
+ "question": "Que taxa de desconto sustenta o valor patrimonial dos imóveis de cada FII?",
+ "feeds": {"entities": ["fund", "document"], "relations": [{"subject": "fund", "relation": "issued", "object": "document"}]},
+ "value": {"score": 2, "reason": "It lets the reader test the value of a quota, but there are only 42 documents in 6 months."},
+ "effort": {"score": 3, "reason": "Each appraiser has its own layout, and 1 report forbids its publication."}
+}

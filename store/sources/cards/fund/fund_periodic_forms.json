@@ -1,0 +1,41 @@
+{
+ "id": "fund_periodic_forms",
+ "name": "Informe diário, perfil mensal e balancete de fundos financeiros",
+ "group": "fund",
+ "covers": ["cvm:fi-doc-inf_diario", "cvm:fi-doc-perfil_mensal", "cvm:fi-doc-balancete"],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the fund or the class",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "486,924 of the 486,924 rows of inf_diario_fi_202611.csv fill CNPJ_FUNDO_CLASSE"
+  }
+ ],
+ "format": ["csv"],
+ "documents": {"count": 486924, "basis": "rows of the daily file of November 2026"},
+ "access": {
+  "status": "open",
+  "note": "Open files under dados.cvm.gov.br/dados, no login: every download of 2026-12-27 answered."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "read",
+  "tables": ["cvm_fi_diario", "cvm_fi_perfil", "cvm_fi_balancete_resumo"],
+  "pointer": "src/pipeline/ingest_fi.py:68, 427 and 633; the balancete is stored as group totals"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/FI/DOC/INF_DIARIO/DADOS/inf_diario_fi_202611.zip",
+   "layout": "CVM: 1 row for each class and day; no row of an index fund",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": false,
+ "reason": "SILO-BZ reads the 3 forms. The daily file has no ETF: see etf_daily_form.",
+ "question": "Quanto entrou e saiu de cada fundo ontem?",
+ "feeds": {"entities": ["fund"], "relations": []},
+ "value": {"score": 1, "reason": "Little is left to gain: SILO-BZ has it."},
+ "effort": {"score": 1, "reason": "Done."}
+}

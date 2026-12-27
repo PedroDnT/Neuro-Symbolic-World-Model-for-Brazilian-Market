@@ -1,0 +1,91 @@
+{
+ "id": "fre_minor_securities",
+ "name": "FRE: títulos conversíveis e titulares de dívida",
+ "group": "company",
+ "covers": [
+  "fre:capital_social_titulo_conversivel",
+  "fre:titular_valor_mobiliario"
+ ],
+ "facts": [
+  {
+   "fact": "share_capital",
+   "quote": "Bônus de Subscrição",
+   "column": "Titulo_Conversivel_Acao",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "outstanding_amount",
+   "quote": "10667",
+   "column": "Quantidade_Pessoa_Fisica",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "308 of 308 rows of the 2026 file"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": 333,
+  "basis": "fre_tables.json: rows of the files of 2026 (reference form), not documents"
+ },
+ "access": {
+  "status": "open",
+  "note": "Open file under dados.cvm.gov.br/dados/, no login, 1 download was enough. The licence page (ODbL) was seen only in a search index and not read."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Looked in docs/reference/DATA_INVENTORY.md, docs/reference/CIA_DATA_MAP.md section 2, docs/waves/specs/F4.md (\"The other 29 FRE tables\" are out of scope) and src/store: no table"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "layout": "Open table: number of holders by type of security",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "layout": "Open table of 25 rows, some say only that there is none",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "Number of holders of each type of debt, and 25 rows on convertible securities.",
+ "question": "Quantas pessoas físicas têm debêntures da companhia?",
+ "feeds": {
+  "entities": [
+   "company",
+   "debenture"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "issued",
+    "object": "debenture"
+   }
+  ]
+ },
+ "value": {
+  "score": 1,
+  "reason": "Rare use, 308 and 25 rows."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "Open tables."
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "id": "public_offers",
+ "name": "Ofertas públicas de distribuição",
+ "group": "company",
+ "covers": [
+  "cvm:oferta-distrib",
+  "ipe:documentos_de_oferta_de_distribuicao_publica/anuncio_de_encerramento_de_distribuicao_publica",
+  "ipe:documentos_de_oferta_de_distribuicao_publica/anuncio_de_inicio_de_distribuicao_publica",
+  "ipe:documentos_de_oferta_de_distribuicao_publica/aviso_ao_mercado",
+  "ipe:documentos_de_oferta_de_distribuicao_publica/comunicacao_de_modificacao_de_oferta"
+ ],
+ "facts": [
+  {
+   "fact": "offer",
+   "quote": "Oferta Encerrada",
+   "column": "Status_Requerimento",
+   "url": "https://dados.cvm.gov.br/dados/OFERTA/DISTRIB/DADOS/oferta_distribuicao.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "underwriter",
+   "quote": "COORDENADOR PLENO",
+   "column": "Grupo_Coordenador",
+   "url": "https://dados.cvm.gov.br/dados/OFERTA/DISTRIB/DADOS/oferta_distribuicao.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the issuer",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "15,768 of 15,768 rows of oferta_resolucao_160.csv"
+  },
+  {
+   "key": "cnpj",
+   "of": "the coordinator",
+   "printed": true,
+   "fill_rate": 0.9994,
+   "basis": "15,759 of 15,768 rows"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "674 of 674 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "csv",
+  "pdf"
+ ],
+ "documents": {
+  "count": 15768,
+  "basis": "Rows of oferta_resolucao_160.csv on 2026-12-27"
+ },
+ "access": {
+  "status": "open",
+  "note": "Open file under dados.cvm.gov.br/dados/, no login, 1 download was enough. The licence page (ODbL) was seen only in a search index and not read."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "read",
+  "tables": [
+   "cvm_oferta_distrib_160",
+   "cvm_oferta_distrib_400"
+  ],
+  "pointer": "src/store/migrations/81_cvm_oferta_distrib.sql:6"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/OFERTA/DISTRIB/DADOS/oferta_distribuicao.zip",
+   "layout": "Open table: size, coordinator, use of proceeds, investors by type",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": false,
+ "reason": "SILO-BZ reads this table. The notices of start and end in the register repeat it: size, coordinator and investors by type. They were not opened: 1 site refused (HTTP 403) and 1 file was gone (HTTP 404). The restricted offers of ICVM 476 are in the same file and SILO-BZ left them out by decision.",
+ "question": "Quem coordenou a oferta, de que valor, e quem comprou?",
+ "feeds": {
+  "entities": [
+   "issuer",
+   "debenture",
+   "document"
+  ],
+  "relations": [
+   {
+    "subject": "issuer",
+    "relation": "issued",
+    "object": "debenture"
+   }
+  ]
+ },
+ "value": {
+  "score": 1,
+  "reason": "Rule for a table that is read: the value of what is still left to gain. Only the old restricted offers (ICVM 476) are left, without a key in most rows."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "Already read."
+ }
+}

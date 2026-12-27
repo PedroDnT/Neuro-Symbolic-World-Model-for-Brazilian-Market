@@ -1,0 +1,93 @@
+{
+ "id": "aneel_fines",
+ "name": "ANEEL: autos de infração",
+ "group": "other",
+ "covers": [
+  "other:sector_regulators"
+ ],
+ "facts": [
+  {
+   "fact": "lawsuit",
+   "quote": "15075127,53",
+   "column": "VlrPenalidade",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/4d690c9d-8158-4b04-ae44-7d3de8616271/resource/f221158a-93a3-423f-b794-4312b6985a24/download/auto-infracao.csv",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "lawsuit",
+   "quote": "Indicadores de Continuidade",
+   "column": "NomNaturezaFiscalizacao",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/4d690c9d-8158-4b04-ae44-7d3de8616271/resource/f221158a-93a3-423f-b794-4312b6985a24/download/auto-infracao.csv",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "lawsuit",
+   "quote": "Decisão anterior mantida",
+   "column": "DscDecisaoCompletaDiretoria",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/4d690c9d-8158-4b04-ae44-7d3de8616271/resource/f221158a-93a3-423f-b794-4312b6985a24/download/auto-infracao.csv",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the punished agent",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "1,639 of 1,639 rows"
+  }
+ ],
+ "format": [
+  "csv",
+  "xml"
+ ],
+ "documents": {
+  "count": 1639,
+  "basis": "rows of the file of 2026-12-14, from 2018-06-08 to 2026-12-07; 1,100 different CNPJ"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login and no key. The files are renewed often."
+ },
+ "terms": {
+  "read": true,
+  "quote": "Open Data Commons Open Database License (ODbL)",
+  "url": "https://dadosabertos.aneel.gov.br/api/3/action/package_show?id=auto-de-infracao"
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Not found: searched docs/reference/DATA_INVENTORY.md, docs/planning/OPEN_ITEMS.md:857-868, src/ and docs/reference/research/ of SILO-BZ"
+ },
+ "opened": [
+  {
+   "url": "https://dadosabertos.aneel.gov.br/dataset/4d690c9d-8158-4b04-ae44-7d3de8616271/resource/f221158a-93a3-423f-b794-4312b6985a24/download/auto-infracao.csv",
+   "layout": "1 row for each notice: agent, CNPJ, fine, and the decisions of 2 instances",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "An open table with the CNPJ in all rows and the state of the appeal.",
+ "question": "Quais distribuidoras acumulam multas da ANEEL, e por qual motivo?",
+ "feeds": {
+  "entities": [
+   "company",
+   "lawsuit"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "sued_in",
+    "object": "lawsuit"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "Fines by company with the decision of each instance; small against the size of a listed company."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "1 small open file with the CNPJ in each row."
+ }
+}

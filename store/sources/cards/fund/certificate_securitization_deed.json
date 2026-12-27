@@ -1,0 +1,124 @@
+{
+ "id": "certificate_securitization_deed",
+ "name": "Termo de securitização de CRI e CRA e aditamentos",
+ "group": "fund",
+ "covers": ["fnet:termo_de_securitizacao", "fnet:aditamento_de_termo_de_securitizacao"],
+ "facts": [
+  {
+   "fact": "covenant_limit",
+   "quote": "31.12.2025 Dívida Líquida / EBITDA menor ou igual a 3,50x",
+   "page": 60,
+   "url": "https://ecoagro.agr.br/public/storage/Arquivo/1745453967CRA%20160%20Uby%20-%20Termo%20de%20Securitiza%C3%A7%C3%A3o%20(22.04.2025)%20v.assinatura.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "covenant_limit",
+   "quote": "deverá corresponder a, no mínimo, 135% (cento e trinta e cinco por cento)",
+   "page": 13,
+   "url": "https://www.canalsecuritizadora.com.br/uploads/emissoes_documentos/4237/CRIEMB_3.PDF",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "guarantee",
+   "quote": "Significa a garantia fidejussória na forma de aval",
+   "page": 5,
+   "url": "https://ecoagro.agr.br/public/storage/Arquivo/1745453967CRA%20160%20Uby%20-%20Termo%20de%20Securitiza%C3%A7%C3%A3o%20(22.04.2025)%20v.assinatura.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "trustee",
+   "quote": "PENTÁGONO S.A. DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS",
+   "page": 2,
+   "url": "https://www.azimutbrasil.com.br/wp-content/uploads/2023/09/CRI-Raia-Drogasil-III_Termo-de-Securitizacao_v.-assinada4766960.1.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "use_of_proceeds",
+   "quote": "decorrentes do pagamento de aluguéis de unidades de negócios",
+   "page": 27,
+   "url": "https://www.azimutbrasil.com.br/wp-content/uploads/2023/09/CRI-Raia-Drogasil-III_Termo-de-Securitizacao_v.-assinada4766960.1.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "debt_terms",
+   "quote": "sobretaxa de 4,00% (quatro por cento) ao ano para os CRI da Primeira Série",
+   "page": 4,
+   "url": "https://www.canalsecuritizadora.com.br/uploads/emissoes_documentos/6457/CRI%20Lotus%20_%202o%20Adit%20TS%20_%20v.signoff%20_%2029012026_001_40578v2-Assinado.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "debtor",
+   "quote": "“Devedora”: significa a RAIA DROGASIL S.A.",
+   "page": 10,
+   "url": "https://www.azimutbrasil.com.br/wp-content/uploads/2023/09/CRI-Raia-Drogasil-III_Termo-de-Securitizacao_v.-assinada4766960.1.pdf",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the securitizer and the debtor",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "4 of the 4 documents that were opened"
+  },
+  {
+   "key": "isin",
+   "of": "the certificate",
+   "printed": true,
+   "fill_rate": 0.5,
+   "basis": "2 of the 4 documents; the other 2 print only the issue and the series"
+  }
+ ],
+ "format": ["pdf"],
+ "documents": {
+  "count": 4192,
+  "basis": "evidence file of 2026-12-27: 3,074 CRI and 1,118 CRA in the category Termo de Securitização, all dates; the amendments were not counted"
+ },
+ "access": {
+  "status": "open",
+  "note": "Files of Fundos.NET. Its server refuses programs (HTTP 403 on 2026-12-27, see fnet_types.json), so no request was made to it; the 4 files come from the sites of the securitizers and of a distributor, which publish the deed of each issue."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "planned",
+  "tables": [],
+  "pointer": "docs/planning/FILING_SOURCE_GRAPH.md:30 (gate 2, original acts); the investigator of the portfolio report reads this category on demand and stores no fact (src/portfolio/investigator/sources.py)"
+ },
+ "opened": [
+  {
+   "url": "https://ecoagro.agr.br/public/storage/Arquivo/1745453967CRA%20160%20Uby%20-%20Termo%20de%20Securitiza%C3%A7%C3%A3o%20(22.04.2025)%20v.assinatura.pdf",
+   "layout": "Ecoagro, CRA of an agrochemical company: 144 pages, table of the ratio by year",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://www.canalsecuritizadora.com.br/uploads/emissoes_documentos/4237/CRIEMB_3.PDF",
+   "layout": "Canal, CRI of a builder: 139 pages, minimum coverage of the receivables",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://www.azimutbrasil.com.br/wp-content/uploads/2023/09/CRI-Raia-Drogasil-III_Termo-de-Securitizacao_v.-assinada4766960.1.pdf",
+   "layout": "True, CRI of a listed company: 197 pages, 3 series",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://www.canalsecuritizadora.com.br/uploads/emissoes_documentos/6457/CRI%20Lotus%20_%202o%20Adit%20TS%20_%20v.signoff%20_%2029012026_001_40578v2-Assinado.pdf",
+   "layout": "Canal: second amendment with the new rate, 219 pages with the whole deed again",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "Covenants, guarantees, debtor, rate and use of proceeds of a certificate are only here. The sites of the securitizers give the files without the server that refuses.",
+ "question": "Que CRI e CRA têm covenant de dívida líquida/EBITDA, com que limite, e que fundos os têm?",
+ "feeds": {
+  "entities": ["certificate", "issuer", "company", "trustee", "covenant", "guarantee"],
+  "relations": [
+   {"subject": "issuer", "relation": "issued", "object": "certificate"},
+   {"subject": "certificate", "relation": "has_covenant", "object": "covenant"},
+   {"subject": "certificate", "relation": "guaranteed_by", "object": "guarantee"},
+   {"subject": "trustee", "relation": "represents_holders_of", "object": "certificate"}
+  ]
+ },
+ "value": {"score": 3, "reason": "The covenant of the debtor, often a company with no public accounts, and no table has it."},
+ "effort": {"score": 3, "reason": "140 to 220 pages, 1 layout for each law firm, and amendments that change the first text."}
+}

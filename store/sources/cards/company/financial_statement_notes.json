@@ -1,0 +1,148 @@
+{
+ "id": "financial_statement_notes",
+ "name": "Notas explicativas e demonstrações completas (PDF)",
+ "group": "company",
+ "covers": [
+  "ipe:dados_economico_financeiros/demonstracoes_financeiras_anuais_completas",
+  "ipe:dados_economico_financeiros/demonstracoes_financeiras_intermediarias"
+ ],
+ "facts": [
+  {
+   "fact": "covenant_limit",
+   "quote": "Dívida líquida/EBITDA: <= 4,5",
+   "page": 77,
+   "url": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=156081",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "covenant_level",
+   "quote": "<= 4,5 2,8 2,8 2,8 2,8",
+   "page": 77,
+   "url": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=156081",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "guarantor",
+   "quote": "A Companhia é garantidora nos seguintes empréstimos e financiamentos",
+   "page": 77,
+   "url": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=156081",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "covenant_limit",
+   "quote": "A dívida não deve ser superior a 4,5x o LAJIDA (EBITDA) ajustado",
+   "page": 51,
+   "url": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155313",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "covenant_status",
+   "quote": "A Companhia cumpriu esses covenants em 31 de dezembro de 2025 e 2024",
+   "page": 51,
+   "url": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155313",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "covenant_status",
+   "quote": "consentimento prévio (waiver) que permite à emissora extrapolar esse índice até o limite de 3,5x",
+   "page": 33,
+   "url": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155203",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "annual_report",
+   "quote": "Notas explicativas às demonstrações contábeis individuais e consolidadas",
+   "page": 77,
+   "url": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=156081",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the notes",
+   "printed": true,
+   "fill_rate": null,
+   "basis": "Not counted in the text; the filing has it"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 0.997,
+   "basis": "1,644 of 1,649 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 1635,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event",
+   "cia_filing"
+  ],
+  "pointer": "docs/reference/CIA_DATA_MAP.md:35: the open tables are read, the PDF is only a link (cia_filing.link_doc, cia_event.link_download)"
+ },
+ "opened": [
+  {
+   "url": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=156081",
+   "layout": "Equatorial: a table of limit and level by loan and bank, page of the file of notes; text layer",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155313",
+   "layout": "Vale: 2 limits in prose and the sentence that they were met; text layer",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155203",
+   "layout": "Cosan: limit and waiver in a foot note; text layer",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "The numbers of the statements are read from the open tables; the notes are not. They hold the covenants of bank loans, which no trustee reports. Some companies print no limit.",
+ "question": "Quais empréstimos bancários têm covenant, qual o nível medido e quem garante?",
+ "feeds": {
+  "entities": [
+   "company",
+   "covenant",
+   "guarantee",
+   "document"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "has_covenant",
+    "object": "covenant"
+   },
+   {
+    "subject": "company",
+    "relation": "guaranteed_by",
+    "object": "company"
+   }
+  ]
+ },
+ "value": {
+  "score": 3,
+  "reason": "Covenants of loans, guarantees and maturities change a credit decision and are in no open table."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "Long documents, 1 layout for each company, tables that lose their lines in the text layer."
+ }
+}

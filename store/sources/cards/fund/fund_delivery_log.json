@@ -1,0 +1,58 @@
+{
+ "id": "fund_delivery_log",
+ "name": "Entrega de documentos de fundos",
+ "group": "fund",
+ "covers": ["cvm:fi-doc-entrega"],
+ "facts": [
+  {
+   "fact": "restatement",
+   "quote": "Reapresentação",
+   "column": "fi_entrega_documento_202611.csv: Tipo_Apresentacao",
+   "url": "https://dados.cvm.gov.br/dados/FI/DOC/ENTREGA/DADOS/fi_entrega_documento_202611.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the fund or the class",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "109,751 of the 109,751 rows of fi_entrega_documento_202611.csv fill CNPJ_Fundo_Classe"
+  }
+ ],
+ "format": ["csv"],
+ "documents": {
+  "count": 109751,
+  "basis": "rows of the member fi_entrega_documento_202611.csv (November 2026); the member of the daily form has 1,721,782 more"
+ },
+ "access": {
+  "status": "open",
+  "note": "Open files under dados.cvm.gov.br/dados, no login: every download of 2026-12-27 answered."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "no reference to FI/DOC/ENTREGA in src/; docs/reference/research/quantilica_sources_and_efficiency.md:34 names fi-entrega as something that another project has"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/FI/DOC/ENTREGA/DADOS/fi_entrega_documento_202611.zip",
+   "layout": "CVM: 2 tables, documents and daily forms, with the time of delivery and the type of presentation",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "SILO-BZ knows restatements and delays only for the funds of Fundos.NET. This table has them for the financial funds too: 20,892 of the 109,751 rows are a new presentation.",
+ "question": "Quais fundos entregam atrasado ou reapresentam a carteira e o balancete com mais frequência?",
+ "feeds": {
+  "entities": ["fund", "document"],
+  "relations": [
+   {"subject": "fund", "relation": "issued", "object": "document"},
+   {"subject": "document", "relation": "restates", "object": "document"}
+  ]
+ },
+ "value": {"score": 2, "reason": "A sign of weak control of a fund; it is an open table."},
+ "effort": {"score": 1, "reason": "Open CSV with a CNPJ in every row and a document id."}
+}

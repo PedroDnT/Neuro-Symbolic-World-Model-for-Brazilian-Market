@@ -1,0 +1,42 @@
+{
+ "id": "securitizer_corporate_acts",
+ "name": "Atos societários e políticas da securitizadora",
+ "group": "fund",
+ "covers": [
+  "fnet:acordo_de_acionista",
+  "fnet:ata_da_reuniao_do_conselho_de_administracao",
+  "fnet:ata_de_reuniao_da_diretoria",
+  "fnet:estatuto_social",
+  "fnet:formulario_cadastral",
+  "fnet:formulario_de_referencia",
+  "fnet:politica_de_negociacao_de_valores_mobiliarios",
+  "fnet:politicas_de_governanca_corporativa"
+ ],
+ "facts": [],
+ "keys": [{"key": "cnpj", "of": "the securitizer", "printed": false, "fill_rate": null, "basis": "not opened"}],
+ "format": ["pdf"],
+ "documents": {
+  "count": null,
+  "basis": "category of the certificate page with no document in the fund register in 6 months (fnet_types.json); the types inside it are not known"
+ },
+ "access": {
+  "status": "blocked",
+  "note": "Files of Fundos.NET. Its server refuses programs (HTTP 403 on 2026-12-27, see fnet_types.json), so no request was made to it; the counts of the certificate page are not known."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "searched src/ and docs/: the acts of listed companies come from the IPE register, not from this page"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: by the names, acts of the securitizer as a company and not of a certificate. The holder of a CRI depends on the separate estate, not on the securitizer.",
+ "question": "Quem controla cada securitizadora?",
+ "feeds": {
+  "entities": ["issuer", "company", "document"],
+  "relations": [{"subject": "company", "relation": "controls", "object": "issuer"}]
+ },
+ "value": {"score": 1, "reason": "It says little about the certificates."},
+ "effort": {"score": 3, "reason": "Not known, on a server that refuses programs."}
+}

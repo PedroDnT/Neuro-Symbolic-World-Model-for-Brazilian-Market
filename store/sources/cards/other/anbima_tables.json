@@ -1,0 +1,74 @@
+{
+ "id": "anbima_tables",
+ "name": "ANBIMA: características, agenda e taxas de debêntures, CRI e CRA, classes de fundos e feriados",
+ "group": "other",
+ "covers": [
+  "other:anbima"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "asset_code",
+   "of": "the security",
+   "printed": true,
+   "fill_rate": null,
+   "basis": "docs/ideation/2026-12-27-unread-sources-evidence.md: the table anbima_debenture has the columns codigo and isin; no fill rate was counted"
+  }
+ ],
+ "format": [
+  "html"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "Not counted here"
+ },
+ "access": {
+  "status": "open",
+  "note": "The pages open without login, and the terms forbid automated access to everybody without a permission. The permission of SILO-BZ does not cover this repository."
+ },
+ "terms": {
+  "read": true,
+  "quote": "Neste portal ou aplicativo é terminantemente proibida a utilização de aplicativos spider ou de mineração de dados, de qualquer tipo ou espécie",
+  "url": "https://www.anbima.com.br/pt_br/termos-de-uso.htm"
+ },
+ "silo": {
+  "status": "read",
+  "tables": [
+   "anbima_debenture",
+   "anbima_debenture_event",
+   "anbima_debenture_indicative",
+   "anbima_cri_cra",
+   "anbima_cri_cra_event",
+   "anbima_cri_cra_indicative",
+   "anbima_class_monthly",
+   "anbima_holiday"
+  ],
+  "pointer": "docs/adr/0004-debenture-market-data-sources.md:12-19: collected under a written permission of ANBIMA for SILO-BZ, for collection and storage and not for redistribution"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "SILO-BZ already reads it. This repository must not collect it.",
+ "question": "Qual é a taxa indicativa e a agenda de pagamentos de cada debênture?",
+ "feeds": {
+  "entities": [
+   "debenture",
+   "certificate",
+   "fund"
+  ],
+  "relations": [
+   {
+    "subject": "issuer",
+    "relation": "issued",
+    "object": "debenture"
+   }
+  ]
+ },
+ "value": {
+  "score": 1,
+  "reason": "What is left to gain: little, SILO-BZ has the tables. The documents are in the card anbima_documents."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "It needs the written permission."
+ }
+}

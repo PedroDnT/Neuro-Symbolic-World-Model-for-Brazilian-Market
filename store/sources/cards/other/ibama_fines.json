@@ -1,0 +1,66 @@
+{
+ "id": "ibama_fines",
+ "name": "Ibama: autos de infração ambiental",
+ "group": "other",
+ "covers": [
+  "other:sector_regulators"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the punished company",
+   "printed": true,
+   "fill_rate": null,
+   "basis": "not checked"
+  }
+ ],
+ "format": [
+  "csv",
+  "json",
+  "xml"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "Not counted"
+ },
+ "access": {
+  "status": "blocked",
+  "note": "dadosabertos.ibama.gov.br answered 403 with a notice that the open data moved to dados.gov.br; the new address was not tried."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Not found: searched docs/reference/DATA_INVENTORY.md, docs/planning/OPEN_ITEMS.md:857-868, src/ and docs/reference/research/ of SILO-BZ"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: the old host refused and points to a new one. The data set page was seen in a search index, updated on 2026-12-25.",
+ "question": "Quais emissores têm multas ambientais altas?",
+ "feeds": {
+  "entities": [
+   "company",
+   "lawsuit"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "sued_in",
+    "object": "lawsuit"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "Environmental fines and embargoes weigh on mining, farming and power issuers."
+ },
+ "effort": {
+  "score": 2,
+  "reason": "Open files, but rows of persons have to be dropped and 1 notice can be there more than once."
+ }
+}

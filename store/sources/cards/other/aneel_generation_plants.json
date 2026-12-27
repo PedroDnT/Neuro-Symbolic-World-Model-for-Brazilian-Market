@@ -1,0 +1,92 @@
+{
+ "id": "aneel_generation_plants",
+ "name": "ANEEL: usinas, potência e prazo da outorga (SIGA)",
+ "group": "other",
+ "covers": [
+  "other:sector_regulators"
+ ],
+ "facts": [
+  {
+   "fact": "concession_term",
+   "quote": "2030-07-07",
+   "column": "DatFimVigencia",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/6d90b77c-c5f5-4d81-bdec-7bc619494bb9/resource/11ec447d-698d-4ab8-977f-b424d5deee6a/download/siga-empreendimentos-geracao.csv",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "operating_metric",
+   "quote": "1400,00",
+   "column": "MdaPotenciaOutorgadaKw",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/6d90b77c-c5f5-4d81-bdec-7bc619494bb9/resource/11ec447d-698d-4ab8-977f-b424d5deee6a/download/siga-empreendimentos-geracao.csv",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "shareholder",
+   "quote": "100% para ANGLOGOLD ASHANTI CORREGO DO SITIO MINERACAO S.A. (APE)",
+   "column": "DscPropriRegimePariticipacao",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/6d90b77c-c5f5-4d81-bdec-7bc619494bb9/resource/11ec447d-698d-4ab8-977f-b424d5deee6a/download/siga-empreendimentos-geracao.csv",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the owner of the plant",
+   "printed": false,
+   "fill_rate": 0.0,
+   "basis": "not printed: the owner is a name with the stake, in 1 text"
+  }
+ ],
+ "format": [
+  "csv",
+  "xml"
+ ],
+ "documents": {
+  "count": 24767,
+  "basis": "rows (plants) of the file of 2026-12-01"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login and no key. The files are renewed often."
+ },
+ "terms": {
+  "read": true,
+  "quote": "Open Data Commons Open Database License (ODbL)",
+  "url": "https://dadosabertos.aneel.gov.br/api/3/action/package_show?id=siga-sistema-de-informacoes-de-geracao-da-aneel"
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Not found: searched docs/reference/DATA_INVENTORY.md, docs/planning/OPEN_ITEMS.md:857-868, src/ and docs/reference/research/ of SILO-BZ"
+ },
+ "opened": [
+  {
+   "url": "https://dadosabertos.aneel.gov.br/dataset/6d90b77c-c5f5-4d81-bdec-7bc619494bb9/resource/11ec447d-698d-4ab8-977f-b424d5deee6a/download/siga-empreendimentos-geracao.csv",
+   "layout": "1 row for each plant: phase, fuel, power, start and end of the grant, owners",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "The end date of each concession, by plant and owner.",
+ "question": "Quais concessões de geração vencem antes da dívida do emissor?",
+ "feeds": {
+  "entities": [
+   "company"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "controls",
+    "object": "company"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "The end of the concession and the power of each plant are the base of a valuation."
+ },
+ "effort": {
+  "score": 2,
+  "reason": "Open file, but the owner is only a name; the link to a CNPJ goes through the ownership file of ANEEL."
+ }
+}

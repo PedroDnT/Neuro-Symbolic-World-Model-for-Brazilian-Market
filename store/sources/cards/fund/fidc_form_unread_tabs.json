@@ -1,0 +1,56 @@
+{
+ "id": "fidc_form_unread_tabs",
+ "name": "Informe mensal de FIDC: tabelas III, V, VII, IX, X_1 e X_5",
+ "group": "fund",
+ "covers": ["cvm:fidc-doc-inf_mensal"],
+ "facts": [
+  {
+   "fact": "collateral",
+   "quote": "18025726.67",
+   "column": "inf_mensal_fidc_tab_VII_202611.csv: TAB_VII_D_2_VL_RECOMPRA",
+   "url": "https://dados.cvm.gov.br/dados/FIDC/DOC/INF_MENSAL/DADOS/inf_mensal_fidc_202611.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "market_price",
+   "quote": "18.99",
+   "column": "inf_mensal_fidc_tab_IX_202611.csv: TAB_IX_A1_1_2_COMPRA_MEDIA",
+   "url": "https://dados.cvm.gov.br/dados/FIDC/DOC/INF_MENSAL/DADOS/inf_mensal_fidc_202611.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the class of the FIDC",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "4,613 of the 4,613 rows of inf_mensal_fidc_tab_VII_202611.csv fill CNPJ_FUNDO_CLASSE"
+  }
+ ],
+ "format": ["csv"],
+ "documents": {"count": 4613, "basis": "classes in November 2026 (rows of tables III, V, VII and IX)"},
+ "access": {
+  "status": "open",
+  "note": "Open files under dados.cvm.gov.br/dados, no login: every download of 2026-12-27 answered."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "registered_only",
+  "tables": ["cvm_fidc_mensal"],
+  "pointer": "PARTIAL: the archive is downloaded and other members are read; these are not. docs/reference/DATA_INVENTORY.md:285-293"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/FIDC/DOC/INF_MENSAL/DADOS/inf_mensal_fidc_202611.zip",
+   "layout": "CVM: 18 members; opened III, V, VII, IX, X_1, X_1_1 and X_5",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "Table VII has the credits that the assignor bought back or replaced, table IX the discount rate paid for them, table X_5 the liquidity. Repurchases can hide delinquency. 2,167 of the 4,613 classes have a value in table VII.",
+ "question": "Em que FIDC a recompra pelo cedente esconde a inadimplência?",
+ "feeds": {"entities": ["fund", "issuer"], "relations": []},
+ "value": {"score": 2, "reason": "Repurchases and discount rates are early signs of stress; it is an open table."},
+ "effort": {"score": 1, "reason": "Members of an archive that is downloaded already, with the same key."}
+}

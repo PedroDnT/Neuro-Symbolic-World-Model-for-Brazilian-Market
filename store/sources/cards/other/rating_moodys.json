@@ -1,0 +1,66 @@
+{
+ "id": "rating_moodys",
+ "name": "Moody's e Moody's Local Brasil",
+ "group": "other",
+ "covers": [
+  "other:rating_agencies"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the rated issuer",
+   "printed": false,
+   "fill_rate": null,
+   "basis": "not checked: no rating page was opened"
+  }
+ ],
+ "format": [
+  "html",
+  "pdf"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "Not counted: no rating page was opened"
+ },
+ "access": {
+  "status": "blocked",
+  "note": "The terms page of www.moodys.com answered. moodyslocal.com.br refused with 403, so its own terms were not read on the live page (only in a search index, see docs/ideation/2026-12-27-unread-sources-evidence.md)."
+ },
+ "terms": {
+  "read": true,
+  "quote": "you may not use scraping tools or other computer automation to copy or extract any Materials contained on this Site for any purpose.",
+  "url": "https://www.moodys.com/web/en/us/legal/terms-of-use.html"
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Not found: searched docs/reference/DATA_INVENTORY.md, docs/planning/OPEN_ITEMS.md:857-868, src/ and docs/reference/research/ of SILO-BZ"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: the terms forbid it. Take the grade, the agency and the date from the documents of the issuer and of the trustee (20-F, trustee report), not from the site of the agency.",
+ "question": "Que nota a Moody's deu a cada emissor e emissão, e quando mudou?",
+ "feeds": {
+  "entities": [
+   "issuer",
+   "rating",
+   "rating_agency"
+  ],
+  "relations": [
+   {
+    "subject": "issuer",
+    "relation": "has_rating",
+    "object": "rating"
+   }
+  ]
+ },
+ "value": {
+  "score": 3,
+  "reason": "A rating changes a price, and no open table has the history."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "The terms forbid automated collection, and the Brazilian site refused a plain client."
+ }
+}

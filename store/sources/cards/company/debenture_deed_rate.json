@@ -1,0 +1,100 @@
+{
+ "id": "debenture_deed_rate",
+ "name": "Escritura de debêntures: taxa e indexador",
+ "group": "company",
+ "covers": [
+  "ipe:escrituras_e_aditamentos_de_debentures"
+ ],
+ "facts": [
+  {
+   "fact": "debt_terms",
+   "quote": "(sobretaxa) de 1,00% (um inteiro por cento) ao ano",
+   "page": 11,
+   "url": "https://cimedremedios.com.br/wp-content/uploads/2026/09/Cimed-CO-6a-Debs-Escritura-de-Emissao-2026.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "debt_terms",
+   "quote": "0,75% (setenta e cinco centésimos por cento) ao ano",
+   "page": 12,
+   "url": "https://www.loga.com.br/wp-content/uploads/2026/07/Terceira-Emissao-de-Debentures-Simples-Escritura-de-Emissao.pdf",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the deed",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "2 of the 2 deeds that were opened for this card"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "456 of 456 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 456,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "planned",
+  "tables": [
+   "cia_escritura_debt_terms_extracted",
+   "cia_escritura_debt_terms_run"
+  ],
+  "pointer": "docs/planning/OPEN_ITEMS.md:956: code shipped, the first run is of the owner; the tables were not queried"
+ },
+ "opened": [
+  {
+   "url": "https://cimedremedios.com.br/wp-content/uploads/2026/09/Cimed-CO-6a-Debs-Escritura-de-Emissao-2026.pdf",
+   "layout": "Rate over DI in clause 3.18; text layer",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://www.loga.com.br/wp-content/uploads/2026/07/Terceira-Emissao-de-Debentures-Simples-Escritura-de-Emissao.pdf",
+   "layout": "Spread that changes after 6 months; text layer",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": false,
+ "reason": "SILO-BZ has the code and the table; its first run waits for the owner (docs/planning/OPEN_ITEMS.md, item 28).",
+ "question": "Qual é o indexador e a taxa de cada debênture?",
+ "feeds": {
+  "entities": [
+   "issuer",
+   "debenture"
+  ],
+  "relations": [
+   {
+    "subject": "issuer",
+    "relation": "issued",
+    "object": "debenture"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "The rate is known for most issues from other tables; this fills the gaps."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "The reader exists."
+ }
+}

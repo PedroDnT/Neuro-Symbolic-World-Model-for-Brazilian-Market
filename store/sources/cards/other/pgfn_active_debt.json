@@ -1,0 +1,61 @@
+{
+ "id": "pgfn_active_debt",
+ "name": "PGFN: dívida ativa da União e do FGTS",
+ "group": "other",
+ "covers": [
+  "other:sector_regulators"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the debtor",
+   "printed": true,
+   "fill_rate": null,
+   "basis": "src/parsers/pgfn.py:24-26: the column CPF_CNPJ is required; no fill rate was counted"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": 26,
+  "basis": "quarterly folders on dadosabertos.pgfn.gov.br, from 2020 to the 3rd quarter of 2026"
+ },
+ "access": {
+  "status": "open",
+  "note": "The index of the folders answered a plain client."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "read",
+  "tables": [
+   "pgfn_group_arrears",
+   "pgfn_archive_editions"
+  ],
+  "pointer": "src/pipeline/ingest_pgfn.py:21 and src/store/migrations/98_credit_entity_pgfn.sql:30-58: totals by CNPJ root of a watch list, not all debtors"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "SILO-BZ already reads it for a list of companies.",
+ "question": "Quanto cada grupo deve à União?",
+ "feeds": {
+  "entities": [
+   "company",
+   "lawsuit"
+  ],
+  "relations": []
+ },
+ "value": {
+  "score": 2,
+  "reason": "What is left to gain: the debtors outside the watch list, such as assignors and debtors of funds."
+ },
+ "effort": {
+  "score": 2,
+  "reason": "Large files in many parts."
+ }
+}

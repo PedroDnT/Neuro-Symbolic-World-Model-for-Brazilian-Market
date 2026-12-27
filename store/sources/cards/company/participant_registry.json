@@ -1,0 +1,115 @@
+{
+ "id": "participant_registry",
+ "name": "Cadastro geral da CVM e cadastros de participantes",
+ "group": "company",
+ "covers": [
+  "cvm:cadastro",
+  "cvm:agente_fiduc-cad",
+  "cvm:auditor-cad",
+  "cvm:coord_oferta-cad",
+  "cvm:intermed-cad",
+  "cvm:consultor_vlmob-cad",
+  "cvm:cia_estrang-cad",
+  "cvm:emissor_cepac-cad"
+ ],
+ "facts": [
+  {
+   "fact": "trustee",
+   "quote": "AGENTES FIDUCIÁRIOS",
+   "column": "Tipo_Registro",
+   "url": "https://dados.cvm.gov.br/dados/CADASTRO/DADOS/registro_cadastro.csv",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "auditor",
+   "quote": "AUDITORES INDEPENDENTES",
+   "column": "Tipo_Registro",
+   "url": "https://dados.cvm.gov.br/dados/CADASTRO/DADOS/registro_cadastro.csv",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "underwriter",
+   "quote": "EM FUNCIONAMENTO NORMAL",
+   "column": "SIT",
+   "url": "https://dados.cvm.gov.br/dados/COORD_OFERTA/CAD/DADOS/cad_coord_oferta.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the participant",
+   "printed": true,
+   "fill_rate": 0.7092,
+   "basis": "155,779 of 219,645 rows, 99,546 distinct CNPJ (1 CNPJ can have more than 1 role); the rows with none are all of persons, for whom the file has no document"
+  },
+  {
+   "key": "cvm_code",
+   "of": "the participant",
+   "printed": true,
+   "fill_rate": 0.9907,
+   "basis": "Rows of the general registry with Codigo_CVM"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": 219645,
+  "basis": "Rows of registro_cadastro.csv on 2026-12-27"
+ },
+ "access": {
+  "status": "open",
+  "note": "Open file under dados.cvm.gov.br/dados/, no login, 1 download was enough. The licence page (ODbL) was seen only in a search index and not read."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Looked in docs/reference/DATA_INVENTORY.md, src/fetchers/cvm_config.py, docs/waves/specs/ and src/store: no table; docs/reference/research/quantilica_sources_and_efficiency.md:34 names some of the lists as an idea"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/CADASTRO/DADOS/registro_cadastro.csv",
+   "layout": "1 open table with 73 types of participant: type, CNPJ, CVM code, state and dates",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://dados.cvm.gov.br/dados/COORD_OFERTA/CAD/DADOS/cad_coord_oferta.zip",
+   "layout": "Open table of 127 offer coordinators, with the equity",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "CVM published the general registry on 2026-12-21. It gives the CNPJ, the CVM code and the state of trustees, auditors, coordinators, custodians, managers and rating agencies in 1 file. All CNPJ of the lists of trustees, auditors, coordinators, foreign companies and CEPAC issuers are in it, and 1,759 of 1,762 of the intermediaries. The list of coordinators and that of intermediaries add the equity. It has names of persons: load only legal entities.",
+ "question": "Este CNPJ é registrado na CVM como o quê, desde quando, e está ativo?",
+ "feeds": {
+  "entities": [
+   "trustee",
+   "auditor",
+   "company",
+   "fund_manager",
+   "administrator",
+   "rating_agency"
+  ],
+  "relations": [
+   {
+    "subject": "auditor",
+    "relation": "audits",
+    "object": "company"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "The dictionary of roles and keys that the ontology needs."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "1 open table."
+ }
+}

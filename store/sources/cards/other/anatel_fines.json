@@ -1,0 +1,92 @@
+{
+ "id": "anatel_fines",
+ "name": "Anatel: multas constituídas",
+ "group": "other",
+ "covers": [
+  "other:sector_regulators"
+ ],
+ "facts": [
+  {
+   "fact": "lawsuit",
+   "quote": "R$27.221.989,74",
+   "column": "VR_SALDO_DEVEDOR_ATUALIZADO",
+   "url": "https://www.anatel.gov.br/dadosabertos/paineis_de_dados/arrecadacao/arrecadacao.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "lawsuit",
+   "quote": "Devedor",
+   "column": "NO_SITUACAO_PAGAMENTO",
+   "url": "https://www.anatel.gov.br/dadosabertos/paineis_de_dados/arrecadacao/arrecadacao.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "lawsuit",
+   "quote": "Multas Constituídas",
+   "column": "DESC_INDICADOR_PAI",
+   "url": "https://www.anatel.gov.br/dadosabertos/paineis_de_dados/arrecadacao/arrecadacao.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the punished company",
+   "printed": true,
+   "fill_rate": 0.76,
+   "basis": "52,146 of the 68,612 rows of the file have 14 digits; the others are masked or empty"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": 68612,
+  "basis": "rows of multas_constituidas.csv in the file of the day; 20,206 different CNPJ"
+ },
+ "access": {
+  "status": "open",
+  "note": "1 ZIP without login."
+ },
+ "terms": {
+  "read": true,
+  "quote": "disponibilizados sob licença aberta que permita sua livre utilização, consumo ou cruzamento, limitando-se a creditar a autoria ou a fonte",
+  "url": "https://www.gov.br/anatel/pt-br/dados/dados-abertos"
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Not found: searched docs/reference/DATA_INVENTORY.md, docs/planning/OPEN_ITEMS.md:857-868, src/ and docs/reference/research/ of SILO-BZ"
+ },
+ "opened": [
+  {
+   "url": "https://www.anatel.gov.br/dadosabertos/paineis_de_dados/arrecadacao/arrecadacao.zip",
+   "layout": "ZIP with 6 CSV files; the fines have 1 row for each fine",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "An open table with the original value, the paid value and the updated balance of each fine.",
+ "question": "Quanto cada operadora ainda deve em multas da Anatel?",
+ "feeds": {
+  "entities": [
+   "company",
+   "lawsuit"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "sued_in",
+    "object": "lawsuit"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "The updated balance of the fines of the telecom groups, with the date of the active debt; the notes of the companies give only totals."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "1 open file with 63 columns."
+ }
+}

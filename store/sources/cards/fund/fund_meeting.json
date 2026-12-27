@@ -1,0 +1,74 @@
+{
+ "id": "fund_meeting",
+ "name": "Assembleia de cotistas",
+ "group": "fund",
+ "covers": ["fnet:assembleia/age", "fnet:assembleia/ago", "fnet:assembleia/ago_e"],
+ "facts": [
+  {
+   "fact": "meeting_decision",
+   "quote": "Subordinação mínima de 25% (vinte e cinco por cento), representada por Cotas Subordinadas Mezanino e Cotas Subordinadas Subordinada Júnior",
+   "page": 2,
+   "url": "https://hemeradtvm.com.br/wp-content/uploads/2025/03/2025-03-28_FIDC-CASHME-I_AGE-SUPLEMENTOS-SR-1-SR-2-E-MZ-1-VL.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "meeting_decision",
+   "quote": "A alteração do Índice de Subordinação Mínimo",
+   "page": 2,
+   "url": "https://site-idsf-files.s3.amazonaws.com/Documents/3460126112025%20-%20SINAI%20-%20ASSEMBLEIA.pdf?versionId=4mIrcf6MUwwMRv1INXASsBdLuddClsn4",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "fund_terms",
+   "quote": "a qual deverá ter o percentual de 10% (dez por cento)",
+   "page": 2,
+   "url": "https://site-idsf-files.s3.amazonaws.com/Documents/3460126112025%20-%20SINAI%20-%20ASSEMBLEIA.pdf?versionId=4mIrcf6MUwwMRv1INXASsBdLuddClsn4",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {"key": "cnpj", "of": "the fund", "printed": true, "fill_rate": 1.0, "basis": "2 of the 2 minutes that were opened"}
+ ],
+ "format": ["pdf"],
+ "documents": {
+  "count": 8499,
+  "basis": "fnet_types.json: documents of these 3 types: notices, proposals and minutes, delivered from 2026-06-01 to 2026-11-30"
+ },
+ "access": {
+  "status": "open",
+  "note": "Files of Fundos.NET. Its server refuses programs (HTTP 403 on 2026-12-27, see fnet_types.json), so no request was made to it; the 2 files come from the sites of the administrators."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "planned",
+  "tables": ["fnet_document"],
+  "pointer": "docs/planning/FILING_SOURCE_GRAPH.md:30-31 plans the signed assembly minutes and the extraction of decisions; src/pipeline/filing_event_proposals.py checks the quotes of proposed decisions in local files. The outcomes that it knows are of certificates (early maturity, reserve), not a change of subordination, and no table holds a decision"
+ },
+ "opened": [
+  {
+   "url": "https://hemeradtvm.com.br/wp-content/uploads/2025/03/2025-03-28_FIDC-CASHME-I_AGE-SUPLEMENTOS-SR-1-SR-2-E-MZ-1-VL.pdf",
+   "layout": "Administrator Hemera: minutes with the new text of the clauses and of the supplements, 14 pages",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://site-idsf-files.s3.amazonaws.com/Documents/3460126112025%20-%20SINAI%20-%20ASSEMBLEIA.pdf?versionId=4mIrcf6MUwwMRv1INXASsBdLuddClsn4",
+   "layout": "Administrator ID: minutes of 3 pages, items a to d",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "The minutes say when a limit changes and who approved it: in the 2 minutes the subordination minimum changed. By the results of a search index they also record waivers of an evaluation event; that was not opened.",
+ "question": "Que FIDC reduziram a subordinação mínima ou perdoaram um evento de avaliação neste ano?",
+ "feeds": {
+  "entities": ["fund", "covenant", "document", "administrator"],
+  "relations": [
+   {"subject": "fund", "relation": "has_covenant", "object": "covenant"},
+   {"subject": "document", "relation": "restates", "object": "document"}
+  ]
+ },
+ "value": {"score": 3, "reason": "A lower limit or a waiver is a credit event, and no open table has it."},
+ "effort": {
+  "score": 3,
+  "reason": "Many layouts, the annual meetings have little content, and the names of persons must be left out."
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "id": "corporate_lawsuit_notice",
+ "name": "Comunicação sobre demandas societárias",
+ "group": "company",
+ "covers": [
+  "ipe:comunicacao_sobre_demandas_societarias"
+ ],
+ "facts": [
+  {
+   "fact": "lawsuit",
+   "quote": "Número do Procedimento: CAM 312/25",
+   "page": 1,
+   "url": "https://filemanager-cdn.mziq.com/published/046e3a67-965a-4246-ac46-a0ca4760b186/2c1399d7-7464-400a-a275-30ba1a46844a",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "lawsuit",
+   "quote": "R$ 10 milhões",
+   "page": 1,
+   "url": "https://filemanager-cdn.mziq.com/published/046e3a67-965a-4246-ac46-a0ca4760b186/2c1399d7-7464-400a-a275-30ba1a46844a",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "lawsuit",
+   "quote": "demanda é de R$ 100.000,00",
+   "page": 1,
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/52c5b4c2-56d1-439b-98f3-0fe16b8f13ce/866ebf09-64eb-d677-a4f2-8bbc546f3971?origin=1",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company, in the notice",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "2 of the 2 notices that were opened"
+  },
+  {
+   "key": "process_number",
+   "of": "the arbitration",
+   "printed": true,
+   "fill_rate": 0.5,
+   "basis": "1 of the 2 notices prints the number of the arbitration chamber"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "35 of 35 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 35,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+ },
+ "opened": [
+  {
+   "url": "https://filemanager-cdn.mziq.com/published/046e3a67-965a-4246-ac46-a0ca4760b186/2c1399d7-7464-400a-a275-30ba1a46844a",
+   "layout": "Table with number, parties, value, facts and requests; text layer",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/52c5b4c2-56d1-439b-98f3-0fe16b8f13ce/866ebf09-64eb-d677-a4f2-8bbc546f3971?origin=1",
+   "layout": "Letters a) to e) in prose; text layer; it names private persons as parties",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "Arbitration is secret, so this notice is the only public source of the disputes of shareholders. The parties can be private persons: store the role and not the name.",
+ "question": "Quais companhias respondem a arbitragem de acionistas, e de que valor?",
+ "feeds": {
+  "entities": [
+   "company",
+   "lawsuit"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "sued_in",
+    "object": "lawsuit"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "Rare but unique: 35 documents of 13 companies in 2026."
+ },
+ "effort": {
+  "score": 2,
+  "reason": "Annex I gives the items, and there are few documents."
+ }
+}

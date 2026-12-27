@@ -1,0 +1,60 @@
+{
+ "id": "querido_diario",
+ "name": "Querido Diário: diários oficiais dos municípios",
+ "group": "other",
+ "covers": [
+  "other:official_gazettes"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "a company that the text names",
+   "printed": true,
+   "fill_rate": null,
+   "basis": "not checked"
+  }
+ ],
+ "format": [
+  "json",
+  "txt",
+  "pdf"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "Not counted"
+ },
+ "access": {
+  "status": "open",
+  "note": "The API answered with a server error (520) and the old address with a TLS error: no refusal. The page of the terms is filled by a script and was read only in a search index, where it says that the acts can be used by anybody for any legal purpose."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Not found: searched docs/reference/DATA_INVENTORY.md, docs/planning/OPEN_ITEMS.md:857-868, src/ and docs/reference/research/ of SILO-BZ"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: the API was down.",
+ "question": "Que prefeituras contrataram ou multaram o emissor?",
+ "feeds": {
+  "entities": [
+   "company",
+   "document"
+  ],
+  "relations": []
+ },
+ "value": {
+  "score": 1,
+  "reason": "Contracts of cities; few issuers."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "Free text of many cities; no field for a company."
+ }
+}

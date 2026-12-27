@@ -1,0 +1,27 @@
+{
+ "id": "fund_distribution_notice",
+ "name": "Aviso de rendimentos e amortizações",
+ "group": "fund",
+ "covers": ["fnet:aviso_aos_cotistas_estruturado/rendimentos_e_amortizacoes"],
+ "facts": [],
+ "keys": [{"key": "cnpj", "of": "the fund", "printed": true, "fill_rate": null, "basis": "not counted here"}],
+ "format": ["xml"],
+ "documents": {"count": 2861, "basis": "fnet_types.json: documents of this type, delivered from 2026-06-01 to 2026-11-30"},
+ "access": {
+  "status": "open",
+  "note": "Files of Fundos.NET. Its server refuses programs (HTTP 403 on 2026-12-27, see fnet_types.json), so no request was made to it; SILO-BZ reads the documents."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "read",
+  "tables": ["fnet_distribution", "fnet_distribution_body"],
+  "pointer": "src/pipeline/fnet_distribution.py:67"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "SILO-BZ reads it since December 2026 (migration 107).",
+ "question": "Quanto cada FII pagou por cota neste mês?",
+ "feeds": {"entities": ["fund", "share"], "relations": []},
+ "value": {"score": 1, "reason": "Little is left to gain: SILO-BZ has it."},
+ "effort": {"score": 1, "reason": "Done."}
+}

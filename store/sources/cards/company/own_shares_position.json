@@ -1,0 +1,73 @@
+{
+ "id": "own_shares_position",
+ "name": "Posição individual: companhia, controladas e coligadas",
+ "group": "company",
+ "covers": [
+  "ipe:valores_mobiliarios_negociados_e_detidos_art_11_da_instr_cvm_no_358/posicao_individual_cia_controladas_e_coligadas"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cvm_code",
+   "of": "the company, in the register row",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "All rows of the register of 2026 have it"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 0.9962,
+   "basis": "3,106 of 3,118 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 3096,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "blocked",
+  "note": "Only on the document server of CVM, which refused us in earlier work. No request was made."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: the index of the open VLMO file of 2026 has 5,000 rows and all are of the type \"Posição Consolidada\", so this type may not be in the plan F3 of SILO-BZ. The name says that it holds the trades of the company and its subsidiaries in its own securities.",
+ "question": "A companhia está recomprando as próprias ações, e a que preço?",
+ "feeds": {
+  "entities": [
+   "company",
+   "share"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "holds",
+    "object": "share"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "The real pace of a buyback, month by month."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "The access is blocked for us and no layout is known."
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "report": "019836IPE300420260159102270-20_1",
+ "trustee": "Pentágono",
+ "is_annual_report": true,
+ "note": null,
+ "instruments": [
+  {
+   "asset_code": "NC002301D8E",
+   "isin": null,
+   "issue": "4",
+   "series": "1",
+   "page": 2,
+   "quote": "1ª SÉRIE CÓDIGO DO ATIVO NC002301D8E"
+  },
+  {
+   "asset_code": "NC002301D8F",
+   "isin": null,
+   "issue": "4",
+   "series": "2",
+   "page": 2,
+   "quote": "2ª SÉRIE CÓDIGO DO ATIVO NC002301D8F"
+  }
+ ],
+ "covenant_tests": [
+  {
+   "asset_code": "NC002301D8E",
+   "state": "no_covenant",
+   "metric": null,
+   "metric_as_written": null,
+   "comparator": null,
+   "limit_value": null,
+   "level": null,
+   "level_unit": null,
+   "period_end": null,
+   "result_as_printed": null,
+   "index_owner": null,
+   "breach_condition": null,
+   "page": 5,
+   "quote": "Gestaodivida@pentagonotrustee.com.br Não aplicável. 7. GARANTIAS DO ATIVO"
+  },
+  {
+   "asset_code": "NC002301D8F",
+   "state": "no_covenant",
+   "metric": null,
+   "metric_as_written": null,
+   "comparator": null,
+   "limit_value": null,
+   "level": null,
+   "level_unit": null,
+   "period_end": null,
+   "result_as_printed": null,
+   "index_owner": null,
+   "breach_condition": null,
+   "page": 5,
+   "quote": "Gestaodivida@pentagonotrustee.com.br Não aplicável. 7. GARANTIAS DO ATIVO"
+  }
+ ],
+ "rating_claims": [
+  {
+   "asset_code": "NC002301D8E",
+   "state": "no_rating",
+   "agency": null,
+   "grade": null,
+   "rating_date": null,
+   "page": 2,
+   "quote": "CLASSIFICAÇÃO DE RISCO (RATING) VIGENTE DA EMISSÃO* N/A"
+  },
+  {
+   "asset_code": "NC002301D8F",
+   "state": "no_rating",
+   "agency": null,
+   "grade": null,
+   "rating_date": null,
+   "page": 3,
+   "quote": "CLASSIFICAÇÃO DE RISCO (RATING) VIGENTE DA EMISSÃO* N/A"
+  }
+ ]
+}

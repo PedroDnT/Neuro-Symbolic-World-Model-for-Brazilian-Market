@@ -1,0 +1,64 @@
+{
+ "id": "state_court_lists",
+ "name": "Tribunais estaduais: listas de recuperação judicial e falência",
+ "group": "other",
+ "covers": [
+  "other:courts"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "process_number",
+   "of": "the case",
+   "printed": true,
+   "fill_rate": null,
+   "basis": "not checked; SILO-BZ notes that the list of JUCEMG has none"
+  }
+ ],
+ "format": [
+  "html"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "Not counted. docs/planning/OPEN_ITEMS.md:902-905: 840 companies in the list of JUCEMG, 1 of the 4 lists"
+ },
+ "access": {
+  "status": "blocked",
+  "note": "SILO-BZ measured: TJPR answers 405, the robots file of TJMT forbids the page, the certificate of TJRJ is not complete. None was asked here."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "docs/planning/OPEN_ITEMS.md:902-905: measured on 2026-10-13 and not collected"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: known from the measure of SILO-BZ.",
+ "question": "Que empresas do estado estão em recuperação ou falência?",
+ "feeds": {
+  "entities": [
+   "company",
+   "lawsuit"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "sued_in",
+    "object": "lawsuit"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "It fills gaps of the judicial publications."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "1 site for each state, and 3 of the 4 do not answer."
+ }
+}

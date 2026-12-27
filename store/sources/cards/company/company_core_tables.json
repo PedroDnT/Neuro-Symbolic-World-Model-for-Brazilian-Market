@@ -1,0 +1,83 @@
+{
+ "id": "company_core_tables",
+ "name": "Cadastro, DFP, ITR, FCA (código de negociação) e registro IPE",
+ "group": "company",
+ "covers": [
+  "cvm:cia_aberta-cad",
+  "cvm:cia_aberta-doc-dfp",
+  "cvm:cia_aberta-doc-itr",
+  "cvm:cia_aberta-doc-fca",
+  "cvm:cia_aberta-doc-ipe"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cvm_code",
+   "of": "the company",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "45,035 of 45,035 rows of the IPE file of 2026"
+  },
+  {
+   "key": "cnpj",
+   "of": "the company, in the IPE file",
+   "printed": true,
+   "fill_rate": 0.9988,
+   "basis": "44,981 of 45,035 rows; 54 have a CNPJ of zeros (issuers abroad)"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "Not counted for the 5 sets together"
+ },
+ "access": {
+  "status": "open",
+  "note": "Open file under dados.cvm.gov.br/dados/, no login, 1 download was enough. The licence page (ODbL) was seen only in a search index and not read."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "read",
+  "tables": [
+   "cia_company",
+   "cia_account",
+   "cia_filing",
+   "cia_share_count",
+   "cia_ticker",
+   "cia_event"
+  ],
+  "pointer": "docs/reference/CIA_DATA_MAP.md:47: table of the ingest"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "SILO-BZ reads these tables. Two parts of the same files stay unread: the opinions of the auditors (card audit_opinion) and the other tables of the FCA (card registration_form).",
+ "question": "Quais os números, o setor e o código de negociação da companhia?",
+ "feeds": {
+  "entities": [
+   "company",
+   "share",
+   "document"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "issued",
+    "object": "share"
+   }
+  ]
+ },
+ "value": {
+  "score": 1,
+  "reason": "Rule for a table that is read: the value of what is still left to gain. The unread parts have their own cards (audit_opinion, registration_form)."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "Already read."
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "id": "fund_regulation",
+ "name": "Regulamento de fundo",
+ "group": "fund",
+ "covers": [
+  "fnet:regulamento",
+  "fnet:anexo_ao_regulamento",
+  "fnet:atos_de_deliberacao_do_administrador/instrumento_particular_de_alteracao_do_regulamento"
+ ],
+ "facts": [
+  {
+   "fact": "fund_terms",
+   "quote": "O Índice de Subordinação Sênior será considerado enquadrado sempre que corresponder a, no mínimo, 35% (trinta e cinco por cento)",
+   "page": 34,
+   "url": "https://www.cataliseinvestimentos.com/wp-content/uploads/pdfs/gestao/directcon_fundo_de_investimento_em_direitos_creditorios_de_responsabilidade_limitada.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "covenant_limit",
+   "quote": "A Classe poderá adquirir Direitos Creditórios de um mesmo Devedor ou Grupo Econômico até o limite de 20% (vinte por cento) do Patrimônio Líquido",
+   "page": 40,
+   "url": "https://www.cataliseinvestimentos.com/wp-content/uploads/pdfs/gestao/directcon_fundo_de_investimento_em_direitos_creditorios_de_responsabilidade_limitada.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "evaluation_event",
+   "quote": "rebaixamento da classificação de risco das Cotas Sênior em circulação a qualquer tempo, em 3 (três) níveis abaixo da classificação de risco originalmente atribuída",
+   "page": 48,
+   "url": "https://www.cataliseinvestimentos.com/wp-content/uploads/pdfs/gestao/directcon_fundo_de_investimento_em_direitos_creditorios_de_responsabilidade_limitada.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "fund_terms",
+   "quote": "Até R$°150.000.000,00 0,18% a.a.",
+   "page": 35,
+   "url": "https://www.cataliseinvestimentos.com/wp-content/uploads/pdfs/gestao/directcon_fundo_de_investimento_em_direitos_creditorios_de_responsabilidade_limitada.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "fund_terms",
+   "quote": "representar o percentual mínimo de 30% (trinta por cento)",
+   "page": 42,
+   "url": "https://www.intra.com.br/wp-content/uploads/regul_intra_fidc.pdf",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the fund",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "2 of the 2 regulations that were opened"
+  },
+  {
+   "key": "cnpj",
+   "of": "the administrator",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "2 of the 2 regulations that were opened"
+  }
+ ],
+ "format": ["pdf"],
+ "documents": {
+  "count": 6678,
+  "basis": "fnet_types.json: documents of these 3 types; many are a new version of the same regulation, delivered from 2026-06-01 to 2026-11-30"
+ },
+ "access": {
+  "status": "open",
+  "note": "Files of Fundos.NET. Its server refuses programs (HTTP 403 on 2026-12-27, see fnet_types.json), so no request was made to it; the 2 files come from the sites of the managers. The open table cvm:fi-doc-eventual also gives links on web.cvm.gov.br, which were not followed. 1 more manager refused (HTTP 403)."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "planned",
+  "tables": ["fnet_document"],
+  "pointer": "docs/planning/COMPETITIVE_GAPS.md:586-588 and OPEN_ITEMS.md:279: item B10, document text, with the subordination minimum and the rating grade; src/store/analytical/46_api_fidc_subordination_tracker.sql:221 leaves cushion_vs_min_bps NULL for lack of it"
+ },
+ "opened": [
+  {
+   "url": "https://www.cataliseinvestimentos.com/wp-content/uploads/pdfs/gestao/directcon_fundo_de_investimento_em_direitos_creditorios_de_responsabilidade_limitada.pdf",
+   "layout": "Manager Catálise, administrator Daycoval: 58 pages, numbered clauses, text layer",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://www.intra.com.br/wp-content/uploads/regul_intra_fidc.pdf",
+   "layout": "Intrabank, administrator Oliveira Trust: 74 pages, limits in a table by level of subordination, text layer",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "The subordination minimum, the concentration limits, the eligibility criteria and the events of early settlement are only here: no column of the open FIDC form has them.",
+ "question": "Que FIDC estão perto da subordinação mínima do próprio regulamento?",
+ "feeds": {
+  "entities": ["fund", "covenant", "administrator", "fund_manager"],
+  "relations": [
+   {"subject": "fund", "relation": "has_covenant", "object": "covenant"},
+   {"subject": "administrator", "relation": "manages", "object": "fund"},
+   {"subject": "fund_manager", "relation": "manages", "object": "fund"}
+  ]
+ },
+ "value": {
+  "score": 3,
+  "reason": "It gives the limit, SILO-BZ has the level: together they show the cushion, which 2 other products offer (docs/planning/COMPETITIVE_GAPS.md:163)."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "Text layer, but each law firm has its own layout, 50 to 75 pages, more than 1 definition of the index, and new versions."
+ }
+}

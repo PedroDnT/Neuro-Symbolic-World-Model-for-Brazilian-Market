@@ -1,0 +1,137 @@
+{
+ "id": "fre_governance_plan",
+ "name": "FRE: acionistas, remuneração por órgão, partes relacionadas e administradores",
+ "group": "company",
+ "covers": [
+  "fre:posicao_acionaria",
+  "fre:remuneracao_total_orgao",
+  "fre:transacao_parte_relacionada",
+  "fre:administrador_membro_conselho_fiscal"
+ ],
+ "facts": [
+  {
+   "fact": "shareholder",
+   "quote": "BNDES Participações - BNDESPAR",
+   "column": "Acionista",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "related_party_transaction",
+   "quote": "16698665610.28",
+   "column": "Montante_Envolvido",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "management_pay",
+   "quote": "Diretoria Estatutária",
+   "column": "Orgao_Administracao",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "administrator",
+   "quote": "Conselho Fiscal",
+   "column": "Orgao_Administracao",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "31,761 of 31,761 rows of the 2026 file"
+  },
+  {
+   "key": "cnpj",
+   "of": "the shareholder that is a legal entity",
+   "printed": true,
+   "fill_rate": 0.1757,
+   "basis": "5,580 of 31,761 rows have a full CNPJ of the shareholder; 9,970 have a CPF, 302 only zeros and 15,909 nothing (rows of the holders behind a holder)"
+  },
+  {
+   "key": "cnpj",
+   "of": "the related party",
+   "printed": false,
+   "fill_rate": 0.0,
+   "basis": "0 of 10,318 rows: Documento_Parte_Relacionada is empty in all of them"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": 56725,
+  "basis": "fre_tables.json: rows of the files of 2026 (reference form), not documents"
+ },
+ "access": {
+  "status": "open",
+  "note": "Open file under dados.cvm.gov.br/dados/, no login, 1 download was enough. The licence page (ODbL) was seen only in a search index and not read."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "planned",
+  "tables": [],
+  "pointer": "docs/waves/specs/F4.md: 4 tables in migration 106, not built in the commit of the list"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "layout": "Open table, 31,761 rows",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "layout": "Open table; Saldo_Existente mixes 2 number formats (\"0,00\" and \"7.320.617.073,76\") with the point decimals of Montante_Envolvido",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "layout": "Open table",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "layout": "Open table with CPF and birth date",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": false,
+ "reason": "Planned in SILO-BZ (feature F4), with a filter for personal data.",
+ "question": "Quem controla a companhia e quanto ela paga à administração?",
+ "feeds": {
+  "entities": [
+   "company",
+   "share",
+   "person_role"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "holds",
+    "object": "share"
+   },
+   {
+    "subject": "company",
+    "relation": "controls",
+    "object": "company"
+   }
+  ]
+ },
+ "value": {
+  "score": 3,
+  "reason": "Ownership is the main relation of the ontology."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "Open table, but CPF and birth date must be dropped."
+ }
+}

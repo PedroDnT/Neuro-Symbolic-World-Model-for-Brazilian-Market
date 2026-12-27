@@ -1,0 +1,45 @@
+{
+ "report": "018821IPE300420260116793130-68_1",
+ "trustee": "Pentágono",
+ "is_annual_report": true,
+ "note": null,
+ "instruments": [
+  {
+   "asset_code": "MOTVA8",
+   "isin": null,
+   "issue": "18",
+   "series": "1",
+   "page": 2,
+   "quote": "SÉRIE ÚNICA CÓDIGO DO ATIVO MOTVA8"
+  }
+ ],
+ "covenant_tests": [
+  {
+   "asset_code": "MOTVA8",
+   "state": "read",
+   "metric": "net_debt_to_ebitda",
+   "metric_as_written": "Dívida Financeira Líquida/ EBITDA Ajustado",
+   "comparator": "<=",
+   "limit_value": 4.5,
+   "level": 3.1,
+   "level_unit": "times",
+   "period_end": "2025-12-31",
+   "result_as_printed": "Atendido",
+   "index_owner": "not_stated",
+   "breach_condition": "O não atendimento do índice financeiro acima mencionado somente será considerado um Evento de Inadimplemento caso ocorra distribuição de dividendos e/ou pagamento de juros sobre capital próprio, pela Emissora, em valor superior ao do dividendo mínimo obrigatório, previsto no artigo 202 da Lei das Sociedades por Ações, e os juros sobre capital próprio imputados aos dividendos obrigatórios, exceto se a Emissora contratar carta de fiança bancária, conforme previsto na Escritura de Emissão.",
+   "page": 4,
+   "quote": "Dívida Financeira Líquida/ EBITDA Ajustado* N/A N/A N/A Limite<=4,5 Apurado=3,1 Atendido"
+  }
+ ],
+ "rating_claims": [
+  {
+   "asset_code": "MOTVA8",
+   "state": "read",
+   "agency": "Fitch Ratings",
+   "grade": "AAA(bra)",
+   "rating_date": null,
+   "page": 2,
+   "quote": "CLASSIFICAÇÃO DE RISCO (RATING) VIGENTE DA EMISSÃO* AAA(bra) Fitch Ratings"
+  }
+ ]
+}

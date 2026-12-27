@@ -1,0 +1,77 @@
+{
+ "id": "ans_accounts",
+ "name": "ANS: contas trimestrais das operadoras de planos de saúde",
+ "group": "other",
+ "covers": [
+  "other:sector_regulators"
+ ],
+ "facts": [
+  {
+   "fact": "regulatory_accounts",
+   "quote": "136274024,52",
+   "column": "VL_SALDO_FINAL",
+   "url": "https://dadosabertos.ans.gov.br/FTP/PDA/demonstracoes_contabeis/2026/3T2026.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the operator, through the register of ANS",
+   "printed": true,
+   "fill_rate": 0.996,
+   "basis": "the accounts print only the number of ANS; 99.6 % of the 781 numbers of the 3rd quarter of 2026 are in the register, and 1,098 of 1,098 rows of the register have a CNPJ"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": 715567,
+  "basis": "rows of the 3rd quarter of 2026, 781 operators; the folder has files from 2001"
+ },
+ "access": {
+  "status": "open",
+  "note": "Open folder without login. No licence was found on the pages that were read."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Not found: searched docs/reference/DATA_INVENTORY.md, docs/planning/OPEN_ITEMS.md:857-868, src/ and docs/reference/research/ of SILO-BZ"
+ },
+ "opened": [
+  {
+   "url": "https://dadosabertos.ans.gov.br/FTP/PDA/demonstracoes_contabeis/2026/3T2026.zip",
+   "layout": "1 row for each operator and account: opening and closing balance",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://dadosabertos.ans.gov.br/FTP/PDA/operadoras_de_plano_de_saude_ativas/Relatorio_cadop.csv",
+   "layout": "Register of the active operators with the CNPJ",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "Balance and result by account, each quarter, with a sure way to the CNPJ.",
+ "question": "Quais operadoras de saúde estão perdendo margem e capital antes do balanço da holding?",
+ "feeds": {
+  "entities": [
+   "company",
+   "document"
+  ],
+  "relations": []
+ },
+ "value": {
+  "score": 3,
+  "reason": "Quarterly accounts of 781 operators, also of closed ones and of the operators inside listed groups; few of them send accounts to CVM."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "1 CSV for each quarter and 1 register to get the CNPJ. The register has names of representatives and e-mail addresses: do not store them."
+ }
+}

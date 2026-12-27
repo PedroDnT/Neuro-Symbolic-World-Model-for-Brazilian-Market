@@ -1,0 +1,67 @@
+{
+ "id": "bndes_loans",
+ "name": "BNDES: operações de financiamento contratadas (não automáticas)",
+ "group": "other",
+ "covers": [
+  "other:sector_regulators"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the borrower",
+   "printed": true,
+   "fill_rate": null,
+   "basis": "the column cnpj exists in the dictionary seen in a search index; no rate was counted"
+  },
+  {
+   "key": "cnpj",
+   "of": "the financial agent",
+   "printed": true,
+   "fill_rate": null,
+   "basis": "the column exists in the same dictionary"
+  }
+ ],
+ "format": [
+  "csv",
+  "pdf"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "Not counted; the page says 20,271,090 bytes"
+ },
+ "access": {
+  "status": "blocked",
+  "note": "3 connections to dadosabertos.bndes.gov.br were cut before an answer. It can be the network and not a refusal: try it from another network."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "docs/planning/OPEN_ITEMS.md:868 lists \"BNDES financial indicators\", which is not said to be this data set of loans"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: no connection. The columns (rate, grace period, term, type of guarantee, state of the contract, CNPJ) and the licence ODbL were seen only in a search index. Best source to open next.",
+ "question": "Que empréstimos do BNDES cada emissor tem, a que taxa, prazo e garantia?",
+ "feeds": {
+  "entities": [
+   "issuer",
+   "company",
+   "guarantee"
+  ],
+  "relations": []
+ },
+ "value": {
+  "score": 3,
+  "reason": "The loan of a company with rate, term, guarantee and state, by CNPJ: debt terms that the notes give only in total."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "1 CSV with 34 columns, renewed each month, from the page in a search index."
+ }
+}

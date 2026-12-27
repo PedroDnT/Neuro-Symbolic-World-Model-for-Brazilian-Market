@@ -1,0 +1,62 @@
+{
+ "sources": {
+  "fre_cia_aberta_2026.zip": {
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "sha256": "7c9716c9156411b7c43d3be88795cd4574deb32cd27714ef82f0b9948b3023c2"
+  },
+  "dfp_cia_aberta_2025.zip": {
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2025.zip",
+   "sha256": "fd3336caa10657aa00ec32508ca1c87e662aef297f4c68c442abb1337d188a8c"
+  }
+ },
+ "files": {
+  "fre_cia_aberta_participacao_sociedade_2026.csv": {
+   "archive": "fre_cia_aberta_2026.zip",
+   "sha256": "24d9f1312d96aac2a306256e7b3fa509349e90f7116540d592ed92c6d7c29dbc",
+   "table": "company_control",
+   "rows": 6465,
+   "loaded": 5609,
+   "repeated": {
+    "same_as_a_row_before": 17
+   },
+   "refused": {
+    "child: cnpj_zeros": 836,
+    "same_company": 3
+   }
+  },
+  "fre_cia_aberta_auditor_2026.csv": {
+   "archive": "fre_cia_aberta_2026.zip",
+   "sha256": "a6fb9ae5c87fa72df7bef242e086f50aeab94f0343c29ba72a0c2382f3dabb43",
+   "table": "service",
+   "rows": 965,
+   "loaded": 961,
+   "repeated": {
+    "same_as_a_row_before": 2
+   },
+   "refused": {
+    "auditor: cpf": 2
+   }
+  },
+  "dfp_cia_aberta_parecer_2025.csv": {
+   "archive": "dfp_cia_aberta_2025.zip",
+   "sha256": "154973edeab7da617b15ad52953dedc208c5ea9efb7e83ba52e2dc51e654cdbb",
+   "table": "audit_opinion",
+   "rows": 3779,
+   "loaded": 676,
+   "repeated": {
+    "next_part_of_the_same_report": 1022
+   },
+   "refused": {
+    "not_an_auditor_report": 2081
+   }
+  }
+ },
+ "rows": {
+  "company": 5918,
+  "provider": 68,
+  "document": 1332,
+  "company_control": 5609,
+  "service": 961,
+  "audit_opinion": 676
+ }
+}

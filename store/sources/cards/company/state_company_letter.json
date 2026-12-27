@@ -1,0 +1,62 @@
+{
+ "id": "state_company_letter",
+ "name": "Carta anual de governança e de políticas públicas (estatais)",
+ "group": "company",
+ "covers": [
+  "ipe:carta_anual_de_governanca_corporativa/carta_anual_de_governanca_corporativa_art_8o_viii_da_lei_13_303_16",
+  "ipe:carta_anual_de_governanca_corporativa/carta_anual_de_politicas_publicas_art_8o_i_da_lei_13_303_16",
+  "ipe:carta_anual_de_governanca_corporativa/carta_consolidada_de_politicas_publicas_e_governanca_corporativa_decreto_federal_8_945_16"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "17 of 17 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 17,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: seen only in a search index (Sanepar, Eletronuclear). It has the cost of the public policy that a state company carries.",
+ "question": "Quanto a política pública custa a uma estatal listada?",
+ "feeds": {
+  "entities": [
+   "company",
+   "document"
+  ],
+  "relations": []
+ },
+ "value": {
+  "score": 1,
+  "reason": "Rare use, only state companies."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "Reports in prose with a free layout."
+ }
+}

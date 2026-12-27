@@ -1,0 +1,39 @@
+{
+ "id": "certificate_offer_documents",
+ "name": "Documentos de oferta e de registro de CRI e CRA",
+ "group": "fund",
+ "covers": [
+  "fnet:documentos_de_oferta_de_distribuicao_publica",
+  "fnet:informacoes_para_registro_de_oferta_de_cra",
+  "fnet:informacoes_para_registro_de_oferta_de_cri",
+  "fnet:informacoes_para_registro_provisorio_de_oferta_de_cri",
+  "fnet:averbacao_ou_registro_do_termo_de_securitizacao"
+ ],
+ "facts": [],
+ "keys": [{"key": "cnpj", "of": "the securitizer", "printed": false, "fill_rate": null, "basis": "not opened"}],
+ "format": ["pdf"],
+ "documents": {
+  "count": null,
+  "basis": "category of the certificate page with no document in the fund register in 6 months (fnet_types.json); the types inside it are not known"
+ },
+ "access": {
+  "status": "blocked",
+  "note": "Files of Fundos.NET. Its server refuses programs (HTTP 403 on 2026-12-27, see fnet_types.json), so no request was made to it; the counts of the certificate page are not known."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "no table; the investigator of the portfolio report reads the category of the offer on demand and stores no fact (src/portfolio/investigator/sources.py)"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: by the names, the prospectus and the registration papers of an issue. The deed has the same terms, and cvm_oferta_distrib_160 has the numbers of the offer.",
+ "question": "Quem coordenou a oferta de um CRA, e com que lastro?",
+ "feeds": {
+  "entities": ["certificate", "issuer", "document"],
+  "relations": [{"subject": "issuer", "relation": "issued", "object": "certificate"}]
+ },
+ "value": {"score": 1, "reason": "The deed of the same issue has the terms."},
+ "effort": {"score": 3, "reason": "Long PDF on a server that refuses programs."}
+}

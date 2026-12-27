@@ -1,0 +1,33 @@
+{
+ "id": "fund_registry",
+ "name": "Cadastro de fundos",
+ "group": "fund",
+ "covers": ["cvm:fi-cad"],
+ "facts": [],
+ "keys": [{"key": "cnpj", "of": "the fund or the class", "printed": true, "fill_rate": null, "basis": "not counted here"}],
+ "format": ["csv"],
+ "documents": {"count": null, "basis": "not counted"},
+ "access": {
+  "status": "open",
+  "note": "Open files under dados.cvm.gov.br/dados, no login: every download of 2026-12-27 answered. This file was not opened: SILO-BZ reads it."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "read",
+  "tables": ["cvm_fund_registry", "cvm_fi_cad_hist"],
+  "pointer": "src/pipeline/ingest_misc.py:159 and ingest_fi.py:716; the 3 level tables cvm_registro_ were stopped on 2026-10-18 (docs/reference/DATA_INVENTORY.md:512)"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "SILO-BZ reads it: names, state, administrator, manager and fees.",
+ "question": "Quem administra e quem gere cada fundo?",
+ "feeds": {
+  "entities": ["fund", "administrator", "fund_manager"],
+  "relations": [
+   {"subject": "administrator", "relation": "manages", "object": "fund"},
+   {"subject": "fund_manager", "relation": "manages", "object": "fund"}
+  ]
+ },
+ "value": {"score": 1, "reason": "Little is left to gain: SILO-BZ has it."},
+ "effort": {"score": 1, "reason": "Done."}
+}

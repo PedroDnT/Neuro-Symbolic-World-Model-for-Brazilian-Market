@@ -1,0 +1,57 @@
+{
+ "id": "b3_agro_derivatives",
+ "name": "B3: contratos em aberto de derivativos agrícolas",
+ "group": "other",
+ "covers": [
+  "other:b3"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "ticker",
+   "of": "the contract",
+   "printed": true,
+   "fill_rate": null,
+   "basis": "not checked: no file was opened"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "Not counted"
+ },
+ "access": {
+  "status": "blocked",
+  "note": "The page of the terms on www.b3.com.br refused a plain client with 403, so the terms were not read. No file was asked for."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "docs/reference/research/quantilica_sources_and_efficiency.md:45: named as a source that is not read; b3_futures_settlement has only DI1, DOL and WDO (docs/reference/DATA_INVENTORY.md:147)"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: known only from the note of SILO-BZ.",
+ "question": "Como muda a posição em boi, milho e café antes da safra?",
+ "feeds": {
+  "entities": [
+   "share"
+  ],
+  "relations": []
+ },
+ "value": {
+  "score": 1,
+  "reason": "Only for commodity research."
+ },
+ "effort": {
+  "score": 2,
+  "reason": "The note says that B3 keeps it for 5 business days, so it must be collected daily."
+ }
+}

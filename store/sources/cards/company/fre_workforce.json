@@ -1,0 +1,93 @@
+{
+ "id": "fre_workforce",
+ "name": "FRE: empregados e administradores por região, gênero, raça, idade e PCD",
+ "group": "company",
+ "covers": [
+  "fre:administrador_pcd",
+  "fre:administrador_declaracao_genero",
+  "fre:administrador_declaracao_raca",
+  "fre:empregado_pcd",
+  "fre:empregado_local_declaracao_genero",
+  "fre:empregado_local_declaracao_raca",
+  "fre:empregado_local_faixa_etaria",
+  "fre:empregado_posicao_declaracao_genero",
+  "fre:empregado_posicao_declaracao_raca",
+  "fre:empregado_posicao_faixa_etaria",
+  "fre:empregado_posicao_local"
+ ],
+ "facts": [
+  {
+   "fact": "operating_metric",
+   "quote": "36165",
+   "column": "Quantidade_Sudeste",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "sustainability_metric",
+   "quote": "Conselho de Administração - Efetivos",
+   "column": "Orgao_Administracao",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "998 of 998 rows of the 2026 file"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": 23976,
+  "basis": "fre_tables.json: rows of the files of 2026 (reference form), not documents"
+ },
+ "access": {
+  "status": "open",
+  "note": "Open file under dados.cvm.gov.br/dados/, no login, 1 download was enough. The licence page (ODbL) was seen only in a search index and not read."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Looked in docs/reference/DATA_INVENTORY.md, docs/reference/CIA_DATA_MAP.md section 2, docs/waves/specs/F4.md (\"The other 29 FRE tables\" are out of scope) and src/store: no table"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "layout": "Open table: headcount by region and level",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "layout": "Open table: counts by body",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "The headcount of about 500 companies by region and level, in counts with no personal data.",
+ "question": "Quantos empregados a companhia tem, onde, e como mudou?",
+ "feeds": {
+  "entities": [
+   "company"
+  ],
+  "relations": []
+ },
+ "value": {
+  "score": 1,
+  "reason": "Context for a sector study; rare use in credit."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "Open tables with a fixed layout."
+ }
+}

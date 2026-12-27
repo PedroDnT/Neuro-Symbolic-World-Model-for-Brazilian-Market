@@ -1,0 +1,99 @@
+{
+ "id": "registration_form",
+ "name": "Formulário cadastral (FCA): auditor, escriturador, situação do emissor e país de negociação",
+ "group": "company",
+ "covers": [
+  "cvm:cia_aberta-doc-fca"
+ ],
+ "facts": [
+  {
+   "fact": "insolvency",
+   "quote": "Em Recuperação Judicial ou Equivalente",
+   "column": "Situacao_Emissor",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "auditor",
+   "quote": "2027-01-02",
+   "column": "Data_Fim_Atuacao_Auditor",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "683 of 683 rows of the general table of 2026"
+  },
+  {
+   "key": "cnpj",
+   "of": "the auditor",
+   "printed": true,
+   "fill_rate": 0.9981,
+   "basis": "1,068 of 1,070 rows; the other 2 have a CPF"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": 683,
+  "basis": "Companies in the general table of fca_cia_aberta_2026.zip"
+ },
+ "access": {
+  "status": "open",
+  "note": "Open file under dados.cvm.gov.br/dados/, no login, 1 download was enough. The licence page (ODbL) was seen only in a search index and not read."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_ticker"
+  ],
+  "pointer": "src/fetchers/cvm_config.py:532: only the member valor_mobiliario is read; cia_ticker does not hold the other 9 tables (the check has no status for an unread part of a file that is read)"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+   "layout": "Open table: 1 row for each company, with the state of the issuer and its date",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+   "layout": "Open table: past and present auditors with start and end",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "The auditor with start and end dates, the bookkeeper of the shares and the state of the issuer with its date (28 companies in judicial recovery). SILO-BZ takes 1 of the 10 tables of this file.",
+ "question": "Quem é o escriturador e o auditor, e desde quando o emissor está em recuperação?",
+ "feeds": {
+  "entities": [
+   "company",
+   "auditor"
+  ],
+  "relations": [
+   {
+    "subject": "auditor",
+    "relation": "audits",
+    "object": "company"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "Relations of the ontology and a date for the distress of an issuer."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "Tables of a file that SILO-BZ already downloads."
+ }
+}

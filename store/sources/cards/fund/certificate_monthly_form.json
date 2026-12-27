@@ -1,0 +1,91 @@
+{
+ "id": "certificate_monthly_form",
+ "name": "Informe mensal de CRI, CRA e outros títulos: séries, fluxo e devedores",
+ "group": "fund",
+ "covers": ["cvm:securit-doc-inf_mensal_cri", "cvm:securit-doc-inf_mensal_cra", "cvm:securit-doc-inf_mensal_ots"],
+ "facts": [
+  {
+   "fact": "rating",
+   "quote": "B-",
+   "column": "inf_mensal_cri_classe_2026.csv: Classificacao_Risco_Atual",
+   "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "covenant_limit",
+   "quote": "0.6400000000",
+   "column": "inf_mensal_cri_classe_2026.csv: Indice_Subordinacao_Minimo",
+   "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "debt_terms",
+   "quote": "IPCA + 9%",
+   "column": "inf_mensal_cri_classe_2026.csv: Taxa_Juros",
+   "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "payment_event",
+   "quote": "516077.62",
+   "column": "inf_mensal_cri_classe_2026.csv: Amortizacoes",
+   "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "asset_code",
+   "of": "the series",
+   "printed": true,
+   "fill_rate": 0.999,
+   "basis": "48,139 of the 48,173 rows of inf_mensal_cri_classe_2026.csv fill Codigo_CETIP"
+  },
+  {
+   "key": "isin",
+   "of": "the series",
+   "printed": true,
+   "fill_rate": 0.999,
+   "basis": "48,107 of the 48,173 rows of inf_mensal_cri_classe_2026.csv fill Codigo_ISIN"
+  },
+  {
+   "key": "cnpj",
+   "of": "the assignor or the debtor (the column can hold a CPF)",
+   "printed": true,
+   "fill_rate": 0.737,
+   "basis": "28,912 of the 39,233 rows of inf_mensal_cri_cedente_devedor_2026.csv fill CNPJ"
+  }
+ ],
+ "format": ["csv"],
+ "documents": {"count": 48173, "basis": "rows of the member classe of CRI in 2026"},
+ "access": {
+  "status": "open",
+  "note": "Open files under dados.cvm.gov.br/dados, no login: every download of 2026-12-27 answered."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "read",
+  "tables": ["cvm_securit_serie", "cvm_securit_fluxo", "credit_entity_graph"],
+  "pointer": "src/pipeline/ingest_securit.py:119 and 160, ingest_credit_entities.py; the balance table cvm_securit_mensal was stopped (docs/reference/DATA_INVENTORY.md:515)"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
+   "layout": "CVM: 9 members; classe and cedente_devedor were opened",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": false,
+ "reason": "SILO-BZ reads the series with rate, state, rating and subordination minimum, the cash flow and the debtors. The other members are in certificate_form_unread_tables.",
+ "question": "Que séries de CRI estão inadimplentes, e quem é o devedor?",
+ "feeds": {
+  "entities": ["certificate", "issuer", "company", "rating", "covenant"],
+  "relations": [
+   {"subject": "issuer", "relation": "issued", "object": "certificate"},
+   {"subject": "certificate", "relation": "has_rating", "object": "rating"},
+   {"subject": "certificate", "relation": "has_covenant", "object": "covenant"}
+  ]
+ },
+ "value": {"score": 1, "reason": "Little is left to gain: SILO-BZ has it."},
+ "effort": {"score": 1, "reason": "Done."}
+}

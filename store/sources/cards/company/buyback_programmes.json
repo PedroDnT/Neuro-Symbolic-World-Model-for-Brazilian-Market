@@ -1,0 +1,92 @@
+{
+ "id": "buyback_programmes",
+ "name": "Programas de recompra de ações",
+ "group": "company",
+ "covers": [
+  "cvm:cia_aberta-eventos-recompra_acoes"
+ ],
+ "facts": [
+  {
+   "fact": "buyback",
+   "quote": "2028-06-17",
+   "column": "Data_Final_Prazo",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/EVENTOS/RECOMPRA_ACOES/DADOS/cia_aberta_recompra_acoes.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "buyback",
+   "quote": "AS AÇÕES PODERÃO SER CANCELADAS.",
+   "column": "Finalidade_Compra",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/EVENTOS/RECOMPRA_ACOES/DADOS/cia_aberta_recompra_acoes.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "1,953 of 1,953 rows"
+  },
+  {
+   "key": "cnpj",
+   "of": "the broker",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "4,375 of 4,375 rows of the table of brokers"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": 1953,
+  "basis": "Rows of cia_aberta_recompra_acoes.csv on 2026-12-27"
+ },
+ "access": {
+  "status": "open",
+  "note": "Open file under dados.cvm.gov.br/dados/, no login, 1 download was enough. The licence page (ODbL) was seen only in a search index and not read."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Looked in docs/reference/DATA_INVENTORY.md, src/fetchers/cvm_config.py, docs/waves/specs/ and src/store: no table"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/EVENTOS/RECOMPRA_ACOES/DADOS/cia_aberta_recompra_acoes.zip",
+   "layout": "3 open tables: programme, brokers and quantities",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "1,953 programmes of 358 companies since 1997, 101 of them open, with the limit, the end date and the brokers.",
+ "question": "Que companhias têm recompra aberta, até quando e de quantas ações?",
+ "feeds": {
+  "entities": [
+   "company",
+   "share"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "holds",
+    "object": "share"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "A known price signal, and the text of a material fact is the other source."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "Small open tables with a key."
+ }
+}

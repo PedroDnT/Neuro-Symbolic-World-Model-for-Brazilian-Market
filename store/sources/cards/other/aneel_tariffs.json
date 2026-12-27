@@ -1,0 +1,79 @@
+{
+ "id": "aneel_tariffs",
+ "name": "ANEEL: tarifas homologadas das distribuidoras",
+ "group": "other",
+ "covers": [
+  "other:sector_regulators"
+ ],
+ "facts": [
+  {
+   "fact": "tariff",
+   "quote": "402.42",
+   "column": "VlrTUSD",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/5a583f3e-1646-4f67-bf0f-69db4203e89e/resource/9af99ef4-376a-4493-a075-5e48ab4da51b/download/tarifas-homologadas-distribuidoras-energia-eletrica.parquet",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "tariff",
+   "quote": "2026-05-28",
+   "column": "DatInicioVigencia",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/5a583f3e-1646-4f67-bf0f-69db4203e89e/resource/9af99ef4-376a-4493-a075-5e48ab4da51b/download/tarifas-homologadas-distribuidoras-energia-eletrica.parquet",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the distributor",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "336,175 of 336,175 rows"
+  }
+ ],
+ "format": [
+  "csv",
+  "xml"
+ ],
+ "documents": {
+  "count": 336175,
+  "basis": "rows of the file of 2026-12-26; 115 different CNPJ; start dates from 2010-02-03 to 2026-12-12"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login and no key. The files are renewed often."
+ },
+ "terms": {
+  "read": true,
+  "quote": "Open Data Commons Open Database License (ODbL)",
+  "url": "https://dadosabertos.aneel.gov.br/api/3/action/package_show?id=tarifas-distribuidoras-energia-eletrica"
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Not found: searched docs/reference/DATA_INVENTORY.md, docs/planning/OPEN_ITEMS.md:857-868, src/ and docs/reference/research/ of SILO-BZ"
+ },
+ "opened": [
+  {
+   "url": "https://dadosabertos.aneel.gov.br/dataset/5a583f3e-1646-4f67-bf0f-69db4203e89e/resource/9af99ef4-376a-4493-a075-5e48ab4da51b/download/tarifas-homologadas-distribuidoras-energia-eletrica.parquet",
+   "layout": "1 row for each distributor, group, class and period; Parquet",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "An open table by distributor, with the resolution and the period.",
+ "question": "Quando e quanto muda a tarifa de cada distribuidora listada?",
+ "feeds": {
+  "entities": [
+   "company"
+  ],
+  "relations": []
+ },
+ "value": {
+  "score": 2,
+  "reason": "The date and the size of the tariff change drive the revenue of a distributor; analysts follow it by hand."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "1 open table with the CNPJ in each row (without the zeros at the left)."
+ }
+}

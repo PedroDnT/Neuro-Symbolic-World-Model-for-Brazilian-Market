@@ -1,0 +1,55 @@
+{
+ "id": "fidc_monthly_form",
+ "name": "Informe mensal estruturado de FIDC, FII e Fiagro",
+ "group": "fund",
+ "covers": ["cvm:fidc-doc-inf_mensal", "fnet:informes_periodicos/informe_mensal_estruturado"],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the class of the FIDC",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "4,613 of the 4,613 rows of inf_mensal_fidc_tab_IV_202611.csv fill CNPJ_FUNDO_CLASSE"
+  }
+ ],
+ "format": ["csv", "xml"],
+ "documents": {
+  "count": 57569,
+  "basis": "fnet_types.json: structured monthly forms on Fundos.NET, of all types of fund, delivered from 2026-06-01 to 2026-11-30"
+ },
+ "access": {
+  "status": "open",
+  "note": "Open files under dados.cvm.gov.br/dados, no login: every download of 2026-12-27 answered. The versions that were replaced are only on Fundos.NET."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "read",
+  "tables": [
+   "cvm_fidc_mensal",
+   "cvm_fidc_tranche",
+   "cvm_fidc_tranche_flows",
+   "cvm_fidc_aging",
+   "cvm_fidc_setor",
+   "cvm_fidc_scr",
+   "cvm_fidc_sacado",
+   "cvm_fidc_cedente",
+   "fnet_document_body",
+   "fnet_document_diff"
+  ],
+  "pointer": "src/pipeline/ingest_fidc.py:164-499; the versions in src/pipeline/fnet_diff.py. The table of guarantees cvm_fidc_garantia was stopped (docs/reference/DATA_INVENTORY.md:513)"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/FIDC/DOC/INF_MENSAL/DADOS/inf_mensal_fidc_202611.zip",
+   "layout": "CVM: 18 members; the table IV was opened",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": false,
+ "reason": "SILO-BZ reads 10 of the 18 members, and the differences between versions; the load of 1 more was stopped. The others are in fidc_form_unread_tabs.",
+ "question": "Qual é a inadimplência e a subordinação de cada FIDC?",
+ "feeds": {"entities": ["fund", "issuer"], "relations": []},
+ "value": {"score": 1, "reason": "Little is left to gain: SILO-BZ has it."},
+ "effort": {"score": 1, "reason": "Done."}
+}

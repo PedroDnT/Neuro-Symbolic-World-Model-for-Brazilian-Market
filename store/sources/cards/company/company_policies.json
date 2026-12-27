@@ -1,0 +1,78 @@
+{
+ "id": "company_policies",
+ "name": "Políticas, regimentos, código de conduta e estatuto",
+ "group": "company",
+ "covers": [
+  "ipe:politica_de_destinacao_de_resultados",
+  "ipe:politica_de_dividendos",
+  "ipe:politica_de_divulgacao_de_ato_ou_fato_relevante",
+  "ipe:politica_de_gerenciamento_de_riscos",
+  "ipe:politica_de_negociacao_das_acoes_da_companhia",
+  "ipe:politica_de_negociacao_de_valores_mobiliarios",
+  "ipe:politica_de_remuneracao",
+  "ipe:politica_de_sustentabilidade",
+  "ipe:politica_de_transacoes_entre_partes_relacionadas",
+  "ipe:politica_de_indicacao",
+  "ipe:politica_para_contratacao_de_servicos_extra_auditoria_de_seus_auditores_independentes",
+  "ipe:politica_sobre_contribuicoes_e_doacoes",
+  "ipe:regimento_interno_da_diretoria",
+  "ipe:regimento_interno_do_comite_de_auditoria_estatutario",
+  "ipe:regimento_interno_de_comites",
+  "ipe:regimento_interno_do_conselho_fiscal",
+  "ipe:regimento_interno_do_conselho_de_administracao",
+  "ipe:codigo_de_conduta",
+  "ipe:estatuto_social"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 0.9962,
+   "basis": "1,321 of 1,326 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 1326,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "Rules in prose with no number that changes. The governance report of CVM (card governance_report) says in a table which practices each company adopts. No document was opened.",
+ "question": "Qual a política de dividendos ou de risco da companhia?",
+ "feeds": {
+  "entities": [
+   "company",
+   "document"
+  ],
+  "relations": []
+ },
+ "value": {
+  "score": 1,
+  "reason": "Rare use; a reader opens the link when it is needed."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "Free text, 1 layout for each company."
+ }
+}

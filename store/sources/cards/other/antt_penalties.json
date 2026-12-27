@@ -1,0 +1,66 @@
+{
+ "id": "antt_penalties",
+ "name": "ANTT: penalidades de concessionárias de ferrovia",
+ "group": "other",
+ "covers": [
+  "other:sector_regulators"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the concessionaire",
+   "printed": true,
+   "fill_rate": null,
+   "basis": "not checked"
+  }
+ ],
+ "format": [
+  "csv",
+  "json",
+  "pdf"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "Not counted"
+ },
+ "access": {
+  "status": "blocked",
+  "note": "2 connections to dados.antt.gov.br were cut before an answer. It can be the network and not a refusal."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "docs/reference/research/quantilica_sources_and_efficiency.md:49 puts ANTT out of scope for SILO-BZ"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: no connection. The page of the data set was seen only in a search index.",
+ "question": "Quais concessionárias têm multas da ANTT em aberto?",
+ "feeds": {
+  "entities": [
+   "company",
+   "lawsuit"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "sued_in",
+    "object": "lawsuit"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "Fines of rail and road concessionaires that issue debentures."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "CSV and JSON, from the catalogue page in a search index."
+ }
+}

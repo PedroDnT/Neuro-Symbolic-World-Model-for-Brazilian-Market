@@ -1,0 +1,68 @@
+{
+ "id": "fund_document_index",
+ "name": "Documentos eventuais de fundos (índice aberto com links)",
+ "group": "fund",
+ "covers": ["cvm:fi-doc-eventual"],
+ "facts": [
+  {
+   "fact": "document_link",
+   "quote": "https://web.cvm.gov.br/app/fundosweb/fundos/regulamento/obter/por/arquivo/DOC_REGUL_7277_178265_2026_02.pdf",
+   "column": "LINK_ARQ",
+   "url": "https://dados.cvm.gov.br/dados/FI/DOC/EVENTUAL/DADOS/eventual_fi_2026.csv",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "audit_opinion",
+   "quote": "Abstenção de Opinião",
+   "column": "RESULTADO_AUDITORIA",
+   "url": "https://dados.cvm.gov.br/dados/FI/DOC/EVENTUAL/DADOS/eventual_fi_2026.csv",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the fund or the class",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "150,180 of the 150,180 rows of eventual_fi_2026.csv fill CNPJ_FUNDO_CLASSE"
+  }
+ ],
+ "format": ["csv"],
+ "documents": {
+  "count": 150180,
+  "basis": "rows of eventual_fi_2026.csv, 1 for each document, received from 2025-12-02 to 2026-12-24; 43,501 are regulations"
+ },
+ "access": {
+  "status": "open",
+  "note": "Open files under dados.cvm.gov.br/dados, no login: every download of 2026-12-27 answered. The links go to 3 servers: 68,537 to web.cvm.gov.br, 43,288 to Fundos.NET (which refuses programs) and 38,355 to sistemas.cvm.gov.br. No link was followed."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "no reference to FI/DOC/EVENTUAL in src/ or docs/ (searched by path and by name)"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/FI/DOC/EVENTUAL/DADOS/eventual_fi_2026.csv",
+   "layout": "CVM: 1 table with 11 columns, 150,180 rows, all types of fund",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "It gives the CNPJ, the type, the date and the link of each document, also of the financial funds that Fundos.NET does not have, and the audit opinion as a column. It is a way to the regulations that does not pass by Fundos.NET.",
+ "question": "Quais fundos tiveram parecer com ressalva ou abstenção de opinião, e onde está o regulamento em vigor de cada um?",
+ "feeds": {
+  "entities": ["fund", "document", "auditor"],
+  "relations": [
+   {"subject": "fund", "relation": "issued", "object": "document"},
+   {"subject": "auditor", "relation": "audits", "object": "fund"}
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "An open table, but it is the key to the documents of value 3 and it has the audit opinion of 19,862 statements."
+ },
+ "effort": {"score": 1, "reason": "1 CSV for each year since 2005, with a CNPJ in every row."}
+}

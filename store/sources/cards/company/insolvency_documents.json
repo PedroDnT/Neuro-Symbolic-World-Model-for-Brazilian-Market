@@ -1,0 +1,128 @@
+{
+ "id": "insolvency_documents",
+ "name": "Documentos de recuperação judicial, falência e liquidação de companhias abertas",
+ "group": "company",
+ "covers": [
+  "ipe:informacoes_companhias_em_falencia/causas_e_circunstancias_da_falencia",
+  "ipe:informacoes_companhias_em_falencia/contas_demonstrativas_da_administracao",
+  "ipe:informacoes_companhias_em_liquidacao/outros_relatorios_pareceres_ou_informacoes_contabeis",
+  "ipe:informacoes_companhias_em_liquidacao/quadro_geral_de_credores",
+  "ipe:informacoes_de_companhias_em_recuperacao_judicial_ou_extrajudicial/assembleia_de_credores",
+  "ipe:informacoes_de_companhias_em_recuperacao_judicial_ou_extrajudicial/contas_demonstrativas_mensais",
+  "ipe:informacoes_de_companhias_em_recuperacao_judicial_ou_extrajudicial/outros_documentos",
+  "ipe:informacoes_de_companhias_em_recuperacao_judicial_ou_extrajudicial/pedido_de_homologacao_de_plano_de_recuperacao_extrajudicial",
+  "ipe:informacoes_de_companhias_em_recuperacao_judicial_ou_extrajudicial/peticao_inicial",
+  "ipe:informacoes_de_companhias_em_recuperacao_judicial_ou_extrajudicial/plano_de_recuperacao",
+  "ipe:informacoes_de_companhias_em_recuperacao_judicial_ou_extrajudicial/relatorio_circunstanciado",
+  "ipe:informacoes_de_companhias_em_recuperacao_judicial_ou_extrajudicial/sentencas"
+ ],
+ "facts": [
+  {
+   "fact": "insolvency",
+   "quote": "reestruturados com 85% (oitenta e cinco por cento) de deságio",
+   "page": 24,
+   "url": "https://media.sumaq.report/fictoralimentos-n3r6hu1w/docs/Plano-de-Recuperacao-Fictor-Alimentos-2026-12-01-M6tnrDwm.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "debt_terms",
+   "quote": "pagos em 60 (sessenta) parcelas mensais, iguais e consecutivas",
+   "page": 24,
+   "url": "https://media.sumaq.report/fictoralimentos-n3r6hu1w/docs/Plano-de-Recuperacao-Fictor-Alimentos-2026-12-01-M6tnrDwm.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "insolvency",
+   "quote": "Processo nº 4069718-02.2026.8.26.0100",
+   "page": 2,
+   "url": "https://media.sumaq.report/fictoralimentos-n3r6hu1w/docs/Contas-demonstrativas-mensais-de-Recuperacao-Judicial-ou-Extrajudicial-Fictor-Alimentos-2026-10-26-bHjgdKBg.pdf",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "process_number",
+   "of": "the court case",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "2 of the 2 documents that were opened; the number of the main case is in 1 of them"
+  },
+  {
+   "key": "cnpj",
+   "of": "the companies in recovery, in the document",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "2 of the 2 documents that were opened"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "303 of 303 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 303,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event",
+   "rj_case",
+   "rj_document"
+  ],
+  "pointer": "src/store/analytical/34_api_rj_listed.sql:5 (rows and links of cia_event); src/store/schema.sql:2979 (rj_document: links only, never files). docs/reference/DATA_INVENTORY.md:517 says that its load is stopped, but docs/planning/OPEN_ITEMS.md:744 and .github/workflows/rj_collect.yml say that it runs daily again since 2026-12-10; the tables were not queried"
+ },
+ "opened": [
+  {
+   "url": "https://media.sumaq.report/fictoralimentos-n3r6hu1w/docs/Contas-demonstrativas-mensais-de-Recuperacao-Judicial-ou-Extrajudicial-Fictor-Alimentos-2026-10-26-bHjgdKBg.pdf",
+   "layout": "Monthly report of the judicial administrator with the balance sheet of each company of the group; text layer",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://media.sumaq.report/fictoralimentos-n3r6hu1w/docs/Plano-de-Recuperacao-Fictor-Alimentos-2026-12-01-M6tnrDwm.pdf",
+   "layout": "Changed recovery plan: haircut and instalments by option; text layer",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "The haircut, the term of each class of creditors and the monthly balance sheet. SILO-BZ serves the list of the documents of listed companies, and keeps the links by type (plan, monthly report, list of creditors) from the sites of judicial administrators in rj_document. It reads none of the files. The types of bankruptcy and liquidation were not opened.",
+ "question": "Qual o deságio e o prazo que o plano propõe a cada classe de credores?",
+ "feeds": {
+  "entities": [
+   "company",
+   "lawsuit",
+   "document",
+   "debenture"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "sued_in",
+    "object": "lawsuit"
+   }
+  ]
+ },
+ "value": {
+  "score": 3,
+  "reason": "The haircut sets the price of the debt of the company, and no open table has it."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "Each administrator and each lawyer has a layout, and the documents are long."
+ }
+}

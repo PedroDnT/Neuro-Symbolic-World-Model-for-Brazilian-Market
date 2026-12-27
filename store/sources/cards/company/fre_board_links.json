@@ -1,0 +1,106 @@
+{
+ "id": "fre_board_links",
+ "name": "FRE: comitês, parentesco e relações de subordinação",
+ "group": "company",
+ "covers": [
+  "fre:relacao_subordinacao",
+  "fre:relacao_familiar",
+  "fre:membro_comite"
+ ],
+ "facts": [
+  {
+   "fact": "administrator_link",
+   "quote": "Subordinação",
+   "column": "Tipo_Relacao",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "administrator_link",
+   "quote": "TRANSPORTADORA BRASILEIRA GASODUTO BOLÍVIA-BRASIL S.A.",
+   "column": "Nome_Pessoa_Relacionada",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "administrator",
+   "quote": "Comitê de Auditoria",
+   "column": "Tipo_Comite",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "9,183 of 9,183 rows of the 2026 file"
+  },
+  {
+   "key": "cnpj",
+   "of": "the related company of an administrator",
+   "printed": true,
+   "fill_rate": 0.9028,
+   "basis": "8,290 of 9,183 rows of relacao_subordinacao have a related legal entity with 14 digits"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": 15350,
+  "basis": "fre_tables.json: rows of the files of 2026 (reference form), not documents"
+ },
+ "access": {
+  "status": "open",
+  "note": "Open file under dados.cvm.gov.br/dados/, no login, 1 download was enough. The licence page (ODbL) was seen only in a search index and not read."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Looked in docs/reference/DATA_INVENTORY.md, docs/reference/CIA_DATA_MAP.md section 2, docs/waves/specs/F4.md (\"The other 29 FRE tables\" are out of scope) and src/store: no table"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "layout": "Open table with names and CPF of administrators",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "layout": "Open table with names, CPF and birth date",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "It links companies through the posts of their administrators, with the CNPJ of the related company. It has CPF, names and family links: load only the role and the CNPJ.",
+ "question": "Que companhias têm administradores ligados ao controlador ou a um cliente?",
+ "feeds": {
+  "entities": [
+   "company",
+   "person_role"
+  ],
+  "relations": [
+   {
+    "subject": "person_role",
+    "relation": "manages",
+    "object": "company"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "Relations between companies that no other table has."
+ },
+ "effort": {
+  "score": 2,
+  "reason": "Open tables, but the personal data needs a filter and a decision of the owner."
+ }
+}

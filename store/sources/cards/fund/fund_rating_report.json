@@ -1,0 +1,96 @@
+{
+ "id": "fund_rating_report",
+ "name": "Relatório de rating de cotas e de certificados",
+ "group": "fund",
+ "covers": ["fnet:relatorios/relatorio_de_agencia_de_rating", "fnet:relatorio_de_agencia_classificadora_de_risco"],
+ "facts": [
+  {
+   "fact": "rating",
+   "quote": "brA(sf)",
+   "page": 2,
+   "url": "https://grupoiox.com.br/assets/pfds/Relatorio-de-Monitoramento-Rating-Austin-4T25_FIDC-IOX-I_-27.Mai_.26.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "rating",
+   "quote": "A+(fe)",
+   "page": 1,
+   "url": "https://terconbr.com.br/wp-content/uploads/2016/11/FIDC_GFM_Rating_Liberum.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "covenant_limit",
+   "quote": "superior a 33,0% de seu Patrimônio Líquido (Índice de Subordinação Mínimo Sênior)",
+   "page": 1,
+   "url": "https://grupoiox.com.br/assets/pfds/Relatorio-de-Monitoramento-Rating-Austin-4T25_FIDC-IOX-I_-27.Mai_.26.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "covenant_level",
+   "quote": "R$ 173,5 milhões em Cotas Subordinadas Júnior (18,4% do PL)",
+   "page": 2,
+   "url": "https://grupoiox.com.br/assets/pfds/Relatorio-de-Monitoramento-Rating-Austin-4T25_FIDC-IOX-I_-27.Mai_.26.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "covenant_limit",
+   "quote": "Relação de subordinação mínima: 30%",
+   "page": 2,
+   "url": "https://terconbr.com.br/wp-content/uploads/2016/11/FIDC_GFM_Rating_Liberum.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "delinquency",
+   "quote": "com os créditos vencidos totalizando R$ 159,9 milhões (17,0% do PL)",
+   "page": 3,
+   "url": "https://grupoiox.com.br/assets/pfds/Relatorio-de-Monitoramento-Rating-Austin-4T25_FIDC-IOX-I_-27.Mai_.26.pdf",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {"key": "cnpj", "of": "the fund", "printed": true, "fill_rate": 1.0, "basis": "2 of the 2 reports that were opened"}
+ ],
+ "format": ["pdf"],
+ "documents": {
+  "count": 941,
+  "basis": "fnet_types.json: reports on funds; the category of the certificates has no document in the register, delivered from 2026-06-01 to 2026-11-30"
+ },
+ "access": {
+  "status": "open",
+  "note": "Files of Fundos.NET. Its server refuses programs (HTTP 403 on 2026-12-27, see fnet_types.json), so no request was made to it; the 2 files come from the site of the originator and of the consultant. 2 more sites refused (HTTP 403)."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "planned",
+  "tables": ["fnet_document"],
+  "pointer": "docs/planning/COMPETITIVE_GAPS.md:586-588 and OPEN_ITEMS.md:279: item B10, document text, with the subordination minimum and the rating grade; for CRI and CRA the investigator of the portfolio report reads this category on demand and stores no fact (src/portfolio/investigator/sources.py)"
+ },
+ "opened": [
+  {
+   "url": "https://grupoiox.com.br/assets/pfds/Relatorio-de-Monitoramento-Rating-Austin-4T25_FIDC-IOX-I_-27.Mai_.26.pdf",
+   "layout": "Austin Rating: quarterly monitoring, 13 pages, grade by series, limits of the regulation",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://terconbr.com.br/wp-content/uploads/2016/11/FIDC_GFM_Rating_Liberum.pdf",
+   "layout": "Liberum Ratings: monitoring of 2016, 10 pages, grade by class",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "1 short report has the grade of each series, the limits of the regulation and the measured levels. Keep only the grade, the agency, the date and the numbers of the fund: the text belongs to the agency.",
+ "question": "Que cotas de FIDC foram rebaixadas, e com que subordinação?",
+ "feeds": {
+  "entities": ["fund", "certificate", "rating", "rating_agency", "covenant"],
+  "relations": [
+   {"subject": "fund", "relation": "has_rating", "object": "rating"},
+   {"subject": "certificate", "relation": "has_rating", "object": "rating"},
+   {"subject": "fund", "relation": "has_covenant", "object": "covenant"}
+  ]
+ },
+ "value": {"score": 3, "reason": "Ratings of quotas are asked for by name, and only paid services have them as data."},
+ "effort": {
+  "score": 2,
+  "reason": "Text layer and few agencies, each with 1 layout; the terms of the agencies must be read first."
+ }
+}

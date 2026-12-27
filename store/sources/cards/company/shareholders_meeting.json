@@ -1,0 +1,65 @@
+{
+ "id": "shareholders_meeting",
+ "name": "Assembleia de acionistas, pedidos de voto múltiplo e de inclusão de candidatos",
+ "group": "company",
+ "covers": [
+  "ipe:assembleia/age",
+  "ipe:assembleia/agesp",
+  "ipe:assembleia/ago",
+  "ipe:assembleia/ago_e",
+  "ipe:aviso_aos_acionistas/adocao_do_processo_de_voto_multiplo",
+  "ipe:aviso_aos_acionistas/solicitacao_de_acionista_para_o_boletim_de_voto"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 0.9991,
+   "basis": "6,898 of 6,904 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 6877,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: no document of this type was opened. The register says that it has the proposal of the management, the minutes and the maps of votes. The pay, the board and the capital that they approve come later in the tables of the reference form; the votes against do not. The subjects of the notices on multiple voting and on the ballot show minority shareholders who ask for the vote and name candidates.",
+ "question": "Que propostas os minoritários rejeitaram, e onde indicaram candidatos ao conselho?",
+ "feeds": {
+  "entities": [
+   "company",
+   "document"
+  ],
+  "relations": []
+ },
+ "value": {
+  "score": 2,
+  "reason": "The votes by item and the candidates of minorities are governance facts that no open table has; they do not change a credit decision as a meeting of creditors does."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "Many species of document in each meeting, and maps of votes in tables."
+ }
+}

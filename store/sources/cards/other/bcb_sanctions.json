@@ -1,0 +1,92 @@
+{
+ "id": "bcb_sanctions",
+ "name": "Banco Central: penalidades em processo sancionador",
+ "group": "other",
+ "covers": [
+  "other:central_bank"
+ ],
+ "facts": [
+  {
+   "fact": "lawsuit",
+   "quote": "MULTA",
+   "column": "Tipo_penalidade_1_instancia",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/Gepad_QuadroPenalidades/versao/v1/odata/QuadroGeralProcessoAdministrativoSancionador?$top=2000&$format=json",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "lawsuit",
+   "quote": "6168000.0",
+   "column": "Valor_da_multa_1_instancia",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/Gepad_QuadroPenalidades/versao/v1/odata/QuadroGeralProcessoAdministrativoSancionador?$top=2000&$format=json",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "lawsuit",
+   "quote": "MULTA TRANSFERIDA PARA COBRANÇA",
+   "column": "Situacao",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/Gepad_QuadroPenalidades/versao/v1/odata/QuadroGeralProcessoAdministrativoSancionador?$top=2000&$format=json",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the punished company",
+   "printed": true,
+   "fill_rate": 0.1735,
+   "basis": "347 of the 2,000 rows that were read have a full CNPJ; the other 1,653 are persons, with a masked number"
+  }
+ ],
+ "format": [
+  "json"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "The request was limited to 2,000 rows and gave 2,000, so the total is larger; decisions from 2013-01-16 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "The first request to olinda.bcb.gov.br (sanctions) worked; the next one (IF.data) was rejected with HTTP 403 and \"Requisição inválida\", and the host was not asked again. SILO-BZ reads other services of the same host."
+ },
+ "terms": {
+  "read": true,
+  "quote": "Open Data Commons Open Database License (ODbL)",
+  "url": "https://dadosabertos.bcb.gov.br/api/3/action/package_search?q=processo+administrativo+sancionador+penalidades&rows=8"
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Not found: searched docs/reference/DATA_INVENTORY.md, docs/planning/OPEN_ITEMS.md:857-868, src/ and docs/reference/research/ of SILO-BZ"
+ },
+ "opened": [
+  {
+   "url": "https://olinda.bcb.gov.br/olinda/servico/Gepad_QuadroPenalidades/versao/v1/odata/QuadroGeralProcessoAdministrativoSancionador?$top=2000&$format=json",
+   "layout": "1 row for each penalty: process, name, number, decision of the 1st and 2nd instance, fine and state",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "An open table with the CNPJ, the fine and its state. The rows of persons must be dropped.",
+ "question": "Quais instituições foram multadas pelo Banco Central, e a multa foi paga?",
+ "feeds": {
+  "entities": [
+   "company",
+   "lawsuit"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "sued_in",
+    "object": "lawsuit"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "A sanction against a bank, a broker or an exporter is a legal risk that no table of SILO-BZ has."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "1 open API; keep only the rows with a CNPJ, because the others name persons."
+ }
+}

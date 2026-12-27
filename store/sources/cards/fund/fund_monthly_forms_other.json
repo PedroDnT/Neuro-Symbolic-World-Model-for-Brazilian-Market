@@ -1,0 +1,32 @@
+{
+ "id": "fund_monthly_forms_other",
+ "name": "Informes de FII, Fiagro e FIP",
+ "group": "fund",
+ "covers": [
+  "cvm:fii-doc-inf_mensal",
+  "cvm:fiagro-doc-inf_mensal",
+  "cvm:fip-doc-inf_quadrimestral",
+  "cvm:fip-doc-inf_trimestral"
+ ],
+ "facts": [],
+ "keys": [{"key": "cnpj", "of": "the fund", "printed": true, "fill_rate": null, "basis": "not counted here"}],
+ "format": ["csv"],
+ "documents": {"count": null, "basis": "not counted"},
+ "access": {
+  "status": "open",
+  "note": "Open files under dados.cvm.gov.br/dados, no login: every download of 2026-12-27 answered. These files were not opened: SILO-BZ reads them."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "read",
+  "tables": ["cvm_fii_mensal", "cvm_fiagro_mensal", "cvm_fip_periodic"],
+  "pointer": "src/pipeline/ingest_fii.py:56 and ingest_misc.py:25, 56"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "SILO-BZ reads them.",
+ "question": "Qual é o patrimônio e o rendimento de cada FII?",
+ "feeds": {"entities": ["fund"], "relations": []},
+ "value": {"score": 1, "reason": "Little is left to gain: SILO-BZ has it."},
+ "effort": {"score": 1, "reason": "Done."}
+}

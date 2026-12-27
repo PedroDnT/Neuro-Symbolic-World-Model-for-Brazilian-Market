@@ -1,0 +1,59 @@
+{
+ "id": "bcb_cosif_and_scr",
+ "name": "Banco Central: balancetes mensais (Cosif) e SCR.data",
+ "group": "other",
+ "covers": [
+  "other:central_bank"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the institution, in the balance files",
+   "printed": true,
+   "fill_rate": null,
+   "basis": "not checked: only the catalogue page was read"
+  }
+ ],
+ "format": [
+  "csv",
+  "pdf"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "Not counted"
+ },
+ "access": {
+  "status": "open",
+  "note": "The catalogue answered; no file was opened. The balance files are on www4.bcb.gov.br and www.bcb.gov.br."
+ },
+ "terms": {
+  "read": true,
+  "quote": "Open Data Commons Open Database License (ODbL)",
+  "url": "https://dadosabertos.bcb.gov.br/api/3/action/package_show?id=ifs-balancetes"
+ },
+ "silo": {
+  "status": "planned",
+  "tables": [],
+  "pointer": "docs/planning/OPEN_ITEMS.md:866: listed under the federal sources, each is a decision of the owner; no spec yet"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: only the catalogue was read. It is on the list of federal sources of SILO-BZ.",
+ "question": "O balancete mensal de um banco piorou antes do trimestre?",
+ "feeds": {
+  "entities": [
+   "issuer",
+   "company"
+  ],
+  "relations": []
+ },
+ "value": {
+  "score": 2,
+  "reason": "Monthly accounts of each institution, faster than IF.data; SCR.data has credit by sector without a company."
+ },
+ "effort": {
+  "score": 2,
+  "reason": "Many files and a chart of accounts that changed in 2025."
+ }
+}

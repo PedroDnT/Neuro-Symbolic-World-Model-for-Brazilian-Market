@@ -1,0 +1,80 @@
+{
+ "id": "anac_airline_accounts",
+ "name": "ANAC: demonstrações contábeis das empresas aéreas",
+ "group": "other",
+ "covers": [
+  "other:sector_regulators"
+ ],
+ "facts": [
+  {
+   "fact": "regulatory_accounts",
+   "quote": "24373664247.869999",
+   "column": "Saldo Final do Trimestre de Referência",
+   "url": "https://www.gov.br/anac/pt-br/assuntos/dados-e-estatisticas/demonstracoes-contabeis/2025/compilado_2025.xlsx/@@download/file",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "regulatory_accounts",
+   "quote": "(-) Tarifa de Pouso",
+   "column": "B",
+   "url": "https://www.gov.br/anac/pt-br/assuntos/dados-e-estatisticas/demonstracoes-contabeis/2025/compilado_2025.xlsx/@@download/file",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the airline",
+   "printed": false,
+   "fill_rate": 0.0,
+   "basis": "not printed: the sheet has the 3-letter code of the airline; 4 companies, so a table by hand is enough"
+  }
+ ],
+ "format": [
+  "xlsx",
+  "pdf"
+ ],
+ "documents": {
+  "count": 13,
+  "basis": "sheets of the workbook of 2025: 3 airlines in 4 quarters and 1 more in the 4th quarter"
+ },
+ "access": {
+  "status": "open",
+  "note": "gov.br answered; the data host dados.anac.gov.br could not be reached from this network."
+ },
+ "terms": {
+  "read": true,
+  "quote": "Todo o conteúdo deste site está publicado sob a licença Creative Commons Atribuição-SemDerivações 3.0 Não Adaptada",
+  "url": "https://www.gov.br/anac/pt-br/assuntos/dados-e-estatisticas/demonstracoes-contabeis/demonstracoes-contabeis-de-empresas-aereas-2025"
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "docs/reference/research/quantilica_sources_and_efficiency.md:49 puts the data of ANAC out of scope for SILO-BZ, without a word on these accounts"
+ },
+ "opened": [
+  {
+   "url": "https://www.gov.br/anac/pt-br/assuntos/dados-e-estatisticas/demonstracoes-contabeis/2025/compilado_2025.xlsx/@@download/file",
+   "layout": "13 sheets, 1 for each airline and quarter: account, name, 4 balances",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "It has the closed airline of the market in the same chart of accounts as the 2 others.",
+ "question": "Como se comparam os custos da LATAM Brasil com os da Azul e da Gol?",
+ "feeds": {
+  "entities": [
+   "company",
+   "document"
+  ],
+  "relations": []
+ },
+ "value": {
+  "score": 2,
+  "reason": "Accounts of the operating company with cost lines (fuel, landing fees), also of LATAM Brazil, which is not listed here."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "1 workbook for each year with a fixed list of 247 accounts."
+ }
+}

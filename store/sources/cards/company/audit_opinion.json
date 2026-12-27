@@ -1,0 +1,96 @@
+{
+ "id": "audit_opinion",
+ "name": "Parecer do auditor, do conselho fiscal e do comitê de auditoria (tabela da DFP e do ITR)",
+ "group": "company",
+ "covers": [
+  "cvm:cia_aberta-doc-dfp",
+  "cvm:cia_aberta-doc-itr"
+ ],
+ "facts": [
+  {
+   "fact": "audit_opinion",
+   "quote": "Com Ressalva",
+   "column": "TP_RELAT_AUD",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2025.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "audit_opinion",
+   "quote": "Negativa de Opinião",
+   "column": "TP_RELAT_AUD",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2025.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "audit_opinion",
+   "quote": "Relatório do Auditor Independente",
+   "column": "TP_PARECER_DECL",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2025.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "3,779 of 3,779 rows of the DFP file of 2025, 675 companies"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": 3779,
+  "basis": "Rows of dfp_cia_aberta_parecer_2025.csv; the ITR file was not opened"
+ },
+ "access": {
+  "status": "open",
+  "note": "Open file under dados.cvm.gov.br/dados/, no login, 1 download was enough. The licence page (ODbL) was seen only in a search index and not read."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_filing"
+  ],
+  "pointer": "docs/reference/CIA_DATA_MAP.md:67 and src/pipeline/ingest_cia.py:346: the member \"parecer\" is downloaded, parsed and dropped; cia_filing has only the header of the filing"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2025.zip",
+   "layout": "Open table with the type of opinion as a code and the full text of the report; DFP of 2025",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "The type of opinion is already a code. The DFP file of 2025 has 676 auditor reports of 675 companies: 645 clean, 20 with a reservation, 9 denied and 2 adverse. The file cuts each report into parts of about 8,000 characters and repeats the type on each part (1,698 rows), so count part 1 only. SILO-BZ downloads this file each day and drops it.",
+ "question": "Quais companhias tiveram ressalva, opinião adversa ou negativa de opinião?",
+ "feeds": {
+  "entities": [
+   "company",
+   "auditor",
+   "document"
+  ],
+  "relations": [
+   {
+    "subject": "auditor",
+    "relation": "audits",
+    "object": "company"
+   }
+  ]
+ },
+ "value": {
+  "score": 3,
+  "reason": "A denied or adverse opinion changes a credit decision, and SILO-BZ does not show it."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "1 more table of a file that is already downloaded; the opinion is a code."
+ }
+}

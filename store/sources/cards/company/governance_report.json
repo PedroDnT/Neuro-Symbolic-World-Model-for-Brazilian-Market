@@ -1,0 +1,86 @@
+{
+ "id": "governance_report",
+ "name": "Informe do código de governança (pratique ou explique)",
+ "group": "company",
+ "covers": [
+  "cvm:cia_aberta-doc-cgvn"
+ ],
+ "facts": [
+  {
+   "fact": "governance_practice",
+   "quote": "Parcialmente",
+   "column": "Pratica_Adotada",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/CGVN/DADOS/cgvn_cia_aberta_2026.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "governance_practice",
+   "quote": "Comitê de Auditoria",
+   "column": "Principio",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/CGVN/DADOS/cgvn_cia_aberta_2026.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "19,440 of 19,440 rows"
+  },
+  {
+   "key": "cvm_code",
+   "of": "the company, in the index table",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "361 of 361 rows"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": 19440,
+  "basis": "Rows of cgvn_cia_aberta_praticas_2026.csv"
+ },
+ "access": {
+  "status": "open",
+  "note": "Open file under dados.cvm.gov.br/dados/, no login, 1 download was enough. The licence page (ODbL) was seen only in a search index and not read."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Looked in docs/reference/DATA_INVENTORY.md, src/fetchers/cvm_config.py, docs/waves/specs/ and src/store: no table; docs/reference/research/quantilica_sources_and_efficiency.md:34 names it as an idea"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/CGVN/DADOS/cgvn_cia_aberta_2026.zip",
+   "layout": "Open table: 54 practices for each of 360 companies, with the answer and the explanation",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "54 practices for each of 360 companies, 19,440 rows with a coded answer: 11,643 yes, 2,681 in part, 2,655 no, 2,245 not applicable, 216 empty.",
+ "question": "Que companhias não têm comitê de auditoria ou plano de sucessão?",
+ "feeds": {
+  "entities": [
+   "company",
+   "document"
+  ],
+  "relations": []
+ },
+ "value": {
+  "score": 2,
+  "reason": "A governance score that is easy to compare."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "Open table with coded answers."
+ }
+}

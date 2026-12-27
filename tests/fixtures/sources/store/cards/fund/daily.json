@@ -1,0 +1,57 @@
+{
+ "id": "daily",
+ "name": "Invented daily",
+ "group": "fund",
+ "covers": [
+  "cvm:fund-daily"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the issuer",
+   "printed": false,
+   "fill_rate": null,
+   "basis": "not counted"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "not counted"
+ },
+ "access": {
+  "status": "open",
+  "note": "invented"
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "read",
+  "tables": [
+   "daily"
+  ],
+  "pointer": "invented"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "invented",
+ "question": "Pergunta inventada?",
+ "feeds": {
+  "entities": [],
+  "relations": []
+ },
+ "value": {
+  "score": 2,
+  "reason": "invented"
+ },
+ "effort": {
+  "score": 2,
+  "reason": "invented"
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "id": "related_party_notice",
+ "name": "Comunicação sobre transação entre partes relacionadas",
+ "group": "company",
+ "covers": [
+  "ipe:comunicacao_sobre_transacao_entre_partes_relacionadas"
+ ],
+ "facts": [
+  {
+   "fact": "related_party_transaction",
+   "quote": "atingiram o valor agregado de R$ 77.641.822,00",
+   "page": 1,
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/437bf607-6e35-4ac9-973f-608b2497e42d/6688fd8e-c143-9ee8-87d0-2c6fec5ff296?origin=2",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "related_party_transaction",
+   "quote": "valor total estimado de R$ 23.000.000.000,00",
+   "page": 1,
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/e14f1680-635b-4328-8a06-b799b1574b43/fbbc2dbb-073e-4560-df7e-78f5963ef545?origin=2",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "related_party_transaction",
+   "quote": "membro do bloco de controle da Companhia",
+   "page": 1,
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/e14f1680-635b-4328-8a06-b799b1574b43/fbbc2dbb-073e-4560-df7e-78f5963ef545?origin=2",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company that files, in the notice",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "2 of the 2 notices that were opened"
+  },
+  {
+   "key": "cnpj",
+   "of": "the counterparty",
+   "printed": true,
+   "fill_rate": 0.5,
+   "basis": "1 of the 2 notices prints it, because the counterparty files the same notice"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "237 of 237 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 233,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+ },
+ "opened": [
+  {
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/437bf607-6e35-4ac9-973f-608b2497e42d/6688fd8e-c143-9ee8-87d0-2c6fec5ff296?origin=2",
+   "layout": "3 companies of a group in 1 notice, with the items of Annex F of Resolution 80; text layer",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/e14f1680-635b-4328-8a06-b799b1574b43/fbbc2dbb-073e-4560-df7e-78f5963ef545?origin=2",
+   "layout": "1 contract, with the items of Annex F; text layer",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "The notice comes in days, the reference form (planned in SILO-BZ) comes once a year with no document of the counterparty in any row.",
+ "question": "Que contratos relevantes o controlador fechou com a companhia, e de que valor?",
+ "feeds": {
+  "entities": [
+   "company",
+   "document"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "controls",
+    "object": "company"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "A governance fact with a value and a date; the yearly table has most of the stock."
+ },
+ "effort": {
+  "score": 2,
+  "reason": "Annex F gives the same items to all, in 233 documents of 87 companies."
+ }
+}

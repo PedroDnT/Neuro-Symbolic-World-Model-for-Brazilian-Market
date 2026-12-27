@@ -1,0 +1,103 @@
+{
+ "id": "material_fact",
+ "name": "Fato relevante e comunicado ao mercado",
+ "group": "company",
+ "covers": [
+  "ipe:fato_relevante",
+  "ipe:comunicado_ao_mercado/outros_comunicados_nao_considerados_fatos_relevantes",
+  "ipe:comunicado_ao_mercado/esclarecimentos_sobre_questionamentos_da_cvm_b3"
+ ],
+ "facts": [
+  {
+   "fact": "material_fact",
+   "quote": "nesta data, foi concluída a operação objeto do “Contrato de Compra e Venda de Quotas e Outras Avenças”",
+   "page": 1,
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/f1cecb7e-dccd-4943-9d90-f75514c92504/b4a85b3c-5c7e-26cd-add8-596e4953c59b?origin=2",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "corporate_event",
+   "quote": "aquisição da totalidade das quotas representativas do capital social das Sociedades-Alvo pela Alares",
+   "page": 1,
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/f1cecb7e-dccd-4943-9d90-f75514c92504/b4a85b3c-5c7e-26cd-add8-596e4953c59b?origin=2",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "corporate_event",
+   "quote": "montante total de R$ 189,0 milhões",
+   "page": 1,
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/f1cecb7e-dccd-4943-9d90-f75514c92504/b4a85b3c-5c7e-26cd-add8-596e4953c59b?origin=2",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company, in the document",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "1 of the 1 document that was opened"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 0.9997,
+   "basis": "5,848 of 5,850 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 5830,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+ },
+ "opened": [
+  {
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/f1cecb7e-dccd-4943-9d90-f75514c92504/b4a85b3c-5c7e-26cd-add8-596e4953c59b?origin=2",
+   "layout": "2 pages, the close of an acquisition with price and payment terms; text layer",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "SILO-BZ serves the subject and the link. The text has the price, the parties and the date of a deal. A first step is a class for each document from its text.",
+ "question": "Quais companhias anunciaram aquisição, renegociação de dívida ou troca de controle no mês?",
+ "feeds": {
+  "entities": [
+   "company",
+   "document"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "controls",
+    "object": "company"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "High use, but news services already give it fast; the gain is a structured history."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "Free text on any subject, with thousands of documents in a year."
+ }
+}

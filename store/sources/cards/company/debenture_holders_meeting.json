@@ -1,0 +1,158 @@
+{
+ "id": "debenture_holders_meeting",
+ "name": "Assembleia de debenturistas (waiver, vencimento antecipado, repactuação)",
+ "group": "company",
+ "covers": [
+  "ipe:assembleia/agdeb"
+ ],
+ "facts": [
+  {
+   "fact": "covenant_status",
+   "quote": "aprovaram o Waiver Índice Financeiro",
+   "page": 2,
+   "url": "https://filemanager-cdn.mziq.com/published/7bc412b4-7c9b-4fab-8074-fa57f164a3da/2d8e8f38-3a34-42c7-90fc-d2f6d0a9ed29_sumi14_ata_agd_23.12.2025.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "covenant_limit",
+   "quote": "(a) 3,85x em relação ao exercício social",
+   "page": 2,
+   "url": "https://filemanager-cdn.mziq.com/published/7bc412b4-7c9b-4fab-8074-fa57f164a3da/2d8e8f38-3a34-42c7-90fc-d2f6d0a9ed29_sumi14_ata_agd_23.12.2025.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "meeting_decision",
+   "quote": "Debenturistas representando 100% (cem por cento) das Debêntures em Circulação",
+   "page": 2,
+   "url": "https://filemanager-cdn.mziq.com/published/7bc412b4-7c9b-4fab-8074-fa57f164a3da/2d8e8f38-3a34-42c7-90fc-d2f6d0a9ed29_sumi14_ata_agd_23.12.2025.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "default_event",
+   "quote": "inadimplemento pela Companhia e/ou por qualquer de suas Controladas",
+   "page": 3,
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/2b77cf83-e31f-4408-a759-a80d04f7f950/44dc3944-19ae-a0be-c47f-583e4d0e6ffc?origin=2",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "covenant_limit",
+   "quote": "ou menor a 3,5",
+   "page": 3,
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/2b77cf83-e31f-4408-a759-a80d04f7f950/44dc3944-19ae-a0be-c47f-583e4d0e6ffc?origin=2",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "default_event",
+   "quote": "Aprovar a sustação dos efeitos do vencimento antecipado",
+   "page": 2,
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/5ef0babe-3d36-4927-a80f-df24b0439e6e/58123c69-5169-3a82-a911-111eff3e4d42?origin=2",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "rating",
+   "quote": "obrigação de manter o rating na categoria BrC",
+   "page": 2,
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/5ef0babe-3d36-4927-a80f-df24b0439e6e/58123c69-5169-3a82-a911-111eff3e4d42?origin=2",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the minutes",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "3 of the 3 minutes that were opened"
+  },
+  {
+   "key": "asset_code",
+   "of": "the debenture",
+   "printed": false,
+   "fill_rate": 0.0,
+   "basis": "0 of the 3 minutes print it; the number of the issue is printed"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer, in the row of the CVM register",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "1,094 of 1,094 rows of 2026 have a CNPJ that is not only zeros; the CVM code is in every row"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": 1094,
+  "basis": "ipe_types.json: documents in the CVM register delivered from 2026-01-01 to 2026-12-18"
+ },
+ "access": {
+  "status": "open",
+  "note": "No login. The document server of CVM refused downloads in earlier work and was not asked again; the files were opened on the sites of the issuers."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "cia_event"
+  ],
+  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+ },
+ "opened": [
+  {
+   "url": "https://filemanager-cdn.mziq.com/published/7bc412b4-7c9b-4fab-8074-fa57f164a3da/2d8e8f38-3a34-42c7-90fc-d2f6d0a9ed29_sumi14_ata_agd_23.12.2025.pdf",
+   "layout": "Minutes by a law firm: waiver with a new limit and a fee; text layer, 7 pages",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/2b77cf83-e31f-4408-a759-a80d04f7f950/44dc3944-19ae-a0be-c47f-583e4d0e6ffc?origin=2",
+   "layout": "Minutes with 5 decisions and a waiver before the accounts; text layer, 9 pages",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/5ef0babe-3d36-4927-a80f-df24b0439e6e/58123c69-5169-3a82-a911-111eff3e4d42?origin=2",
+   "layout": "Minutes with a list of breached duties in an annex; text layer",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "It says that a covenant was waived, changed or breached months before the report of the trustee. 96 of the 1,094 subjects name a waiver and 69 name early maturity.",
+ "question": "Quais emissores pediram waiver de covenant ou suspensão de vencimento antecipado neste ano?",
+ "feeds": {
+  "entities": [
+   "issuer",
+   "debenture",
+   "covenant",
+   "trustee"
+  ],
+  "relations": [
+   {
+    "subject": "issuer",
+    "relation": "issued",
+    "object": "debenture"
+   },
+   {
+    "subject": "debenture",
+    "relation": "has_covenant",
+    "object": "covenant"
+   },
+   {
+    "subject": "trustee",
+    "relation": "represents_holders_of",
+    "object": "debenture"
+   }
+  ]
+ },
+ "value": {
+  "score": 3,
+  "reason": "A waiver or an early maturity is the first public sign of credit stress, and no open table has it."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "Legal prose with no fixed layout, and the issue has a number but no asset code."
+ }
+}

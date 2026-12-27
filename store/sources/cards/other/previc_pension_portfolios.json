@@ -1,0 +1,92 @@
+{
+ "id": "previc_pension_portfolios",
+ "name": "PREVIC: carteira dos planos dos fundos de pensão",
+ "group": "other",
+ "covers": [
+  "other:sector_regulators"
+ ],
+ "facts": [
+  {
+   "fact": "fund_portfolio",
+   "quote": "COTAS",
+   "column": "TIPO DO ATIVO",
+   "url": "https://www.gov.br/previc/pt-br/acesso-a-informacao-1/dados-abertos/demonstrativos-investimentos/di-1o-semestre-2026.zip/@@download/file",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "fund_portfolio",
+   "quote": "37037999000153",
+   "column": "CNPJ_FUNDOS_EXCLUSIVOS",
+   "url": "https://www.gov.br/previc/pt-br/acesso-a-informacao-1/dados-abertos/demonstrativos-investimentos/di-1o-semestre-2026.zip/@@download/file",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the exclusive fund that the plan holds",
+   "printed": true,
+   "fill_rate": 0.1997,
+   "basis": "2,631 of the 13,172 rows of June 2026; 831 different funds"
+  },
+  {
+   "key": "cnpj",
+   "of": "the pension entity",
+   "printed": false,
+   "fill_rate": 0.0,
+   "basis": "not printed: the file has the number of the entity at PREVIC and of the plan (CNPB)"
+  }
+ ],
+ "format": [
+  "xlsx"
+ ],
+ "documents": {
+  "count": 13172,
+  "basis": "rows of June 2026: 252 entities and 1,145 plans; the file has 6 months, and the page has files from 2020"
+ },
+ "access": {
+  "status": "open",
+  "note": "gov.br, without login."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Not found: searched docs/reference/DATA_INVENTORY.md, docs/planning/OPEN_ITEMS.md:857-868, src/ and docs/reference/research/ of SILO-BZ"
+ },
+ "opened": [
+  {
+   "url": "https://www.gov.br/previc/pt-br/acesso-a-informacao-1/dados-abertos/demonstrativos-investimentos/di-1o-semestre-2026.zip/@@download/file",
+   "layout": "ZIP with 6 workbooks, 1 for each month: date, entity, plan, type of asset, value, CNPJ of the exclusive fund",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "The link from the plan to the CNPJ of the exclusive fund is good; the values must not be used until the scale is proved.",
+ "question": "Qual fundo de pensão é o dono de cada fundo exclusivo que tem debêntures?",
+ "feeds": {
+  "entities": [
+   "fund",
+   "company"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "holds",
+    "object": "fund"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "It says which pension plan is behind an exclusive fund, a link that CVM does not give. Other assets are only a type and a total, without the issuer."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "In the file of June 2026 the values lost the decimal mark (2.7212589707250002E+21), so the scale has to be proved before use; the entity needs another table to get its CNPJ."
+ }
+}

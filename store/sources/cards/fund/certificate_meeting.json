@@ -1,0 +1,100 @@
+{
+ "id": "certificate_meeting",
+ "name": "Assembleia de titulares de CRI e CRA",
+ "group": "fund",
+ "covers": ["fnet:assembleia_especial_de_investidores"],
+ "facts": [
+  {
+   "fact": "default_event",
+   "quote": "Juros Remuneratórios da CCB vencidos no período de outubro de 2025 até a presente data e não pagos",
+   "page": 2,
+   "url": "https://habitasec.com.br/wp-content/uploads/2025/09/1aE_341a342a343a344a345a346aS_-_Riacho_Doce_-_AGT_-vencimento-antecipado-15.04.2026-Assinada-Sem-Lista.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "covenant_status",
+   "quote": "cuja apuração foi inferior ao mínimo de 130%",
+   "page": 2,
+   "url": "https://habitasec.com.br/wp-content/uploads/2025/09/1aE_341a342a343a344a345a346aS_-_Riacho_Doce_-_AGT_-vencimento-antecipado-15.04.2026-Assinada-Sem-Lista.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "meeting_decision",
+   "quote": "A concessão de waiver, específico e preventivo, até 17 de dezembro de 2026",
+   "page": 3,
+   "url": "https://ecoagro.agr.br/public/storage/Arquivo/17925016191.%20CRA%20Uby%20-%20Ata%20AGT%2014.10.26%20(2%C2%AA%20convoc.)%20-%20vs%20pub%2014102026.docx.pdf",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "meeting_decision",
+   "quote": "Aprovar a concessão de waiver, para não configurar um Evento de Vencimento Antecipado",
+   "page": 1,
+   "url": "https://www.canalsecuritizadora.com.br/uploads/emissoes_documentos/6731/CRI%20Real%20Park%20(79)%20-%20AGT%20-%20v.sec.pdf",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the securitizer",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "3 of the 3 minutes that were opened"
+  },
+  {
+   "key": "asset_code",
+   "of": "the certificate",
+   "printed": false,
+   "fill_rate": 0.0,
+   "basis": "0 of the 3 minutes that were opened print a code: only the issue and the series"
+  }
+ ],
+ "format": ["pdf"],
+ "documents": {
+  "count": null,
+  "basis": "fnet_types.json: the category exists, with no document in the fund register in 6 months, because SILO-BZ registers only the funds"
+ },
+ "access": {
+  "status": "open",
+  "note": "Files of Fundos.NET. Its server refuses programs (HTTP 403 on 2026-12-27, see fnet_types.json), so no request was made to it; the 3 files come from the sites of the securitizers."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "planned",
+  "tables": [],
+  "pointer": "docs/planning/CRI_SHADOW_TRIAL.md: a trial reads the decisions of 66 CRI from 2026-12-06 to 2027-01-05, in local files; FILING_SOURCE_GRAPH.md:30-31; src/pipeline/filing_event_proposals.py checks proposed decisions"
+ },
+ "opened": [
+  {
+   "url": "https://habitasec.com.br/wp-content/uploads/2025/09/1aE_341a342a343a344a345a346aS_-_Riacho_Doce_-_AGT_-vencimento-antecipado-15.04.2026-Assinada-Sem-Lista.pdf",
+   "layout": "Habitasec: early maturity of 6 series, 6 pages",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://ecoagro.agr.br/public/storage/Arquivo/17925016191.%20CRA%20Uby%20-%20Ata%20AGT%2014.10.26%20(2%C2%AA%20convoc.)%20-%20vs%20pub%2014102026.docx.pdf",
+   "layout": "Ecoagro: votes by series and the new payment dates, 12 pages",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://www.canalsecuritizadora.com.br/uploads/emissoes_documentos/6731/CRI%20Real%20Park%20(79)%20-%20AGT%20-%20v.sec.pdf",
+   "layout": "Canal: 1 waiver, 3 pages",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "The minutes record the default, the broken coverage ratio and the waiver, with the date and the votes. In the 3 files there was 1 early maturity and 2 waivers.",
+ "question": "Que CRI e CRA pediram waiver ou tiveram vencimento antecipado neste mês?",
+ "feeds": {
+  "entities": ["certificate", "issuer", "trustee", "covenant", "document"],
+  "relations": [
+   {"subject": "issuer", "relation": "issued", "object": "certificate"},
+   {"subject": "certificate", "relation": "has_covenant", "object": "covenant"},
+   {"subject": "trustee", "relation": "represents_holders_of", "object": "certificate"}
+  ]
+ },
+ "value": {"score": 3, "reason": "It is the earliest public sign that a certificate is in trouble."},
+ "effort": {
+  "score": 3,
+  "reason": "Short files with a text layer, but legal prose, and the key is the issue and the series, which must be joined to the code."
+ }
+}

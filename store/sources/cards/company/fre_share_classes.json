@@ -1,0 +1,87 @@
+{
+ "id": "fre_share_classes",
+ "name": "FRE: classes de ações e posição por classe",
+ "group": "company",
+ "covers": [
+  "fre:posicao_acionaria_classe_acao",
+  "fre:capital_social_classe_acao",
+  "fre:distribuicao_capital_classe_acao"
+ ],
+ "facts": [
+  {
+   "fact": "share_capital",
+   "quote": "Preferencial Classe C",
+   "column": "Tipo_Classe_Acao_Preferencial",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "shareholder",
+   "quote": "4.015000",
+   "column": "Percentual_Acoes",
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "1,927 of 1,927 rows of the 2026 file"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": 2311,
+  "basis": "fre_tables.json: rows of the files of 2026 (reference form), not documents"
+ },
+ "access": {
+  "status": "open",
+  "note": "Open file under dados.cvm.gov.br/dados/, no login, 1 download was enough. The licence page (ODbL) was seen only in a search index and not read."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Looked in docs/reference/DATA_INVENTORY.md, docs/reference/CIA_DATA_MAP.md section 2, docs/waves/specs/F4.md (\"The other 29 FRE tables\" are out of scope) and src/store: no table"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+   "layout": "Open table by shareholder and class, joined by ID_Acionista",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "The stake by class of preferred share. Take it with the table of shareholders of the plan F4: it has the same ID_Acionista.",
+ "question": "Quem tem as ações preferenciais de cada classe?",
+ "feeds": {
+  "entities": [
+   "company",
+   "share"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "holds",
+    "object": "share"
+   }
+  ]
+ },
+ "value": {
+  "score": 1,
+  "reason": "Matters for the companies with more than 1 preferred class."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "3 small tables of an open file that SILO-BZ already downloads."
+ }
+}

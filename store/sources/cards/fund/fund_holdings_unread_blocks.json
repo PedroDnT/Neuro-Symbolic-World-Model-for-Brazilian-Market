@@ -1,0 +1,96 @@
+{
+ "id": "fund_holdings_unread_blocks",
+ "name": "CDA: blocos 3, 5, 7, 8 e confidencial",
+ "group": "fund",
+ "covers": ["cvm:fi-doc-cda"],
+ "facts": [
+  {
+   "fact": "fund_portfolio",
+   "quote": "DPGE",
+   "column": "cda_fi_BLC_5_202608.csv: TP_ATIVO",
+   "url": "https://dados.cvm.gov.br/dados/FI/DOC/CDA/DADOS/cda_fi_202608.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "rating",
+   "quote": "Ba2",
+   "column": "cda_fi_BLC_5_202608.csv: GRAU_RISCO",
+   "url": "https://dados.cvm.gov.br/dados/FI/DOC/CDA/DADOS/cda_fi_202608.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "fund_portfolio",
+   "quote": "Certificado de recebíveis imobiliários",
+   "column": "cda_fi_BLC_8_202608.csv: TP_ATIVO",
+   "url": "https://dados.cvm.gov.br/dados/FI/DOC/CDA/DADOS/cda_fi_202608.zip",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "fund_portfolio",
+   "quote": "ILHAS CAYMAN",
+   "column": "cda_fi_BLC_7_202608.csv: PAIS",
+   "url": "https://dados.cvm.gov.br/dados/FI/DOC/CDA/DADOS/cda_fi_202608.zip",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the fund",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "95,884 of the 95,884 rows of cda_fi_BLC_5_202608.csv fill CNPJ_FUNDO_CLASSE"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer of a bank paper (block 5)",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "95,884 of the 95,884 rows of cda_fi_BLC_5_202608.csv fill CNPJ_EMISSOR"
+  },
+  {
+   "key": "cnpj",
+   "of": "the issuer or the counterparty (block 8, the column can hold a CPF)",
+   "printed": true,
+   "fill_rate": 0.465,
+   "basis": "141,570 of the 304,778 rows of cda_fi_BLC_8_202608.csv fill CPF_CNPJ_EMISSOR"
+  }
+ ],
+ "format": ["csv"],
+ "documents": {
+  "count": 471817,
+  "basis": "rows of August 2026: 208 in block 3, 95,884 in block 5, 62,256 in block 7, 304,778 in block 8 and 8,691 confidential"
+ },
+ "access": {
+  "status": "open",
+  "note": "Open files under dados.cvm.gov.br/dados, no login: every download of 2026-12-27 answered."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {
+  "status": "registered_only",
+  "tables": ["cvm_fi_cda"],
+  "pointer": "PARTIAL: the archive is downloaded and other members are read; these are not. docs/reference/DATA_INVENTORY.md:264-268"
+ },
+ "opened": [
+  {
+   "url": "https://dados.cvm.gov.br/dados/FI/DOC/CDA/DADOS/cda_fi_202608.zip",
+   "layout": "CVM: 11 members; blocks 3 (swaps), 5 (bank papers), 7 (abroad), 8 (cash, options, CRI) and confidential",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": true,
+ "reason": "Block 5 has R$ 941 bn of bank papers with the CNPJ of the bank, and block 8 has 3,352 rows of CRI (rule: TP_ATIVO is equal to Certificado de recebíveis imobiliários) in 996 classes, R$ 9.7 bn, all with the CNPJ of the securitizer and 400 with a CETIP code in DS_ATIVO. CRA have no type of their own: 34 rows of type Outros print CRA in DS_ATIVO.",
+ "question": "Que fundos têm letras financeiras ou CDB de um banco, e quanto do patrimônio?",
+ "feeds": {
+  "entities": ["fund", "issuer", "certificate"],
+  "relations": [
+   {"subject": "fund", "relation": "holds", "object": "certificate"},
+   {"subject": "issuer", "relation": "issued", "object": "certificate"}
+  ]
+ },
+ "value": {"score": 2, "reason": "The exposure of funds to a bank is asked in each bank crisis; it is an open table."},
+ "effort": {
+  "score": 1,
+  "reason": "Members of an archive that is downloaded already, with the columns of the blocks that are read."
+ }
+}

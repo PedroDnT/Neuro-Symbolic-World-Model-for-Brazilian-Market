@@ -1,0 +1,78 @@
+{
+ "report": "012653IPE290420260110383679-22_1",
+ "trustee": "Oliveira Trust",
+ "is_annual_report": true,
+ "note": null,
+ "instruments": [
+  {
+   "asset_code": "25H04001266",
+   "isin": "BRKLBNPR0007",
+   "issue": "1",
+   "series": "1",
+   "page": 1,
+   "quote": "SÉRIE(S) 1ª 2ª CÓDIGO DO ATIVO 25H04001266 25H04002165 CÓDIGO DO ISIN BRKLBNPR0007 BRKLBNPR0015"
+  },
+  {
+   "asset_code": "25H04002165",
+   "isin": "BRKLBNPR0015",
+   "issue": "1",
+   "series": "2",
+   "page": 1,
+   "quote": "SÉRIE(S) 1ª 2ª CÓDIGO DO ATIVO 25H04001266 25H04002165 CÓDIGO DO ISIN BRKLBNPR0007 BRKLBNPR0015"
+  }
+ ],
+ "covenant_tests": [
+  {
+   "asset_code": "25H04001266",
+   "state": "not_in_document",
+   "metric": null,
+   "metric_as_written": null,
+   "comparator": null,
+   "limit_value": null,
+   "level": null,
+   "level_unit": null,
+   "period_end": null,
+   "result_as_printed": null,
+   "index_owner": null,
+   "breach_condition": null,
+   "page": null,
+   "quote": null
+  },
+  {
+   "asset_code": "25H04002165",
+   "state": "not_in_document",
+   "metric": null,
+   "metric_as_written": null,
+   "comparator": null,
+   "limit_value": null,
+   "level": null,
+   "level_unit": null,
+   "period_end": null,
+   "result_as_printed": null,
+   "index_owner": null,
+   "breach_condition": null,
+   "page": null,
+   "quote": null
+  }
+ ],
+ "rating_claims": [
+  {
+   "asset_code": "25H04001266",
+   "state": "no_rating",
+   "agency": null,
+   "grade": null,
+   "rating_date": null,
+   "page": 2,
+   "quote": "RATING Não há. Não há."
+  },
+  {
+   "asset_code": "25H04002165",
+   "state": "no_rating",
+   "agency": null,
+   "grade": null,
+   "rating_date": null,
+   "page": 2,
+   "quote": "RATING Não há. Não há."
+  }
+ ]
+}

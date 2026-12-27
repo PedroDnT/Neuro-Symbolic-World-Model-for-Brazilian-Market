@@ -1,0 +1,36 @@
+{
+ "id": "certificate_investor_notices",
+ "name": "Avisos e informes periódicos na página de certificados",
+ "group": "fund",
+ "covers": [
+  "fnet:aviso_aos_investidores",
+  "fnet:comunicacao_de_alteracao_do_auditor_independente",
+  "fnet:dados_economico_financeiros",
+  "fnet:informe_trimestral",
+  "fnet:informacoes_da_spe_subsidiaria_integral_exclusivo_para_s2",
+  "fnet:valores_mobiliarios_detidos"
+ ],
+ "facts": [],
+ "keys": [{"key": "cnpj", "of": "the securitizer", "printed": false, "fill_rate": null, "basis": "not opened"}],
+ "format": ["pdf"],
+ "documents": {
+  "count": null,
+  "basis": "category of the certificate page with no document in the fund register in 6 months (fnet_types.json); the types inside it are not known"
+ },
+ "access": {
+  "status": "blocked",
+  "note": "Files of Fundos.NET. Its server refuses programs (HTTP 403 on 2026-12-27, see fnet_types.json), so no request was made to it; the counts of the certificate page are not known."
+ },
+ "terms": {"read": false, "quote": null, "url": null},
+ "silo": {"status": "absent", "tables": [], "pointer": "searched src/ and docs/: no reading of these categories"},
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: by the names, notices to the holders and periodic data of the securitizer. The notices could announce a late payment.",
+ "question": "Que securitizadoras avisaram atraso de pagamento aos investidores?",
+ "feeds": {
+  "entities": ["certificate", "issuer", "document"],
+  "relations": [{"subject": "issuer", "relation": "issued", "object": "document"}]
+ },
+ "value": {"score": 2, "reason": "A notice of late payment would be a credit event; it is not known how many there are."},
+ "effort": {"score": 3, "reason": "Not known, on a server that refuses programs."}
+}
