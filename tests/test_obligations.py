@@ -203,3 +203,79 @@ def test_the_stored_pages_are_whole():
     for filing in gold.filings().values():
         stored = gold.read_pages(filing, gold.STORE / "pages")
         assert stored and max(page.page for page in stored) <= filing.last_page - filing.first_page + 1
+
+
+# The pages of the 30 new companies: what the check refused by mistake, and wrong amounts that it let pass.
+NEW = gold.STORE.parent / "obligations_new"
+
+
+def new(id_doc: int, items=(), leases=()):
+    filing = gold.filings(NEW)[id_doc]
+    given = reading([item(source="table", measure="balance", recorded="other_liability", **one) for one in items])
+    given = Obligations.model_validate(given.model_dump() | {"lease_maturities": [{
+        "unit": "thousand", "unit_as_written": "Em milhares de reais", "period_basis": "relative", "from_months": None,
+        "to_months": None, "first_year": None, "last_year": None, "starts_after_first_year": False,
+        "amount_basis": "undiscounted", "includes_leases": True, "printed_as_outflow": False} | one for one in leases]})
+    found = check(given, gold.read_pages(filing, NEW / "pages"), reference_date=filing.reference_date)
+    return [one.value for one in found.obligations] + [one.amount_brl for one in found.lease_maturities], \
+        [problem for problem in found.problems if not problem.startswith("answer ")]
+
+
+@pytest.mark.parametrize("id_doc, one, value", [
+    # the page also prints the result per share "(em reais)"
+    (155691, dict(page=36, quote="Seguro garantia 85.574 103.086 85.574 103.086", kind="bank_guarantee",
+                  name_as_written="Seguro garantia", amounts=["85.574"]), 85_574_000),
+    # another page prints "R$ 7.000.000,00 (sete milhões de reais)"
+    (155819, dict(page=19, quote="Leasing 486 1.486", kind="lease", name_as_written="Leasing", amounts=["486"]), 486_000),
+    # a date of 2024 stands in the text above a table of 2025
+    (154722, dict(page=25, quote="Arrendamentos - 689 689", kind="lease", name_as_written="Arrendamentos", amounts=["689"],
+                  unit_as_written="Em milhares de Reais"), 689_000),
+    # a sentence below a table of 2024
+    (155072, dict(page=10, quote="parcela de R$ 950, registrada em “Outras Obrigações”, a ser paga em 2027", kind="acquisition_payable",
+                  name_as_written="parcela", amounts=["950"], unit_as_written="Em milhares de reais"), 950_000),
+    # 2 pages declare a unit, and the 1st one is that of the filing
+    (155466, dict(page=19, quote="R$ 1.166.450 (R$ 1.063.970 em 31 de dezembro de 2024) no consolidado", kind="receivables_sold",
+                  name_as_written="consolidado", amounts=["1.166.450"]), 1_166_450_000),
+])
+def test_a_right_amount_is_no_longer_refused(id_doc, one, value):
+    assert new(id_doc, [one]) == ([value], [])
+
+
+@pytest.mark.parametrize("id_doc, one, value", [
+    (147180, dict(page=39, quote="fev/27 68.333 6.076 14.418 88.827", period_label="fev/27", from_months=12, to_months=24,
+                  amounts=["88.827"], amount_basis="carrying"), 88_827_000),
+    (147180, dict(page=39, quote="Após Fevereiro/30 86.926 - - 86.926", period_label="Após Fevereiro/30", from_months=60,
+                  amounts=["86.926"], amount_basis="carrying"), 86_926_000),
+    (159790, dict(page=54, quote="Arrendamento mercantil 38.626 189.852 - 228.478", period_label="Entre 1 e", from_months=12,
+                  to_months=24, amounts=["189.852"], amount_basis="carrying"), 189_852_000),
+    (154722, dict(page=53, quote="Mais de um ano e menos de cinco anos 161.727 51.651 188.863 60.602", from_months=12, to_months=60,
+                  period_label="Mais de um ano e menos de cinco anos", amounts=["188.863"],
+                  unit_as_written="Em milhares de Reais"), 188_863_000),
+])
+def test_a_right_period_is_no_longer_refused(id_doc, one, value):
+    assert new(id_doc, leases=[one]) == ([value], [])
+
+
+@pytest.mark.parametrize("id_doc, one, reason", [
+    # the page prints "Em milhões de Reais" by mistake
+    (155466, dict(page=31, quote="Consolidado 51.258 25.036 6.607 2.514 191 85.607", period_label="2026", period_basis="calendar",
+                  first_year="2026", last_year="2026", amounts=["51.258"], unit="million", unit_as_written="Em milhões de Reais"), "unit_conflict"),
+    # the columns are 2025 2024 2025 2024
+    (154722, dict(page=52, quote="2026 - 40.340 - 46.069", period_label="2026", period_basis="calendar", first_year="2026",
+                  last_year="2026", amounts=["46.069"], amount_basis="carrying", unit_as_written="Em milhares de Reais"), "amount_not_in_quote"),
+    # another column of a heading that breaks over 2 lines, and other months than the label
+    (159790, dict(page=54, quote="Arrendamento mercantil 38.626 189.852 - 228.478", period_label="Entre 1 e", from_months=12,
+                  to_months=24, amounts=["38.626"]), "amount_not_in_quote"),
+    (147180, dict(page=39, quote="fev/27 68.333 6.076 14.418 88.827", period_label="fev/27", from_months=0, to_months=12,
+                  amounts=["88.827"]), "label_months_mismatch"),
+])
+def test_a_wrong_maturity_is_refused(id_doc, one, reason):
+    values, problems = new(id_doc, leases=[one])
+    assert values == [] and len(problems) == 1 and reason in problems[0]
+
+
+def test_the_amount_of_the_prior_year_in_a_sentence_is_refused():
+    one = dict(page=59, kind="share_repurchase", name_as_written="opção de venda", unit_as_written="Em milhares de Reais")
+    quote = "exercício findo em 31 de dezembro de 2025, o montante é de R$651.384 (R$444.771 em 31"
+    assert new(154722, [one | dict(quote=quote, amounts=["651.384"])]) == ([651_384_000], [])
+    assert new(154722, [one | dict(quote=quote, amounts=["444.771"])])[0] == [], "the amount of 2024"

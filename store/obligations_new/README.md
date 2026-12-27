@@ -43,6 +43,9 @@ The owner settled 7 facts of 6 companies, and the pages settled the others (`dec
 of the 30 filings. They have `take: add`. A model that reads them right still loses them, so the score is that of the
 whole pipeline and not only of the model.
 
+This was the check of the test. It was corrected afterwards and now proves 23 of the 38 (`docs/BENCHMARK_OBLIGATIONS.md`, last section).
+`score.json` and `interval.json` of the benchmark hold the result of the test, from commit `318a612`. A new `--score` gives the later one.
+
 What is too unclear to be right or wrong is in `set_aside.json`: it gives no point and costs no point.
 
 Pictures: 3 tables of Lupatech, several of Armac and some of Camil and João Fortes have no text. Their facts are not in the key.
