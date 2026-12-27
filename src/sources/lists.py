@@ -14,7 +14,8 @@ refresh the lists. The date of capture is the date of the file.
     SILO-BZ                    a clone of SILO-BZ, or a link to one. It is only read.
 
 It writes cvm_datasets.json, ipe_types.json, fre_tables.json, fnet_types.json, named_sources.json and silo_tables.json.
-facts.json and HOW_TO_WRITE_A_CARD.md in the same directory are written by hand.
+In the same directory, facts.json and HOW_TO_WRITE_A_CARD.md are written by hand, and fnet_register_counts.json is an
+input: the documents of each category and type in the table fnet_document of SILO-BZ, for the period that it names.
 
 Every entry has 1 group, and the phase of that group writes its card. The rule: the types of the register and the tables
 of the reference form are "company"; Fundos.NET is "fund"; a dataset of CVM is "fund" when it is of funds, their
@@ -43,13 +44,8 @@ from src.sources.silo import READS, read_tables
 CVM = "https://dados.cvm.gov.br"
 IPE, FRE = "ipe_cia_aberta_2026", "fre_cia_aberta_2026"
 FNET = "https://fnet.bmfbovespa.com.br/fnet/publico/abrirGerenciadorDocumentosCertificadosCVM"
-EVIDENCE = "docs/ideation/2026-12-27-unread-sources-evidence.md"
+FNET_COUNTS = "fnet_register_counts.json"
 FUND = ("adm_cart-", "adm_fii-", "fi-", "fiagro-", "fidc-", "fie-", "fii-", "fip-", "securit-")
-# Documents of funds delivered in November 2026, counted in the register of SILO-BZ (EVIDENCE, "Funds and certificates")
-FNET_COUNTED = {
-    "Regulamento": 778, "Assembleia": 1496, "Relatório Gerencial": 528, "Fato Relevante": 356,
-    "Relatório de Agência de Rating": 221, "Demonstrações Financeiras": 235, "Prospecto": 26,
-}
 # Types that SILO-BZ reads the body of (its src/pipeline/fnet_diff.py:78 and src/pipeline/fnet_distribution.py:67)
 FNET_READ = {
     "Informe Mensal Estruturado": ["fnet_document", "fnet_document_body", "fnet_document_diff"],
@@ -154,33 +150,30 @@ def fre_tables(cache: Path) -> dict:
     return {"source_url": f"{CVM}/dados/CIA_ABERTA/DOC/FRE/DADOS/{FRE}.zip", "captured": captured, "entries": entries}
 
 
-def fnet_types(cache: Path) -> dict:
-    """The categories of the search page, and the types that a named file counts or reads."""
+def fnet_types(cache: Path, counts: Path) -> dict:
+    """1 entry for each category and type of the fund register, and for each category of the page that is not in it."""
     path, captured = _file(cache, "fnet_certificados.html")
     chosen = re.search(r'<select id="categoriaDocumento".*?</select>', path.read_text(encoding="utf-8"), re.DOTALL)
     options = re.findall(r'<option value="([1-9]\d*)"\s*>([^<]+)</option>', chosen[0]) if chosen else []
     if not options:
         raise ListError(f"{path}: the list of categories is not in the page")
-    entries = []
-    for number, text in options:
-        name = " ".join(html.unescape(text).split())
-        entries.append({
-            "id": f"fnet:category/{slug(name)}", "name": name, "group": "fund", "level": "category",
-            "category_id": int(number), "documents_2026_11": FNET_COUNTED.get(name),
-            "silo_tables": ["fnet_document"] if name in FNET_COUNTED else [],
-        })
-    categories = {entry["name"] for entry in entries}
-    for name in sorted((FNET_COUNTED.keys() | FNET_READ.keys()) - categories):
-        entries.append({
-            "id": f"fnet:type/{slug(name)}", "name": name, "group": "fund", "level": "type",
-            "documents_2026_11": FNET_COUNTED.get(name), "silo_tables": FNET_READ.get(name, ["fnet_document"]),
-        })
+    numbers = {" ".join(html.unescape(text).split()): int(number) for number, text in options}
+    register = json.loads(counts.read_text(encoding="utf-8"))
+    kinds = [(row["category"], row["type"], row["documents"]) for row in register["rows"]]
+    kinds += [(name, "", None) for name in numbers.keys() - {category for category, _, _ in kinds}]
     return {
-        "source_url": FNET, "captured": captured, "counts_from": EVIDENCE,
-        "note": "The categories are all the options of the page. The types are only those that the evidence file "
-                "counts or SILO-BZ reads: the page loads the others with a script, and the server refused the listing "
-                "(HTTP 403 on 2026-12-27). A null count means not counted.",
-        "entries": sorted(entries, key=lambda entry: entry["id"]),
+        "source_url": FNET, "captured": captured, "counts_from": f"store/sources/lists/{counts.name}",
+        "delivered_from": register["delivered_from"], "delivered_to": register["delivered_to"],
+        "note": "Entries with a count: every category and type of the fund register of SILO-BZ in the period. Entries "
+                "with a null count: categories of the search page with no document in that register in the period; "
+                "they are mostly of CRI and CRA. The types of the documents of CRI and CRA are not known: the page "
+                "loads them with a script, and the server refuses programs (HTTP 403 on 2026-12-27).",
+        "entries": [{
+            "id": "fnet:" + "/".join(slug(part) for part in (category, kind) if part),
+            "name": " > ".join(part for part in (category, kind) if part), "group": "fund",
+            "category": category, "type": kind, "category_id": numbers.get(category), "documents": documents,
+            "silo_tables": [] if documents is None else FNET_READ.get(kind, ["fnet_document"]),
+        } for category, kind, documents in sorted(kinds, key=lambda row: row[:2])],
     }
 
 
@@ -199,7 +192,7 @@ def write_lists(out: Path, cache: Path) -> dict[str, int]:
     tables = read_tables(cache / "SILO-BZ")
     lists = {
         "cvm_datasets": cvm_datasets(cache), "ipe_types": ipe_types(cache), "fre_tables": fre_tables(cache),
-        "fnet_types": fnet_types(cache), "named_sources": named_sources(),
+        "fnet_types": fnet_types(cache, out / FNET_COUNTS), "named_sources": named_sources(),
     }
     entries = [entry for content in lists.values() for entry in content["entries"]]
     ids = [entry["id"] for entry in entries]

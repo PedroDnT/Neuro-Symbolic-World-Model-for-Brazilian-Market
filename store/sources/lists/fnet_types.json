@@ -1,463 +1,469 @@
 {
  "source_url": "https://fnet.bmfbovespa.com.br/fnet/publico/abrirGerenciadorDocumentosCertificadosCVM",
  "captured": "2026-12-27",
- "counts_from": "docs/ideation/2026-12-27-unread-sources-evidence.md",
- "note": "The categories are all the options of the page. The types are only those that the evidence file counts or SILO-BZ reads: the page loads the others with a script, and the server refused the listing (HTTP 403 on 2026-12-27). A null count means not counted.",
+ "counts_from": "store/sources/lists/fnet_register_counts.json",
+ "delivered_from": "2026-06-01",
+ "delivered_to": "2026-11-30",
+ "note": "Entries with a count: every category and type of the fund register of SILO-BZ in the period. Entries with a null count: categories of the search page with no document in that register in the period; they are mostly of CRI and CRA. The types of the documents of CRI and CRA are not known: the page loads them with a script, and the server refuses programs (HTTP 403 on 2026-12-27).",
  "entries": [
   {
-   "id": "fnet:category/acordo_de_acionista",
+   "id": "fnet:acordo_de_acionista",
    "name": "Acordo de Acionista",
    "group": "fund",
-   "level": "category",
+   "category": "Acordo de Acionista",
+   "type": "",
    "category_id": 25,
-   "documents_2026_11": null,
+   "documents": null,
    "silo_tables": []
   },
   {
-   "id": "fnet:category/aditamento_de_termo_de_securitizacao",
+   "id": "fnet:aditamento_de_termo_de_securitizacao",
    "name": "Aditamento de Termo de Securitização",
    "group": "fund",
-   "level": "category",
+   "category": "Aditamento de Termo de Securitização",
+   "type": "",
    "category_id": 19,
-   "documents_2026_11": null,
+   "documents": null,
    "silo_tables": []
   },
   {
-   "id": "fnet:category/aditamentos",
+   "id": "fnet:aditamentos",
    "name": "Aditamentos",
    "group": "fund",
-   "level": "category",
+   "category": "Aditamentos",
+   "type": "",
    "category_id": 45,
-   "documents_2026_11": null,
+   "documents": null,
    "silo_tables": []
   },
   {
-   "id": "fnet:category/anexo_ao_regulamento",
+   "id": "fnet:anexo_ao_regulamento",
    "name": "Anexo ao Regulamento",
    "group": "fund",
-   "level": "category",
+   "category": "Anexo ao Regulamento",
+   "type": "",
    "category_id": 48,
-   "documents_2026_11": null,
-   "silo_tables": []
-  },
-  {
-   "id": "fnet:category/assembleia",
-   "name": "Assembleia",
-   "group": "fund",
-   "level": "category",
-   "category_id": 2,
-   "documents_2026_11": 1496,
+   "documents": 121,
    "silo_tables": [
     "fnet_document"
    ]
   },
   {
-   "id": "fnet:category/assembleia_especial_de_investidores",
+   "id": "fnet:assembleia/age",
+   "name": "Assembleia > AGE",
+   "group": "fund",
+   "category": "Assembleia",
+   "type": "AGE",
+   "category_id": 2,
+   "documents": 5919,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:assembleia/ago",
+   "name": "Assembleia > AGO",
+   "group": "fund",
+   "category": "Assembleia",
+   "type": "AGO",
+   "category_id": 2,
+   "documents": 2382,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:assembleia/ago_e",
+   "name": "Assembleia > AGO/E",
+   "group": "fund",
+   "category": "Assembleia",
+   "type": "AGO/E",
+   "category_id": 2,
+   "documents": 198,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:assembleia_especial_de_investidores",
    "name": "Assembleia especial de investidores",
    "group": "fund",
-   "level": "category",
+   "category": "Assembleia especial de investidores",
+   "type": "",
    "category_id": 46,
-   "documents_2026_11": null,
+   "documents": null,
    "silo_tables": []
   },
   {
-   "id": "fnet:category/ata_da_reuniao_do_conselho_de_administracao",
+   "id": "fnet:ata_da_reuniao_do_conselho_de_administracao",
    "name": "Ata da Reunião do Conselho de Administração",
    "group": "fund",
-   "level": "category",
+   "category": "Ata da Reunião do Conselho de Administração",
+   "type": "",
    "category_id": 37,
-   "documents_2026_11": null,
+   "documents": null,
    "silo_tables": []
   },
   {
-   "id": "fnet:category/ata_de_reuniao_da_diretoria",
+   "id": "fnet:ata_de_reuniao_da_diretoria",
    "name": "Ata de Reunião da Diretoria",
    "group": "fund",
-   "level": "category",
+   "category": "Ata de Reunião da Diretoria",
+   "type": "",
    "category_id": 47,
-   "documents_2026_11": null,
+   "documents": null,
    "silo_tables": []
   },
   {
-   "id": "fnet:category/atos_de_deliberacao_do_administrador",
-   "name": "Atos de Deliberação do Administrador",
+   "id": "fnet:atos_de_deliberacao_do_administrador/instrumento_particular_de_alteracao_do_regulamento",
+   "name": "Atos de Deliberação do Administrador > Instrumento Particular de Alteração do Regulamento",
    "group": "fund",
-   "level": "category",
+   "category": "Atos de Deliberação do Administrador",
+   "type": "Instrumento Particular de Alteração do Regulamento",
    "category_id": 11,
-   "documents_2026_11": null,
-   "silo_tables": []
+   "documents": 1984,
+   "silo_tables": [
+    "fnet_document"
+   ]
   },
   {
-   "id": "fnet:category/averbacao_ou_registro_do_termo_de_securitizacao",
+   "id": "fnet:atos_de_deliberacao_do_administrador/instrumento_particular_de_constituicao_encerramento_do_fundo",
+   "name": "Atos de Deliberação do Administrador > Instrumento Particular de Constituição/Encerramento do Fundo",
+   "group": "fund",
+   "category": "Atos de Deliberação do Administrador",
+   "type": "Instrumento Particular de Constituição/Encerramento do Fundo",
+   "category_id": 11,
+   "documents": 727,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:atos_de_deliberacao_do_administrador/instrumento_particular_de_emissao_de_cotas",
+   "name": "Atos de Deliberação do Administrador > Instrumento Particular de Emissão de Cotas",
+   "group": "fund",
+   "category": "Atos de Deliberação do Administrador",
+   "type": "Instrumento Particular de Emissão de Cotas",
+   "category_id": 11,
+   "documents": 874,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:averbacao_ou_registro_do_termo_de_securitizacao",
    "name": "Averbação ou Registro do Termo de Securitização",
    "group": "fund",
-   "level": "category",
+   "category": "Averbação ou Registro do Termo de Securitização",
+   "type": "",
    "category_id": 18,
-   "documents_2026_11": null,
+   "documents": null,
    "silo_tables": []
   },
   {
-   "id": "fnet:category/aviso_aos_cotistas",
+   "id": "fnet:aviso_aos_cotistas",
    "name": "Aviso aos Cotistas",
    "group": "fund",
-   "level": "category",
+   "category": "Aviso aos Cotistas",
+   "type": "",
    "category_id": 4,
-   "documents_2026_11": null,
-   "silo_tables": []
+   "documents": 1835,
+   "silo_tables": [
+    "fnet_document"
+   ]
   },
   {
-   "id": "fnet:category/aviso_aos_cotistas_estruturado",
-   "name": "Aviso aos Cotistas - Estruturado",
+   "id": "fnet:aviso_aos_cotistas_estruturado/proventos_em_dinheiro",
+   "name": "Aviso aos Cotistas - Estruturado > Proventos em dinheiro",
    "group": "fund",
-   "level": "category",
+   "category": "Aviso aos Cotistas - Estruturado",
+   "type": "Proventos em dinheiro",
    "category_id": 14,
-   "documents_2026_11": null,
-   "silo_tables": []
+   "documents": 180,
+   "silo_tables": [
+    "fnet_document"
+   ]
   },
   {
-   "id": "fnet:category/aviso_aos_investidores",
+   "id": "fnet:aviso_aos_cotistas_estruturado/rendimentos_e_amortizacoes",
+   "name": "Aviso aos Cotistas - Estruturado > Rendimentos e Amortizações",
+   "group": "fund",
+   "category": "Aviso aos Cotistas - Estruturado",
+   "type": "Rendimentos e Amortizações",
+   "category_id": 14,
+   "documents": 2861,
+   "silo_tables": [
+    "fnet_distribution",
+    "fnet_distribution_body",
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:aviso_aos_investidores",
    "name": "Aviso aos Investidores",
    "group": "fund",
-   "level": "category",
+   "category": "Aviso aos Investidores",
+   "type": "",
    "category_id": 20,
-   "documents_2026_11": null,
+   "documents": null,
    "silo_tables": []
   },
   {
-   "id": "fnet:category/comunicacao_de_alteracao_do_auditor_independente",
+   "id": "fnet:comunicado_ao_mercado/esclarecimentos_de_consulta_b3_cvm",
+   "name": "Comunicado ao Mercado > Esclarecimentos de consulta B3 / CVM",
+   "group": "fund",
+   "category": "Comunicado ao Mercado",
+   "type": "Esclarecimentos de consulta B3 / CVM",
+   "category_id": 3,
+   "documents": 75,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:comunicado_ao_mercado/outros_comunicados_nao_considerados_fatos_relevantes",
+   "name": "Comunicado ao Mercado > Outros Comunicados Não Considerados Fatos Relevantes",
+   "group": "fund",
+   "category": "Comunicado ao Mercado",
+   "type": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "category_id": 3,
+   "documents": 1578,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:comunicacao_de_alteracao_do_auditor_independente",
    "name": "Comunicação de alteração do auditor independente",
    "group": "fund",
-   "level": "category",
+   "category": "Comunicação de alteração do auditor independente",
+   "type": "",
    "category_id": 26,
-   "documents_2026_11": null,
+   "documents": null,
    "silo_tables": []
   },
   {
-   "id": "fnet:category/comunicado_ao_mercado",
-   "name": "Comunicado ao Mercado",
-   "group": "fund",
-   "level": "category",
-   "category_id": 3,
-   "documents_2026_11": null,
-   "silo_tables": []
-  },
-  {
-   "id": "fnet:category/dados_economico_financeiros",
+   "id": "fnet:dados_economico_financeiros",
    "name": "Dados Econômico Financeiros",
    "group": "fund",
-   "level": "category",
+   "category": "Dados Econômico Financeiros",
+   "type": "",
    "category_id": 27,
-   "documents_2026_11": null,
+   "documents": null,
    "silo_tables": []
   },
   {
-   "id": "fnet:category/documentos_de_oferta_de_distribuicao_publica",
+   "id": "fnet:documentos_de_oferta_de_distribuicao_publica",
    "name": "Documentos de Oferta de Distribuição Pública",
    "group": "fund",
-   "level": "category",
+   "category": "Documentos de Oferta de Distribuição Pública",
+   "type": "",
    "category_id": 16,
-   "documents_2026_11": null,
+   "documents": null,
    "silo_tables": []
   },
   {
-   "id": "fnet:category/escritura_instrumento_de_emissao",
+   "id": "fnet:escritura_instrumento_de_emissao",
    "name": "Escritura/Instrumento de Emissão",
    "group": "fund",
-   "level": "category",
+   "category": "Escritura/Instrumento de Emissão",
+   "type": "",
    "category_id": 44,
-   "documents_2026_11": null,
+   "documents": null,
    "silo_tables": []
   },
   {
-   "id": "fnet:category/estatuto_social",
+   "id": "fnet:estatuto_social",
    "name": "Estatuto Social",
    "group": "fund",
-   "level": "category",
+   "category": "Estatuto Social",
+   "type": "",
    "category_id": 28,
-   "documents_2026_11": null,
+   "documents": null,
    "silo_tables": []
   },
   {
-   "id": "fnet:category/falencia",
+   "id": "fnet:falencia",
    "name": "Falência",
    "group": "fund",
-   "level": "category",
+   "category": "Falência",
+   "type": "",
    "category_id": 29,
-   "documents_2026_11": null,
+   "documents": null,
    "silo_tables": []
   },
   {
-   "id": "fnet:category/fato_relevante",
+   "id": "fnet:fato_relevante",
    "name": "Fato Relevante",
    "group": "fund",
-   "level": "category",
+   "category": "Fato Relevante",
+   "type": "",
    "category_id": 1,
-   "documents_2026_11": 356,
+   "documents": 2131,
    "silo_tables": [
     "fnet_document"
    ]
   },
   {
-   "id": "fnet:category/formulario_cadastral",
+   "id": "fnet:formulario_cadastral",
    "name": "Formulário Cadastral",
    "group": "fund",
-   "level": "category",
+   "category": "Formulário Cadastral",
+   "type": "",
    "category_id": 39,
-   "documents_2026_11": null,
+   "documents": null,
    "silo_tables": []
   },
   {
-   "id": "fnet:category/formulario_de_referencia",
+   "id": "fnet:formulario_de_referencia",
    "name": "Formulário de Referência",
    "group": "fund",
-   "level": "category",
+   "category": "Formulário de Referência",
+   "type": "",
    "category_id": 30,
-   "documents_2026_11": null,
+   "documents": null,
    "silo_tables": []
   },
   {
-   "id": "fnet:category/informacoes_da_spe_subsidiaria_integral_exclusivo_para_s2",
+   "id": "fnet:informacoes_da_spe_subsidiaria_integral_exclusivo_para_s2",
    "name": "Informações da SPE subsidiária integral - exclusivo para S2",
    "group": "fund",
-   "level": "category",
+   "category": "Informações da SPE subsidiária integral - exclusivo para S2",
+   "type": "",
    "category_id": 42,
-   "documents_2026_11": null,
+   "documents": null,
    "silo_tables": []
   },
   {
-   "id": "fnet:category/informacoes_para_registro_de_oferta_de_cra",
-   "name": "Informações para Registro de Oferta de CRA",
-   "group": "fund",
-   "level": "category",
-   "category_id": 21,
-   "documents_2026_11": null,
-   "silo_tables": []
-  },
-  {
-   "id": "fnet:category/informacoes_para_registro_de_oferta_de_cri",
-   "name": "Informações para Registro de Oferta de CRI",
-   "group": "fund",
-   "level": "category",
-   "category_id": 22,
-   "documents_2026_11": null,
-   "silo_tables": []
-  },
-  {
-   "id": "fnet:category/informacoes_para_registro_provisorio_de_oferta_de_cri",
+   "id": "fnet:informacoes_para_registro_provisorio_de_oferta_de_cri",
    "name": "Informações para Registro Provisório de Oferta de CRI",
    "group": "fund",
-   "level": "category",
+   "category": "Informações para Registro Provisório de Oferta de CRI",
+   "type": "",
    "category_id": 23,
-   "documents_2026_11": null,
+   "documents": null,
    "silo_tables": []
   },
   {
-   "id": "fnet:category/informe_mensal_de_outros_titulos_de_securitizacao",
+   "id": "fnet:informacoes_para_registro_de_oferta_de_cra",
+   "name": "Informações para Registro de Oferta de CRA",
+   "group": "fund",
+   "category": "Informações para Registro de Oferta de CRA",
+   "type": "",
+   "category_id": 21,
+   "documents": null,
+   "silo_tables": []
+  },
+  {
+   "id": "fnet:informacoes_para_registro_de_oferta_de_cri",
+   "name": "Informações para Registro de Oferta de CRI",
+   "group": "fund",
+   "category": "Informações para Registro de Oferta de CRI",
+   "type": "",
+   "category_id": 22,
+   "documents": null,
+   "silo_tables": []
+  },
+  {
+   "id": "fnet:informe_mensal_de_outros_titulos_de_securitizacao",
    "name": "Informe Mensal de Outros Títulos de Securitização",
    "group": "fund",
-   "level": "category",
+   "category": "Informe Mensal de Outros Títulos de Securitização",
+   "type": "",
    "category_id": 31,
-   "documents_2026_11": null,
+   "documents": null,
    "silo_tables": []
   },
   {
-   "id": "fnet:category/informe_trimestral",
+   "id": "fnet:informe_trimestral",
    "name": "Informe Trimestral",
    "group": "fund",
-   "level": "category",
+   "category": "Informe Trimestral",
+   "type": "",
    "category_id": 32,
-   "documents_2026_11": null,
+   "documents": null,
    "silo_tables": []
   },
   {
-   "id": "fnet:category/informes_periodicos",
-   "name": "Informes Periódicos",
+   "id": "fnet:informes_periodicos/balancete",
+   "name": "Informes Periódicos > Balancete",
    "group": "fund",
-   "level": "category",
+   "category": "Informes Periódicos",
+   "type": "Balancete",
    "category_id": 6,
-   "documents_2026_11": null,
-   "silo_tables": []
-  },
-  {
-   "id": "fnet:category/instrumento_de_emissao_e_aditamentos",
-   "name": "Instrumento de Emissão e aditamentos",
-   "group": "fund",
-   "level": "category",
-   "category_id": 41,
-   "documents_2026_11": null,
-   "silo_tables": []
-  },
-  {
-   "id": "fnet:category/laudo_de_avaliacao_conclusao_de_negocio",
-   "name": "Laudo de Avaliação (Conclusão de Negócio)",
-   "group": "fund",
-   "level": "category",
-   "category_id": 13,
-   "documents_2026_11": null,
-   "silo_tables": []
-  },
-  {
-   "id": "fnet:category/listagem_e_admissao_a_negociacao_de_cotas",
-   "name": "Listagem e Admissão à Negociação de Cotas",
-   "group": "fund",
-   "level": "category",
-   "category_id": 24,
-   "documents_2026_11": null,
-   "silo_tables": []
-  },
-  {
-   "id": "fnet:category/oferta_publica_de_aquisicao_de_cotas",
-   "name": "Oferta Pública de Aquisição de Cotas",
-   "group": "fund",
-   "level": "category",
-   "category_id": 12,
-   "documents_2026_11": null,
-   "silo_tables": []
-  },
-  {
-   "id": "fnet:category/oferta_publica_de_distribuicao_de_cotas",
-   "name": "Oferta Pública de Distribuição de Cotas",
-   "group": "fund",
-   "level": "category",
-   "category_id": 8,
-   "documents_2026_11": null,
-   "silo_tables": []
-  },
-  {
-   "id": "fnet:category/outras_demonstracoes_financeiras",
-   "name": "Outras Demonstrações Financeiras",
-   "group": "fund",
-   "level": "category",
-   "category_id": 43,
-   "documents_2026_11": null,
-   "silo_tables": []
-  },
-  {
-   "id": "fnet:category/outras_informacoes",
-   "name": "Outras Informações",
-   "group": "fund",
-   "level": "category",
-   "category_id": 10,
-   "documents_2026_11": null,
-   "silo_tables": []
-  },
-  {
-   "id": "fnet:category/outros_titulos_de_securitizacao",
-   "name": "Outros Títulos de Securitização",
-   "group": "fund",
-   "level": "category",
-   "category_id": 40,
-   "documents_2026_11": null,
-   "silo_tables": []
-  },
-  {
-   "id": "fnet:category/politica_de_negociacao_de_valores_mobiliarios",
-   "name": "Política de Negociação de Valores Mobiliários",
-   "group": "fund",
-   "level": "category",
-   "category_id": 33,
-   "documents_2026_11": null,
-   "silo_tables": []
-  },
-  {
-   "id": "fnet:category/politicas_de_governanca_corporativa",
-   "name": "Políticas de Governança Corporativa",
-   "group": "fund",
-   "level": "category",
-   "category_id": 9,
-   "documents_2026_11": null,
-   "silo_tables": []
-  },
-  {
-   "id": "fnet:category/recuperacao_extrajudicial",
-   "name": "Recuperação Extrajudicial",
-   "group": "fund",
-   "level": "category",
-   "category_id": 34,
-   "documents_2026_11": null,
-   "silo_tables": []
-  },
-  {
-   "id": "fnet:category/recuperacao_judicial",
-   "name": "Recuperação Judicial",
-   "group": "fund",
-   "level": "category",
-   "category_id": 35,
-   "documents_2026_11": null,
-   "silo_tables": []
-  },
-  {
-   "id": "fnet:category/regulamento",
-   "name": "Regulamento",
-   "group": "fund",
-   "level": "category",
-   "category_id": 5,
-   "documents_2026_11": 778,
+   "documents": 1355,
    "silo_tables": [
     "fnet_document"
    ]
   },
   {
-   "id": "fnet:category/regulamento_de_emissores_b3",
-   "name": "Regulamento de Emissores B3",
+   "id": "fnet:informes_periodicos/composicao_da_carteira_cda",
+   "name": "Informes Periódicos > Composição da Carteira (CDA)",
    "group": "fund",
-   "level": "category",
-   "category_id": 15,
-   "documents_2026_11": null,
-   "silo_tables": []
-  },
-  {
-   "id": "fnet:category/relatorio_de_agencia_classificadora_de_risco",
-   "name": "Relatório de agência classificadora de risco",
-   "group": "fund",
-   "level": "category",
-   "category_id": 36,
-   "documents_2026_11": null,
-   "silo_tables": []
-  },
-  {
-   "id": "fnet:category/relatorios",
-   "name": "Relatórios",
-   "group": "fund",
-   "level": "category",
-   "category_id": 7,
-   "documents_2026_11": null,
-   "silo_tables": []
-  },
-  {
-   "id": "fnet:category/termo_de_securitizacao",
-   "name": "Termo de Securitização",
-   "group": "fund",
-   "level": "category",
-   "category_id": 17,
-   "documents_2026_11": null,
-   "silo_tables": []
-  },
-  {
-   "id": "fnet:category/valores_mobiliarios_detidos",
-   "name": "Valores mobiliários detidos",
-   "group": "fund",
-   "level": "category",
-   "category_id": 38,
-   "documents_2026_11": null,
-   "silo_tables": []
-  },
-  {
-   "id": "fnet:type/demonstracoes_financeiras",
-   "name": "Demonstrações Financeiras",
-   "group": "fund",
-   "level": "type",
-   "documents_2026_11": 235,
+   "category": "Informes Periódicos",
+   "type": "Composição da Carteira (CDA)",
+   "category_id": 6,
+   "documents": 6027,
    "silo_tables": [
     "fnet_document"
    ]
   },
   {
-   "id": "fnet:type/informe_mensal_estruturado",
-   "name": "Informe Mensal Estruturado",
+   "id": "fnet:informes_periodicos/demonstracoes_financeiras",
+   "name": "Informes Periódicos > Demonstrações Financeiras",
    "group": "fund",
-   "level": "type",
-   "documents_2026_11": null,
+   "category": "Informes Periódicos",
+   "type": "Demonstrações Financeiras",
+   "category_id": 6,
+   "documents": 2241,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:informes_periodicos/demonstracoes_financeiras_de_devedores_ou_coobrigados",
+   "name": "Informes Periódicos > Demonstrações Financeiras de Devedores ou Coobrigados",
+   "group": "fund",
+   "category": "Informes Periódicos",
+   "type": "Demonstrações Financeiras de Devedores ou Coobrigados",
+   "category_id": 6,
+   "documents": 21,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:informes_periodicos/informe_anual_estruturado",
+   "name": "Informes Periódicos > Informe Anual Estruturado",
+   "group": "fund",
+   "category": "Informes Periódicos",
+   "type": "Informe Anual Estruturado",
+   "category_id": 6,
+   "documents": 587,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:informes_periodicos/informe_diario",
+   "name": "Informes Periódicos > Informe Diário",
+   "group": "fund",
+   "category": "Informes Periódicos",
+   "type": "Informe Diário",
+   "category_id": 6,
+   "documents": 29450,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:informes_periodicos/informe_mensal_estruturado",
+   "name": "Informes Periódicos > Informe Mensal Estruturado",
+   "group": "fund",
+   "category": "Informes Periódicos",
+   "type": "Informe Mensal Estruturado",
+   "category_id": 6,
+   "documents": 57569,
    "silo_tables": [
     "fnet_document",
     "fnet_document_body",
@@ -465,46 +471,496 @@
    ]
   },
   {
-   "id": "fnet:type/prospecto",
-   "name": "Prospecto",
+   "id": "fnet:informes_periodicos/informe_trimestral",
+   "name": "Informes Periódicos > Informe Trimestral",
    "group": "fund",
-   "level": "type",
-   "documents_2026_11": 26,
+   "category": "Informes Periódicos",
+   "type": "Informe Trimestral",
+   "category_id": 6,
+   "documents": 9686,
    "silo_tables": [
     "fnet_document"
    ]
   },
   {
-   "id": "fnet:type/relatorio_de_agencia_de_rating",
-   "name": "Relatório de Agência de Rating",
+   "id": "fnet:informes_periodicos/informe_trimestral_estruturado",
+   "name": "Informes Periódicos > Informe Trimestral Estruturado",
    "group": "fund",
-   "level": "type",
-   "documents_2026_11": 221,
+   "category": "Informes Periódicos",
+   "type": "Informe Trimestral Estruturado",
+   "category_id": 6,
+   "documents": 2943,
    "silo_tables": [
     "fnet_document"
    ]
   },
   {
-   "id": "fnet:type/relatorio_gerencial",
-   "name": "Relatório Gerencial",
+   "id": "fnet:informes_periodicos/lamina_de_informacoes_basicas",
+   "name": "Informes Periódicos > Lâmina de Informações Básicas",
    "group": "fund",
-   "level": "type",
-   "documents_2026_11": 528,
+   "category": "Informes Periódicos",
+   "type": "Lâmina de Informações Básicas",
+   "category_id": 6,
+   "documents": 76,
    "silo_tables": [
     "fnet_document"
    ]
   },
   {
-   "id": "fnet:type/rendimentos_e_amortizacoes",
-   "name": "Rendimentos e Amortizações",
+   "id": "fnet:informes_periodicos/relatorio_do_representante_de_cotistas",
+   "name": "Informes Periódicos > Relatório do Representante de Cotistas",
    "group": "fund",
-   "level": "type",
-   "documents_2026_11": null,
+   "category": "Informes Periódicos",
+   "type": "Relatório do Representante de Cotistas",
+   "category_id": 6,
+   "documents": 2,
    "silo_tables": [
-    "fnet_distribution",
-    "fnet_distribution_body",
     "fnet_document"
    ]
+  },
+  {
+   "id": "fnet:instrumento_de_emissao_e_aditamentos",
+   "name": "Instrumento de Emissão e aditamentos",
+   "group": "fund",
+   "category": "Instrumento de Emissão e aditamentos",
+   "type": "",
+   "category_id": 41,
+   "documents": null,
+   "silo_tables": []
+  },
+  {
+   "id": "fnet:laudo_de_avaliacao_conclusao_de_negocio",
+   "name": "Laudo de Avaliação (Conclusão de Negócio)",
+   "group": "fund",
+   "category": "Laudo de Avaliação (Conclusão de Negócio)",
+   "type": "",
+   "category_id": 13,
+   "documents": 42,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:listagem_e_admissao_a_negociacao_de_cotas",
+   "name": "Listagem e Admissão à Negociação de Cotas",
+   "group": "fund",
+   "category": "Listagem e Admissão à Negociação de Cotas",
+   "type": "",
+   "category_id": 24,
+   "documents": null,
+   "silo_tables": []
+  },
+  {
+   "id": "fnet:oferta_publica_de_aquisicao_de_cotas",
+   "name": "Oferta Pública de Aquisição de Cotas",
+   "group": "fund",
+   "category": "Oferta Pública de Aquisição de Cotas",
+   "type": "",
+   "category_id": 12,
+   "documents": null,
+   "silo_tables": []
+  },
+  {
+   "id": "fnet:oferta_publica_de_distribuicao_de_cotas/anexo_39_v_art_10_1o_inciso_i_da_icvm_472",
+   "name": "Oferta Pública de Distribuição de Cotas > Anexo 39-V (art. 10 §1º, inciso I da ICVM 472)",
+   "group": "fund",
+   "category": "Oferta Pública de Distribuição de Cotas",
+   "type": "Anexo 39-V (art. 10 §1º, inciso I da ICVM 472)",
+   "category_id": 8,
+   "documents": 22,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:oferta_publica_de_distribuicao_de_cotas/anuncio_de_encerramento",
+   "name": "Oferta Pública de Distribuição de Cotas > Anúncio de Encerramento",
+   "group": "fund",
+   "category": "Oferta Pública de Distribuição de Cotas",
+   "type": "Anúncio de Encerramento",
+   "category_id": 8,
+   "documents": 890,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:oferta_publica_de_distribuicao_de_cotas/anuncio_de_inicio",
+   "name": "Oferta Pública de Distribuição de Cotas > Anúncio de Início",
+   "group": "fund",
+   "category": "Oferta Pública de Distribuição de Cotas",
+   "type": "Anúncio de Início",
+   "category_id": 8,
+   "documents": 1024,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:oferta_publica_de_distribuicao_de_cotas/aviso_ao_mercado",
+   "name": "Oferta Pública de Distribuição de Cotas > Aviso ao Mercado",
+   "group": "fund",
+   "category": "Oferta Pública de Distribuição de Cotas",
+   "type": "Aviso ao Mercado",
+   "category_id": 8,
+   "documents": 227,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:oferta_publica_de_distribuicao_de_cotas/aviso_de_modificacao_de_oferta",
+   "name": "Oferta Pública de Distribuição de Cotas > Aviso de Modificação de Oferta",
+   "group": "fund",
+   "category": "Oferta Pública de Distribuição de Cotas",
+   "type": "Aviso de Modificação de Oferta",
+   "category_id": 8,
+   "documents": 71,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:oferta_publica_de_distribuicao_de_cotas/formulario_de_liberacao_para_negociacao_das_cotas",
+   "name": "Oferta Pública de Distribuição de Cotas > Formulário de Liberação para Negociação das Cotas",
+   "group": "fund",
+   "category": "Oferta Pública de Distribuição de Cotas",
+   "type": "Formulário de Liberação para Negociação das Cotas",
+   "category_id": 8,
+   "documents": 187,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:oferta_publica_de_distribuicao_de_cotas/formulario_de_subscricao_de_cotas_estruturado",
+   "name": "Oferta Pública de Distribuição de Cotas > Formulário de Subscrição de Cotas (Estruturado)",
+   "group": "fund",
+   "category": "Oferta Pública de Distribuição de Cotas",
+   "type": "Formulário de Subscrição de Cotas (Estruturado)",
+   "category_id": 8,
+   "documents": 57,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:oferta_publica_de_distribuicao_de_cotas/informe_anual_followon",
+   "name": "Oferta Pública de Distribuição de Cotas > Informe Anual - Followon",
+   "group": "fund",
+   "category": "Oferta Pública de Distribuição de Cotas",
+   "type": "Informe Anual - Followon",
+   "category_id": 8,
+   "documents": 1,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:oferta_publica_de_distribuicao_de_cotas/lamina_de_oferta_de_fidc",
+   "name": "Oferta Pública de Distribuição de Cotas > Lâmina de Oferta de FIDC",
+   "group": "fund",
+   "category": "Oferta Pública de Distribuição de Cotas",
+   "type": "Lâmina de Oferta de FIDC",
+   "category_id": 8,
+   "documents": 44,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:oferta_publica_de_distribuicao_de_cotas/lamina_de_oferta_de_fundos_fechados",
+   "name": "Oferta Pública de Distribuição de Cotas > Lâmina de Oferta de Fundos Fechados",
+   "group": "fund",
+   "category": "Oferta Pública de Distribuição de Cotas",
+   "type": "Lâmina de Oferta de Fundos Fechados",
+   "category_id": 8,
+   "documents": 133,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:oferta_publica_de_distribuicao_de_cotas/outros_documentos",
+   "name": "Oferta Pública de Distribuição de Cotas > Outros Documentos",
+   "group": "fund",
+   "category": "Oferta Pública de Distribuição de Cotas",
+   "type": "Outros Documentos",
+   "category_id": 8,
+   "documents": 50,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:oferta_publica_de_distribuicao_de_cotas/prospecto",
+   "name": "Oferta Pública de Distribuição de Cotas > Prospecto",
+   "group": "fund",
+   "category": "Oferta Pública de Distribuição de Cotas",
+   "type": "Prospecto",
+   "category_id": 8,
+   "documents": 225,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:outras_demonstracoes_financeiras/demonstracoes_financeiras_encerramento_de_atividades",
+   "name": "Outras Demonstrações Financeiras > Demonstrações Financeiras - Encerramento de atividades",
+   "group": "fund",
+   "category": "Outras Demonstrações Financeiras",
+   "type": "Demonstrações Financeiras - Encerramento de atividades",
+   "category_id": 43,
+   "documents": 158,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:outras_demonstracoes_financeiras/demonstracoes_financeiras_fusao_cisao_e_incorporacao",
+   "name": "Outras Demonstrações Financeiras > Demonstrações Financeiras - Fusão, cisão e incorporação",
+   "group": "fund",
+   "category": "Outras Demonstrações Financeiras",
+   "type": "Demonstrações Financeiras - Fusão, cisão e incorporação",
+   "category_id": 43,
+   "documents": 90,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:outras_demonstracoes_financeiras/demonstracoes_financeiras_substituicao_de_administrador",
+   "name": "Outras Demonstrações Financeiras > Demonstrações Financeiras - Substituição de administrador",
+   "group": "fund",
+   "category": "Outras Demonstrações Financeiras",
+   "type": "Demonstrações Financeiras - Substituição de administrador",
+   "category_id": 43,
+   "documents": 210,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:outras_informacoes/demonstracoes_financeiras_em_ingles",
+   "name": "Outras Informações > Demonstrações financeiras em inglês",
+   "group": "fund",
+   "category": "Outras Informações",
+   "type": "Demonstrações financeiras em inglês",
+   "category_id": 10,
+   "documents": 7,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:outras_informacoes/outros_documentos",
+   "name": "Outras Informações > Outros Documentos",
+   "group": "fund",
+   "category": "Outras Informações",
+   "type": "Outros Documentos",
+   "category_id": 10,
+   "documents": 111,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:outras_informacoes/perfil_do_fundo_estruturado",
+   "name": "Outras Informações > Perfil do Fundo (Estruturado)",
+   "group": "fund",
+   "category": "Outras Informações",
+   "type": "Perfil do Fundo (Estruturado)",
+   "category_id": 10,
+   "documents": 2,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:outras_informacoes/relatorio_gerencial_em_ingles",
+   "name": "Outras Informações > Relatório gerencial em inglês",
+   "group": "fund",
+   "category": "Outras Informações",
+   "type": "Relatório gerencial em inglês",
+   "category_id": 10,
+   "documents": 25,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:outras_informacoes/rentabilidade",
+   "name": "Outras Informações > Rentabilidade",
+   "group": "fund",
+   "category": "Outras Informações",
+   "type": "Rentabilidade",
+   "category_id": 10,
+   "documents": 110,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:outros_titulos_de_securitizacao",
+   "name": "Outros Títulos de Securitização",
+   "group": "fund",
+   "category": "Outros Títulos de Securitização",
+   "type": "",
+   "category_id": 40,
+   "documents": null,
+   "silo_tables": []
+  },
+  {
+   "id": "fnet:politica_de_negociacao_de_valores_mobiliarios",
+   "name": "Política de Negociação de Valores Mobiliários",
+   "group": "fund",
+   "category": "Política de Negociação de Valores Mobiliários",
+   "type": "",
+   "category_id": 33,
+   "documents": null,
+   "silo_tables": []
+  },
+  {
+   "id": "fnet:politicas_de_governanca_corporativa",
+   "name": "Políticas de Governança Corporativa",
+   "group": "fund",
+   "category": "Políticas de Governança Corporativa",
+   "type": "",
+   "category_id": 9,
+   "documents": null,
+   "silo_tables": []
+  },
+  {
+   "id": "fnet:recuperacao_extrajudicial",
+   "name": "Recuperação Extrajudicial",
+   "group": "fund",
+   "category": "Recuperação Extrajudicial",
+   "type": "",
+   "category_id": 34,
+   "documents": null,
+   "silo_tables": []
+  },
+  {
+   "id": "fnet:recuperacao_judicial",
+   "name": "Recuperação Judicial",
+   "group": "fund",
+   "category": "Recuperação Judicial",
+   "type": "",
+   "category_id": 35,
+   "documents": null,
+   "silo_tables": []
+  },
+  {
+   "id": "fnet:regulamento",
+   "name": "Regulamento",
+   "group": "fund",
+   "category": "Regulamento",
+   "type": "",
+   "category_id": 5,
+   "documents": 4573,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:regulamento_de_emissores_b3",
+   "name": "Regulamento de Emissores B3",
+   "group": "fund",
+   "category": "Regulamento de Emissores B3",
+   "type": "",
+   "category_id": 15,
+   "documents": null,
+   "silo_tables": []
+  },
+  {
+   "id": "fnet:relatorio_de_agencia_classificadora_de_risco",
+   "name": "Relatório de agência classificadora de risco",
+   "group": "fund",
+   "category": "Relatório de agência classificadora de risco",
+   "type": "",
+   "category_id": 36,
+   "documents": null,
+   "silo_tables": []
+  },
+  {
+   "id": "fnet:relatorios/outros_relatorios",
+   "name": "Relatórios > Outros Relatórios",
+   "group": "fund",
+   "category": "Relatórios",
+   "type": "Outros Relatórios",
+   "category_id": 7,
+   "documents": 307,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:relatorios/press_release",
+   "name": "Relatórios > Press - Release",
+   "group": "fund",
+   "category": "Relatórios",
+   "type": "Press - Release",
+   "category_id": 7,
+   "documents": 2,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:relatorios/relatorio_anual",
+   "name": "Relatórios > Relatório Anual",
+   "group": "fund",
+   "category": "Relatórios",
+   "type": "Relatório Anual",
+   "category_id": 7,
+   "documents": 3,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:relatorios/relatorio_gerencial",
+   "name": "Relatórios > Relatório Gerencial",
+   "group": "fund",
+   "category": "Relatórios",
+   "type": "Relatório Gerencial",
+   "category_id": 7,
+   "documents": 2831,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:relatorios/relatorio_de_agencia_de_rating",
+   "name": "Relatórios > Relatório de Agência de Rating",
+   "group": "fund",
+   "category": "Relatórios",
+   "type": "Relatório de Agência de Rating",
+   "category_id": 7,
+   "documents": 941,
+   "silo_tables": [
+    "fnet_document"
+   ]
+  },
+  {
+   "id": "fnet:termo_de_securitizacao",
+   "name": "Termo de Securitização",
+   "group": "fund",
+   "category": "Termo de Securitização",
+   "type": "",
+   "category_id": 17,
+   "documents": null,
+   "silo_tables": []
+  },
+  {
+   "id": "fnet:valores_mobiliarios_detidos",
+   "name": "Valores mobiliários detidos",
+   "group": "fund",
+   "category": "Valores mobiliários detidos",
+   "type": "",
+   "category_id": 38,
+   "documents": null,
+   "silo_tables": []
   }
  ]
 }

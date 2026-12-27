@@ -12,7 +12,8 @@ A card is 1 JSON file for 1 source or 1 family of documents: `store/sources/card
    ```
 
 2. Read the entry in `store/sources/lists/`. It has the number of documents, the columns of a table, and `silo_tables`: the
-   tables of SILO-BZ that already hold it.
+   tables of SILO-BZ that already hold it. In `fnet_types.json` a null count is a category with no document in the fund
+   register in 6 months, mostly of CRI and CRA: the types inside it are not known, so say in the card what you saw.
 3. Open 2 or 3 real documents of different layouts when the source is a candidate. For a table, open the table.
 4. Write the card. Put every entry that it answers for in `covers`. An entry can have more than 1 card.
 5. An entry that is not worth a card goes to `cards/<group>/exclusions.json`, with the reason:

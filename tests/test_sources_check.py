@@ -205,7 +205,13 @@ def cache(tmp_path, monkeypatch):
         archive.writestr("fre_cia_aberta_auditor_2026.csv", "CNPJ_Companhia;Auditor\n1;a\n1;b\n")
     (cache / "fnet_certificados.html").write_text(
         '<select id="categoriaDocumento" name="x"><option value="0">Todos</option>'
-        '<option value="5"  >Regulamento</option></select>', encoding="utf-8")
+        '<option value="5"  >Regulamento</option><option value="17"  >Termo de  Securitização</option></select>',
+        encoding="utf-8")
+    (tmp_path / "lists").mkdir()
+    (tmp_path / "lists/fnet_register_counts.json").write_text(json.dumps({
+        "delivered_from": "2026-01-01", "delivered_to": "2026-01-31", "rows": [
+            {"category": "Regulamento", "type": "", "documents": 3},
+            {"category": "Aviso", "type": "Rendimentos e Amortizações", "documents": 2}]}), encoding="utf-8")
     silo = cache / "SILO-BZ"
     (silo / "src/store/migrations").mkdir(parents=True)
     (silo / "src/store/schema.sql").write_text(
@@ -230,7 +236,10 @@ def test_the_lists_are_counted_from_the_files(tmp_path, cache, capsys):
     assert (meeting["id"], meeting["documents"], meeting["species"]) == ("ipe:assembleia/age", 1, {"Ata": 1})
     assert (report["id"], report["documents_with_protocol"], report["silo_tables"]) == ("ipe:relatorio", 0, [])
     assert content["fre_tables"]["entries"][0]["rows"] == 2
-    assert "fnet:category/regulamento" in [entry["id"] for entry in content["fnet_types"]["entries"]]
+    assert [(entry["id"], entry["category_id"], entry["documents"], len(entry["silo_tables"]))
+            for entry in content["fnet_types"]["entries"]] == [
+        ("fnet:aviso/rendimentos_e_amortizacoes", None, 2, 3), ("fnet:regulamento", 5, 3, 1),
+        ("fnet:termo_de_securitizacao", 17, None, 0)]
     assert len(content["silo_tables"]["commit"]) == 40
 
 
@@ -243,7 +252,7 @@ def test_a_bad_file_writes_no_list(tmp_path, cache, name, text):
         (cache / name).write_text(text)
     out = tmp_path / "lists"
     assert lists.main([str(out), "--cache", str(cache)]) == 1
-    assert not out.exists()
+    assert [path.name for path in out.iterdir()] == ["fnet_register_counts.json"]
 
 
 # --- the committed files -----------------------------------------------------------------------------
