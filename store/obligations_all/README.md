@@ -37,3 +37,28 @@ The plan says that 2 independent readers control 10 companies. These are the 10,
 - ELDORADO BRASIL CELULOSE S.A. (`155858`)
 - TELEFÔNICA BRASIL S.A (`154821`)
 - PRIO FORTE S.A. (`155753`)
+
+## The reading and its control, stage 1 (2026-12-27)
+
+2 models read the 30 filings for US$ 0.63: 60 of 60 readings finished. [`facts.csv`](facts.csv) has 233 facts `agreed`, 158 `to_review` and 89 `refused`.
+Then 2 independent readers, both AI agents, read the 10 companies of the control without the replies of the models. Their files are in [`readings/`](readings/).
+
+| `agreed` facts of the 10 companies | Facts |
+|---|---|
+| Both readers give the same fact | 59 |
+| 1 reader or none gives it, and the page proves it (PRIO Forte, page 37) | 2 |
+| Wrong (CSN, page 5: payments by instalment of a purchase, stored as open balances) | 2 |
+
+**61 of 63 are right: 97 %** (95 % interval: 89 % to 99 %, Wilson; the facts of 1 company are not independent, so the true interval is wider).
+The rule of the plan is 95 %, so the next stage can start.
+
+What this does not show:
+
+- A fact that both readers give counts as right without a 3rd look. The readers and the person who settled the 4 differences are AI agents.
+- The 2 readers agree on 84 facts. The models have 61 of them as `agreed` and 19 as `to_review`, and 4 are in neither.
+- Of the 38 `to_review` facts of these companies, 19 are given by both readers, 7 by 1 and 12 by none. None of them can be used before a review.
+
+Problems of the files and of the check:
+
+- **Ecorodovias Infraestrutura** (`155429`): no page prints the unit of the tables, so nothing is proven. Another file of the company is needed.
+- 17 of 30 first replies of one model and 19 of the other needed a 2nd call. The most frequent refusals: an amount of the prior year, and a unit that is not proven.

@@ -1,0 +1,735 @@
+{
+ "id_doc": 155600,
+ "company": "MOVIDA PARTICIPACOES SA",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "14bfc2b0a3606da471db35f8e94d8dfcc0ec7e2078cfc14714e03d64d8d5c514",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T13:43:32+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 48,
+      "quote": "Saldo em 31 de dezembro de 2025 627 656.480 657.107 15.948 673.580 689.528",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamentos por direito de uso",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "689.528"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 49,
+      "quote": "Saldo em 31 de dezembro de 2025 69.796",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamentos a pagar a instituições financeiras",
+      "counterparty": "instituições financeiras",
+      "measure": "balance",
+      "amounts": [
+       "69.796"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 43,
+      "quote": "Fornecedores - \nRisco sacado\n3,57% jan/26 30.340 68.354 (80.724) (723) 174 155 17.576",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Risco sacado",
+      "counterparty": "bancos",
+      "measure": "balance",
+      "amounts": [
+       "17.576"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 47,
+      "quote": "Passivo de cessão de direitos creditórios no encerramento do exercício 1.990.509 743.229 1.991.643 872.511",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "Passivo de cessão de direitos creditórios no encerramento do exercício",
+      "counterparty": "terceiros",
+      "measure": "balance",
+      "amounts": [
+       "1.991.643"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 24,
+      "quote": "Aquisição de empresas a pagar - - 27.462 27.462 - - 32.383 32.383",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Aquisição de empresas a pagar",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "27.462"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 24,
+      "quote": "Consórcio a pagar - - 11.729 11.729 - - - -",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Consórcio a pagar",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "11.729"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 48,
+      "quote": "Até 1 ano 627 153.784 154.411 2.156 141.526 143.682 15.948 161.970 177.918 14.262 153.086 167.348",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "177.918"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 48,
+      "quote": "Após 1° ano - 155.313 155.313 199 106.909 107.108 - 158.871 158.871 8.201 109.214 117.415",
+      "period_label": "Após 1° ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "158.871"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 48,
+      "quote": "Após 2° ano - 113.890 113.890 - 86.587 86.587 - 116.760 116.760 - 88.361 88.361",
+      "period_label": "Após 2° ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 36,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "116.760"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 48,
+      "quote": "Após 3° ano - 76.663 76.663 - 59.013 59.013 - 78.173 78.173 - 60.323 60.323",
+      "period_label": "Após 3° ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": 48,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "78.173"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 48,
+      "quote": "Após 4° ano - 52.667 52.667 - 32.722 32.722 - 52.969 52.969 - 33.038 33.038",
+      "period_label": "Após 4° ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 48,
+      "to_months": 60,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "52.969"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 48,
+      "quote": "Mais de 5 anos - 104.163 104.163 - 115.758 115.758 - 104.837 104.837 - 115.758 115.758",
+      "period_label": "Mais de 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "104.837"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 32,
+      "quote": "Arrendamentos por direitos de uso 689.528 924.009 237.443 450.586 235.980",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "237.443"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 32,
+      "quote": "Arrendamentos por direitos de uso 689.528 924.009 237.443 450.586 235.980",
+      "period_label": "De 1 a 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "450.586"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 32,
+      "quote": "Arrendamentos por direitos de uso 689.528 924.009 237.443 450.586 235.980",
+      "period_label": "Acima de 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "235.980"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 32,
+      "quote": "Arrendamentos a pagar a instituições financeiras 69.796 69.796 69.796 - -",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "69.796"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.01019395476",
+   "cost_basis": "reported",
+   "input_tokens": 80211,
+   "output_tokens": 14830
+  },
+  {
+   "time": "2026-12-27T13:45:03+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 49,
+      "quote": "Passivo de arrendamento 657.107 685.494 689.528 719.316",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "689.528"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 49,
+      "quote": "Saldo em 31 de dezembro de 2025 69.796",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamentos a pagar",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "69.796"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 43,
+      "quote": "Fornecedores - \nRisco sacado\n3,57% jan/26 30.340 68.354 (80.724) (723) 174 155 17.576",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Risco sacado",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "17.576"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 47,
+      "quote": "Passivo de cessão de direitos creditórios no encerramento do exercício 1.990.509 743.229 1.991.643 872.511",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "Passivo de cessão de direitos creditórios",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.991.643"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 24,
+      "quote": "Aquisição de empresas a pagar - - 27.462 27.462 - - 32.383 32.383",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Aquisição de empresas a pagar",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "27.462"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 24,
+      "quote": "Consórcio a pagar - - 11.729 11.729 - - - -",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Consórcio a pagar",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "11.729"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 48,
+      "quote": "Até 1 ano 627 153.784 154.411 2.156 141.526 143.682 15.948 161.970 177.918 14.262 153.086 167.348",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "177.918"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 48,
+      "quote": "Após 1° ano - 155.313 155.313 199 106.909 107.108 - 158.871 158.871 8.201 109.214 117.415",
+      "period_label": "Após 1° ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "158.871"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 48,
+      "quote": "Após 2° ano - 113.890 113.890 - 86.587 86.587 - 116.760 116.760 - 88.361 88.361",
+      "period_label": "Após 2° ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "116.760"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 48,
+      "quote": "Após 3° ano - 76.663 76.663 - 59.013 59.013 - 78.173 78.173 - 60.323 60.323",
+      "period_label": "Após 3° ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "78.173"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 48,
+      "quote": "Após 4° ano - 52.667 52.667 - 32.722 32.722 - 52.969 52.969 - 33.038 33.038",
+      "period_label": "Após 4° ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 48,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "52.969"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 48,
+      "quote": "Mais de 5 anos - 104.163 104.163 - 115.758 115.758 - 104.837 104.837 - 115.758 115.758",
+      "period_label": "Mais de 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "104.837"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 32,
+      "quote": "Arrendamentos por direitos de uso 689.528 924.009 237.443 450.586 235.980",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "237.443"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 32,
+      "quote": "Arrendamentos por direitos de uso 689.528 924.009 237.443 450.586 235.980",
+      "period_label": "De 1 a 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "450.586"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 32,
+      "quote": "Arrendamentos por direitos de uso 689.528 924.009 237.443 450.586 235.980",
+      "period_label": "Acima de 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "235.980"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 49,
+      "quote": "Circulante 69.796",
+      "period_label": "Circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "69.796"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 32,
+      "quote": "Arrendamentos a pagar a instituições financeiras 69.796 69.796 69.796 - -",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "69.796"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.004502223",
+   "cost_basis": "reported",
+   "input_tokens": 81037,
+   "output_tokens": 15213
+  }
+ ]
+}

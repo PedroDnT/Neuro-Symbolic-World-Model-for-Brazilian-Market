@@ -1,0 +1,402 @@
+{
+ "id_doc": 147552,
+ "company": "RAÍZEN S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "050beb804cef64548f0e4ca17aec40c2e036774c9456476203e9ca78abd3a868",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T13:34:42+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 92,
+      "quote": "Valor bruto 11.478.147 16.122.175",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "11.478.147"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 86,
+      "quote": "7.131.202 9.446.087 9.597.400 11.235.968",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Convênios",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "9.597.400"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 59,
+      "quote": "refere-se ao capital a ser integralizado em moeda corrente nacional pela controlada direta Raízen Serviços e Participações, no montante de R$ 173.646, com vencimento em até 5 anos",
+      "source": "text",
+      "kind": "acquisition_payable",
+      "name_as_written": "capital a ser integralizado",
+      "counterparty": "Posto Mime S.A.",
+      "measure": "balance",
+      "amounts": [
+       "173.646"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 59,
+      "quote": "a controlada direta Raízen Serviços reconheceu o montante de R$ 45.612 referente ao compromisso assumido a título de earn-out por performance operacional e deverá ser liquidado no prazo de até 5 anos.",
+      "source": "text",
+      "kind": "acquisition_payable",
+      "name_as_written": "earn-out por performance operacional",
+      "counterparty": "Posto Mime S.A.",
+      "measure": "balance",
+      "amounts": [
+       "45.612"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 108,
+      "quote": "Passivo financeiro com clientes (2) - - 1.211.770 -",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Passivo financeiro com clientes",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.211.770"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 108,
+      "quote": "Passivo financeiro - FIAGRO (5) - - 313.115 278.498",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Passivo financeiro - FIAGRO",
+      "counterparty": "FIAGRO",
+      "measure": "balance",
+      "amounts": [
+       "313.115"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 92,
+      "quote": "2025 2.653.647 3.721.927",
+      "period_label": "2025",
+      "period_basis": "calendar",
+      "first_year": "2025",
+      "starts_after_first_year": false,
+      "last_year": "2025",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "2.653.647"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$"
+     },
+     {
+      "page": 92,
+      "quote": "2025 2.653.647 3.721.927",
+      "period_label": "2025",
+      "period_basis": "calendar",
+      "first_year": "2025",
+      "starts_after_first_year": false,
+      "last_year": "2025",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "3.721.927"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$"
+     },
+     {
+      "page": 92,
+      "quote": "2026 2.250.216 3.164.526",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "2.250.216"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$"
+     },
+     {
+      "page": 92,
+      "quote": "2026 2.250.216 3.164.526",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "3.164.526"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$"
+     },
+     {
+      "page": 92,
+      "quote": "2027 1.767.738 2.464.096",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "1.767.738"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$"
+     },
+     {
+      "page": 92,
+      "quote": "2027 1.767.738 2.464.096",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "2.464.096"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$"
+     },
+     {
+      "page": 92,
+      "quote": "2028 1.365.564 1.872.296",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "1.365.564"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$"
+     },
+     {
+      "page": 92,
+      "quote": "2028 1.365.564 1.872.296",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "1.872.296"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$"
+     },
+     {
+      "page": 92,
+      "quote": "2029 958.331 1.318.186",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "958.331"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$"
+     },
+     {
+      "page": 92,
+      "quote": "2029 958.331 1.318.186",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "1.318.186"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$"
+     },
+     {
+      "page": 92,
+      "quote": "Após 2030 2.482.651 3.581.144",
+      "period_label": "Após 2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": true,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "2.482.651"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$"
+     },
+     {
+      "page": 92,
+      "quote": "Após 2030 2.482.651 3.581.144",
+      "period_label": "Após 2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": true,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "3.581.144"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.0096490548",
+   "cost_basis": "reported",
+   "input_tokens": 114931,
+   "output_tokens": 4861
+  }
+ ]
+}

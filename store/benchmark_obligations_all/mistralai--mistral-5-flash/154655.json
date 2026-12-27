@@ -1,0 +1,173 @@
+{
+ "id_doc": 154655,
+ "company": "MOTIVA INFRAESTRUTURA DE MOBILIDADE S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "8848d415cd29930643310011531f97387efff46496badee29e7cea356d4ec958",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T13:39:53+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 7,
+      "quote": "Saldo em 31 de dezembro de 2025 (7.107.425) (30.133.266) - (398.763) (491.185) (94.267) (26.918) 103.116 (38.148.708)",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "(26.918)"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 1,
+      "quote": "A Companhia reconheceu o ganho de R$ 161.946, no patrimônio líquido, e o valor de R$ 30.000 a pagar à Invepar foi registrado na rubrica Outras obrigações.",
+      "source": "text",
+      "kind": "acquisition_payable",
+      "name_as_written": "parcela adicional",
+      "counterparty": "Invepar",
+      "measure": "balance",
+      "amounts": [
+       "30.000"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 3,
+      "quote": "Adiantamento para futuro aumento de capital 909 -287 1.196 909 -287 1.196",
+      "source": "table",
+      "kind": "share_financing",
+      "name_as_written": "Adiantamento para futuro aumento de capital",
+      "counterparty": "Controladoras da holding e Outras partes relacionadas",
+      "measure": "balance",
+      "amounts": [
+       "1.196"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 3,
+      "quote": "Debêntures e notas comerciais -- 671.909 671.909 -- 940.573 940.573",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Debêntures e notas comerciais",
+      "counterparty": "Outras partes relacionadas",
+      "measure": "balance",
+      "amounts": [
+       "671.909"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de Reais",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 6,
+      "quote": "sendo que para fins de garantia da parcela controvertida dos anos-calendários de 2014 a 2017, houve a apresentação de seguro, atualmente no valor de R$ 215.750 (R$ 202.255 em 31 de dezembro de 2024)",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "seguro",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "215.750"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de Reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 6,
+      "quote": "Além de efetuar depósitos judiciais, foram contratadas fianças judiciais para os processos em andamento, cujo montante em 31 de dezembro de 2025 é de R$ 21.175 (R$ 20.216 em 31 de dezembro de 2024).",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "fianças judiciais",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "21.175"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de Reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00861974784",
+   "cost_basis": "reported",
+   "input_tokens": 75344,
+   "output_tokens": 9908
+  }
+ ]
+}

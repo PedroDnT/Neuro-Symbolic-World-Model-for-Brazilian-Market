@@ -1,0 +1,334 @@
+{
+ "id_doc": 154723,
+ "company": "NEOENERGIA S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "9c56d12955c842c5053dd6305f46bc5537fedaa941bf5ba3e915e223ffb65c90",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T13:36:34+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 88,
+      "quote": "Passivo de arrendamento 248 - - 243 - -",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "248"
+      ],
+      "unit": "million",
+      "unit_as_written": "milhões de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 58,
+      "quote": "Total 119 109",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Operações de desconto de títulos ou Risco Sacado",
+      "counterparty": "instituições financeiras",
+      "measure": "balance",
+      "amounts": [
+       "119"
+      ],
+      "unit": "million",
+      "unit_as_written": "milhões de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 58,
+      "quote": "Total desembolsado 346 348",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Operações de desconto de títulos ou Risco Sacado",
+      "counterparty": "instituições financeiras",
+      "measure": "period_total",
+      "amounts": [
+       "346"
+      ],
+      "unit": "million",
+      "unit_as_written": "milhões de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 33,
+      "quote": "Em 31 de dezembro de 2025 e 2024, a Companhia na função de agente de cobrança monitorava os valores a serem coletados e repassados para as instituições financeiras nos montantes de R$922 e R$313, respectivamente.",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "recebíveis alienados",
+      "counterparty": "instituições financeiras",
+      "measure": "balance",
+      "amounts": [
+       "922"
+      ],
+      "unit": "million",
+      "unit_as_written": "milhões de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 33,
+      "quote": "Valor de face antes da Alienação 2.496 313",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "recebíveis alienados",
+      "counterparty": "instituições financeiras",
+      "measure": "period_total",
+      "amounts": [
+       "2.496"
+      ],
+      "unit": "million",
+      "unit_as_written": "milhões de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 33,
+      "quote": "Durante os exercícios de 2025 e 2024, os recebíveis alienados e integralmente baixados representam um deslocamento positivo de caixa, na média, de 37 dias.",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "recebíveis alienados e integralmente baixados",
+      "counterparty": null,
+      "measure": "term_days",
+      "amounts": [
+       "37"
+      ],
+      "unit": null,
+      "unit_as_written": null,
+      "recorded": "not_stated"
+     },
+     {
+      "page": 46,
+      "quote": "Em dezembro de 2025, a EDF Hidro efetuou o depósito de R$ 275 na conta garantia (“escrow account”), controlada pela Companhia, a título de antecipação de parte do valor a ser pago pela venda das ações da EAPSA.",
+      "source": "text",
+      "kind": "share_financing",
+      "name_as_written": "Garantia de Compra – Águas da Pedra",
+      "counterparty": "EDF Hidro",
+      "measure": "balance",
+      "amounts": [
+       "275"
+      ],
+      "unit": "million",
+      "unit_as_written": "milhões de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 88,
+      "quote": "Em 31 de dezembro de 2025, o total de garantias financeiras concedidas pela Companhia para determinadas joint ventures e coligadas totalizaram R$ 3.432.",
+      "source": "text",
+      "kind": "third_party_guarantee",
+      "name_as_written": "garantias financeiras concedidas",
+      "counterparty": "joint ventures e coligadas",
+      "measure": "balance",
+      "amounts": [
+       "3.432"
+      ],
+      "unit": "million",
+      "unit_as_written": "milhões de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 70,
+      "quote": "Caução em garantia (1) 851 773",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Caução em garantia",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "851"
+      ],
+      "unit": "million",
+      "unit_as_written": "milhões de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00853961724",
+   "cost_basis": "reported",
+   "input_tokens": 76789,
+   "output_tokens": 9065
+  },
+  {
+   "time": "2026-12-27T13:37:41+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 58,
+      "quote": "Total 119 109",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "O valor das obrigações",
+      "counterparty": "instituições financeiras",
+      "measure": "balance",
+      "amounts": [
+       "119"
+      ],
+      "unit": "million",
+      "unit_as_written": "milhões de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 58,
+      "quote": "Total desembolsado 346 348",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Total desembolsado",
+      "counterparty": "instituições financeiras",
+      "measure": "period_total",
+      "amounts": [
+       "346"
+      ],
+      "unit": "million",
+      "unit_as_written": "milhões de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 70,
+      "quote": "Garantia de Compra – Águas da Pedra 275 -",
+      "source": "table",
+      "kind": "share_financing",
+      "name_as_written": "Garantia de Compra – Águas da Pedra",
+      "counterparty": "EDF Hidro",
+      "measure": "balance",
+      "amounts": [
+       "275"
+      ],
+      "unit": "million",
+      "unit_as_written": "milhões de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00350117064",
+   "cost_basis": "reported",
+   "input_tokens": 77282,
+   "output_tokens": 11209
+  }
+ ]
+}

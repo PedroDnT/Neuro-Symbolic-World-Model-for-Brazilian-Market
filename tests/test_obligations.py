@@ -370,3 +370,18 @@ def test_a_table_with_and_without_future_inflation_is_no_discounted_and_undiscou
     both = [year(18, quote, "2026", "21.606", ("2026", "2026"), "carrying"), year(18, quote, "2026", "22.492", ("2026", "2026"), "undiscounted")]
     values, problems = new(155691, leases=both)
     assert values == [] and len(problems) == 2 and all("inflation" in one for one in problems)
+
+
+def test_an_alarm_moves_an_agreed_fact_to_review():
+    from src.obligations.facts import alarms
+
+    def row(kind, value, measure="balance", period=""):
+        return {"status": "agreed", "reason": "", "kind": kind, "measure": measure, "period": period, "value": value}
+
+    rows = [row("lease", "100"), row("bank_guarantee", "5000"), row("supplier_finance", "7"), row("receivables_sold", "7"),
+            row("lease_maturity", "60", "carrying", "relative 0 12"), row("lease_maturity", "41", "carrying", "relative 12 24")]
+    alarms(rows, Decimal(1000))
+    assert [one["status"] for one in rows] == ["agreed", "to_review", "to_review", "to_review", "agreed", "agreed"]
+    rows = [row("lease", "100"), row("lease_maturity", "60", "carrying", "relative 0 12")]
+    alarms(rows, Decimal(1000))
+    assert rows[1]["reason"] == "the periods do not add up to a lease balance" and rows[1]["value"] == "60"

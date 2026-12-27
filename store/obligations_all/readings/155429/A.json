@@ -1,0 +1,84 @@
+{
+ "reader": "A",
+ "id_doc": 155429,
+ "notes": [
+  "All pages: no words give the unit of the amounts (no \"milhares\" heading), so unit is not_stated although the amounts look like thousands.",
+  "Page 23: the FIDC_ECO that pays the suppliers is the own investment fund of the group and not a bank, so supplier_finance fits with doubt.",
+  "Page 94: the risco sacado balance with Banco Bradesco is R$0 at 31/12/2025, so only the period total is an item.",
+  "Page 90 (CGMP receipts in 30 to 60 days) and page 88 (clients and suppliers due in up to 45 days) print no average collection term, so no term_days item was given.",
+  "Page 79: the Operação Infinita Highway fines payable in instalments (balance R$35.338) show no interest and are penalties, so they were not given as other.",
+  "Page 73: the total 5.743.105 of Seguro Garantia is given as 1 bank_guarantee item; the Fiança Bancária named for loans (pages 43-48) has no amount.",
+  "Pages 52 and 91: 2 undiscounted lease schedules with different period splits are both given.",
+  "Left out, page 52, kind lease, measure balance, amount 293.224, quote \"Passivo de arrendamento: 3.362 4.745 293.224 242.195\", reason: unit_unknown, because no page declares a unit.",
+  "Left out, page 23, kind supplier_finance, measure balance, amount 27.624, quote \"Em 31 de dezembro de 2025, o valor antecipado em favor dos fornecedores é de R$27.624 (R$6.217 em 31 de dezembro de 2024).\", reason: unit_unknown, because no page declares a unit.",
+  "Left out, page 94, kind supplier_finance, measure period_total, amount 4.579, quote \"Os pagamentos totais efetuados pelas instituições financeiras aos fornecedores que participam do acordo de financiamento de fornecedor – risco sacado, em 2025, foram de R$4.579 (em 2024, R$ 9.532).\", reason: unit_unknown, because no page declares a unit.",
+  "Left out, page 73, kind bank_guarantee, measure balance, amount 5.743.105, quote \"Atualização Monetária Ecovias Raposo Castello 29/3/2026 Pottencial 797.978 5.743.105\", reason: unit_unknown, because no page declares a unit.",
+  "Left out, page 52, kind lease, measure maturity \"Menos de 1 ano\" (undiscounted), amount 183.821, quote \"Menos de 1 ano 1.879 2.014 183.821 113.524\", reason: unit_unknown, because no page declares a unit.",
+  "Left out, page 52, kind lease, measure maturity \"Entre 1 e 2 anos\" (undiscounted), amount 83.467, quote \"Entre 1 e 2 anos 836 1.756 83.467 83.688\", reason: unit_unknown, because no page declares a unit.",
+  "Left out, page 52, kind lease, measure maturity \"Entre 2 e 5 anos\" (undiscounted), amount 58.935, quote \"Entre 2 e 5 anos 1.317 2.154 58.935 78.189\", reason: unit_unknown, because no page declares a unit.",
+  "Left out, page 52, kind lease, measure maturity \"Acima de 5 anos\" (undiscounted), amount 2.803, quote \"Acima de 5 anos - - 2.803 4.672\", reason: unit_unknown, because no page declares a unit.",
+  "Left out, page 91, kind lease, measure maturity \"1 ano\" (undiscounted), amount 183.821, quote \"Passivo de arrendamento 183.821 83.467 37.760 23.978\", reason: unit_unknown, because no page declares a unit.",
+  "Left out, page 91, kind lease, measure maturity \"2 anos\" (undiscounted), amount 83.467, quote \"Passivo de arrendamento 183.821 83.467 37.760 23.978\", reason: unit_unknown, because no page declares a unit.",
+  "Left out, page 91, kind lease, measure maturity \"3 anos\" (undiscounted), amount 37.760, quote \"Passivo de arrendamento 183.821 83.467 37.760 23.978\", reason: unit_unknown, because no page declares a unit.",
+  "Left out, page 91, kind lease, measure maturity \"4 anos em diante\" (undiscounted), amount 23.978, quote \"Passivo de arrendamento 183.821 83.467 37.760 23.978\", reason: unit_unknown, because no page declares a unit.",
+  "Answers lease, supplier_finance and bank_guarantee should be found; they are not_found only because the check refuses every item without a unit."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [],
+ "lease_maturities": []
+}

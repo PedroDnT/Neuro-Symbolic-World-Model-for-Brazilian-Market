@@ -1,0 +1,219 @@
+{
+ "reader": "A",
+ "id_doc": 155858,
+ "notes": [
+  "p26: the consolidated (45.911) payable to Banco Original is labelled 'Cessão de crédito' with footnote (vi) on sold client credits and sits in Fornecedores; read as open receivables_sold balance, though it could instead be part of or overlap the risco sacado (39.635, p37) or collections to pass on.",
+  "p37/p31/p50: customer advances of 5.286.112 under wood sale and swap contracts are read as other because p31 gives monetary correction and p50 a financial expense of 42.206; the p37 split prints the typo '4.990.60'."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 36,
+   "quote": "Saldo no fim do exercício 2.188.529 1.675.985 2.299.493 1.818.554",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "arrendamentos a pagar",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "2.299.493"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 37,
+   "quote": "o montante de R$ 39.633, na controladora, e R$ 39.635, no consolidado, (R$ 10.476 \nem 31 de dezembro de 2024) relativos a operações de risco sacado",
+   "source": "footnote",
+   "kind": "supplier_finance",
+   "name_as_written": "risco sacado",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "39.635"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 26,
+   "quote": "Banco Original Cessão de crédito \n(vi) (14.210) - (45.911) -",
+   "source": "table",
+   "kind": "receivables_sold",
+   "name_as_written": "Cessão de crédito",
+   "counterparty": "Banco Original",
+   "measure": "balance",
+   "amounts": [
+    "(45.911)"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 25,
+   "quote": "Em 2025, a Companhia realizou cessões de créditos de determinados clientes a instituições financeiras, no \nmontante de R$ 507.983",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "cessões de créditos",
+   "counterparty": null,
+   "measure": "period_total",
+   "amounts": [
+    "507.983"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 37,
+   "quote": "Em 31 de dezembro de 2025, o saldo totalizava R$ 5.286.112",
+   "source": "text",
+   "kind": "other",
+   "name_as_written": "Adiantamentos de clientes",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "5.286.112"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 20,
+   "quote": "Arrendamentos a pagar 513.956 417.429 381.002 3.167.287 4.479.674",
+   "period_label": "Menos de 1 ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "513.956"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 20,
+   "quote": "Arrendamentos a pagar 513.956 417.429 381.002 3.167.287 4.479.674",
+   "period_label": "01 a 02 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 24,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "417.429"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 20,
+   "quote": "Arrendamentos a pagar 513.956 417.429 381.002 3.167.287 4.479.674",
+   "period_label": "02 a 03 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 24,
+   "to_months": 36,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "381.002"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 20,
+   "quote": "Arrendamentos a pagar 513.956 417.429 381.002 3.167.287 4.479.674",
+   "period_label": "Após 3 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 36,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "3.167.287"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ ]
+}

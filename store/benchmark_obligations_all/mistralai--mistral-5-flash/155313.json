@@ -1,0 +1,619 @@
+{
+ "id_doc": 155313,
+ "company": "VALE S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "09af2cdbb4453071aaa588ab4328caf200e8869b665b26baddafda3342681648",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T13:35:51+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 52,
+      "quote": "Total 4.414 3.678",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "3.678"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 16,
+      "quote": "Saldo total relativo a Acordos apresentado como Fornecedores e outras contas\na pagar\n7.627 8.349 6.711 6.816",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Saldo total relativo a Acordos apresentado como Fornecedores e outras contas a pagar",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "7.627"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 84,
+      "quote": "Adicionalmente, dependendo dos preços de minério de ferro nos próximos quatro anos, poderá haver um ajuste no preço da transação, o qual será reconhecido no resultado da Companhia, se houver.",
+      "source": "text",
+      "kind": "acquisition_payable",
+      "name_as_written": "ajuste no preço da transação",
+      "counterparty": "Anglo American plc",
+      "measure": "balance",
+      "amounts": [],
+      "unit": null,
+      "unit_as_written": null,
+      "recorded": "not_stated"
+     },
+     {
+      "page": 70,
+      "quote": "Coligadas e joint ventures 1.284 – 1 1.299 – 1",
+      "source": "table",
+      "kind": "third_party_guarantee",
+      "name_as_written": "Coligadas e joint ventures",
+      "counterparty": "determinadas coligadas e joint ventures",
+      "measure": "balance",
+      "amounts": [
+       "1.284"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 30,
+      "quote": "Em 31 de dezembro de 2025, a Companhia possui garantias emitidas por instituições financeiras no valor de R$6.240 (31 de dezembro de 2024: R$6.756) para as obrigações para desmobilização de ativos de suas operações da Vale Metais Básicos.",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "garantias emitidas por instituições financeiras",
+      "counterparty": "instituições financeiras",
+      "measure": "balance",
+      "amounts": [
+       "6.240"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 69,
+      "quote": "Além dos depósitos judiciais tributários, cíveis, trabalhistas e ambientais acima, a Companhia contratou R$19,2 bilhões (31 de dezembro de 2024: R$17,8 bilhões) de garantias para processos judiciais como alternativa aos depósitos judiciais.",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "garantias para processos judiciais",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "19,2"
+      ],
+      "unit": "billion",
+      "unit_as_written": "bilhões",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 17,
+      "quote": "Total do passivo contratual 699 10.831 11.530 976 11.651 12.627",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Total do passivo contratual",
+      "counterparty": "Wheaton Precious Metals Corp. (“Wheaton”), Cobalt 27 Capital Corp. (“Cobalt 27”) e Anglo Pacific Group",
+      "measure": "balance",
+      "amounts": [
+       "11.530"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 17,
+      "quote": "Os níveis de produção foram atingidos em 2023 e 2025, nos quais a Vale recebeu pagamentos adicionais de R$1.791 (US$370 milhões) e R$833 (US$144 milhões), respectivamente, que foram registrados nas obrigações de streaming.",
+      "source": "text",
+      "kind": "other",
+      "name_as_written": "pagamentos adicionais",
+      "counterparty": "Wheaton Precious Metals Corp. (“Wheaton”)",
+      "measure": "period_total",
+      "amounts": [
+       "833"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 53,
+      "quote": "Total 931 755 651 458 1.311 4.106",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "931"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 53,
+      "quote": "Total 931 755 651 458 1.311 4.106",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "755"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 53,
+      "quote": "Total 931 755 651 458 1.311 4.106",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "651"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 53,
+      "quote": "Total 931 755 651 458 1.311 4.106",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "458"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 53,
+      "quote": "Total 931 755 651 458 1.311 4.106",
+      "period_label": "2030 e subsequente",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "1.311"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.01009994832",
+   "cost_basis": "reported",
+   "input_tokens": 86612,
+   "output_tokens": 12194
+  },
+  {
+   "time": "2026-12-27T13:37:04+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "other",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 52,
+      "quote": "Passivo circulante 907 884\nPassivo não circulante 3.507 2.794\nTotal 4.414 3.678",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "3.678"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 16,
+      "quote": "Saldo total relativo a Acordos apresentado como Fornecedores e outras contas\na pagar\n7.627 8.349 6.711 6.816",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Saldo total relativo a Acordos apresentado como Fornecedores e outras contas a pagar",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "7.627"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 84,
+      "quote": "Adicionalmente, dependendo dos preços de minério de ferro nos próximos quatro anos, poderá haver um ajuste no preço da transação, o qual será reconhecido no resultado da Companhia, se houver.",
+      "source": "text",
+      "kind": "acquisition_payable",
+      "name_as_written": "ajuste no preço da transação",
+      "counterparty": "Anglo American plc",
+      "measure": "balance",
+      "amounts": [],
+      "unit": null,
+      "unit_as_written": null,
+      "recorded": "not_stated"
+     },
+     {
+      "page": 70,
+      "quote": "Coligadas e joint ventures 1.284 – 1 1.299 – 1",
+      "source": "table",
+      "kind": "third_party_guarantee",
+      "name_as_written": "Coligadas e joint ventures",
+      "counterparty": "Coligadas e joint ventures",
+      "measure": "balance",
+      "amounts": [
+       "1.284"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 30,
+      "quote": "Em 31 de dezembro de 2025, a Companhia possui garantias emitidas por instituições financeiras no valor de R$6.240 (31 de dezembro de 2024: R$6.756) para as obrigações para desmobilização de ativos de suas operações da Vale Metais Básicos.",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "garantias emitidas por instituições financeiras",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "6.240"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 69,
+      "quote": "Além dos depósitos judiciais tributários, cíveis, trabalhistas e ambientais acima, a Companhia contratou R$19,2 bilhões (31 de dezembro de 2024: R$17,8 bilhões) de garantias para processos judiciais como alternativa aos depósitos judiciais.",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "garantias para processos judiciais",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "19,2"
+      ],
+      "unit": "billion",
+      "unit_as_written": "bilhões",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 17,
+      "quote": "Total do passivo contratual 699 10.831 11.530 976 11.651 12.627",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Total do passivo contratual",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "11.530"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 17,
+      "quote": "Os níveis de produção foram atingidos em 2023 e 2025, nos quais a Vale recebeu pagamentos adicionais de R$1.791 (US$370 milhões) e R$833 (US$144 milhões), respectivamente, que foram registrados nas obrigações de streaming.",
+      "source": "text",
+      "kind": "other",
+      "name_as_written": "pagamentos adicionais",
+      "counterparty": "Wheaton Precious Metals Corp. (“Wheaton”)",
+      "measure": "period_total",
+      "amounts": [
+       "833"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 54,
+      "quote": "Títulos subordinados 23(a) 22 – 4.079 –",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Títulos subordinados",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "22",
+       "4.079"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 54,
+      "quote": "Em novembro de 2025, a Companhia concluiu a emissão de títulos subordinados, no valor de R$4.006 (US$750 milhões) vencimento em 2056 e juros com pagamentos semestrais à taxa inicial de 6% ao ano.",
+      "source": "text",
+      "kind": "other",
+      "name_as_written": "títulos subordinados",
+      "counterparty": null,
+      "measure": "period_total",
+      "amounts": [
+       "4.006"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 53,
+      "quote": "Total 931 755 651 458 1.311 4.106",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "931"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 53,
+      "quote": "Total 931 755 651 458 1.311 4.106",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "755"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 53,
+      "quote": "Total 931 755 651 458 1.311 4.106",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "651"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 53,
+      "quote": "Total 931 755 651 458 1.311 4.106",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "458"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     },
+     {
+      "page": 53,
+      "quote": "Total 931 755 651 458 1.311 4.106",
+      "period_label": "2030 e subsequente",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "1.311"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00355312584",
+   "cost_basis": "reported",
+   "input_tokens": 86822,
+   "output_tokens": 11246
+  }
+ ]
+}
