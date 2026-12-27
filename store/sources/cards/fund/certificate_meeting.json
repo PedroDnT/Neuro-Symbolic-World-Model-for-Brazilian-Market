@@ -62,7 +62,7 @@
  "silo": {
   "status": "planned",
   "tables": [],
-  "pointer": "docs/planning/CRI_SHADOW_TRIAL.md: a trial reads the decisions of 66 CRI from 2026-12-06 to 2027-01-05, in local files; FILING_SOURCE_GRAPH.md:30-31"
+  "pointer": "docs/planning/CRI_SHADOW_TRIAL.md: a trial reads the decisions of 66 CRI from 2026-12-06 to 2027-01-05, in local files; FILING_SOURCE_GRAPH.md:30-31; src/pipeline/filing_event_proposals.py checks proposed decisions"
  },
  "opened": [
   {
@@ -94,7 +94,7 @@
  },
  "value": {"score": 3, "reason": "It is the earliest public sign that a certificate is in trouble."},
  "effort": {
-  "score": 2,
-  "reason": "Short files with a text layer and a fixed order; the key is the issue and the series, which must be joined to the code."
+  "score": 3,
+  "reason": "Short files with a text layer, but legal prose, and the key is the issue and the series, which must be joined to the code."
  }
 }

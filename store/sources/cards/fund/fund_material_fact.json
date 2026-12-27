@@ -56,7 +56,7 @@
  "silo": {
   "status": "registered_only",
   "tables": ["fnet_document"],
-  "pointer": "src/store/schema.sql:1490: fnet_document holds the row of the register with its id, never the content"
+  "pointer": "src/store/schema.sql:1490: fnet_document holds the row of the register with its id, never the content. A reader exists, but only on demand: the investigator of the portfolio report picks the material facts and notices of a fund with an unusual movement (src/portfolio/investigator/run.py:783-789) and takes 1 sentence, the field evento (extract.py:99, 125). No table holds it"
  },
  "opened": [
   {
@@ -85,6 +85,12 @@
    {"subject": "administrator", "relation": "manages", "object": "fund"}
   ]
  },
- "value": {"score": 3, "reason": "It moves the price on the same day, and no open table has the content."},
- "effort": {"score": 2, "reason": "Short letters with a text layer; the type of the event must be classified."}
+ "value": {
+  "score": 2,
+  "reason": "An event that can move the price, but each notice is only 1 event, and the effect on income comes later in the monthly forms. Same scale as the material facts of companies."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "Short letters with a text layer, but free text: the type of the event must be classified and tested. A reader of 1 sentence exists."
+ }
 }

@@ -60,13 +60,13 @@
    "of": "the trustee",
    "printed": false,
    "fill_rate": 0.0,
-   "basis": "0 of the 24,027 rows of the member geral fill CNPJ_Agente_Fiduciario: only the name"
+   "basis": "0 of the 24,027 rows of the member geral fill CNPJ_Agente_Fiduciario: only the name. anbima_cri_cra has the CNPJ for the certificates that it covers (src/store/schema.sql:3319-3320)"
   }
  ],
  "format": ["csv"],
  "documents": {
   "count": 24027,
-  "basis": "monthly forms of 2,713 CRI in 2026 (member geral); CRA and the other titles were not counted"
+  "basis": "monthly forms of 2,713 CRI in 2026 (member geral), and 2,294 forms of 263 other titles; CRA was not counted"
  },
  "access": {
   "status": "open",
@@ -81,12 +81,17 @@
  "opened": [
   {
    "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
-   "layout": "CVM: 9 members, the archive of CRI; the archives of CRA and of other titles were not opened",
+   "layout": "CVM: 9 members, the archive of CRI; the archive of CRA was not opened",
+   "opened": "2026-12-27"
+  },
+  {
+   "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_OTS/DADOS/inf_mensal_ots_2026.zip",
+   "layout": "CVM: 8 members, the archive of the other titles; the credits are in the member direitos_creditorios",
    "opened": "2026-12-27"
   }
  ],
  "candidate": true,
- "reason": "The trustee (2,707 of 2,713 CRI), the guarantees in words, the rating agency and the age of the unpaid credits are open data. In their last form of 2026, 456 CRI had unpaid credits.",
+ "reason": "SILO-BZ has the trustee, with its CNPJ, only for the certificates in anbima_cri_cra. This form names it for 2,707 of 2,713 CRI. The guarantees in words, the rating agency and the age of the unpaid credits are open data. In their last form of 2026, 456 CRI had unpaid credits.",
  "question": "Que CRI têm créditos vencidos há mais de 180 dias, quem é o agente fiduciário e que garantia existe?",
  "feeds": {
   "entities": ["certificate", "trustee", "guarantee", "rating_agency", "issuer"],
@@ -96,7 +101,7 @@
    {"subject": "certificate", "relation": "guaranteed_by", "object": "guarantee"}
   ]
  },
- "value": {"score": 2, "reason": "Trustee, guarantee and delinquency of each certificate, every month; it is an open table."},
+ "value": {"score": 2, "reason": "Guarantee, delinquency and trustee of each certificate, every month; it is an open table."},
  "effort": {
   "score": 1,
   "reason": "Members of an archive with a reader and the same key; the texts are free text of the securitizer."

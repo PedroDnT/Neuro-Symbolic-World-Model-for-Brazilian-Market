@@ -80,7 +80,7 @@
  "silo": {
   "status": "planned",
   "tables": ["fnet_document"],
-  "pointer": "docs/planning/FILING_SOURCE_GRAPH.md:1-34: a local pilot reads the holdings of 2 layouts, and no table has them; src/pipeline/filing_source_graph.py"
+  "pointer": "docs/planning/FILING_SOURCE_GRAPH.md:1-34: a local pilot reads the holdings of 2 layouts, and no table has them; src/pipeline/filing_source_graph.py. The investigator of the portfolio report also reads 1 sentence of a report on demand (src/portfolio/investigator/run.py:789)"
  },
  "opened": [
   {
