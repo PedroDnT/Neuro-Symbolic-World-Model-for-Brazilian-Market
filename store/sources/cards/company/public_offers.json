@@ -81,7 +81,7 @@
   }
  ],
  "candidate": false,
- "reason": "SILO-BZ reads this table. The notices of start and end in the register repeat it: size, coordinator and investors by type. They were not opened by us: 2 sites refused. The restricted offers of ICVM 476 are in the same file and SILO-BZ left them out by decision.",
+ "reason": "SILO-BZ reads this table. The notices of start and end in the register repeat it: size, coordinator and investors by type. They were not opened: 1 site refused (HTTP 403) and 1 file was gone (HTTP 404). The restricted offers of ICVM 476 are in the same file and SILO-BZ left them out by decision.",
  "question": "Quem coordenou a oferta, de que valor, e quem comprou?",
  "feeds": {
   "entities": [
