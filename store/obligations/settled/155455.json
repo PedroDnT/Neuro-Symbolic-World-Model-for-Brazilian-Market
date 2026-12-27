@@ -1,0 +1,318 @@
+{
+ "id_doc": 155455,
+ "cd_cvm": 20788,
+ "company": "MARFRIG GLOBAL FOODS S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "ca8c95a4b956c16969e3a291146c6b0c5a4b98b8d3be612deb9ad07abf814b1d",
+ "B_sha256": "0489e8ba62036bcbedd10a1160379401fb2367c58b5a405d315ca85163b1835e",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "found",
+  "receivables_sold": "found",
+  "acquisition_payable": "found",
+  "share_financing": "not_found",
+  "shareholder_loan": "found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "5913224000"
+   ],
+   "page": 49,
+   "quote": "Total 5.913.224 4.896.200",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamentos a pagar",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "5.913.224"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de Reais",
+   "recorded": "other_liability",
+   "value": "5913224000"
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "5486761000"
+   ],
+   "page": 53,
+   "quote": "O saldo de faturas incluídas no Risco Sacado era de R$ 982.923 na Controladora e R$ 5.486.761 no Consolidado no exercício findo em 31 de dezembro de 2025",
+   "source": "text",
+   "kind": "supplier_finance",
+   "name_as_written": "Risco Sacado",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "5.486.761"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de Reais",
+   "recorded": "other_liability",
+   "value": "5486761000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "balance",
+    "127446000"
+   ],
+   "page": 28,
+   "quote": "Em 31 de dezembro de 2025, havia R$ 127.446 de faturas negociadas com o fundo MRFG",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "Fundo de Investimento em Direitos Creditórios (FIDC)",
+   "counterparty": "fundo MRFG",
+   "measure": "balance",
+   "amounts": [
+    "127.446"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de Reais",
+   "recorded": "not_stated",
+   "value": "127446000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "balance",
+    "895299000"
+   ],
+   "page": 29,
+   "quote": "possuía o saldo de R$ 895.299 (R$ 959.434 em 31 de dezembro de 2024) em aberto referente a tais direitos creditórios, os quais foram desreconhecidos do balanço no momento da cessão.",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "cessões de créditos sem direito de regresso",
+   "counterparty": "FIDC BRF ll",
+   "measure": "balance",
+   "amounts": [
+    "895.299"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de Reais",
+   "recorded": "off_balance",
+   "value": "895299000"
+  },
+  {
+   "fact": [
+    "shareholder_loan",
+    "balance",
+    "1000"
+   ],
+   "page": 66,
+   "quote": "Partes relacionadas (a) 21.902.569 24.546.618 1 -",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Partes relacionadas",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de Reais",
+   "recorded": "other_liability",
+   "value": "1000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2026,
+    2026,
+    "1319550000"
+   ],
+   "page": 50,
+   "quote": "2026 36.970 35.498 1.319.550 887.189",
+   "period_label": "2026",
+   "value": "1319550000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2027,
+    2027,
+    "1048247000"
+   ],
+   "page": 50,
+   "quote": "2027 38.684 36.975 1.048.247 721.530",
+   "period_label": "2027",
+   "value": "1048247000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2028,
+    2028,
+    "801688000"
+   ],
+   "page": 50,
+   "quote": "2028 39.068 37.224 801.688 498.349",
+   "period_label": "2028",
+   "value": "801688000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2029,
+    2029,
+    "682415000"
+   ],
+   "page": 50,
+   "quote": "2029 38.021 36.355 682.415 414.049",
+   "period_label": "2029",
+   "value": "682415000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2030,
+    null,
+    "2061324000"
+   ],
+   "page": 50,
+   "quote": "2030 em diante 221.223 198.799 2.061.324 1.170.563",
+   "period_label": "2030 em diante",
+   "value": "2061324000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "500717000"
+   ],
+   "page": 66,
+   "quote": "Investimentos (b) - - 500.717 257.262",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Investimentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "500.717"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de Reais",
+   "recorded": "other_liability",
+   "value": "500717000",
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "Line (b) of the note on page 66."
+   }
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "774412000"
+   ],
+   "page": 66,
+   "quote": "Aquisição de participação societária (c) - - 774.412 -",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Aquisição de participação societária",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "774.412"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de Reais",
+   "recorded": "other_liability",
+   "value": "774412000",
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "Line (c) of the note on page 66."
+   }
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "1275129000"
+   ],
+   "page": 80,
+   "quote": "Títulos a pagar - investimentos 1.275.129 257.262 - -",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Títulos a pagar - investimentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.275.129"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de Reais",
+   "recorded": "other_liability",
+   "value": "1275129000",
+   "decision": {
+    "take": "accept_instead",
+    "by": "page",
+    "reason": "The sum of the 2 lines, printed on page 80.",
+    "instead_of": [
+     [
+      "acquisition_payable",
+      "balance",
+      "500717000"
+     ],
+     [
+      "acquisition_payable",
+      "balance",
+      "774412000"
+     ]
+    ]
+   }
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "53955000"
+   ],
+   "page": 41,
+   "quote": "R$ 53.955 foram pagos em 5 de janeiro de 2026",
+   "value": "53955000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Part of the price of Gelprime that was open at 31/12/2025. Both readers missed it, and 1 model of the first benchmark found it."
+   }
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "32664000"
+   ],
+   "page": 41,
+   "quote": "O saldo, estimado em R$ 32.664, refere-se ao valor justo apurado referente a earnout",
+   "value": "32664000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "The earn-out of Gelprime. Both readers missed it, and 2 models of the first benchmark found it."
+   }
+  }
+ ]
+}

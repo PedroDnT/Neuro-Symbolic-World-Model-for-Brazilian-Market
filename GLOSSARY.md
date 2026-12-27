@@ -81,6 +81,57 @@ A company's distress outcome: a judicial recovery (recuperação judicial) or a
 default.
 _Avoid_: bare "event" for this; it is not the FIDC target.
 
+## Company debt
+
+**Loan-note debt**:
+Loans, financing, bonds and debentures in the debt note of a company. The first
+of 3 totals.
+
+**Our debt**:
+Loan-note debt, plus lease liabilities, plus financing that the company shows
+outside the loan note, such as financing backed by shares. The second total.
+_Avoid_: bare "debt" where the total matters.
+
+**Adjusted debt**:
+Our debt, plus supplier finance, receivables sold, acquisitions payable and any
+other adjustment that is named beside the number. The third total.
+
+**Supplier finance (risco sacado)**:
+A bank pays the supplier early and the company pays the bank later. A note can
+describe it as an agreement with suppliers and never name it.
+
+**Receivables sold**:
+Receivables that the company passed to a bank or a fund before they were due.
+The balance still open at the reference date is not the amount sold in the year.
+_Avoid_: one for the other; a note often prints only the amount of the year.
+
+**Acquisition payable**:
+What a company still owes for a business that it bought, contingent part included.
+
+**Share-repurchase obligation**:
+A duty to buy back shares, for example from the minority holders of a
+subsidiary. It is stored apart. It is not in our debt, and it can enter only the
+adjusted debt, by name.
+
+**Shareholder loan**:
+Money that a company owes to an owner outside its consolidated group. It is
+financing outside the loan note, so it is in our debt.
+_Avoid_: a loan between companies of the same group, which consolidation removes.
+
+**Third-party guarantee**:
+A promise to pay the debt of somebody outside the consolidated group. It is
+stored and enters no total.
+_Avoid_: a guarantee of the group's own debt.
+
+**Bank guarantee**:
+A guarantee that a bank or an insurer gives in favour of the company, for example
+for a lawsuit or a contract. It is stored and enters no total.
+_Avoid_: third-party guarantee, which the company gives.
+
+**Unclassified financing**:
+Financing that fits no named type. It is stored and enters no total until the
+owner gives it a type.
+
 ## FX transmission
 
 **FX debt**:
@@ -163,4 +214,5 @@ Above 1 means the flag carries signal.
 - A **Class** buys **Receivables** from one or more **Originators**.
 - Two **Classes** are neighbours in a month when they share a **Corporate originator**.
 - **Receivables** are either **Overdue** or **Not-yet-due**; **Delinquency** is the overdue share.
+- **Loan-note debt** is a part of **Our debt**, which is a part of **Adjusted debt**. Each item is stored once, with its type.
 - A **Shock** drives **Pass-through** on a company's **FX debt**, and a **Credit event** is the distress outcome it may lead to.

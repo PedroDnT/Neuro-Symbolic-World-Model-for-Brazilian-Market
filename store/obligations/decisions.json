@@ -1,0 +1,245 @@
+{
+ "155203": [
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "84105000"
+   ],
+   "take": "keep",
+   "by": "page",
+   "reason": "Page 32 states the balance at 31/12/2025. Reader A saw it and could not cite it."
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "96120000"
+   ],
+   "take": "keep",
+   "by": "owner",
+   "reason": "The 2 instalments were open at 31/12/2025. The amount is the one of the purchase on 02/01/2025, the second instalment can change, and the balance at 31/12/2025 is not printed."
+  }
+ ],
+ "155967": [
+  {
+   "fact": [
+    "receivables_sold",
+    "period_total",
+    "9980348000"
+   ],
+   "take": "keep",
+   "by": "page",
+   "reason": "Page 12 states the receivables of card companies that were sold in the year, without recourse. A volume of the period is a fact of its own."
+  }
+ ],
+ "155455": [
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "500717000"
+   ],
+   "take": "keep",
+   "by": "page",
+   "reason": "Line (b) of the note on page 66."
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "774412000"
+   ],
+   "take": "keep",
+   "by": "page",
+   "reason": "Line (c) of the note on page 66."
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "1275129000"
+   ],
+   "take": "accept_instead",
+   "by": "page",
+   "reason": "The sum of the 2 lines, printed on page 80.",
+   "instead_of": [
+    [
+     "acquisition_payable",
+     "balance",
+     "500717000"
+    ],
+    [
+     "acquisition_payable",
+     "balance",
+     "774412000"
+    ]
+   ]
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "53955000"
+   ],
+   "take": "add",
+   "by": "page",
+   "page": 41,
+   "quote": "R$ 53.955 foram pagos em 5 de janeiro de 2026",
+   "reason": "Part of the price of Gelprime that was open at 31/12/2025. Both readers missed it, and 1 model of the first benchmark found it."
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "32664000"
+   ],
+   "take": "add",
+   "by": "page",
+   "page": 41,
+   "quote": "O saldo, estimado em R$ 32.664, refere-se ao valor justo apurado referente a earnout",
+   "reason": "The earn-out of Gelprime. Both readers missed it, and 2 models of the first benchmark found it."
+  }
+ ],
+ "154693": [
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "2010437000"
+   ],
+   "take": "keep",
+   "by": "owner",
+   "reason": "The 3 lines of the balance sheet (658.466, 1.118.187 and 233.784) add up to it, after the discount to present value."
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "2092503000"
+   ],
+   "take": "accept_instead",
+   "by": "owner",
+   "reason": "The sentence on page 55 states it, but no table agrees with it: before the discount the lines add up to 2.109.197.",
+   "instead_of": [
+    [
+     "supplier_finance",
+     "balance",
+     "2010437000"
+    ]
+   ]
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "term_days",
+    "90"
+   ],
+   "take": "keep",
+   "by": "page",
+   "reason": "Page 23: the average term of the receivables of the home market, needed beside the volume sold."
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "term_days",
+    "99"
+   ],
+   "take": "keep",
+   "by": "page",
+   "reason": "Page 23: the average term of the receivables of the export market."
+  },
+  {
+   "fact": [
+    "share_financing",
+    "period_total",
+    "600000000"
+   ],
+   "take": "leave_out",
+   "by": "owner",
+   "reason": "Equity of minority owners. Only the company has an option to buy the shares, so nothing is owed."
+  },
+  {
+   "fact": [
+    "share_financing",
+    "period_total",
+    "300000000"
+   ],
+   "take": "leave_out",
+   "by": "owner",
+   "reason": "Equity of minority owners. Only the company has an option to buy the shares, so nothing is owed."
+  }
+ ],
+ "152627": [
+  {
+   "fact": [
+    "receivables_sold",
+    "term_days",
+    "88"
+   ],
+   "take": "keep",
+   "by": "page",
+   "reason": "Page 20: the average term of the receivables of the home market."
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "term_days",
+    "99"
+   ],
+   "take": "keep",
+   "by": "page",
+   "reason": "Page 20: the average term of the receivables of the export market."
+  }
+ ],
+ "154718": [
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "2166000000"
+   ],
+   "take": "keep",
+   "by": "page",
+   "reason": "The picture of page 39 shows 2.166 in the column 31/12/2025 and 1.874 in the column 31/12/2024. The text layer mixes the columns."
+  }
+ ],
+ "155457": [
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "125070000"
+   ],
+   "take": "keep",
+   "by": "page",
+   "reason": "Page 64: footnote (ii) says that the agreement comes from the purchase of the PROMED group. It is a line beside the 247.760."
+  }
+ ],
+ "154757": [
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "173473000"
+   ],
+   "take": "keep",
+   "by": "page",
+   "reason": "Page 66: the operations did not change the balances, so the amount stays in suppliers.",
+   "recorded": "other_liability"
+  }
+ ],
+ "155756": [
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "7800000000"
+   ],
+   "take": "keep",
+   "by": "page",
+   "reason": "Page 56: footnote (ii) of the table of suppliers, so the purchases are inside suppliers.",
+   "recorded": "other_liability"
+  }
+ ]
+}

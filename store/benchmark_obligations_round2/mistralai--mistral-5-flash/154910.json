@@ -1,0 +1,247 @@
+{
+ "id_doc": 154910,
+ "company": "REDE D'OR SÃO LUIZ S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v2",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "4c4cd68f96ccaf7e22bb05e0b9dfa4e8ec2d66844859211ab8502db760f808b6",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T03:43:19+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 105,
+      "quote": "Ajuste a valor presente (5.756.204) (5.790.193) (5.225.142)\n3.724.444 3.602.473 3.172.625",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamentos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "3.724.444"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 50,
+      "quote": "Em 31/12/2025, o montante total garantido por meio de seguro garantia é de R$ 1.123.206 (R$ 1.133.941 em 2024 e R$ 1.184.025 em 2023).",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "seguro garantia",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.123.206"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 105,
+      "quote": "Circulante 760.520 776.424 872.949",
+      "period_label": "Circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "760.520"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 105,
+      "quote": "2027 593.401 2027 691.503",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "691.503"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 105,
+      "quote": "2028 539.510 2028 627.737",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "627.737"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 105,
+      "quote": "2029 511.707 2029 587.426",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "587.426"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 105,
+      "quote": "2030 490.961 2030 546.343",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "546.343"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 105,
+      "quote": "2031 467.119 2031 510.263",
+      "period_label": "2031",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": "2031",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "510.263"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 105,
+      "quote": "2032 a 2059 3.975.840 2032 a 2082 5.756.856",
+      "period_label": "2032 a 2082",
+      "period_basis": "calendar",
+      "first_year": "2032",
+      "starts_after_first_year": false,
+      "last_year": "2082",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "5.756.856"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.0130581396",
+   "cost_basis": "reported",
+   "input_tokens": 127210,
+   "output_tokens": 10435
+  }
+ ]
+}

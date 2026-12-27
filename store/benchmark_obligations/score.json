@@ -1,0 +1,764 @@
+{
+ "meta--muse-ember-1.1": {
+  "score": "0.914",
+  "failed": [],
+  "cost_usd": "0.10550089242",
+  "same_answers": "104 of 108",
+  "refused_by_the_check": 4,
+  "questions": {
+   "in_key": 51,
+   "covered": 48,
+   "wrong": 1,
+   "precision": "0.980",
+   "recall": "0.941",
+   "f1": "0.960"
+  },
+  "facts": {
+   "in_key": 80,
+   "covered": 57,
+   "wrong": 5,
+   "precision": "0.919",
+   "recall": "0.713",
+   "f1": "0.803"
+  },
+  "lease_maturities": {
+   "in_key": 74,
+   "covered": 72,
+   "wrong": 1,
+   "precision": "0.986",
+   "recall": "0.973",
+   "f1": "0.980"
+  },
+  "kinds": {
+   "lease": {
+    "in_key": 13,
+    "covered": 11,
+    "wrong": 0,
+    "precision": "1.000",
+    "recall": "0.846",
+    "f1": "0.917"
+   },
+   "supplier_finance": {
+    "in_key": 14,
+    "covered": 8,
+    "wrong": 0,
+    "precision": "1.000",
+    "recall": "0.571",
+    "f1": "0.727"
+   },
+   "receivables_sold": {
+    "in_key": 15,
+    "covered": 14,
+    "wrong": 0,
+    "precision": "1.000",
+    "recall": "0.933",
+    "f1": "0.966"
+   },
+   "acquisition_payable": {
+    "in_key": 11,
+    "covered": 7,
+    "wrong": 1,
+    "precision": "0.875",
+    "recall": "0.636",
+    "f1": "0.737"
+   },
+   "share_financing": {
+    "in_key": 3,
+    "covered": 2,
+    "wrong": 0,
+    "precision": "1.000",
+    "recall": "0.667",
+    "f1": "0.800"
+   },
+   "shareholder_loan": {
+    "in_key": 3,
+    "covered": 3,
+    "wrong": 0,
+    "precision": "1.000",
+    "recall": "1.000",
+    "f1": "1.000"
+   },
+   "share_repurchase": {
+    "in_key": 4,
+    "covered": 2,
+    "wrong": 0,
+    "precision": "1.000",
+    "recall": "0.500",
+    "f1": "0.667"
+   },
+   "third_party_guarantee": {
+    "in_key": 1,
+    "covered": 1,
+    "wrong": 0,
+    "precision": "1.000",
+    "recall": "1.000",
+    "f1": "1.000"
+   },
+   "bank_guarantee": {
+    "in_key": 12,
+    "covered": 7,
+    "wrong": 4,
+    "precision": "0.636",
+    "recall": "0.583",
+    "f1": "0.609"
+   },
+   "other": {
+    "in_key": 4,
+    "covered": 2,
+    "wrong": 0,
+    "precision": "1.000",
+    "recall": "0.500",
+    "f1": "0.667"
+   }
+  },
+  "differences": {
+   "155203": {
+    "facts": {
+     "wrong": [],
+     "missing": [
+      [
+       "acquisition_payable",
+       "balance",
+       "11854000"
+      ],
+      [
+       "acquisition_payable",
+       "balance",
+       "96120000"
+      ],
+      [
+       "share_financing",
+       "period_total",
+       "2792853000"
+      ],
+      [
+       "share_repurchase",
+       "balance",
+       "2488636000"
+      ],
+      [
+       "supplier_finance",
+       "balance",
+       "84105000"
+      ]
+     ]
+    },
+    "lease_maturities": {
+     "wrong": [
+      [
+       "lease_maturity",
+       "carrying",
+       "relative",
+       0,
+       12,
+       "982991000"
+      ]
+     ],
+     "missing": []
+    }
+   },
+   "155756": {
+    "facts": {
+     "wrong": [
+      [
+       "bank_guarantee",
+       "balance",
+       "89000000"
+      ]
+     ],
+     "missing": [
+      [
+       "bank_guarantee",
+       "balance",
+       "7800000000"
+      ]
+     ]
+    }
+   },
+   "155967": {
+    "facts": {
+     "wrong": [],
+     "missing": [
+      [
+       "other",
+       "balance",
+       "494293000"
+      ]
+     ]
+    }
+   },
+   "155455": {
+    "facts": {
+     "wrong": [
+      [
+       "acquisition_payable",
+       "balance",
+       "32664000"
+      ],
+      [
+       "bank_guarantee",
+       "balance",
+       "1338987000"
+      ]
+     ],
+     "missing": [
+      [
+       "receivables_sold",
+       "balance",
+       "895299000"
+      ]
+     ]
+    }
+   },
+   "154693": {
+    "facts": {
+     "wrong": [
+      [
+       "bank_guarantee",
+       "balance",
+       "368537000"
+      ]
+     ],
+     "missing": [
+      [
+       "bank_guarantee",
+       "balance",
+       null
+      ],
+      [
+       "lease",
+       "balance",
+       "1737531000"
+      ],
+      [
+       "supplier_finance",
+       "period_total",
+       "2100708000"
+      ],
+      [
+       "supplier_finance",
+       "period_total",
+       "265377000"
+      ]
+     ]
+    }
+   },
+   "154910": {
+    "facts": {
+     "wrong": [],
+     "missing": [
+      [
+       "other",
+       "balance",
+       "16860000"
+      ]
+     ]
+    },
+    "lease_maturities": {
+     "wrong": [],
+     "missing": [
+      [
+       "lease_maturity",
+       "carrying",
+       "relative",
+       0,
+       12,
+       "760520000"
+      ]
+     ]
+    }
+   },
+   "154953": {
+    "facts": {
+     "wrong": [
+      [
+       "bank_guarantee",
+       "balance",
+       "1079169000"
+      ]
+     ],
+     "missing": [
+      [
+       "acquisition_payable",
+       "balance",
+       "61537000"
+      ],
+      [
+       "acquisition_payable",
+       "balance",
+       "6853000"
+      ],
+      [
+       "bank_guarantee",
+       "balance",
+       "1065303000"
+      ],
+      [
+       "bank_guarantee",
+       "balance",
+       "198266000"
+      ],
+      [
+       "lease",
+       "balance",
+       "1009000"
+      ]
+     ]
+    }
+   },
+   "154718": {
+    "lease_maturities": {
+     "wrong": [],
+     "missing": [
+      [
+       "lease_maturity",
+       "undiscounted",
+       "relative",
+       60,
+       null,
+       "16354000000"
+      ]
+     ]
+    }
+   },
+   "154757": {
+    "facts": {
+     "wrong": [],
+     "missing": [
+      [
+       "supplier_finance",
+       "balance",
+       "173473000"
+      ]
+     ]
+    }
+   },
+   "152627": {
+    "facts": {
+     "wrong": [],
+     "missing": [
+      [
+       "bank_guarantee",
+       "balance",
+       null
+      ],
+      [
+       "share_repurchase",
+       "balance",
+       null
+      ],
+      [
+       "supplier_finance",
+       "period_total",
+       "553169000"
+      ],
+      [
+       "supplier_finance",
+       "period_total",
+       "56013000"
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "mistralai--mistral-5-flash": {
+  "score": "0.893",
+  "failed": [],
+  "cost_usd": "0.15314264064",
+  "same_answers": "99 of 108",
+  "refused_by_the_check": 9,
+  "questions": {
+   "in_key": 51,
+   "covered": 44,
+   "wrong": 2,
+   "precision": "0.957",
+   "recall": "0.863",
+   "f1": "0.907"
+  },
+  "facts": {
+   "in_key": 80,
+   "covered": 61,
+   "wrong": 12,
+   "precision": "0.836",
+   "recall": "0.762",
+   "f1": "0.797"
+  },
+  "lease_maturities": {
+   "in_key": 74,
+   "covered": 74,
+   "wrong": 4,
+   "precision": "0.949",
+   "recall": "1.000",
+   "f1": "0.974"
+  },
+  "kinds": {
+   "lease": {
+    "in_key": 13,
+    "covered": 11,
+    "wrong": 1,
+    "precision": "0.917",
+    "recall": "0.846",
+    "f1": "0.880"
+   },
+   "supplier_finance": {
+    "in_key": 14,
+    "covered": 8,
+    "wrong": 0,
+    "precision": "1.000",
+    "recall": "0.571",
+    "f1": "0.727"
+   },
+   "receivables_sold": {
+    "in_key": 15,
+    "covered": 13,
+    "wrong": 0,
+    "precision": "1.000",
+    "recall": "0.867",
+    "f1": "0.929"
+   },
+   "acquisition_payable": {
+    "in_key": 11,
+    "covered": 9,
+    "wrong": 4,
+    "precision": "0.692",
+    "recall": "0.818",
+    "f1": "0.750"
+   },
+   "share_financing": {
+    "in_key": 3,
+    "covered": 2,
+    "wrong": 1,
+    "precision": "0.667",
+    "recall": "0.667",
+    "f1": "0.667"
+   },
+   "shareholder_loan": {
+    "in_key": 3,
+    "covered": 2,
+    "wrong": 0,
+    "precision": "1.000",
+    "recall": "0.667",
+    "f1": "0.800"
+   },
+   "share_repurchase": {
+    "in_key": 4,
+    "covered": 2,
+    "wrong": 0,
+    "precision": "1.000",
+    "recall": "0.500",
+    "f1": "0.667"
+   },
+   "third_party_guarantee": {
+    "in_key": 1,
+    "covered": 1,
+    "wrong": 0,
+    "precision": "1.000",
+    "recall": "1.000",
+    "f1": "1.000"
+   },
+   "bank_guarantee": {
+    "in_key": 12,
+    "covered": 10,
+    "wrong": 4,
+    "precision": "0.714",
+    "recall": "0.833",
+    "f1": "0.769"
+   },
+   "other": {
+    "in_key": 4,
+    "covered": 3,
+    "wrong": 2,
+    "precision": "0.600",
+    "recall": "0.750",
+    "f1": "0.667"
+   }
+  },
+  "differences": {
+   "155203": {
+    "facts": {
+     "wrong": [
+      [
+       "other",
+       "balance",
+       "3988245000"
+      ],
+      [
+       "share_financing",
+       "period_total",
+       "4000000000"
+      ]
+     ],
+     "missing": [
+      [
+       "acquisition_payable",
+       "balance",
+       "96120000"
+      ],
+      [
+       "share_repurchase",
+       "balance",
+       "2488636000"
+      ],
+      [
+       "supplier_finance",
+       "balance",
+       "84105000"
+      ]
+     ]
+    },
+    "lease_maturities": {
+     "wrong": [
+      [
+       "lease_maturity",
+       "carrying",
+       "relative",
+       0,
+       12,
+       "982991000"
+      ]
+     ],
+     "missing": []
+    }
+   },
+   "155756": {
+    "facts": {
+     "wrong": [
+      [
+       "lease",
+       "balance",
+       "1021000000"
+      ]
+     ],
+     "missing": []
+    }
+   },
+   "155122": {
+    "lease_maturities": {
+     "wrong": [
+      [
+       "lease_maturity",
+       "carrying",
+       "relative",
+       0,
+       12,
+       "55226000000"
+      ]
+     ],
+     "missing": []
+    }
+   },
+   "155967": {
+    "facts": {
+     "wrong": [
+      [
+       "other",
+       "balance",
+       null
+      ]
+     ],
+     "missing": [
+      [
+       "other",
+       "balance",
+       "494293000"
+      ],
+      [
+       "share_financing",
+       "balance",
+       "397366000"
+      ]
+     ]
+    },
+    "lease_maturities": {
+     "wrong": [
+      [
+       "lease_maturity",
+       "carrying",
+       "relative",
+       0,
+       12,
+       "3353501000"
+      ]
+     ],
+     "missing": []
+    }
+   },
+   "155455": {
+    "facts": {
+     "wrong": [
+      [
+       "acquisition_payable",
+       "balance",
+       "32664000"
+      ],
+      [
+       "acquisition_payable",
+       "balance",
+       "53955000"
+      ],
+      [
+       "bank_guarantee",
+       "balance",
+       "1338987000"
+      ]
+     ],
+     "missing": []
+    }
+   },
+   "154693": {
+    "facts": {
+     "wrong": [],
+     "missing": [
+      [
+       "bank_guarantee",
+       "balance",
+       null
+      ],
+      [
+       "lease",
+       "balance",
+       "1737531000"
+      ],
+      [
+       "receivables_sold",
+       "term_days",
+       "90"
+      ],
+      [
+       "receivables_sold",
+       "term_days",
+       "99"
+      ],
+      [
+       "supplier_finance",
+       "period_total",
+       "2100708000"
+      ],
+      [
+       "supplier_finance",
+       "period_total",
+       "265377000"
+      ]
+     ]
+    }
+   },
+   "154953": {
+    "facts": {
+     "wrong": [
+      [
+       "acquisition_payable",
+       "balance",
+       "1269000"
+      ],
+      [
+       "acquisition_payable",
+       "balance",
+       "2381000"
+      ]
+     ],
+     "missing": [
+      [
+       "acquisition_payable",
+       "balance",
+       "3650000"
+      ]
+     ]
+    },
+    "lease_maturities": {
+     "wrong": [
+      [
+       "lease_maturity",
+       "carrying",
+       "relative",
+       0,
+       12,
+       "253809000"
+      ]
+     ],
+     "missing": []
+    }
+   },
+   "154718": {
+    "facts": {
+     "wrong": [],
+     "missing": [
+      [
+       "bank_guarantee",
+       "balance",
+       "2166000000"
+      ]
+     ]
+    }
+   },
+   "155457": {
+    "facts": {
+     "wrong": [],
+     "missing": [
+      [
+       "shareholder_loan",
+       "balance",
+       "2517000"
+      ]
+     ]
+    }
+   },
+   "154757": {
+    "facts": {
+     "wrong": [
+      [
+       "bank_guarantee",
+       "balance",
+       "29983000"
+      ],
+      [
+       "bank_guarantee",
+       "balance",
+       "310057000"
+      ]
+     ],
+     "missing": [
+      [
+       "supplier_finance",
+       "balance",
+       "173473000"
+      ]
+     ]
+    }
+   },
+   "152627": {
+    "facts": {
+     "wrong": [
+      [
+       "bank_guarantee",
+       "balance",
+       "364863000"
+      ]
+     ],
+     "missing": [
+      [
+       "lease",
+       "balance",
+       "1747970000"
+      ],
+      [
+       "share_repurchase",
+       "balance",
+       null
+      ],
+      [
+       "supplier_finance",
+       "period_total",
+       "553169000"
+      ],
+      [
+       "supplier_finance",
+       "period_total",
+       "56013000"
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

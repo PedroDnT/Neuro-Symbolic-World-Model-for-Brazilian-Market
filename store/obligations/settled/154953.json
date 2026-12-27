@@ -1,0 +1,275 @@
+{
+ "id_doc": 154953,
+ "cd_cvm": 19739,
+ "company": "LOCALIZA RENT A CAR S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "feaaea6d2e4ea12b9626b63ad1c2e42f9fcff381956b77744d74cc0f01193abe",
+ "B_sha256": "cc8378796cb3ace3d7bf7f45a088f56187367653a3a0e0202b60c8f5bcc6cf4e",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "stated_none",
+  "receivables_sold": "found",
+  "acquisition_payable": "found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "1304950000"
+   ],
+   "page": 52,
+   "quote": "Saldos em 31 de dezembro de 2025 1.535.677 1.304.950",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "ARRENDAMENTO POR DIREITO DE USO",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.304.950"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "1304950000"
+  },
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "1009000"
+   ],
+   "page": 81,
+   "quote": "Arrendamento por direito de uso 1.009",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamento por direito de uso",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.009"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "1009000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "balance",
+    "10601000"
+   ],
+   "page": 45,
+   "quote": "Em 31 de dezembro de 2025, o saldo de cessão de direitos creditórios é de R$10.601 no Consolidado",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "cessão de direitos creditórios",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "10.601"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "10601000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "3650000"
+   ],
+   "page": 54,
+   "quote": "passivo circulante: referentes à aquisição da Getrak no valor de R$1.269, (R$1.392 e R$2.238 em 31 de dezembro de 2024 referente à aquisição da Getrak e Voll S.A., respectivamente); e (ii) passivo não circulante: referentes as aquisições da Getrak, no valor de R$2.381",
+   "source": "footnote",
+   "kind": "acquisition_payable",
+   "name_as_written": "Valor a pagar referente a aquisição de empresas",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.269",
+    "2.381"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "3650000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "61537000"
+   ],
+   "page": 54,
+   "quote": "Obrigações vinculadas (d) - - 61.537 58.572",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Obrigações vinculadas",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "61.537"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "61537000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "6853000"
+   ],
+   "page": 81,
+   "quote": "Saldo a pagar pela aquisição Voll 6.853",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Saldo a pagar pela aquisição Voll",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "6.853"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "6853000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "198266000"
+   ],
+   "page": 56,
+   "quote": "Total 4.366 574.932 58.321 198.266 3.487 552.736 57.231 165.776",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Fiança bancária/ seguro garantia vinculado",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "198.266"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance",
+   "value": "198266000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "1065303000"
+   ],
+   "page": 58,
+   "quote": "Total 8.451 3.077.276 183.648 1.065.303 7.446 2.541.401 184.007 557.624",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Fiança bancária/ seguro garantia vinculado",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.065.303"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance",
+   "value": "1065303000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2026,
+    2026,
+    "358049000"
+   ],
+   "page": 53,
+   "quote": "2026 423.071 358.049",
+   "period_label": "2026",
+   "value": "358049000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2027,
+    2027,
+    "322349000"
+   ],
+   "page": 53,
+   "quote": "2027 389.933 322.349",
+   "period_label": "2027",
+   "value": "322349000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2028,
+    2028,
+    "254143000"
+   ],
+   "page": 53,
+   "quote": "2028 324.209 254.143",
+   "period_label": "2028",
+   "value": "254143000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2029,
+    2029,
+    "196410000"
+   ],
+   "page": 53,
+   "quote": "2029 268.929 196.410",
+   "period_label": "2029",
+   "value": "196410000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2030,
+    2030,
+    "148310000"
+   ],
+   "page": 53,
+   "quote": "2030 223.367 148.310",
+   "period_label": "2030",
+   "value": "148310000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2031,
+    null,
+    "567237000"
+   ],
+   "page": 53,
+   "quote": "2031 e após 1.127.893 567.237",
+   "period_label": "2031 e após",
+   "value": "567237000"
+  }
+ ],
+ "decided": []
+}

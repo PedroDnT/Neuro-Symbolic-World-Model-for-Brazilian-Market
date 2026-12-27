@@ -1,0 +1,599 @@
+{
+ "id_doc": 154693,
+ "company": "KLABIN S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v1",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "57cba27cbc8434516f60abe05065a57f2953475288e35827516c2eb2a046f70b",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T03:27:09+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 51,
+      "quote": "Total no passivo 1.676.138 1.737.531",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.737.531"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 55,
+      "quote": "O saldo de fornecedor correspondente às operações de risco sacado, em 31 de dezembro de 2025, foi de R$ 2.092.503 (R$ 1.565.353 em 31 de dezembro de 2024) na controladora e no consolidado.",
+      "source": "text",
+      "kind": "supplier_finance",
+      "name_as_written": "operações de risco sacado",
+      "counterparty": "instituições financeiras",
+      "measure": "balance",
+      "amounts": [
+       "2.092.503"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 24,
+      "quote": "foram realizadas operações de desconto de recebíveis com clientes específicos no montante de R$ 7.766.203 na controladora de R$ 12.157.012 no consolidado",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "operações de desconto de recebíveis",
+      "counterparty": "contraparte",
+      "measure": "period_total",
+      "amounts": [
+       "12.157.012"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 73,
+      "quote": "direito de venda outorgado aos investidores de vender a suas respectivas participações acionárias à Klabin, contingente à ocorrência de eventos excepcionais e/ou descumprimento de cláusulas sob controle da Klabin.",
+      "source": "text",
+      "kind": "share_repurchase",
+      "name_as_written": "direito de venda outorgado aos investidores",
+      "counterparty": "investidores",
+      "measure": "balance",
+      "amounts": [],
+      "unit": "not_stated",
+      "unit_as_written": null,
+      "recorded": "not_stated"
+     },
+     {
+      "page": 4,
+      "quote": "Contas a pagar - investidores de sociedade em conta de participação - - 189.898 198.520",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Contas a pagar - investidores de sociedade em conta de participação",
+      "counterparty": "investidores de sociedade em conta de participação",
+      "measure": "balance",
+      "amounts": [
+       "189.898"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 52,
+      "quote": "2026 152.929 20.162 236.721 409.812 124.316 25.629 212.463 362.408",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "362.408"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "2027 149.389 15.613 195.745 360.747 159.300 21.184 201.076 381.560",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "381.560"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "2028 148.918 15.593 123.199 287.710 158.853 21.164 128.586 308.603",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "308.603"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "2029 148.066 15.532 47.820 211.418 158.001 21.103 47.820 226.924",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "226.924"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "2030 - 2034 720.960 73.779 9.481 804.220 769.525 101.634 9.481 880.640",
+      "period_label": "2030 - 2034",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2034",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "880.640"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "2035 - 2039 549.493 - - 549.493 582.188 27.855 - 610.043",
+      "period_label": "2035 - 2039",
+      "period_basis": "calendar",
+      "first_year": "2035",
+      "starts_after_first_year": false,
+      "last_year": "2039",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "610.043"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "2040 - 2044 239.234 - - 239.234 335.483 27.855 - 363.338",
+      "period_label": "2040 - 2044",
+      "period_basis": "calendar",
+      "first_year": "2040",
+      "starts_after_first_year": false,
+      "last_year": "2044",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "363.338"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "2045 - 2082 261.697 - - 261.697 478.748 8.217 - 486.965",
+      "period_label": "2045 - 2082",
+      "period_basis": "calendar",
+      "first_year": "2045",
+      "starts_after_first_year": false,
+      "last_year": "2082",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "486.965"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.0096157314",
+   "cost_basis": "reported",
+   "input_tokens": 91135,
+   "output_tokens": 8573
+  },
+  {
+   "time": "2026-12-27T03:28:06+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "other",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 51,
+      "quote": "Em 31 de dezembro de 2025 1.676.138 1.737.531",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.737.531"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 55,
+      "quote": "O saldo de fornecedor correspondente às operações de risco sacado, em 31 de dezembro de 2025, foi de R$ 2.092.503 (R$ 1.565.353 em 31 de dezembro de 2024) na controladora e no consolidado.",
+      "source": "text",
+      "kind": "supplier_finance",
+      "name_as_written": "operações de risco sacado",
+      "counterparty": "instituições financeiras",
+      "measure": "balance",
+      "amounts": [
+       "2.092.503"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 24,
+      "quote": "No exercício findo em 31 de dezembro de 2025, foram realizadas operações de desconto de recebíveis com clientes específicos no montante de R$ 7.766.203 na controladora de R$ 12.157.012 no consolidado",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "operações de desconto de recebíveis",
+      "counterparty": null,
+      "measure": "period_total",
+      "amounts": [
+       "12.157.012"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 4,
+      "quote": "Contas a pagar - investidores de sociedade em conta de participação - - 189.898 198.520",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Contas a pagar - investidores de sociedade em conta de participação",
+      "counterparty": "investidores de sociedade em conta de participação",
+      "measure": "balance",
+      "amounts": [
+       "189.898"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 52,
+      "quote": "2026 152.929 20.162 236.721 409.812 124.316 25.629 212.463 362.408",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "362.408"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "2027 149.389 15.613 195.745 360.747 159.300 21.184 201.076 381.560",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "381.560"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "2028 148.918 15.593 123.199 287.710 158.853 21.164 128.586 308.603",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "308.603"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "2029 148.066 15.532 47.820 211.418 158.001 21.103 47.820 226.924",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "226.924"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "2030 - 2034 720.960 73.779 9.481 804.220 769.525 101.634 9.481 880.640",
+      "period_label": "2030 - 2034",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2034",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "880.640"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "2035 - 2039 549.493 - - 549.493 582.188 27.855 - 610.043",
+      "period_label": "2035 - 2039",
+      "period_basis": "calendar",
+      "first_year": "2035",
+      "starts_after_first_year": false,
+      "last_year": "2039",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "610.043"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "2040 - 2044 239.234 - - 239.234 335.483 27.855 - 363.338",
+      "period_label": "2040 - 2044",
+      "period_basis": "calendar",
+      "first_year": "2040",
+      "starts_after_first_year": false,
+      "last_year": "2044",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "363.338"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 52,
+      "quote": "2045 - 2082 261.697 - - 261.697 478.748 8.217 - 486.965",
+      "period_label": "2045 - 2082",
+      "period_basis": "calendar",
+      "first_year": "2045",
+      "starts_after_first_year": false,
+      "last_year": "2082",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "486.965"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00480306024",
+   "cost_basis": "reported",
+   "input_tokens": 91338,
+   "output_tokens": 16189
+  }
+ ]
+}

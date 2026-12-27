@@ -2,7 +2,7 @@
 import pytest
 
 from src.pages import cache, collect
-from src.pages.locate import MAX_NOTE_PAGES, debt_notes, locate, main, page_hits
+from src.pages.locate import MAX_NOTE_PAGES, debt_notes, locate, main, other_debt_hits, page_hits
 from src.pages.packages import package_path
 from tests.fixtures.pages.make import package, pdf
 
@@ -118,3 +118,73 @@ def test_the_page_that_says_the_unit_of_the_notes_is_kept_when_no_other_kept_pag
 def test_an_amount_and_1_column_do_not_say_the_unit_of_the_notes():
     pages = ["captou R$ 5 milhões de reais", "Quantidade em milhares de ações", "Exposição (R$ mil)", PROSE, PROSE, HIT]
     assert set(locate(pages, 2025)) == {6}
+
+
+# Debt outside the loan note. Its facts are often 1 sentence and not a table.
+AMOUNTS = "Saldo 1.111 2.222 3.333 4.444 5.555 6.666 7.777 8.888"
+
+
+@pytest.mark.parametrize("rule, text", [
+    ("supplier_finance", "O saldo de faturas incluídas no Risco Sacado era de R$ 5.486.761 no Consolidado"),
+    ("supplier_finance", "Títulos a pagar – Forfaiting 570.111 864.103"),
+    ("supplier_finance", "Fornecedores - Convênios 990.000 938.000"),
+    # The name of the operation is not printed: only its description, and the balance some sentences later.
+    ("supplier_finance", "A Companhia assinou convênio de ordens de pagamento a seus\r\nfornecedores, que podem antecipar "
+     "os valores por meio de cessão de crédito. " + "Os prazos não mudam. " * 30 + "O saldo é de R$2.010.718."),
+    ("receivables_sold", "foram realizadas operações de desconto de recebíveis no montante de R$ 12.157.012"),
+    ("receivables_sold", "o saldo de cessão de direitos creditórios é de R$10.601"),
+    ("share_financing", "Total return swap com valor de referência de R$ 2.488.636"),
+    ("share_repurchase", "Obrigação de recompra de ações de controlada 3.840.000"),
+    ("acquisition_payable", "Valor a pagar referente a aquisição de empresas 1.269 3.630"),
+    ("acquisition_payable", "Contraprestação contingente (i) - (247.760)"),
+    ("guarantee", "o saldo das fianças bancárias contratadas foi de R$ 2.563.286"),
+    ("shareholder_loan", "Mútuo com acionista não controlador 1.040.000"),
+])
+def test_a_sentence_about_debt_outside_the_loan_note_keeps_its_page(rule, text):
+    assert rule in other_debt_hits(text)
+    # The page alone is kept: it does not pull in the page after it.
+    assert set(locate([PROSE, text, PROSE, PROSE], 2025)) == {2}
+
+
+@pytest.mark.parametrize("text", [
+    "A Companhia não tem operações de risco sacado.",  # no amount
+    "Fornecedores 2.110.382 1.990.404",
+    "Ativo de direito de uso 1.111 2.222",
+    "A Companhia avalia seus contratos de arrendamento. Os arrendamentos de curto prazo são despesa.",
+])
+def test_a_page_with_no_such_debt_or_no_amount_stays_out(text):
+    assert other_debt_hits(text) == []
+
+
+def test_a_lease_liability_table_is_kept():
+    assert other_debt_hits(f"Passivo de arrendamento\r\n{AMOUNTS}\r\nPagamento de arrendamentos\r\nNovos contratos") == ["lease"]
+
+
+@pytest.mark.parametrize("heading, following", [
+    ("20.5 Arrendamentos – Notes\r\n", "21. Fornecedores"),
+    ("14.2 Passivo de arrendamento\r\n", "15 FORNECEDORES"),
+    ("(18) ARRENDAMENTOS\r\n", "(19) FORNECEDORES"),
+])
+def test_a_lease_note_is_kept_whole_but_only_its_pages_with_a_table(heading, following):
+    policy = "Os arrendamentos são reconhecidos na data de início."
+    rows = f"Os montantes dos contratos de arrendamento são:\r\n{AMOUNTS}"
+    located = locate([PROSE, heading + AMOUNTS, policy, rows, following, rows], 2025)
+    assert set(located) == {2, 4}
+    assert located[4] == ["lease_note"]
+
+
+def test_a_lease_line_of_the_table_of_contents_keeps_no_page():
+    pages = ["18. Arrendamentos ........ 40\n19. Fornecedores ........ 45", f"arrendamento {AMOUNTS}"]
+    assert locate(pages, 2025) == {}
+
+
+def test_the_new_rules_only_add_pages():
+    unit = "Em milhares de reais"
+    lease = f"Passivo de arrendamento {AMOUNTS} arrendamentos movimentação. {unit}"
+    # The page that gives the unit of the debt pages stays, although the lease page also says the unit.
+    located = locate([PROSE, unit, PROSE, HIT, PROSE, PROSE, lease], 2025)
+    assert located == {2: ["unit"], 4: ["covenant"], 5: ["next"], 7: ["lease"]}
+    # With no debt page, the unit is still found for the new page.
+    assert locate([unit, PROSE, "Risco sacado 5.486.761"], 2025) == {1: ["unit"], 3: ["supplier_finance"]}
+    # A page that both kinds of rule keep names both.
+    assert locate([f"{HIT}. Risco sacado 5.486.761. {unit}"], 2025) == {1: ["covenant", "supplier_finance"]}

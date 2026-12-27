@@ -1,0 +1,246 @@
+{
+ "reader": "B",
+ "id_doc": 155122,
+ "notes": [
+  "Page 116: the assignments of receivables to the FIDC-NP (R$ 58.746) are only in the parent company, because the fund is consolidated, so receivables_sold is not_found.",
+  "Page 82: the guarantees to the ANP total R$ 7.756, but R$ 7.471 of it is a pledge of the company's own oil production, so only the R$ 285 of bank guarantees is an item.",
+  "Page 63: financial guarantees in the arbitrations on Participação Especial are described without their own amount, so they are not an item.",
+  "Page 97: R$ 112.009 of lease contracts that have not started is a commitment and not a lease liability, so it is not an item.",
+  "Pages 116 and 117: the guarantees of Petrobras are for its own subsidiaries, so third_party_guarantee is not_found.",
+  "Page 69: Obrigações oriundas de desinvestimentos (R$ 5.159) is a provision for abandonment costs of sold assets, so it is not an item."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 96,
+   "quote": "Saldo em 31 de dezembro de 2025 36.567 201.969 238.536",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "238.536"
+   ],
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 39,
+   "quote": "Em 31 de dezembro de 2025, o saldo antecipado pelos fornecedores, no escopo do programa, é de R$ 733 (R$ 832 em 31 de dezembro de 2024)",
+   "source": "text",
+   "kind": "supplier_finance",
+   "name_as_written": "Risco sacado",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "733"
+   ],
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 69,
+   "quote": "Obrigações oriundas de aquisição de participação societária (j) 866 806 866 806",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Obrigações oriundas de aquisição de participação societária",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "866"
+   ],
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 82,
+   "quote": "e R$ 285 (R$ 71 em 31 de dezembro de 2024) referem-se a garantias bancárias",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "garantias bancárias",
+   "counterparty": "ANP",
+   "measure": "balance",
+   "amounts": [
+    "285"
+   ],
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 97,
+   "quote": "Valor nominal em 31 de dezembro de 2025 57.044 43.985 31.209 22.051 18.253 183.189 355.731 3.099",
+   "period_label": "2026",
+   "period_basis": "calendar",
+   "first_year": "2026",
+   "starts_after_first_year": false,
+   "last_year": "2026",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "57.044"
+   ],
+   "printed_as_outflow": false,
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais"
+  },
+  {
+   "page": 97,
+   "quote": "Valor nominal em 31 de dezembro de 2025 57.044 43.985 31.209 22.051 18.253 183.189 355.731 3.099",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "43.985"
+   ],
+   "printed_as_outflow": false,
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais"
+  },
+  {
+   "page": 97,
+   "quote": "Valor nominal em 31 de dezembro de 2025 57.044 43.985 31.209 22.051 18.253 183.189 355.731 3.099",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "31.209"
+   ],
+   "printed_as_outflow": false,
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais"
+  },
+  {
+   "page": 97,
+   "quote": "Valor nominal em 31 de dezembro de 2025 57.044 43.985 31.209 22.051 18.253 183.189 355.731 3.099",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "22.051"
+   ],
+   "printed_as_outflow": false,
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais"
+  },
+  {
+   "page": 97,
+   "quote": "Valor nominal em 31 de dezembro de 2025 57.044 43.985 31.209 22.051 18.253 183.189 355.731 3.099",
+   "period_label": "2030",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": false,
+   "last_year": "2030",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "18.253"
+   ],
+   "printed_as_outflow": false,
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais"
+  },
+  {
+   "page": 97,
+   "quote": "Valor nominal em 31 de dezembro de 2025 57.044 43.985 31.209 22.051 18.253 183.189 355.731 3.099",
+   "period_label": "2031 em diante",
+   "period_basis": "calendar",
+   "first_year": "2031",
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "183.189"
+   ],
+   "printed_as_outflow": false,
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais"
+  }
+ ]
+}

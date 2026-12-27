@@ -11,3 +11,4 @@ data/*
 # Wave execution worktrees and the page-image and PDF cache.
 .worktrees/
 .cache/
+store/**/*.json.lock

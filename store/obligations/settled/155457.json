@@ -1,0 +1,210 @@
+{
+ "id_doc": 155457,
+ "cd_cvm": 24392,
+ "company": "HAPVIDA PARTICIPAÇÕES E INVESTIMENTOS S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "2404563a62c236e6c59b50bff0b801455a9795e466180e3738d3d41eae56c6d8",
+ "B_sha256": "a442595de0f160315e74e82a90fc9c0ea341ca4833d89740f5053dedf37bbef5",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "found",
+  "share_financing": "not_found",
+  "shareholder_loan": "found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "2585894000"
+   ],
+   "page": 55,
+   "quote": "Saldo no final do exercício 2.585.894 3.764.992",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamentos a pagar",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "2.585.894"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "2585894000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "247760000"
+   ],
+   "page": 75,
+   "quote": "Contraprestação contingente (i) - (247.760) - (247.760) - (247.760) (247.760)",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Contraprestação contingente",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "(247.760)"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "247760000"
+  },
+  {
+   "fact": [
+    "shareholder_loan",
+    "balance",
+    "2517000"
+   ],
+   "page": 40,
+   "quote": "Débitos com acionistas 2.517 2.517 2.517 2.552",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Débitos com acionistas",
+   "counterparty": "acionistas",
+   "measure": "balance",
+   "amounts": [
+    "2.517"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "2517000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "6134107000"
+   ],
+   "page": 84,
+   "quote": "Litígios judiciais Litígios judiciais nas esferas cível, fiscal e trabalhista, e fiança \nde aquisições e jurídica fiscal. 6.134.107",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Litígios judiciais",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "6.134.107"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais",
+   "recorded": "off_balance",
+   "value": "6134107000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "1521000"
+   ],
+   "page": 84,
+   "quote": "Seguro Garantia Garantias sobre contratos de clientes. 1.521",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro Garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.521"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais",
+   "recorded": "off_balance",
+   "value": "1521000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2026,
+    2026,
+    "568049000"
+   ],
+   "page": 56,
+   "quote": "2026 568.049 498.609",
+   "period_label": "2026",
+   "value": "568049000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2027,
+    2027,
+    "518400000"
+   ],
+   "page": 56,
+   "quote": "2027 518.400 466.642",
+   "period_label": "2027",
+   "value": "518400000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2028,
+    2028,
+    "485932000"
+   ],
+   "page": 56,
+   "quote": "2028 485.932 441.321",
+   "period_label": "2028",
+   "value": "485932000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2029,
+    null,
+    "3510530000"
+   ],
+   "page": 56,
+   "quote": "2029 em diante 3.510.530 7.993.182",
+   "period_label": "2029 em diante",
+   "value": "3510530000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "125070000"
+   ],
+   "page": 64,
+   "quote": "Termo de Acordo PROMED (ii) - - 125.070 125.070",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Termo de Acordo PROMED",
+   "counterparty": "vendedores do Grupo PROMED",
+   "measure": "balance",
+   "amounts": [
+    "125.070"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de Reais",
+   "recorded": "other_liability",
+   "value": "125070000",
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "Page 64: footnote (ii) says that the agreement comes from the purchase of the PROMED group. It is a line beside the 247.760."
+   }
+  }
+ ]
+}

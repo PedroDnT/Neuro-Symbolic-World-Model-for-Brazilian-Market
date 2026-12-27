@@ -1,0 +1,265 @@
+{
+ "id_doc": 155756,
+ "cd_cvm": 4820,
+ "company": "BRASKEM S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "9f5bec61e47bbe6b9325900c0806d3a75dee1f2cfbe7ca6a07d3fc92437c01d0",
+ "B_sha256": "db397377d70e555bee7795845ee3720dd0c1697b37a9b54ee56b0e4501111838",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "found",
+  "receivables_sold": "found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "4151000000"
+   ],
+   "page": 55,
+   "quote": "Saldo no final do exercício (iii) 4.151 4.306 1.878 2.414",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivos de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "4.151"
+   ],
+   "unit": "million",
+   "unit_as_written": "milhões de Reais",
+   "recorded": "other_liability",
+   "value": "4151000000"
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "3000000"
+   ],
+   "page": 56,
+   "quote": "Terceiros (risco sacado) (i) 3 688 3 581",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Terceiros (risco sacado)",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "3"
+   ],
+   "unit": "million",
+   "unit_as_written": "milhões de Reais",
+   "recorded": "other_liability",
+   "value": "3000000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "balance",
+    "3200000000"
+   ],
+   "page": 31,
+   "quote": "correspondem a R$ 2,4 bilhões na Controladora e R$ 3,2 bilhões no Consolidado",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "títulos cedidos e desreconhecidos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "3,2"
+   ],
+   "unit": "billion",
+   "unit_as_written": "bilhões",
+   "recorded": "off_balance",
+   "value": "3200000000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "term_days",
+    "22"
+   ],
+   "page": 31,
+   "quote": "O prazo médio de recebimento da Companhia é de 22 dias (2024: 21 dias) para o mercado interno e 50 dias (2024: 42 dias) para o mercado externo",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "prazo médio de recebimento",
+   "counterparty": null,
+   "measure": "term_days",
+   "amounts": [
+    "22"
+   ],
+   "unit": null,
+   "unit_as_written": null,
+   "recorded": "not_stated",
+   "value": "22"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "term_days",
+    "50"
+   ],
+   "page": 31,
+   "quote": "O prazo médio de recebimento da Companhia é de 22 dias (2024: 21 dias) para o mercado interno e 50 dias (2024: 42 dias) para o mercado externo",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "prazo médio de recebimento",
+   "counterparty": null,
+   "measure": "term_days",
+   "amounts": [
+    "50"
+   ],
+   "unit": null,
+   "unit_as_written": null,
+   "recorded": "not_stated",
+   "value": "50"
+  },
+  {
+   "fact": [
+    "shareholder_loan",
+    "balance",
+    "1037000000"
+   ],
+   "page": 8,
+   "quote": "Mútuo de acionista não controlador da Braskem Idesa 8(a) 1.037 1.050 - -",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Mútuo de acionista não controlador da Braskem Idesa",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.037"
+   ],
+   "unit": "million",
+   "unit_as_written": "milhões de Reais",
+   "recorded": "other_liability",
+   "value": "1037000000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "7800000000"
+   ],
+   "page": 56,
+   "quote": "Considera R$ 7,8 bilhões (2024: R$ 9,2 bilhões) de compras de matérias-primas com vencimento em até 360 dias, para as quais a Companhia provê cartas de crédito emitidas por instituições financeiras",
+   "source": "footnote",
+   "kind": "bank_guarantee",
+   "name_as_written": "cartas de crédito",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "7,8"
+   ],
+   "unit": "billion",
+   "unit_as_written": "bilhões",
+   "recorded": "other_liability",
+   "value": "7800000000",
+   "differs": {
+    "recorded": [
+     "off_balance",
+     "other_liability"
+    ]
+   },
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "Page 56: footnote (ii) of the table of suppliers, so the purchases are inside suppliers.",
+    "recorded": "other_liability"
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2026,
+    2026,
+    "1103000000"
+   ],
+   "page": 55,
+   "quote": "2026 1.103 996 592 601",
+   "period_label": "2026",
+   "value": "1103000000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2027,
+    2027,
+    "897000000"
+   ],
+   "page": 55,
+   "quote": "2027 897 762 445 444",
+   "period_label": "2027",
+   "value": "897000000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2028,
+    2028,
+    "697000000"
+   ],
+   "page": 55,
+   "quote": "2028 697 543 279 257",
+   "period_label": "2028",
+   "value": "697000000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2029,
+    2029,
+    "493000000"
+   ],
+   "page": 55,
+   "quote": "2029 493 355 214 192",
+   "period_label": "2029",
+   "value": "493000000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2030,
+    2030,
+    "403000000"
+   ],
+   "page": 55,
+   "quote": "2030 403 280 178 163",
+   "period_label": "2030",
+   "value": "403000000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2031,
+    null,
+    "2001000000"
+   ],
+   "page": 55,
+   "quote": "2031+ 2.001 1.279 759 787",
+   "period_label": "2031+",
+   "value": "2001000000"
+  }
+ ],
+ "decided": []
+}

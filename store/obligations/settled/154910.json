@@ -1,0 +1,183 @@
+{
+ "id_doc": 154910,
+ "cd_cvm": 24821,
+ "company": "REDE D'OR SÃO LUIZ S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "630260bc6b679ea5127884123bd445b445b9cad5b3e6f000cabaa592a6ec1565",
+ "B_sha256": "ba8dda127e01f7879bcf2637103e44c59e1db95519c88226a61d9322528dd05a",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "3724444000"
+   ],
+   "page": 105,
+   "quote": "3.724.444 3.602.473 3.172.625",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "3.724.444"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "other_liability",
+   "value": "3724444000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "1123206000"
+   ],
+   "page": 50,
+   "quote": "Em 31/12/2025, o montante total garantido por meio de seguro\ngarantia é de R$ 1.123.206 (R$ 1.133.941 em 2024 e R$ 1.184.025 em 2023)",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.123.206"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "off_balance",
+   "value": "1123206000"
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "16860000"
+   ],
+   "page": 56,
+   "quote": "Debêntures Biocor (f) - - 16.860 - (2.629) - - 12.231 - (331) -",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Debêntures Biocor",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "16.860"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "other_liability",
+   "value": "16860000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "760520000"
+   ],
+   "page": 105,
+   "quote": "Circulante 760.520 776.424 872.949",
+   "period_label": "Circulante",
+   "value": "760520000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2027,
+    2027,
+    "691503000"
+   ],
+   "page": 105,
+   "quote": "2027 593.401 2027 691.503",
+   "period_label": "2027",
+   "value": "691503000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2028,
+    2028,
+    "627737000"
+   ],
+   "page": 105,
+   "quote": "2028 539.510 2028 627.737",
+   "period_label": "2028",
+   "value": "627737000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2029,
+    2029,
+    "587426000"
+   ],
+   "page": 105,
+   "quote": "2029 511.707 2029 587.426",
+   "period_label": "2029",
+   "value": "587426000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2030,
+    2030,
+    "546343000"
+   ],
+   "page": 105,
+   "quote": "2030 490.961 2030 546.343",
+   "period_label": "2030",
+   "value": "546343000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2031,
+    2031,
+    "510263000"
+   ],
+   "page": 105,
+   "quote": "2031 467.119 2031 510.263",
+   "period_label": "2031",
+   "value": "510263000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2032,
+    2082,
+    "5756856000"
+   ],
+   "page": 105,
+   "quote": "2032 a 2059 3.975.840 2032 a 2082 5.756.856",
+   "period_label": "2032 a 2082",
+   "value": "5756856000"
+  }
+ ],
+ "decided": []
+}

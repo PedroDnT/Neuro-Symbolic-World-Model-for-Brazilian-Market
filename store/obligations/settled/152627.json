@@ -1,0 +1,351 @@
+{
+ "id_doc": 152627,
+ "cd_cvm": 12653,
+ "company": "KLABIN S.A.",
+ "reference_date": "2025-09-30",
+ "A_sha256": "317e36a386cc59d79af2a6d838c1f4727579761123ff7b431643e5741a02ba87",
+ "B_sha256": "17ebbeeda48047271e95ef3e3e25b30ff08de06248d003267b3c9cb668592265",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "found",
+  "receivables_sold": "found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "1747970000"
+   ],
+   "page": 38,
+   "quote": "Passivo dos arrendamentos 1.071.308 109.002 500.062 1.680.372 1.123.886 109.028 515.056 1.747.970",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo dos arrendamentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.747.970"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "1747970000"
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "1799713000"
+   ],
+   "page": 39,
+   "quote": "O saldo de fornecedor correspondente às operações de risco sacado, em 30 de setembro de 2025, foi de \nR$ 1.799.713",
+   "source": "text",
+   "kind": "supplier_finance",
+   "name_as_written": "operações de risco sacado",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.799.713"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "1799713000"
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "period_total",
+    "553169000"
+   ],
+   "page": 40,
+   "quote": "Durante o período findo de 30 de setembro de 2025 as \noperações liquidadas foram de R$ 553.169",
+   "source": "text",
+   "kind": "supplier_finance",
+   "name_as_written": "Fornecedor risco sacado",
+   "counterparty": null,
+   "measure": "period_total",
+   "amounts": [
+    "553.169"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "553169000"
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "period_total",
+    "56013000"
+   ],
+   "page": 40,
+   "quote": "as operações liquidadas durante o período findo de 30 de setembro de 2025 foram de R$ 56.013",
+   "source": "text",
+   "kind": "supplier_finance",
+   "name_as_written": "Fornecedor risco sacado florestal",
+   "counterparty": null,
+   "measure": "period_total",
+   "amounts": [
+    "56.013"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "56013000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "period_total",
+    "9187454000"
+   ],
+   "page": 20,
+   "quote": "foram realizadas operações de desconto de recebíveis com \nclientes específicos no montante de R$ 5.897.454 na controladora e de R$ 9.187.454 no consolidado",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "operações de desconto de recebíveis",
+   "counterparty": null,
+   "measure": "period_total",
+   "amounts": [
+    "9.187.454"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance",
+   "value": "9187454000"
+  },
+  {
+   "fact": [
+    "share_repurchase",
+    "balance",
+    null
+   ],
+   "page": 52,
+   "quote": "foi definido que as instituições \nfinanceiras possuem uma opção de venda contingente, exercível somente quando ocorrerem \nos efeitos materiais adversos específicos previstos em contrato",
+   "source": "text",
+   "kind": "share_repurchase",
+   "name_as_written": "opção de venda contingente",
+   "counterparty": "banco Itaú",
+   "measure": "balance",
+   "amounts": [],
+   "unit": null,
+   "unit_as_written": null,
+   "recorded": "off_balance",
+   "value": null
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    null
+   ],
+   "page": 48,
+   "quote": "o juiz aceitou o seguro garantia apresentado",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": null,
+   "unit_as_written": null,
+   "recorded": "off_balance",
+   "value": null
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "191667000"
+   ],
+   "page": 7,
+   "quote": "Contas a pagar - investidores de sociedade em conta de participação - - 191.667 198.520",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Contas a pagar - investidores de sociedade em conta de participação",
+   "counterparty": "investidores de sociedade em conta de participação",
+   "measure": "balance",
+   "amounts": [
+    "191.667"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "191667000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2025,
+    2025,
+    "102702000"
+   ],
+   "page": 38,
+   "quote": "2025 64.915 7.624 33.453 105.992 60.986 7.650 34.066 102.702",
+   "period_label": "2025",
+   "value": "102702000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2026,
+    2026,
+    "512414000"
+   ],
+   "page": 38,
+   "quote": "2026 148.297 26.043 215.172 389.512 265.296 26.043 221.075 512.414",
+   "period_label": "2026",
+   "value": "512414000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2027,
+    2027,
+    "362560000"
+   ],
+   "page": 38,
+   "quote": "2027 148.372 15.613 180.684 344.669 160.933 15.613 186.014 362.560",
+   "period_label": "2027",
+   "value": "362560000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2028,
+    2028,
+    "291149000"
+   ],
+   "page": 38,
+   "quote": "2028 148.012 15.593 109.572 273.177 160.597 15.593 114.959 291.149",
+   "period_label": "2028",
+   "value": "291149000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2029,
+    2033,
+    "1316646000"
+   ],
+   "page": 38,
+   "quote": "2029 - 2033 726.057 77.662 32.837 836.556 1.206.147 77.662 32.837 1.316.646",
+   "period_label": "2029 - 2033",
+   "value": "1316646000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2034,
+    2038,
+    "660864000"
+   ],
+   "page": 38,
+   "quote": "2034 - 2038 597.152 11.649 - 608.801 649.215 11.649 - 660.864",
+   "period_label": "2034 - 2038",
+   "value": "660864000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2039,
+    2043,
+    "183312000"
+   ],
+   "page": 38,
+   "quote": "2039 - 2043 322.527 - - 322.527 183.312 - - 183.312",
+   "period_label": "2039 - 2043",
+   "value": "183312000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2044,
+    2082,
+    "246719000"
+   ],
+   "page": 38,
+   "quote": "2044 - 2082 310.522 - - 310.522 246.719 - - 246.719",
+   "period_label": "2044 - 2082",
+   "value": "246719000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "receivables_sold",
+    "term_days",
+    "88"
+   ],
+   "page": 20,
+   "quote": "o prazo médio de recebimento de contas a receber de clientes corresponde a \naproximadamente 88 dias",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "prazo médio de recebimento de contas a receber de clientes",
+   "counterparty": null,
+   "measure": "term_days",
+   "amounts": [
+    "88"
+   ],
+   "unit": null,
+   "unit_as_written": null,
+   "recorded": "not_stated",
+   "value": "88",
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "Page 20: the average term of the receivables of the home market."
+   }
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "term_days",
+    "99"
+   ],
+   "page": 20,
+   "quote": "aproximadamente 99 dias (146 dias em 31 de dezembro de 2024) para vendas realizadas no \nmercado externo",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "prazo médio de recebimento de contas a receber de clientes",
+   "counterparty": null,
+   "measure": "term_days",
+   "amounts": [
+    "99"
+   ],
+   "unit": null,
+   "unit_as_written": null,
+   "recorded": "not_stated",
+   "value": "99",
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "Page 20: the average term of the receivables of the export market."
+   }
+  }
+ ]
+}
