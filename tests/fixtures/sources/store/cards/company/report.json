@@ -1,0 +1,71 @@
+{
+ "id": "report",
+ "name": "Invented report",
+ "group": "company",
+ "covers": [
+  "ipe:report"
+ ],
+ "facts": [
+  {
+   "fact": "covenant_limit",
+   "quote": "Limite <= 1,0",
+   "page": 5,
+   "url": "https://example.org/report.pdf",
+   "opened": "2026-01-01"
+  }
+ ],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the issuer",
+   "printed": false,
+   "fill_rate": null,
+   "basis": "not counted"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "not counted"
+ },
+ "access": {
+  "status": "open",
+  "note": "invented"
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "registered_only",
+  "tables": [
+   "event"
+  ],
+  "pointer": "invented"
+ },
+ "opened": [
+  {
+   "url": "https://example.org/report.pdf",
+   "layout": "invented",
+   "opened": "2026-01-01"
+  }
+ ],
+ "candidate": true,
+ "reason": "invented",
+ "question": "Pergunta inventada?",
+ "feeds": {
+  "entities": [],
+  "relations": []
+ },
+ "value": {
+  "score": 2,
+  "reason": "invented"
+ },
+ "effort": {
+  "score": 2,
+  "reason": "invented"
+ }
+}

@@ -1,0 +1,1530 @@
+{
+ "source_url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2026.zip",
+ "captured": "2026-12-27",
+ "delivered_from": "2026-01-01",
+ "delivered_to": "2026-12-18",
+ "rows": 45035,
+ "documents": 44870,
+ "companies": 725,
+ "entries": [
+  {
+   "id": "ipe:acordo_de_acionistas",
+   "name": "Acordo de Acionistas",
+   "group": "company",
+   "category": "Acordo de Acionistas",
+   "type": "",
+   "documents": 91,
+   "documents_with_protocol": 91,
+   "companies": 56,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:assembleia/agdeb",
+   "name": "Assembleia > AGDEB",
+   "group": "company",
+   "category": "Assembleia",
+   "type": "AGDEB",
+   "documents": 1094,
+   "documents_with_protocol": 1094,
+   "companies": 105,
+   "species": {
+    "Ata": 460,
+    "Edital de Convocação": 299,
+    "Instrução de voto": 77,
+    "Manual para participação": 13,
+    "Proposta da Administração": 242,
+    "Sumário das Decisões": 3
+   },
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:assembleia/age",
+   "name": "Assembleia > AGE",
+   "group": "company",
+   "category": "Assembleia",
+   "type": "AGE",
+   "documents": 3318,
+   "documents_with_protocol": 3318,
+   "companies": 536,
+   "species": {
+    "Ata": 1074,
+    "Boletim de voto a distância": 474,
+    "Edital de Convocação": 396,
+    "Manual para participação": 161,
+    "Mapa Final de Votação Resumido": 86,
+    "Mapa Sintético dos votos enviados diretamente à Companhia": 11,
+    "Mapa consolidado de voto a distância": 298,
+    "Mapa do Depositário Central": 11,
+    "Mapa do Escriturador": 19,
+    "Mapa final de votação detalhado": 305,
+    "Material referente a pedidos públicos de procuração": 5,
+    "Proposta da Administração": 396,
+    "Protocolo e Justificação de Incorporação, Fusão ou Cisão": 59,
+    "Sumário das Decisões": 23
+   },
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:assembleia/agesp",
+   "name": "Assembleia > AGESP",
+   "group": "company",
+   "category": "Assembleia",
+   "type": "AGESP",
+   "documents": 54,
+   "documents_with_protocol": 54,
+   "companies": 11,
+   "species": {
+    "Ata": 16,
+    "Boletim de voto a distância": 3,
+    "Edital de Convocação": 9,
+    "Manual para participação": 3,
+    "Mapa consolidado de voto a distância": 6,
+    "Mapa final de votação detalhado": 7,
+    "Proposta da Administração": 10
+   },
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:assembleia/ago",
+   "name": "Assembleia > AGO",
+   "group": "company",
+   "category": "Assembleia",
+   "type": "AGO",
+   "documents": 1829,
+   "documents_with_protocol": 1829,
+   "companies": 556,
+   "species": {
+    "Ata": 410,
+    "Boletim de voto a distância": 402,
+    "Edital de Convocação": 210,
+    "Manual para participação": 70,
+    "Mapa Final de Votação Resumido": 67,
+    "Mapa Sintético dos votos enviados diretamente à Companhia": 11,
+    "Mapa consolidado de voto a distância": 172,
+    "Mapa do Depositário Central": 10,
+    "Mapa do Escriturador": 19,
+    "Mapa final de votação detalhado": 180,
+    "Material referente a pedidos públicos de procuração": 2,
+    "Proposta da Administração": 255,
+    "Sumário das Decisões": 21
+   },
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:assembleia/ago_e",
+   "name": "Assembleia > AGO/E",
+   "group": "company",
+   "category": "Assembleia",
+   "type": "AGO/E",
+   "documents": 1639,
+   "documents_with_protocol": 1639,
+   "companies": 353,
+   "species": {
+    "Ata": 400,
+    "Boletim de voto a distância": 9,
+    "Edital de Convocação": 281,
+    "Manual para participação": 156,
+    "Mapa Final de Votação Resumido": 56,
+    "Mapa Sintético dos votos enviados diretamente à Companhia": 6,
+    "Mapa consolidado de voto a distância": 158,
+    "Mapa do Depositário Central": 6,
+    "Mapa do Escriturador": 9,
+    "Mapa final de votação detalhado": 157,
+    "Material referente a pedidos públicos de procuração": 1,
+    "Proposta da Administração": 377,
+    "Protocolo e Justificação de Incorporação, Fusão ou Cisão": 9,
+    "Sumário das Decisões": 14
+   },
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:ato_homologatorio_emitido_pelo_banco_central",
+   "name": "Ato Homologatório emitido pelo Banco Central",
+   "group": "company",
+   "category": "Ato Homologatório emitido pelo Banco Central",
+   "type": "",
+   "documents": 72,
+   "documents_with_protocol": 72,
+   "companies": 16,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:aviso_aos_acionistas/adocao_do_processo_de_voto_multiplo",
+   "name": "Aviso aos Acionistas > Adoção do processo de voto múltiplo",
+   "group": "company",
+   "category": "Aviso aos Acionistas",
+   "type": "Adoção do processo de voto múltiplo",
+   "documents": 22,
+   "documents_with_protocol": 22,
+   "companies": 18,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:aviso_aos_acionistas/adocao_do_voto_a_distancia",
+   "name": "Aviso aos Acionistas > Adoção do voto a distância",
+   "group": "company",
+   "category": "Aviso aos Acionistas",
+   "type": "Adoção do voto a distância",
+   "documents": 3,
+   "documents_with_protocol": 3,
+   "companies": 2,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:aviso_aos_acionistas/aumento_de_capital_por_subscricao_privada_deliberado_em_rca",
+   "name": "Aviso aos Acionistas > Aumento de capital por subscrição privada deliberado em RCA",
+   "group": "company",
+   "category": "Aviso aos Acionistas",
+   "type": "Aumento de capital por subscrição privada deliberado em RCA",
+   "documents": 112,
+   "documents_with_protocol": 112,
+   "companies": 48,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:aviso_aos_acionistas/comunicado_art_133_da_lei_no6_404_76",
+   "name": "Aviso aos Acionistas > Comunicado art.133 da Lei nº6.404/76",
+   "group": "company",
+   "category": "Aviso aos Acionistas",
+   "type": "Comunicado art.133 da Lei nº6.404/76",
+   "documents": 65,
+   "documents_with_protocol": 65,
+   "companies": 60,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:aviso_aos_acionistas/data_prevista_para_a_assembleia",
+   "name": "Aviso aos Acionistas > Data prevista para a assembleia",
+   "group": "company",
+   "category": "Aviso aos Acionistas",
+   "type": "Data prevista para a assembleia",
+   "documents": 256,
+   "documents_with_protocol": 256,
+   "companies": 238,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:aviso_aos_acionistas/outros_avisos",
+   "name": "Aviso aos Acionistas > Outros avisos",
+   "group": "company",
+   "category": "Aviso aos Acionistas",
+   "type": "Outros avisos",
+   "documents": 1112,
+   "documents_with_protocol": 1112,
+   "companies": 286,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:aviso_aos_acionistas/solicitacao_de_acionista_para_o_boletim_de_voto",
+   "name": "Aviso aos Acionistas > Solicitação de acionista para o Boletim de Voto",
+   "group": "company",
+   "category": "Aviso aos Acionistas",
+   "type": "Solicitação de acionista para o Boletim de Voto",
+   "documents": 15,
+   "documents_with_protocol": 15,
+   "companies": 12,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:aviso_aos_debenturistas",
+   "name": "Aviso aos Debenturistas",
+   "group": "company",
+   "category": "Aviso aos Debenturistas",
+   "type": "",
+   "documents": 382,
+   "documents_with_protocol": 382,
+   "companies": 99,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:calendario_de_eventos_corporativos",
+   "name": "Calendário de Eventos Corporativos",
+   "group": "company",
+   "category": "Calendário de Eventos Corporativos",
+   "type": "",
+   "documents": 839,
+   "documents_with_protocol": 839,
+   "companies": 299,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:carta_anual_de_governanca_corporativa/carta_anual_de_governanca_corporativa_art_8o_viii_da_lei_13_303_16",
+   "name": "Carta Anual de Governança Corporativa > Carta Anual de Governança Corporativa (art. 8º, VIII da Lei 13.303/16",
+   "group": "company",
+   "category": "Carta Anual de Governança Corporativa",
+   "type": "Carta Anual de Governança Corporativa (art. 8º, VIII da Lei 13.303/16",
+   "documents": 8,
+   "documents_with_protocol": 8,
+   "companies": 7,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:carta_anual_de_governanca_corporativa/carta_anual_de_politicas_publicas_art_8o_i_da_lei_13_303_16",
+   "name": "Carta Anual de Governança Corporativa > Carta Anual de Políticas Públicas (art. 8º, I da Lei 13.303/16)",
+   "group": "company",
+   "category": "Carta Anual de Governança Corporativa",
+   "type": "Carta Anual de Políticas Públicas (art. 8º, I da Lei 13.303/16)",
+   "documents": 1,
+   "documents_with_protocol": 1,
+   "companies": 1,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:carta_anual_de_governanca_corporativa/carta_consolidada_de_politicas_publicas_e_governanca_corporativa_decreto_federal_8_945_16",
+   "name": "Carta Anual de Governança Corporativa > Carta consolidada de políticas públicas e governança corporativa (Decreto Federal 8.945/16)",
+   "group": "company",
+   "category": "Carta Anual de Governança Corporativa",
+   "type": "Carta consolidada de políticas públicas e governança corporativa (Decreto Federal 8.945/16)",
+   "documents": 8,
+   "documents_with_protocol": 8,
+   "companies": 7,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:comunicado_ao_mercado/apresentacoes_a_analistas_agentes_do_mercado",
+   "name": "Comunicado ao Mercado > Apresentações a analistas/agentes do mercado",
+   "group": "company",
+   "category": "Comunicado ao Mercado",
+   "type": "Apresentações a analistas/agentes do mercado",
+   "documents": 1516,
+   "documents_with_protocol": 1516,
+   "companies": 257,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:comunicado_ao_mercado/aquisicao_alienacao_de_participacao_acionaria_art_12_da_instr_cvm_no_358",
+   "name": "Comunicado ao Mercado > Aquisição/Alienação de Participação Acionária (art. 12 da Instr. CVM nº 358)",
+   "group": "company",
+   "category": "Comunicado ao Mercado",
+   "type": "Aquisição/Alienação de Participação Acionária (art. 12 da Instr. CVM nº 358)",
+   "documents": 722,
+   "documents_with_protocol": 722,
+   "companies": 180,
+   "species": {
+    "Declaração de Alienação de Participação Acionária Relevante - Art.12, §4º, da Instrução CVM nº358/02": 332,
+    "Declaração de Aquisição de Participação Acionária Relevante - Art.12 da Instrução CVM nº358/02": 390
+   },
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:comunicado_ao_mercado/esclarecimentos_sobre_questionamentos_da_cvm_b3",
+   "name": "Comunicado ao Mercado > Esclarecimentos sobre questionamentos da CVM/B3",
+   "group": "company",
+   "category": "Comunicado ao Mercado",
+   "type": "Esclarecimentos sobre questionamentos da CVM/B3",
+   "documents": 306,
+   "documents_with_protocol": 306,
+   "companies": 97,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:comunicado_ao_mercado/instalacao_mudanca_ou_dissolucao_do_comite_de_auditoria_estatutario",
+   "name": "Comunicado ao Mercado > Instalação, mudança ou dissolução do Comitê de Auditoria Estatutário",
+   "group": "company",
+   "category": "Comunicado ao Mercado",
+   "type": "Instalação, mudança ou dissolução do Comitê de Auditoria Estatutário",
+   "documents": 43,
+   "documents_with_protocol": 43,
+   "companies": 38,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:comunicado_ao_mercado/mudanca_de_auditor_art_28_instr_cvm_no308_99",
+   "name": "Comunicado ao Mercado > Mudança de Auditor (art. 28, Instr. CVM nº308/99)",
+   "group": "company",
+   "category": "Comunicado ao Mercado",
+   "type": "Mudança de Auditor (art. 28, Instr. CVM nº308/99)",
+   "documents": 92,
+   "documents_with_protocol": 92,
+   "companies": 89,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:comunicado_ao_mercado/outros_comunicados_nao_considerados_fatos_relevantes",
+   "name": "Comunicado ao Mercado > Outros Comunicados Não Considerados Fatos Relevantes",
+   "group": "company",
+   "category": "Comunicado ao Mercado",
+   "type": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "documents": 3004,
+   "documents_with_protocol": 3004,
+   "companies": 425,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:comunicacao_sobre_transacao_entre_partes_relacionadas",
+   "name": "Comunicação sobre Transação entre Partes Relacionadas",
+   "group": "company",
+   "category": "Comunicação sobre Transação entre Partes Relacionadas",
+   "type": "",
+   "documents": 233,
+   "documents_with_protocol": 233,
+   "companies": 87,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:comunicacao_sobre_demandas_societarias",
+   "name": "Comunicação sobre demandas societárias",
+   "group": "company",
+   "category": "Comunicação sobre demandas societárias",
+   "type": "",
+   "documents": 35,
+   "documents_with_protocol": 35,
+   "companies": 13,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:contratos_de_indenidade/contratos_de_indenidade_e_aditivos",
+   "name": "Contratos de Indenidade > Contratos de indenidade e aditivos",
+   "group": "company",
+   "category": "Contratos de Indenidade",
+   "type": "Contratos de indenidade e aditivos",
+   "documents": 172,
+   "documents_with_protocol": 172,
+   "companies": 16,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:contratos_de_indenidade/outros_documentos_relacionados_a_contratos_de_indenidade",
+   "name": "Contratos de Indenidade > Outros documentos relacionados a contratos de indenidade",
+   "group": "company",
+   "category": "Contratos de Indenidade",
+   "type": "Outros documentos relacionados a contratos de indenidade",
+   "documents": 9,
+   "documents_with_protocol": 9,
+   "companies": 7,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:codigo_de_conduta",
+   "name": "Código de Conduta",
+   "group": "company",
+   "category": "Código de Conduta",
+   "type": "",
+   "documents": 100,
+   "documents_with_protocol": 100,
+   "companies": 77,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:dados_economico_financeiros/demonstracoes_financeiras_adicionais",
+   "name": "Dados Econômico-Financeiros > Demonstrações Financeiras Adicionais",
+   "group": "company",
+   "category": "Dados Econômico-Financeiros",
+   "type": "Demonstrações Financeiras Adicionais",
+   "documents": 550,
+   "documents_with_protocol": 550,
+   "companies": 157,
+   "species": {
+    "Balanço Social": 1,
+    "Combinadas": 1,
+    "Condensadas": 2,
+    "Demonstrações Financeiras em Padrões Internacionais": 522,
+    "Especialmente preparadas para Registro Inicial": 5,
+    "Pró-forma": 5,
+    "Regulatórias": 14
+   },
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:dados_economico_financeiros/demonstracoes_financeiras_anuais_completas",
+   "name": "Dados Econômico-Financeiros > Demonstrações Financeiras Anuais Completas",
+   "group": "company",
+   "category": "Dados Econômico-Financeiros",
+   "type": "Demonstrações Financeiras Anuais Completas",
+   "documents": 879,
+   "documents_with_protocol": 879,
+   "companies": 690,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:dados_economico_financeiros/demonstracoes_financeiras_intermediarias",
+   "name": "Dados Econômico-Financeiros > Demonstrações Financeiras Intermediárias",
+   "group": "company",
+   "category": "Dados Econômico-Financeiros",
+   "type": "Demonstrações Financeiras Intermediárias",
+   "documents": 756,
+   "documents_with_protocol": 756,
+   "companies": 239,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:dados_economico_financeiros/laudo_de_avaliacao",
+   "name": "Dados Econômico-Financeiros > Laudo de Avaliação",
+   "group": "company",
+   "category": "Dados Econômico-Financeiros",
+   "type": "Laudo de Avaliação",
+   "documents": 109,
+   "documents_with_protocol": 109,
+   "companies": 56,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:dados_economico_financeiros/press_release",
+   "name": "Dados Econômico-Financeiros > Press-release",
+   "group": "company",
+   "category": "Dados Econômico-Financeiros",
+   "type": "Press-release",
+   "documents": 1599,
+   "documents_with_protocol": 1599,
+   "companies": 331,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:dados_economico_financeiros/relatorio_anual",
+   "name": "Dados Econômico-Financeiros > Relatório Anual",
+   "group": "company",
+   "category": "Dados Econômico-Financeiros",
+   "type": "Relatório Anual",
+   "documents": 28,
+   "documents_with_protocol": 28,
+   "companies": 24,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:dados_economico_financeiros/relatorio_de_agente_fiduciario",
+   "name": "Dados Econômico-Financeiros > Relatório de Agente Fiduciário",
+   "group": "company",
+   "category": "Dados Econômico-Financeiros",
+   "type": "Relatório de Agente Fiduciário",
+   "documents": 1245,
+   "documents_with_protocol": 1245,
+   "companies": 369,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:dados_economico_financeiros/relatorio_de_agencia_de_rating",
+   "name": "Dados Econômico-Financeiros > Relatório de Agência de Rating",
+   "group": "company",
+   "category": "Dados Econômico-Financeiros",
+   "type": "Relatório de Agência de Rating",
+   "documents": 439,
+   "documents_with_protocol": 439,
+   "companies": 184,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:dados_economico_financeiros/relatorio_de_analise_gerencial",
+   "name": "Dados Econômico-Financeiros > Relatório de Análise Gerencial",
+   "group": "company",
+   "category": "Dados Econômico-Financeiros",
+   "type": "Relatório de Análise Gerencial",
+   "documents": 40,
+   "documents_with_protocol": 40,
+   "companies": 11,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:dados_cadastrais_de_companhias_incentivadas",
+   "name": "Dados cadastrais de companhias incentivadas",
+   "group": "company",
+   "category": "Dados cadastrais de companhias incentivadas",
+   "type": "",
+   "documents": 18,
+   "documents_with_protocol": 18,
+   "companies": 15,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:documentos_de_oferta_de_distribuicao_publica/anuncio_de_encerramento_de_distribuicao_publica",
+   "name": "Documentos de Oferta de Distribuição Pública > Anúncio de Encerramento de Distribuição Pública",
+   "group": "company",
+   "category": "Documentos de Oferta de Distribuição Pública",
+   "type": "Anúncio de Encerramento de Distribuição Pública",
+   "documents": 210,
+   "documents_with_protocol": 210,
+   "companies": 129,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:documentos_de_oferta_de_distribuicao_publica/anuncio_de_inicio_de_distribuicao_publica",
+   "name": "Documentos de Oferta de Distribuição Pública > Anúncio de Início de Distribuição Pública",
+   "group": "company",
+   "category": "Documentos de Oferta de Distribuição Pública",
+   "type": "Anúncio de Início de Distribuição Pública",
+   "documents": 210,
+   "documents_with_protocol": 210,
+   "companies": 130,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:documentos_de_oferta_de_distribuicao_publica/aviso_ao_mercado",
+   "name": "Documentos de Oferta de Distribuição Pública > Aviso ao Mercado",
+   "group": "company",
+   "category": "Documentos de Oferta de Distribuição Pública",
+   "type": "Aviso ao Mercado",
+   "documents": 220,
+   "documents_with_protocol": 220,
+   "companies": 120,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:documentos_de_oferta_de_distribuicao_publica/comunicacao_de_modificacao_de_oferta",
+   "name": "Documentos de Oferta de Distribuição Pública > Comunicação de Modificação de Oferta",
+   "group": "company",
+   "category": "Documentos de Oferta de Distribuição Pública",
+   "type": "Comunicação de Modificação de Oferta",
+   "documents": 34,
+   "documents_with_protocol": 34,
+   "companies": 23,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:documentos_de_oferta_de_distribuicao_publica/lamina_de_oferta_de_acoes_units",
+   "name": "Documentos de Oferta de Distribuição Pública > Lâmina de Oferta de Ações/Units",
+   "group": "company",
+   "category": "Documentos de Oferta de Distribuição Pública",
+   "type": "Lâmina de Oferta de Ações/Units",
+   "documents": 7,
+   "documents_with_protocol": 7,
+   "companies": 3,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:documentos_de_oferta_de_distribuicao_publica/lamina_de_oferta_de_divida",
+   "name": "Documentos de Oferta de Distribuição Pública > Lâmina de Oferta de Dívida",
+   "group": "company",
+   "category": "Documentos de Oferta de Distribuição Pública",
+   "type": "Lâmina de Oferta de Dívida",
+   "documents": 7,
+   "documents_with_protocol": 7,
+   "companies": 3,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:documentos_de_oferta_de_distribuicao_publica/prospecto_de_distribuicao_publica",
+   "name": "Documentos de Oferta de Distribuição Pública > Prospecto de Distribuição Pública",
+   "group": "company",
+   "category": "Documentos de Oferta de Distribuição Pública",
+   "type": "Prospecto de Distribuição Pública",
+   "documents": 18,
+   "documents_with_protocol": 18,
+   "companies": 6,
+   "species": {
+    "Minuta de Prospecto Preliminar": 1,
+    "Prospecto Definitivo": 7,
+    "Prospecto Preliminar": 10
+   },
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:emissor_estrangeiro_entidade_de_investimentos/composicao_de_carteira",
+   "name": "Emissor Estrangeiro  (entidade de investimentos) > Composição de carteira",
+   "group": "company",
+   "category": "Emissor Estrangeiro  (entidade de investimentos)",
+   "type": "Composição de carteira",
+   "documents": 4,
+   "documents_with_protocol": 4,
+   "companies": 1,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:emissor_estrangeiro_entidade_de_investimentos/demais_informacoes_especificas_obrigatorias",
+   "name": "Emissor Estrangeiro  (entidade de investimentos) > Demais informações específicas obrigatórias",
+   "group": "company",
+   "category": "Emissor Estrangeiro  (entidade de investimentos)",
+   "type": "Demais informações específicas obrigatórias",
+   "documents": 1,
+   "documents_with_protocol": 1,
+   "companies": 1,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:escrituras_e_aditamentos_de_debentures",
+   "name": "Escrituras e aditamentos de debêntures",
+   "group": "company",
+   "category": "Escrituras e aditamentos de debêntures",
+   "type": "",
+   "documents": 456,
+   "documents_with_protocol": 456,
+   "companies": 172,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:estatuto_social",
+   "name": "Estatuto Social",
+   "group": "company",
+   "category": "Estatuto Social",
+   "type": "",
+   "documents": 520,
+   "documents_with_protocol": 520,
+   "companies": 341,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:fato_relevante",
+   "name": "Fato Relevante",
+   "group": "company",
+   "category": "Fato Relevante",
+   "type": "",
+   "documents": 2520,
+   "documents_with_protocol": 2520,
+   "companies": 482,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:formulario_facil",
+   "name": "Formulário FÁCIL",
+   "group": "company",
+   "category": "Formulário FÁCIL",
+   "type": "",
+   "documents": 7,
+   "documents_with_protocol": 7,
+   "companies": 6,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:formulario_de_informacoes_semestrais_isem",
+   "name": "Formulário de Informações Semestrais - ISEM",
+   "group": "company",
+   "category": "Formulário de Informações Semestrais - ISEM",
+   "type": "",
+   "documents": 7,
+   "documents_with_protocol": 7,
+   "companies": 4,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:informacao_prestada_as_bolsas_estrangeiras",
+   "name": "Informação Prestada às Bolsas Estrangeiras",
+   "group": "company",
+   "category": "Informação Prestada às Bolsas Estrangeiras",
+   "type": "",
+   "documents": 84,
+   "documents_with_protocol": 84,
+   "companies": 18,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:informacoes_companhias_em_falencia/causas_e_circunstancias_da_falencia",
+   "name": "Informações Companhias em Falência > Causas e circunstâncias da falência",
+   "group": "company",
+   "category": "Informações Companhias em Falência",
+   "type": "Causas e circunstâncias da falência",
+   "documents": 1,
+   "documents_with_protocol": 1,
+   "companies": 1,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:informacoes_companhias_em_falencia/contas_demonstrativas_da_administracao",
+   "name": "Informações Companhias em Falência > Contas demonstrativas da administração",
+   "group": "company",
+   "category": "Informações Companhias em Falência",
+   "type": "Contas demonstrativas da administração",
+   "documents": 22,
+   "documents_with_protocol": 22,
+   "companies": 1,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:informacoes_companhias_em_liquidacao/outros_relatorios_pareceres_ou_informacoes_contabeis",
+   "name": "Informações Companhias em Liquidação > Outros relatórios, pareceres ou informações contábeis",
+   "group": "company",
+   "category": "Informações Companhias em Liquidação",
+   "type": "Outros relatórios, pareceres ou informações contábeis",
+   "documents": 4,
+   "documents_with_protocol": 4,
+   "companies": 3,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:informacoes_companhias_em_liquidacao/quadro_geral_de_credores",
+   "name": "Informações Companhias em Liquidação > Quadro geral de credores",
+   "group": "company",
+   "category": "Informações Companhias em Liquidação",
+   "type": "Quadro geral de credores",
+   "documents": 3,
+   "documents_with_protocol": 3,
+   "companies": 3,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:informacoes_de_companhias_em_recuperacao_judicial_ou_extrajudicial/assembleia_de_credores",
+   "name": "Informações de Companhias em Recuperação Judicial ou Extrajudicial > Assembleia de Credores",
+   "group": "company",
+   "category": "Informações de Companhias em Recuperação Judicial ou Extrajudicial",
+   "type": "Assembleia de Credores",
+   "documents": 7,
+   "documents_with_protocol": 7,
+   "companies": 3,
+   "species": {
+    "Ata": 4,
+    "Edital de Convocação": 3
+   },
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:informacoes_de_companhias_em_recuperacao_judicial_ou_extrajudicial/contas_demonstrativas_mensais",
+   "name": "Informações de Companhias em Recuperação Judicial ou Extrajudicial > Contas demonstrativas mensais",
+   "group": "company",
+   "category": "Informações de Companhias em Recuperação Judicial ou Extrajudicial",
+   "type": "Contas demonstrativas mensais",
+   "documents": 105,
+   "documents_with_protocol": 105,
+   "companies": 19,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:informacoes_de_companhias_em_recuperacao_judicial_ou_extrajudicial/outros_documentos",
+   "name": "Informações de Companhias em Recuperação Judicial ou Extrajudicial > Outros documentos",
+   "group": "company",
+   "category": "Informações de Companhias em Recuperação Judicial ou Extrajudicial",
+   "type": "Outros documentos",
+   "documents": 112,
+   "documents_with_protocol": 112,
+   "companies": 16,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:informacoes_de_companhias_em_recuperacao_judicial_ou_extrajudicial/pedido_de_homologacao_de_plano_de_recuperacao_extrajudicial",
+   "name": "Informações de Companhias em Recuperação Judicial ou Extrajudicial > Pedido de homologação de Plano de Recuperação Extrajudicial",
+   "group": "company",
+   "category": "Informações de Companhias em Recuperação Judicial ou Extrajudicial",
+   "type": "Pedido de homologação de Plano de Recuperação Extrajudicial",
+   "documents": 4,
+   "documents_with_protocol": 4,
+   "companies": 3,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:informacoes_de_companhias_em_recuperacao_judicial_ou_extrajudicial/peticao_inicial",
+   "name": "Informações de Companhias em Recuperação Judicial ou Extrajudicial > Petição Inicial",
+   "group": "company",
+   "category": "Informações de Companhias em Recuperação Judicial ou Extrajudicial",
+   "type": "Petição Inicial",
+   "documents": 19,
+   "documents_with_protocol": 19,
+   "companies": 13,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:informacoes_de_companhias_em_recuperacao_judicial_ou_extrajudicial/plano_de_recuperacao",
+   "name": "Informações de Companhias em Recuperação Judicial ou Extrajudicial > Plano de Recuperação",
+   "group": "company",
+   "category": "Informações de Companhias em Recuperação Judicial ou Extrajudicial",
+   "type": "Plano de Recuperação",
+   "documents": 17,
+   "documents_with_protocol": 17,
+   "companies": 11,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:informacoes_de_companhias_em_recuperacao_judicial_ou_extrajudicial/relatorio_circunstanciado",
+   "name": "Informações de Companhias em Recuperação Judicial ou Extrajudicial > Relatório circunstanciado",
+   "group": "company",
+   "category": "Informações de Companhias em Recuperação Judicial ou Extrajudicial",
+   "type": "Relatório circunstanciado",
+   "documents": 1,
+   "documents_with_protocol": 1,
+   "companies": 1,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:informacoes_de_companhias_em_recuperacao_judicial_ou_extrajudicial/sentencas",
+   "name": "Informações de Companhias em Recuperação Judicial ou Extrajudicial > Sentenças",
+   "group": "company",
+   "category": "Informações de Companhias em Recuperação Judicial ou Extrajudicial",
+   "type": "Sentenças",
+   "documents": 8,
+   "documents_with_protocol": 8,
+   "companies": 8,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:informacoes_sobre_acordos_de_acionistas_previstas_no_art_30_xix_in_480_09",
+   "name": "Informações sobre acordos de acionistas previstas no art. 30, XIX, IN 480/09",
+   "group": "company",
+   "category": "Informações sobre acordos de acionistas previstas no art. 30, XIX, IN 480/09",
+   "type": "",
+   "documents": 4,
+   "documents_with_protocol": 4,
+   "companies": 4,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:opa_edital_de_oferta_publica_de_acoes",
+   "name": "OPA - Edital de Oferta Pública de Ações",
+   "group": "company",
+   "category": "OPA - Edital de Oferta Pública de Ações",
+   "type": "",
+   "documents": 19,
+   "documents_with_protocol": 19,
+   "companies": 14,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:plano_de_remuneracao_baseado_em_acoes",
+   "name": "Plano de Remuneração Baseado em Ações",
+   "group": "company",
+   "category": "Plano de Remuneração Baseado em Ações",
+   "type": "",
+   "documents": 23,
+   "documents_with_protocol": 23,
+   "companies": 20,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:plano_de_remuneracao_baseado_em_acoes_exceto_plano_de_opcoes",
+   "name": "Plano de Remuneração Baseado em Ações (exceto Plano de Opções)",
+   "group": "company",
+   "category": "Plano de Remuneração Baseado em Ações (exceto Plano de Opções)",
+   "type": "",
+   "documents": 19,
+   "documents_with_protocol": 19,
+   "companies": 18,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:politica_de_destinacao_de_resultados",
+   "name": "Política de Destinação de Resultados",
+   "group": "company",
+   "category": "Política de Destinação de Resultados",
+   "type": "",
+   "documents": 9,
+   "documents_with_protocol": 9,
+   "companies": 9,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:politica_de_dividendos",
+   "name": "Política de Dividendos",
+   "group": "company",
+   "category": "Política de Dividendos",
+   "type": "",
+   "documents": 14,
+   "documents_with_protocol": 14,
+   "companies": 14,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:politica_de_divulgacao_de_ato_ou_fato_relevante",
+   "name": "Política de Divulgação de Ato ou Fato Relevante",
+   "group": "company",
+   "category": "Política de Divulgação de Ato ou Fato Relevante",
+   "type": "",
+   "documents": 48,
+   "documents_with_protocol": 48,
+   "companies": 46,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:politica_de_gerenciamento_de_riscos",
+   "name": "Política de Gerenciamento de Riscos",
+   "group": "company",
+   "category": "Política de Gerenciamento de Riscos",
+   "type": "",
+   "documents": 86,
+   "documents_with_protocol": 86,
+   "companies": 69,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:politica_de_negociacao_das_acoes_da_companhia",
+   "name": "Política de Negociação das Ações da Companhia",
+   "group": "company",
+   "category": "Política de Negociação das Ações da Companhia",
+   "type": "",
+   "documents": 12,
+   "documents_with_protocol": 12,
+   "companies": 8,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:politica_de_negociacao_de_valores_mobiliarios",
+   "name": "Política de Negociação de Valores Mobiliários",
+   "group": "company",
+   "category": "Política de Negociação de Valores Mobiliários",
+   "type": "",
+   "documents": 52,
+   "documents_with_protocol": 52,
+   "companies": 45,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:politica_de_remuneracao",
+   "name": "Política de Remuneração",
+   "group": "company",
+   "category": "Política de Remuneração",
+   "type": "",
+   "documents": 43,
+   "documents_with_protocol": 43,
+   "companies": 40,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:politica_de_sustentabilidade",
+   "name": "Política de Sustentabilidade",
+   "group": "company",
+   "category": "Política de Sustentabilidade",
+   "type": "",
+   "documents": 22,
+   "documents_with_protocol": 22,
+   "companies": 21,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:politica_de_transacoes_entre_partes_relacionadas",
+   "name": "Política de Transações entre Partes Relacionadas",
+   "group": "company",
+   "category": "Política de Transações entre Partes Relacionadas",
+   "type": "",
+   "documents": 67,
+   "documents_with_protocol": 67,
+   "companies": 62,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:politica_de_indicacao",
+   "name": "Política de indicação",
+   "group": "company",
+   "category": "Política de indicação",
+   "type": "",
+   "documents": 37,
+   "documents_with_protocol": 37,
+   "companies": 33,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:politica_para_contratacao_de_servicos_extra_auditoria_de_seus_auditores_independentes",
+   "name": "Política para Contratação de Serviços Extra-Auditoria de seus Auditores Independentes",
+   "group": "company",
+   "category": "Política para Contratação de Serviços Extra-Auditoria de seus Auditores Independentes",
+   "type": "",
+   "documents": 16,
+   "documents_with_protocol": 16,
+   "companies": 16,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:politica_sobre_contribuicoes_e_doacoes",
+   "name": "Política sobre Contribuições e Doações",
+   "group": "company",
+   "category": "Política sobre Contribuições e Doações",
+   "type": "",
+   "documents": 9,
+   "documents_with_protocol": 9,
+   "companies": 9,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:regimento_interno_da_diretoria",
+   "name": "Regimento Interno da Diretoria",
+   "group": "company",
+   "category": "Regimento Interno da Diretoria",
+   "type": "",
+   "documents": 30,
+   "documents_with_protocol": 30,
+   "companies": 27,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:regimento_interno_do_comite_de_auditoria_estatutario",
+   "name": "Regimento Interno do Comitê de Auditoria Estatutário",
+   "group": "company",
+   "category": "Regimento Interno do Comitê de Auditoria Estatutário",
+   "type": "",
+   "documents": 46,
+   "documents_with_protocol": 46,
+   "companies": 40,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:regimento_interno_de_comites",
+   "name": "Regimento interno de Comitês",
+   "group": "company",
+   "category": "Regimento interno de Comitês",
+   "type": "",
+   "documents": 137,
+   "documents_with_protocol": 137,
+   "companies": 59,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:regimento_interno_do_conselho_fiscal",
+   "name": "Regimento interno do Conselho Fiscal",
+   "group": "company",
+   "category": "Regimento interno do Conselho Fiscal",
+   "type": "",
+   "documents": 21,
+   "documents_with_protocol": 21,
+   "companies": 21,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:regimento_interno_do_conselho_de_administracao",
+   "name": "Regimento interno do Conselho de Administração",
+   "group": "company",
+   "category": "Regimento interno do Conselho de Administração",
+   "type": "",
+   "documents": 57,
+   "documents_with_protocol": 57,
+   "companies": 52,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:relato_integrado",
+   "name": "Relato Integrado",
+   "group": "company",
+   "category": "Relato Integrado",
+   "type": "",
+   "documents": 60,
+   "documents_with_protocol": 60,
+   "companies": 50,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:relatorio_proventos",
+   "name": "Relatório Proventos",
+   "group": "company",
+   "category": "Relatório Proventos",
+   "type": "",
+   "documents": 687,
+   "documents_with_protocol": 2,
+   "companies": 198,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:relatorio_de_informacoes_financeiras_relacionadas_a_sustentabilidade_padrao_issb",
+   "name": "Relatório de Informações Financeiras Relacionadas à Sustentabilidade - Padrão ISSB",
+   "group": "company",
+   "category": "Relatório de Informações Financeiras Relacionadas à Sustentabilidade - Padrão ISSB",
+   "type": "",
+   "documents": 10,
+   "documents_with_protocol": 10,
+   "companies": 8,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:relatorio_de_sustentabilidade",
+   "name": "Relatório de Sustentabilidade",
+   "group": "company",
+   "category": "Relatório de Sustentabilidade",
+   "type": "",
+   "documents": 158,
+   "documents_with_protocol": 158,
+   "companies": 138,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:relacao_de_dispensa_de_obrigacoes_regulatorias",
+   "name": "Relação de Dispensa de Obrigações Regulatórias",
+   "group": "company",
+   "category": "Relação de Dispensa de Obrigações Regulatórias",
+   "type": "",
+   "documents": 6,
+   "documents_with_protocol": 6,
+   "companies": 6,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:reuniao_da_administracao/comite_de_auditoria",
+   "name": "Reunião da Administração > Comitê de Auditoria",
+   "group": "company",
+   "category": "Reunião da Administração",
+   "type": "Comitê de Auditoria",
+   "documents": 262,
+   "documents_with_protocol": 262,
+   "companies": 80,
+   "species": {
+    "Ata": 262
+   },
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:reuniao_da_administracao/conselho_consultivo",
+   "name": "Reunião da Administração > Conselho Consultivo",
+   "group": "company",
+   "category": "Reunião da Administração",
+   "type": "Conselho Consultivo",
+   "documents": 28,
+   "documents_with_protocol": 28,
+   "companies": 3,
+   "species": {
+    "Ata": 27,
+    "Sumário das Decisões": 1
+   },
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:reuniao_da_administracao/conselho_fiscal",
+   "name": "Reunião da Administração > Conselho Fiscal",
+   "group": "company",
+   "category": "Reunião da Administração",
+   "type": "Conselho Fiscal",
+   "documents": 685,
+   "documents_with_protocol": 685,
+   "companies": 182,
+   "species": {
+    "Ata": 652,
+    "Sumário das Decisões": 33
+   },
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:reuniao_da_administracao/conselho_de_administracao",
+   "name": "Reunião da Administração > Conselho de Administração",
+   "group": "company",
+   "category": "Reunião da Administração",
+   "type": "Conselho de Administração",
+   "documents": 5837,
+   "documents_with_protocol": 5837,
+   "companies": 641,
+   "species": {
+    "Ata": 5711,
+    "Sumário das Decisões": 126
+   },
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:reuniao_da_administracao/diretoria",
+   "name": "Reunião da Administração > Diretoria",
+   "group": "company",
+   "category": "Reunião da Administração",
+   "type": "Diretoria",
+   "documents": 120,
+   "documents_with_protocol": 120,
+   "companies": 35,
+   "species": {
+    "Ata": 116,
+    "Sumário das Decisões": 4
+   },
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:termo_de_emissao_de_nota_comercial",
+   "name": "Termo de Emissão de Nota Comercial",
+   "group": "company",
+   "category": "Termo de Emissão de Nota Comercial",
+   "type": "",
+   "documents": 33,
+   "documents_with_protocol": 33,
+   "companies": 20,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:termo_de_securitizacao_e_aditamentos_de_direitos_creditorios",
+   "name": "Termo de Securitização e Aditamentos de Direitos Creditórios",
+   "group": "company",
+   "category": "Termo de Securitização e Aditamentos de Direitos Creditórios",
+   "type": "",
+   "documents": 3,
+   "documents_with_protocol": 3,
+   "companies": 2,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:valores_mobiliarios_negociados_e_detidos_art_11_da_instr_cvm_no_358/posicao_consolidada",
+   "name": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358) > Posição Consolidada",
+   "group": "company",
+   "category": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+   "type": "Posição Consolidada",
+   "documents": 5691,
+   "documents_with_protocol": 5691,
+   "companies": 467,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "ipe:valores_mobiliarios_negociados_e_detidos_art_11_da_instr_cvm_no_358/posicao_individual_cia_controladas_e_coligadas",
+   "name": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358) > Posição Individual - Cia, Controladas e Coligadas",
+   "group": "company",
+   "category": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+   "type": "Posição Individual - Cia, Controladas e Coligadas",
+   "documents": 3096,
+   "documents_with_protocol": 3096,
+   "companies": 273,
+   "species": {},
+   "silo_tables": [
+    "cia_event"
+   ]
+  }
+ ]
+}
