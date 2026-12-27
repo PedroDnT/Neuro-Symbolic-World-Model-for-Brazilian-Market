@@ -1,0 +1,93 @@
+{
+ "report": "015253IPE311220250181013119-21_1",
+ "trustee": "Pentágono",
+ "is_annual_report": true,
+ "note": null,
+ "instruments": [
+  {
+   "asset_code": "ENGIA1",
+   "isin": null,
+   "issue": "11",
+   "series": "1",
+   "page": 2,
+   "quote": "SÉRIE ÚNICA CÓDIGO DO ATIVO ENGIA1"
+  }
+ ],
+ "covenant_tests": [
+  {
+   "asset_code": "ENGIA1",
+   "state": "stated",
+   "metric": "net_debt_to_ebitda",
+   "metric_as_written": "Dívida Financeira Líquida/ EBITDA",
+   "comparator": "<=",
+   "limit_value": 4.0,
+   "level": 3.05,
+   "level_unit": "times",
+   "period_end": "2025-03-31",
+   "result_as_printed": "Atendido",
+   "index_owner": "issuer",
+   "breach_condition": null,
+   "page": 4,
+   "quote": "Dívida Financeira Líquida/ EBITDA Limite<=4,00 Apurado=3,05 Atendido Limite<=4,00 Apurado=3,09 Atendido Limite<=4,00 Apurado=3,15 Atendido Limite<=4,00 Apurado=3,44 Atendido"
+  },
+  {
+   "asset_code": "ENGIA1",
+   "state": "stated",
+   "metric": "net_debt_to_ebitda",
+   "metric_as_written": "Dívida Financeira Líquida/ EBITDA",
+   "comparator": "<=",
+   "limit_value": 4.0,
+   "level": 3.09,
+   "level_unit": "times",
+   "period_end": "2025-06-30",
+   "result_as_printed": "Atendido",
+   "index_owner": "issuer",
+   "breach_condition": null,
+   "page": 4,
+   "quote": "Dívida Financeira Líquida/ EBITDA Limite<=4,00 Apurado=3,05 Atendido Limite<=4,00 Apurado=3,09 Atendido Limite<=4,00 Apurado=3,15 Atendido Limite<=4,00 Apurado=3,44 Atendido"
+  },
+  {
+   "asset_code": "ENGIA1",
+   "state": "stated",
+   "metric": "net_debt_to_ebitda",
+   "metric_as_written": "Dívida Financeira Líquida/ EBITDA",
+   "comparator": "<=",
+   "limit_value": 4.0,
+   "level": 3.15,
+   "level_unit": "times",
+   "period_end": "2025-09-30",
+   "result_as_printed": "Atendido",
+   "index_owner": "issuer",
+   "breach_condition": null,
+   "page": 4,
+   "quote": "Dívida Financeira Líquida/ EBITDA Limite<=4,00 Apurado=3,05 Atendido Limite<=4,00 Apurado=3,09 Atendido Limite<=4,00 Apurado=3,15 Atendido Limite<=4,00 Apurado=3,44 Atendido"
+  },
+  {
+   "asset_code": "ENGIA1",
+   "state": "stated",
+   "metric": "net_debt_to_ebitda",
+   "metric_as_written": "Dívida Financeira Líquida/ EBITDA",
+   "comparator": "<=",
+   "limit_value": 4.0,
+   "level": 3.44,
+   "level_unit": "times",
+   "period_end": "2025-12-31",
+   "result_as_printed": "Atendido",
+   "index_owner": "issuer",
+   "breach_condition": null,
+   "page": 4,
+   "quote": "Dívida Financeira Líquida/ EBITDA Limite<=4,00 Apurado=3,05 Atendido Limite<=4,00 Apurado=3,09 Atendido Limite<=4,00 Apurado=3,15 Atendido Limite<=4,00 Apurado=3,44 Atendido"
+  }
+ ],
+ "rating_claims": [
+  {
+   "asset_code": "ENGIA1",
+   "state": "stated",
+   "agency": "Fitch Ratings",
+   "grade": "AAA(bra)",
+   "rating_date": null,
+   "page": 3,
+   "quote": "CLASSIFICAÇÃO DE RISCO (RATING) VIGENTE DA EMISSÃO* AAA(bra) Fitch Ratings"
+  }
+ ]
+}

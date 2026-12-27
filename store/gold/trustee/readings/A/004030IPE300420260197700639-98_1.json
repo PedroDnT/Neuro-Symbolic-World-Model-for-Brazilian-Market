@@ -1,0 +1,45 @@
+{
+ "report": "004030IPE300420260197700639-98_1",
+ "trustee": "Oliveira Trust",
+ "is_annual_report": true,
+ "note": null,
+ "instruments": [
+  {
+   "asset_code": "CSNAA1",
+   "isin": null,
+   "issue": "11",
+   "series": "1",
+   "page": 1,
+   "quote": "CARACTERÍSTICAS DA(S) SÉRIE(S) Série Única CÓDIGO DO ATIVO CSNAA1 CÓDIGO DO ISIN Não há"
+  }
+ ],
+ "covenant_tests": [
+  {
+   "asset_code": "CSNAA1",
+   "state": "stated",
+   "metric": "net_debt_to_ebitda",
+   "metric_as_written": "Dívida Líquida / EBITDA",
+   "comparator": "<=",
+   "limit_value": 4.5,
+   "level": 3.49,
+   "level_unit": "times",
+   "period_end": "2025-12-31",
+   "result_as_printed": "Ok",
+   "index_owner": "issuer",
+   "breach_condition": null,
+   "page": 2,
+   "quote": "Dívida Líquida / EBITDA Limite Resultado 3,490 <=4,500 Ok"
+  }
+ ],
+ "rating_claims": [
+  {
+   "asset_code": "CSNAA1",
+   "state": "stated",
+   "agency": "Fitch Ratings",
+   "grade": "BB-",
+   "rating_date": "2025-08-04",
+   "page": 2,
+   "quote": "RATING BB- emitida pela Fitch Ratings em 04/08/2025"
+  }
+ ]
+}
