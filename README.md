@@ -4,6 +4,14 @@
 
 Read the 1-page summary first: [`docs/CASE_STUDY.md`](docs/CASE_STUDY.md).
 
+## Active work
+
+The contagion project is frozen. The work now is on market data that nobody reads:
+
+- [`store/sources/README.md`](store/sources/README.md) (in Portuguese): a map of 137 sources, with 70 that are worth reading and the order to do it.
+- [`src/linked/`](src/linked/): a store that links companies, instruments, documents and facts, each fact with its evidence.
+- [`plan.md`](plan.md): the plan and its state.
+
 ## What is useful here
 
 1. **Audited debt data** (`data/debt_profile.csv`): floating-rate, IPCA-linked and unswapped foreign-currency debt in reais for about 100 non-financial B3 companies. An LLM read the debt notes. Each line has a verbatim quote, and the totals are checked against the filed figures.
