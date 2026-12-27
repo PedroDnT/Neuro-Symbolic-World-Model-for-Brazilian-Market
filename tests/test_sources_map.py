@@ -121,11 +121,19 @@ def test_readme_loaded_tables_have_the_counts_of_the_linked_store():
 
 
 def test_readme_names_every_card_that_was_not_opened():
+    """The rule that the page gives: `opened` is empty and SILO-BZ does not read the source."""
     text = section("Não abrimos")
-    unopened = {name for name, card in CARDS.items()
-                if "NOT OPENED" in card.reason or "No document was opened" in card.reason}
-    assert {name for _, name in LINK.findall(text)} == unopened
-    assert int(re.search(r"\d+", text)[0]) == len(unopened)
+    empty = {name for name, card in CARDS.items() if not card.opened}
+    read_now = {name for name in empty if CARDS[name].silo.status == "read"}
+    assert {name for row in rows(text) for _, name in LINK.findall(row[1])} == empty - read_now
+    assert [int(count) for count in re.findall(r"\*\*(\d+) fichas\*\*", text)] == [
+        len(empty - read_now), len(read_now)]
+
+
+def test_readme_lists_no_stopped_load_as_a_file_that_silo_downloads():
+    named = {name for row in rows(section("Partes não lidas de arquivos que o SILO já baixa"))
+             for _, name in LINK.findall(row[1])}
+    assert named and all(CANDIDATES[name].silo.status != "stopped" for name in named)
 
 
 def test_readme_quotes_the_terms_of_the_cards():

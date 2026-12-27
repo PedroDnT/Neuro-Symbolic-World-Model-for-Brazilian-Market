@@ -67,9 +67,9 @@
  },
  "terms": {"read": false, "quote": null, "url": null},
  "silo": {
-  "status": "registered_only",
+  "status": "stopped",
   "tables": ["cvm_fii_periodic"],
-  "pointer": "PARTIAL: the archive is downloaded and other members are read; these are not. src/pipeline/ingest_fii.py:114: only the member geral was read, and that load was stopped (docs/reference/DATA_INVENTORY.md:514)"
+  "pointer": "src/pipeline/cvm_pipeline.py:2482 and 2711: the load of cvm_fii_periodic is not run (#877), so the archive is not downloaded now; docs/reference/DATA_INVENTORY.md:50: stopped on 2026-10-18, rows kept. Before that only the member geral was read (src/fetchers/cvm_config.py:310); the other 9 members never had a reader"
  },
  "opened": [
   {
@@ -93,5 +93,5 @@
   "score": 2,
   "reason": "Lawsuits with the process number join to the court data that SILO-BZ has; it is an open table."
  },
- "effort": {"score": 1, "reason": "Members of an archive with a reader."}
+ "effort": {"score": 1, "reason": "Open CSV tables with a CNPJ in every row, and the address is still in the configuration of SILO-BZ; the download must be turned on again."}
 }
