@@ -84,7 +84,7 @@ O resto está em [queue.csv](queue.csv), com o próximo passo de cada ficha.
 
 | Fonte | O que foi carregado | Linhas |
 |---|---|---|
-| [Controladas e coligadas](cards/company/fre_subsidiaries.json) | Participações de uma empresa em outra | 5.607 |
+| [Controladas e coligadas](cards/company/fre_subsidiaries.json) | Participações de uma empresa em outra | 5.609 |
 | [Auditores do FRE](cards/company/fre_auditor.json) | Serviços de auditoria | 961 |
 | [Parecer do auditor](cards/company/audit_opinion.json) | Pareceres | 676 |
 

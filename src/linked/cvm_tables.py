@@ -14,6 +14,10 @@ files is loaded, repeated or refused, and counts.json has the number of each wit
 - CVM cuts the text of an opinion into parts of about 8,000 characters, 1 row each, and repeats the type of the
   opinion on each part. The row of part 1 is the opinion; the next parts are repeated rows. The text is not stored.
 
+The type of an opinion is stored as CVM prints it, and the text can say something else. 2 known cases of 2025 with the
+type Negativa de Opinião: the report of FASA gives a clean opinion on the balance sheet, and no opinion only on the
+results and the cash flows; the text in the auditor's row of Cobrasma is a declaration of the directors.
+
 A CNPJ is written as printed, also the one of a branch. The name of a company that files is the one of the CVM index.
 """
 from __future__ import annotations
@@ -325,7 +329,7 @@ def check_cache(store: Path, cache: Path) -> list[str]:
 def main(argv: Optional[list[str]] = None) -> int:
     parser = argparse.ArgumentParser(description="Read the CVM tables of subsidiaries, auditors and audit opinions.")
     parser.add_argument("store", type=Path, help="directory of the JSONL files and counts.json")
-    parser.add_argument("--cache", type=Path, default=ROOT / ".cache" / "sources", help="directory of the ZIP files")
+    parser.add_argument("--cache", type=Path, default=ROOT / ".cache" / "linked", help="directory of the ZIP files")
     parser.add_argument("--check", action="store_true", help="check the store and write nothing; no network")
     parser.add_argument("--joined", type=Path, nargs="*", default=[ROOT / "store" / "final" / "facts"],
                         help="directories that --check loads together with the store")

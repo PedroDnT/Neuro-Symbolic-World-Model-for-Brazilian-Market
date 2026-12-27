@@ -55,10 +55,9 @@ def test_each_row_is_loaded_repeated_or_refused_with_a_reason(store):
         name: [file[part] for part in ("rows", "loaded", "repeated", "refused")]
         for name, file in counts(store)["files"].items()
     }
-    assert files[CONTROL] == [14, 3, {"same_as_a_row_before": 1}, {
+    assert files[CONTROL] == [14, 4, {"same_as_a_row_before": 1}, {
         "child: cnpj_zeros": 1, "child: cnpj_check_digits": 1, "child: cpf": 1, "same_company": 1,
         "form_not_in_index": 1, "malformed_row": 1, "old_version": 1, "same_key_other_values": 2,
-        "stake_percent: decimal_max_places": 1,
     }]
     assert files[AUDITOR] == [6, 2, {"same_as_a_row_before": 1}, {
         "auditor: cpf": 1, "auditor: cnpj_missing": 1, "old_version": 1,
@@ -70,7 +69,8 @@ def test_each_row_is_loaded_repeated_or_refused_with_a_reason(store):
 
 def test_a_subsidiary_has_the_filer_as_parent_and_the_document_of_the_latest_version(store):
     edges = {row["child_cnpj"]: row for row in rows(store, "company_control")}
-    assert set(edges) == {"22333444000181", "33444555000181", "66777888000181"}
+    assert set(edges) == {"22333444000181", "33444555000181", "66777888000181", "77888999000181"}
+    assert edges["77888999000181"]["stake_percent"] == "33.33333333"
     first = edges["22333444000181"]
     assert (first["parent_cnpj"], first["stake_percent"]) == ("11222333000181", "99.99")
     assert (first["source_id"], first["version"], first["row_key"]) == ("800001", 2, "800001|22333444000181")
@@ -84,6 +84,7 @@ def test_a_company_that_files_has_its_index_name_and_code_and_another_has_its_pr
         "33444555000181": ("Exemplo Comércio S.A.", 99902),
         "22333444000181": ("Exemplo Geração Ltda.", None),
         "66777888000181": ('Exemplo "Sul" Ltda.', None),
+        "77888999000181": ("Exemplo Casas Decimais Ltda.", None),
     }
 
 
