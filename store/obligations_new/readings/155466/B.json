@@ -1,0 +1,92 @@
+{
+ "reader": "B",
+ "id_doc": 155466,
+ "notes": [
+  "All the facts in the next 6 notes are left out: the check refuses the unit, because page 1 prints thousands, page 31 prints millions for 1 table, and no other page prints a unit; the answers stay found, because the pages prove them.",
+  "Page 31: lease, balance, 67.788 thousand, other_liability, quote 'Em 30 de dezembro de 2025 5.975 30.030 36.005 29.828 37.960 67.788'.",
+  "Page 38: acquisition_payable, balance, 1.432 and 1.535 thousand, other_liability, quote 'Total contas a pagar de aquisição de controlada e investida 1.432 1.535 96.885 1.994'.",
+  "Page 19: receivables_sold, period_total, 1.166.450 thousand, off_balance, quote '(R$ 948.590 em 31 de dezembro de 2024) na controladora e R$ 1.166.450 (R$ 1.063.970 em 31 de dezembro de 2024) no consolidado.'",
+  "Page 14: lease maturities, undiscounted, thousand, 'Até 1 ano' 51.161 and '1 a 5 anos' 34.281, quote 'Passivo de arrendamento 51.161 34.281 85.442 67.788'.",
+  "Page 31: lease maturities, undiscounted with projected inflation, thousand, 2026 51.258, 2027 25.036, 2028 6.607, 2029 2.514, 2030 191, quote 'Consolidado 51.258 25.036 6.607 2.514 191 85.607'.",
+  "Page 31: lease maturity, carrying, thousand, 'Circulante' 36.406, quote 'Circulante 21.686 36.406'.",
+  "Page 31: the row of the lease balance prints 'Em 30 de dezembro de 2025', which reads as a typing error for 31 December, because pages 14 and 15 print the same 67.788.",
+  "Page 31: the schedule with projected inflation prints '(Em milhões de Reais)', but its amounts fit only thousands beside the balance of 67.788 on the same page; the check accepts them only as millions, which gives a false value, so they are left out.",
+  "Page 31: the 'Circulante' row of 36.406 is a carrying part, and the schedules of pages 14 and 31 are undiscounted.",
+  "Page 38: the acquisition table prints only the current and the non-current part; their total of 2.967 is printed on pages 14 and 15.",
+  "Page 17: the letters of guarantee in favour of IATA have no printed amount, so the item has empty amounts.",
+  "Page 19: the advances of card receivables have a volume of the year, but no balance at the reference date and no term in days.",
+  "Page 45: a footnote names a discount on 'cessão de direitos creditórios' and prints no volume, so it gives no item."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 17,
+   "quote": "decorre da troca da garantia ao IATA através de cartas fianças.",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "cartas fianças",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": []
+}

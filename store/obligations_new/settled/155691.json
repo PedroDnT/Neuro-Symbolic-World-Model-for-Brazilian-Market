@@ -1,0 +1,267 @@
+{
+ "id_doc": 155691,
+ "cd_cvm": 25330,
+ "company": "ALLIED TECNOLOGIA S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "2a660f051bf8620a4b633668e974a1bd840487137464c648e806db238c0bec6c",
+ "B_sha256": "cc61993eed1e2673b6f84ce063a001880839a231695e6eed05793118d1e01d6b",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "found",
+  "receivables_sold": "found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "68452000"
+   ],
+   "page": 17,
+   "quote": "Juros incorridos 9.229 10.660 9.229 10.660 \n68.452 88.102 68.452 88.102",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivos de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "68.452"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "68452000"
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "374000"
+   ],
+   "page": 20,
+   "quote": "Sem custo financeiro 374 240.072",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Fornecedores convênio",
+   "counterparty": "bancos parceiros",
+   "measure": "balance",
+   "amounts": [
+    "374"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "374000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "balance",
+    "84209000"
+   ],
+   "page": 11,
+   "quote": "A Companhia realizou antecipações de créditos com as adquirentes de cartões de créditos, sem direito de regresso, no \nmontante deR$84.209 em 31 de dezembro de 2025",
+   "source": "footnote",
+   "kind": "receivables_sold",
+   "name_as_written": "antecipações de créditos",
+   "counterparty": "adquirentes de cartões de créditos",
+   "measure": "balance",
+   "amounts": [
+    "84.209"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "not_stated",
+   "value": "84209000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "period_total",
+    "873000000"
+   ],
+   "page": 30,
+   "quote": "O montante levantado em decorrência da decisão \njudicial foi de R$873 milhões. Em 1º de agosto de 2025, a Companhia formalizou contrato de cessão \ndos direitos creditórios decorrentes dessa decisão judicial a IA Fundo de Investimentos em Direitos \nCreditórios",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "cessão \ndos direitos creditórios",
+   "counterparty": "IA Fundo de Investimentos em Direitos \nCreditórios",
+   "measure": "period_total",
+   "amounts": [
+    "873"
+   ],
+   "unit": "million",
+   "unit_as_written": "milhões",
+   "recorded": "not_stated",
+   "value": "873000000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2027,
+    2027,
+    "21606000"
+   ],
+   "page": 18,
+   "quote": "2027 21.606",
+   "period_label": "2027",
+   "value": "21606000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2028,
+    2028,
+    "12179000"
+   ],
+   "page": 18,
+   "quote": "2028 12.179",
+   "period_label": "2028",
+   "value": "12179000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2029,
+    2029,
+    "6374000"
+   ],
+   "page": 18,
+   "quote": "2029 6.374",
+   "period_label": "2029",
+   "value": "6374000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2030,
+    2030,
+    "2801000"
+   ],
+   "page": 18,
+   "quote": "2030 2.801",
+   "period_label": "2030",
+   "value": "2801000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2031,
+    2031,
+    "251000"
+   ],
+   "page": 18,
+   "quote": "2031 251",
+   "period_label": "2031",
+   "value": "251000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    0,
+    12,
+    "32551000"
+   ],
+   "page": 34,
+   "quote": "Arrendamento mercantil 32.551 25.999 24.670 261 83.481",
+   "period_label": "Até 1 ano",
+   "value": "32551000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    12,
+    24,
+    "25999000"
+   ],
+   "page": 34,
+   "quote": "Arrendamento mercantil 32.551 25.999 24.670 261 83.481",
+   "period_label": "Até 2 anos",
+   "value": "25999000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    24,
+    60,
+    "24670000"
+   ],
+   "page": 34,
+   "quote": "Arrendamento mercantil 32.551 25.999 24.670 261 83.481",
+   "period_label": "De 3 a 5 \r\nanos",
+   "value": "24670000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    60,
+    null,
+    "261000"
+   ],
+   "page": 34,
+   "quote": "Arrendamento mercantil 32.551 25.999 24.670 261 83.481",
+   "period_label": "Acima de \r\n5 anos",
+   "value": "261000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "25241000"
+   ],
+   "page": 17,
+   "quote": "Passivo circulante 25.241 25.741 25.241 25.741",
+   "period_label": "circulante",
+   "value": "25241000",
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "A row \"Circulante\" is a period of 0 to 12 months (rule 23 of the instructions)."
+   }
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "85574000"
+   ],
+   "page": 36,
+   "quote": "Seguro garantia 85.574 103.086 85.574 103.086",
+   "value": "85574000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: the page declares thousands, and reais for the profit per share."
+   }
+  }
+ ]
+}

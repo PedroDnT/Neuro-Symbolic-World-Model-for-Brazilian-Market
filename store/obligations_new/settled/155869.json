@@ -1,0 +1,241 @@
+{
+ "id_doc": 155869,
+ "cd_cvm": 26069,
+ "company": "ARMAC LOCAÇÃO, LOGÍSTICA E SERVIÇOS S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "973b35907491e6ac945813d6f03c867a72a40f0cfc3cc85440b3fda016e186d4",
+ "B_sha256": "a8c5f99b5fea2375f2f6646ff20a610ca48bc4d39e3021527aeb348da13f8379",
+ "answers": {
+  "lease": "not_found",
+  "supplier_finance": "found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "273916000"
+   ],
+   "page": 24,
+   "quote": "operações de risco sacado com seus principais fornecedores de máquinas no montante de R$273.916",
+   "source": "footnote",
+   "kind": "supplier_finance",
+   "name_as_written": "risco sacado",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "273.916"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "273916000"
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "42931000"
+   ],
+   "page": 28,
+   "quote": "o montante de R$ 42.931 refere-se a pagamentos a fornecedores por meio de cartões de \ncrédito corporativos",
+   "source": "footnote",
+   "kind": "supplier_finance",
+   "name_as_written": "pagamentos a fornecedores por meio de cartões de \ncrédito corporativos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "42.931"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "42931000"
+  },
+  {
+   "fact": [
+    "share_repurchase",
+    "balance",
+    "48675000"
+   ],
+   "page": 8,
+   "quote": "Em 31 de \ndezembro de 2025, o valor total da put é de R$ 48.675",
+   "source": "text",
+   "kind": "share_repurchase",
+   "name_as_written": "Opção de venda (“put”)",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "48.675"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "48675000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "5000000"
+   ],
+   "page": 5,
+   "quote": "ii) dezembro de 2026 no montante de R$ 5.000 corrigidos pelo \nCDI",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "preço de compra",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "5.000"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "not_stated",
+   "value": "5000000",
+   "differs": {
+    "recorded": [
+     "not_stated",
+     "other_liability"
+    ]
+   }
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "5000000"
+   ],
+   "page": 5,
+   "quote": "iii) dezembro de 2027 no montante de R$ 5.000 corrigidos pelo CDI",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "preço de compra",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "5.000"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "not_stated",
+   "value": "5000000",
+   "differs": {
+    "recorded": [
+     "not_stated",
+     "other_liability"
+    ]
+   }
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "4500000"
+   ],
+   "page": 5,
+   "quote": "iv) dezembro de 2028 \nno montante de R$ 4.500 corrigidos pelo CDI",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "preço de compra",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "4.500"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "not_stated",
+   "value": "4500000",
+   "differs": {
+    "recorded": [
+     "not_stated",
+     "other_liability"
+    ]
+   }
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "32500000"
+   ],
+   "page": 7,
+   "quote": "o earn-out prevê o pagamento do montante de R$ \n32.500",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "earn-out",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "32.500"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance",
+   "value": "32500000",
+   "decision": {
+    "take": "leave_out",
+    "by": "page",
+    "reason": "The liability of the earn-out was reversed in 2025 (page 48)."
+   }
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "balance",
+    null
+   ],
+   "page": 17,
+   "quote": "os direitos creditórios \ncedidos são baixados do ativo na data da cessão",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "direitos creditórios",
+   "counterparty": "FIDC",
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance",
+   "value": null,
+   "decision": {
+    "take": "leave_out",
+    "by": "page",
+    "reason": "The page describes the sale of receivables to a FIDC and prints no amount."
+   }
+  },
+  {
+   "fact": [
+    "lease",
+    "balance",
+    null
+   ],
+   "page": 35,
+   "quote": "Os respectivos valores estão registrados na conta de passivo de arrendamento",
+   "source": "text",
+   "kind": "lease",
+   "name_as_written": "passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "other_liability",
+   "value": null,
+   "decision": {
+    "take": "leave_out",
+    "by": "page",
+    "reason": "The lease table is a picture, so the text prints no amount."
+   }
+  }
+ ]
+}

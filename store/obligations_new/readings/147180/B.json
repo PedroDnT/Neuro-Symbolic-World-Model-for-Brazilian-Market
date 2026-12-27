@@ -1,0 +1,183 @@
+{
+ "reader": "B",
+ "id_doc": 147180,
+ "notes": [
+  "Page 38: the note prints the consolidated lease liability as 275.070 and page 61 prints 275.069; the note is used.",
+  "Page 40: the total 97.876 of note 14 stands on a line with no words, so the quote starts at the line 'Não Circulante'; it holds 49.117 of acquisition cost and 48.759 of the contingent liability of CIPA.",
+  "Page 39: 'Fornecedores - Convênios' has no explanation in the note; the accounting policy on page 13 supports supplier_finance.",
+  "Page 45: 'Total garantias' 12.711 holds the related company Galofer 2.742, Balerel 585 and rice producers 9.384; the table is headed Controladora/Consolidado.",
+  "Page 68: the 3 bank_guarantee items come from a table of insurance; 'Processos judiciais', 'Fiança locatícia' and 'Seguro Recursal' are read as guarantees in favour of the group, and the ordinary insurance lines are left out.",
+  "Page 68: the line 'Processos judiciais' has no words that say seguro garantia, so the kind is an inference.",
+  "Pages 2 and 42: the purchase of Villa Oliva Rice (USD 33.000 thousand) was not closed at the reference date and the amount was already advanced, so it is no acquisition_payable.",
+  "Page 39, left out of lease_maturities (kind lease, consolidated, carrying, thousand): period 'fev/26', amount 49.017, quote 'fev/26 25.855 6.084 17.078 49.017'; the check refuses it with label_years_mismatch because the label prints a year of 2 digits.",
+  "Page 39, left out of lease_maturities (kind lease, consolidated, carrying, thousand): period 'fev/27', amount 88.827, quote 'fev/27 68.333 6.076 14.418 88.827'; the check refuses it with label_years_mismatch because the label prints a year of 2 digits.",
+  "Page 39, left out of lease_maturities (kind lease, consolidated, carrying, thousand): period 'fev/28', amount 20.609, quote 'fev/28 14.199 145 6.265 20.609'; the check refuses it with label_years_mismatch because the label prints a year of 2 digits.",
+  "Page 39, left out of lease_maturities (kind lease, consolidated, carrying, thousand): period 'fev/29', amount 16.351, quote 'fev/29 13.929 - 2.422 16.351'; the check refuses it with label_years_mismatch because the label prints a year of 2 digits.",
+  "Page 39, left out of lease_maturities (kind lease, consolidated, carrying, thousand): period 'fev/30', amount 13.340, quote 'fev/30 13.183 - 157 13.340'; the check refuses it with label_years_mismatch because the label prints a year of 2 digits.",
+  "Page 39, left out of lease_maturities (kind lease, consolidated, carrying, thousand): period 'Após Fevereiro/30', amount 86.926, quote 'Após Fevereiro/30 86.926 - - 86.926'; the check refuses it with label_years_mismatch because the label prints a year of 2 digits."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 38,
+   "quote": "Passivo de arrendamento 178.854 146.485 275.070 268.260",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "275.070"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 39,
+   "quote": "Fornecedores - Convênios 77.894 3.550 77.894 3.707",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Fornecedores - Convênios",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "77.894"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 40,
+   "quote": "Não Circulante 34.758 48.914 88.607 90.220\n 41.482 60.682 97.876 105.256",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Contas a pagar aquisição de investimentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "97.876"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 45,
+   "quote": "Total garantias 12.711 11.222",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Total garantias",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "12.711"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 68,
+   "quote": "Processos judiciais Processos judiciais diversos 383.313 1.254 809.354 3.224",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Processos judiciais",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "809.354"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 68,
+   "quote": "Fiança locatícia Inadimplemento da Companhia relativo a\nlocação de imóveis 23.562 285 23.562 285",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Fiança locatícia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "23.562"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 68,
+   "quote": "Seguro Recursal Cobertura a processos trabalhistas 12.470 181 15.316 207",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro Recursal",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "15.316"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": []
+}

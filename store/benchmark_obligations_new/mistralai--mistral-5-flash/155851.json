@@ -1,0 +1,186 @@
+{
+ "id_doc": 155851,
+ "company": "JOAO FORTES ENGENHARIA S.A. - EM RECUPERAÇÃO JUDICIAL",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v2",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "2e5593bf7e41b4b8ffc86bcd087549a5da37012640b472836704eada2791eae2",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T07:02:44+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 38,
+      "quote": "Em 31/12/2025, o valor contábil do respectivo passivo no consolidado é de R$3.886 (31/12/2024 - R$18.780).",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "cessão de recebíveis",
+      "counterparty": "instituições financeiras",
+      "measure": "balance",
+      "amounts": [
+       "3.886"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 41,
+      "quote": "Devido a isso, a cessão está classificada na conta de “Empréstimos e Financiamentos” (Nota Explicativa nº 14), e está registrada pelo valor líquido recebido de R$2.353 em 31/12/2025 (R$6.870 em 31/12/2024).",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "Instrumento Particular de Cessão de Créditos Imobiliários e Outras Avenças",
+      "counterparty": "RB Capital Companhia de Securitização",
+      "measure": "balance",
+      "amounts": [
+       "2.353"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 41,
+      "quote": "A Companhia deu o próprio imóvel como garantia, no caso de inadimplemento da Cencosud, imóvel avaliado em R$36.008.",
+      "source": "text",
+      "kind": "third_party_guarantee",
+      "name_as_written": "próprio imóvel como garantia",
+      "counterparty": "Cencosud Brasil Comercial S.A.",
+      "measure": "balance",
+      "amounts": [
+       "36.008"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 39,
+      "quote": "Mútuo com acionistas 1 1 1 1",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Mútuo com acionistas",
+      "counterparty": "acionistas",
+      "measure": "balance",
+      "amounts": [
+       "1"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 1,
+      "quote": "Em 1º de julho de 2025, foi aumentado o capital mediante capitalização de créditos concursais detidos pelos credores que elegeram essa modalidade de pagamento, no montante de R$42.610.",
+      "source": "text",
+      "kind": "share_financing",
+      "name_as_written": "capitalização de créditos concursais",
+      "counterparty": "credores que elegeram essa modalidade de pagamento",
+      "measure": "period_total",
+      "amounts": [
+       "42.610"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 57,
+      "quote": "(b) Decorrem principalmente de obrigações pela aquisição de participações de empresas com antigas partes relacionadas.",
+      "source": "footnote",
+      "kind": "acquisition_payable",
+      "name_as_written": "obrigações pela aquisição de participações de empresas com antigas partes relacionadas",
+      "counterparty": "antigas partes relacionadas",
+      "measure": "balance",
+      "amounts": [],
+      "unit": "not_stated",
+      "unit_as_written": null,
+      "recorded": "other_liability"
+     },
+     {
+      "page": 39,
+      "quote": "Demais partes relacionadas não consolidadas (b) 12.865 14.442 12.895 14.471",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Demais partes relacionadas não consolidadas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "12.895"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais – R$",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00583288992",
+   "cost_basis": "reported",
+   "input_tokens": 45152,
+   "output_tokens": 8746
+  }
+ ]
+}

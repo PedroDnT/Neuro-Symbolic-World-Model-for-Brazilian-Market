@@ -1,0 +1,136 @@
+{
+ "id_doc": 155072,
+ "cd_cvm": 25534,
+ "company": "OCEANPACT SERVIÇOS MARITIMOS S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "36331fa1eabb8f84699869ae4f806d1721750bfbcd684aa17c8ec5f60d3c71e3",
+ "B_sha256": "711876dab27c95678e0b7dae488129a50c82d2d308af2b5ef0c76757f1d53af9",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "stated_none",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "stated_none",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "144675000"
+   ],
+   "page": 21,
+   "quote": "Total do passivo de arrendamento 144.675 29.739 201.720 153.242",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "144.675"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "144675000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "183000"
+   ],
+   "page": 22,
+   "quote": "Aquisição investimento 183 1.356 183 1.356",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Aquisição investimento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "183"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "183000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "31451000"
+   ],
+   "page": 21,
+   "quote": "Passivo de arrendamento - circulante 31.451 2.775 127.109 66.231",
+   "period_label": "circulante",
+   "value": "31451000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    0,
+    12,
+    "20235000"
+   ],
+   "page": 36,
+   "quote": "Até 1 ano 20.235 4.260 32.640 63.595",
+   "period_label": "Até 1 ano",
+   "value": "20235000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    12,
+    60,
+    "30997000"
+   ],
+   "page": 36,
+   "quote": "De 1 a 5 anos 30.997 14.242 25.323 72.169",
+   "period_label": "De 1 a 5 anos",
+   "value": "30997000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    60,
+    null,
+    "61991000"
+   ],
+   "page": 36,
+   "quote": "Após 5 anos 61.991 55.084 16.648 55.084",
+   "period_label": "Após 5 anos",
+   "value": "61991000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "950000"
+   ],
+   "page": 10,
+   "quote": "parcela de R$ 950, registrada em “Outras Obrigações”, a ser paga em 2027",
+   "value": "950000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: it takes a date of 2024 in the text above for the heading of the table."
+   }
+  }
+ ]
+}

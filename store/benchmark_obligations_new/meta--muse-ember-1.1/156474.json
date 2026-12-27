@@ -1,0 +1,98 @@
+{
+ "id_doc": 156474,
+ "company": "LUPATECH S.A",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v2",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "88e850f31d722e48527d31b62240fe0683eac033d8df61bb1dd03a44734155b6",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T07:00:18+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 37,
+      "quote": "Títulos descontados com coobrigação, cessão fiduciária de recebíveis e créditos com garantia fiduciária  26.308 28.045 27.033 28.215",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "Títulos descontados com coobrigação, cessão fiduciária de recebíveis e créditos com garantia fiduciária",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "27.033"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais, exceto quando indicado de outra forma",
+      "recorded": "loan_note"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00277285932",
+   "cost_basis": "reported",
+   "input_tokens": 36938,
+   "output_tokens": 1284
+  }
+ ]
+}

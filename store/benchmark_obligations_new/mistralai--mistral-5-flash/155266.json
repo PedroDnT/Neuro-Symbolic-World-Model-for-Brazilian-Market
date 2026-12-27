@@ -1,0 +1,556 @@
+{
+ "id_doc": 155266,
+ "company": "YDUQS PARTICIPACOES S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v2",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "72ec6d76c725fe8cf7b7804acab0f21ee04379c1c813da5e58cc31907e520f48",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T07:00:23+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 35,
+      "quote": "Em 31 de dezembro de 2025 1.558.184 22.588 1.580.772",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.580.772"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 25,
+      "quote": "Valor de contas a receber 642.857",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "Operação de cessão da carteira de recebíveis",
+      "counterparty": null,
+      "measure": "period_total",
+      "amounts": [
+       "642.857"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 37,
+      "quote": "Passivo não circulante 50.963 85.412\n85.404 137.744",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Preço de aquisição a pagar",
+      "counterparty": "antigos proprietários",
+      "measure": "balance",
+      "amounts": [
+       "85.404"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 2,
+      "quote": "O valor acordado da transação foi de R$ 62 milhões, a serem pagos da seguinte forma: (i) R$ 31 milhões à vista; e (ii) R$ 31 milhões pagos em cinco anos, com reajuste pelo CDI.",
+      "source": "text",
+      "kind": "acquisition_payable",
+      "name_as_written": "Centro Universitário Fametro (“Unifametro”)",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "31"
+      ],
+      "unit": "million",
+      "unit_as_written": "milhões",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 2,
+      "quote": "O valor acordado da transação foi de R$ 62 milhões, a serem pagos da seguinte forma: (i) R$ 31 milhões à vista; e (ii) R$ 31 milhões pagos em cinco anos, com reajuste pelo CDI.",
+      "source": "text",
+      "kind": "acquisition_payable",
+      "name_as_written": "Centro Universitário Fametro (“Unifametro”)",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "31"
+      ],
+      "unit": "million",
+      "unit_as_written": "milhões",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 2,
+      "quote": "A aquisição também inclui uma cláusula de Earn-Out, relacionada às vagas adicionais de medicina a serem potencialmente adquiridas via Mais Médicos III (em Maracanaú – CE) e via processo judicial (em Fortaleza - CE), no montante de R$ 1,2 milhão por vaga.",
+      "source": "text",
+      "kind": "acquisition_payable",
+      "name_as_written": "Earn-Out",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1,2"
+      ],
+      "unit": "million",
+      "unit_as_written": "milhão",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 42,
+      "quote": "A opção está avaliada em R$ 7.869 em 31 de dezembro de 2025 (R$ 9.383 em 31 de dezembro de 2024).",
+      "source": "text",
+      "kind": "share_repurchase",
+      "name_as_written": "Opção de compra e venda com acionistas não controladores",
+      "counterparty": "acionistas não controladores",
+      "measure": "balance",
+      "amounts": [
+       "7.869"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 35,
+      "quote": "2026 413.186 366.003",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "413.186"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 35,
+      "quote": "2027 358.418 327.663",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "358.418"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 35,
+      "quote": "2028 em diante 1.632.110 1.412.849",
+      "period_label": "2028 em diante",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "1.632.110"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 46,
+      "quote": "Obrigações com arrendamento financeiro 254.569 474.588 372.348 1.285.000",
+      "period_label": "Menos de um ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "254.569"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 46,
+      "quote": "Obrigações com arrendamento financeiro 254.569 474.588 372.348 1.285.000",
+      "period_label": "Entre um e dois anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "474.588"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 46,
+      "quote": "Obrigações com arrendamento financeiro 254.569 474.588 372.348 1.285.000",
+      "period_label": "Entre dois e cinco anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "372.348"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 46,
+      "quote": "Obrigações com arrendamento financeiro 254.569 474.588 372.348 1.285.000",
+      "period_label": "Acima de cinco anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "1.285.000"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00772462548",
+   "cost_basis": "reported",
+   "input_tokens": 62983,
+   "output_tokens": 10467
+  },
+  {
+   "time": "2026-12-27T07:01:13+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 35,
+      "quote": "Em 31 de dezembro de 2025 1.558.184 22.588 1.580.772",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.580.772"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 25,
+      "quote": "Valor bruto da carteira 642.857",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "Operação de cessão da carteira de recebíveis",
+      "counterparty": null,
+      "measure": "period_total",
+      "amounts": [
+       "642.857"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 37,
+      "quote": "OUTROS 6.703 6.737\n85.404 137.744",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Preço de aquisição a pagar",
+      "counterparty": "antigos proprietários",
+      "measure": "balance",
+      "amounts": [
+       "85.404"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 2,
+      "quote": "O valor acordado da transação foi de R$ 62 milhões, a serem pagos da seguinte forma: (i) R$ 31 milhões à vista; e (ii) R$ 31 milhões pagos em cinco anos, com reajuste pelo CDI.",
+      "source": "text",
+      "kind": "acquisition_payable",
+      "name_as_written": "Centro Universitário Fametro (“Unifametro”)",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "31"
+      ],
+      "unit": "million",
+      "unit_as_written": "milhões",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 2,
+      "quote": "A aquisição também inclui uma cláusula de Earn-Out, relacionada às vagas adicionais de medicina a serem potencialmente adquiridas via Mais Médicos III (em Maracanaú – CE) e via processo judicial (em Fortaleza - CE), no montante de R$ 1,2 milhão por vaga.",
+      "source": "text",
+      "kind": "acquisition_payable",
+      "name_as_written": "Earn-Out",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1,2"
+      ],
+      "unit": "million",
+      "unit_as_written": "milhão",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 7,
+      "quote": "A aquisição também inclui uma cláusula de earn-out relacionada às possíveis vagas adicionais de medicina no valor de R$1 milhão por cada eventual nova vaga autorizada pelo MEC até 2027.",
+      "source": "text",
+      "kind": "acquisition_payable",
+      "name_as_written": "earn-out",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1"
+      ],
+      "unit": "million",
+      "unit_as_written": "milhão",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 42,
+      "quote": "A opção está avaliada em R$ 7.869 em 31 de dezembro de 2025 (R$ 9.383 em 31 de dezembro de 2024).",
+      "source": "text",
+      "kind": "share_repurchase",
+      "name_as_written": "Opção de compra e venda com acionistas não controladores",
+      "counterparty": "acionistas não controladores",
+      "measure": "balance",
+      "amounts": [
+       "7.869"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 35,
+      "quote": "2026 413.186 366.003",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "413.186"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 35,
+      "quote": "2027 358.418 327.663",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "358.418"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 35,
+      "quote": "2028 em diante 1.632.110 1.412.849",
+      "period_label": "2028 em diante",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "1.632.110"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00466929144",
+   "cost_basis": "reported",
+   "input_tokens": 63330,
+   "output_tokens": 16904
+  }
+ ]
+}

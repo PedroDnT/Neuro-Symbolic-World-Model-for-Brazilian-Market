@@ -1,0 +1,120 @@
+{
+ "id_doc": 155463,
+ "cd_cvm": 25194,
+ "company": "ALARES INTERNET PARTICIPAÇÕES S/A",
+ "reference_date": "2025-12-31",
+ "A_sha256": "d2bb2c73a866d69fbd698bb6ef62eddf1a8abac39e45c2f29fc7191d3dd546dd",
+ "B_sha256": "792c28932df00d682559ba24d40ba8dda0a8bfb0efe4d7dfa0d7455ea3496762",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "5784000"
+   ],
+   "page": 59,
+   "quote": "Arrendamentos 5.784 2.738 577 236 63 - 3.614",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "5.784"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "5784000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "238286000"
+   ],
+   "page": 49,
+   "quote": "Contas a pagar (em conta garantia escrow) (i) - - 4.346 8.759\nSellers note (ii) 100 100 235.320 242.900\n(-) Ajuste a valor presente - - (1.380) (651)\nTotal 100 100 238.286 251.008",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Obrigação com aquisição de controladas",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "238.286"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "238286000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2026,
+    2026,
+    "2738000"
+   ],
+   "page": 59,
+   "quote": "Arrendamentos 5.784 2.738 577 236 63 - 3.614",
+   "period_label": "2026",
+   "value": "2738000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2027,
+    2027,
+    "577000"
+   ],
+   "page": 59,
+   "quote": "Arrendamentos 5.784 2.738 577 236 63 - 3.614",
+   "period_label": "2027",
+   "value": "577000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2028,
+    2028,
+    "236000"
+   ],
+   "page": 59,
+   "quote": "Arrendamentos 5.784 2.738 577 236 63 - 3.614",
+   "period_label": "2028",
+   "value": "236000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2029,
+    2029,
+    "63000"
+   ],
+   "page": 59,
+   "quote": "Arrendamentos 5.784 2.738 577 236 63 - 3.614",
+   "period_label": "2029",
+   "value": "63000"
+  }
+ ],
+ "decided": []
+}

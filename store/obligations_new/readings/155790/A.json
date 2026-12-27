@@ -1,0 +1,115 @@
+{
+ "reader": "A",
+ "id_doc": 155790,
+ "notes": [
+  "Page 43 (also page 46): the last instalment of the lease with Banco Daycoval was paid on 28/08/2025 and page 39 prints a dash for 2025, so lease is stated_none, although no sentence says that no other lease exists.",
+  "Page 58: the 2 guarantee lines of the insurance table (VIA040 443.207 and GRU 936.207) are read as seguro-garantia in favour of the group; the amounts are the maximum indemnity.",
+  "Page 58: civil liability, operational risk, D&O, vehicle and drone insurance is ordinary insurance and no item.",
+  "Page 17: INVEPAR has a guarantee fee with the associate VIARIO; the guaranteed amount is not printed, so the item has empty amounts (139 is a receivable and 1.671 is income).",
+  "Page 42: INVEPAR and VIA040 guarantee debt of each other; this is inside the group and no item.",
+  "Page 44: debentures held by the owners (Previ and Petros 87.476, Funcef and Previ 271.643) are inside the loan note and are debentures, so they are not given as shareholder_loan.",
+  "Page 59: Outros passivos 16.279 has no nature stated, so it is no item."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "stated_none",
+   "page": 43,
+   "quote": "Em 28 de agosto de 2025, a Concessionária efetuou a liquidação da última parcela do arrendamento \nMercantil junto ao Banco Daycoval."
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 58,
+   "quote": "VIA040 Garantia ao Poder Concedente BRL 443.207 20/03/2025 20/03/2026 Pottencial",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Garantia ao Poder Concedente",
+   "counterparty": "Poder Concedente",
+   "measure": "balance",
+   "amounts": [
+    "443.207"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais - R$",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 58,
+   "quote": "GRU Garantia de obrigações públicas BRL 936.207 04/06/2025 04/06/2026 Junto Seguros",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Garantia de obrigações públicas",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "936.207"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais - R$",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 17,
+   "quote": "VIARIO Outorga de garantia Coligada - 139 - 1.671",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Outorga de garantia",
+   "counterparty": "VIARIO",
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": []
+}

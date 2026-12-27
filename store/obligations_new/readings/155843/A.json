@@ -1,0 +1,149 @@
+{
+ "reader": "A",
+ "id_doc": 155843,
+ "notes": [
+  "Page 35: the debt with the creditors of the judicial recovery plan is given as other at the book balance of 998.551; page 3 also prints the nominal balance of 3.456.083.",
+  "Page 3: the 83.632 that will be settled in shares is given as share_financing, and it is also a part of the 998.551 given as other, so the 2 items overlap.",
+  "Page 44: the capital increase of 345.293 paid with credits of the recovery plan is given as the volume of the period of share_financing, but it includes credits outside the plan that can come from the loan note.",
+  "Page 44: a second capital increase of 16.058 is left out, because it settled commercial notes (8.108) and renegotiated debt (7.950) of the loan note.",
+  "Page 46: 'Coobrigação na cessão de recebíveis' (37.162) is only in this table; the loan line of 381.911 on the same page seems to include it too (344.749 on page 28 plus 37.162), so loan_note is also possible.",
+  "Page 27: the current accounts with partners in the developments (17.461) are given as other, because page 28 says that the company has no operations with its owners or those of its investees.",
+  "Page 26: the sureties and guarantees of 118.641 for 'sociedades investidas' are left out, because page 5 prints the same amount as the collateral of the debt of the group itself.",
+  "Page 25: the company has a lease of its head office, but no page prints the lease liability; it can be inside 'Outras obrigações' (167.708, page 46).",
+  "Page 35: the payables for land (7.413 on page 36) are not an acquisition of a business and are left out."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "stated_none",
+   "page": 28,
+   "quote": "Em 31 de dezembro de 2025, a Companhia não possui operações realizadas com administradores e sócios da \nCompanhia, ou de suas investidas."
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 46,
+   "quote": "Coobrigação na cessão de recebíveis 27.065 - 37.162 6.963",
+   "source": "table",
+   "kind": "receivables_sold",
+   "name_as_written": "Coobrigação na cessão de recebíveis",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "37.162"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 46,
+   "quote": "Obrigações com credores do plano de \nrecuperação judicial 15 998.551 1.170.537 998.551 1.170.537",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Obrigações com credores do plano de \nrecuperação judicial",
+   "counterparty": "credores do plano de \nrecuperação judicial",
+   "measure": "balance",
+   "amounts": [
+    "998.551"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 3,
+   "quote": "deste total, R$ 83.632 serão quitados através da \nentrega de ações da Companhia",
+   "source": "text",
+   "kind": "share_financing",
+   "name_as_written": "dívida concursal",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "83.632"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 44,
+   "quote": "no montante de R$ \n345.293, mediante emissão privada de 627.806.311 ações ordinárias, ao preço de R$ 0,55 por ação, \nintegralizado por capitalização de créditos concursais e extraconcursais",
+   "source": "text",
+   "kind": "share_financing",
+   "name_as_written": "capitalização de créditos concursais e extraconcursais",
+   "counterparty": null,
+   "measure": "period_total",
+   "amounts": [
+    "345.293"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 27,
+   "quote": "Total: 701.710 681.184 17.461 16.583",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Contas correntes com parceiros nos empreendimentos",
+   "counterparty": "parceiros nos empreendimentos",
+   "measure": "balance",
+   "amounts": [
+    "17.461"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": []
+}

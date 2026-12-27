@@ -1,0 +1,212 @@
+{
+ "reader": "B",
+ "id_doc": 155321,
+ "notes": [
+  "Page 48 to 50, lease: note 23 prints 178.857, but the tables on pages 49 and 50 also print 178.861 for the same liability; the item uses 178.857, the value of the note and of its movement table.",
+  "Page 49, lease maturities: the label Até 2 anos prints a start of 0 months, but the 3 periods add up to the non-current part (110.901), so this row covers in fact 12 to 24 months and does not hold the Circulante row; from_months follows the fact.",
+  "Page 49, lease: the nominal liability of 222.127 (before the discount to present value) is printed only as 1 total with no periods, so it is not given.",
+  "Page 21, lease maturities: the liquidity table has the leases inside Outros passivos with other debts, so it is not used.",
+  "Page 39, supplier_finance: the total of 489.543 holds 33.101 of assignments by service providers beside the 456.442 of suppliers; the printed total is given.",
+  "Page 30, other: no page says what Títulos a pagar is; the movement on page 45 has a line Empréstimo-aquis. controladas, so it can be acquisition_payable.",
+  "Page 21, other: the liquidity table prints 16.236 for Títulos a pagar under Consolidado, the value of the parent company, while pages 25, 30 and 45 print 25.986.",
+  "Page 44, bank_guarantee: the cartas de fiança guarantee loans that are already in the loan note (FINEP and BNDES), so the amount must not be added to the debt.",
+  "Page 27, 28 and 58: the swap on the HYPE3 shares is a derivative with no printed duty to buy shares back, so it is left out of share_repurchase.",
+  "Page 39: the sentence that the company gives no guarantee is only about the supplier operations, so third_party_guarantee stays not_found."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 48,
+   "quote": "Passivos de arrendamentos (i) 131.711 151.594 178.857 207.665",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivos de arrendamentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "178.857"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 39,
+   "quote": "Total da cessão de crédito 12.934 21.060 489.543 535.607",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "cessão de crédito",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "489.543"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 30,
+   "quote": "Títulos a pagar 25.986 - - 25.986",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Títulos a pagar",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "25.986"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 44,
+   "quote": "Carta de fiança (*) 753.097 753.097",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Carta de fiança",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "753.097"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 49,
+   "quote": "Circulante 57.138 58.155 67.956 71.564",
+   "period_label": "Circulante",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "67.956"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 49,
+   "quote": "Até 2 anos 33.573 36.374",
+   "period_label": "Até 2 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 24,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "36.374"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 49,
+   "quote": "Entre 2 e 5 anos 24.712 41.785",
+   "period_label": "Entre 2 e 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 24,
+   "to_months": 60,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "41.785"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 49,
+   "quote": "Acima de 5 anos 16.288 32.742",
+   "period_label": "Acima de 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "32.742"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  }
+ ]
+}

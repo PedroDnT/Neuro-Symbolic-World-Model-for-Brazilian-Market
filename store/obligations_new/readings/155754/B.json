@@ -1,0 +1,132 @@
+{
+ "reader": "B",
+ "id_doc": 155754,
+ "notes": [
+  "p44: the lease liability of 3.063 is printed only in the sensitivity table, with no lease note and no maturity schedule.",
+  "p23: the total 7.865 also holds 6.720 of a confession of debt that arose in the purchase of Noverde; the note prints both under 'Contas a pagar por aquisições', so the total is 1 item.",
+  "p48: the refund of 11.092 to Elo Serviços S.A., in instalments up to October 2027 and indexed to IPCA, fits no named kind; it is given as other, although it is recorded as advances from clients and the agreement is a subsequent event.",
+  "p21 and p45: 745 current and 12.787 non-current (13.532 in total) are owed to the related party Dotz Marketing S.A.; p22 says that the debt comes from a service contract of 2009 indexed to Selic, not from a loan, so it is left out.",
+  "p39: the renegotiation of the share price with LoyaltyOne is a result of the year, and no open balance is printed.",
+  "p23: receivables were assigned to FIDC Empírica Noverde EP, but no amount of assigned receivables is printed; the other FIDCs are consolidated.",
+  "p31: the aval of the partners is a guarantee of loans, not a bank guarantee."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 44,
+   "quote": "Passivo de arrendamento Wacc 3.063 479 570 685",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "3.063"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 29,
+   "quote": "Risco Sacado (c) - - 2.836 1.636",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Risco Sacado",
+   "counterparty": "Banco do Brasil",
+   "measure": "balance",
+   "amounts": [
+    "2.836"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "loan_note"
+  },
+  {
+   "page": 23,
+   "quote": "Total 1.145 5.458 7.865 21.422",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Contas a pagar por aquisições",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "7.865"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 48,
+   "quote": "A Companhia firmou um termo de ajuste com a Elo Serviços S.A. para a devolução de R$ \n11.092. O acordo, cujos valores estão registrados na rubrica “Adiantamento de clientes”",
+   "source": "text",
+   "kind": "other",
+   "name_as_written": "termo de ajuste",
+   "counterparty": "Elo Serviços S.A.",
+   "measure": "balance",
+   "amounts": [
+    "11.092"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": []
+}

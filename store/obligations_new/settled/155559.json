@@ -1,0 +1,138 @@
+{
+ "id_doc": 155559,
+ "cd_cvm": 19879,
+ "company": "LIGHT S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "fda4fa0a8a83ab29e35e48c1999a6b10c46bc003e94ecf1cc68d253a066c515e",
+ "B_sha256": "956221fa6ba4b9f7793b91a55423e43d84e32122a57c452d7d7a3f03ef888472",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "375807000"
+   ],
+   "page": 81,
+   "quote": "Saldo em 31 de dezembro de 2025 33.469 563 341.775 375.807",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Obrigações por arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "375.807"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "375807000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    null
+   ],
+   "page": 74,
+   "quote": "a Companhia contratou carta de fiança bancária para garantia do Juízo",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "carta de fiança bancária",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance",
+   "value": null
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2027,
+    2027,
+    "85077000"
+   ],
+   "page": 81,
+   "quote": "2027 85.077",
+   "period_label": "2027",
+   "value": "85077000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2028,
+    2028,
+    "94681000"
+   ],
+   "page": 81,
+   "quote": "2028 94.681",
+   "period_label": "2028",
+   "value": "94681000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2029,
+    2029,
+    "96458000"
+   ],
+   "page": 81,
+   "quote": "2029 96.458",
+   "period_label": "2029",
+   "value": "96458000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2030,
+    null,
+    "21170000"
+   ],
+   "page": 81,
+   "quote": "Após 2029 21.170",
+   "period_label": "Após 2029",
+   "value": "21170000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2026,
+    2026,
+    "78421000"
+   ],
+   "page": 81,
+   "quote": "Passivo circulante 78.421",
+   "period_label": "circulante",
+   "value": "78421000",
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "The current part. The schedule goes on with 2027."
+   }
+  }
+ ]
+}

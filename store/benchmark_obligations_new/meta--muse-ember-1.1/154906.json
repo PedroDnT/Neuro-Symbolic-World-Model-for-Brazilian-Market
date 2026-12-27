@@ -1,0 +1,209 @@
+{
+ "id_doc": 154906,
+ "company": "V. TAL - REDE NEUTRA DE TELECOMUNICAÇÕES S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v2",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "34afda1025077fcaf7dfad6aea910f45c43724e12f2f822962226f69abb07776",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T07:00:04+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 16,
+      "quote": "Arrendamentos (vi) Custo amortizado 94.631 85.647 99.198 91.192",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamentos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "99.198"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 55,
+      "quote": "O valor atualizado de fianças, seguro garantia contratadas e vigentes em 31 de dezembro de 2025 corresponde a R$1.925.942 (R$1.770.542 em 31 de dezembro de 2024).",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "fianças, seguro garantia",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.925.942"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 51,
+      "quote": "2027 28.205 31.751",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "31.751"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
+     },
+     {
+      "page": 51,
+      "quote": "2028 20.748 20.748",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "20.748"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
+     },
+     {
+      "page": 51,
+      "quote": "2029 10.098 10.098",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "10.098"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
+     },
+     {
+      "page": 51,
+      "quote": "2030 8.722 8.722",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "8.722"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
+     },
+     {
+      "page": 51,
+      "quote": "Após 2031 29.448 29.448",
+      "period_label": "Após 2031",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": true,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "29.448"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00429267762",
+   "cost_basis": "reported",
+   "input_tokens": 53714,
+   "output_tokens": 2315
+  }
+ ]
+}

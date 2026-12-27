@@ -4,7 +4,7 @@
     python -m src.obligations.gold check <file>...         every problem of a reading
     python -m src.obligations.gold compare                 write settled/ and disagreements.json
 
-store/obligations/README.md describes the files. Nothing here calls a model or the network.
+store/obligations/README.md describes the files. --store DIR before the command names another key. Nothing here calls a model or the network.
 Exit code: 0 good, 1 a problem, 2 wrong arguments.
 """
 from __future__ import annotations
@@ -143,6 +143,11 @@ def settle(found: dict[str, Any], decisions: list[dict[str, Any]]) -> list[str]:
     """Move every decided question of `compare` into the key. Returns the decisions that decide nothing."""
     unused, questions, taken = [], found["questions"], []
     for decision in decisions:
+        if "answer" in decision:  # an answer without a fact: stated_none or not_found
+            if questions["answers"].pop(decision["kind"], None) is None:
+                unused.append(decision["kind"])
+            found["answers"][decision["kind"]] = decision["answer"]
+            continue
         fact, take = decision["fact"], decision["take"]
         if take == "add":  # a fact that both readers missed
             taken.append({"fact": fact, "page": decision["page"], "quote": decision["quote"], "value": fact[-1], "decision": {
@@ -172,6 +177,9 @@ def settle(found: dict[str, Any], decisions: list[dict[str, Any]]) -> list[str]:
         given = questions["answers"].pop(kind)
         found["answers"][kind] = "found" if any(one["fact"][0] == kind for one in kept) else next(
             one["answer"] for one in given if one["answer"] != "found")
+    for one in taken:  # a fact that both readers left out can change an answer that they share
+        if one["decision"]["take"] == "add" and one["fact"][0] in found["answers"]:
+            found["answers"][one["fact"][0]] = "found"
     found["decided"] = taken
     return unused
 
@@ -186,7 +194,9 @@ def compare_files(store: Path = STORE) -> list[str]:
             problems.append(f"{filing.id_doc}: no {' and no '.join(missing)}")
             continue
         both = [check_file(path, store) for path in paths]
-        if bad := [f"{path.name} has {len(one[1].problems)} problems" for path, one in zip(paths, both) if one[1].problems]:
+        # "found" with no proven item is an answer that the page supports and the check cannot prove: a decision adds the fact.
+        left = [[problem for problem in one[1].problems if "a proven item is missing" not in problem] for one in both]
+        if bad := [f"{path.name} has {len(one)} problems" for path, one in zip(paths, left) if one]:
             problems.append(f"{filing.id_doc}: not compared, {' and '.join(bad)}")
             continue
         found = compare(*both)
@@ -205,6 +215,7 @@ def compare_files(store: Path = STORE) -> list[str]:
 
 def main(arguments: Optional[list[str]] = None) -> int:
     parser = argparse.ArgumentParser(prog="python -m src.obligations.gold", description=__doc__.split("\n")[0])
+    parser.add_argument("--store", type=Path, default=STORE)
     commands = parser.add_subparsers(dest="command", required=True)
     pages = commands.add_parser("pages")
     pages.add_argument("directory", type=Path)
@@ -213,15 +224,15 @@ def main(arguments: Optional[list[str]] = None) -> int:
     commands.add_parser("compare")
     given = parser.parse_args(arguments)
     if given.command == "pages":
-        store_pages(given.directory)
+        store_pages(given.directory, given.store)
         return 0
     problems = []
     if given.command == "compare":
-        problems = compare_files()
+        problems = compare_files(given.store)
     else:
         for path in given.files:
             try:
-                _, checked = check_file(path)
+                _, checked = check_file(path, given.store)
             except (ValidationError, ValueError, KeyError) as error:
                 problems.append(f"{path}: {error}")
                 continue

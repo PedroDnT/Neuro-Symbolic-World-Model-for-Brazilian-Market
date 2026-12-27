@@ -1,0 +1,185 @@
+{
+ "reader": "B",
+ "id_doc": 159790,
+ "notes": [
+  "Pages 53 and 54: the text calls the liquidity table undiscounted, but the lease row adds to the carrying balance of 228.478, so I gave the periods as carrying.",
+  "Page 54, lease maturity 'Entre 1 e 2 anos' (12 to 24 months), carrying, 189.852 (thousand), quote 'Arrendamento mercantil 38.626 189.852 - 228.478': left out because the check refuses the label (label_not_on_page), as the text breaks the heading into 'Entre 1 e Mais de 2 / 2 anos anos'.",
+  "Page 54: the whole non-current lease balance stands in 1 to 2 years, which looks doubtful for contracts of 6 years.",
+  "Page 48: the 1.085 of 'Outros valores a receber/ pagar de acionistas' is owed to shareholders, but the page does not say that it is a loan; I gave it as shareholder_loan.",
+  "Page 48: the 532.615 owed to Lormont was planned for a capital increase that was cancelled in 2026; I gave it as shareholder_loan and not as share_financing.",
+  "Page 55: the guarantees (aval for Unicred, R$ 20 mil, and the rent guarantee of 3.840.000) cover contracts of the subsidiary Cura, so they are inside the group; the table prints JVS and VLS, outside the group, as the tenants, which contradicts the text.",
+  "Page 40: the company has 'garantias no montante de R$ 4.456' for labour lawsuits, but no bank or insurer is named and they look like the sellers' reimbursement guarantee, so I left them out.",
+  "Page 56: loans, financing and leases of the discontinued operation (2.429) are 1 mixed line outside the loan note; I gave it as other.",
+  "Page 38: the earn-out of Cura (3.108) is inside the printed total of 19.420, so it is no item of its own.",
+  "Page 21: the receivables sold (44.285) are given as off_balance because the page says that the receivables are presented net of the sale."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "stated_none",
+   "page": 10,
+   "quote": "Em 31 de dezembro de 2025, o \nGrupo não apresenta saldos dessa operação."
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 38,
+   "quote": "Saldo no fim do período 15.912 16.160 228.478 229.349",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "arrendamento mercantil",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "228.478"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 21,
+   "quote": "a Companhia mantinha operações de cessão de direitos creditórios sem direito \nde regresso, que totalizavam o montante líquido de R$ 44.285",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "cessão de direitos creditórios",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "44.285"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 38,
+   "quote": "Total 19.420 15.476 19.420 15.476",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Contas a pagar – aquisição de empresas",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "19.420"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 48,
+   "quote": "Lormont Participações S.A - - - 532.615 - -",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Partes relacionadas",
+   "counterparty": "Lormont Participações S.A",
+   "measure": "balance",
+   "amounts": [
+    "532.615"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 48,
+   "quote": "Outros valores a receber/ pagar de acionistas - 17.060 - - 1.085 -",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Outros valores a receber/ pagar de acionistas",
+   "counterparty": "acionistas",
+   "measure": "balance",
+   "amounts": [
+    "1.085"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 56,
+   "quote": "Empréstimos, Financiamentos e arrendamentos 2.429",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Empréstimos, Financiamentos e arrendamentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "2.429"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 54,
+   "quote": "Arrendamento mercantil 38.626 189.852 - 228.478",
+   "period_label": "Até 1 ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "38.626"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ ]
+}

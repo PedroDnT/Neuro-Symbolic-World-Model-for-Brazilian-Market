@@ -1,0 +1,127 @@
+{
+ "id_doc": 155843,
+ "cd_cvm": 20478,
+ "company": "PDG REALTY S.A. EMPREEND E PARTICIPACOES",
+ "reference_date": "2025-12-31",
+ "A_sha256": "8f2710f0c757f204b96ebd8f7f682a2761bda22b8fc6d0b790cc75900c84b0bb",
+ "B_sha256": "fc264d5a6445aa079767fc15aa03999987301bbefb49cbf8a1c98bb260be713d",
+ "answers": {
+  "lease": "not_found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "found",
+  "acquisition_payable": "not_found",
+  "share_financing": "found",
+  "shareholder_loan": "stated_none",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "receivables_sold",
+    "balance",
+    "37162000"
+   ],
+   "page": 46,
+   "quote": "Coobrigação na cessão de recebíveis 27.065 - 37.162 6.963",
+   "source": "table",
+   "kind": "receivables_sold",
+   "name_as_written": "Coobrigação na cessão de recebíveis",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "37.162"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "37162000"
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "998551000"
+   ],
+   "page": 46,
+   "quote": "Obrigações com credores do plano de \nrecuperação judicial 15 998.551 1.170.537 998.551 1.170.537",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Obrigações com credores do plano de \nrecuperação judicial",
+   "counterparty": "credores do plano de \nrecuperação judicial",
+   "measure": "balance",
+   "amounts": [
+    "998.551"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "998551000"
+  },
+  {
+   "fact": [
+    "share_financing",
+    "balance",
+    "83632000"
+   ],
+   "page": 3,
+   "quote": "deste total, R$ 83.632 serão quitados através da \nentrega de ações da Companhia",
+   "source": "text",
+   "kind": "share_financing",
+   "name_as_written": "dívida concursal",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "83.632"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "83632000"
+  },
+  {
+   "fact": [
+    "share_financing",
+    "period_total",
+    "345293000"
+   ],
+   "page": 44,
+   "quote": "no montante de R$ \n345.293, mediante emissão privada de 627.806.311 ações ordinárias, ao preço de R$ 0,55 por ação, \nintegralizado por capitalização de créditos concursais e extraconcursais",
+   "source": "text",
+   "kind": "share_financing",
+   "name_as_written": "capitalização de créditos concursais e extraconcursais",
+   "counterparty": null,
+   "measure": "period_total",
+   "amounts": [
+    "345.293"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "345293000"
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "17461000"
+   ],
+   "page": 27,
+   "quote": "Total: 701.710 681.184 17.461 16.583",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Contas correntes com parceiros nos empreendimentos",
+   "counterparty": "parceiros nos empreendimentos",
+   "measure": "balance",
+   "amounts": [
+    "17.461"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "17461000"
+  }
+ ],
+ "decided": []
+}

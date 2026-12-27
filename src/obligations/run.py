@@ -6,7 +6,7 @@
 
 A model reads the whole notes: 1 call for a filing, and a 2nd one when the check refused something. What the check
 proved in the first reply stays. Every reply is saved in DIR/<model>/<id_doc>.json before it is used. A filing that
-is done is skipped, a failed one is tried again. All models share DIR/ledger.json and the cap.
+is done is skipped, a failed one is tried again. All models share DIR/ledger.json and the cap. --store DIR names another key.
 docs/BENCHMARK_OBLIGATIONS.md has the rule of the score.
 Exit code: 0 done, 1 a filing failed, 2 wrong arguments, 3 stopped by the cap, the ledger or the key.
 """
@@ -227,6 +227,7 @@ def score(out: Path, store: Path = STORE) -> dict[str, Any]:
 def together(out: Path, store: Path = STORE) -> dict[str, Any]:
     """The facts that at least 1 model gives, and those that all models give. The maturities of leases are not in it."""
     directories, parts = sorted(path for path in out.iterdir() if path.is_dir()), {"any": [], "all": []}
+    asides = read_json(store / "set_aside.json")
     for filing in filings(store).values():
         pages, given = read_pages(filing, store / "pages"), []
         for directory in directories:
@@ -235,8 +236,9 @@ def together(out: Path, store: Path = STORE) -> dict[str, Any]:
             given.append({fact for fact in facts if fact[0] != "lease_maturity"})
         _, gold, instead = key_of(store, filing.id_doc)
         gold = {fact for fact in gold if fact[0] != "lease_maturity"}
-        parts["any"].append(pair(gold, set.union(*given), instead))
-        parts["all"].append(pair(gold, set.intersection(*given), instead))
+        aside = [tuple(fact) for fact in asides.get(str(filing.id_doc), [])]
+        parts["any"].append(pair(gold, set.union(*given), instead, aside))
+        parts["all"].append(pair(gold, set.intersection(*given), instead, aside))
     return {name: rates(value) for name, value in parts.items()}
 
 
@@ -251,6 +253,7 @@ def _plain(value: Any) -> Any:
 def main(arguments: Optional[list[str]] = None, *, http_client: Any = None) -> int:
     parser = argparse.ArgumentParser(prog="python -m src.obligations.run", description=__doc__.split("\n")[0])
     parser.add_argument("models", nargs="*")
+    parser.add_argument("--store", type=Path, default=STORE)
     parser.add_argument("--out", type=Path)
     parser.add_argument("--cap", type=Decimal, help="US$: the most that DIR/ledger.json may reach")
     parser.add_argument("--prices", type=Path)
@@ -261,7 +264,7 @@ def main(arguments: Optional[list[str]] = None, *, http_client: Any = None) -> i
     if given.score:
         if not given.out:
             parser.error("--score needs --out")
-        result, both = _plain(score(given.out)), _plain(together(given.out))
+        result, both = _plain(score(given.out, given.store)), _plain(together(given.out, given.store))
         write_json(given.out / "score.json", {**result, "together": both})
         for model, one in result.items():
             print(model, one["score"], {name: one[name] for name in ("questions", "facts", "lease_maturities")}, one["cost_usd"], one["failed"])
@@ -273,7 +276,7 @@ def main(arguments: Optional[list[str]] = None, *, http_client: Any = None) -> i
     total = Decimal(0)
     for model in given.models:
         prices.check(model, structured=True)
-        total += (worst := worst_case(model, prices))
+        total += (worst := worst_case(model, prices, given.store))
         print(f"{model}: worst case US$ {worst:.4f}")
     print(f"all: worst case US$ {total:.4f}")
     if given.dry_run:
@@ -285,7 +288,7 @@ def main(arguments: Optional[list[str]] = None, *, http_client: Any = None) -> i
     def one(job: tuple[str, Filing]) -> None:
         if stops:
             return
-        status, stop = read_filing(job[1], job[0], given.out, ledger, prices, http_client=http_client)
+        status, stop = read_filing(job[1], job[0], given.out, ledger, prices, given.store, http_client=http_client)
         if stop is not None:
             stops.append(stop)
         if status == "failed":
@@ -293,7 +296,7 @@ def main(arguments: Optional[list[str]] = None, *, http_client: Any = None) -> i
         print(f"{job[0]} {job[1].id_doc} {job[1].name}: {status}", flush=True)
 
     with ThreadPoolExecutor(max_workers=given.workers) as pool:
-        list(pool.map(one, [(model, filing) for model in given.models for filing in filings().values()]))
+        list(pool.map(one, [(model, filing) for model in given.models for filing in filings(given.store).values()]))
     print(f"spent: US$ {ledger.spent_usd}")
     if stops:
         print(_message(stops[0]), file=sys.stderr)

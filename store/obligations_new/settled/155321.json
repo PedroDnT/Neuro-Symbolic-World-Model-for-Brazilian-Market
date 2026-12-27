@@ -1,0 +1,162 @@
+{
+ "id_doc": 155321,
+ "cd_cvm": 21431,
+ "company": "HYPERA S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "6d54c65684650ab66ba9970ab046869b2fdde3b0704a5619a656e32d903e7e2d",
+ "B_sha256": "59883cac7ad22073d6ca529cb11fd28376c4924bc4fd1bc9c8b366d3431246b0",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "178857000"
+   ],
+   "page": 49,
+   "quote": "(i) Passivos de arrendamentos\nControladora Consolidado\n2025 2024 2025 2024\nCirculante 57.138 58.155 67.956 71.564\nNão circulante 74.573 93.439 110.901 136.101\n 131.711 151.594 178.857 207.665",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivos de arrendamentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "178.857"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "(Em milhares de Reais, exceto quando indicado de outra forma)",
+   "recorded": "other_liability",
+   "value": "178857000"
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "489543000"
+   ],
+   "page": 39,
+   "quote": "Total da cessão de crédito 12.934 21.060 489.543 535.607",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Total da cessão de crédito",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "489.543"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "(Em milhares de Reais, exceto quando indicado de outra forma)",
+   "recorded": "other_liability",
+   "value": "489543000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "753097000"
+   ],
+   "page": 44,
+   "quote": "Carta de fiança (*) 753.097 753.097",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Carta de fiança",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "753.097"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "(Em milhares de Reais, exceto quando indicado de outra forma)",
+   "recorded": "off_balance",
+   "value": "753097000"
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "25986000"
+   ],
+   "page": 30,
+   "quote": "Títulos a pagar 25.986 - - 25.986",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Títulos a pagar",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "25.986"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "(Em milhares de Reais, exceto quando indicado de outra forma)",
+   "recorded": "other_liability",
+   "value": "25986000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "67956000"
+   ],
+   "page": 49,
+   "quote": "Circulante 57.138 58.155 67.956 71.564",
+   "period_label": "Circulante",
+   "value": "67956000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    12,
+    24,
+    "36374000"
+   ],
+   "page": 49,
+   "quote": "Até 2 anos 33.573 36.374",
+   "period_label": "Até 2 anos",
+   "value": "36374000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    24,
+    60,
+    "41785000"
+   ],
+   "page": 49,
+   "quote": "Entre 2 e 5 anos 24.712 41.785",
+   "period_label": "Entre 2 e 5 anos",
+   "value": "41785000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    60,
+    null,
+    "32742000"
+   ],
+   "page": 49,
+   "quote": "Acima de 5 anos 16.288 32.742",
+   "period_label": "Acima de 5 anos",
+   "value": "32742000"
+  }
+ ],
+ "decided": []
+}

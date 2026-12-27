@@ -1,0 +1,419 @@
+{
+ "id_doc": 149619,
+ "cd_cvm": 26522,
+ "company": "CERRADINHO BIOENERGIA S.A.",
+ "reference_date": "2025-03-31",
+ "A_sha256": "7c05e5497be4b6e1d923bc497995b2701bda7149d8602d892b7cae51e6c58303",
+ "B_sha256": "c0ca25de96a27127bb90b9647c39c2422f8b9a57d8c4d982cbfc373d0c57d787",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "692345000"
+   ],
+   "page": 55,
+   "quote": "Arrendamentos e parcerias a pagar 692.345 - - 692.345 721.608 - - 721.608",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamentos e parcerias a pagar",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "692.345"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "692345000"
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "819990000"
+   ],
+   "page": 51,
+   "quote": "de 1º/04/2028 a 31/03/2029 108.782 95.826 108.782 95.826\n 818.487 873.431 819.990 910.492",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Adiantamentos de clientes",
+   "counterparty": "tradings",
+   "measure": "balance",
+   "amounts": [
+    "819.990"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "819990000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "2286000"
+   ],
+   "page": 66,
+   "quote": "Seguro Garantia - Controlada 2.286",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro Garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "2.286"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance",
+   "value": "2286000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "2723000"
+   ],
+   "page": 66,
+   "quote": "Seguro Garantia - Controladora 2.723",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro Garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "2.723"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance",
+   "value": "2723000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "33275000"
+   ],
+   "page": 39,
+   "quote": "Circulante 32.873 33.275",
+   "period_label": "Circulante",
+   "value": "33275000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2026,
+    2027,
+    "18083000"
+   ],
+   "page": 40,
+   "quote": "de 1 º/04/2026 a 31 /03/2027 17.626 32.989 18.083 33.971",
+   "period_label": "de 1 º/04/2026 a 31 /03/2027",
+   "value": "18083000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2027,
+    2028,
+    "22490000"
+   ],
+   "page": 40,
+   "quote": "de 1 º/04/2027 a 31 /03/2028 21.969 26.712 22.490 27.613",
+   "period_label": "de 1 º/04/2027 a 31 /03/2028",
+   "value": "22490000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2028,
+    2029,
+    "12924000"
+   ],
+   "page": 40,
+   "quote": "de 1 º/04/2028 a 31 /03/2029 12.327 14.580 12.924 15.407",
+   "period_label": "de 1 º/04/2028 a 31 /03/2029",
+   "value": "12924000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2029,
+    2030,
+    "10159000"
+   ],
+   "page": 40,
+   "quote": "de 1 º/04/2029 a 31 /03/2030 9.458 12.104 10.159 1 2.912",
+   "period_label": "de 1 º/04/2029 a 31 /03/2030",
+   "value": "10159000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2030,
+    null,
+    "87685000"
+   ],
+   "page": 40,
+   "quote": "Abril de 2030 em diante 80.739 61.026 87.685 64.896",
+   "period_label": "Abril de 2030 em diante",
+   "value": "87685000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "72344000"
+   ],
+   "page": 40,
+   "quote": "Circulante 70.271 72.344",
+   "period_label": "Circulante",
+   "value": "72344000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2026,
+    2027,
+    "61254000"
+   ],
+   "page": 40,
+   "quote": "de 1 º/04/2026 a 31 /03/2027 58.917 59.312 61.254 65.917",
+   "period_label": "de 1 º/04/2026 a 31 /03/2027",
+   "value": "61254000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2027,
+    2028,
+    "62672000"
+   ],
+   "page": 40,
+   "quote": "de 1 º/04/2027 a 31 /03/2028 60.037 49.554 62.672 55.615",
+   "period_label": "de 1 º/04/2027 a 31 /03/2028",
+   "value": "62672000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2028,
+    2029,
+    "63503000"
+   ],
+   "page": 40,
+   "quote": "de 1 º/04/2028 a 31 /03/2029 60.469 40.245 63.503 45.805",
+   "period_label": "de 1 º/04/2028 a 31 /03/2029",
+   "value": "63503000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2029,
+    2030,
+    "56157000"
+   ],
+   "page": 40,
+   "quote": "de 1 º/04/2029 a 31 /03/2030 52.404 68.396 56.157 74.013",
+   "period_label": "de 1 º/04/2029 a 31 /03/2030",
+   "value": "56157000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2030,
+    null,
+    "191796000"
+   ],
+   "page": 40,
+   "quote": "Abril de 2030 em diante 157.433 - 191.796 26.229",
+   "period_label": "Abril de 2030 em diante",
+   "value": "191796000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    0,
+    12,
+    "45185000"
+   ],
+   "page": 20,
+   "quote": "Arrendamentos a pagar 45.185 41.124 100.765 181.073 368.147 184.617",
+   "value": "45185000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: the column headings break over 2 lines."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    12,
+    24,
+    "41124000"
+   ],
+   "page": 20,
+   "quote": "Arrendamentos a pagar 45.185 41.124 100.765 181.073 368.147 184.617",
+   "value": "41124000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: the column headings break over 2 lines."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    24,
+    60,
+    "100765000"
+   ],
+   "page": 20,
+   "quote": "Arrendamentos a pagar 45.185 41.124 100.765 181.073 368.147 184.617",
+   "value": "100765000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: the column headings break over 2 lines."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    60,
+    null,
+    "181073000"
+   ],
+   "page": 20,
+   "quote": "Arrendamentos a pagar 45.185 41.124 100.765 181.073 368.147 184.617",
+   "value": "181073000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: the column headings break over 2 lines."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    0,
+    12,
+    "114382000"
+   ],
+   "page": 20,
+   "quote": "Parcerias agrícolas a pagar 114.382 105.866 280.841 261.487 762.576 507.728",
+   "value": "114382000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: the column headings break over 2 lines."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    12,
+    24,
+    "105866000"
+   ],
+   "page": 20,
+   "quote": "Parcerias agrícolas a pagar 114.382 105.866 280.841 261.487 762.576 507.728",
+   "value": "105866000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: the column headings break over 2 lines."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    24,
+    60,
+    "280841000"
+   ],
+   "page": 20,
+   "quote": "Parcerias agrícolas a pagar 114.382 105.866 280.841 261.487 762.576 507.728",
+   "value": "280841000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: the column headings break over 2 lines."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    60,
+    null,
+    "261487000"
+   ],
+   "page": 20,
+   "quote": "Parcerias agrícolas a pagar 114.382 105.866 280.841 261.487 762.576 507.728",
+   "value": "261487000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: the column headings break over 2 lines."
+   }
+  }
+ ]
+}

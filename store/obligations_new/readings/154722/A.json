@@ -1,0 +1,273 @@
+{
+ "reader": "A",
+ "id_doc": 154722,
+ "notes": [
+  "Refused by the check and left out: page 25, lease, balance, 689, quote 'Arrendamentos - 689 689', a liability held for sale at 31/12/2025 that note 18 does not include; reason prior_year_table, because the text above the table names 2024.",
+  "Refused by the check and left out: page 25, acquisition_payable, balance, 38.153 (current) and 71.939 (non-current), quotes 'de investimentos 5.403 32.750 38.153' and 'de investimentos - 71.939 71.939', liabilities held for sale at 31/12/2025 that note 20 does not include; reason prior_year_table, because the text above the table names 2024.",
+  "Refused by the check and left out: page 53, lease maturity, undiscounted, months 12 to 60, 188.863, quote 'Mais de um ano e menos de cinco anos 161.727 51.651 188.863 60.602'; reason label_months_mismatch, so the undiscounted schedule in this file has a gap.",
+  "Page 59: the amount of 651.384 is for the put option of B3 and the call option of the company on the same 37,5% of Dimensa; I gave share_repurchase, and page 72 prints the later price of R$665 million.",
+  "Page 31: the liquidity table splits the undiscounted lease payments into 4 periods (59.010, 108.665, 80.198, 72.221); I used the lease note on page 53, but page 31 also prints the middle periods that are missing here.",
+  "Page 52: the maturity table of the leases holds only the non-current part, so the period of 0 to 12 months comes from the row 'Passivo circulante' of the table above it, with the label cut to 'circulante'.",
+  "Page 22: the purchases of Linx (R$3.050.000), Suri (R$28 million) and TBDC (R$80.000) were signed but not closed at the reference date, so they are left out.",
+  "Page 65: the FIDCs buy credits of Supplier, a company of the joint venture TOTVS Techfin that is not consolidated, so receivables_sold is not_found.",
+  "Page 56: 'Garantias de investimentos' (174.773) is an asset held back from the sellers, not a bank guarantee.",
+  "Pages 52 to 59: these pages print no unit, so unit_as_written comes from the heading of page 1."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 52,
+   "quote": "Arrendamento mercantil (i) 223.596 98.090 258.933 126.418",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamento mercantil",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "258.933"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 55,
+   "quote": "Total 10.386 177.102 187.488 106.517 237.391 343.908",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "contingente",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "187.488"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 59,
+   "quote": "exercício findo em 31 de dezembro de 2025, o montante é de R$651.384",
+   "source": "text",
+   "kind": "share_repurchase",
+   "name_as_written": "opção de venda",
+   "counterparty": "B3 S.A. - Brasil, \nBolsa, Balcão",
+   "measure": "balance",
+   "amounts": [
+    "651.384"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 52,
+   "quote": "Passivo circulante 33.840 45.663 42.493 58.133",
+   "period_label": "circulante",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "42.493"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 52,
+   "quote": "2027 42.354 9.070 49.734 11.317",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "49.734"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 52,
+   "quote": "2028 33.409 2.017 40.586 3.954",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "40.586"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 52,
+   "quote": "2029 32.132 1.000 38.684 2.763",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "38.684"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 52,
+   "quote": "2030 25.202 - 27.872 4.182",
+   "period_label": "2030",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": false,
+   "last_year": "2030",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "27.872"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 52,
+   "quote": "2031 em diante 56.659 - 59.564 -",
+   "period_label": "2031 em diante",
+   "period_basis": "calendar",
+   "first_year": "2031",
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "59.564"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 53,
+   "quote": "Menos de um ano 48.214 49.822 59.010 63.744",
+   "period_label": "Menos de um ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "59.010"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 53,
+   "quote": "Mais de cinco anos 68.847 3.154 72.221 12.714",
+   "period_label": "Mais de cinco anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "72.221"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  }
+ ]
+}

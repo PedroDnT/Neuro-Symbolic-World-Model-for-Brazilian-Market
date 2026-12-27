@@ -23,6 +23,7 @@ go to SILO.
 | `store/gold/omitted/<reader>_<cd_cvm>.json` | 25 companies x 2 readers | What a reader left out on purpose, with the reason | Same readers |
 | `store/obligations/readings/<id_doc>/A.json`, `B.json` | 12 filings x 2 readers | What 11 companies owe outside the loan note (leases, supplier finance, receivables sold, guarantees and others), with quote and page | 2 independent model readings of the same text layer |
 | `store/obligations/settled/<id_doc>.json` | 12 filings: 154 facts and 2 other accepted answers | The answer key of the obligations, with 1 answer for each of 9 fixed questions | 142 facts are in both readings and 14 follow `decisions.json` (the page or the owner). `store/obligations/README.md` lists the limits |
+| `store/obligations_new/` | 30 filings of 30 other companies, drawn at random: 255 facts | The same as `store/obligations/`, for an honest rate on new companies | 207 facts are in both readings, and `decisions.json` settles the rest. It holds 38 facts that the check refuses and a page proves |
 
 ## What is not here
 

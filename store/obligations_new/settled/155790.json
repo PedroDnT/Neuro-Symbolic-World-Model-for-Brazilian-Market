@@ -1,0 +1,115 @@
+{
+ "id_doc": 155790,
+ "cd_cvm": 18775,
+ "company": "INVESTIMENTOS E PARTICIP. EM INFRA S.A. - INVEPAR",
+ "reference_date": "2025-12-31",
+ "A_sha256": "cdfdb6c927d46488c2f19fe347baaa4626f07070d79c9ca01a8c226f38810795",
+ "B_sha256": "cf38b6a7d287ab0b1fd0fc7ceb41671a7651d7fdede636c4149fe95a55ef2d9e",
+ "answers": {
+  "lease": "stated_none",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "443207000"
+   ],
+   "page": 58,
+   "quote": "VIA040 Garantia ao Poder Concedente BRL 443.207 20/03/2025 20/03/2026 Pottencial",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Garantia ao Poder Concedente",
+   "counterparty": "Poder Concedente",
+   "measure": "balance",
+   "amounts": [
+    "443.207"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais - R$",
+   "recorded": "off_balance",
+   "value": "443207000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "936207000"
+   ],
+   "page": 58,
+   "quote": "GRU Garantia de obrigações públicas BRL 936.207 04/06/2025 04/06/2026 Junto Seguros",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Garantia de obrigações públicas",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "936.207"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais - R$",
+   "recorded": "off_balance",
+   "value": "936207000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "shareholder_loan",
+    "balance",
+    "359120000"
+   ],
+   "page": 39,
+   "quote": "INVEPAR Debêntures Real ago/26 IPCA 6,50% (a) 359.120 - 359.120 650.747",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Debêntures",
+   "counterparty": "debenturistas acionistas",
+   "measure": "balance",
+   "amounts": [
+    "359.120"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "loan_note",
+   "value": "359120000",
+   "decision": {
+    "take": "keep",
+    "by": "owner",
+    "reason": "Debentures held by an owner. The same amount is also in the loan note (recorded: loan_note), so it must not be added to the debt."
+   }
+  },
+  {
+   "fact": [
+    "third_party_guarantee",
+    "balance",
+    null
+   ],
+   "page": 17,
+   "quote": "VIARIO Outorga de garantia Coligada - 139 - 1.671",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Outorga de garantia",
+   "counterparty": "VIARIO",
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance",
+   "value": null,
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "The page prints the income from a guarantee for an associate. It does not print the amount of the guarantee."
+   }
+  }
+ ]
+}

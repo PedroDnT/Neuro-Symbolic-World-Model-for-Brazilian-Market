@@ -1,0 +1,249 @@
+{
+ "reader": "A",
+ "id_doc": 154922,
+ "notes": [
+  "Page 20, lease, maturity schedule, undiscounted, thousand, consolidated 2025: 55.094 (Entre um e dois anos), 15.865 (Entre dois e cinco anos), 2.957 (Acima de cinco anos), quote 'Obrigações com arrendamento 69.708 73.916 55.094 15.865 2.957'; left out because the check refuses it with prior_year_table: it takes '31 de dezembro de 2024' from the text above, but the heading of the table is 'Consolidado 2025'.",
+  "Page 46: the label 'De 1 a 12 meses' is given with from_months 1, as printed; it means the first year from the reference date.",
+  "Page 20: the undiscounted table has no column for the first year, and its 3 columns add up to the total 73.916, so 'Entre um e dois anos' seems to hold the first year too; the label is not reliable.",
+  "Page 20 against page 46: the undiscounted amount above 5 years (2.957) is smaller than the present value above 60 months (8.076), so the 2 schedules do not agree.",
+  "Page 46: the closing balance of the table of movements has no words on its line, so the lease item quotes 'Valor presente dos contratos', which prints the same 69.708.",
+  "Page 56: the R$ 7.462 of financed assets given as collateral for the company's own loans is no guarantee for others and no bank guarantee, so I gave no item.",
+  "Page 39 calls the same R$ 7.462 'uma fiança registrada', but the amount is the book value of the pledged properties.",
+  "Page 42: the related-party table is only of the parent company and shows loans to subsidiaries, so there is no shareholder_loan.",
+  "Page 35: the right to buy 20% more of Reborn is not compulsory, so it is no obligation."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 46,
+   "quote": "Valor presente dos contratos 22.134 17.166 69.708 82.501",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "69.708"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 12,
+   "quote": "a Companhia divulga os valores contabilizados pelo fornecedor \nno contas a pagar, no valor de R$ 21.251 em 31 de dezembro de 2025",
+   "source": "text",
+   "kind": "supplier_finance",
+   "name_as_written": "convênio de cessão de crédito",
+   "counterparty": "banco",
+   "measure": "balance",
+   "amounts": [
+    "21.251"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 56,
+   "quote": "avais e/ou fianças no montante de R$ \n77.734 (R$ 95.271 em 31 de dezembro de 2024), concedidos a bancos em operações de financiamento \na clientes",
+   "source": "text",
+   "kind": "third_party_guarantee",
+   "name_as_written": "avais e/ou fianças",
+   "counterparty": "clientes",
+   "measure": "balance",
+   "amounts": [
+    "77.734"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 56,
+   "quote": "A companhia possuía seguros garantia \nvigentes em 31 de dezembro de 2025 no montante de R$ 217.648",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "seguros garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "217.648"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 46,
+   "quote": "De 1 a 12 meses 5.131 2.978 25.730 26.861",
+   "period_label": "De 1 a 12 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 1,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "25.730"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 46,
+   "quote": "De 13 a 24 meses 2.911 806 24.185 19.045",
+   "period_label": "De 13 a 24 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 24,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "24.185"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 46,
+   "quote": "De 25 a 36 meses 2.402 885 6.353 18.895",
+   "period_label": "De 25 a 36 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 24,
+   "to_months": 36,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "6.353"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 46,
+   "quote": "De 37 a 48 meses 1.846 317 3.578 3.749",
+   "period_label": "De 37 a 48 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 36,
+   "to_months": 48,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "3.578"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 46,
+   "quote": "De 49 a 60 meses 1.768 888 1.786 2.660",
+   "period_label": "De 49 a 60 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 48,
+   "to_months": 60,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "1.786"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 46,
+   "quote": "Acima de 60 meses 8.076 11.292 8.076 11.291",
+   "period_label": "Acima de 60 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "8.076"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ ]
+}

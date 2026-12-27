@@ -1,0 +1,68 @@
+{
+ "reader": "A",
+ "id_doc": 155957,
+ "notes": [
+  "Page 13 (note 15) prints 'Avais concedidos 111.074 656.857 111.074 656.857' (R$ mil, consolidated 656.857), but no page says whose debt is guaranteed; it can be a guarantee inside the group, so I gave no third_party_guarantee item.",
+  "Page 7: the only 'mútuo' (988.546) is between the company and its consolidated subsidiary Fornasa, so it is no shareholder_loan.",
+  "Page 8: the lease in the text is a plant that the subsidiary let to a third party from December 1995 (the company received the rent only until March 2000), so it is no lease liability.",
+  "Page 2: 'reconhecendo o saldo devedor de R$ 10.000 mil' is a labour settlement that would return only if a zoning change fails, so I gave no item."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [],
+ "lease_maturities": []
+}

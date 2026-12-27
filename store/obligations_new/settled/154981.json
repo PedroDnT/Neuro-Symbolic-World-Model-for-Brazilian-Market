@@ -1,0 +1,64 @@
+{
+ "id_doc": 154981,
+ "cd_cvm": 12696,
+ "company": "SANSUY S.A. INDUSTRIA DE PLASTICOS",
+ "reference_date": "2025-12-31",
+ "A_sha256": "ea44c7b2700e3fd549969a0189ab33eb3eb346b2294233a677b318bbcba9f024",
+ "B_sha256": "a67789a5dc1fb9547d85371acd52a06b5598592c225132bfdb4e9fe4b0e0f19c",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "3492000"
+   ],
+   "page": 5,
+   "quote": "Nacional Equipamentos Leasing 1.499 273 3.492 1.601",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Leasing",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "3.492"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais",
+   "recorded": "loan_note",
+   "value": "3492000"
+  },
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "5538000"
+   ],
+   "page": 5,
+   "quote": "Nacional Equipamentos Leasing 3.221 377 5.538 2.494",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Leasing",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "5.538"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais",
+   "recorded": "loan_note",
+   "value": "5538000"
+  }
+ ],
+ "decided": []
+}

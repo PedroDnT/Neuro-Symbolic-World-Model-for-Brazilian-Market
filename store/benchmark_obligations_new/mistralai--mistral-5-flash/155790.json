@@ -1,0 +1,227 @@
+{
+ "id_doc": 155790,
+ "company": "INVESTIMENTOS E PARTICIP. EM INFRA S.A. - INVEPAR",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v2",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "b2afff3b5d83848a8ff57ca18cf3248994a28f14c356725f87566f93ada8572e",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T07:00:34+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "stated_none",
+      "page": 43,
+      "quote": "Em 28 de agosto de 2025, a Concessionária efetuou a liquidação da última parcela do arrendamento Mercantil junto ao Banco Daycoval."
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 2,
+      "quote": "junto ao MUBADALA, no montante de R$ 349.750 mil, por meio da transferência de ações representativas de 60,30% do capital social da LAMSA.",
+      "source": "text",
+      "kind": "share_financing",
+      "name_as_written": "Operação de Dação em Pagamento",
+      "counterparty": "Mubadala Capital IAV Fundo de Investimento em Participações Multiestratégia",
+      "measure": "period_total",
+      "amounts": [
+       "349.750"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "mil",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 17,
+      "quote": "VIARIO Outorga de garantia Coligada - 139 - - 1.671",
+      "source": "table",
+      "kind": "third_party_guarantee",
+      "name_as_written": "Outorga de garantia",
+      "counterparty": "VIARIO",
+      "measure": "balance",
+      "amounts": [],
+      "unit": null,
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     },
+     {
+      "page": 58,
+      "quote": "VIA040 Garantia ao Poder Concedente BRL 443.207 20/03/2025 20/03/2026 Pottencial",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia ao Poder Concedente",
+      "counterparty": "Poder Concedente",
+      "measure": "balance",
+      "amounts": [
+       "443.207"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 58,
+      "quote": "GRU Garantie de obrigações públicas BRL 936.207 04/06/2025 04/06/2026 Junto Seguros",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia de obrigações públicas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "936.207"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00751750956",
+   "cost_basis": "reported",
+   "input_tokens": 54941,
+   "output_tokens": 12410
+  },
+  {
+   "time": "2026-12-27T07:01:46+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "stated_none",
+      "page": 43,
+      "quote": "Em 28 de agosto de 2025, a Concessionária efetuou a liquidação da última parcela do arrendamento Mercantil junto ao Banco Daycoval."
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 58,
+      "quote": "GRU Garantia de obrigações públicas BRL 936.207 04/06/2025 04/06/2026 Junto Seguros",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia de obrigações públicas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "936.207"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00176341176",
+   "cost_basis": "reported",
+   "input_tokens": 55150,
+   "output_tokens": 5011
+  }
+ ]
+}

@@ -1,0 +1,325 @@
+{
+ "reader": "B",
+ "id_doc": 155691,
+ "notes": [
+  "Page 11: the R$84.209 of card receivables advanced is 'realizou antecipações ... no montante de ... em 31 de dezembro de 2025'; I read it as a balance, but it could be the volume of the year.",
+  "Page 11: the sale of card receivables is without recourse, but no page says that they left the balance sheet, so recorded is not_stated.",
+  "Page 30: the R$873 milhões are tax credits from a court decision assigned to a FIDC, not trade receivables; I gave them as a period_total of receivables_sold, and the kind fits badly. The amount is the gross credit; the price received is not printed.",
+  "Pages 20 and 37: the new supplier agreements of the year (1.425.040) stand only in a table of movements and in the table of non-cash transactions, and no sentence gives them, so there is no period_total.",
+  "Page 13: the repurchase programme of devices (42.834) is a contract liability with customers and I left it out.",
+  "Page 18: a second table prints the lease balance under the years 2025 to 'A partir de 2030', 1 year earlier than the first table for the same amounts, and adds projected inflation; I used the first table and left the second out.",
+  "Page 17: the current part 25.241 of the lease liability is the row 'Passivo circulante' of the lease table; the schedule on page 18 holds only the non-current part.",
+  "Page 36, bank_guarantee, balance 85.574 (thousand, off_balance), quote 'Seguro garantia 85.574 103.086 85.574 103.086': left out because the check refuses the unit (unit_unknown), as the page declares thousands in its heading and also '(em reais)' for the profit per share; so the answer bank_guarantee is not_found although the page proves it.",
+  "Page 34: the columns 'Até 2 anos' and 'De 3 a 5 anos' are read as 12 to 24 and 24 to 60 months."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 17,
+   "quote": "Juros incorridos 9.229 10.660 9.229 10.660 \n68.452 88.102 68.452 88.102",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "arrendamento mercantil",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "68.452"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 20,
+   "quote": "Sem custo financeiro 374 240.072",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Fornecedores convênio",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "374"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 11,
+   "quote": "A Companhia realizou antecipações de créditos com as adquirentes de cartões de créditos, sem direito de regresso, no \nmontante deR$84.209 em 31 de dezembro de 2025",
+   "source": "footnote",
+   "kind": "receivables_sold",
+   "name_as_written": "antecipações de créditos",
+   "counterparty": "adquirentes de cartões de créditos",
+   "measure": "balance",
+   "amounts": [
+    "84.209"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "not_stated"
+  },
+  {
+   "page": 30,
+   "quote": "O montante levantado em decorrência da decisão \njudicial foi de R$873 milhões. Em 1º de agosto de 2025, a Companhia formalizou contrato de cessão \ndos direitos creditórios decorrentes dessa decisão judicial a IA Fundo de Investimentos em Direitos \nCreditórios",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "cessão \ndos direitos creditórios",
+   "counterparty": "IA Fundo de Investimentos em Direitos \nCreditórios – Responsabilidade Limitada",
+   "measure": "period_total",
+   "amounts": [
+    "873"
+   ],
+   "unit": "million",
+   "unit_as_written": "milhões",
+   "recorded": "not_stated"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 17,
+   "quote": "Passivo circulante 25.241 25.741 25.241 25.741",
+   "period_label": "circulante",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "25.241"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 18,
+   "quote": "2027 21.606 20.762 21.606 20.762",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "21.606"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 18,
+   "quote": "2028 12.179 10.788 12.179 10.788",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "12.179"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 18,
+   "quote": "2029 6.374 4.081 6.374 4.081",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "6.374"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 18,
+   "quote": "2030 2.801 1.081 2.801 1.081",
+   "period_label": "2030",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": false,
+   "last_year": "2030",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "2.801"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 18,
+   "quote": "2031 251 454 251 454",
+   "period_label": "2031",
+   "period_basis": "calendar",
+   "first_year": "2031",
+   "starts_after_first_year": false,
+   "last_year": "2031",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "251"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 34,
+   "quote": "Arrendamento mercantil 32.551 25.999 24.670 261 83.481",
+   "period_label": "Até 1 ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "32.551"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 34,
+   "quote": "Arrendamento mercantil 32.551 25.999 24.670 261 83.481",
+   "period_label": "Até 2 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 24,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "25.999"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 34,
+   "quote": "Arrendamento mercantil 32.551 25.999 24.670 261 83.481",
+   "period_label": "De 3 a 5 \nanos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 24,
+   "to_months": 60,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "24.670"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 34,
+   "quote": "Arrendamento mercantil 32.551 25.999 24.670 261 83.481",
+   "period_label": "Acima de \n5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "261"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ ]
+}

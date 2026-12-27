@@ -1,0 +1,98 @@
+{
+ "id_doc": 155957,
+ "company": "COBRASMA S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v2",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "109321382bdde255e27c27e57b3983ca57a37054b40f470b5e9c7f68c4cfb4af",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T06:59:55+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 13,
+      "quote": "Avais concedidos 111.074 656.857 111.074 656.857",
+      "source": "table",
+      "kind": "third_party_guarantee",
+      "name_as_written": "Avais concedidos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "656.857"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "EM R$ MIL",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00094835268",
+   "cost_basis": "reported",
+   "input_tokens": 10596,
+   "output_tokens": 1262
+  }
+ ]
+}

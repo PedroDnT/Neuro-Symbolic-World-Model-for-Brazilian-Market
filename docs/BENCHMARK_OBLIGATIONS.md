@@ -156,3 +156,66 @@ What is left:
   3.650. The money is the same, and the score counts it as missed and wrong.
 - **Small amounts** are missed by both: Usiminas 173.473 of supplier finance, Rede D'Or 16.860, and 1 of Marfrig.
 - **Text that is broken on the page** (Assaí, page 39): the quote cannot be proved, so the fact is refused.
+
+## 30 new companies: the honest rate
+
+Run on 2026-12-27. The rule is in `store/obligations_new/README.md`. The companies come from a random draw, and neither the instructions
+nor the check was corrected with them in view. The key was committed (`94670d5`) before the first call. No call failed. The
+calls cost US$ 0.3847, under a cap of US$ 2. The replies are in `store/benchmark_obligations_new/`.
+
+| Model | Score | Questions F1 | Facts F1 | Lease maturities F1 | US$ |
+|---|---|---|---|---|---|
+| **`mistralai/mistral-5-flash`** | **0.795** | 0.880 | 0.802 | 0.705 | 0.2311 |
+| `meta/muse-ember-1.1` | 0.725 | 0.861 | 0.649 | 0.667 | 0.1536 |
+
+**No model is good enough.** The rule asks for 0.800 in each of the 3 numbers, and both fail on the lease maturities. Round 2 gave 0.952
+and 0.938 on the 12 filings that were used for the corrections, so those numbers were indeed too good.
+
+With 95 % intervals (`interval.json`; 118 facts and 137 maturities in the key):
+
+| | Facts, precision | Facts, recall | Maturities, precision | Maturities, recall |
+|---|---|---|---|---|
+| Mistral | 0.798 (0.685 to 0.898) | 0.805 (0.692 to 0.894) | 0.732 (0.604 to 0.895) | 0.679 (0.535 to 0.810) |
+| Muse Ember | 0.682 (0.506 to 0.892) | 0.619 (0.523 to 0.719) | 0.819 (0.654 to 0.947) | 0.562 (0.425 to 0.697) |
+| Given by both | 0.959 (0.894 to 1.000) | 0.602 (0.513 to 0.694) | 0.828 (0.662 to 0.958) | 0.562 (0.425 to 0.697) |
+
+**Only the balances, volumes and terms that both models give reach 0.95**: 71 right and 3 wrong, which is 60 % of the key. The interval
+starts at 0.894, so 30 companies do not prove 0.95. All the rest needs a person.
+
+### Where the points are lost
+
+- **The check refuses right facts.** 38 facts of the key (11 balances and volumes, 27 maturities) are proven by a page and refused by the check, so no model
+  can win them. Without these 38, the facts F1 is 0.841 (Mistral) and 0.682 (Muse Ember), and the maturities F1 is 0.785 and 0.755. This is a
+  diagnosis after the result, not a score. The causes: a 2nd unit on another page, a date of 2024 in the text above a
+  table of 2025, column headings that break over 2 lines, and years of 2 digits ("fev/26").
+- **Parts instead of the sum.** 27 of the 34 wrong facts of Muse Ember are parts that add up to the amount of the key: 20 guarantees of Direcional
+  (1.186.554), 3 of Camil, 2 loans of Vipal and 2 lease lines of Cerradinho.
+- **The current part of the leases.** The row "Circulante" is in the instructions (rule 23), and the models often leave it out.
+- **The form of a period.** "De 13 a 24 meses" (Marcopolo) is right with 13 to 24 and with 12 to 24. The score accepts only the 2nd.
+
+### Wrong amounts that the check lets pass
+
+These matter most, because they look proven:
+
+- **CVC, page 31**: the page prints "Em milhões de Reais" by mistake. Both models copied it, so 5 maturities are 1,000 times too large. Mistral
+  also gives the lease balance as R$ 67.8 billion instead of R$ 67.8 million. **Agreement of 2 models does not find this error.**
+- **TOTVS, page 52**: Mistral gives 46.069 for 2026. It is the amount of the column of 2024.
+- **TOTVS, page 22**: Mistral gives the prices of 3 purchase contracts signed in 2025 (1 of them R$ 3.05 billion) as balances owed. The page
+  gives the price of the contract and no balance.
+
+### Doubts about the key that the run shows
+
+The score stays as it is. These facts of the models can be right, or the key treats 2 like cases differently:
+
+- Rodovias do Brasil, page 24: the text calls the 4 amounts undiscounted, and both models say so. The key has them as carrying, because they
+  add up to the balance. The same doubt is set aside for Dasa.
+- João Fortes: 2.353 of rent receivables that were sold and are in the loan note (both models), and 42.610 of debts that became shares. The key has the like
+  case of PDG (345.293).
+- Lupatech, page 28: 43.258 and 5.488 of debts of the judicial recovery. The key has those of PDG (998.551).
+- Direcional, page 48: 26.006 of "Cessão de recebíveis". Allied, page 20: a volume of 1.425.040 of supplier finance.
+
+### Correction of the report
+
+`together` in `src/obligations/run.py` did not use `set_aside.json`, against the rule. It gave 8 wrong facts and a precision of 0.899 for the
+facts that both models give. With the rule, 5 of these 8 give no point and cost no point. The scores of the models never had this error, and round 2 does
+not change.

@@ -1,0 +1,337 @@
+{
+ "id_doc": 154722,
+ "cd_cvm": 19992,
+ "company": "TOTVS S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "ca2d4dbbff88fbd406a6b0ee81294526ba861e6e4f2047937a1c6615e686b224",
+ "B_sha256": "64cfb1ec4a05137986382f2a0c71e83cd86fec7a641546f241e5e46503b80b06",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "258933000"
+   ],
+   "page": 52,
+   "quote": "Arrendamento mercantil (i) 223.596 98.090 258.933 126.418",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamento mercantil",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "258.933"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "258933000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "187488000"
+   ],
+   "page": 55,
+   "quote": "Total 10.386 177.102 187.488 106.517 237.391 343.908",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "contingente",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "187.488"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "187488000"
+  },
+  {
+   "fact": [
+    "share_repurchase",
+    "balance",
+    "651384000"
+   ],
+   "page": 59,
+   "quote": "exercício findo em 31 de dezembro de 2025, o montante é de R$651.384",
+   "source": "text",
+   "kind": "share_repurchase",
+   "name_as_written": "opção de venda",
+   "counterparty": "B3 S.A. - Brasil, \nBolsa, Balcão",
+   "measure": "balance",
+   "amounts": [
+    "651.384"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "651384000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2026,
+    2026,
+    "42493000"
+   ],
+   "page": 52,
+   "quote": "Passivo circulante 33.840 45.663 42.493 58.133",
+   "period_label": "circulante",
+   "value": "42493000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2027,
+    2027,
+    "49734000"
+   ],
+   "page": 52,
+   "quote": "2027 42.354 9.070 49.734 11.317",
+   "period_label": "2027",
+   "value": "49734000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2028,
+    2028,
+    "40586000"
+   ],
+   "page": 52,
+   "quote": "2028 33.409 2.017 40.586 3.954",
+   "period_label": "2028",
+   "value": "40586000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2029,
+    2029,
+    "38684000"
+   ],
+   "page": 52,
+   "quote": "2029 32.132 1.000 38.684 2.763",
+   "period_label": "2029",
+   "value": "38684000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2030,
+    2030,
+    "27872000"
+   ],
+   "page": 52,
+   "quote": "2030 25.202 - 27.872 4.182",
+   "period_label": "2030",
+   "value": "27872000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2031,
+    null,
+    "59564000"
+   ],
+   "page": 52,
+   "quote": "2031 em diante 56.659 - 59.564",
+   "period_label": "2031 em diante",
+   "value": "59564000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    0,
+    12,
+    "59010000"
+   ],
+   "page": 53,
+   "quote": "Menos de um ano 48.214 49.822 59.010 63.744",
+   "period_label": "Menos de um ano",
+   "value": "59010000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    60,
+    null,
+    "72221000"
+   ],
+   "page": 53,
+   "quote": "Mais de cinco anos 68.847 3.154 72.221 12.714",
+   "period_label": "Mais de cinco anos",
+   "value": "72221000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    0,
+    12,
+    "59010000"
+   ],
+   "page": 31,
+   "quote": "Arrendamentos 59.010 108.665 80.198 72.221",
+   "period_label": "Menos de\r\num ano (i)",
+   "value": "59010000",
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "The page says that the table holds the contracted cash flows."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    12,
+    24,
+    "108665000"
+   ],
+   "page": 31,
+   "quote": "Arrendamentos 59.010 108.665 80.198 72.221",
+   "period_label": "Entre um e\r\ndois anos (i)",
+   "value": "108665000",
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "The page says that the table holds the contracted cash flows."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    24,
+    60,
+    "80198000"
+   ],
+   "page": 31,
+   "quote": "Arrendamentos 59.010 108.665 80.198 72.221",
+   "period_label": "Entre dois e\r\ncinco anos (i)",
+   "value": "80198000",
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "The page says that the table holds the contracted cash flows."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    60,
+    null,
+    "72221000"
+   ],
+   "page": 31,
+   "quote": "Arrendamentos 59.010 108.665 80.198 72.221",
+   "period_label": "Mais de\r\ncinco anos",
+   "value": "72221000",
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "The page says that the table holds the contracted cash flows."
+   }
+  },
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "689000"
+   ],
+   "page": 25,
+   "quote": "Arrendamentos - 689 689",
+   "value": "689000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: it takes a date of 2024 in the text above for the heading of the table."
+   }
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "38153000"
+   ],
+   "page": 25,
+   "quote": "5.403 32.750 38.153",
+   "value": "38153000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: it takes a date of 2024 in the text above for the heading of the table."
+   }
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "71939000"
+   ],
+   "page": 25,
+   "quote": "- 71.939 71.939",
+   "value": "71939000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: it takes a date of 2024 in the text above for the heading of the table."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    12,
+    60,
+    "188863000"
+   ],
+   "page": 53,
+   "quote": "Mais de um ano e menos de cinco anos 161.727 51.651 188.863 60.602",
+   "value": "188863000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: it takes a label with \"mais de\" for a period with no end."
+   }
+  }
+ ]
+}

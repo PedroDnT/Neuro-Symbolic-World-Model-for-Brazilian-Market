@@ -1,0 +1,278 @@
+{
+ "id_doc": 147180,
+ "cd_cvm": 24228,
+ "company": "CAMIL ALIMENTOS S.A.",
+ "reference_date": "2025-02-28",
+ "A_sha256": "46da1620f3e8132561bcde9643d96b429d4f2627625df1d20a84179323615797",
+ "B_sha256": "464068624785d28913f7527f4c3fe2c265ee0daab401ecd44d5c8159567aa9fd",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "275070000"
+   ],
+   "page": 38,
+   "quote": "Passivo de arrendamento 178.854 146.485 275.070 268.260",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "275.070"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "275070000"
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "77894000"
+   ],
+   "page": 39,
+   "quote": "Fornecedores - Convênios 77.894 3.550 77.894 3.707",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Fornecedores - Convênios",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "77.894"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "77894000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "97876000"
+   ],
+   "page": 40,
+   "quote": "Circulante 6.724 11.768 9.269 15.036\nNão Circulante 34.758 48.914 88.607 90.220\n 41.482 60.682 97.876 105.256",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Contas a pagar aquisição de investimentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "97.876"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "97876000"
+  },
+  {
+   "fact": [
+    "third_party_guarantee",
+    "balance",
+    "12711000"
+   ],
+   "page": 45,
+   "quote": "Total garantias 12.711 11.222 Docusign Envelope ID: 57986283-7E9C-4221-9435-741BA246459F",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Total garantias",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "12.711"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance",
+   "value": "12711000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "809354000"
+   ],
+   "page": 68,
+   "quote": "Processos judiciais Processos judiciais diversos 383.313 1.254 809.354 3.224",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Processos judiciais",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "809.354"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance",
+   "value": "809354000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "23562000"
+   ],
+   "page": 68,
+   "quote": "Fiança locatícia Inadimplemento da Companhia relativo a \nlocação de imóveis 23.562 285 23.562 285",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Fiança locatícia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "23.562"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance",
+   "value": "23562000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "15316000"
+   ],
+   "page": 68,
+   "quote": "Seguro Recursal Cobertura a processos trabalhistas 12.470 181 15.316 207",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro Recursal",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "15.316"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance",
+   "value": "15316000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "49017000"
+   ],
+   "page": 39,
+   "quote": "fev/26 25.855 6.084 17.078 49.017",
+   "value": "49017000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: the labels have a year of 2 digits (\"fev/26\")."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    12,
+    24,
+    "88827000"
+   ],
+   "page": 39,
+   "quote": "fev/27 68.333 6.076 14.418 88.827",
+   "value": "88827000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: the labels have a year of 2 digits (\"fev/26\")."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    24,
+    36,
+    "20609000"
+   ],
+   "page": 39,
+   "quote": "fev/28 14.199 145 6.265 20.609",
+   "value": "20609000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: the labels have a year of 2 digits (\"fev/26\")."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    36,
+    48,
+    "16351000"
+   ],
+   "page": 39,
+   "quote": "fev/29 13.929 - 2.422 16.351",
+   "value": "16351000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: the labels have a year of 2 digits (\"fev/26\")."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    48,
+    60,
+    "13340000"
+   ],
+   "page": 39,
+   "quote": "fev/30 13.183 - 157 13.340",
+   "value": "13340000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: the labels have a year of 2 digits (\"fev/26\")."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    60,
+    null,
+    "86926000"
+   ],
+   "page": 39,
+   "quote": "Após Fevereiro/30 86.926 - - 86.926",
+   "value": "86926000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: the labels have a year of 2 digits (\"fev/26\")."
+   }
+  }
+ ]
+}

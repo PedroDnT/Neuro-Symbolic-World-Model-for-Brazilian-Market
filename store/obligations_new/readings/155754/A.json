@@ -1,0 +1,119 @@
+{
+ "reader": "A",
+ "id_doc": 155754,
+ "notes": [
+  "Page 44: the lease liability (3.063) is printed only in the sensitivity table; there is no lease note and no lease maturity schedule in the text.",
+  "Page 23: the total 7.865 holds 1.145 of purchase price and 6.720 of a confissão de dívida that comes from the purchase of Noverde; the printed total was given.",
+  "Pages 21 and 22: the balances with Dotz Marketing S.A. (745 and 12.787, 'Service agreement' 13.532 on page 44) come from a services contract, so they were not given as shareholder_loan or other.",
+  "Page 48: the advance from Elo Serviços (R$ 11.092) that the company must give back is a subsequent event, so it was left out.",
+  "Page 39: the repurchase of the LoyaltyOne shares was settled in the period, so it is no open share_repurchase.",
+  "Page 35: the share buyback programme is voluntary, so it is no share_repurchase.",
+  "Page 21: 'Não houve garantias prestadas ou recebidas em relação a quaisquer contas a receber' covers only related-party receivables, so it was not used as stated_none for third_party_guarantee.",
+  "Page 31: the aval of the partners for the loans is no bank or insurer guarantee, so it was left out.",
+  "Pages 23 and 29: the FIDC is consolidated and no sale of receivables to outsiders is printed, so receivables_sold is not_found."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 44,
+   "quote": "Passivo de arrendamento Wacc 3.063 479 570 685",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "3.063"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "(Em milhares de reais, exceto quando de outra forma mencionado)",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 29,
+   "quote": "Risco Sacado (c) - - 2.836 1.636",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Risco Sacado",
+   "counterparty": "Banco do Brasil",
+   "measure": "balance",
+   "amounts": [
+    "2.836"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "(Em milhares de reais, exceto quando de outra forma mencionado)",
+   "recorded": "loan_note"
+  },
+  {
+   "page": 23,
+   "quote": "Total 1.145 5.458 7.865 21.422",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Contas a pagar por aquisições",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "7.865"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "(Em milhares de reais, exceto quando de outra forma mencionado)",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": []
+}

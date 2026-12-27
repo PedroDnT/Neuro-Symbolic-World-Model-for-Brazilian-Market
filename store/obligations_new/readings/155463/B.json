@@ -1,0 +1,182 @@
+{
+ "reader": "B",
+ "id_doc": 155463,
+ "notes": [
+  "p59: the filing has no note about the lease liability, so I took the balance 5.784 from the column 'Saldo em 31/12/2025' of the liquidity table; pages 55, 61 and 63 print the same balance.",
+  "p55: the check refused the lease balance 5.784 (quote 'Arrendamentos 2 5.784 5.784 15.354 15.354') with unit_unknown, because the page also prints 'em Reais' for the result per share; I used page 59 for the same amount.",
+  "p59: the lease payments with future interest add to 3.614, which is less than the balance 5.784; I copied them as undiscounted because the text of the table says that they include interest.",
+  "p59: the column '>2030' prints a dash for the leases, so it is no maturity.",
+  "p49: the total 238.286 holds the sellers notes 235.320, the escrow part 4.346 and the present value adjustment (1.380); the instalments of the Ipnet purchase on pages 3 and 4 (35.722) are inside it, as page 63 shows, so I gave only the total.",
+  "p42: 'Aquisições de ativos' 3.308 is for customer portfolios and other assets, not for businesses, so it is not an acquisition_payable.",
+  "p42: 'Acordos a pagar' 5.874 has no explanation in the notes, so I left it out.",
+  "p43: a footnote of the loan table says that the CCB of R$50.000 has 'avais e SBLC'; it only names the guarantee of a loan and prints no amount for it, so I gave no bank_guarantee.",
+  "p62: 'Mútuo com partes relacionadas' 3.588 is only in the parent company and is inside the group, so it is no shareholder_loan.",
+  "p32: receivables of 62.015 are pledged for loans and debentures and are not sold, so receivables_sold is not_found."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 59,
+   "quote": "Arrendamentos 5.784 2.738 577 236 63 - 3.614",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "5.784"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 49,
+   "quote": "Total 100 100 238.286 251.008",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Obrigação com aquisição de controladas",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "238.286"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 59,
+   "quote": "Arrendamentos 5.784 2.738 577 236 63 - 3.614",
+   "period_label": "2026",
+   "period_basis": "calendar",
+   "first_year": "2026",
+   "starts_after_first_year": false,
+   "last_year": "2026",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "2.738"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 59,
+   "quote": "Arrendamentos 5.784 2.738 577 236 63 - 3.614",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "577"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 59,
+   "quote": "Arrendamentos 5.784 2.738 577 236 63 - 3.614",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "236"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 59,
+   "quote": "Arrendamentos 5.784 2.738 577 236 63 - 3.614",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "63"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ ]
+}

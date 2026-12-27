@@ -1,0 +1,148 @@
+{
+ "reader": "B",
+ "id_doc": 155843,
+ "notes": [
+  "Page 25, lease: the head office is the only lease under IFRS 16, but no page prints the liability, so the answer is not_found.",
+  "Page 26, third_party_guarantee: the R$ 118.641 of avais e garantias are for loans of sociedades investidas and equal the guaranteed part of the consolidated debt on page 5, so they are read as guarantees inside the group and left out; a part for associates cannot be excluded.",
+  "Page 3 and 46: the R$ 83.632 that will be settled in shares (share_financing) are a part of the R$ 998.551 owed to the creditors of the recovery plan (other), so the 2 items must not be added.",
+  "Page 46, other: the obligations of the recovery plan mix restructured bank debt with labour and supplier claims; they stand in note 15, outside the loan notes, and 998.551 is after the fair value adjustment (3.456.083 before it, page 3).",
+  "Page 44, share_financing: the R$ 345.293 of credits turned into shares mix claims of the plan with other debt, and the page does not split them; the increase of R$ 16.058 is left out because it settled only debt of the loan notes.",
+  "Page 27, other: the current accounts with partners in the projects could be shareholder_loan, but page 28 says that there are no operations with the sócios of the company or of its investees.",
+  "Page 46 and 48, receivables_sold: the coobrigação of 37.162 is a line of its own, but page 48 adds it to the CCBs and the loans line of page 46 (381.911) also seems to hold it, so recorded can be disputed.",
+  "Page 35, obrigações por aquisição de imóveis (7.413 on page 46) is for land and is left out."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "stated_none",
+   "page": 28,
+   "quote": "Em 31 de dezembro de 2025, a Companhia não possui operações realizadas com administradores e sócios da \nCompanhia, ou de suas investidas."
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 46,
+   "quote": "Coobrigação na cessão de recebíveis 27.065 - 37.162 6.963",
+   "source": "table",
+   "kind": "receivables_sold",
+   "name_as_written": "Coobrigação na cessão de recebíveis",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "37.162"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 3,
+   "quote": "R$ 83.632 serão quitados através da \nentrega de ações da Companhia",
+   "source": "text",
+   "kind": "share_financing",
+   "name_as_written": "dívida concursal",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "83.632"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 44,
+   "quote": "homologou o aumento de capital aprovado em 07 de agosto de 2025, no montante de R$ \n345.293, mediante emissão privada de 627.806.311 ações ordinárias, ao preço de R$ 0,55 por ação, \nintegralizado por capitalização de créditos concursais e extraconcursais",
+   "source": "text",
+   "kind": "share_financing",
+   "name_as_written": "capitalização de créditos concursais e extraconcursais",
+   "counterparty": null,
+   "measure": "period_total",
+   "amounts": [
+    "345.293"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 46,
+   "quote": "Obrigações com credores do plano de \nrecuperação judicial 15 998.551 1.170.537 998.551 1.170.537",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Obrigações com credores do plano de \nrecuperação judicial",
+   "counterparty": "credores do plano de \nrecuperação judicial",
+   "measure": "balance",
+   "amounts": [
+    "998.551"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 27,
+   "quote": "Total: 701.710 681.184 17.461 16.583",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Contas correntes com parceiros nos empreendimentos",
+   "counterparty": "parceiros nos empreendimentos",
+   "measure": "balance",
+   "amounts": [
+    "17.461"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": []
+}
