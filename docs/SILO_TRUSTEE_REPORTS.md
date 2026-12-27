@@ -29,10 +29,10 @@ Each step has a test that can stop the plan. Do them in this order.
 
 ### 1. Does the CVM document server answer?
 
-The server refused downloads in our earlier work, and our 74 files came from the sites of the issuers. SILO-BZ has a downloader for this server (`src/fetchers/rad_fetcher.py`), made for the debenture deeds. Its log shows no run of the deed reader in the 120 days before 2026-12-27.
+The server answers a few requests and then blocks. In 9 attempts here, 4 reports arrived, 2 answers were not a PDF and 3 were refused (HTTP 403). The other 70 of our 74 files came from the sites of the issuers. SILO-BZ has a downloader for this server (`src/fetchers/rad_fetcher.py`), made for the debenture deeds. Its log shows no run of the deed reader in the 120 days before 2026-12-27.
 
-- Do: the owner starts the deed reader that exists, with the 2 protocols of item 28 and `dry_run=true`. It needs no new code. It makes a small paid model call.
-- Go on if: both PDFs arrive.
+- Do: the owner starts the deed reader that exists, with the 2 protocols of item 28 and `dry_run=true`. It needs no new code. It makes a small paid model call. If both PDFs arrive, start it again with `limit=20`.
+- Go on if: all 20 filings arrive with no block. 2 filings alone prove nothing, because the block came after a few.
 - **Stop if: the server refuses. Do not work around it.** The other path is the site of each issuer, which is a new and larger plan.
 
 ### 2. Does the reader work on the text that SILO-BZ extracts?
