@@ -216,8 +216,8 @@ def test_the_store_takes_the_files_and_keeps_the_evidence_of_2_versions(tmp_path
 
 
 def test_a_code_that_the_store_refuses_is_written_and_counted(tmp_path, capsys):
-    rows = one(tmp_path, "vortx", fixture("vortx").replace("EXMP12", "NC000000001"))
-    assert rows["instrument"][0]["asset_code"] == "NC000000001"
+    rows = one(tmp_path, "vortx", fixture("vortx").replace("EXMP12", "NC0000000001"))
+    assert rows["instrument"][0]["asset_code"] == "NC0000000001"
     assert "instrument: 3, 2 that the store refuses for the asset code" in capsys.readouterr().out
 
 
