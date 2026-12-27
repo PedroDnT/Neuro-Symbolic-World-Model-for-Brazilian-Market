@@ -1,0 +1,217 @@
+{
+ "id_doc": 154718,
+ "cd_cvm": 25372,
+ "company": "SENDAS DISTRIBUIDORA S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "49ef77c5f85d1b4993097bc6f88e58cd3e7976644d8100d2614ea32b61e3fc5a",
+ "B_sha256": "b7a489e2c84e625c90cda1a3fafdf84b566ee2ac71f1878252fd75ba6e3bcf59",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "found",
+  "receivables_sold": "found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "10478000000"
+   ],
+   "page": 25,
+   "quote": "Os contratos de arrendamento mercantil totalizaram R$10.478 em 31 de dezembro de 2025",
+   "source": "text",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "10.478"
+   ],
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais",
+   "recorded": "other_liability",
+   "value": "10478000000"
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "990000000"
+   ],
+   "page": 27,
+   "quote": "Em 31 de dezembro de 2025, o saldo a pagar relacionado a estas operações é de R$990",
+   "source": "text",
+   "kind": "supplier_finance",
+   "name_as_written": "Fornecedores - Convênios",
+   "counterparty": "instituições financeiras",
+   "measure": "balance",
+   "amounts": [
+    "990"
+   ],
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais",
+   "recorded": "other_liability",
+   "value": "990000000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "balance",
+    "1349000000"
+   ],
+   "page": 13,
+   "quote": "Em 31 de dezembro de 2025, o montante\ncorrespondente a essas operações é de R$1.349, líquido dos custos de antecipação",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "cessão, sem direito de regresso, de parte de suas contas a receber",
+   "counterparty": "administradoras",
+   "measure": "balance",
+   "amounts": [
+    "1.349"
+   ],
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais",
+   "recorded": "off_balance",
+   "value": "1349000000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "balance",
+    "389000000"
+   ],
+   "page": 27,
+   "quote": "Em 31 de dezembro de 2025, o montante de recebíveis dos acordos a\nvencer correspondente a essas operações é de R$389",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "cessão, sem direito de regresso, de parte de seus acordos comerciais",
+   "counterparty": "instituições financeiras",
+   "measure": "balance",
+   "amounts": [
+    "389"
+   ],
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais",
+   "recorded": "off_balance",
+   "value": "389000000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    0,
+    12,
+    "1674000000"
+   ],
+   "page": 26,
+   "quote": "1.674 1.571 1.574 1.541 1.479 \r\n16.354",
+   "period_label": "Em 1 ano",
+   "value": "1674000000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    12,
+    24,
+    "1571000000"
+   ],
+   "page": 26,
+   "quote": "1.674 1.571 1.574 1.541 1.479 \r\n16.354",
+   "period_label": "De 1 a 2 anos",
+   "value": "1571000000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    24,
+    36,
+    "1574000000"
+   ],
+   "page": 26,
+   "quote": "1.674 1.571 1.574 1.541 1.479 \r\n16.354",
+   "period_label": "De 2 a 3 anos",
+   "value": "1574000000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    36,
+    48,
+    "1541000000"
+   ],
+   "page": 26,
+   "quote": "1.674 1.571 1.574 1.541 1.479 \r\n16.354",
+   "period_label": "De 3 a 4 anos",
+   "value": "1541000000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    48,
+    60,
+    "1479000000"
+   ],
+   "page": 26,
+   "quote": "1.674 1.571 1.574 1.541 1.479 \r\n16.354",
+   "period_label": "De 4 a 5 anos",
+   "value": "1479000000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    60,
+    null,
+    "16354000000"
+   ],
+   "page": 26,
+   "quote": "1.674 1.571 1.574 1.541 1.479 \r\n16.354",
+   "period_label": "Mais de 5 anos",
+   "value": "16354000000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "2166000000"
+   ],
+   "page": 39,
+   "quote": "31/12/2025\n 475\n 2.166\nO custo das garantias em 31 de dezembro de 2025 é aproximadamente 0,15% ao ano do valor das causas",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "fianças bancárias e seguros garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "2.166"
+   ],
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais",
+   "recorded": "off_balance",
+   "value": "2166000000",
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "The picture of page 39 shows 2.166 in the column 31/12/2025 and 1.874 in the column 31/12/2024. The text layer mixes the columns."
+   }
+  }
+ ]
+}

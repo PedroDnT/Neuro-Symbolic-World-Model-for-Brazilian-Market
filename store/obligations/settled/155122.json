@@ -1,0 +1,190 @@
+{
+ "id_doc": 155122,
+ "cd_cvm": 9512,
+ "company": "PETROLEO BRASILEIRO S.A. PETROBRAS",
+ "reference_date": "2025-12-31",
+ "A_sha256": "3cadc995b8665cd0d7d7177bc72144c2a3e2c15c92944379fdc262a16d869690",
+ "B_sha256": "5ecd42c1c68b8fcc6d9d7754875f859891311b481eda06b9d9b6782769adb05a",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "238536000000"
+   ],
+   "page": 96,
+   "quote": "Saldo em 31 de dezembro de 2025 36.567 201.969 238.536",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "238.536"
+   ],
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais",
+   "recorded": "other_liability",
+   "value": "238536000000"
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "733000000"
+   ],
+   "page": 39,
+   "quote": "Em 31 de dezembro de 2025, o saldo antecipado pelos fornecedores, no escopo do programa, é de R$ 733",
+   "source": "text",
+   "kind": "supplier_finance",
+   "name_as_written": "Risco sacado",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "733"
+   ],
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais",
+   "recorded": "other_liability",
+   "value": "733000000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "866000000"
+   ],
+   "page": 69,
+   "quote": "Obrigações oriundas de aquisição de participação societária (j) 866 806 866 806",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Obrigações oriundas de aquisição de participação societária",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "866"
+   ],
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais",
+   "recorded": "other_liability",
+   "value": "866000000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "285000000"
+   ],
+   "page": 82,
+   "quote": "e R$ 285 (R$ 71 em 31 de dezembro de 2024) referem-se a garantias bancárias",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "garantias bancárias",
+   "counterparty": "ANP",
+   "measure": "balance",
+   "amounts": [
+    "285"
+   ],
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais",
+   "recorded": "off_balance",
+   "value": "285000000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2026,
+    2026,
+    "57044000000"
+   ],
+   "page": 97,
+   "quote": "2025 57.044 43.985 31.209 22.051 18.253 183.189 355.731 3.099",
+   "period_label": "2026",
+   "value": "57044000000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2027,
+    2027,
+    "43985000000"
+   ],
+   "page": 97,
+   "quote": "2025 57.044 43.985 31.209 22.051 18.253 183.189 355.731 3.099",
+   "period_label": "2027",
+   "value": "43985000000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2028,
+    2028,
+    "31209000000"
+   ],
+   "page": 97,
+   "quote": "2025 57.044 43.985 31.209 22.051 18.253 183.189 355.731 3.099",
+   "period_label": "2028",
+   "value": "31209000000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2029,
+    2029,
+    "22051000000"
+   ],
+   "page": 97,
+   "quote": "2025 57.044 43.985 31.209 22.051 18.253 183.189 355.731 3.099",
+   "period_label": "2029",
+   "value": "22051000000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2030,
+    2030,
+    "18253000000"
+   ],
+   "page": 97,
+   "quote": "2025 57.044 43.985 31.209 22.051 18.253 183.189 355.731 3.099",
+   "period_label": "2030",
+   "value": "18253000000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2031,
+    null,
+    "183189000000"
+   ],
+   "page": 97,
+   "quote": "2025 57.044 43.985 31.209 22.051 18.253 183.189 355.731 3.099",
+   "period_label": "2031\r\nem diante",
+   "value": "183189000000"
+  }
+ ],
+ "decided": []
+}

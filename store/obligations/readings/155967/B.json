@@ -1,0 +1,278 @@
+{
+ "reader": "B",
+ "id_doc": 155967,
+ "notes": [
+  "Page 33: the lease total 12.711.063 stands on a line with no label and contains Arrendamentos (12.532.206) and Arrendamentos – Notes (178.857); page 63 prints the same total with the label.",
+  "Page 37: the lease schedule is printed in 2 tables, leases and lease notes, so there are 2 items Após 2029.",
+  "Page 63: the liquidity table repeats the same lease payments in other periods (3.601.304, 13.622.961 and 5.958.277), so it is left out and the note about leases is used.",
+  "Page 12: the page says sem direito de regresso but not that the receivables left the balance sheet, so recorded is not_stated.",
+  "Page 47: the guarantee for the rent of executives has no amount and is called not significant, so found for third_party_guarantee is weak.",
+  "Page 65: the bank guarantee is letters of credit in use; the Fianças bancárias line is a dash in 2025, and the total line also prints 50.816.",
+  "Page 39: Fornecedores – Notes are notes issued to suppliers and stand inside suppliers, so the choice between kind other and no item is a doubt.",
+  "Page 49: Obrigações decorrente dos arrendamentos (802.882, other liabilities) is not explained and is outside the lease note, so it is not an item.",
+  "Page 38: the convertible debentures (397.366) have their own note outside the loan note and were converted in January 2026, so they are share_financing; the conversion right (6.448) is a derivative and not an item.",
+  "Page 64: Acordos de financiamento de fornecedores appears only in the 2024 table, and no page speaks of a balance in 2025, so supplier_finance is not_found and not stated_none."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 33,
+   "quote": "- 2.683.165 12.711.063 21.378.847",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "ARRENDAMENTOS",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "12.711.063"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 12,
+   "quote": "a Companhia antecipou o recebimento de R$9.980.348 (R$11.398.429 em 31 de dezembro de 2024) de contas a receber de administradoras de cartão de crédito, sem direito de regresso",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "antecipou o recebimento",
+   "counterparty": null,
+   "measure": "period_total",
+   "amounts": [
+    "9.980.348"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "not_stated"
+  },
+  {
+   "page": 38,
+   "quote": "Debêntures 12,3% 12,3% out/28 1.182.368 84.884 (1.006.544) (351.581) (188.780) 405.207 22.097 249.715 397.366",
+   "source": "table",
+   "kind": "share_financing",
+   "name_as_written": "INSTRUMENTOS DE DÍVIDA CONVERSÍVEIS",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "397.366"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 47,
+   "quote": "A Companhia concedeu garantias em aluguel de imóveis para alguns de seus executivos e o total envolvido não é significativo.",
+   "source": "text",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Garantias e avais",
+   "counterparty": "alguns de seus executivos",
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance"
+  },
+  {
+   "page": 65,
+   "quote": "Depósitos em garantia, reservas para manutenção e outros 50.816 9.235 2.379.135 384.209",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Cartas de crédito",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "50.816"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 39,
+   "quote": "Fornecedores – Notes - - 494.293 511.389",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Fornecedores – Notes",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "494.293"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 37,
+   "quote": "2026 3.601.304 3.935.627",
+   "period_label": "2026",
+   "period_basis": "calendar",
+   "first_year": "2026",
+   "starts_after_first_year": false,
+   "last_year": "2026",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "3.601.304"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 37,
+   "quote": "2027 2.971.572 3.473.086",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "2.971.572"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 37,
+   "quote": "2028 2.767.084 3.095.203",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "2.767.084"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 37,
+   "quote": "2029 2.562.476 2.797.924",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "2.562.476"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 37,
+   "quote": "Após 2029 10.781.388 10.562.642",
+   "period_label": "Após 2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": true,
+   "last_year": null,
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "10.781.388"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 37,
+   "quote": "Após 2029 498.718 1.838.076",
+   "period_label": "Após 2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": true,
+   "last_year": null,
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "498.718"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ ]
+}

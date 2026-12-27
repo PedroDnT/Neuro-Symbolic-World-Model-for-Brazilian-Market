@@ -1,0 +1,320 @@
+{
+ "id_doc": 155203,
+ "cd_cvm": 19836,
+ "company": "COSAN S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "a70d5b62d0228704b760e0ea857babd4201196fbd34bc995b01fd7a2bad2d40b",
+ "B_sha256": "794a5891fa29cdf4318b8ff9970ebcb55858935e7fd488da47893614092c152b",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "found",
+  "share_financing": "found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "6412800000"
+   ],
+   "page": 44,
+   "quote": "Saldo em 31 de dezembro de 2025 18.145 6.412.800",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "6.412.800"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability",
+   "value": "6412800000"
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "1096884000"
+   ],
+   "page": 2,
+   "quote": "Outros passivos financeiros 5 — — 1.096.884 770.103",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Outros passivos financeiros",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.096.884"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability",
+   "value": "1096884000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "195057000"
+   ],
+   "page": 31,
+   "quote": "Contraprestação a pagar — — (195.057) (246.256)",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Contraprestação a pagar",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "(195.057)"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability",
+   "value": "195057000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "11854000"
+   ],
+   "page": 61,
+   "quote": "Outras contas a pagar (ii) (11.854) (12.362) — — (11.854) — — (12.362)",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Outras contas a pagar",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "(11.854)"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability",
+   "value": "11854000"
+  },
+  {
+   "fact": [
+    "share_financing",
+    "balance",
+    "2804606000"
+   ],
+   "page": 15,
+   "quote": "o saldo final em 31 de dezembro de 2025 era de R$ 2.804.606.",
+   "source": "text",
+   "kind": "share_financing",
+   "name_as_written": "TRS",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "2.804.606"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability",
+   "value": "2804606000"
+  },
+  {
+   "fact": [
+    "share_financing",
+    "period_total",
+    "2792853000"
+   ],
+   "page": 15,
+   "quote": "O valor total da captação, líquido dos custos envolvidos, foi de R$ 2.792.853.",
+   "source": "text",
+   "kind": "share_financing",
+   "name_as_written": "TRS",
+   "counterparty": null,
+   "measure": "period_total",
+   "amounts": [
+    "2.792.853"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability",
+   "value": "2792853000"
+  },
+  {
+   "fact": [
+    "share_repurchase",
+    "balance",
+    "3844648000"
+   ],
+   "page": 69,
+   "quote": "Saldo em 31 de dezembro de 2025 (Nota explicativa 2.1.10) 3.844.648",
+   "source": "table",
+   "kind": "share_repurchase",
+   "name_as_written": "Obrigação de recompra de ações de controlada",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "3.844.648"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability",
+   "value": "3844648000"
+  },
+  {
+   "fact": [
+    "share_repurchase",
+    "balance",
+    "2488636000"
+   ],
+   "page": 66,
+   "quote": "Em 31 de dezembro de 2025, o preço de exercício dessa opção é R$ 2.488.636.",
+   "source": "text",
+   "kind": "share_repurchase",
+   "name_as_written": "Opção de venda contingente",
+   "counterparty": "Itaú",
+   "measure": "balance",
+   "amounts": [
+    "2.488.636"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance",
+   "value": "2488636000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "2563286000"
+   ],
+   "page": 41,
+   "quote": "Em 31 de dezembro de 2025, o saldo das fianças bancárias contratadas foi de R$ 2.563.286 (R$ 2.655.231 em 31 de dezembro de 2024).",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "fianças bancárias",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "2.563.286"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance",
+   "value": "2563286000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    0,
+    12,
+    "1099642000"
+   ],
+   "page": 68,
+   "quote": "Passivos de arrendamento (1.099.642) (1.078.819) (1.292.243) (20.529.560) (24.000.264) (20.948.336)",
+   "period_label": "Até 1 ano",
+   "value": "1099642000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    12,
+    24,
+    "1078819000"
+   ],
+   "page": 68,
+   "quote": "Passivos de arrendamento (1.099.642) (1.078.819) (1.292.243) (20.529.560) (24.000.264) (20.948.336)",
+   "period_label": "De 1 a 2 anos",
+   "value": "1078819000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    24,
+    60,
+    "1292243000"
+   ],
+   "page": 68,
+   "quote": "Passivos de arrendamento (1.099.642) (1.078.819) (1.292.243) (20.529.560) (24.000.264) (20.948.336)",
+   "period_label": "De 2 a 5 anos",
+   "value": "1292243000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    60,
+    null,
+    "20529560000"
+   ],
+   "page": 68,
+   "quote": "Passivos de arrendamento (1.099.642) (1.078.819) (1.292.243) (20.529.560) (24.000.264) (20.948.336)",
+   "period_label": "Acima de 5 \r\nanos",
+   "value": "20529560000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "84105000"
+   ],
+   "page": 32,
+   "quote": "fornecedores junto a instituições financeiras foi de R$ 84.105",
+   "source": "text",
+   "kind": "supplier_finance",
+   "name_as_written": "antecipações de recebíveis de fornecedores",
+   "counterparty": "instituições financeiras",
+   "measure": "balance",
+   "amounts": [
+    "84.105"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability",
+   "value": "84105000",
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "Page 32 states the balance at 31/12/2025. Reader A saw it and could not cite it."
+   }
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "96120000"
+   ],
+   "page": 87,
+   "quote": "o saldo de R$96.120 será liquidado em duas parcelas, nos primeiro e segundo aniversários da aquisição",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "saldo",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "96.120"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "not_stated",
+   "value": "96120000",
+   "decision": {
+    "take": "keep",
+    "by": "owner",
+    "reason": "The 2 instalments were open at 31/12/2025. The amount is the one of the purchase on 02/01/2025, the second instalment can change, and the balance at 31/12/2025 is not printed."
+   }
+  }
+ ]
+}

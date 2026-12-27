@@ -1,0 +1,209 @@
+{
+ "id_doc": 154757,
+ "cd_cvm": 14320,
+ "company": "USINAS SIDERURGICAS DE MINAS GERAIS S.A. USIMINAS",
+ "reference_date": "2025-12-31",
+ "A_sha256": "af39152351b4a681f9633d91e82ba31df103833eaa4fa123930dd91cf0596f0c",
+ "B_sha256": "e86e5afa219cde0681446d0af188f9af7ba2f91e2cd0219994130ad6a4128e41",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "104456000"
+   ],
+   "page": 72,
+   "quote": "Em 31 de dezembro de 2025 19.646 104.456",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivos de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "104.456"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "104456000"
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "570111000"
+   ],
+   "page": 66,
+   "quote": "570.111 864.103",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Títulos a pagar – forfaiting",
+   "counterparty": "bancos",
+   "measure": "balance",
+   "amounts": [
+    "570.111"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "570111000"
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "173473000"
+   ],
+   "page": 66,
+   "quote": "alguns fornecedores da Companhia contrataram, por \nsua iniciativa, operações de forfaiting e cessão de crédito (risco sacado) junto aos \nbancos, cujo montante foi de R$173.473",
+   "source": "text",
+   "kind": "supplier_finance",
+   "name_as_written": "operações de forfaiting e cessão de crédito (risco sacado)",
+   "counterparty": "bancos",
+   "measure": "balance",
+   "amounts": [
+    "173.473"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "173473000",
+   "differs": {
+    "recorded": [
+     "not_stated",
+     "other_liability"
+    ]
+   },
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "Page 66: the operations did not change the balances, so the amount stays in suppliers.",
+    "recorded": "other_liability"
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    0,
+    12,
+    "33264000"
+   ],
+   "page": 73,
+   "quote": "arrendamentos (i) 33.264 22.368 37.679 106.765 200.076",
+   "period_label": "Menos de 1 ano",
+   "value": "33264000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    12,
+    24,
+    "22368000"
+   ],
+   "page": 73,
+   "quote": "arrendamentos (i) 33.264 22.368 37.679 106.765 200.076",
+   "period_label": "Entre 1 e 2 anos",
+   "value": "22368000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    24,
+    60,
+    "37679000"
+   ],
+   "page": 73,
+   "quote": "arrendamentos (i) 33.264 22.368 37.679 106.765 200.076",
+   "period_label": "Entre 2 e 5 anos",
+   "value": "37679000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    60,
+    null,
+    "106765000"
+   ],
+   "page": 73,
+   "quote": "arrendamentos (i) 33.264 22.368 37.679 106.765 200.076",
+   "period_label": "Acima de 5 anos",
+   "value": "106765000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "22798000"
+   ],
+   "page": 73,
+   "quote": "22.798 13.920 16.300 51.438 104.456",
+   "period_label": "Menos de 1 ano",
+   "value": "22798000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    12,
+    24,
+    "13920000"
+   ],
+   "page": 73,
+   "quote": "22.798 13.920 16.300 51.438 104.456",
+   "period_label": "Entre 1 e 2 anos",
+   "value": "13920000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    24,
+    60,
+    "16300000"
+   ],
+   "page": 73,
+   "quote": "22.798 13.920 16.300 51.438 104.456",
+   "period_label": "Entre 2 e 5 anos",
+   "value": "16300000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    60,
+    null,
+    "51438000"
+   ],
+   "page": 73,
+   "quote": "22.798 13.920 16.300 51.438 104.456",
+   "period_label": "Acima de 5 anos",
+   "value": "51438000"
+  }
+ ],
+ "decided": []
+}

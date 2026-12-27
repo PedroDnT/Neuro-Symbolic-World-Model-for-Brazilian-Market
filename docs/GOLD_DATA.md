@@ -21,6 +21,8 @@ go to SILO.
 | `store/gold/readings/<cd_cvm>/A.json`, `B.json` | 25 companies x 2 readers | Debt lines, maturity buckets and covenants of the DFP 2025 notes, with quote and page | Reader A read the text layer and reader B the page images, without seeing each other. They agree on 98 % of the items. Open cases are in `disagreements.json`; the changes made after the readings are in `CHANGES.md` |
 | `store/gold/settled/<cd_cvm>.json`, `set_aside.json`, `picture_facts.json` | 25 companies: 1,121 gold items, 56 set aside, 28 picture facts | The answer key of the extraction benchmark: 731 debt lines, 290 maturity buckets and 100 covenants, each with quote, page and decision | 1,112 items are agreed by the 2 readers and 9 follow a decision of `decisions.json`. `python -m src.benchmark.check_gold store/gold` finds every quote in the text layer and rebuilds the files from the readings |
 | `store/gold/omitted/<reader>_<cd_cvm>.json` | 25 companies x 2 readers | What a reader left out on purpose, with the reason | Same readers |
+| `store/obligations/readings/<id_doc>/A.json`, `B.json` | 12 filings x 2 readers | What 11 companies owe outside the loan note (leases, supplier finance, receivables sold, guarantees and others), with quote and page | 2 independent model readings of the same text layer |
+| `store/obligations/settled/<id_doc>.json` | 12 filings: 154 facts and 2 other accepted answers | The answer key of the obligations, with 1 answer for each of 9 fixed questions | 142 facts are in both readings and 14 follow `decisions.json` (the page or the owner). `store/obligations/README.md` lists the limits |
 
 ## What is not here
 
