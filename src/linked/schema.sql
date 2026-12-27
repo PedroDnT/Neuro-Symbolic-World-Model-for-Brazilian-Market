@@ -106,7 +106,7 @@ CREATE TABLE IF NOT EXISTS instrument (
     reader_version TEXT NOT NULL,
     CONSTRAINT uq_instrument UNIQUE (asset_code),
     CONSTRAINT fk_instrument_issuer FOREIGN KEY (issuer_cnpj) REFERENCES company (cnpj),
-    CONSTRAINT ck_instrument_asset_code CHECK (asset_code ~ '^[A-Z0-9]{4,10}$'),
+    CONSTRAINT ck_instrument_asset_code CHECK (asset_code ~ '^([A-Z0-9]{4,10}|[A-Z][A-Z0-9]{10})$'),
     CONSTRAINT ck_instrument_isin CHECK (isin ~ '^[A-Z]{2}[A-Z0-9]{9}[0-9]$'),
     CONSTRAINT fk_instrument_document FOREIGN KEY (source, source_id, version)
         REFERENCES document (source, source_id, version),

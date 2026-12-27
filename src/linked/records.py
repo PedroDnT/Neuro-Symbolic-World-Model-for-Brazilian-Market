@@ -110,7 +110,8 @@ Text = Annotated[AnyText, AfterValidator(_no_cpf)]
 Name = Annotated[Text, Field(max_length=200)]
 Short = Annotated[Text, Field(max_length=60)]
 Quote = Annotated[Text, Field(max_length=QUOTE_LIMIT)]
-AssetCode = Annotated[str, Field(pattern=r"^[A-Z0-9]{4,10}$")]
+# A commercial note has a code of 11 characters. It starts with a letter, because 11 digits can be a CPF.
+AssetCode = Annotated[str, Field(pattern=r"^([A-Z0-9]{4,10}|[A-Z][A-Z0-9]{10})$")]
 Sha256 = Annotated[str, Field(pattern=r"^[0-9a-f]{64}$")]
 SourceName = Annotated[str, Field(pattern=r"^[a-z0-9_]+$")]
 Metric = Literal[
