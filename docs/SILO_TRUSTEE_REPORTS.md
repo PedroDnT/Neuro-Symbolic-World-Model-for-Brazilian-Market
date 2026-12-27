@@ -35,13 +35,28 @@ The server answers a few requests and then blocks. In 9 attempts here, 4 reports
 - Go on if: all 20 filings arrive with no block. 2 filings alone prove nothing, because the block came after a few.
 - **Stop if: the server refuses. Do not work around it.** The other path is the site of each issuer, which is a new and larger plan.
 
-### 2. Does the reader work on the text that SILO-BZ extracts?
+### 2. Does the reader work on the text that SILO-BZ extracts? Yes, with 1 small step
 
-This repository extracts text with `pypdfium2`. SILO-BZ uses `pypdf`. The readers depend on the exact text, so a different library can break them.
+**Done on 2026-12-27. Passed.** This repository extracts text with `pypdfium2` 5.15.2. SILO-BZ uses `pypdf` 7.2.0. We extracted the 74 reports with `pypdf` and ran the same readers, with no change in them.
 
-- Do: extract the 74 reports with both, here, and run the readers and the score on each. No download.
-- Go on if: the facts are the same.
-- If not: SILO-BZ takes `pypdfium2` for this reader. That is 1 more dependency, and the owner decides.
+| Text | Right | Found |
+|---|---|---|
+| `pypdfium2` (what we have) | 178 of 178 | 178 of 211 |
+| `pypdf`, as it comes | 15 of 15 | 15 of 211 |
+| `pypdf`, with the spaces cleaned | 178 of 178 | 178 of 211 |
+
+- `pypdf` adds spaces and empty lines, so the readers do not know the cover of Pentágono. They refuse the report and give no wrong fact.
+- The cleaning makes each run of spaces 1 space, removes the spaces at the ends of a line and removes empty lines:
+
+```python
+def clean(text):
+    lines = (re.sub(r"[ \t\xa0]+", " ", line).strip() for line in text.split("\n"))
+    return "\n".join(line for line in lines if line)
+```
+
+- With it, the 74 reports give the same rows in both texts: 170 instruments, 605 covenant rows and 174 rating rows, with the same pages and quotes. We chose the rule on the 50 development reports and ran it 1 time on the 24 gold reports.
+- So SILO-BZ needs no new dependency for the text.
+- SILO-BZ must keep the text of each page apart. Its `pdf_text` joins the pages, and the evidence of a fact needs the page number.
 
 ### 3. Who is the trustee of each report?
 
@@ -80,7 +95,7 @@ Accept it if: the readers give the same facts in SILO-BZ as here on the 74 repor
 
 | Decision | Options | Suggestion |
 |---|---|---|
-| Which comes first: SILO-BZ, or a test in the model here? | SILO-BZ first gives data for all companies. The model first shows whether the data is useful, but with few companies | Steps 1 and 2 first: they are small and can stop the plan. Then test the model with the 50 reports before step 4 |
+| Which comes first: SILO-BZ, or a test in the model here? | SILO-BZ first gives data for all companies. The model first shows whether the data is useful, but with few companies | Step 1 first: it is small and can stop the plan (step 2 passed). Then test the model with the 50 reports before step 4 |
 | May we store grade, agency and date of a rating? | Yes, no, or ask the agencies | Leave the rating table out until the terms are read |
 | Does the gold set go to SILO-BZ? | It stays here (the decision of 2026-12-18), or it moves | Keep it here. Run the score here on the output of SILO-BZ |
 
