@@ -15,7 +15,14 @@
   },
   {
    "fact": "lawsuit",
-   "quote": "MULTA PAGA",
+   "quote": "6168000.0",
+   "column": "Valor_da_multa_1_instancia",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/Gepad_QuadroPenalidades/versao/v1/odata/QuadroGeralProcessoAdministrativoSancionador?$top=2000&$format=json",
+   "opened": "2026-12-27"
+  },
+  {
+   "fact": "lawsuit",
+   "quote": "MULTA TRANSFERIDA PARA COBRANÇA",
    "column": "Situacao",
    "url": "https://olinda.bcb.gov.br/olinda/servico/Gepad_QuadroPenalidades/versao/v1/odata/QuadroGeralProcessoAdministrativoSancionador?$top=2000&$format=json",
    "opened": "2026-12-27"

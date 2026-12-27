@@ -7,16 +7,23 @@
  ],
  "facts": [
   {
+   "fact": "shareholder",
+   "quote": "Contratada: CALDAS NOVAS TRANSMISSÃO S.A., inscrita no CNPJ sob o nº 13.317.273/0001-06; Acionistas: AXIA ENERGIA S.A., e CEL ENGENHARIA LTDA.",
+   "column": "content",
+   "url": "https://www.in.gov.br/leiturajornal?data=23-12-2026&secao=do3",
+   "opened": "2026-12-27"
+  },
+  {
    "fact": "lawsuit",
-   "quote": "AVISO DE RESCISÃO",
+   "quote": "AVISO DE PENALIDADE",
    "column": "title",
    "url": "https://www.in.gov.br/leiturajornal?data=23-12-2026&secao=do3",
    "opened": "2026-12-27"
   },
   {
-   "fact": "material_fact",
-   "quote": "Extrato de Termo Aditivo",
-   "column": "artType",
+   "fact": "lawsuit",
+   "quote": "com a aplicação da sanção de SUSPENSÃO TEMPORÁRIA DE PARTICIPAR EM LICITAÇÃO",
+   "column": "content",
    "url": "https://www.in.gov.br/leiturajornal?data=23-12-2026&secao=do3",
    "opened": "2026-12-27"
   }
@@ -61,7 +68,7 @@
   }
  ],
  "candidate": true,
- "reason": "The CNPJ is printed in 43 % of the acts of 1 day, so a filter by the companies of SILO-BZ is cheap. Only 1 day and 1 section were read.",
+ "reason": "The CNPJ is printed in 43 % of the acts of 1 day, so a filter by the companies of SILO-BZ is cheap. 1 act of that day amends a transmission concession and names the shareholders of the concessionaire. Only 1 day and 1 section were read, and most acts have no market fact.",
  "question": "Que contratos, penalidades e concessões do governo federal citam hoje um emissor?",
  "feeds": {
   "entities": [
@@ -69,7 +76,18 @@
    "document",
    "lawsuit"
   ],
-  "relations": []
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "controls",
+    "object": "company"
+   },
+   {
+    "subject": "company",
+    "relation": "sued_in",
+    "object": "lawsuit"
+   }
+  ]
  },
  "value": {
   "score": 2,
