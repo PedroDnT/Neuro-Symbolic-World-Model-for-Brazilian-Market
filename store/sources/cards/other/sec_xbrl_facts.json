@@ -7,24 +7,24 @@
  ],
  "facts": [
   {
-   "fact": "annual_report",
-   "quote": "20-F",
-   "column": "form",
+   "fact": "share_capital",
+   "quote": "7442231382",
+   "column": "EntityCommonStockSharesOutstanding",
    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001119639.json",
    "opened": "2026-12-27"
   },
   {
    "fact": "annual_report",
-   "quote": "20-F",
-   "column": "form",
+   "quote": "86525000000",
+   "column": "Assets",
    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000917851.json",
    "opened": "2026-12-27"
   },
   {
-   "fact": "share_capital",
-   "quote": "EntityCommonStockSharesOutstanding",
-   "column": "dei",
-   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001119639.json",
+   "fact": "annual_report",
+   "quote": "34350000000",
+   "column": "Equity",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000917851.json",
    "opened": "2026-12-27"
   }
  ],
@@ -78,7 +78,7 @@
   }
  ],
  "candidate": true,
- "reason": "An open table with the date of each filing, so a restatement can be seen; the last data of both companies is the 20-F of 2025.",
+ "reason": "An open table with the date of each filing, so a restatement can be seen. It has holes: Vale has the balance of the 20-F of 2025, but the file of Petrobras has from that 20-F only the number of shares, and its accounts stop at 2025-06-30.",
  "question": "O que a companhia informou à SEC em dólares difere do que informou à CVM em reais, e quando mudou?",
  "feeds": {
   "entities": [
