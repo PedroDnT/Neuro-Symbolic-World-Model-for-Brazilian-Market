@@ -1,0 +1,154 @@
+{
+ "id_doc": 156474,
+ "company": "LUPATECH S.A",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v2",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "88e850f31d722e48527d31b62240fe0683eac033d8df61bb1dd03a44734155b6",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T07:02:29+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 14,
+      "quote": "* Para o período atual, o saldo consolidado de estoques vinculados a garantias bancárias é de R$ 2.138.",
+      "source": "footnote",
+      "kind": "bank_guarantee",
+      "name_as_written": "garantias bancárias",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 28,
+      "quote": "Outras obrigações* 5.488 2.923 5.488 2.923",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Outras obrigações*",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "5.488"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 28,
+      "quote": "Outras obrigações* 43.258 38.368 43.258 38.368",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Outras obrigações*",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "43.258"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 37,
+      "quote": "Títulos descontados com coobrigação, cessão fiduciária de recebíveis e créditos com garantia fiduciária 26.308 28.045 27.033 28.215",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "Títulos descontados com coobrigação, cessão fiduciária de recebíveis e créditos com garantia fiduciária",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "27.033"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 45,
+      "quote": "e 746.646 estão em tesouraria da Companhia para entrega aos credores que não apresentaram informações cadastrais requeridas para a escrituração ou reservados para fazer face à créditos contingentes.",
+      "source": "text",
+      "kind": "share_financing",
+      "name_as_written": "Bônus de Subscrição",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": "not_stated",
+      "unit_as_written": null,
+      "recorded": "not_stated"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00492343632",
+   "cost_basis": "reported",
+   "input_tokens": 36000,
+   "output_tokens": 8753
+  }
+ ]
+}

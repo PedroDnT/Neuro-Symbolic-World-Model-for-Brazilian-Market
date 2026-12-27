@@ -1,0 +1,489 @@
+{
+ "id_doc": 155466,
+ "company": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v2",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "5b76fdba14fa432e7f39c708e0497494e15b75e0c31ef11b2f4808a224c69140",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T07:00:19+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 31,
+      "quote": "Em 30 de dezembro de 2025 5.975 30.030 36.005 29.828 37.960 67.788",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "67.788"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 19,
+      "quote": "O montante dessas operações no exercício 31 de dezembro de 2025 era de R$ 935.826 (R$ 948.590 em 31 de dezembro de 2024) na controladora e R$ 1.166.450 (R$ 1.063.970 em 31 de dezembro de 2024) no consolidado.",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "antecipações de recebíveis de cartão de crédito",
+      "counterparty": null,
+      "measure": "period_total",
+      "amounts": [
+       "1.166.450"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 38,
+      "quote": "Total contas a pagar de aquisição de controlada e investida 1.432 1.535 96.885 1.994",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Total contas a pagar de aquisição de controlada e investida",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.432",
+       "1.535"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 17,
+      "quote": "A redução para 2025 decorre da troca da garantia ao IATA através de cartas fianças.",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "cartas fianças",
+      "counterparty": "IATA",
+      "measure": "balance",
+      "amounts": [],
+      "unit": null,
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 14,
+      "quote": "Passivo de arrendamento 51.161 34.281 85.442 67.788",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "51.161"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
+     },
+     {
+      "page": 14,
+      "quote": "Passivo de arrendamento 51.161 34.281 85.442 67.788",
+      "period_label": "1 a 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "34.281"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
+     },
+     {
+      "page": 31,
+      "quote": "Consolidado 51.258 25.036 6.607 2.514 191 85.607",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "51.258"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "(Em milhões de Reais)"
+     },
+     {
+      "page": 31,
+      "quote": "Consolidado 51.258 25.036 6.607 2.514 191 85.607",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "25.036"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "(Em milhões de Reais)"
+     },
+     {
+      "page": 31,
+      "quote": "Consolidado 51.258 25.036 6.607 2.514 191 85.607",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "6.607"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "(Em milhões de Reais)"
+     },
+     {
+      "page": 31,
+      "quote": "Consolidado 51.258 25.036 6.607 2.514 191 85.607",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "2.514"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "(Em milhões de Reais)"
+     },
+     {
+      "page": 31,
+      "quote": "Consolidado 51.258 25.036 6.607 2.514 191 85.607",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "191"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "(Em milhões de Reais)"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00392219982",
+   "cost_basis": "reported",
+   "input_tokens": 42448,
+   "output_tokens": 3499
+  },
+  {
+   "time": "2026-12-27T07:00:26+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 14,
+      "quote": "Passivo de arrendamento 51.161 34.281 85.442 67.788",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "67.788"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null,
+      "recorded": "other_liability"
+     },
+     {
+      "page": 19,
+      "quote": "O montante dessas operações no exercício 31 de dezembro de 2025 era de R$ 935.826 (R$ 948.590 em 31 de dezembro de 2024) na controladora e R$ 1.166.450 (R$ 1.063.970 em 31 de dezembro de 2024) no consolidado.",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "antecipações de recebíveis de cartão de crédito",
+      "counterparty": null,
+      "measure": "period_total",
+      "amounts": [
+       "1.166.450"
+      ],
+      "unit": "reais",
+      "unit_as_written": "R$",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 38,
+      "quote": "Total contas a pagar de aquisição de controlada e investida 1.432 1.535 96.885 1.994",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Total contas a pagar de aquisição de controlada e investida",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.432",
+       "1.535"
+      ],
+      "unit": "not_stated",
+      "unit_as_written": null,
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 31,
+      "quote": "Consolidado 51.258 25.036 6.607 2.514 191 85.607",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "51.258"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "(Em milhões de Reais)"
+     },
+     {
+      "page": 31,
+      "quote": "Consolidado 51.258 25.036 6.607 2.514 191 85.607",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "25.036"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "(Em milhões de Reais)"
+     },
+     {
+      "page": 31,
+      "quote": "Consolidado 51.258 25.036 6.607 2.514 191 85.607",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "6.607"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "(Em milhões de Reais)"
+     },
+     {
+      "page": 31,
+      "quote": "Consolidado 51.258 25.036 6.607 2.514 191 85.607",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "2.514"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "(Em milhões de Reais)"
+     },
+     {
+      "page": 31,
+      "quote": "Consolidado 51.258 25.036 6.607 2.514 191 85.607",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "191"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "(Em milhões de Reais)"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00143320518",
+   "cost_basis": "reported",
+   "input_tokens": 43282,
+   "output_tokens": 3709
+  }
+ ]
+}

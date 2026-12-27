@@ -37,7 +37,7 @@ Written before the key and before the first call.
 ## The key
 
 255 facts: 118 balances, volumes and terms, and 137 maturities of leases. Both readings gave 207 facts, and 35 differences were left.
-The owner settled 6 facts of 5 companies, and the pages settled the others (`decisions.json`).
+The owner settled 7 facts of 6 companies, and the pages settled the others (`decisions.json`).
 
 **Facts that the check refuses are in the key.** The readers saw 38 facts that a page proves and `src/obligations/check.py` refuses, in 9
 of the 30 filings. They have `take: add`. A model that reads them right still loses them, so the score is that of the

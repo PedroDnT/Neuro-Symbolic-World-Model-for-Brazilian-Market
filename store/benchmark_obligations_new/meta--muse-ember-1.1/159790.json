@@ -1,0 +1,318 @@
+{
+ "id_doc": 159790,
+ "company": "ALLIANÇA SAÚDE E PARTICIPAÇÕES S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v2",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "ec96c789cffda17a8433c1121025150dcbe98c66aba46f02157ce92edd070434",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T07:00:18+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "stated_none",
+      "page": 10,
+      "quote": "Em 31 de dezembro de 2025, o Grupo não apresenta saldos dessa operação."
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 38,
+      "quote": "Saldo no fim do período 15.912 16.160 228.478 229.349",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamento mercantil",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "228.478"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "Em 31 de dezembro de 2025, a Companhia mantinha operações de cessão de direitos creditórios sem direito de regresso, que totalizavam o montante líquido de R$ 44.285 (R$ 32.115 em 31 de dezembro de 2024).",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "cessão de direitos creditórios",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "44.285"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 38,
+      "quote": "Total 19.420 15.476 19.420 15.476",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Contas a pagar – aquisição de empresas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "19.420"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 48,
+      "quote": "Lormont Participações S.A - - - 532.615 - -",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Lormont Participações S.A",
+      "counterparty": "Lormont Participações S.A",
+      "measure": "balance",
+      "amounts": [
+       "532.615"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 55,
+      "quote": "321.984,40 34 meses 3.840.000",
+      "source": "table",
+      "kind": "third_party_guarantee",
+      "name_as_written": "Contratos de locação – Fianças assumidas",
+      "counterparty": "VLS PARTICIPAÇÕES E ADMINISTRAÇÃO DE BENS LTDA.",
+      "measure": "balance",
+      "amounts": [
+       "3.840.000"
+      ],
+      "unit": "reais",
+      "unit_as_written": "Valor garantido (R$)",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 54,
+      "quote": "Arrendamento mercantil 38.626 189.852 - 228.478",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "38.626"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$"
+     },
+     {
+      "page": 54,
+      "quote": "Arrendamento mercantil 38.626 189.852 - 228.478",
+      "period_label": "Entre 1 e 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "189.852"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00479122182",
+   "cost_basis": "reported",
+   "input_tokens": 53663,
+   "output_tokens": 3764
+  },
+  {
+   "time": "2026-12-27T07:00:26+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "stated_none",
+      "page": 10,
+      "quote": "Em 31 de dezembro de 2025, o Grupo não apresenta saldos dessa operação."
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 55,
+      "quote": "321.984,40 34 meses 3.840.000",
+      "source": "table",
+      "kind": "third_party_guarantee",
+      "name_as_written": "Contratos de locação – Fianças assumidas",
+      "counterparty": "VLS PARTICIPAÇÕES E ADMINISTRAÇÃO DE BENS LTDA.",
+      "measure": "balance",
+      "amounts": [
+       "3.840.000"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 55,
+      "quote": "A Companhia mantém aval concedido à CCB Unicred em operação de financiamento originalmente contratada pela empresa Cura, no montante de R$ 20 mil em 31 de dezembro de 2025",
+      "source": "text",
+      "kind": "third_party_guarantee",
+      "name_as_written": "Operações de financiamento – CCB Unicred",
+      "counterparty": "empresa Cura",
+      "measure": "balance",
+      "amounts": [
+       "20"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "mil",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 54,
+      "quote": "Arrendamento mercantil 38.626 189.852 - 228.478",
+      "period_label": "Entre 1 e",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "189.852"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.0010038798",
+   "cost_basis": "reported",
+   "input_tokens": 54024,
+   "output_tokens": 2510
+  }
+ ]
+}

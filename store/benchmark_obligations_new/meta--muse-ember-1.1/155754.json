@@ -1,0 +1,128 @@
+{
+ "id_doc": 155754,
+ "company": "DOTZ S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v2",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "fac3b8b8fdc22f0ce28170417608ca6d2b9f4a51918ed330b80b094b9f6945cf",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T07:00:10+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 44,
+      "quote": "Passivo de arrendamento Wacc 3.063 479 570 685",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "3.063"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 29,
+      "quote": "Risco Sacado (c) - - 2.836 1.636",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Risco Sacado",
+      "counterparty": "Banco do Brasil",
+      "measure": "balance",
+      "amounts": [
+       "2.836"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 23,
+      "quote": "Total 1.145 5.458 7.865 21.422",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Contas a pagar aquisições",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "7.865"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00271284552",
+   "cost_basis": "reported",
+   "input_tokens": 33507,
+   "output_tokens": 1797
+  }
+ ]
+}

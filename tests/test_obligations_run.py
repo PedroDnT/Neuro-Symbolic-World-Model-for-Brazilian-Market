@@ -95,3 +95,13 @@ def test_the_interval_holds_the_value_and_is_a_point_when_all_companies_are_equa
     assert interval([(8, 2, 8, 2)] * 5, 200) == {name: [0.8, 0.8, 0.8] for name in ("precision", "recall", "f1")}
     mixed = interval([(9, 0, 9, 1), (2, 6, 2, 8), (5, 1, 5, 0)], 500)
     assert all(low < value < high for value, low, high in mixed.values())
+
+
+def test_the_facts_of_all_models_use_the_set_aside_list_like_those_of_1_model():
+    from src.obligations.interval import intervals
+    from src.obligations.run import together
+
+    store, out = gold.STORE.parent / "obligations_new", gold.STORE.parent / "benchmark_obligations_new"
+    precision, recall, _ = (one[0] for one in intervals(out, store)["all models"]["facts"].values())
+    both = together(out, store)["all"]
+    assert (round(float(both["precision"]), 3), round(float(both["recall"]), 3)) == (precision, recall)

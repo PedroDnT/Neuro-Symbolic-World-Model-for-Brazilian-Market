@@ -1,0 +1,214 @@
+{
+ "id_doc": 155819,
+ "company": "TEXTIL RENAUXVIEW S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v2",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "2b50105d9402193aee2ce810ce59e88dc202538ead8fdb2b6cae1aae2bda6fda",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T07:00:14+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 24,
+      "quote": "Armando C. Hess de Souza - Mútuo - capital de giro, com juros de 1,49% am., sem correção monetária. Vencimento em 31/12/2027. 9.105 8.235",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Armando C. Hess de Souza - Mútuo - capital de giro, com juros de 1,49% am.,",
+      "counterparty": "Armando C. Hess de Souza",
+      "measure": "balance",
+      "amounts": [
+       "9.105"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 24,
+      "quote": "L.A. Admins. De Bens - Mútuo - capital de giro, com juros de 1,49% am., sem correção monetária. Vencimento em 31/12/2027 1.409 1.177",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "L.A. Admins. De Bens - Mútuo - capital de giro, com juros de 1,49% am., sem",
+      "counterparty": "L.A. Admins. De Bens",
+      "measure": "balance",
+      "amounts": [
+       "1.409"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 24,
+      "quote": "Márcio L. Bertoldi - Mútuo - capital de giro, com juros de 1,49% am., sem correção monetária. Vencimento em 31/12/2027. 2.245 1.231",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Márcio L. Bertoldi - Mútuo - capital de giro, com juros de 1,49% am., sem",
+      "counterparty": "Márcio L. Bertoldi",
+      "measure": "balance",
+      "amounts": [
+       "2.245"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00230307462",
+   "cost_basis": "reported",
+   "input_tokens": 24844,
+   "output_tokens": 2347
+  },
+  {
+   "time": "2026-12-27T07:00:20+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 24,
+      "quote": "TOTAL 12.759 10.643",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "TOTAL",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "12.759"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.0009773478",
+   "cost_basis": "reported",
+   "input_tokens": 25489,
+   "output_tokens": 2545
+  }
+ ]
+}

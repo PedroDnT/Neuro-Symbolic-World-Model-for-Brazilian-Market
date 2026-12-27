@@ -1,0 +1,126 @@
+{
+ "id_doc": 155890,
+ "company": "ALMEIDA JUNIOR SHOPPING CENTERS S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v2",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "88fae2c7c68fc4691b35b76154f24ae63e8015f6609302dd809467ff40b01c75",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T06:59:56+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 59,
+      "quote": "Em 31 de dezembro de 2025 a Almeida Junior Shopping Centers possuía R$731 em compromissos com arrendamentos",
+      "source": "text",
+      "kind": "lease",
+      "name_as_written": "compromissos com arrendamentos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "731"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 47,
+      "quote": "Saldo líquido (c) 50.302 - 50.302 -",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Jaimes Bento de Almeida Junior",
+      "counterparty": "Jaimes Bento de Almeida Junior",
+      "measure": "balance",
+      "amounts": [
+       "50.302"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 51,
+      "quote": "todas as obrigações em que houve intimação das partes para pagamento encontram-se integralmente garantidas por seguro-garantia ou fiança bancária",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "seguro-garantia ou fiança bancária",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": "not_stated",
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00353310408",
+   "cost_basis": "reported",
+   "input_tokens": 44024,
+   "output_tokens": 2036
+  }
+ ]
+}

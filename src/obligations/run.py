@@ -227,6 +227,7 @@ def score(out: Path, store: Path = STORE) -> dict[str, Any]:
 def together(out: Path, store: Path = STORE) -> dict[str, Any]:
     """The facts that at least 1 model gives, and those that all models give. The maturities of leases are not in it."""
     directories, parts = sorted(path for path in out.iterdir() if path.is_dir()), {"any": [], "all": []}
+    asides = read_json(store / "set_aside.json")
     for filing in filings(store).values():
         pages, given = read_pages(filing, store / "pages"), []
         for directory in directories:
@@ -235,8 +236,9 @@ def together(out: Path, store: Path = STORE) -> dict[str, Any]:
             given.append({fact for fact in facts if fact[0] != "lease_maturity"})
         _, gold, instead = key_of(store, filing.id_doc)
         gold = {fact for fact in gold if fact[0] != "lease_maturity"}
-        parts["any"].append(pair(gold, set.union(*given), instead))
-        parts["all"].append(pair(gold, set.intersection(*given), instead))
+        aside = [tuple(fact) for fact in asides.get(str(filing.id_doc), [])]
+        parts["any"].append(pair(gold, set.union(*given), instead, aside))
+        parts["all"].append(pair(gold, set.intersection(*given), instead, aside))
     return {name: rates(value) for name, value in parts.items()}
 
 

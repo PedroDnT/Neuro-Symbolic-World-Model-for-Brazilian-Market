@@ -1,0 +1,534 @@
+{
+ "id_doc": 147180,
+ "company": "CAMIL ALIMENTOS S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v2",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "fc3e72a06a2f11897f7f3d8df2b795ecaeacdaeec3764085986dc9ed6ff158ff",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T06:59:55+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 38,
+      "quote": "Passivo de arrendamento 178.854 146.485 275.070 268.260",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "275.070"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 39,
+      "quote": "Fornecedores - Convênios 77.894 3.550 77.894 3.707",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Fornecedores - Convênios",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "77.894"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 40,
+      "quote": " 41.482 60.682 97.876 105.256",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Contas a pagar aquisição de investimentos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "97.876"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 45,
+      "quote": "Galofer S.A. 2.742 5.139",
+      "source": "table",
+      "kind": "third_party_guarantee",
+      "name_as_written": "Em operações de empréstimos bancários",
+      "counterparty": "Galofer S.A.",
+      "measure": "balance",
+      "amounts": [
+       "2.742"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 45,
+      "quote": "Balerel SRL (*) 585 997",
+      "source": "table",
+      "kind": "third_party_guarantee",
+      "name_as_written": "Terceiros",
+      "counterparty": "Balerel SRL",
+      "measure": "balance",
+      "amounts": [
+       "585"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 45,
+      "quote": "Em operações com fornecedores 9.384 4.920",
+      "source": "table",
+      "kind": "third_party_guarantee",
+      "name_as_written": "Produtores de arroz",
+      "counterparty": "Produtores de arroz",
+      "measure": "balance",
+      "amounts": [
+       "9.384"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 68,
+      "quote": "Fiança locatícia Inadimplemento da Companhia relativo a locação de imóveis 23.562 285 23.562 285",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Fiança locatícia",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "23.562"
+      ],
+      "unit": "reais",
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     },
+     {
+      "page": 68,
+      "quote": "Seguro Recursal Cobertura a processos trabalhistas 12.470 181 15.316 207",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro Recursal",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "15.316"
+      ],
+      "unit": "reais",
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 39,
+      "quote": "fev/26 25.855 6.084 17.078 49.017",
+      "period_label": "fev/26",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "49.017"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "fev/27 68.333 6.076 14.418 88.827",
+      "period_label": "fev/27",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "88.827"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "fev/28 14.199 145 6.265 20.609",
+      "period_label": "fev/28",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "20.609"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "fev/29 13.929 - 2.422 16.351",
+      "period_label": "fev/29",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "16.351"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "fev/30 13.183 - 157 13.340",
+      "period_label": "fev/30",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "13.340"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "Após Fevereiro/30 86.926 - - 86.926",
+      "period_label": "Após Fevereiro/30",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": true,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "86.926"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.0054035982",
+   "cost_basis": "reported",
+   "input_tokens": 58759,
+   "output_tokens": 3843
+  },
+  {
+   "time": "2026-12-27T07:00:03+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 68,
+      "quote": "Fiança locatícia Inadimplemento da Companhia relativo a locação de imóveis 23.562 285 23.562 285",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Fiança locatícia",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "23.562"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 68,
+      "quote": "Seguro Recursal Cobertura a processos trabalhistas 12.470 181 15.316 207",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro Recursal",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "15.316"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 39,
+      "quote": "fev/26 25.855 6.084 17.078 49.017",
+      "period_label": "fev/26",
+      "period_basis": "calendar",
+      "first_year": "26",
+      "starts_after_first_year": false,
+      "last_year": "26",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "49.017"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "fev/27 68.333 6.076 14.418 88.827",
+      "period_label": "fev/27",
+      "period_basis": "calendar",
+      "first_year": "27",
+      "starts_after_first_year": false,
+      "last_year": "27",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "88.827"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "fev/28 14.199 145 6.265 20.609",
+      "period_label": "fev/28",
+      "period_basis": "calendar",
+      "first_year": "28",
+      "starts_after_first_year": false,
+      "last_year": "28",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "20.609"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "fev/29 13.929 - 2.422 16.351",
+      "period_label": "fev/29",
+      "period_basis": "calendar",
+      "first_year": "29",
+      "starts_after_first_year": false,
+      "last_year": "29",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "16.351"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "fev/30 13.183 - 157 13.340",
+      "period_label": "fev/30",
+      "period_basis": "calendar",
+      "first_year": "30",
+      "starts_after_first_year": false,
+      "last_year": "30",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "13.340"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 39,
+      "quote": "Após Fevereiro/30 86.926 - - 86.926",
+      "period_label": "Após Fevereiro/30",
+      "period_basis": "calendar",
+      "first_year": "30",
+      "starts_after_first_year": true,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "86.926"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00515227482",
+   "cost_basis": "reported",
+   "input_tokens": 59828,
+   "output_tokens": 3573
+  }
+ ]
+}

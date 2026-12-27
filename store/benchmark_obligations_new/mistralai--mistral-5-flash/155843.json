@@ -1,0 +1,188 @@
+{
+ "id_doc": 155843,
+ "company": "PDG REALTY S.A. EMPREEND E PARTICIPACOES",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v2",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "3067a1d6b0b3ca05e510ec00c004a5fd53d0bede5abd3de97dd41f8f617548f6",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T07:02:42+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 3,
+      "quote": "deste total, R$ 83.632 serão quitados através da entrega de ações da Companhia",
+      "source": "text",
+      "kind": "share_financing",
+      "name_as_written": "dívida concursal",
+      "counterparty": "credores",
+      "measure": "balance",
+      "amounts": [
+       "83.632"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 27,
+      "quote": "Total: 701.710 681.184 17.461 16.583",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Contas correntes com parceiros nos empreendimentos",
+      "counterparty": "parceiros nos empreendimentos",
+      "measure": "balance",
+      "amounts": [
+       "17.461"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 44,
+      "quote": "Em reuniões do Conselho de Administração realizadas em abril e maio de 2025, foi aprovado e homologado o aumento de capital da Companhia em R$ 16.058, mediante emissão privada de 15.742.985 ações ordinárias, nominativas e sem valor nominal, ao preço de R$ 1,02 por ação.",
+      "source": "footnote",
+      "kind": "share_financing",
+      "name_as_written": "aumento de capital",
+      "counterparty": null,
+      "measure": "period_total",
+      "amounts": [
+       "16.058"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 44,
+      "quote": "homologou o aumento de capital aprovado em 07 de agosto de 2025, no montante de R$ 345.293, mediante emissão privada de 627.806.311 ações ordinárias, ao preço de R$ 0,55 por ação, integralizado por capitalização de créditos concursais e extraconcursais",
+      "source": "footnote",
+      "kind": "share_financing",
+      "name_as_written": "aumento de capital",
+      "counterparty": null,
+      "measure": "period_total",
+      "amounts": [
+       "345.293"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 46,
+      "quote": "Obrigações com credores do plano de recuperação judicial 15 998.551 1.170.537 998.551 1.170.537 Custo amortizado",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Obrigações com credores do plano de recuperação judicial",
+      "counterparty": "credores do plano de recuperação judicial",
+      "measure": "balance",
+      "amounts": [
+       "998.551"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 46,
+      "quote": "Contas a pagar por aquisição de imóveis 16 - - 7.413 6.678 Custo amortizado",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Contas a pagar por aquisição de imóveis",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "7.413"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 46,
+      "quote": "Coobrigação na cessão de recebíveis 27.065 - 37.162 6.963 Custo amortizado",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "Coobrigação na cessão de recebíveis",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "37.162"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00775273356",
+   "cost_basis": "reported",
+   "input_tokens": 50881,
+   "output_tokens": 14821
+  }
+ ]
+}
