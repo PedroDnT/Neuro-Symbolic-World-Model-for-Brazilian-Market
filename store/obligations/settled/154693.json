@@ -1,0 +1,441 @@
+{
+ "id_doc": 154693,
+ "cd_cvm": 12653,
+ "company": "KLABIN S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "c19a4365e06a9d052656d518ffdd18748d1e9261ce8a80bbbce23fa49fa33dcd",
+ "B_sha256": "eada6458628b9cc778a7ad51a289eb3520584a64f9b6fa121ee4e5a03ba62751",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "found",
+  "receivables_sold": "found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "1737531000"
+   ],
+   "page": 52,
+   "quote": "Passivo dos arrendamentos 1.033.234 97.939 544.965 1.676.138 1.042.153 165.870 529.508 1.737.531",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo dos arrendamentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.737.531"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais",
+   "recorded": "other_liability",
+   "value": "1737531000"
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "period_total",
+    "2100708000"
+   ],
+   "page": 55,
+   "quote": "Durante o exercício findo de 31 de dezembro de 2025 as \noperações liquidadas foram de R$ 2.100.708",
+   "source": "text",
+   "kind": "supplier_finance",
+   "name_as_written": "Fornecedor risco sacado",
+   "counterparty": null,
+   "measure": "period_total",
+   "amounts": [
+    "2.100.708"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais",
+   "recorded": "other_liability",
+   "value": "2100708000"
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "period_total",
+    "265377000"
+   ],
+   "page": 56,
+   "quote": "as operações liquidadas durante o exercício findo de 31 de \ndezembro de 2025 foram de R$ 265.377",
+   "source": "text",
+   "kind": "supplier_finance",
+   "name_as_written": "Fornecedor risco sacado florestal",
+   "counterparty": null,
+   "measure": "period_total",
+   "amounts": [
+    "265.377"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais",
+   "recorded": "other_liability",
+   "value": "265377000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "period_total",
+    "12157012000"
+   ],
+   "page": 24,
+   "quote": "foram realizadas operações de desconto de recebíveis com \nclientes específicos no montante de R$ 7.766.203 na controladora de R$ 12.157.012 no consolidado",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "operações de desconto de recebíveis",
+   "counterparty": null,
+   "measure": "period_total",
+   "amounts": [
+    "12.157.012"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais",
+   "recorded": "off_balance",
+   "value": "12157012000"
+  },
+  {
+   "fact": [
+    "share_repurchase",
+    "balance",
+    null
+   ],
+   "page": 73,
+   "quote": "direito de venda outorgado aos investidores de vender a suas respectivas \nparticipações acionárias à Klabin, contingente à ocorrência de eventos excepcionais e/ou \ndescumprimento de cláusulas sob controle da Klabin",
+   "source": "text",
+   "kind": "share_repurchase",
+   "name_as_written": "direito de venda",
+   "counterparty": "investidores",
+   "measure": "balance",
+   "amounts": [],
+   "unit": null,
+   "unit_as_written": null,
+   "recorded": "not_stated",
+   "value": null
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    null
+   ],
+   "page": 104,
+   "quote": "os seguros garantias nas modalidades tradicionais, judiciais \n(fiscais, cível e trabalhista) e depósitos recursais",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "seguros garantias",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": null,
+   "unit_as_written": null,
+   "recorded": "off_balance",
+   "value": null
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "189898000"
+   ],
+   "page": 4,
+   "quote": "Contas a pagar - investidores de sociedade em conta de participação - - 189.898 198.520",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Contas a pagar - investidores de sociedade em conta de participação",
+   "counterparty": "investidores de sociedade em conta de participação",
+   "measure": "balance",
+   "amounts": [
+    "189.898"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais",
+   "recorded": "other_liability",
+   "value": "189898000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2026,
+    2026,
+    "362408000"
+   ],
+   "page": 52,
+   "quote": "2026 152.929 20.162 236.721 409.812 124.316 25.629 212.463 362.408",
+   "period_label": "2026",
+   "value": "362408000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2027,
+    2027,
+    "381560000"
+   ],
+   "page": 52,
+   "quote": "2027 149.389 15.613 195.745 360.747 159.300 21.184 201.076 381.560",
+   "period_label": "2027",
+   "value": "381560000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2028,
+    2028,
+    "308603000"
+   ],
+   "page": 52,
+   "quote": "2028 148.918 15.593 123.199 287.710 158.853 21.164 128.586 308.603",
+   "period_label": "2028",
+   "value": "308603000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2029,
+    2029,
+    "226924000"
+   ],
+   "page": 52,
+   "quote": "2029 148.066 15.532 47.820 211.418 158.001 21.103 47.820 226.924",
+   "period_label": "2029",
+   "value": "226924000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2030,
+    2034,
+    "880640000"
+   ],
+   "page": 52,
+   "quote": "2030 - 2034 720.960 73.779 9.481 804.220 769.525 101.634 9.481 880.640",
+   "period_label": "2030 - 2034",
+   "value": "880640000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2035,
+    2039,
+    "610043000"
+   ],
+   "page": 52,
+   "quote": "2035 - 2039 549.493 - - 549.493 582.188 27.855 - 610.043",
+   "period_label": "2035 - 2039",
+   "value": "610043000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2040,
+    2044,
+    "363338000"
+   ],
+   "page": 52,
+   "quote": "2040 - 2044 239.234 - - 239.234 335.483 27.855 - 363.338",
+   "period_label": "2040 - 2044",
+   "value": "363338000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2045,
+    2082,
+    "486965000"
+   ],
+   "page": 52,
+   "quote": "2045 - 2082 261.697 - - 261.697 478.748 8.217 - 486.965",
+   "period_label": "2045 - 2082",
+   "value": "486965000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "2010437000"
+   ],
+   "page": 88,
+   "quote": "Fornecedor risco sacado e risco sacado florestal 2.010.437 2.010.437 1.427.010 1.427.010",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Fornecedor risco sacado e risco sacado florestal",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "2.010.437"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais",
+   "recorded": "other_liability",
+   "value": "2010437000",
+   "decision": {
+    "take": "keep",
+    "by": "owner",
+    "reason": "The 3 lines of the balance sheet (658.466, 1.118.187 and 233.784) add up to it, after the discount to present value."
+   }
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "2092503000"
+   ],
+   "page": 55,
+   "quote": "O saldo de fornecedor correspondente às operações de risco sacado, em 31 de dezembro de 2025, foi de \nR$ 2.092.503",
+   "source": "text",
+   "kind": "supplier_finance",
+   "name_as_written": "operações de risco sacado",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "2.092.503"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais",
+   "recorded": "other_liability",
+   "value": "2092503000",
+   "decision": {
+    "take": "accept_instead",
+    "by": "owner",
+    "reason": "The sentence on page 55 states it, but no table agrees with it: before the discount the lines add up to 2.109.197.",
+    "instead_of": [
+     [
+      "supplier_finance",
+      "balance",
+      "2010437000"
+     ]
+    ]
+   }
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "term_days",
+    "90"
+   ],
+   "page": 23,
+   "quote": "o prazo médio de recebimento de contas a receber de clientes corresponde \na aproximadamente 90 dias",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "prazo médio de recebimento de contas a receber de clientes",
+   "counterparty": null,
+   "measure": "term_days",
+   "amounts": [
+    "90"
+   ],
+   "unit": null,
+   "unit_as_written": null,
+   "recorded": "not_stated",
+   "value": "90",
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "Page 23: the average term of the receivables of the home market, needed beside the volume sold."
+   }
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "term_days",
+    "99"
+   ],
+   "page": 23,
+   "quote": "aproximadamente 99 dias (146 dias em 31 de dezembro de 2024) para vendas realizadas no \nmercado externo",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "prazo médio de recebimento de contas a receber de clientes",
+   "counterparty": null,
+   "measure": "term_days",
+   "amounts": [
+    "99"
+   ],
+   "unit": null,
+   "unit_as_written": null,
+   "recorded": "not_stated",
+   "value": "99",
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "Page 23: the average term of the receivables of the export market."
+   }
+  },
+  {
+   "fact": [
+    "share_financing",
+    "period_total",
+    "600000000"
+   ],
+   "page": 21,
+   "quote": "investimento em duas sociedades de propósito específico (“SPEs”), cujo patrimônio foi constituído por \naporte de 30 mil hectares de terras produtivas pela Klabin e por aporte em caixa de R$ 600.000 pelo \ninvestidor institucional",
+   "source": "text",
+   "kind": "share_financing",
+   "name_as_written": "aporte em caixa",
+   "counterparty": "investidor institucional",
+   "measure": "period_total",
+   "amounts": [
+    "600.000"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais",
+   "recorded": "off_balance",
+   "value": "600000000",
+   "decision": {
+    "take": "leave_out",
+    "by": "owner",
+    "reason": "Equity of minority owners. Only the company has an option to buy the shares, so nothing is owed."
+   }
+  },
+  {
+   "fact": [
+    "share_financing",
+    "period_total",
+    "300000000"
+   ],
+   "page": 21,
+   "quote": "investimento em uma nova SPE, cujo patrimônio foi constituído por aporte de 15 mil hectares de terras \nprodutivas pela Klabin e por aporte em caixa de R$ 300.000 pelo investidor institucional",
+   "source": "text",
+   "kind": "share_financing",
+   "name_as_written": "aporte em caixa",
+   "counterparty": "investidor institucional",
+   "measure": "period_total",
+   "amounts": [
+    "300.000"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais",
+   "recorded": "off_balance",
+   "value": "300000000",
+   "decision": {
+    "take": "leave_out",
+    "by": "owner",
+    "reason": "Equity of minority owners. Only the company has an option to buy the shares, so nothing is owed."
+   }
+  }
+ ]
+}

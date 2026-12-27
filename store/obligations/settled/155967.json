@@ -1,0 +1,236 @@
+{
+ "id_doc": 155967,
+ "cd_cvm": 24112,
+ "company": "AZUL S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "97aa016f0149bb7307022d035771b2a6c2e283eacdd8e65447abab6a72b34a8e",
+ "B_sha256": "ae9540a2141d617bf66d055d2b62fb83b0333238e81f67445aa20a0eaf5056a5",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "found",
+  "acquisition_payable": "not_found",
+  "share_financing": "found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "12711063000"
+   ],
+   "page": 33,
+   "quote": "- 2.683.165 12.711.063 21.378.847",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "12.711.063"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "12711063000"
+  },
+  {
+   "fact": [
+    "share_financing",
+    "balance",
+    "397366000"
+   ],
+   "page": 38,
+   "quote": "Total em R$ 1.182.368 84.884 (1.006.544) (351.581) (188.780) 405.207 22.097 249.715 397.366",
+   "source": "table",
+   "kind": "share_financing",
+   "name_as_written": "Instrumentos de dívida conversíveis",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "397.366"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "397366000"
+  },
+  {
+   "fact": [
+    "third_party_guarantee",
+    "balance",
+    null
+   ],
+   "page": 47,
+   "quote": "A Companhia concedeu garantias em aluguel de imóveis para alguns de seus executivos e o total envolvido não é significativo.",
+   "source": "text",
+   "kind": "third_party_guarantee",
+   "name_as_written": "garantias em aluguel de imóveis",
+   "counterparty": "alguns de seus executivos",
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance",
+   "value": null
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "50816000"
+   ],
+   "page": 65,
+   "quote": "Depósitos em garantia, reservas para manutenção e outros 50.816 9.235 2.379.135 384.209",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Cartas de crédito",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "50.816"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance",
+   "value": "50816000"
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "494293000"
+   ],
+   "page": 39,
+   "quote": "Fornecedores – Notes - - 494.293 511.389",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Fornecedores – Notes",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "494.293"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "494293000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2026,
+    2026,
+    "3601304000"
+   ],
+   "page": 37,
+   "quote": "2026 3.601.304 3.935.627",
+   "period_label": "2026",
+   "value": "3601304000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2027,
+    2027,
+    "2971572000"
+   ],
+   "page": 37,
+   "quote": "2027 2.971.572 3.473.086",
+   "period_label": "2027",
+   "value": "2971572000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2028,
+    2028,
+    "2767084000"
+   ],
+   "page": 37,
+   "quote": "2028 2.767.084 3.095.203",
+   "period_label": "2028",
+   "value": "2767084000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2029,
+    2029,
+    "2562476000"
+   ],
+   "page": 37,
+   "quote": "2029 2.562.476 2.797.924",
+   "period_label": "2029",
+   "value": "2562476000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2030,
+    null,
+    "10781388000"
+   ],
+   "page": 37,
+   "quote": "Após 2029 10.781.388 10.562.642",
+   "period_label": "Após 2029",
+   "value": "10781388000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2030,
+    null,
+    "498718000"
+   ],
+   "page": 37,
+   "quote": "Após 2029 498.718 1.838.076",
+   "period_label": "Após 2029",
+   "value": "498718000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "receivables_sold",
+    "period_total",
+    "9980348000"
+   ],
+   "page": 12,
+   "quote": "a Companhia antecipou o recebimento de R$9.980.348 (R$11.398.429 em 31 de dezembro de 2024) de contas a receber de administradoras de cartão de crédito, sem direito de regresso",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "antecipou o recebimento",
+   "counterparty": null,
+   "measure": "period_total",
+   "amounts": [
+    "9.980.348"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "not_stated",
+   "value": "9980348000",
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "Page 12 states the receivables of card companies that were sold in the year, without recourse. A volume of the period is a fact of its own."
+   }
+  }
+ ]
+}

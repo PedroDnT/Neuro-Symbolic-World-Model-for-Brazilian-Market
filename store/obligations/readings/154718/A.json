@@ -1,0 +1,263 @@
+{
+ "reader": "A",
+ "id_doc": 154718,
+ "notes": [
+  "The text layer of page 74 separates the labels, the dates and the amounts of the guarantee table: the 2 totals are 2.166 (2.040 + 86 + 40) and 1.874 (1.747 + 89 + 38), and 2.166 is taken as 2025 without full proof in the text.",
+  "The carrying lease schedule on page 60 is left out because the text layer prints the row names far from the amounts, so no quote of 300 characters holds both and the check answers label_mismatch: 461 for 'Até 1 ano', 1.787 for 'De 1 a 5 anos' and 8.230 for 'Mais de 5 anos', matched by the sum 10.478.",
+  "The text layer of page 61 prints the last amount of the undiscounted schedule, 16.354, on its own line, so its quote covers several lines.",
+  "The average term of 7 days of the sold receivables is only on page 16, in the results release and not in the financial statements, so it is left out.",
+  "Page 50 says that cross guarantees for store rents between the company and GPA still exist, but it prints no amount, so third_party_guarantee is not_found.",
+  "The cash flow of page 40 shows a payment of 29 for the purchase of store locations, but no page of the statements prints an open balance, so acquisition_payable is not_found.",
+  "The share programmes of page 78 are voluntary, so share_repurchase is not_found.",
+  "Pages in these notes that are higher than 57 are pages of the whole file; the stored page is 35 lower."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 25,
+   "quote": "Os contratos de arrendamento mercantil totalizaram R$10.478 em 31 de dezembro de 2025",
+   "source": "text",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "10.478"
+   ],
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 27,
+   "quote": "Em 31 de dezembro de 2025, o saldo a pagar relacionado a estas operações é de R$990",
+   "source": "text",
+   "kind": "supplier_finance",
+   "name_as_written": "Fornecedores - Convênios",
+   "counterparty": "instituições financeiras",
+   "measure": "balance",
+   "amounts": [
+    "990"
+   ],
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 13,
+   "quote": "Em 31 de dezembro de 2025, o montante\ncorrespondente a essas operações é de R$1.349, líquido dos custos de antecipação",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "cessão, sem direito de regresso, de parte de suas contas a receber",
+   "counterparty": "administradoras",
+   "measure": "balance",
+   "amounts": [
+    "1.349"
+   ],
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 27,
+   "quote": "Em 31 de dezembro de 2025, o montante de recebíveis dos acordos a\nvencer correspondente a essas operações é de R$389",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "cessão, sem direito de regresso, de parte de seus acordos comerciais",
+   "counterparty": "instituições financeiras",
+   "measure": "balance",
+   "amounts": [
+    "389"
+   ],
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 39,
+   "quote": "31/12/2025\n 475\n 2.166\nO custo das garantias em 31 de dezembro de 2025 é aproximadamente 0,15% ao ano do valor das causas",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "fianças bancárias e seguros garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "2.166"
+   ],
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 26,
+   "quote": "1.674 1.571 1.574 1.541 1.479 \n16.354",
+   "period_label": "Em 1 ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "1.674"
+   ],
+   "printed_as_outflow": false,
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais"
+  },
+  {
+   "page": 26,
+   "quote": "1.674 1.571 1.574 1.541 1.479 \n16.354",
+   "period_label": "De 1 a 2 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 24,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "1.571"
+   ],
+   "printed_as_outflow": false,
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais"
+  },
+  {
+   "page": 26,
+   "quote": "1.674 1.571 1.574 1.541 1.479 \n16.354",
+   "period_label": "De 2 a 3 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 24,
+   "to_months": 36,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "1.574"
+   ],
+   "printed_as_outflow": false,
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais"
+  },
+  {
+   "page": 26,
+   "quote": "1.674 1.571 1.574 1.541 1.479 \n16.354",
+   "period_label": "De 3 a 4 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 36,
+   "to_months": 48,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "1.541"
+   ],
+   "printed_as_outflow": false,
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais"
+  },
+  {
+   "page": 26,
+   "quote": "1.674 1.571 1.574 1.541 1.479 \n16.354",
+   "period_label": "De 4 a 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 48,
+   "to_months": 60,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "1.479"
+   ],
+   "printed_as_outflow": false,
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais"
+  },
+  {
+   "page": 26,
+   "quote": "1.674 1.571 1.574 1.541 1.479 \n16.354",
+   "period_label": "Mais de 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "16.354"
+   ],
+   "printed_as_outflow": false,
+   "unit": "million",
+   "unit_as_written": "Em milhões de reais"
+  }
+ ]
+}

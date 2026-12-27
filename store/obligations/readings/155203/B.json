@@ -1,0 +1,320 @@
+{
+ "reader": "B",
+ "id_doc": 155203,
+ "notes": [
+  "supplier_finance: Outros passivos financeiros 1.096.884 is quoted from the balance sheet (page 2), and page 31 prints the same balance in parentheses; the footnote (i) of page 31 describes the reverse factoring of the subsidiaries; the pages do not say that the whole line is risco sacado.",
+  "supplier_finance: the Comgás balance of 84.105 stays inside suppliers, apart from the 1.096.884, so it is a second item.",
+  "acquisition_payable: Contraprestação a pagar 195.057 has no footnote that says which purchase it is for; the name and page 86 point to business combinations.",
+  "acquisition_payable: the 96.120 of Grupo PAX (page 87) is the amount set at the purchase on 2 January 2025, payable on the first and second anniversaries, so still open at the reference date; it looks separate from the 195.057, which is all in foreign currency (page 64) with only 9.629 due in 1 year (page 68), but the pages do not say where it is recorded.",
+  "acquisition_payable: Outras contas a pagar (ii) 11.854 is the earn-out of Biometano Verde Paulínia (footnote on page 62).",
+  "share_financing: the TRS on Rumo shares has a balance of 2.804.606 and a raised amount of 2.792.853 in the period; the second is given as period_total under rule 18.",
+  "share_repurchase: Obrigação de recompra de ações de controlada 3.844.648 (Cosan Dez) could also be share_financing, because investors paid 4.000.000 for preferred shares with a put; it is given once, by its printed name.",
+  "share_repurchase: the contingent put of Itaú on Cosan Nove has an exercise price of 2.488.636, and page 66 says that it is no financial obligation, so it is off_balance.",
+  "bank_guarantee: the 2.563.286 of fianças bancárias secures loans of Rumo that are in the loan note; it is given because a sentence prints the balance of the guarantees.",
+  "third_party_guarantee: page 67 prints Garantias financeiras 2.620.840 in the credit-risk table without saying who is guaranteed; page 54 denies guarantees only for related-party balances and page 16 denies only a duty to support Raízen, so the answer is not_found.",
+  "lease: Arrendamentos parcelados 805.884 and Arrendamento e concessão em litígio 2.786.696 (page 110) are Concessões a pagar, a separate liability, and are left out.",
+  "shareholder_loan: the related-party payables are to Raízen and to group companies, not to an owner.",
+  "lease_maturities: the split Circulante 982.991 and Não circulante 5.429.809 on page 44 is no schedule, so it is left out."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 44,
+   "quote": "Saldo em 31 de dezembro de 2025 18.145 6.412.800",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "contratos de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "6.412.800"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 2,
+   "quote": "Outros passivos financeiros 5 — — 1.096.884 770.103",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Outros passivos financeiros",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.096.884"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 32,
+   "quote": "fornecedores junto a instituições financeiras foi de R$ 84.105",
+   "source": "text",
+   "kind": "supplier_finance",
+   "name_as_written": "antecipações de recebíveis de fornecedores",
+   "counterparty": "instituições financeiras",
+   "measure": "balance",
+   "amounts": [
+    "84.105"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 31,
+   "quote": "Contraprestação a pagar — — (195.057) (246.256)",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Contraprestação a pagar",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "(195.057)"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 61,
+   "quote": "Outras contas a pagar (ii) (11.854) (12.362) — — (11.854) — — (12.362)",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Outras contas a pagar",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "(11.854)"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 87,
+   "quote": "o saldo de R$96.120 será liquidado em duas parcelas, nos primeiro e segundo aniversários da aquisição",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "saldo",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "96.120"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "not_stated"
+  },
+  {
+   "page": 15,
+   "quote": "Após atualização de juros, o saldo final em 31 de dezembro de 2025 era de R$ 2.804.606.",
+   "source": "text",
+   "kind": "share_financing",
+   "name_as_written": "financiamento",
+   "counterparty": "Banco Santander (Brasil) S.A. e BNP Paribas Brasil S.A.",
+   "measure": "balance",
+   "amounts": [
+    "2.804.606"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 15,
+   "quote": "O valor total da captação, líquido dos custos envolvidos, foi de R$ 2.792.853.",
+   "source": "text",
+   "kind": "share_financing",
+   "name_as_written": "captação",
+   "counterparty": "Banco Santander (Brasil) S.A. e BNP Paribas Brasil S.A.",
+   "measure": "period_total",
+   "amounts": [
+    "2.792.853"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 69,
+   "quote": "Saldo em 31 de dezembro de 2025 (Nota explicativa 2.1.10) 3.844.648",
+   "source": "table",
+   "kind": "share_repurchase",
+   "name_as_written": "Obrigação de recompra de ações de controlada",
+   "counterparty": "Bradesco e BTG",
+   "measure": "balance",
+   "amounts": [
+    "3.844.648"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 66,
+   "quote": "Em 31 de dezembro de 2025, o preço de exercício dessa opção é R$ 2.488.636.",
+   "source": "text",
+   "kind": "share_repurchase",
+   "name_as_written": "Opção de venda contingente",
+   "counterparty": "banco Itaú",
+   "measure": "balance",
+   "amounts": [
+    "2.488.636"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 41,
+   "quote": "Em 31 de dezembro de 2025, o saldo das fianças bancárias contratadas foi de R$ 2.563.286",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "fianças bancárias",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "2.563.286"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 68,
+   "quote": "Passivos de arrendamento (1.099.642) (1.078.819) (1.292.243) (20.529.560) (24.000.264) (20.948.336)",
+   "period_label": "Até 1 ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "(1.099.642)"
+   ],
+   "printed_as_outflow": true,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 68,
+   "quote": "Passivos de arrendamento (1.099.642) (1.078.819) (1.292.243) (20.529.560) (24.000.264) (20.948.336)",
+   "period_label": "De 1 a 2 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 24,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "(1.078.819)"
+   ],
+   "printed_as_outflow": true,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 68,
+   "quote": "Passivos de arrendamento (1.099.642) (1.078.819) (1.292.243) (20.529.560) (24.000.264) (20.948.336)",
+   "period_label": "De 2 a 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 24,
+   "to_months": 60,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "(1.292.243)"
+   ],
+   "printed_as_outflow": true,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 68,
+   "quote": "Passivos de arrendamento (1.099.642) (1.078.819) (1.292.243) (20.529.560) (24.000.264) (20.948.336)",
+   "period_label": "Acima de 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "(20.529.560)"
+   ],
+   "printed_as_outflow": true,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  }
+ ]
+}

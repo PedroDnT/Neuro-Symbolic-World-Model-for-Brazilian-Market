@@ -113,6 +113,25 @@ A duty to buy back shares, for example from the minority holders of a
 subsidiary. It is stored apart. It is not in our debt, and it can enter only the
 adjusted debt, by name.
 
+**Shareholder loan**:
+Money that a company owes to an owner outside its consolidated group. It is
+financing outside the loan note, so it is in our debt.
+_Avoid_: a loan between companies of the same group, which consolidation removes.
+
+**Third-party guarantee**:
+A promise to pay the debt of somebody outside the consolidated group. It is
+stored and enters no total.
+_Avoid_: a guarantee of the group's own debt.
+
+**Bank guarantee**:
+A guarantee that a bank or an insurer gives in favour of the company, for example
+for a lawsuit or a contract. It is stored and enters no total.
+_Avoid_: third-party guarantee, which the company gives.
+
+**Unclassified financing**:
+Financing that fits no named type. It is stored and enters no total until the
+owner gives it a type.
+
 ## FX transmission
 
 **FX debt**:
