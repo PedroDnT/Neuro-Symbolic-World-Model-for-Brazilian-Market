@@ -45,7 +45,9 @@
     "Preco_Medio_Ponderado_Mercado",
     "Valor_Diferenca_Aquisicao_Mercado"
    ],
-   "silo_tables": []
+   "silo_tables": [
+    "cvm_fre_acao_entregue"
+   ]
   },
   {
    "id": "fre:administrador_pcd",
@@ -146,7 +148,9 @@
     "Numero_Mandatos_Consecutivos",
     "Percentual_Participacao_Reunioes"
    ],
-   "silo_tables": []
+   "silo_tables": [
+    "cvm_fre_administrador"
+   ]
   },
   {
    "id": "fre:auditor",
@@ -175,7 +179,9 @@
     "Justificativa_Substituicao",
     "Razao_Apresentada"
    ],
-   "silo_tables": []
+   "silo_tables": [
+    "cvm_fre_auditor"
+   ]
   },
   {
    "id": "fre:capital_social",
@@ -220,7 +226,9 @@
     "Tipo_Classe_Acao_Preferencial",
     "Quantidade_Acoes"
    ],
-   "silo_tables": []
+   "silo_tables": [
+    "cvm_fre_capital_social_classe_acao"
+   ]
   },
   {
    "id": "fre:capital_social_titulo_conversivel",
@@ -239,7 +247,9 @@
     "Titulo_Conversivel_Acao",
     "Condicoes_Conversao"
    ],
-   "silo_tables": []
+   "silo_tables": [
+    "cvm_fre_capital_social_titulo_conversivel"
+   ]
   },
   {
    "id": "fre:distribuicao_capital",
@@ -287,7 +297,9 @@
     "Quantidade_Acoes_Preferenciais_Circulacao",
     "Percentual_Acoes_Preferenciais_Circulacao"
    ],
-   "silo_tables": []
+   "silo_tables": [
+    "cvm_fre_distribuicao_capital_classe_acao"
+   ]
   },
   {
    "id": "fre:empregado_pcd",
@@ -495,7 +507,9 @@
     "Numero_Mandatos_Consecutivos",
     "Percentual_Participacao_Reunioes"
    ],
-   "silo_tables": []
+   "silo_tables": [
+    "cvm_fre_membro_comite"
+   ]
   },
   {
    "id": "fre:mercado_estrangeiro",
@@ -523,7 +537,9 @@
     "Descricao_Banco_Depositario",
     "Descricao_Instituicao_Custodiante"
    ],
-   "silo_tables": []
+   "silo_tables": [
+    "cvm_fre_mercado_estrangeiro"
+   ]
   },
   {
    "id": "fre:outro_valor_mobiliario",
@@ -592,7 +608,9 @@
     "Valor_Mercado",
     "Valor_Contabil"
    ],
-   "silo_tables": []
+   "silo_tables": [
+    "cvm_fre_participacao_sociedade"
+   ]
   },
   {
    "id": "fre:posicao_acionaria",
@@ -632,7 +650,9 @@
     "Acionista_Controlador",
     "Participante_Acordo_Acionistas"
    ],
-   "silo_tables": []
+   "silo_tables": [
+    "cvm_fre_posicao_acionaria"
+   ]
   },
   {
    "id": "fre:posicao_acionaria_classe_acao",
@@ -652,7 +672,9 @@
     "Quantidade_Acoes",
     "Percentual_Acoes"
    ],
-   "silo_tables": []
+   "silo_tables": [
+    "cvm_fre_posicao_acionaria_classe_acao"
+   ]
   },
   {
    "id": "fre:relacao_familiar",
@@ -680,7 +702,9 @@
     "Tipo_Parentesco",
     "Observacao"
    ],
-   "silo_tables": []
+   "silo_tables": [
+    "cvm_fre_relacao_familiar"
+   ]
   },
   {
    "id": "fre:relacao_subordinacao",
@@ -708,7 +732,9 @@
     "Tipo_Relacao",
     "Observacao"
    ],
-   "silo_tables": []
+   "silo_tables": [
+    "cvm_fre_relacao_subordinacao"
+   ]
   },
   {
    "id": "fre:remuneracao_acao",
@@ -733,7 +759,9 @@
     "Preco_Medio_Ponderado_Opcoes_Perdidas",
     "Preco_Medio_Ponderado_Opcoes_Exercidas"
    ],
-   "silo_tables": []
+   "silo_tables": [
+    "cvm_fre_remuneracao_acao"
+   ]
   },
   {
    "id": "fre:remuneracao_maxima_minima_media",
@@ -758,7 +786,9 @@
     "Valor_Medio_Remuneracao",
     "Observacao"
    ],
-   "silo_tables": []
+   "silo_tables": [
+    "cvm_fre_remuneracao_maxima_minima_media"
+   ]
   },
   {
    "id": "fre:remuneracao_total_orgao",
@@ -796,7 +826,9 @@
     "Baseada_Acoes",
     "Observacao"
    ],
-   "silo_tables": []
+   "silo_tables": [
+    "cvm_fre_remuneracao_orgao"
+   ]
   },
   {
    "id": "fre:remuneracao_variavel",
@@ -825,7 +857,9 @@
     "Participacao_Valor_Metas_Atingidas",
     "Participacao_Valor_Efetivo"
    ],
-   "silo_tables": []
+   "silo_tables": [
+    "cvm_fre_remuneracao_variavel"
+   ]
   },
   {
    "id": "fre:responsavel",
@@ -863,7 +897,9 @@
     "Quantidade_Pessoa_Juridica",
     "Quantidade_Investidor"
    ],
-   "silo_tables": []
+   "silo_tables": [
+    "cvm_fre_titular_valor_mobiliario"
+   ]
   },
   {
    "id": "fre:titulo_exterior",
@@ -895,7 +931,9 @@
     "Condicao_Alteracao_Direitos",
     "Outras_Caracteristicas"
    ],
-   "silo_tables": []
+   "silo_tables": [
+    "cvm_fre_titulo_exterior"
+   ]
   },
   {
    "id": "fre:transacao_parte_relacionada",
@@ -928,7 +966,9 @@
     "Posicao_Contratual_Emissor",
     "Especificacao_Posicao_Contratual_Emissor"
    ],
-   "silo_tables": []
+   "silo_tables": [
+    "cvm_fre_transacao_parte_relacionada"
+   ]
   }
  ]
 }

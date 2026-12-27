@@ -50,9 +50,14 @@
   "url": null
  },
  "silo": {
-  "status": "absent",
-  "tables": [],
-  "pointer": "Looked in docs/reference/DATA_INVENTORY.md, docs/reference/CIA_DATA_MAP.md section 2, docs/waves/specs/F4.md (\"The other 29 FRE tables\" are out of scope) and src/store: no table"
+  "status": "read",
+  "tables": [
+   "cvm_fre_remuneracao_maxima_minima_media",
+   "cvm_fre_remuneracao_variavel",
+   "cvm_fre_remuneracao_acao",
+   "cvm_fre_acao_entregue"
+  ],
+  "pointer": "src/store/migrations/112_cvm_fre_governance_more.sql; the tables had rows on 2026-12-27"
  },
  "opened": [
   {
@@ -66,8 +71,8 @@
    "opened": "2026-12-27"
   }
  ],
- "candidate": true,
- "reason": "The highest pay, the bonus target and the bonus paid by body. The plan F4 of SILO-BZ takes only the total by body.",
+ "candidate": false,
+ "reason": "The highest pay, the bonus target and the bonus paid by body.",
  "question": "O bônus pago seguiu a meta, e quanto ganhou o executivo mais bem pago?",
  "feeds": {
   "entities": [

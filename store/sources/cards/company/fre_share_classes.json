@@ -49,9 +49,13 @@
   "url": null
  },
  "silo": {
-  "status": "absent",
-  "tables": [],
-  "pointer": "Looked in docs/reference/DATA_INVENTORY.md, docs/reference/CIA_DATA_MAP.md section 2, docs/waves/specs/F4.md (\"The other 29 FRE tables\" are out of scope) and src/store: no table"
+  "status": "read",
+  "tables": [
+   "cvm_fre_posicao_acionaria_classe_acao",
+   "cvm_fre_capital_social_classe_acao",
+   "cvm_fre_distribuicao_capital_classe_acao"
+  ],
+  "pointer": "src/store/migrations/113_cvm_fre_capital_holdings.sql; the tables had rows on 2026-12-27"
  },
  "opened": [
   {
@@ -60,8 +64,8 @@
    "opened": "2026-12-27"
   }
  ],
- "candidate": true,
- "reason": "The stake by class of preferred share. Take it with the table of shareholders of the plan F4: it has the same ID_Acionista.",
+ "candidate": false,
+ "reason": "The stake by class of preferred share. It has the same ID_Acionista.",
  "question": "Quem tem as ações preferenciais de cada classe?",
  "feeds": {
   "entities": [

@@ -55,11 +55,11 @@
   "url": null
  },
  "silo": {
-  "status": "registered_only",
+  "status": "read",
   "tables": [
-   "cia_filing"
+   "cia_parecer"
   ],
-  "pointer": "docs/reference/CIA_DATA_MAP.md:67 and src/pipeline/ingest_cia.py:346: the member \"parecer\" is downloaded, parsed and dropped; cia_filing has only the header of the filing"
+  "pointer": "src/store/migrations/115_cia_parecer.sql: 1 row for each part of the text, DFP from 2010 and ITR from 2011; not served in the API; the tables had rows on 2026-12-27"
  },
  "opened": [
   {
@@ -68,8 +68,8 @@
    "opened": "2026-12-27"
   }
  ],
- "candidate": true,
- "reason": "The type of opinion is already a code. The DFP file of 2025 has 676 auditor reports of 675 companies: 645 clean, 20 with a reservation, 9 denied and 2 adverse. The file cuts each report into parts of about 8,000 characters and repeats the type on each part (1,698 rows), so count part 1 only. SILO-BZ downloads this file each day and drops it.",
+ "candidate": false,
+ "reason": "The type of opinion is already a code. The DFP file of 2025 has 676 auditor reports of 675 companies: 645 clean, 20 with a reservation, 9 denied and 2 adverse. The file cuts each report into parts of about 8,000 characters and repeats the type on each part (1,698 rows), so count part 1 only. SILO-BZ loads this table since 2026-12-26.",
  "question": "Quais companhias tiveram ressalva, opinião adversa ou negativa de opinião?",
  "feeds": {
   "entities": [
@@ -87,7 +87,7 @@
  },
  "value": {
   "score": 3,
-  "reason": "A denied or adverse opinion changes a credit decision, and SILO-BZ does not show it."
+  "reason": "A denied or adverse opinion changes a credit decision. SILO-BZ holds it and does not serve it yet."
  },
  "effort": {
   "score": 1,

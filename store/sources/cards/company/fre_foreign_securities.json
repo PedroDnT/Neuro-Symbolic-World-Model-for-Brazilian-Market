@@ -55,9 +55,12 @@
   "url": null
  },
  "silo": {
-  "status": "absent",
-  "tables": [],
-  "pointer": "Looked in docs/reference/DATA_INVENTORY.md, docs/reference/CIA_DATA_MAP.md section 2, docs/waves/specs/F4.md (\"The other 29 FRE tables\" are out of scope) and src/store: no table"
+  "status": "read",
+  "tables": [
+   "cvm_fre_titulo_exterior",
+   "cvm_fre_mercado_estrangeiro"
+  ],
+  "pointer": "src/store/migrations/113_cvm_fre_capital_holdings.sql; the tables had rows on 2026-12-27"
  },
  "opened": [
   {
@@ -71,8 +74,8 @@
    "opened": "2026-12-27"
   }
  ],
- "candidate": true,
- "reason": "138 rows (132 distinct names of securities) of 36 companies, with maturity and balance; SILO-BZ reads only the domestic debt. The ISIN is not a column and is in some names only.",
+ "candidate": false,
+ "reason": "138 rows (132 distinct names of securities) of 36 companies, with maturity and balance; SILO-BZ reads them since 2026-12. The ISIN is not a column and is in some names only.",
  "question": "Quanto a companhia deve em bonds, e quando vencem?",
  "feeds": {
   "entities": [

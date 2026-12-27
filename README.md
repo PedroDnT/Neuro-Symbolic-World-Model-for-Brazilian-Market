@@ -8,7 +8,8 @@ Read the 1-page summary first: [`docs/CASE_STUDY.md`](docs/CASE_STUDY.md).
 
 The contagion project is frozen. The work now is on market data that nobody reads:
 
-- [`store/sources/README.md`](store/sources/README.md) (in Portuguese): a map of 137 sources, with 70 that are worth reading and the order to do it.
+- [`store/sources/README.md`](store/sources/README.md) (in Portuguese): a map of 137 sources, with 62 that are worth reading and the order to do it.
+- [`docs/SILO_TRUSTEE_REPORTS.md`](docs/SILO_TRUSTEE_REPORTS.md): the plan to load the reports of the trustees in SILO-BZ. It is a proposal.
 - [`src/linked/`](src/linked/): a store that links companies, instruments, documents and facts, each fact with its evidence.
 - [`plan.md`](plan.md): the plan and its state.
 

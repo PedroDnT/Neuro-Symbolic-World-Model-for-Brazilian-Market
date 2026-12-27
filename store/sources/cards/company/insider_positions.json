@@ -56,9 +56,12 @@
   "url": null
  },
  "silo": {
-  "status": "planned",
-  "tables": [],
-  "pointer": "docs/waves/specs/F3.md: tables cvm_vlmo_filing and cvm_vlmo_movement, not built in the commit of the list"
+  "status": "read",
+  "tables": [
+   "cvm_vlmo_filing",
+   "cvm_vlmo_movement"
+  ],
+  "pointer": "src/store/migrations/109_cvm_vlmo.sql; the tables had rows on 2026-12-27"
  },
  "opened": [
   {

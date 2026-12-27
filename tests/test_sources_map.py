@@ -117,7 +117,7 @@ def test_readme_loaded_tables_have_the_counts_of_the_linked_store():
              for row in rows(section("Já carregadas neste repositório"))[1:]}
     assert shown == {"fre_subsidiaries": counts["company_control"], "fre_auditor": counts["service"],
                      "audit_opinion": counts["audit_opinion"]}
-    assert shown.keys() <= CANDIDATES.keys()
+    assert all(CARDS[name].silo.status == "read" for name in shown)  # the page says that SILO-BZ reads them too
 
 
 def test_readme_names_every_card_that_was_not_opened():
