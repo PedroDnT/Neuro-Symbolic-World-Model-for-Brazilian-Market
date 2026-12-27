@@ -283,6 +283,36 @@
      ]
     ]
    }
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "53955000"
+   ],
+   "page": 41,
+   "quote": "R$ 53.955 foram pagos em 5 de janeiro de 2026",
+   "value": "53955000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Part of the price of Gelprime that was open at 31/12/2025. Both readers missed it, and 1 model of the first benchmark found it."
+   }
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "32664000"
+   ],
+   "page": 41,
+   "quote": "O saldo, estimado em R$ 32.664, refere-se ao valor justo apurado referente a earnout",
+   "value": "32664000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "The earn-out of Gelprime. Both readers missed it, and 2 models of the first benchmark found it."
+   }
   }
  ]
 }

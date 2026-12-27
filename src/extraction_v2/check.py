@@ -586,13 +586,15 @@ def _clean_markdown(quote: str) -> str:
 
 
 class _Checker:
+    page_class = PageText  # src/obligations/check.py reads 1 heading more
+
     def __init__(self, pages: Iterable[Page], *, run_id: str, reference_date: date, reader: str,
                  filed_debt: Optional[Decimal]) -> None:
         pages = list(pages)
         if len({(page.cd_cvm, page.id_doc) for page in pages}) != 1:
             raise ValueError("the pages are not of exactly 1 filing")
         self.source = {"cd_cvm": pages[0].cd_cvm, "id_doc": pages[0].id_doc, "run_id": run_id}
-        self.pages = {page.page: PageText(page.text_layer) for page in pages}
+        self.pages = {page.page: self.page_class(page.text_layer) for page in pages}
         self.reference, self.reader, self.filed = reference_date, reader, filed_debt
         self.closes_in_december = (reference_date.month, reference_date.day) == (12, 31)
         self.result = CheckResult()

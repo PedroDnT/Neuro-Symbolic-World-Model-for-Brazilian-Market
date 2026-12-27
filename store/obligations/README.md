@@ -36,7 +36,7 @@ Of the 154 facts in the key, 74 are maturities of leases. The other 80 are balan
   puts the labels too far from the amounts for 1 quote. `set_aside.json` holds the 3 periods, so that a score does not count
   them as wrong.
 
-- `docs/BENCHMARK_OBLIGATIONS.md` lists the errors of the key that the first run of 2 models showed. They are not corrected yet.
+- `docs/BENCHMARK_OBLIGATIONS.md` lists the errors of the key that the first run of 2 models showed. They are corrected in the key of round 2.
 
 ## Commands
 

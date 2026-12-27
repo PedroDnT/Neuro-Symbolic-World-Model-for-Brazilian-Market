@@ -179,7 +179,7 @@ def key_of(store: Path, id_doc: int) -> tuple[dict[str, str], set[tuple], dict[t
     facts, instead = {tuple(one["fact"]) for one in settled["agreed"]}, {}
     for one in settled["decided"]:
         take = one["decision"]["take"]
-        if take == "keep":
+        if take in ("keep", "add"):
             facts.add(tuple(one["fact"]))
         elif take == "accept_instead":
             instead[tuple(one["fact"])] = [tuple(fact) for fact in one["decision"]["instead_of"]]
@@ -224,6 +224,22 @@ def score(out: Path, store: Path = STORE) -> dict[str, Any]:
     return scores
 
 
+def together(out: Path, store: Path = STORE) -> dict[str, Any]:
+    """The facts that at least 1 model gives, and those that all models give. The maturities of leases are not in it."""
+    directories, parts = sorted(path for path in out.iterdir() if path.is_dir()), {"any": [], "all": []}
+    for filing in filings(store).values():
+        pages, given = read_pages(filing, store / "pages"), []
+        for directory in directories:
+            path = directory / f"{filing.id_doc}.json"
+            facts = settle_run(read_json(path), pages, filing)[1] if path.exists() else set()
+            given.append({fact for fact in facts if fact[0] != "lease_maturity"})
+        _, gold, instead = key_of(store, filing.id_doc)
+        gold = {fact for fact in gold if fact[0] != "lease_maturity"}
+        parts["any"].append(pair(gold, set.union(*given), instead))
+        parts["all"].append(pair(gold, set.intersection(*given), instead))
+    return {name: rates(value) for name, value in parts.items()}
+
+
 def _plain(value: Any) -> Any:
     if isinstance(value, Fraction):
         return f"{float(value):.3f}"
@@ -245,10 +261,11 @@ def main(arguments: Optional[list[str]] = None, *, http_client: Any = None) -> i
     if given.score:
         if not given.out:
             parser.error("--score needs --out")
-        result = _plain(score(given.out))
-        write_json(given.out / "score.json", result)
+        result, both = _plain(score(given.out)), _plain(together(given.out))
+        write_json(given.out / "score.json", {**result, "together": both})
         for model, one in result.items():
             print(model, one["score"], {name: one[name] for name in ("questions", "facts", "lease_maturities")}, one["cost_usd"], one["failed"])
+        print("together", both)
         return 0
     if not given.models or (given.dry_run and not given.prices) or (not given.dry_run and not (given.out and given.cap)):
         parser.error("give the models, with --dry-run and --prices, or with --out and --cap")

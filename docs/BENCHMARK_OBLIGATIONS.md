@@ -92,3 +92,25 @@ The scores above stay as they are. Both readers of the key missed these:
 - Marfrig, page 41: 53.955 paid on 05/01/2026 and an earn-out of 32.664 for the purchase of Gelprime. The models are right.
 - The row "Circulante" of a lease table is in the key for Rede D'Or and not for Cosan, Petrobras, Azul and Localiza.
   Rule 23 of the instructions counts it, so 5 maturities that are booked as wrong are right.
+
+## Round 2: rule
+
+**This rule was committed before the first call of round 2.** The models, the filings, the input, the 3 numbers and the score are those of
+round 1. The replies are in `store/benchmark_obligations_round2/`. These things changed:
+
+- **Instructions** `obligations-v2`: a 2nd amount of the same kind, the volume beside the balance, what is still open for a purchase,
+  and the amount of a bank guarantee instead of that of the lawsuit.
+- **Check**: it accepts the last line of a table of movements, a plural in the name, and "R$ 3,2 bilhões" as an amount.
+- **Key**: 2 facts of Marfrig are added (82 facts now), and the "Circulante" row of a lease table gives no point and costs no point
+  where the readers left it out.
+- **Cap**: US$ 1.74, so that both rounds together stay under US$ 2.
+
+The replies of round 1, scored again with the new check and the new key, are the base of the comparison:
+
+| Round 1, scored again | Score | Questions F1 | Facts F1 | Lease maturities F1 |
+|---|---|---|---|---|
+| `meta/muse-ember-1.1` | 0.923 | 0.970 | 0.814 | 0.986 |
+| `mistralai/mistral-5-flash` | 0.919 | 0.929 | 0.828 | 1.000 |
+
+The instructions, the check and the key were corrected with these same 12 filings in view. The numbers of round 2 are therefore
+too good, and only new companies can give an honest rate.

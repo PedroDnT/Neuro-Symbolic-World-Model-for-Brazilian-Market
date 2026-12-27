@@ -144,6 +144,10 @@ def settle(found: dict[str, Any], decisions: list[dict[str, Any]]) -> list[str]:
     unused, questions, taken = [], found["questions"], []
     for decision in decisions:
         fact, take = decision["fact"], decision["take"]
+        if take == "add":  # a fact that both readers missed
+            taken.append({"fact": fact, "page": decision["page"], "quote": decision["quote"], "value": fact[-1], "decision": {
+                name: decision[name] for name in ("take", "by", "reason")}})
+            continue
         if take not in ("keep", "leave_out", "accept_instead") or (take == "accept_instead") != ("instead_of" in decision):
             raise ValueError(f"not a decision: {decision}")
         side = next((questions[name] for name in ("only_in_A", "only_in_B")
