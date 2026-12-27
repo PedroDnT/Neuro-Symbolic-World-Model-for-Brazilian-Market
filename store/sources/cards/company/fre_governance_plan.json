@@ -78,9 +78,14 @@
   "url": null
  },
  "silo": {
-  "status": "planned",
-  "tables": [],
-  "pointer": "docs/waves/specs/F4.md: 4 tables in migration 106, not built in the commit of the list"
+  "status": "read",
+  "tables": [
+   "cvm_fre_posicao_acionaria",
+   "cvm_fre_remuneracao_orgao",
+   "cvm_fre_transacao_parte_relacionada",
+   "cvm_fre_administrador"
+  ],
+  "pointer": "src/store/migrations/110_cvm_fre_governance.sql; the tables had rows on 2026-12-27"
  },
  "opened": [
   {

@@ -82,6 +82,7 @@
    "silo_tables": [
     "cia_account",
     "cia_filing",
+    "cia_parecer",
     "cia_share_count"
    ]
   },
@@ -122,6 +123,7 @@
    "silo_tables": [
     "cia_account",
     "cia_filing",
+    "cia_parecer",
     "cia_share_count"
    ]
   },
@@ -130,7 +132,10 @@
    "name": "cia_aberta-doc-vlmo",
    "group": "company",
    "url": "https://dados.cvm.gov.br/dataset/cia_aberta-doc-vlmo",
-   "silo_tables": []
+   "silo_tables": [
+    "cvm_vlmo_filing",
+    "cvm_vlmo_movement"
+   ]
   },
   {
    "id": "cvm:cia_aberta-eventos-recompra_acoes",

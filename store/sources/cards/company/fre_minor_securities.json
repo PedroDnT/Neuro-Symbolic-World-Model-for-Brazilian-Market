@@ -48,9 +48,12 @@
   "url": null
  },
  "silo": {
-  "status": "absent",
-  "tables": [],
-  "pointer": "Looked in docs/reference/DATA_INVENTORY.md, docs/reference/CIA_DATA_MAP.md section 2, docs/waves/specs/F4.md (\"The other 29 FRE tables\" are out of scope) and src/store: no table"
+  "status": "read",
+  "tables": [
+   "cvm_fre_capital_social_titulo_conversivel",
+   "cvm_fre_titular_valor_mobiliario"
+  ],
+  "pointer": "src/store/migrations/113_cvm_fre_capital_holdings.sql; the tables had rows on 2026-12-27"
  },
  "opened": [
   {
@@ -64,7 +67,7 @@
    "opened": "2026-12-27"
   }
  ],
- "candidate": true,
+ "candidate": false,
  "reason": "Number of holders of each type of debt, and 25 rows on convertible securities.",
  "question": "Quantas pessoas físicas têm debêntures da companhia?",
  "feeds": {

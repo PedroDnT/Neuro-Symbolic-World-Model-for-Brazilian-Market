@@ -32,9 +32,13 @@
   "url": "https://dadosabertos.bcb.gov.br/api/3/action/package_search?q=ifdata&rows=5"
  },
  "silo": {
-  "status": "planned",
-  "tables": [],
-  "pointer": "docs/waves/specs/F2.md:11-24 and plan.md:21: 2 tables, migration 104"
+  "status": "read",
+  "tables": [
+   "bcb_ifdata_institution",
+   "bcb_ifdata_account",
+   "bcb_ifdata_value"
+  ],
+  "pointer": "src/store/migrations/108_bcb_ifdata.sql; the tables had rows on 2026-12-27"
  },
  "opened": [],
  "candidate": false,
