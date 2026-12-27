@@ -1,0 +1,65 @@
+{
+ "id": "receita_partners",
+ "name": "Receita Federal: sócios pessoa jurídica (QSA)",
+ "group": "other",
+ "covers": [
+  "other:sector_regulators"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company and the shareholder",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "src/store/migrations/98_credit_entity_pgfn.sql:4-26: the 8-digit root is required on both sides"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "Not counted"
+ },
+ "access": {
+  "status": "open",
+  "note": "The same host as the CNPJ register."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "read",
+  "tables": [
+   "credit_entity_graph"
+  ],
+  "pointer": "src/pipeline/ingest_qsa.py:1 and src/parsers/receita_qsa.py:19: only the shareholders that are companies, for a watch list"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "SILO-BZ already reads it for a list of companies.",
+ "question": "De que empresas uma empresa é sócia?",
+ "feeds": {
+  "entities": [
+   "company"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "controls",
+    "object": "company"
+   }
+  ]
+ },
+ "value": {
+  "score": 3,
+  "reason": "Who owns whom, without a percentage."
+ },
+ "effort": {
+  "score": 2,
+  "reason": "Large files, read only for a list."
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "id": "susep_sanctions",
+ "name": "SUSEP: processos sancionadores julgados",
+ "group": "other",
+ "covers": [
+  "other:sector_regulators"
+ ],
+ "facts": [
+  {
+   "fact": "lawsuit",
+   "quote": "SOMBRERO SEGUROS S/A",
+   "column": "3rd column (no header)",
+   "url": "https://www.gov.br/susep/pt-br/arquivos/arquivos-dados-abertos/procsjulgados1ainstancia_nov_2025.csv/@@download/file",
+   "opened": "2026-12-27"
+  }
+ ],
+ "keys": [
+  {
+   "key": "process_number",
+   "of": "the process",
+   "printed": true,
+   "fill_rate": 1.0,
+   "basis": "each row of the file starts with it"
+  },
+  {
+   "key": "cnpj",
+   "of": "the punished company",
+   "printed": false,
+   "fill_rate": 0.0,
+   "basis": "not printed: only the name"
+  }
+ ],
+ "format": [
+  "csv"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "1 file for each month; the file of November 2025 was opened, the rows were not counted"
+ },
+ "access": {
+  "status": "open",
+  "note": "Files on gov.br without login; the main site www2.susep.gov.br answered with an error."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Not found: searched docs/reference/DATA_INVENTORY.md, docs/planning/OPEN_ITEMS.md:857-868, src/ and docs/reference/research/ of SILO-BZ"
+ },
+ "opened": [
+  {
+   "url": "https://www.gov.br/susep/pt-br/arquivos/arquivos-dados-abertos/procsjulgados1ainstancia_nov_2025.csv/@@download/file",
+   "layout": "CSV without a header: process, item, name, date, result, reason, penalty, rule",
+   "opened": "2026-12-27"
+  }
+ ],
+ "candidate": false,
+ "reason": "Small, without a CNPJ and mixed with persons. The accounts of the insurers (card susep_ses) come first.",
+ "question": "Quais seguradoras foram punidas por falta de reservas?",
+ "feeds": {
+  "entities": [
+   "company",
+   "lawsuit"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "sued_in",
+    "object": "lawsuit"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "\"Insuficiência de cobertura das reservas técnicas\" is an early sign for an insurer."
+ },
+ "effort": {
+  "score": 2,
+  "reason": "No header, no CNPJ, the layout changed between months, and the names of persons have to be dropped."
+ }
+}

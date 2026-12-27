@@ -1,0 +1,65 @@
+{
+ "id": "b3_cra_prospectus_archive",
+ "name": "B3: arquivo de prospectos de CRA",
+ "group": "other",
+ "covers": [
+  "other:b3"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "asset_code",
+   "of": "the certificate",
+   "printed": true,
+   "fill_rate": null,
+   "basis": "not checked: no document was opened"
+  }
+ ],
+ "format": [
+  "pdf"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "Not counted"
+ },
+ "access": {
+  "status": "blocked",
+  "note": "The page of the terms on www.b3.com.br refused a plain client with 403, so the terms were not read. www.b3.com.br was not asked again."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "docs/reference/research/issue-document-sites.md:58: the page was read once by a search tool; no fetcher"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: the host refused. Known from a note of SILO-BZ.",
+ "question": "Quem é o devedor e qual é a garantia de um CRA antigo?",
+ "feeds": {
+  "entities": [
+   "certificate",
+   "guarantee",
+   "document"
+  ],
+  "relations": [
+   {
+    "subject": "certificate",
+    "relation": "guaranteed_by",
+    "object": "company"
+   }
+  ]
+ },
+ "value": {
+  "score": 2,
+  "reason": "Debtor, guarantee and collateral of a certificate; the fund register has the same type of document for newer offers."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "Long documents, and the host refused."
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "id": "rating_sp",
+ "name": "S&P Global Ratings Brasil",
+ "group": "other",
+ "covers": [
+  "other:rating_agencies"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the rated issuer",
+   "printed": false,
+   "fill_rate": null,
+   "basis": "not checked: no rating page was opened"
+  }
+ ],
+ "format": [
+  "html",
+  "pdf"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "Not counted: no rating page was opened"
+ },
+ "access": {
+  "status": "blocked",
+  "note": "The Brazilian legal page answered a plain client; www.spglobal.com refused with 403, so the general terms were not read on the live page."
+ },
+ "terms": {
+  "read": true,
+  "quote": "nem armazenada em um banco de dados ou sistema de recuperação sem a prévia autorização por escrito da Standard & Poor’s Financial Services LLC",
+  "url": "https://brazil.ratings.spglobal.com/ratings/pt/regulatory/content/legal-disclaimer"
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Not found: searched docs/reference/DATA_INVENTORY.md, docs/planning/OPEN_ITEMS.md:857-868, src/ and docs/reference/research/ of SILO-BZ"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: the legal notice forbids it. Take the grade, the agency and the date from the documents of the issuer and of the trustee (20-F, trustee report), not from the site of the agency.",
+ "question": "Que nota a S&P deu a cada emissor e emissão, e quando mudou?",
+ "feeds": {
+  "entities": [
+   "issuer",
+   "rating",
+   "rating_agency"
+  ],
+  "relations": [
+   {
+    "subject": "issuer",
+    "relation": "has_rating",
+    "object": "rating"
+   }
+  ]
+ },
+ "value": {
+  "score": 3,
+  "reason": "A rating changes a price, and no open table has the history."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "The legal notice forbids storing a rating in a database without a written permission."
+ }
+}

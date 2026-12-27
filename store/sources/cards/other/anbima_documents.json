@@ -1,0 +1,71 @@
+{
+ "id": "anbima_documents",
+ "name": "ANBIMA Data: documentos das debêntures",
+ "group": "other",
+ "covers": [
+  "other:anbima"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "asset_code",
+   "of": "the debenture",
+   "printed": true,
+   "fill_rate": null,
+   "basis": "the address of the page has the code (docs/reference/research/credit-issue-documents.md:74); not opened here"
+  }
+ ],
+ "format": [
+  "pdf",
+  "html"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "Not counted here. docs/reference/research/credit-issue-documents.md:74 of SILO-BZ: the home page of ANBIMA Data shows 28.708 documents of debentures"
+ },
+ "access": {
+  "status": "open",
+  "note": "The pages open without login; the terms of the portal forbid automated access."
+ },
+ "terms": {
+  "read": true,
+  "quote": "Neste portal ou aplicativo é terminantemente proibida a utilização de aplicativos spider ou de mineração de dados, de qualquer tipo ou espécie",
+  "url": "https://www.anbima.com.br/pt_br/termos-de-uso.htm"
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "docs/reference/research/credit-issue-documents.md:74: seen and not read, because the terms forbid automated collection"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: the terms forbid automated access. Known from a note of SILO-BZ. Ask ANBIMA whether the permission of SILO-BZ covers the documents.",
+ "question": "Onde está a escritura e o aditamento de cada debênture pelo código do ativo?",
+ "feeds": {
+  "entities": [
+   "debenture",
+   "document",
+   "covenant"
+  ],
+  "relations": [
+   {
+    "subject": "issuer",
+    "relation": "issued",
+    "object": "debenture"
+   },
+   {
+    "subject": "debenture",
+    "relation": "has_covenant",
+    "object": "covenant"
+   }
+  ]
+ },
+ "value": {
+  "score": 3,
+  "reason": "Deeds, amendments and trustee reports by asset code, in 1 place."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "It needs a permission; the pages need a browser."
+ }
+}

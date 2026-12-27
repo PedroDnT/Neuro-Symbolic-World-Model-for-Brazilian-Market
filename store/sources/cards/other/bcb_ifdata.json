@@ -1,0 +1,58 @@
+{
+ "id": "bcb_ifdata",
+ "name": "Banco Central: IF.data (contas trimestrais dos bancos)",
+ "group": "other",
+ "covers": [
+  "other:central_bank"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the institution",
+   "printed": true,
+   "fill_rate": null,
+   "basis": "docs/waves/specs/F2.md:24: an 8-digit root where IF.data gives a root; not checked here"
+  }
+ ],
+ "format": [
+  "json"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "Not counted"
+ },
+ "access": {
+  "status": "blocked",
+  "note": "The first request to olinda.bcb.gov.br (sanctions) worked; the next one (IF.data) was rejected with HTTP 403 and \"Requisição inválida\", and the host was not asked again. SILO-BZ reads other services of the same host."
+ },
+ "terms": {
+  "read": true,
+  "quote": "Open Data Commons Open Database License (ODbL)",
+  "url": "https://dadosabertos.bcb.gov.br/api/3/action/package_search?q=ifdata&rows=5"
+ },
+ "silo": {
+  "status": "planned",
+  "tables": [],
+  "pointer": "docs/waves/specs/F2.md:11-24 and plan.md:21: 2 tables, migration 104"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: the request was rejected. A plan of SILO-BZ has it already.",
+ "question": "Como estão o capital e a inadimplência dos bancos emissores?",
+ "feeds": {
+  "entities": [
+   "issuer",
+   "company"
+  ],
+  "relations": []
+ },
+ "value": {
+  "score": 3,
+  "reason": "The accounts and the capital of banks that issue letters and lead offers, also of banks that are not listed."
+ },
+ "effort": {
+  "score": 1,
+  "reason": "Open API without a key; the plan has the fields."
+ }
+}

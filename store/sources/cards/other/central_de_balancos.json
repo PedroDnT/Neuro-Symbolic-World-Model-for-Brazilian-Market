@@ -1,0 +1,60 @@
+{
+ "id": "central_de_balancos",
+ "name": "Central de Balanços (SPED): demonstrações de companhias fechadas",
+ "group": "other",
+ "covers": [
+  "other:official_gazettes"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "cnpj",
+   "of": "the company",
+   "printed": true,
+   "fill_rate": null,
+   "basis": "the public page searches by CNPJ (route demonstracoes/:cnpj/:ano/:tipo in its code); no document was opened"
+  }
+ ],
+ "format": [
+  "pdf",
+  "xml"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "Not counted here. cfo.com.br, seen in a search index, says 245,980 documents of 33,500 companies in December 2026, 57,152 of them in XBRL"
+ },
+ "access": {
+  "status": "blocked",
+  "note": "The page is an application with a reCAPTCHA key in its code. 2 plain requests to the address of its service gave the page and no data. The captcha was not passed."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "absent",
+  "tables": [],
+  "pointer": "Not found: searched docs/reference/DATA_INVENTORY.md, docs/planning/OPEN_ITEMS.md:857-868, src/ and docs/reference/research/ of SILO-BZ"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "NOT OPENED: the search has a captcha. Ask SERPRO or Receita Federal for access to the files; it is the largest hole in the map for closed issuers.",
+ "question": "Qual é o balanço da companhia fechada que emitiu a debênture ou deve o CRI?",
+ "feeds": {
+  "entities": [
+   "company",
+   "issuer",
+   "document"
+  ],
+  "relations": []
+ },
+ "value": {
+  "score": 3,
+  "reason": "Statements of closed companies, the issuers and debtors that CVM does not have; a paid service sells them."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "A captcha guards the search, and most files are PDF."
+ }
+}

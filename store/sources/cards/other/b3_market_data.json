@@ -1,0 +1,83 @@
+{
+ "id": "b3_market_data",
+ "name": "B3: preços, derivativos, aluguel, índices, eventos e negociação de renda fixa",
+ "group": "other",
+ "covers": [
+  "other:b3"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "ticker",
+   "of": "the instrument",
+   "printed": true,
+   "fill_rate": null,
+   "basis": "docs/reference/DATA_INVENTORY.md:74-109: the ticker is in the key of the quote tables; no fill rate was counted"
+  },
+  {
+   "key": "isin",
+   "of": "the instrument",
+   "printed": true,
+   "fill_rate": null,
+   "basis": "docs/reference/DATA_INVENTORY.md:109: b3_instrument_registry has the ISIN; no fill rate was counted"
+  }
+ ],
+ "format": [
+  "txt",
+  "csv",
+  "json",
+  "xml"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "Not counted here"
+ },
+ "access": {
+  "status": "open",
+  "note": "SILO-BZ downloads these files without login. The page of the terms on www.b3.com.br refused a plain client with 403, so the terms were not read. docs/adr/0004-debenture-market-data-sources.md says that the terms of B3 restrict redistribution."
+ },
+ "terms": {
+  "read": false,
+  "quote": null,
+  "url": null
+ },
+ "silo": {
+  "status": "read",
+  "tables": [
+   "b3_cotahist",
+   "b3_trade_consolidated",
+   "b3_lending_open_position",
+   "b3_lending_rate",
+   "b3_lending_trade",
+   "b3_investor_participation",
+   "b3_index_portfolio",
+   "b3_index_level",
+   "b3_instrument_registry",
+   "b3_futures_settlement",
+   "b3_reference_rate",
+   "b3_corporate_event",
+   "b3_cash_dividend"
+  ],
+  "pointer": "docs/reference/DATA_INVENTORY.md:70-148"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "SILO-BZ already reads it.",
+ "question": "A que preço e volume cada papel foi negociado?",
+ "feeds": {
+  "entities": [
+   "share",
+   "debenture",
+   "fund"
+  ],
+  "relations": []
+ },
+ "value": {
+  "score": 3,
+  "reason": "Prices."
+ },
+ "effort": {
+  "score": 2,
+  "reason": "Open files, but some are kept by B3 only for a short time."
+ }
+}

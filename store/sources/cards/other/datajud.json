@@ -1,0 +1,73 @@
+{
+ "id": "datajud",
+ "name": "CNJ DataJud: metadados de processos judiciais",
+ "group": "other",
+ "covers": [
+  "other:courts"
+ ],
+ "facts": [],
+ "keys": [
+  {
+   "key": "process_number",
+   "of": "the lawsuit",
+   "printed": true,
+   "fill_rate": null,
+   "basis": "Portaria CNJ 374/2026, art. 3, I: the API gives at least the number; no call was made"
+  },
+  {
+   "key": "cnpj",
+   "of": "the parties",
+   "printed": true,
+   "fill_rate": null,
+   "basis": "not checked. Portaria CNJ 374/2026, art. 3, XI, now orders that the parties are given when they are companies"
+  }
+ ],
+ "format": [
+  "json"
+ ],
+ "documents": {
+  "count": null,
+  "basis": "Not counted"
+ },
+ "access": {
+  "status": "login",
+  "note": "The API needs a key (CNJ_DATAJUD_API_KEY in SILO-BZ); no call was made."
+ },
+ "terms": {
+  "read": true,
+  "quote": "É vedada a modificação, distribuição, venda ou qualquer tipo de exploração comercial dos dados disponibilizados.",
+  "url": "https://atos.cnj.jus.br/atos/detalhar/6972"
+ },
+ "silo": {
+  "status": "stopped",
+  "tables": [
+   "legal_process_enriched"
+  ],
+  "pointer": "docs/agents/dataset-notes.md:350-355 and docs/planning/OPEN_ITEMS.md:899: a loader exists, by hand only, and it is not used while the non-commercial use is not settled"
+ },
+ "opened": [],
+ "candidate": false,
+ "reason": "The rule of August 2026 forbids commercial use and distribution. New: the same rule orders the parties that are companies to be published. Ask CNJ before any use.",
+ "question": "Que processos cada emissor tem, e em que tribunal?",
+ "feeds": {
+  "entities": [
+   "company",
+   "lawsuit"
+  ],
+  "relations": [
+   {
+    "subject": "company",
+    "relation": "sued_in",
+    "object": "lawsuit"
+   }
+  ]
+ },
+ "value": {
+  "score": 3,
+  "reason": "Lawsuits by company, if the parties are really given."
+ },
+ "effort": {
+  "score": 3,
+  "reason": "The rules forbid any commercial use and distribution."
+ }
+}
