@@ -5,6 +5,7 @@
     investor_pages  the addresses of investor_pages.csv, on the sites of the issuers. At least 10 seconds
                     between 2 requests to 1 host. A block stops that host for good; the others go on.
                     The text must fit the register row (register.misfits): issuer, issue and year.
+                    An address with no protocol gets the one of the only open row that fits the text.
 
 The client name is honest and there is no way around a block. HTTP 401, 403, 429 or 503, a challenge
 page, or a page with a captcha or a login is a block. attempts.csv keeps 1 row per request:
@@ -41,7 +42,7 @@ from src.data_ingestion.download import ROOT
 from src.extraction.sources import _pdf_pages
 from src.pages.store import text_hash
 from src.protocol import data_fetch_error
-from src.trustee.register import REGISTER_NAME, key, misfits, read_csv
+from src.trustee.register import REGISTER_NAME, key, read_csv, row_misfits, write_csv
 
 MODULE = "src/trustee/fetch.py"
 CVM, INVESTOR = "cvm", "investor_pages"
@@ -108,20 +109,20 @@ def cvm_queue(register: list[dict], attempts: list[dict]) -> list[dict]:
 
 
 def investor_queue(register: list[dict], attempts: list[dict], addresses: list[dict]) -> list[dict]:
-    """The addresses to ask for. Only a failed address is asked for again."""
+    """The addresses to ask for, those with a protocol first. Only a failed address is asked for again."""
     reports = {key(row): row for row in register}
     mine = [row for row in attempts if row["source"] == INVESTOR]
-    asked = {(key(row), row["url"]) for row in mine if row["state"] != "failed"}
+    asked = {row["url"] for row in mine if row["state"] != "failed"}
     done = {key(row) for row in mine if row["state"] in DONE}
     return [
-        reports[key(row)] | {"url": row["url"]}
-        for row in addresses
-        if row["url"] and key(row) not in done and (key(row), row["url"]) not in asked
+        (reports[key(row)] if row["protocol"] else {"protocol": "", "version": ""}) | {"url": row["url"]}
+        for row in sorted(addresses, key=lambda row: not row["protocol"])
+        if key(row) not in done and row["url"] not in asked
     ]
 
 
-def page_records(report: dict, data: bytes) -> list[dict]:
-    """1 record per page of the PDF, from page 1. No record when PDFium cannot open the file."""
+def page_records(report: dict, data: bytes, texts: list[str]) -> list[dict]:
+    """1 record per page of the PDF, from page 1."""
     pdf_hash = hashlib.sha256(data).hexdigest()
     return [
         {
@@ -129,37 +130,63 @@ def page_records(report: dict, data: bytes) -> list[dict]:
             "pdf_sha256": pdf_hash, "page": number, "state": "ok" if text.strip() else "no_text", "text": text,
             "text_sha256": text_hash(text),
         }
-        for number, text in enumerate(_pdf_pages(data), start=1)
+        for number, text in enumerate(texts, start=1)
     ]
 
 
-def document_hash(records: list[dict]) -> str:
+def document_hash(texts: list[str]) -> str:
     """1 hash for the text of all pages, to compare the 2 sources."""
-    return text_hash("\f".join(record["text"] for record in records))
+    return text_hash("\f".join(texts))
 
 
-def store_pdf(directory: Path, report: dict, attempt: dict, body: bytes, keep_pages: bool) -> None:
+def match_report(register: list[dict], attempts: list[dict], texts: list[str]) -> dict | None:
+    """The only row of the register with no PDF yet that fits the text. None when no row or more than 1 fits."""
+    states = report_states(register, attempts)
+    found = [row for row in register if states[key(row)] not in DONE and not row_misfits(register, row, texts)]
+    return found[0] if len(found) == 1 else None
+
+
+def name_address(directory: Path, url: str, report: dict) -> None:
+    """Write the protocol that the text gave into investor_pages.csv."""
+    rows = read_csv(directory / INVESTOR_NAME)
+    for row in rows:
+        if row["url"] == url:
+            row |= {"protocol": report["protocol"], "version": report["version"]}
+            row["evidence"] += " || protocol matched from the text of the PDF"
+    write_csv(directory / INVESTOR_NAME, list(rows[0]), rows)
+
+
+def store_pdf(directory: Path, register: list[dict], report: dict, attempt: dict, body: bytes) -> None:
     """Keep the PDF in the cache and its text in the store, and complete the attempt."""
-    records = page_records(report, body)
-    if not records:
+    texts, attempts = _pdf_pages(body), read_attempts(directory)
+    if not texts:  # PDFium cannot open it
         attempt["state"] = "not_pdf"
         return
-    empty = sum(record["state"] == "no_text" for record in records)
+    empty = sum(not text.strip() for text in texts)
     attempt |= {
-        "pdf_sha256": records[0]["pdf_sha256"], "text_sha256": document_hash(records), "pages_total": len(records),
-        "pages_without_text": empty,
+        "pdf_sha256": hashlib.sha256(body).hexdigest(), "text_sha256": document_hash(texts),
+        "pages_total": len(texts), "pages_without_text": empty,
     }
-    if empty == len(records):
+    if empty == len(texts):
         attempt["state"] = "no_text"
-    if attempt["source"] == INVESTOR and misfits(report, [record["text"] for record in records]):
+    if attempt["source"] == INVESTOR and not report["protocol"]:
+        report = match_report(register, attempts, texts) or report
+        if report["protocol"]:
+            attempt |= {"protocol": report["protocol"], "version": report["version"]}
+            name_address(directory, attempt["url"], report)
+        else:
+            attempt["state"] = "other_document"
+    elif attempt["source"] == INVESTOR and row_misfits(register, report, texts):
         attempt["state"] = "other_document"
     cache = Path(os.environ.get("TRUSTEE_CACHE") or ROOT / ".cache" / "trustee") / attempt["source"]
     cache.mkdir(parents=True, exist_ok=True)
-    (cache / f"{key(report)}.pdf").write_bytes(body)
-    if attempt["state"] in DONE and keep_pages:
+    (cache / f"{key(report) if report['protocol'] else attempt['pdf_sha256']}.pdf").write_bytes(body)
+    chosen = deciding_attempts(attempts).get(key(report))
+    from_cvm = chosen is not None and chosen["state"] in DONE and chosen["source"] == CVM
+    if attempt["state"] in DONE and not (from_cvm and attempt["source"] == INVESTOR):
         pages = directory / "pages" / f"{key(report)}.jsonl"
         pages.parent.mkdir(parents=True, exist_ok=True)
-        lines = [json.dumps(record, ensure_ascii=False) + "\n" for record in records]
+        lines = [json.dumps(record, ensure_ascii=False) + "\n" for record in page_records(report, body, texts)]
         pages.write_text("".join(lines), encoding="utf-8", newline="\n")
 
 
@@ -245,11 +272,10 @@ def run(directory: Path, source: str, wait: float, limit: int | None) -> int:
             continue
         attempt, body, error = client.ask(report)
         if attempt["state"] == "fetched":
-            chosen = deciding_attempts(read_attempts(directory)).get(key(report))
-            from_cvm = chosen is not None and chosen["state"] in DONE and chosen["source"] == CVM
-            store_pdf(directory, report, attempt, body, keep_pages=source == CVM or not from_cvm)
+            store_pdf(directory, register, report, attempt, body)
         add_attempt(directory, attempt)
-        print(key(report), *(attempt[field] for field in ("time", "host", "state", "http_status", "bytes")), flush=True)
+        shown = [attempt[field] for field in ("time", "host", "state", "http_status", "bytes")]
+        print(key(attempt), *shown, flush=True)
         if error:
             errors.append(error)
         if source == CVM and errors:

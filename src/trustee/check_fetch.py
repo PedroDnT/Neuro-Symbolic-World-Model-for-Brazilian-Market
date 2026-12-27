@@ -22,7 +22,7 @@ from src.pages.store import read_pages, text_hash
 from src.trustee.fetch import (
     CVM, DONE, INVESTOR, PAUSE, STATES, deciding_attempts, document_hash, read_attempts, report_states,
 )
-from src.trustee.register import REGISTER_NAME, SPLIT_NAME, TRUSTEES_NAME, key, misfits, read_csv, split, trustees
+from src.trustee.register import REGISTER_NAME, SPLIT_NAME, TRUSTEES_NAME, key, read_csv, row_misfits, split, trustees
 
 
 def check_attempts(register: list[dict], attempts: list[dict]) -> list[str]:
@@ -30,7 +30,8 @@ def check_attempts(register: list[dict], attempts: list[dict]) -> list[str]:
     links = {key(row): row["link"] for row in register}
     for number, row in enumerate(attempts, start=1):
         where, time, source = f"attempt {number}", datetime.fromisoformat(row["time"]), row["source"]
-        if key(row) not in known:
+        unmatched = source == INVESTOR and not row["protocol"] and row["state"] not in DONE
+        if key(row) not in known and not unmatched:
             problems.append(f"{where}: {key(row)} is not in the register")
         if row["state"] not in STATES - {"not_tried"} or source not in {CVM, INVESTOR}:
             problems.append(f"{where}: unknown state {row['state']!r} or source {source!r}")
@@ -53,7 +54,7 @@ def check_attempts(register: list[dict], attempts: list[dict]) -> list[str]:
     return problems
 
 
-def check_pages(path: Path, report: dict, attempt: dict) -> list[str]:
+def check_pages(path: Path, register: list[dict], report: dict, attempt: dict) -> list[str]:
     """The stored pages of 1 fetched report against its attempt."""
     if not path.exists():
         return [f"{path.name}: no such file, but the report is {attempt['state']}"]
@@ -61,7 +62,7 @@ def check_pages(path: Path, report: dict, attempt: dict) -> list[str]:
     is_pdf = attempt["first_bytes"].startswith("%PDF")
     if not is_pdf or not re.fullmatch(r"[0-9a-f]{64}", attempt["pdf_sha256"]):
         problems.append(f"{path.name}: the attempt has no PDF hash or is not a PDF")
-    numbers = [record["page"] for record in records]
+    numbers, texts = [record["page"] for record in records], [record["text"] for record in records]
     if not records or numbers != list(range(1, int(attempt["pages_total"] or 0) + 1)):
         problems.append(f"{path.name}: the pages are not 1 to {attempt['pages_total']}")
     owner = (report["cd_cvm"], report["protocol"], report["version"], attempt["pdf_sha256"])
@@ -76,9 +77,9 @@ def check_pages(path: Path, report: dict, attempt: dict) -> list[str]:
     empty = sum(record["state"] == "no_text" for record in records)
     if str(empty) != attempt["pages_without_text"] or (empty == len(records)) != (attempt["state"] == "no_text"):
         problems.append(f"{path.name}: {empty} pages without text do not fit the attempt")
-    if document_hash(records) != attempt["text_sha256"]:
+    if document_hash(texts) != attempt["text_sha256"]:
         problems.append(f"{path.name}: the text is not the one of the attempt")
-    if attempt["source"] == INVESTOR and (found := misfits(report, [record["text"] for record in records])):
+    if attempt["source"] == INVESTOR and (found := row_misfits(register, report, texts)):
         problems.append(f"{path.name}: another document than the register row: {', '.join(found)}")
     return problems
 
@@ -105,7 +106,8 @@ def compare_sources(attempts: list[dict]) -> str:
         if row["state"] in DONE:
             texts.setdefault(key(row), {})[row["source"]] = row["text_sha256"]
     both = [pair for pair in texts.values() if len(pair) == 2]
-    return f"{len(both)} reports from both sources, {sum(len(set(pair.values())) == 1 for pair in both)} with equal text"
+    equal = sum(len(set(pair.values())) == 1 for pair in both)
+    return f"{len(both)} reports from both sources, {equal} with equal text"
 
 
 def main(arguments: list[str] | None = None) -> int:
@@ -124,7 +126,7 @@ def main(arguments: list[str] | None = None) -> int:
     for row in register:
         name = key(row)
         if states[name] in DONE:
-            problems += check_pages(options.directory / "pages" / f"{name}.jsonl", row, last[name])
+            problems += check_pages(options.directory / "pages" / f"{name}.jsonl", register, row, last[name])
             files.discard(name)
     problems += [f"pages/{name}: not a fetched report" for name in sorted(files)]
     if (options.directory / SPLIT_NAME).exists():

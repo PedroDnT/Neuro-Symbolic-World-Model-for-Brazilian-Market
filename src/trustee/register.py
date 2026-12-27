@@ -33,7 +33,7 @@ TRUSTEES = {
     "Oliveira Trust": r"oliveira\s*trust",
     "Vórtx": r"v[óo]rtx",
     "Pavarini": r"pavarini",
-    "Trustee DTVM": r"\btrustee\s+(?:dtvm|distribuidora)|planner\s+trustee",
+    "Trustee DTVM": r"\btrustee\s+(?:dtvm|distribuidora)|planner\s+trustee|\bfiduciario\.com\.br",
     "GDC": r"\bgdc\b",
     "Oslo": r"\boslo\b",
 }
@@ -45,6 +45,7 @@ MIN_GOLD = 15
 EXERCISE_YEAR = "2025"
 FIRST_PAGES = 3
 ISSUE = re.compile(r"\b(\d{1,3}) ?(?:a|o)? ?(?:\([a-z ]+\) ?)?emissao")
+YEAR_AFTER_EXERCISE = r"exercicio\D{0,60}(?:\d\d? (?:\d\d |de [a-z]+ de ))?"  # else the title: "... Fiduciário 2025"
 KINDS = {"debenture": r"debentur", "commercial note": r"notas? comercia|\bnc\b", "cpr": r"\bcpr\b|produto rural"}
 
 
@@ -107,24 +108,32 @@ def _kind(text: str) -> str:
     return min(found, default=(0, "debenture"))[1]
 
 
-def misfits(row: dict, texts: list[str]) -> list[str]:
+def row_misfits(register: list[dict], row: dict, texts: list[str]) -> list[str]:
+    """`misfits` of a row of the register. No issue number is necessary when the company has 1 row only."""
+    single = sum(other["cd_cvm"] == row["cd_cvm"] for other in register) == 1
+    return misfits(row, texts, single)
+
+
+def misfits(row: dict, texts: list[str], single: bool = False) -> list[str]:
     """What does not fit between a register row and the page texts of a PDF: issuer, issue, kind or year.
 
     The issuer (name or CNPJ) must be in the first pages. The first issue number of the text must be in
-    the subject, and the text must name each issue of the subject. The first exercise year must be 2025.
-    A subject with no issue number cannot be proved, so it is a misfit too.
+    the subject, and the text must name each issue of the subject. The first year after
+    "exercício" or in the title must be 2025.
+    A subject with no issue number cannot be proved, so it is a misfit too, unless the row is the `single` one.
     """
     start, text, subject = "\n".join(texts[:FIRST_PAGES]), plain("\n".join(texts)), plain(row["subject"])
     problems = []
     if _name(row["company"]) not in _name(start) and row["cnpj"] not in start:
         problems.append("issuer")
     wanted, named = set(ISSUE.findall(subject)), ISSUE.findall(text)
-    if not wanted or not named or named[0] not in wanted or wanted - set(named):
+    proved = named and named[0] in wanted and not wanted - set(named)
+    if not proved and not (single and not wanted):
         problems.append("issue")
     # CVM subjects say "Debêntures NC" for commercial notes, so the word debenture does not count when another is there.
     if _kind(re.sub(KINDS["debenture"], "", subject)) != _kind(text):
         problems.append("kind")
-    year = re.search(r"exercicio\D{0,60}(?:\d\d? (?:\d\d |de [a-z]+ de ))?(20\d\d)", text)
+    year = re.search(rf"(?:{YEAR_AFTER_EXERCISE}|agente fiduciario )(20\d\d)\b", text)
     if not year or year[1] != EXERCISE_YEAR:
         problems.append("year")
     return problems

@@ -212,6 +212,7 @@ def test_the_trustee_is_the_one_with_the_most_mentions():
     assert named("capa", "Pentágono, Oliveira Trust", "PENTAGONO") == ("Pentágono", 2, 2)
     assert named("www.pentagonotrustee.com.br") == ("Pentágono", 1, 1)
     assert named("Trustee DTVM") == ("Trustee DTVM", 1, 1)
+    assert named("www.fiduciario.com.br") == ("Trustee DTVM", 1, 1)
     assert named("VX PAVARINI") == ("Pavarini", 1, 1)
     assert named("Vórtx e Oslo") == ("other", 0, "")
     assert named("nenhum") == ("other", 0, "")
@@ -256,10 +257,11 @@ def add_addresses(store, server, monkeypatch, *addresses):
     """Write investor_pages.csv. `localhost` and 127.0.0.1 are 2 hosts here, and none is the server of CVM."""
     monkeypatch.setattr(fetch, "CVM_HOSTS", {"cvm.test"})
     rows = [
-        {"protocol": name, "version": 1, "url": f"http://{host}:{server.server_port}{path}", "found_on": "x"}
+        {"protocol": name, "version": "1" * bool(name), "url": f"http://{host}:{server.server_port}{path}"}
+        | {"evidence": "x"}
         for name, host, path in addresses
     ]
-    register.write_csv(store / "investor_pages.csv", ["protocol", "version", "url", "found_on"], rows)
+    register.write_csv(store / "investor_pages.csv", ["protocol", "version", "url", "evidence"], rows)
 
 
 def report_pdf(title="TESTE 1 S.A. 1ª Emissão de Debêntures", year=2025):
@@ -337,3 +339,28 @@ def test_the_kind_of_a_commercial_note_subject():
     assert register.misfits(row, ["Teste S/A 4ª Emissão de Notas Comerciais, exercício de 2025"]) == []
     assert register.misfits(row, ["Teste S.A. 4ª Emissão de Debêntures, exercício de 2025"]) == ["kind"]
     assert register.misfits(row | {"subject": "Relatório Anual"}, ["Teste S.A. exercício de 2025"]) == ["issue"]
+    assert register.misfits(row | {"subject": "Relatório Anual"}, ["Teste S.A. exercício de 2025"], single=True) == []
+
+
+def test_the_exercise_year_can_be_in_the_title_only():
+    row = {"company": "TESTE SA", "cnpj": "00", "subject": "4ª Emissão"}
+    text = "RELATÓRIO ANUAL DO AGENTE FIDUCIÁRIO {} TESTE S.A. 4ª Emissão. Balanço do exercício findo em 31/12/2024"
+    assert register.misfits(row, [text.format(2025)]) == []
+    assert register.misfits(row, [text.format(2024)]) == ["year"]
+
+
+def test_an_address_with_no_protocol_gets_the_only_open_row_that_fits(store, server, monkeypatch):
+    server.answers["/a"] = (200, report_pdf("TESTE 1 S.A. 2ª Emissão"), {})
+    server.answers["/b"] = (200, report_pdf("TESTE 1 S.A. 7ª Emissão"), {})
+    server.answers["/c"] = (200, report_pdf("TESTE 1 S.A. 1ª Emissão"), {})
+    add_addresses(store, server, monkeypatch, ("", "localhost", "/a"), ("", "localhost", "/b"),
+                  ("", "localhost", "/c"), ("P11", "localhost", "/c?1"))
+    server.answers["/c?1"] = server.answers["/c"]
+    assert fetch.main([str(store), *INVESTOR]) == 0
+    assert paths(server) == ["/c?1", "/a", "/b", "/c"]
+    found = [(row["protocol"], row["state"]) for row in fetch.read_attempts(store)]
+    assert found == [("P11", "fetched"), ("P12", "fetched"), ("", "other_document"), ("", "other_document")]
+    first = register.read_csv(store / "investor_pages.csv")[0]
+    assert first["protocol"] == "P12" and "matched from the text" in first["evidence"]
+    assert check(store) == 0
+    assert fetch.main([str(store), *INVESTOR]) == 0 and len(server.asked) == 4
