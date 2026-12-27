@@ -1,6 +1,6 @@
 # Plan: load the annual reports of the trustees in SILO-BZ
 
-Status on 2026-12-27: **a proposal. Nothing is built in SILO-BZ.** The owner starts each step. The entry in the SILO-BZ register is `docs/planning/OPEN_ITEMS.md`, item 30.
+Status on 2026-12-27: **stopped at step 1. Nothing is built in SILO-BZ.** The owner starts each step. The entry in the SILO-BZ register is `docs/planning/OPEN_ITEMS.md`, item 30.
 
 ## What it gives
 
@@ -27,7 +27,9 @@ Counted in the SILO-BZ database on 2026-12-27. All have a link.
 
 Each step has a test that can stop the plan. Do them in this order.
 
-### 1. Does the CVM document server answer?
+### 1. Does the CVM document server answer? No
+
+**Done on 2026-12-27. Failed, so the plan stops here.** The owner ran the deed reader of SILO-BZ with the 2 protocols and `dry_run=true` (run 52113383984). For both filings the server sent an HTML page in place of the PDF (HTTP 200), on each of 2 attempts. We do not know what the page says: the downloader does not keep it. Nothing was read or stored. We do not work around it. The text below is the plan as it was written before this run.
 
 The server answers a few requests and then blocks. In 9 attempts here, 4 reports arrived, 2 answers were not a PDF and 3 were refused (HTTP 403). The other 70 of our 74 files came from the sites of the issuers. SILO-BZ has a downloader for this server (`src/fetchers/rad_fetcher.py`), made for the debenture deeds. Its log shows no run of the deed reader in the 120 days before 2026-12-27.
 
@@ -95,7 +97,7 @@ Accept it if: the readers give the same facts in SILO-BZ as here on the 74 repor
 
 | Decision | Options | Suggestion |
 |---|---|---|
-| Which comes first: SILO-BZ, or a test in the model here? | SILO-BZ first gives data for all companies. The model first shows whether the data is useful, but with few companies | Step 1 first: it is small and can stop the plan (step 2 passed). Then test the model with the 50 reports before step 4 |
+| Which comes first: SILO-BZ, or a test in the model here? | SILO-BZ first gives data for all companies. The model first shows whether the data is useful, but with few companies | Step 1 failed and step 2 passed. So test the model with the 50 reports before step 4 |
 | May we store grade, agency and date of a rating? | Yes, no, or ask the agencies | Leave the rating table out until the terms are read |
 | Does the gold set go to SILO-BZ? | It stays here (the decision of 2026-12-18), or it moves | Keep it here. Run the score here on the output of SILO-BZ |
 
