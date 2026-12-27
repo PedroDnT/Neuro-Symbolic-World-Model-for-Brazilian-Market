@@ -40,9 +40,9 @@
  },
  "terms": {"read": false, "quote": null, "url": null},
  "silo": {
-  "status": "registered_only",
+  "status": "planned",
   "tables": ["fnet_document"],
-  "pointer": "src/store/schema.sql:1490: fnet_document holds the row of the register with its id, never the content"
+  "pointer": "docs/planning/FILING_SOURCE_GRAPH.md:30-31 plans the signed assembly minutes and the extraction of decisions; src/pipeline/filing_event_proposals.py checks the quotes of proposed decisions in local files. The outcomes that it knows are of certificates (early maturity, reserve), not a change of subordination, and no table holds a decision"
  },
  "opened": [
   {

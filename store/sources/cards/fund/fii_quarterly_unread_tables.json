@@ -40,6 +40,20 @@
    "printed": true,
    "fill_rate": 0.993,
    "basis": "38,331 of the 38,617 rows of inf_trimestral_fii_ativo_2026.csv fill CNPJ_Emissor"
+  },
+  {
+   "key": "asset_code",
+   "of": "the CRI or the CRA",
+   "printed": true,
+   "fill_rate": 0.74,
+   "basis": "15,903 of the 21,495 rows of type CRI/CRA print a CETIP code inside the text of the column Emissor (CRI_18L1368427 - RB CAPITAL SA); Codigo_Acao, Nome_Ativo and Data_Vencimento are empty in all of them"
+  },
+  {
+   "key": "isin",
+   "of": "the CRI or the CRA",
+   "printed": false,
+   "fill_rate": 0.0,
+   "basis": "the member ativo has no column for it"
   }
  ],
  "format": ["csv"],
@@ -52,7 +66,7 @@
  "silo": {
   "status": "registered_only",
   "tables": ["cvm_fii_periodic"],
-  "pointer": "PARTIAL: the archive is downloaded and other members are read; these are not. src/fetchers/cvm_config.py:259: only geral, complemento and imovel of the 16 members have a configuration"
+  "pointer": "PARTIAL: the archive is downloaded and other members are read; these are not. DIAGNOSIS_AND_GAP_PLAN.md:66 names this file and the missing crosswalk; src/fetchers/cvm_config.py:259: only geral, complemento and imovel of the 16 members have a configuration"
  },
  "opened": [
   {
@@ -62,7 +76,7 @@
   }
  ],
  "candidate": true,
- "reason": "The member ativo lists each CRI, FII and share that an FII holds, with the CNPJ of the issuer, the issue and the series (21,495 rows of CRI and CRA). Nothing in SILO-BZ has the portfolio of an FII.",
+ "reason": "The member ativo lists each CRI, FII and share that an FII holds, with the CNPJ of the issuer, the issue and the series (21,495 rows of CRI and CRA). No table of SILO-BZ has the portfolio of an FII. SILO-BZ opened this file and asks for an exact crosswalk to the certificate first (DIAGNOSIS_AND_GAP_PLAN.md:66), because the 3 columns that would name the asset are empty. 2 ways exist: the code inside the column Emissor (15,903 rows), and issuer, issue and series against the members geral and classe of the CRI form (14,424 rows with exactly 1 code). Where both give a code they agree in 11,117 of 11,289 rows, so the 172 others must be checked and not guessed.",
  "question": "Que FII têm CRI de uma mesma securitizadora ou emissão, e quanto?",
  "feeds": {
   "entities": ["fund", "issuer", "certificate", "share"],
@@ -73,5 +87,8 @@
   ]
  },
  "value": {"score": 2, "reason": "It is the relation holds of all FII, each quarter; it is an open table."},
- "effort": {"score": 1, "reason": "Members of an archive with a reader; the CNPJ needs zeros on the left."}
+ "effort": {
+  "score": 2,
+  "reason": "Open tables in an archive with a reader, but the certificate has no clean key: a crosswalk with a test comes first, and the CNPJ needs zeros on the left."
+ }
 }
