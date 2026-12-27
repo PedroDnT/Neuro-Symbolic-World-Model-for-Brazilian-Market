@@ -19,6 +19,7 @@ import hashlib
 import io
 import re
 import sys
+import unicodedata
 import zipfile
 from pathlib import Path
 
@@ -41,6 +42,10 @@ TRUSTEE_FIELDS = ["protocol", "version", "company", "trustee", "mentions", "firs
 SPLIT_NAME = "split.csv"
 SPLIT_FIELDS = ["protocol", "version", "trustee", "part", "key_sha256"]
 MIN_GOLD = 15
+EXERCISE_YEAR = "2025"
+FIRST_PAGES = 3
+ISSUE = re.compile(r"\b(\d{1,3}) ?(?:a|o)? ?(?:\([a-z ]+\) ?)?emissao")
+KINDS = {"debenture": r"debentur", "commercial note": r"notas? comercia|\bnc\b", "cpr": r"\bcpr\b|produto rural"}
 
 
 def key(row: dict) -> str:
@@ -83,6 +88,46 @@ def reports(archive_path: Path, universe_csv: Path) -> list[dict]:
     if len({key(row) for row in rows}) != len(rows):
         raise ValueError(f"2 reports with the same protocol and version in {archive_path}")
     return sorted(rows, key=lambda row: (rank[row["cd_cvm"]], row["protocol"], row["version"]))
+
+
+def plain(text: str) -> str:
+    """Small letters with no accent; S.A. and S/A become sa; other signs but the brackets become 1 space."""
+    text = unicodedata.normalize("NFKD", text.replace("ª", "a ").replace("º", "o ").replace("°", "o ")).lower()
+    text = re.sub(r"\bs\s?[./]\s?a\b", "sa", "".join(char for char in text if not unicodedata.combining(char)))
+    return re.sub(r"[^a-z0-9()]+", " ", text)
+
+
+def _name(text: str) -> str:
+    return " ".join(word for word in plain(text).split() if word not in {"cia", "companhia", "de", "do", "da"})
+
+
+def _kind(text: str) -> str:
+    """The kind of security that the text names first. A text that names none is about debentures."""
+    found = [(match.start(), kind) for kind, pattern in KINDS.items() if (match := re.search(pattern, text))]
+    return min(found, default=(0, "debenture"))[1]
+
+
+def misfits(row: dict, texts: list[str]) -> list[str]:
+    """What does not fit between a register row and the page texts of a PDF: issuer, issue, kind or year.
+
+    The issuer (name or CNPJ) must be in the first pages. The first issue number of the text must be in
+    the subject, and the text must name each issue of the subject. The first exercise year must be 2025.
+    A subject with no issue number cannot be proved, so it is a misfit too.
+    """
+    start, text, subject = "\n".join(texts[:FIRST_PAGES]), plain("\n".join(texts)), plain(row["subject"])
+    problems = []
+    if _name(row["company"]) not in _name(start) and row["cnpj"] not in start:
+        problems.append("issuer")
+    wanted, named = set(ISSUE.findall(subject)), ISSUE.findall(text)
+    if not wanted or not named or named[0] not in wanted or wanted - set(named):
+        problems.append("issue")
+    # CVM subjects say "Debêntures NC" for commercial notes, so the word debenture does not count when another is there.
+    if _kind(re.sub(KINDS["debenture"], "", subject)) != _kind(text):
+        problems.append("kind")
+    year = re.search(r"exercicio\D{0,60}(?:\d\d? (?:\d\d |de [a-z]+ de ))?(20\d\d)", text)
+    if not year or year[1] != EXERCISE_YEAR:
+        problems.append("year")
+    return problems
 
 
 def name_trustee(pages: list[dict]) -> tuple[str, int, int | str]:

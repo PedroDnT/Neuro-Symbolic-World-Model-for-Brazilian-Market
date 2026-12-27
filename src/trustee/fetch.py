@@ -1,19 +1,25 @@
-"""The slow, polite download queue of the trustee annual reports.
+"""The slow, polite download queue of the trustee annual reports, from 2 sources.
 
-1 request at a time, with a wait between requests, an honest client name and no way around a
-block. HTTP 403, 429 or 503, or a challenge page, is a block: the run stops at once, and a new
-run may start only 30 minutes later. attempts.csv keeps 1 row per request, with its state:
+    cvm             the document server of CVM. 1 request at a time, --wait seconds apart. The run stops
+                    at a block, and a new run may start only 30 minutes later.
+    investor_pages  the addresses of investor_pages.csv, on the sites of the issuers. At least 10 seconds
+                    between 2 requests to 1 host. A block stops that host for good; the others go on.
+                    The text must fit the register row (register.misfits): issuer, issue and year.
 
-    fetched   a PDF with text; pages/<protocol>_<version>.jsonl holds the text of each page
-    no_text   a PDF, but no page has a text layer; its pages are stored with that state
-    not_pdf   the server sent something else (an HTML page, or a PDF that does not open)
-    blocked   the server refused; this is about the host, not about the report
-    failed    no usable answer (connection error or another HTTP status); the run raises
+The client name is honest and there is no way around a block. HTTP 401, 403, 429 or 503, a challenge
+page, or a page with a captcha or a login is a block. attempts.csv keeps 1 row per request:
 
-A report with no row is not_tried. A later run asks again for all but fetched and no_text.
-The PDFs are in .cache/trustee/ (or in the directory TRUSTEE_CACHE) and are not committed.
+    fetched         a PDF with text; pages/<protocol>_<version>.jsonl holds the text of each page
+    no_text         a PDF, but no page has a text layer; its pages are stored with that state
+    not_pdf         the server sent something else (an HTML page, or a PDF that does not open)
+    other_document  a PDF of an investor page that does not fit the register row; it is not stored
+    blocked         the server refused; this is about the host, not about the report
+    failed          no usable answer (connection error or another HTTP status); the command raises
 
-Run: python -m src.trustee.fetch store/trustee [--wait 60] [--limit N]
+A report with no row is not_tried. When both sources give a report, the pages are those of CVM.
+The PDFs are in .cache/trustee/<source>/ (or in the directory TRUSTEE_CACHE) and are not committed.
+
+Run: python -m src.trustee.fetch store/trustee [--source cvm|investor_pages] [--wait SECONDS] [--limit N]
 """
 from __future__ import annotations
 
@@ -27,7 +33,7 @@ import sys
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urljoin, urlsplit
 
 import requests
 
@@ -35,23 +41,28 @@ from src.data_ingestion.download import ROOT
 from src.extraction.sources import _pdf_pages
 from src.pages.store import text_hash
 from src.protocol import data_fetch_error
-from src.trustee.register import REGISTER_NAME, key, read_csv
+from src.trustee.register import REGISTER_NAME, key, misfits, read_csv
 
 MODULE = "src/trustee/fetch.py"
-HOSTS = {"www.rad.cvm.gov.br"}
+CVM, INVESTOR = "cvm", "investor_pages"
+CVM_HOSTS = {"www.rad.cvm.gov.br"}
 HEADERS = {"User-Agent": "research-client/1.0"}
+WAIT = {CVM: 60, INVESTOR: 10}
 TIMEOUT = 300
+MAX_HOPS = 5
 PAUSE = timedelta(minutes=30)
-BLOCK_STATUSES = {403, 429, 503}
-# The normal pages of the server also load a script of Cloudflare, so only the title of a challenge page counts.
-CHALLENGE = re.compile(rb"<title>\s*(Attention Required!|Just a moment|Access denied)", re.I)
-ATTEMPTS_NAME = "attempts.csv"
+BLOCK_STATUSES = {401, 403, 429, 503}
+# The normal pages of the CVM server also load a script of Cloudflare, so its name alone is not a block.
+CHALLENGE = re.compile(
+    rb"<title>\s*(Attention Required!|Just a moment|Access denied)|captcha|type=[\"']?password", re.I
+)
+ATTEMPTS_NAME, INVESTOR_NAME = "attempts.csv", "investor_pages.csv"
 ATTEMPT_FIELDS = [
-    "protocol", "version", "time", "http_status", "bytes", "first_bytes", "state", "pdf_sha256", "pages_total",
-    "pages_without_text",
+    "protocol", "version", "source", "url", "host", "time", "http_status", "bytes", "first_bytes", "state",
+    "pdf_sha256", "text_sha256", "pages_total", "pages_without_text",
 ]
 DONE = {"fetched", "no_text"}
-STATES = DONE | {"not_pdf", "blocked", "failed", "not_tried"}
+STATES = DONE | {"not_pdf", "other_document", "blocked", "failed", "not_tried"}
 
 
 def now() -> datetime:
@@ -63,23 +74,50 @@ def read_attempts(directory: Path) -> list[dict]:
     return read_csv(path) if path.exists() else []
 
 
+def deciding_attempts(attempts: list[dict]) -> dict[str, dict]:
+    """The attempt that gives the state of each tried report: CVM's PDF, else the other PDF, else the last one."""
+    def rank(row: dict) -> int:
+        return (row["state"] in DONE) * (2 if row["source"] == CVM else 1)
+
+    chosen: dict[str, dict] = {}
+    for row in attempts:
+        if key(row) not in chosen or rank(row) >= rank(chosen[key(row)]):
+            chosen[key(row)] = row
+    return chosen
+
+
 def report_states(register: list[dict], attempts: list[dict]) -> dict[str, str]:
-    """The state of each report: that of its last attempt, or not_tried."""
-    last = {key(row): row["state"] for row in attempts}
-    return {key(row): last.get(key(row), "not_tried") for row in register}
+    """The 1 state of each report."""
+    chosen = deciding_attempts(attempts)
+    return {key(row): chosen[key(row)]["state"] if key(row) in chosen else "not_tried" for row in register}
 
 
-def queue(register: list[dict], attempts: list[dict]) -> list[dict]:
-    """The reports to ask for: the least tried first, then 1 report of each company, then the next round."""
+def cvm_queue(register: list[dict], attempts: list[dict]) -> list[dict]:
+    """The reports to ask CVM for: those with no PDF at all and the least tried first, then 1 of each company."""
     states = report_states(register, attempts)
-    tried = [key(row) for row in attempts]
+    mine = [row for row in attempts if row["source"] == CVM]
+    tried, done = [key(row) for row in mine], {key(row) for row in mine if row["state"] in DONE}
     seen: dict[str, int] = {}
     ordered = []
     for position, row in enumerate(register):
         turn = seen[row["cd_cvm"]] = seen.get(row["cd_cvm"], 0) + 1
-        if states[key(row)] not in DONE:
-            ordered.append((tried.count(key(row)), turn, position, row))
-    return [item[-1] for item in sorted(ordered, key=lambda item: item[:3])]
+        if key(row) not in done:
+            order = (states[key(row)] in DONE, tried.count(key(row)), turn, position)
+            ordered.append((order, row | {"url": row["link"]}))
+    return [row for _, row in sorted(ordered, key=lambda item: item[0])]
+
+
+def investor_queue(register: list[dict], attempts: list[dict], addresses: list[dict]) -> list[dict]:
+    """The addresses to ask for. Only a failed address is asked for again."""
+    reports = {key(row): row for row in register}
+    mine = [row for row in attempts if row["source"] == INVESTOR]
+    asked = {(key(row), row["url"]) for row in mine if row["state"] != "failed"}
+    done = {key(row) for row in mine if row["state"] in DONE}
+    return [
+        reports[key(row)] | {"url": row["url"]}
+        for row in addresses
+        if row["url"] and key(row) not in done and (key(row), row["url"]) not in asked
+    ]
 
 
 def page_records(report: dict, data: bytes) -> list[dict]:
@@ -95,47 +133,34 @@ def page_records(report: dict, data: bytes) -> list[dict]:
     ]
 
 
-def ask(report: dict) -> tuple[dict, bytes, Exception | None]:
-    """Send 1 request. Return the attempt, the body, and the error when there is no usable answer."""
-    address = urlsplit(report["link"])
-    if address.hostname not in HOSTS:
-        raise ValueError(f"not an address of the document server: {report['link']}")
-    attempt = dict.fromkeys(ATTEMPT_FIELDS, "") | {
-        "protocol": report["protocol"], "version": report["version"], "time": now().isoformat(), "state": "failed",
-    }
-    try:
-        reply = requests.get(report["link"], headers=HEADERS, timeout=TIMEOUT, allow_redirects=False)
-    except requests.RequestException as exc:
-        return attempt, b"", exc
-    body = reply.content
-    first = body.lstrip()[:16].split(b"\n")[0].decode("ascii", "backslashreplace").strip()
-    attempt |= {"http_status": reply.status_code, "bytes": len(body), "first_bytes": first}
-    if reply.status_code in BLOCK_STATUSES or "cf-mitigated" in reply.headers or CHALLENGE.search(body[:4096]):
-        attempt["state"] = "blocked"
-    elif reply.status_code != 200:
-        return attempt, body, requests.HTTPError(f"HTTP {reply.status_code}")
-    else:
-        attempt["state"] = "fetched" if body.startswith(b"%PDF") else "not_pdf"
-    return attempt, body, None
+def document_hash(records: list[dict]) -> str:
+    """1 hash for the text of all pages, to compare the 2 sources."""
+    return text_hash("\f".join(record["text"] for record in records))
 
 
-def store_pdf(directory: Path, report: dict, attempt: dict, body: bytes) -> None:
+def store_pdf(directory: Path, report: dict, attempt: dict, body: bytes, keep_pages: bool) -> None:
     """Keep the PDF in the cache and its text in the store, and complete the attempt."""
     records = page_records(report, body)
     if not records:
         attempt["state"] = "not_pdf"
         return
     empty = sum(record["state"] == "no_text" for record in records)
-    attempt |= {"pdf_sha256": records[0]["pdf_sha256"], "pages_total": len(records), "pages_without_text": empty}
+    attempt |= {
+        "pdf_sha256": records[0]["pdf_sha256"], "text_sha256": document_hash(records), "pages_total": len(records),
+        "pages_without_text": empty,
+    }
     if empty == len(records):
         attempt["state"] = "no_text"
-    cache = Path(os.environ.get("TRUSTEE_CACHE") or ROOT / ".cache" / "trustee")
+    if attempt["source"] == INVESTOR and misfits(report, [record["text"] for record in records]):
+        attempt["state"] = "other_document"
+    cache = Path(os.environ.get("TRUSTEE_CACHE") or ROOT / ".cache" / "trustee") / attempt["source"]
     cache.mkdir(parents=True, exist_ok=True)
     (cache / f"{key(report)}.pdf").write_bytes(body)
-    pages = directory / "pages" / f"{key(report)}.jsonl"
-    pages.parent.mkdir(parents=True, exist_ok=True)
-    lines = [json.dumps(record, ensure_ascii=False) + "\n" for record in records]
-    pages.write_text("".join(lines), encoding="utf-8", newline="\n")
+    if attempt["state"] in DONE and keep_pages:
+        pages = directory / "pages" / f"{key(report)}.jsonl"
+        pages.parent.mkdir(parents=True, exist_ok=True)
+        lines = [json.dumps(record, ensure_ascii=False) + "\n" for record in records]
+        pages.write_text("".join(lines), encoding="utf-8", newline="\n")
 
 
 def add_attempt(directory: Path, attempt: dict) -> None:
@@ -148,29 +173,93 @@ def add_attempt(directory: Path, attempt: dict) -> None:
         writer.writerow(attempt)
 
 
-def run(directory: Path, wait: float, limit: int | None) -> int:
-    """Ask for the reports of the queue. Return 0 at its end, 2 at a block or in the pause after one."""
+class Client:
+    """Sends 1 request at a time, with `wait` seconds between 2 requests to 1 host, and none to a blocked host."""
+
+    def __init__(self, source: str, wait: float, attempts: list[dict]):
+        self.source, self.wait = source, wait
+        self.last = {row["host"]: datetime.fromisoformat(row["time"]) for row in attempts}
+        self.blocked = {row["host"] for row in attempts if row["source"] == INVESTOR and row["state"] == "blocked"}
+
+    def allowed(self, url: str) -> bool:
+        """Only the server of CVM for 1 source, and never that server for the other."""
+        parts = urlsplit(url)
+        return parts.scheme in {"http", "https"} and (parts.hostname in CVM_HOSTS) == (self.source == CVM)
+
+    def ask(self, report: dict) -> tuple[dict, bytes, Exception | None]:
+        """Ask for 1 report. Return the attempt, the body, and the error when there is no usable answer."""
+        url, start = report["url"], urlsplit(report["url"]).hostname
+        attempt = dict.fromkeys(ATTEMPT_FIELDS, "") | {
+            "protocol": report["protocol"], "version": report["version"], "source": self.source, "url": url,
+            "state": "failed",
+        }
+        for _ in range(MAX_HOPS):
+            host = urlsplit(url).hostname
+            if not self.allowed(url):
+                raise ValueError(f"not an address of the source {self.source}: {url}")
+            if host in self.blocked:  # a redirect to a host that refused before: no request
+                self.blocked.add(start)
+                return attempt | {"host": host, "time": now().isoformat(), "state": "blocked"}, b"", None
+            if host in self.last:
+                time.sleep(max(0.0, self.wait - (now() - self.last[host]).total_seconds()))
+            attempt |= {"host": host, "time": now().isoformat()}
+            try:
+                reply = requests.get(url, headers=HEADERS, timeout=TIMEOUT, allow_redirects=False)
+                body = reply.content
+            except requests.RequestException as exc:
+                return attempt, b"", exc
+            finally:
+                self.last[host] = now()
+            if not (self.source == INVESTOR and reply.is_redirect):
+                break
+            url = urljoin(url, reply.headers["Location"])
+        first = (body.lstrip()[:16].splitlines() or [b""])[0].decode("ascii", "backslashreplace").strip()
+        attempt |= {"http_status": reply.status_code, "bytes": len(body), "first_bytes": first}
+        is_pdf = body.startswith(b"%PDF")
+        challenge = "cf-mitigated" in reply.headers or (not is_pdf and CHALLENGE.search(body))
+        if reply.status_code in BLOCK_STATUSES or challenge:
+            attempt["state"] = "blocked"
+            self.blocked |= {host, start}
+        elif reply.status_code != 200:
+            return attempt, body, requests.HTTPError(f"HTTP {reply.status_code}")
+        else:
+            attempt["state"] = "fetched" if is_pdf else "not_pdf"
+        return attempt, body, None
+
+
+def run(directory: Path, source: str, wait: float, limit: int | None) -> int:
+    """Ask for the reports of the queue. Return 0 at its end, 2 when CVM blocks or blocked less than 30 minutes ago."""
     register, attempts = read_csv(directory / REGISTER_NAME), read_attempts(directory)
-    blocks = [datetime.fromisoformat(row["time"]) for row in attempts if row["state"] == "blocked"]
-    if blocks and now() < max(blocks) + PAUSE:
-        print(f"the server blocked at {max(blocks).isoformat()}: no request before {(max(blocks) + PAUSE).isoformat()}")
-        return 2
-    last = datetime.fromisoformat(attempts[-1]["time"]) if attempts else None
-    for report in queue(register, attempts)[:limit]:
-        if last:
-            time.sleep(max(0.0, wait - (now() - last).total_seconds()))
-        attempt, body, error = ask(report)
+    mine = [row for row in attempts if row["source"] == source]
+    if source == CVM:
+        blocks = [datetime.fromisoformat(row["time"]) for row in mine if row["state"] == "blocked"]
+        if blocks and now() < max(blocks) + PAUSE:
+            print(f"CVM blocked at {max(blocks).isoformat()}: no request before {(max(blocks) + PAUSE).isoformat()}")
+            return 2
+        waiting = cvm_queue(register, attempts)
+    else:
+        waiting = investor_queue(register, attempts, read_csv(directory / INVESTOR_NAME))
+    client, errors = Client(source, wait, mine), []
+    for report in waiting[:limit]:
+        if urlsplit(report["url"]).hostname in client.blocked:
+            continue
+        attempt, body, error = client.ask(report)
         if attempt["state"] == "fetched":
-            store_pdf(directory, report, attempt, body)
+            chosen = deciding_attempts(read_attempts(directory)).get(key(report))
+            from_cvm = chosen is not None and chosen["state"] in DONE and chosen["source"] == CVM
+            store_pdf(directory, report, attempt, body, keep_pages=source == CVM or not from_cvm)
         add_attempt(directory, attempt)
-        last = now()
-        shown = [attempt[field] for field in ("time", "state", "http_status", "bytes")]
-        print(key(report), *shown, flush=True)
+        print(key(report), *(attempt[field] for field in ("time", "host", "state", "http_status", "bytes")), flush=True)
         if error:
-            raise data_fetch_error(MODULE, error) from error
-        if attempt["state"] == "blocked":
+            errors.append(error)
+        if source == CVM and errors:
+            break
+        if source == CVM and attempt["state"] == "blocked":
             print("blocked: the run stops")
             return 2
+    if errors:
+        print(f"{len(errors)} failed requests", file=sys.stderr)
+        raise data_fetch_error(MODULE, errors[0]) from errors[0]
     states = list(report_states(register, read_attempts(directory)).values())
     print("ok: " + ", ".join(f"{states.count(state)} {state}" for state in sorted(set(states))))
     return 0
@@ -179,10 +268,12 @@ def run(directory: Path, wait: float, limit: int | None) -> int:
 def main(arguments: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Fetch the trustee annual reports, slowly.")
     parser.add_argument("directory", type=Path)
-    parser.add_argument("--wait", type=float, default=60, help="seconds between 2 requests")
-    parser.add_argument("--limit", type=int, help="the largest number of requests of this run")
+    parser.add_argument("--source", choices=sorted(WAIT), default=CVM)
+    parser.add_argument("--wait", type=float, help="seconds between 2 requests to 1 host (60 for cvm, else 10)")
+    parser.add_argument("--limit", type=int, help="the largest number of reports of this run")
     options = parser.parse_args(arguments)
-    return run(options.directory, options.wait, options.limit)
+    wait = WAIT[options.source] if options.wait is None else options.wait
+    return run(options.directory, options.source, wait, options.limit)
 
 
 if __name__ == "__main__":

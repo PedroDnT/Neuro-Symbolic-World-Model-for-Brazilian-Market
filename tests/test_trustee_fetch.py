@@ -14,7 +14,10 @@ from tests.fixtures.pages.make import pdf
 START = datetime(2026, 1, 1, tzinfo=timezone.utc)
 HTML = b"<!DOCTYPE html><title>ENET Download</title><script>u='/cdn-cgi/challenge-platform/x.js'</script>"
 CHALLENGE = b"<!DOCTYPE html>\n<title>Attention Required! | Cloudflare</title>"
-PDF = pdf([["Relatorio anual", "Pentágono S.A. DTVM"], ["Pentágono e Oliveira Trust"], []])
+PDF = pdf([
+    ["TESTE 1 S.A. 1ª Emissão de Debêntures", "Relatorio: exercício de 2025", "Pentágono S.A. DTVM"],
+    ["Pentágono e Oliveira Trust"], [],
+])
 HEADER = (
     "CNPJ_Companhia;Nome_Companhia;Codigo_CVM;Data_Referencia;Categoria;Tipo;Especie;Assunto;Data_Entrega;"
     "Tipo_Apresentacao;Protocolo_Entrega;Versao;Link_Download"
@@ -22,8 +25,8 @@ HEADER = (
 
 
 def line(code, number, link, kind=register.REPORT_TYPE):
-    return (f"00.000.000/000{code}-00;TESTE {code} S.A.;{code};2026-01-01;Dados;{kind};;{number}ª Emissão;2026-04-30;AP;"
-            f"P{code}{number};1;{link}")
+    return (f"00.000.000/000{code}-00;TESTE {code} S.A.;{code};2026-01-01;Dados;{kind};;{number}ª Emissão;2026-04-30;"
+            f"AP;P{code}{number};1;{link}")
 
 
 @pytest.fixture
@@ -45,7 +48,7 @@ def server(monkeypatch):
     local = HTTPServer(("127.0.0.1", 0), Handler)
     local.asked, local.answers = [], {}
     threading.Thread(target=local.serve_forever, daemon=True).start()
-    monkeypatch.setattr(fetch, "HOSTS", {"127.0.0.1"})
+    monkeypatch.setattr(fetch, "CVM_HOSTS", {"127.0.0.1"})
     yield local
     local.shutdown()
     local.server_close()
@@ -109,7 +112,7 @@ def test_the_queue_takes_1_report_of_each_company_first_and_waits(store, server,
     assert states(store) == ["fetched"] * 4
     pages = [json.loads(text) for text in (store / "pages" / "P11_1.jsonl").read_text("utf-8").splitlines()]
     assert [(page["page"], page["state"]) for page in pages] == [(1, "ok"), (2, "ok"), (3, "no_text")]
-    assert (store.parent / "cache" / "P11_1.pdf").read_bytes() == PDF
+    assert (store.parent / "cache" / "cvm" / "P11_1.pdf").read_bytes() == PDF
     assert check(store) == 0
     assert "4 reports: 4 fetched" in capsys.readouterr().out
     assert fetch.main([str(store)]) == 0
@@ -118,7 +121,8 @@ def test_the_queue_takes_1_report_of_each_company_first_and_waits(store, server,
 
 @pytest.mark.parametrize("answer", [
     (403, CHALLENGE, {}), (403, b"no", {}), (429, b"", {}), (503, b"", {}), (200, CHALLENGE, {}),
-    (200, HTML, {"cf-mitigated": "challenge"}),
+    (200, HTML, {"cf-mitigated": "challenge"}), (200, b"<form><input type='password'></form>", {}),
+    (200, b"<div class='g-recaptcha'></div>", {}),
 ])
 def test_a_block_stops_the_run_and_the_next_run_waits_30_minutes(store, server, clock, answer):
     server.answers["/21"] = answer
@@ -143,7 +147,7 @@ def test_an_html_page_is_not_kept_and_the_run_goes_on(store, server):
     assert states(store) == ["not_pdf", "not_pdf", "fetched", "fetched"]
     assert fetch.read_attempts(store)[0]["first_bytes"] == "<!DOCTYPE html><"
     assert sorted(path.name for path in (store / "pages").iterdir()) == ["P12_1.jsonl", "P13_1.jsonl"]
-    assert len(list((store.parent / "cache").iterdir())) == 2
+    assert len(list((store.parent / "cache" / "cvm").iterdir())) == 2
     assert check(store) == 0
 
 
@@ -164,7 +168,7 @@ def test_a_failed_request_is_recorded_and_raises(store, server, answer):
 
 
 def test_another_host_is_not_asked(store, server, monkeypatch):
-    monkeypatch.setattr(fetch, "HOSTS", {"www.rad.cvm.gov.br"})
+    monkeypatch.setattr(fetch, "CVM_HOSTS", {"www.rad.cvm.gov.br"})
     with pytest.raises(ValueError, match="not an address"):
         fetch.main([str(store)])
     assert server.asked == []
@@ -246,3 +250,90 @@ def test_the_split_is_written_once_and_checked(store, monkeypatch, capsys):
         row["part"] = "development"
     register.write_csv(store / "split.csv", register.SPLIT_FIELDS, rows)
     assert check(store) == 1 and "not the split that the rule gives" in capsys.readouterr().err
+
+
+def add_addresses(store, server, monkeypatch, *addresses):
+    """Write investor_pages.csv. `localhost` and 127.0.0.1 are 2 hosts here, and none is the server of CVM."""
+    monkeypatch.setattr(fetch, "CVM_HOSTS", {"cvm.test"})
+    rows = [
+        {"protocol": name, "version": 1, "url": f"http://{host}:{server.server_port}{path}", "found_on": "x"}
+        for name, host, path in addresses
+    ]
+    register.write_csv(store / "investor_pages.csv", ["protocol", "version", "url", "found_on"], rows)
+
+
+def report_pdf(title="TESTE 1 S.A. 1ª Emissão de Debêntures", year=2025):
+    return pdf([[title, f"exercício de {year}", "Pentágono"]])
+
+
+INVESTOR = ["--source", "investor_pages"]
+
+
+def test_an_investor_page_gives_a_report_with_its_url(store, server, clock, monkeypatch, capsys):
+    server.answers["/a"] = (200, report_pdf(), {})
+    server.answers["/b"] = (302, b"", {"Location": "/c"})
+    server.answers["/c"] = (200, report_pdf("TESTE 1 S.A. 2ª (Segunda) Emissão"), {})
+    add_addresses(store, server, monkeypatch, ("P11", "localhost", "/a"), ("P12", "localhost", "/b"))
+    assert fetch.main([str(store), *INVESTOR]) == 0
+    assert paths(server) == ["/a", "/b", "/c"] and clock.sleeps == [10, 10]
+    assert [(row["state"], row["host"]) for row in fetch.read_attempts(store)] == [("fetched", "localhost")] * 2
+    assert fetch.read_attempts(store)[0]["url"].endswith("/a")
+    assert check(store) == 0 and "2 fetched, 2 not_tried" in capsys.readouterr().out
+    assert fetch.main([str(store), *INVESTOR]) == 0 and len(server.asked) == 3
+
+
+def test_a_block_stops_only_its_host_and_for_good(store, server, monkeypatch):
+    server.answers["/a"] = (403, b"no", {})
+    server.answers["/c"] = (302, b"", {"Location": f"http://localhost:{server.server_port}/d"})
+    add_addresses(store, server, monkeypatch, ("P11", "localhost", "/a"), ("P12", "localhost", "/b"),
+                  ("P13", "127.0.0.1", "/c"))
+    assert fetch.main([str(store), *INVESTOR]) == 0
+    assert paths(server) == ["/a", "/c"]  # no request to the blocked host, also not by a redirect
+    assert states(store) == ["blocked", "blocked"]
+    assert fetch.main([str(store), *INVESTOR]) == 0 and len(server.asked) == 2
+    assert check(store) == 0
+    change_attempts(store, lambda rows: rows.append({**rows[0], "protocol": "P12"}))
+    assert check(store) == 1
+
+
+@pytest.mark.parametrize("body", [
+    report_pdf("OUTRA S.A. 1ª Emissão de Debêntures"), report_pdf("TESTE 1 S.A. 2ª Emissão de Debêntures"),
+    report_pdf("TESTE 1 S.A. 1ª Emissão de Notas Comerciais"), report_pdf(year=2024),
+])
+def test_another_document_is_not_stored(store, server, monkeypatch, body):
+    server.answers["/a"] = (200, body, {})
+    add_addresses(store, server, monkeypatch, ("P11", "localhost", "/a"))
+    assert fetch.main([str(store), *INVESTOR]) == 0
+    assert states(store) == ["other_document"] and not (store / "pages").exists() and check(store) == 0
+
+
+def test_a_failed_address_does_not_stop_the_others_but_the_command_raises(store, server, monkeypatch):
+    server.answers["/a"] = (404, b"", {})
+    server.answers["/b"] = (200, report_pdf("TESTE 1 S.A. 2ª Emissão"), {})
+    add_addresses(store, server, monkeypatch, ("P11", "localhost", "/a"), ("P12", "localhost", "/b"))
+    with pytest.raises(RuntimeError, match="ERR_DATA_FETCH"):
+        fetch.main([str(store), *INVESTOR])
+    assert states(store) == ["failed", "fetched"]
+
+
+@pytest.mark.parametrize("cvm_first", [True, False])
+def test_the_pages_of_cvm_win_and_the_2_texts_are_compared(store, server, monkeypatch, capsys, cvm_first):
+    server.answers["/a"] = (200, report_pdf(), {})
+    if cvm_first:
+        assert fetch.main([str(store), "--limit", "1"]) == 0
+    add_addresses(store, server, monkeypatch, ("P11", "localhost", "/a"))
+    assert fetch.main([str(store), *INVESTOR]) == 0
+    monkeypatch.setattr(fetch, "CVM_HOSTS", {"127.0.0.1"})
+    server.asked.clear()
+    assert fetch.main([str(store)]) == 0
+    if not cvm_first:  # CVM is asked for the reports with no PDF first
+        assert paths(server) == ["/21", "/12", "/13", "/11"]
+    assert len((store / "pages" / "P11_1.jsonl").read_text("utf-8").splitlines()) == 3
+    assert check(store) == 0 and "1 reports from both sources, 0 with equal text" in capsys.readouterr().out
+
+
+def test_the_kind_of_a_commercial_note_subject():
+    row = {"company": "TESTE SA", "cnpj": "00", "subject": "4ª Emissão de Debêntures NC"}
+    assert register.misfits(row, ["Teste S/A 4ª Emissão de Notas Comerciais, exercício de 2025"]) == []
+    assert register.misfits(row, ["Teste S.A. 4ª Emissão de Debêntures, exercício de 2025"]) == ["kind"]
+    assert register.misfits(row | {"subject": "Relatório Anual"}, ["Teste S.A. exercício de 2025"]) == ["issue"]
