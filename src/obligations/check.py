@@ -1,7 +1,7 @@
 """The check of a reading against the text layer of its pages. It refuses an item and never corrects one.
 
 The quote, the numbers and the unit follow the rules of src/extraction_v2/check.py, and the same code applies them.
-Added here: the unit that most pages declare, liabilities printed in parentheses, the period "2031+", the average term
+Added here: the last line of a table of movements, a plural in a name, the unit that most pages declare, liabilities printed in parentheses, the period "2031+", the average term
 in days, and the fixed questions with their 3 answers.
 """
 from __future__ import annotations
@@ -40,14 +40,39 @@ class Checked:
     problems: list[str] = field(default_factory=list)
 
 
+class _PageText(debt.PageText):
+    def balance_years_above(self, at: int, reference: date) -> list[int]:
+        """A table of movements ends with a line "Em 31 de dezembro de 2025 1.737.531", and its total can follow. The debt
+        check reads only dates in lines with no amount, so it takes that end for the opening balance of the prior year."""
+        month = debt._MONTHS.split("|")[reference.month - 1]
+        day = re.compile(rf"(?<![0-9]){reference.day}(?:/{reference.month:02d}/|\s+de\s+{month}\s+de\s+)(20[0-9]{{2}})(?![0-9])", re.I)
+        end = self.text.find("\n", at)
+        dates = list(day.finditer(self.text, 0, len(self.text) if end < 0 else end))
+        if dates and int(dates[-1][1]) == reference.year:
+            start = self.text.rfind("\n", 0, dates[-1].start()) + 1
+            line = self.text[start:].split("\n", 1)[0]
+            if start <= at < start + len(line) or re.search(r"[0-9]\.[0-9]{3}", line[dates[-1].end() - start:]):
+                return [reference.year]
+        return super().balance_years_above(at, reference)
+
+
+def _stems(text: str) -> str:
+    """The words in their order and without a plural ending, so that "Passivos de arrendamentos" is "passivo de arrendamento"."""
+    return " " + " ".join(re.sub(r"(?<=\w{3})s$", "", word) for word in map(normalize, re.findall(r"\w+", text))) + " "
+
+
 class _Checker(debt._Checker):
+    page_class = _PageText
+
     def obligation(self, item: ObligationItem) -> Obligation:
         if item.measure == "term_days":
             return Obligation(item, self._term(item))
+        amounts = [re.sub(r"^\s*R\$\s*|\s*\b(?:mil|milh(?:ão|ões)|bilh(?:ão|ões))\s*$", "", text, flags=re.I) for text in item.amounts]
+        item = item.model_copy(update={"amounts": amounts})
         # A table that prints its liabilities as negative numbers has them all in parentheses.
         page, _, values, factor, _ = self._amounts(item, outflow=True)
         self._names(item, page)
-        if normalize(item.name_as_written) not in page.plain:
+        if normalize(item.name_as_written) not in page.plain and _stems(item.name_as_written) not in _stems(page.text):
             raise debt.Rejected("quote_not_on_page", f"name_as_written: {item.name_as_written[:80]}")
         if not values:
             return Obligation(item, None)

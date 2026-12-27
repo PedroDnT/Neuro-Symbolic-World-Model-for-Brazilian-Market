@@ -10,6 +10,7 @@ from decimal import Decimal
 import pytest
 from openai.lib._parsing._completions import type_to_response_format_param
 
+from src.extraction.validate import normalize
 from src.extraction_v2.readers import Page
 from src.obligations import gold
 from src.obligations.check import check
@@ -17,7 +18,10 @@ from src.obligations.schemas import INSTRUCTIONS, PROMPT_VERSION, QUESTIONS, Obl
 
 # When this test fails, you changed what the model reads: set a new PROMPT_VERSION and add its hash here. Never
 # change the hash of a version that a run used.
-PINNED = {"obligations-v1": "0850abf489d50c5488de7fe89228198da6794e60de25ca5d35e77b8c319c6635"}
+PINNED = {
+    "obligations-v1": "0850abf489d50c5488de7fe89228198da6794e60de25ca5d35e77b8c319c6635",
+    "obligations-v2": "9cf91af8ff8bf9cd9b20418d6c37b351b8b1642625724025838474b1da9b6ad1",
+}
 KLABIN, KLABIN_QUARTER = 154693, 152627
 SOLD = "realizadas operações de desconto de recebíveis com clientes específicos no montante de R$ 7.766.203 na controladora de R$ 12.157.012 no consolidado"
 
@@ -103,6 +107,33 @@ def test_a_liability_in_parentheses_and_an_open_year_are_read():
     result = check(braskem, pages(155756), reference_date=date(2025, 12, 31))
     assert result.problems == []
     assert [(one.first_year, one.last_year, one.amount_brl) for one in result.lease_maturities] == [(2031, None, 2_001_000_000)]
+
+
+@pytest.mark.parametrize("quote", ["Em 31 de dezembro de 2025 1.676.138 1.737.531", "Total no passivo 1.676.138 1.737.531"])
+def test_the_closing_balance_of_a_table_of_movements_is_not_of_the_prior_year(quote):
+    lease = item(page=51, quote=quote, source="table", kind="lease", name_as_written="Passivos de arrendamentos", measure="balance",
+                 amounts=["R$ 1.737.531"], recorded="other_liability")
+    result = checked([lease])
+    assert (result.problems, [one.value for one in result.obligations]) == ([], [Decimal(1_737_531_000)])
+
+
+@pytest.mark.parametrize("changes, reason", [
+    ({"quote": "Em 31 de dezembro de 2024 1.560.315 1.858.203", "amounts": ["1.858.203"]}, "prior_year_table"),
+    ({"name_as_written": "Passivo de aluguel"}, "quote_not_on_page"),
+])
+def test_the_opening_balance_and_another_name_are_still_refused(changes, reason):
+    lease = item(page=51, quote="Total no passivo 1.676.138 1.737.531", source="table", kind="lease",
+                 name_as_written="Passivo de arrendamento", measure="balance", amounts=["1.737.531"]) | changes
+    assert any(reason in problem for problem in checked([lease]).problems)
+
+
+def test_a_fact_that_both_readers_missed_is_on_its_page():
+    decisions = json.loads((gold.STORE / "decisions.json").read_text(encoding="utf-8"))
+    added = [(int(id_doc), one) for id_doc, several in decisions.items() for one in several if one["take"] == "add"]
+    assert added
+    for id_doc, one in added:
+        page = next(page for page in pages(id_doc) if page.page == one["page"])
+        assert normalize(one["quote"]) in normalize(page.text_layer)
 
 
 def test_each_question_has_1_answer_that_agrees_with_the_items():

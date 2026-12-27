@@ -92,3 +92,67 @@ The scores above stay as they are. Both readers of the key missed these:
 - Marfrig, page 41: 53.955 paid on 05/01/2026 and an earn-out of 32.664 for the purchase of Gelprime. The models are right.
 - The row "Circulante" of a lease table is in the key for Rede D'Or and not for Cosan, Petrobras, Azul and Localiza.
   Rule 23 of the instructions counts it, so 5 maturities that are booked as wrong are right.
+
+## Round 2: rule
+
+**This rule was committed before the first call of round 2.** The models, the filings, the input, the 3 numbers and the score are those of
+round 1. The replies are in `store/benchmark_obligations_round2/`. These things changed:
+
+- **Instructions** `obligations-v2`: a 2nd amount of the same kind, the volume beside the balance, what is still open for a purchase,
+  and the amount of a bank guarantee instead of that of the lawsuit.
+- **Check**: it accepts the last line of a table of movements, a plural in the name, and "R$ 3,2 bilhões" as an amount.
+- **Key**: 2 facts of Marfrig are added (82 facts now), and the "Circulante" row of a lease table gives no point and costs no point
+  where the readers left it out.
+- **Cap**: US$ 1.74, so that both rounds together stay under US$ 2.
+
+The replies of round 1, scored again with the new check and the new key, are the base of the comparison:
+
+| Round 1, scored again | Score | Questions F1 | Facts F1 | Lease maturities F1 |
+|---|---|---|---|---|
+| `meta/muse-ember-1.1` | 0.923 | 0.970 | 0.814 | 0.986 |
+| `mistralai/mistral-5-flash` | 0.919 | 0.929 | 0.828 | 1.000 |
+
+The instructions, the check and the key were corrected with these same 12 filings in view. The numbers of round 2 are therefore
+too good, and only new companies can give an honest rate.
+
+## Round 2: result
+
+Run on 2026-12-27, with the rule of commit `25bf89a`. No call failed. Round 2 cost US$ 0.2497, and both rounds cost US$ 0.5083.
+
+| Model | Score | Questions F1 | Facts F1 | Lease maturities F1 | US$ |
+|---|---|---|---|---|---|
+| **`mistralai/mistral-5-flash`** | **0.952** | 0.970 | 0.885 | 1.000 | 0.1488 |
+| `meta/muse-ember-1.1` | 0.938 | 0.990 | 0.837 | 0.986 | 0.1009 |
+
+**Mistral 5 Flash wins round 2, and Muse Ember 1.1 won round 1.** 12 filings do not separate the 2 models. Each of the 3 numbers is now
+above 0.800 for both.
+
+| Facts | Right in the key | Missed | Wrong | Precision | Recall |
+|---|---|---|---|---|---|
+| Mistral | 73 | 9 | 10 | 0.880 | 0.890 |
+| Muse Ember | 64 | 18 | 7 | 0.901 | 0.780 |
+| Given by at least 1 of them | 76 | 6 | 14 | 0.844 | 0.927 |
+| Given by both | 61 | 21 | 3 | 0.953 | 0.744 |
+
+Found / in the key / wrong, for each kind:
+
+| Kind | Mistral | Muse Ember |
+|---|---|---|
+| Leases | 13 / 13 / 0 | 12 / 13 / 0 |
+| Supplier finance | 13 / 14 / 0 | 13 / 14 / 0 |
+| Receivables sold | 15 / 15 / 0 | 11 / 15 / 0 |
+| Acquisitions payable | 12 / 13 / 2 | 8 / 13 / 4 |
+| Share financing | 2 / 3 / 1 | 2 / 3 / 0 |
+| Shareholder loans | 1 / 3 / 0 | 2 / 3 / 0 |
+| Share repurchase | 4 / 4 / 0 | 4 / 4 / 0 |
+| Guarantees for third parties | 1 / 1 / 1 | 1 / 1 / 0 |
+| Bank guarantees | 9 / 12 / 4 | 8 / 12 / 3 |
+| Other | 3 / 4 / 2 | 3 / 4 / 0 |
+
+What is left:
+
+- **Bank guarantees** are the weakest of the larger kinds. Both models miss the amount of Braskem (R$ 7,8 bilhões) and give the item without it.
+- **Parts instead of the sum.** Cosan prints 46.120 and 50.000, and the key has 96.120. Localiza prints 1.269 and 2.381, and the key has
+  3.650. The money is the same, and the score counts it as missed and wrong.
+- **Small amounts** are missed by both: Usiminas 173.473 of supplier finance, Rede D'Or 16.860, and 1 of Marfrig.
+- **Text that is broken on the page** (Assaí, page 39): the quote cannot be proved, so the fact is refused.
