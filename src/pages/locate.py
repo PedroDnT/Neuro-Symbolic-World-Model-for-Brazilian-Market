@@ -1,4 +1,4 @@
-"""Find the pages of the notes that hold debt, maturity or covenant content.
+"""Find the pages of the notes that hold debt, maturity or covenant content, or debt outside the loan note.
 
 A page is a hit for each rule that it meets:
 
@@ -26,6 +26,18 @@ and only another one ends its note, because footnotes look like "(2) Debêntures
 When no kept page says the unit of the amounts, the first page that does is kept too ("unit"). Many
 companies say it once for all the notes ("em milhares de reais", or "arredondados para o milhar mais
 próximo") on a page that is not about debt.
+
+Debt outside the loan note has its own rules, 1 for each type (GLOSSARY.md, "Company debt"). These facts are
+often 1 sentence and not a table, so a page is a hit when it holds the words of the type and an amount near them:
+
+    lease                 the words of a lease liability or of its changes, and 8 amounts on the page
+    lease_note            a page of a numbered lease note, with 8 amounts and a lease word
+    supplier_finance      "risco sacado", "forfait", or a sentence about an agreement or an assignment of
+                          credit with suppliers: some companies describe the operation and never name it
+    receivables_sold, acquisition_payable, share_financing, share_repurchase, guarantee, shareholder_loan
+
+These rules only add pages. They add no page after a hit and none between 2 hits. A company that describes an
+operation with words that are not in OTHER_DEBT is still missed.
 
 The rule prefers 1 page too many: a page that is not stored cannot be read later. Its limits:
 - Content on a page with no text layer (a scan) is not found.
@@ -82,6 +94,49 @@ YEAR = re.compile(r"\b20\d\d\b")
 # "R$ 5 milhões de reais" is an amount, and "R$ mil" is the heading of 1 column: neither is about all the notes.
 UNIT = re.compile(r"\bem\s+milh(?:ares|ões)\s+de\s+(?:reais|R\$)|\bpara\s+o\s+milh(?:ar|ão)\s+mais\s+próximo", re.I)
 
+# Debt outside the loan note.
+AMOUNT = re.compile(r"\d{1,3}(?:\.\d{3})+|(?:R\$|US\$)\s?\d")
+MIN_LEASE_AMOUNTS = 8
+MAX_LEASE_NOTE_PAGES = 8
+LEASE = re.compile(r"arrendamentos?", re.I)
+LEASE_TITLE = r"(?=[A-ZÀ-Ý])[A-Za-zÀ-ÿ/, ]{0,45}(?i:arrendamentos?)\b[^\r\n]*"
+LEASE_HEADING = re.compile(
+    NOTE_WORD + r"(?:(?P<plain>\d{1,2}(?:\.\d{1,2})?)" + NUMBER_END
+    + r"|\([ \t]*(?P<parens>\d{1,2}(?:\.\d{1,2})?)[ \t]*\)" + NUMBER_END + CAPITALS + ")" + LEASE_TITLE,
+    re.M,
+)
+LEASE_CHANGES = re.compile(
+    r"cronograma|juros\s+(?:embutidos|incorridos)|n[ãa]o\s+descontad|ajuste\s+a\s+valor\s+presente|"
+    r"(?:pagamentos?|compromissos?)\s+m[íi]nimos|movimenta[çc]|encargos|novos\s+contratos|adi[çc][õo]es|"
+    r"(?:amortiza[çc][ãa]o|pagamentos?)[^.]{0,25}(?:principal|juros)|despesa\s+financeira|"
+    r"saldo\s+(?:no\s+(?:in[íi]cio|final)|em\s+(?:1º|31))",
+    re.I,
+)
+_SUPPLIER, _ASSIGNED = r"fornecedor(?:es)?", r"(?:antecipa|cess[ãa]o\s+de\s+cr[ée]dito)"
+# Type -> its words, and how many characters before and after them can hold the amount.
+OTHER_DEBT = {
+    # The balance of the programme often comes many sentences after its description.
+    "supplier_finance": (re.compile(
+        r"risco\s+sacado|forfait|confirming|reverse\s+factoring|"
+        rf"{_SUPPLIER}\s+(?:[-–]\s+)?conv[êe]nio|conv[êe]nios?[^.]{{0,160}}{_SUPPLIER}|"
+        rf"{_SUPPLIER}[^.]{{0,160}}{_ASSIGNED}|{_ASSIGNED}[^.]{{0,160}}{_SUPPLIER}", re.I), 1500),
+    "receivables_sold": (re.compile(
+        r"cess(?:ão|ões)\s+(?:definitiva\s+)?(?:de|dos)\s+(?:direitos\s+credit[óo]rios|cr[ée]ditos?|receb[íi]veis)|"
+        r"(?:desconto|antecipa[çc][ãa]o|venda)\s+(?:de|dos)\s+(?:seus\s+)?(?:receb[íi]veis|duplicatas|cart[õo]es)|"
+        r"\bFIDC\b|faturas\s+negociadas", re.I), 400),
+    "acquisition_payable": (re.compile(
+        r"a\s+pagar\s+(?:por|pela|referente\s+a|na)\s+aquisi|aquisi[çc](?:[ãa]o|[õo]es)[^.]{0,40}a\s+pagar|"
+        r"aquisi[çc][ãa]o\s+de\s+participa[çc][ãa]o\s+societ[áa]ria|contrapresta[çc][ãa]o\s+contingente|"
+        r"parcelas?\s+retidas?", re.I), 400),
+    "share_financing": (re.compile(
+        r"total\s+return\s+swap|financiamento\s+com\s+garantia\s+de\s+a[çc][õo]es|"
+        r"reconhecidos?\s+como\s+um\s+financiamento", re.I), 400),
+    "share_repurchase": (re.compile(
+        r"obriga[çc][ãa]o\s+(?:de|com)\s+recompra|put\s+option|op[çc][ãa]o\s+de\s+venda", re.I), 400),
+    "guarantee": (re.compile(r"fian[çc]as?\s+banc[áa]rias?|\bavais\b|garantidora", re.I), 400),
+    "shareholder_loan": (re.compile(r"m[úu]tuos?\s+(?:de|com)\s+(?:acionista|s[óo]cio|parte)", re.I), 400),
+}
+
 
 def page_hits(text: str, statement_year: int) -> list[str]:
     """The rules that 1 page meets."""
@@ -102,6 +157,20 @@ def page_hits(text: str, statement_year: int) -> list[str]:
     return hits
 
 
+def other_debt_hits(text: str) -> list[str]:
+    """The types of debt outside the loan note that 1 page gives an amount for."""
+    heading = LEASE_HEADING.search(text)
+    text = " ".join(text.replace("\ufffe", "-").split())  # a sentence runs over the line ends
+    hits = []
+    if (heading or len(LEASE.findall(text)) >= 2) and LEASE_CHANGES.search(text):
+        if len(AMOUNT.findall(text)) >= MIN_LEASE_AMOUNTS:
+            hits.append("lease")
+    for kind, (words, reach) in OTHER_DEBT.items():
+        if any(AMOUNT.search(text[max(0, m.start() - reach):m.end() + reach]) for m in words.finditer(text)):
+            hits.append(kind)
+    return hits
+
+
 class DebtNote(NamedTuple):
     first: int  # the page of the heading
     last: Optional[int]  # the page of the next heading; None when it is not found
@@ -119,14 +188,16 @@ def _next_heading(number: str, in_parentheses: bool) -> re.Pattern:
     return re.compile(NOTE_WORD + pattern + r"[A-ZÀ-Ý][^\r\n]*", re.M)
 
 
-def debt_notes(pages: list[str]) -> list[DebtNote]:
-    """Every numbered debt heading with the page where its note ends. A table of contents gives a short one."""
+def debt_notes(
+    pages: list[str], heading_pattern: re.Pattern = DEBT_HEADING, max_pages: int = MAX_NOTE_PAGES
+) -> list[DebtNote]:
+    """Every numbered heading of the pattern with the page where its note ends. A table of contents gives a short one."""
     notes = []
     for first, text in enumerate(pages, start=1):
         contents_page = len(set(NUMBERED_LINE.findall(text))) >= MIN_CONTENTS_LINES
-        for heading in DEBT_HEADING.finditer(text):
+        for heading in heading_pattern.finditer(text):
             pattern, last, found = _next_heading(heading["plain"] or heading["parens"], bool(heading["parens"])), None, None
-            for number in range(first, min(first + MAX_NOTE_PAGES, len(pages) + 1)):
+            for number in range(first, min(first + max_pages, len(pages) + 1)):
                 found = pattern.search(pages[number - 1], heading.end() if number == first else 0)
                 if found:
                     last = number
@@ -134,6 +205,23 @@ def debt_notes(pages: list[str]) -> list[DebtNote]:
             in_contents = contents_page or bool(CONTENTS_LINE.search(heading[0]))
             notes.append(DebtNote(first, last, heading[0].strip(), found[0].strip() if found else "", in_contents))
     return notes
+
+
+def _add_unit_page(located: dict[int, list[str]], pages: list[str]) -> None:
+    """Keep the first page that says the unit of the amounts, when no kept page does."""
+    if located and not any(UNIT.search(pages[number - 1]) for number in located):
+        unit_page = next((number for number, text in enumerate(pages, start=1) if UNIT.search(text)), None)
+        if unit_page:
+            located[unit_page] = ["unit"]
+
+
+def _lease_note_pages(pages: list[str]) -> set[int]:
+    """The pages with a table of each lease note. Its pages of accounting policy stay out."""
+    notes = [note for note in debt_notes(pages, LEASE_HEADING, MAX_LEASE_NOTE_PAGES) if note.last and not note.in_contents]
+    return {
+        number for note in notes for number in range(note.first, note.last + 1)
+        if LEASE.search(pages[number - 1]) and len(AMOUNT.findall(pages[number - 1])) >= MIN_LEASE_AMOUNTS
+    }
 
 
 def locate(pages: list[str], statement_year: int) -> dict[int, list[str]]:
@@ -155,10 +243,14 @@ def locate(pages: list[str], statement_year: int) -> dict[int, list[str]]:
         for number in range(note.first, (note.last or note.first) + 1):
             if pages[number - 1].strip():
                 located.setdefault(number, ["note"])
-    if not any(UNIT.search(pages[number - 1]) for number in located):
-        unit_page = next((number for number, text in enumerate(pages, start=1) if UNIT.search(text)), None)
-        if located and unit_page:
-            located[unit_page] = ["unit"]
+    _add_unit_page(located, pages)
+    # The rules above decide first, so that debt outside the loan note only adds pages.
+    lease_note = _lease_note_pages(pages)
+    for number, text in enumerate(pages, start=1):
+        hits = other_debt_hits(text) or (["lease_note"] if number in lease_note else [])
+        if hits:
+            located[number] = located.get(number, []) + hits
+    _add_unit_page(located, pages)
     return dict(sorted(located.items()))
 
 
