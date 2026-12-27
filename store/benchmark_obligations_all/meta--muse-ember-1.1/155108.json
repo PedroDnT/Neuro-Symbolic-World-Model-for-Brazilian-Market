@@ -1,0 +1,124 @@
+{
+ "id_doc": 155108,
+ "company": "CPFL ENERGIA S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "96a0f280f7fbc90035b6bf4c1be41bed7ad1f9aa442af0b83eebf547d602736f",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T13:35:15+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 57,
+      "quote": "O passivo de arrendamentos está apresentado na rubrica de outros (nota 3.16).",
+      "source": "text",
+      "kind": "lease",
+      "name_as_written": "passivo de arrendamentos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": null,
+      "unit_as_written": null,
+      "recorded": "other_liability"
+     },
+     {
+      "page": 64,
+      "quote": "c) Contrato de mútuo – referem-se principalmente a contratos celebrados entre controladas CPFL Paulista, CPFL Piratininga, CPFL RGE, CPFL Santa Cruz e CPFL Brasil com a entidade sob controle comum State Grid Europe Limited (SGEL), com vencimento em setembro de 2028",
+      "source": "text",
+      "kind": "shareholder_loan",
+      "name_as_written": "Contrato de mútuo",
+      "counterparty": "State Grid Europe Limited (SGEL)",
+      "measure": "balance",
+      "amounts": [],
+      "unit": null,
+      "unit_as_written": null,
+      "recorded": "not_stated"
+     },
+     {
+      "page": 53,
+      "quote": "Com relação às garantias financeiras (seguros e fianças bancárias), cujo montante em 31 de dezembro de 2025 é de R$ 1.116.384 (R$ 1.139.224 em 31 de dezembro de 2024), serão mantidas em valor suficiente",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "garantias financeiras (seguros e fianças bancárias)",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.116.384"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00431965512",
+   "cost_basis": "reported",
+   "input_tokens": 52910,
+   "output_tokens": 2678
+  }
+ ]
+}

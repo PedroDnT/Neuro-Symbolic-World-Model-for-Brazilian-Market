@@ -1,0 +1,126 @@
+"""The table of the facts of a store that models read, with the status of each, as docs/PLAN_OBLIGATIONS_SCALE.md says.
+
+    python -m src.obligations.facts --store store/obligations_all --out store/benchmark_obligations_all
+
+agreed: every model gives it and the check proves it. to_review: only 1 model gives it, or an alarm moved it here.
+refused: the check refuses the item of a model. An alarm never changes a value. Writes STORE/facts.csv. No model call.
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+from collections import defaultdict
+from decimal import Decimal
+from pathlib import Path
+
+from src.extraction_v2.writer import read_json
+from src.obligations.check import check
+from src.obligations.gold import _facts, filings, read_pages
+from src.obligations.run import _same
+from src.obligations.schemas import Obligations
+
+ALWAYS_REVIEW = {"share_financing", "share_repurchase", "other"}  # the tests hold too few of these
+COLUMNS = ["id_doc", "company", "status", "reason", "models", "kind", "measure", "period", "value", "page", "quote"]
+
+
+def alarms(rows: list[dict], debt: Decimal) -> None:
+    """Move the agreed rows that an alarm names to to_review. rows: the facts of 1 filing."""
+    def move(row: dict, reason: str) -> None:
+        if row["status"] == "agreed":
+            row["status"], row["reason"] = "to_review", reason
+
+    money = [row for row in rows if row["status"] != "refused" and row["measure"] != "term_days"]
+    kinds = defaultdict(set)
+    for row in money:
+        kinds[row["value"]].add(row["kind"])
+    for row in money:
+        value = Decimal(row["value"])
+        if value > debt:
+            move(row, "larger than the filed debt")
+        if any(value and Decimal(other["value"]) == value * 1000 or Decimal(other["value"]) * 1000 == value and value
+               for other in money if other["kind"] == row["kind"]):
+            move(row, "1,000 times another amount of this kind")
+        if row["kind"] != "lease_maturity" and len(kinds[row["value"]] - {"lease_maturity"}) > 1:
+            move(row, "the same amount stands in 2 kinds")
+    balances = [Decimal(row["value"]) for row in money if row["kind"] == "lease" and row["measure"] == "balance"]
+    sums = balances + [a + b for i, a in enumerate(balances) for b in balances[i + 1:]]
+    carrying = defaultdict(list)
+    for row in money:
+        if row["kind"] == "lease_maturity" and row["measure"] == "carrying" and row["status"] == "agreed":
+            carrying[row["period"].split()[0]].append(row)
+    for schedule in carrying.values():
+        total = sum(Decimal(row["value"]) for row in schedule)
+        if not any(abs(total - balance) * 50 <= balance for balance in sums):  # within 2 %
+            for row in schedule:
+                move(row, "the periods do not add up to a lease balance")
+
+
+def table(store: Path, out: Path, debts: dict[int, Decimal]) -> list[dict]:
+    directories, result = sorted(path for path in out.iterdir() if path.is_dir()), []
+    for filing in filings(store).values():
+        pages = read_pages(filing, store / "pages")
+        proven, refused = [], {}
+        for directory in directories:
+            model, facts, seen = directory.name, [], set()
+            for call in read_json(directory / f"{filing.id_doc}.json")["calls"]:
+                if call["value"] is None:
+                    continue
+                reading = Obligations.model_validate(call["value"])
+                checked = check(reading, pages, reference_date=filing.reference_date)
+                for key, fact in _facts(checked):
+                    if key not in seen:
+                        seen.add(key)
+                        facts.append((key, fact))
+                for problem in checked.problems:
+                    words = problem.split()
+                    if words[0] == "item":
+                        item = reading.items[int(words[1])]
+                        key = (item.kind, item.measure, item.page, item.quote)
+                        refused.setdefault(key, (model, problem.split(":", 1)[1].strip()))
+                    elif words[:2] == ["lease", "maturity"]:
+                        item = reading.lease_maturities[int(words[2].rstrip(":"))]
+                        key = ("lease_maturity", item.amount_basis, item.page, item.quote)
+                        refused.setdefault(key, (model, problem.split(":", 1)[1].strip()))
+            for key, fact in facts:
+                same = next((one for one in proven if _same(one["key"], key) and model not in one["models"]), None)
+                if same:
+                    same["models"].append(model)
+                else:
+                    proven.append({"key": key, "fact": fact, "models": [model]})
+        rows, done = [], set()
+        for one in proven:
+            key, fact, lease = one["key"], one["fact"], one["key"][0] == "lease_maturity"
+            all_give = len(one["models"]) == len(directories)
+            reason = "only 1 model gives it" if not all_give else "a kind with too few cases" if key[0] in ALWAYS_REVIEW else ""
+            rows.append({"status": "to_review" if reason else "agreed", "reason": reason, "models": " ".join(one["models"]),
+                         "kind": key[0], "measure": key[1], "period": " ".join(map(str, key[2:-1])) if lease else "",
+                         "value": "" if key[-1] is None else key[-1], "page": fact["page"], "quote": fact["quote"]})
+            done.add((key[0], key[1], fact["page"], fact["quote"]))
+        for key, (model, reason) in refused.items():
+            if key not in done:
+                rows.append({"status": "refused", "reason": reason, "models": model, "kind": key[0], "measure": key[1],
+                             "period": "", "value": "", "page": key[2], "quote": key[3]})
+        alarms([row for row in rows if row["value"] != ""], debts[filing.id_doc])
+        result += [{"id_doc": filing.id_doc, "company": filing.name, **row} for row in rows]
+    return result
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(prog="python -m src.obligations.facts", description=__doc__.split("\n")[0])
+    parser.add_argument("--store", type=Path, required=True)
+    parser.add_argument("--out", type=Path, required=True)
+    given = parser.parse_args()
+    debts = {}
+    for path in (given.store.parent / "universe_round1.csv", given.store.parent / "obligations_new" / "sample.csv"):
+        with open(path, encoding="utf-8", newline="") as handle:
+            debts |= {int(row["id_doc"]): Decimal(row["debt_brl"]) for row in csv.DictReader(handle)}
+    rows = table(given.store, given.out, debts)
+    with open(given.store / "facts.csv", "w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, COLUMNS, lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+    print({status: sum(row["status"] == status for row in rows) for status in ("agreed", "to_review", "refused")})
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,143 @@
+{
+ "id_doc": 154655,
+ "company": "MOTIVA INFRAESTRUTURA DE MOBILIDADE S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "8848d415cd29930643310011531f97387efff46496badee29e7cea356d4ec958",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T13:35:09+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 7,
+      "quote": "Saldo em 31 de dezembro de 2025 (7.107.425) (30.133.266) - (398.763) (491.185) (94.267) (26.918) 103.116 (38.148.708)",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "(26.918)"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 1,
+      "quote": "e o valor de R$ 30.000 a pagar à Invepar foi registrado na rubrica Outras obrigações.",
+      "source": "text",
+      "kind": "acquisition_payable",
+      "name_as_written": "parcela adicional",
+      "counterparty": "Invepar",
+      "measure": "balance",
+      "amounts": [
+       "30.000"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 3,
+      "quote": "Debêntures e notas comerciais -- 671.909 671.909 -- 940.573 940.573",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Debêntures e notas comerciais",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "671.909"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de Reais",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 6,
+      "quote": "foram contratadas fianças judiciais para os processos em andamento, cujo montante em 31 de dezembro de 2025 é de R$ 21.175",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "fianças judiciais",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "21.175"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de Reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00603365202",
+   "cost_basis": "reported",
+   "input_tokens": 77823,
+   "output_tokens": 2642
+  }
+ ]
+}

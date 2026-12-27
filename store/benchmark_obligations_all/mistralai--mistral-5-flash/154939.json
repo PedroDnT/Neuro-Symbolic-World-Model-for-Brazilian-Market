@@ -1,0 +1,379 @@
+{
+ "id_doc": 154939,
+ "company": "AXIA ENERGIA S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "6ea089132e992fc71b5114ff552c19fcdff89b7244091387a989b74924acf7cd",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T13:35:53+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 76,
+      "quote": "Arrendamentos 488.606 182.583",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamentos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "488.606"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 26,
+      "quote": "O acordo com a Copel prevê o pagamento de R$ 17,2 por dia caso haja extensão da concessão da UHE Colíder em decorrência de processo relacionado ao atraso no início da operação comercial.",
+      "source": "text",
+      "kind": "acquisition_payable",
+      "name_as_written": "pagamento de R$ 17,2 por dia caso haja extensão da concessão da UHE Colíder",
+      "counterparty": "Copel",
+      "measure": "balance",
+      "amounts": [],
+      "unit": "not_stated",
+      "unit_as_written": null,
+      "recorded": "not_stated"
+     },
+     {
+      "page": 65,
+      "quote": "Saldo em 31 de dezembro 1.406.460 1.326.925",
+      "source": "table",
+      "kind": "share_financing",
+      "name_as_written": "Créditos de Empréstimo Compulsório não quitados",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.406.460"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 85,
+      "quote": "Em janeiro de 2026, a Companhia efetuou o pagamento, em moeda nacional corrente, no valor de 1,299470 por ação, totalizando R$ 354.393, referente ao resgate compulsório das ações preferenciais de classe \"R\" - PNR.",
+      "source": "text",
+      "kind": "share_repurchase",
+      "name_as_written": "resgate compulsório das ações preferenciais de classe \"R\" - PNR",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "354.393"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 55,
+      "quote": "Garantias empresas não controladas 21.545.766",
+      "source": "table",
+      "kind": "third_party_guarantee",
+      "name_as_written": "Garantias empresas não controladas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "21.545.766"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 26,
+      "quote": "A Companhia deverá indenizar a Copel por eventuais perdas decorrentes de disputas judiciais relacionadas à MSG e à UHE Mauá, referentes às participações anteriormente detidas, até o limite de R$ 250.000.",
+      "source": "text",
+      "kind": "third_party_guarantee",
+      "name_as_written": "indenizar a Copel por eventuais perdas decorrentes de disputas judiciais relacionadas à MSG e à UHE Mauá",
+      "counterparty": "Copel",
+      "measure": "balance",
+      "amounts": [
+       "250.000"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 58,
+      "quote": "Saldo em 31 de dezembro 37.764.583 35.610.560 6.002.080 6.411.563 43.766.663 42.022.123",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "OBRIGAÇÕES DA LEI Nº 14.182/2021",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "43.766.663"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 59,
+      "quote": "Saldo em 31 de dezembro 695.705 932.250",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "DEVOLUÇÃO RGR",
+      "counterparty": "Reserva Global de Reversão (RGR)",
+      "measure": "balance",
+      "amounts": [
+       "695.705"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 64,
+      "quote": "E, em 31 de dezembro de 2025, permanece a obrigação referente aos acordos do empréstimo compulsório no valor atualizado de R$ 1.055.811 (R$ 1.105.534, em dezembro de 2024).",
+      "source": "text",
+      "kind": "other",
+      "name_as_written": "obrigação referente aos acordos do empréstimo compulsório",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.055.811"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 77,
+      "quote": "Arrendamentos 72.981 45.856 114.854 65.166 298.857",
+      "period_label": "Até 1 Ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "72.981"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 77,
+      "quote": "Arrendamentos 72.981 45.856 114.854 65.166 298.857",
+      "period_label": "De 1 a 2 Anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "45.856"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 77,
+      "quote": "Arrendamentos 72.981 45.856 114.854 65.166 298.857",
+      "period_label": "De 2 a 5 Anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "114.854"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 77,
+      "quote": "Arrendamentos 72.981 45.856 114.854 65.166 298.857",
+      "period_label": "Mais de 5 Anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "65.166"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.01146106368",
+   "cost_basis": "reported",
+   "input_tokens": 88028,
+   "output_tokens": 17427
+  },
+  {
+   "time": "2026-12-27T13:37:47+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "stated_none",
+      "page": 25,
+      "quote": "A Companhia não está sujeita a contraprestações contingentes ou possui direito a indenizações que possam afetar o preço de compra."
+     },
+     {
+      "kind": "share_financing",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 59,
+      "quote": "Saldo em 31 de dezembro 695.705 932.250",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Reserva Global de Reversão (RGR)",
+      "counterparty": "Reserva Global de Reversão (RGR)",
+      "measure": "balance",
+      "amounts": [
+       "695.705"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00308483208",
+   "cost_basis": "reported",
+   "input_tokens": 88230,
+   "output_tokens": 9098
+  }
+ ]
+}

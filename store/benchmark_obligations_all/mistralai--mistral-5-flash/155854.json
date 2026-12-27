@@ -1,0 +1,537 @@
+{
+ "id_doc": 155854,
+ "company": "SIMPAR S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "3165c638bb52acaad5ad7df397f7c260c40e7a10fa8f9b2d8ec4904989925df8",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T13:36:08+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 45,
+      "quote": "Passivo de arrendamentos no encerramento do exercício - 51.155 91.071 223.879",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamentos a pagar a instituições financeiras",
+      "counterparty": "instituições financeiras",
+      "measure": "balance",
+      "amounts": [
+       "91.071"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 45,
+      "quote": "Passivo de arrendamentos no encerramento do exercício 2.117.672 196.011 2.313.683 1.965.231 157.717 2.122.948",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamentos a pagar por direito de uso",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "2.313.683"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 44,
+      "quote": "Risco sacado no encerramento do exercício 17.897 32.860",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Risco sacado a pagar",
+      "counterparty": "instituições financeiras",
+      "measure": "balance",
+      "amounts": [
+       "17.897"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 40,
+      "quote": "Durante o exercício de 2025, determinados fornecedores montadoras de veículos anteciparam suas faturas diretamente com bancos, no montante de R$ 887.100",
+      "source": "text",
+      "kind": "supplier_finance",
+      "name_as_written": "reverse factoring",
+      "counterparty": "bancos",
+      "measure": "period_total",
+      "amounts": [
+       "887.100"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 41,
+      "quote": "O saldo a pagar apresentado no balanço em 31 de dezembro de 2025 é de R$ 1.233.019",
+      "source": "text",
+      "kind": "supplier_finance",
+      "name_as_written": "Floor plan",
+      "counterparty": "instituições financeiras",
+      "measure": "balance",
+      "amounts": [
+       "1.233.019"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 46,
+      "quote": "Saldo no enceramento do exercício 3.304.231 1.916.546",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "Cessão de direitos creditórios",
+      "counterparty": "terceiros",
+      "measure": "balance",
+      "amounts": [
+       "3.304.231"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 18,
+      "quote": "Obrigações a pagar por aquisição de empresas - 1.303.267 1.303.267 - 1.529.731 1.529.731",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Obrigações a pagar por aquisição de empresas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.303.267"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 47,
+      "quote": "Essas operações tem vencimento dezembro de 2026 e o saldo a pagar é de R$ R$ 1.246.538 em 31 de dezembro de 2025.",
+      "source": "text",
+      "kind": "share_financing",
+      "name_as_written": "Compra de ações de controladas a termo “sintético”",
+      "counterparty": "instituições bancárias",
+      "measure": "balance",
+      "amounts": [
+       "1.246.538"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 59,
+      "quote": "JSP Holding 293 8 92 736 - - - - - - 528 530 6.043 508",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Partes relacionadas a pagar",
+      "counterparty": "JSP Holding",
+      "measure": "balance",
+      "amounts": [
+       "528"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 71,
+      "quote": "ATU 12 Arrendatária Portuária SPE S.A. Seguro garantia BA 114.836 17/05/2025 a 17/05/2026",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro garantia",
+      "counterparty": "ATU 12 Arrendatária Portuária SPE S.A.",
+      "measure": "balance",
+      "amounts": [
+       "114.836"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 71,
+      "quote": "ATU 18 Arrendatária Portuária SPE S.A. Seguro garantia BA 28.765 17/05/2025 a 17/05/2026",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro garantia",
+      "counterparty": "ATU 18 Arrendatária Portuária SPE S.A.",
+      "measure": "balance",
+      "amounts": [
+       "28.765"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 71,
+      "quote": "Grãos do Piauí Concessionaria de Rodovias SPE S.A. Apólice de Seguro Garantia PI 24.000 23/07/2025 a 23/07/2026",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Apólice de Seguro Garantia",
+      "counterparty": "Grãos do Piauí Concessionaria de Rodovias SPE S.A.",
+      "measure": "balance",
+      "amounts": [
+       "24.000"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 71,
+      "quote": "CS Mobi Cuiabá Requalificação urbana MT 8.131 23/12/2025 a 23/12/2026",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Requalificação urbana",
+      "counterparty": "CS Mobi Cuiabá",
+      "measure": "balance",
+      "amounts": [
+       "8.131"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 71,
+      "quote": "Bloco Leste Seguro garantia SP 146.654 16/05/2025 a 16/05/2026",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro garantia",
+      "counterparty": "Bloco Leste",
+      "measure": "balance",
+      "amounts": [
+       "146.654"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 71,
+      "quote": "CS Mercosul Seguro garantia RS 17.740 30/09/2025 a 30/09/2026",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro garantia",
+      "counterparty": "CS Mercosul",
+      "measure": "balance",
+      "amounts": [
+       "17.740"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 25,
+      "quote": "Arrendamentos a pagar a instituições financeiras 91.071 122.136 105.777 15.236 1.123",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "105.777"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 25,
+      "quote": "Arrendamentos a pagar a instituições financeiras 91.071 122.136 105.777 15.236 1.123",
+      "period_label": "Até 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "15.236"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 25,
+      "quote": "Arrendamentos a pagar a instituições financeiras 91.071 122.136 105.777 15.236 1.123",
+      "period_label": "Acima de 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "1.123"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 25,
+      "quote": "Arrendamentos a pagar por direito de uso 2.313.682 3.577.794 1.163.591 971.963 1.442.240",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "1.163.591"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 25,
+      "quote": "Arrendamentos a pagar por direito de uso 2.313.682 3.577.794 1.163.591 971.963 1.442.240",
+      "period_label": "Até 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "971.963"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 25,
+      "quote": "Arrendamentos a pagar por direito de uso 2.313.682 3.577.794 1.163.591 971.963 1.442.240",
+      "period_label": "Acima de 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "1.442.240"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 46,
+      "quote": "Arrendamentos a pagar por direito de uso 535.149 578.761 456.563 361.405 298.033 83.772",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "535.149"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 46,
+      "quote": "Arrendamentos a pagar por direito de uso 535.149 578.761 456.563 361.405 298.033 83.772",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "578.761"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 46,
+      "quote": "Arrendamentos a pagar por direito de uso 535.149 578.761 456.563 361.405 298.033 83.772",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "456.563"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 46,
+      "quote": "Arrendamentos a pagar por direito de uso 535.149 578.761 456.563 361.405 298.033 83.772",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "361.405"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 46,
+      "quote": "Arrendamentos a pagar por direito de uso 535.149 578.761 456.563 361.405 298.033 83.772",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "298.033"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 46,
+      "quote": "Arrendamentos a pagar por direito de uso 535.149 578.761 456.563 361.405 298.033 83.772",
+      "period_label": "Acima de 2031",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": true,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "83.772"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.01106300052",
+   "cost_basis": "reported",
+   "input_tokens": 87067,
+   "output_tokens": 16088
+  }
+ ]
+}
