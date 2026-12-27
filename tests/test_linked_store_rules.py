@@ -108,6 +108,39 @@ def test_a_cpf_inside_a_text_refuses_the_row(one, place, table, column):
     assert PRINTED_CPF not in stored
 
 
+@pytest.mark.parametrize("form", [
+    "529.982.247-25", "52998224725", "529982247-25", "529 982 247 25", "529.982.247 25", "529 982 247-25",
+    "529.982.247 - 25", "529.982.24725", "529\u00a0982\u00a0247\u201325",
+])
+@pytest.mark.parametrize("text", ["{}", "Auditor {}.", "CPF:{}, sócio", "Sala 2 {}", "CPF-{}"])
+def test_a_cpf_in_any_form_refuses_a_provider(one, form, text):
+    report, stored = one("cvm", "provider", cnpj=None, name=text.format(form))
+    assert dict(report.refused("provider")) == {"name: cpf": 1}
+    assert form not in stored and form not in str(report)
+
+
+@pytest.mark.parametrize("quote", [
+    "Protocolo 52998224726",  # wrong check digits
+    "Protocolo 529982247-26",
+    "Contrato 529 982 247 26",
+    "Total 1.529.982.247 25,00",  # the digits of a right CPF inside longer numbers
+    "Saldo 529.982.247 25/03/2026",
+    "Saldo 529.982.247 25,10",
+    "Consolidado 13.204.168 7.648.470 5.864.600 7.643.378 6.669.031 33.266.117 74.295.764",
+    "Emissão 9ª Série 125.000 250.000 15/06/2031 100.000 4,83 689.164 856.385 908.649 1.118.862",
+    "Telefone (11) 98765-4321, 11 98765-4321 e 0800 123 4567",
+    "CNPJ 11.222.333/0001-81 e 11222333000181",
+])
+def test_other_numbers_in_a_quote_are_not_a_cpf(one, quote):
+    report, _ = one("trustee", "covenant_test", quote=quote, occurrence=2)
+    assert report.refusals == [] and report.loaded["covenant_test"] == 3
+
+
+def test_a_number_printed_as_a_cpf_is_refused_also_with_wrong_check_digits(one):
+    report, _ = one("cvm", "provider", cnpj=None, name="Auditor 529.982.247-26")
+    assert dict(report.refused("provider")) == {"name: cpf": 1}
+
+
 NO_QUOTE = {"page": None, "quote": None}
 
 
