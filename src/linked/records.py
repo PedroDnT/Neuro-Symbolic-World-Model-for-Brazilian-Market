@@ -30,7 +30,14 @@ EVIDENCE = (
 )
 CNPJ_WEIGHTS = (6, 5, 4, 3, 2, 9, 8, 7, 6, 5, 4, 3, 2)
 CPF_WEIGHTS = (11, 10, 9, 8, 7, 6, 5, 4, 3, 2)
-CPF_IN_TEXT = re.compile(r"(?<!\d)\d{3}\.\d{3}\.\d{3}-\d{2}(?!\d)|(?<![\d.,/-])\d{11}(?![\d/-]|[.,]\d)")
+# A number printed exactly as a CPF is one, also with wrong check digits: no amount or phone number has this form.
+PRINTED_CPF = re.compile(r"(?<!\d)\d{3}\.\d{3}\.\d{3}-\d{2}(?!\d)")
+# The same groups with dots, spaces, a hyphen or nothing between them. It counts only with right check digits, and not
+# inside a longer number such as 1.234.567 or a date. The lookahead lets 2 candidates overlap.
+_GAP = r"[.\s\u2010-\u2013-]{0,3}"
+CPF_CANDIDATE = re.compile(
+    rf"(?<!\d)(?<!\d[.,/-])(?=(\d{{3}}{_GAP}\d{{3}}{_GAP}\d{{3}}{_GAP}\d{{2}})(?!\d|[.,/-]\d))"
+)
 
 
 def _check_digits_agree(digits: str, weights: tuple[int, ...]) -> bool:
@@ -90,9 +97,9 @@ def _link_cnpj(value: Any, info: ValidationInfo) -> Optional[str]:
 
 
 def _no_cpf(value: str) -> str:
-    for found in CPF_IN_TEXT.findall(value):
-        if "." in found or _is_cpf(found):
-            raise PydanticCustomError("cpf", "holds the number of a person")
+    candidates = (re.sub(r"\D", "", found) for found in CPF_CANDIDATE.findall(value))
+    if PRINTED_CPF.search(value) or any(map(_is_cpf, candidates)):
+        raise PydanticCustomError("cpf", "holds the number of a person")
     return value
 
 
