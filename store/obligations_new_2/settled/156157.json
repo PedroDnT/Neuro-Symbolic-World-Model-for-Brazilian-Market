@@ -1,0 +1,204 @@
+{
+ "id_doc": 156157,
+ "cd_cvm": 25879,
+ "company": "KORA SAÚDE PARTICIPAÇÕES S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "3096939eed090493d19d02157cb97646206e543d5f93638887c6615a12c04fc4",
+ "B_sha256": "e2217c3c1ab4204872989fd2a8a5f01694340cd7885486299d65107dc4a1d0fd",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "841451000"
+   ],
+   "page": 35,
+   "quote": "Saldo em 31 de dezembro de 2025 841.451",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "841.451"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "841451000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "300960000"
+   ],
+   "page": 38,
+   "quote": "Total 300.960 299.097",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Contas a pagar por aquisição",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "300.960"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "300960000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "537000"
+   ],
+   "page": 47,
+   "quote": "Seguro Carta Fiança 537",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro Carta Fiança",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "537"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance",
+   "value": "537000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "551000"
+   ],
+   "page": 47,
+   "quote": "Seguro Garantia 551",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro Garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "551"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance",
+   "value": "551000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "124795000"
+   ],
+   "page": 35,
+   "quote": "Até 1 ano 124.795",
+   "period_label": "Até 1 ano",
+   "value": "124795000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    12,
+    24,
+    "71560000"
+   ],
+   "page": 35,
+   "quote": "Entre 1 e 2 anos 71.560",
+   "period_label": "Entre 1 e 2 anos",
+   "value": "71560000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    24,
+    60,
+    "87646000"
+   ],
+   "page": 35,
+   "quote": "Entre 2 e 5 anos 87.646",
+   "period_label": "Entre 2 e 5 anos",
+   "value": "87646000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    60,
+    120,
+    "136380000"
+   ],
+   "page": 35,
+   "quote": "Entre 5 e 10 anos 136.380",
+   "period_label": "Entre 5 e 10 anos",
+   "value": "136380000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    120,
+    180,
+    "134537000"
+   ],
+   "page": 35,
+   "quote": "Entre 10 e 15 anos 134.537",
+   "period_label": "Entre 10 e 15 anos",
+   "value": "134537000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    180,
+    240,
+    "134025000"
+   ],
+   "page": 35,
+   "quote": "Entre 15 e 20 anos 134.025",
+   "period_label": "Entre 15 e 20 anos",
+   "value": "134025000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    240,
+    null,
+    "152508000"
+   ],
+   "page": 35,
+   "quote": "Acima de 20 anos 152.508",
+   "period_label": "Acima de 20 anos",
+   "value": "152508000"
+  }
+ ],
+ "decided": []
+}

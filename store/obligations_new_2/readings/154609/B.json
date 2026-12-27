@@ -1,0 +1,98 @@
+{
+ "reader": "B",
+ "id_doc": 154609,
+ "notes": [
+  "Page 103: the sentence before the quote prints R$ 30.600 as the amount of the charges in dispute and this one says that the total value was guaranteed; the amount of the insurance itself is not printed, so amounts is empty.",
+  "Page 100: the obligations for the purchase of assets (land and a fraction of a shopping centre) print a dash at the reference date and both debts were settled in 2025, so they are no item; acquisition_payable is not_found because no sentence speaks of the purchase of a business.",
+  "Page 53: the payable to related parties is a dash at the reference date.",
+  "Page 94: 'Indenizações a pagar' (81.238) and 'Retenções contratuais' (19.234) have no explanation and are left out.",
+  "Page 131: the liquidity table has no line for leases, and no other page prints a maturity schedule of the leases."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 94,
+   "quote": "Arrendamento 31.745 31.904 36.171 36.353",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "31.904"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 103,
+   "quote": "O valor total foi garantido por meio de seguro-garantia.",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "seguro-garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": []
+}

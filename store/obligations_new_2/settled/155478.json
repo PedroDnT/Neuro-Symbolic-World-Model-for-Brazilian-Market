@@ -1,0 +1,169 @@
+{
+ "id_doc": 155478,
+ "cd_cvm": 27693,
+ "company": "BRISANET SERVIÇOS DE TELECOMUNICAÇÕES S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "8324ff9eea55fe37cac278c11251275cd5e910177041df2a82a052a5817bc645",
+ "B_sha256": "c0e33e3c487e966b545e8351c3daa13fe0e8072a1bfc2027f5de3a957ab8b0f7",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "115468000"
+   ],
+   "page": 46,
+   "quote": "Saldo final 113.641 87.861 115.468 89.855",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "obrigações de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "115.468"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability",
+   "value": "115468000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "46814000"
+   ],
+   "page": 46,
+   "quote": "Circulante 46.036 31.307 46.814 31.973",
+   "period_label": "Circulante",
+   "value": "46814000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2027,
+    2027,
+    "37502000"
+   ],
+   "page": 46,
+   "quote": "2027 37.109 19.547 37.502 20.285",
+   "period_label": "2027",
+   "value": "37502000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2028,
+    2028,
+    "22261000"
+   ],
+   "page": 46,
+   "quote": "2028 21.868 13.291 22.261 13.449",
+   "period_label": "2028",
+   "value": "22261000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2029,
+    null,
+    "13153000"
+   ],
+   "page": 46,
+   "quote": "2029 em diante 12.758 9.669 13.153 9.738",
+   "period_label": "2029 em diante",
+   "value": "13153000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    6,
+    "20492000"
+   ],
+   "page": 63,
+   "quote": "Obrigações de arrendamentos 115.468 20.492 26.322 38.683 29.909 62",
+   "period_label": "Menos de\r\n6 meses",
+   "value": "20492000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    6,
+    12,
+    "26322000"
+   ],
+   "page": 63,
+   "quote": "Obrigações de arrendamentos 115.468 20.492 26.322 38.683 29.909 62",
+   "period_label": "Entre 6 e\r\n12 meses",
+   "value": "26322000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    12,
+    24,
+    "38683000"
+   ],
+   "page": 63,
+   "quote": "Obrigações de arrendamentos 115.468 20.492 26.322 38.683 29.909 62",
+   "period_label": "Entre 1 e\r\n2 anos",
+   "value": "38683000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    24,
+    60,
+    "29909000"
+   ],
+   "page": 63,
+   "quote": "Obrigações de arrendamentos 115.468 20.492 26.322 38.683 29.909 62",
+   "period_label": "Entre 2 e\r\n5 anos",
+   "value": "29909000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    60,
+    null,
+    "62000"
+   ],
+   "page": 63,
+   "quote": "Obrigações de arrendamentos 115.468 20.492 26.322 38.683 29.909 62",
+   "period_label": "Mais de\r\n5 anos",
+   "value": "62000"
+  }
+ ],
+ "decided": []
+}

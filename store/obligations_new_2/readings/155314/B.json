@@ -1,0 +1,270 @@
+{
+ "reader": "B",
+ "id_doc": 155314,
+ "notes": [
+  "Page 57 prints a 2nd undiscounted lease schedule, on the liquidity risk page: 762.713 (Inferior a um ano), 1.843.982 (Um a três anos) and 2.820.672 (Superior a três anos), total 5.427.367; I gave only the schedule of the lease note on page 28, which is by year, because both have the same basis and their sums differ.",
+  "Page 27 prints Passivo circulante 453.895 for the leases; I did not give it as a period, because the schedules of pages 28 and 57 already cover the first year.",
+  "Page 28 does not say that the contractual flows are undiscounted; I read them so because their sum is well above the liability of 3.583.872 and the table prints a discount rate for each line.",
+  "Page 34: the total of supplier finance, 3.356.388, stands on a line without a name, below the parts 2.984.111 and 372.277, so I gave only the total.",
+  "Page 60 prints Contratações de Fornecedores (convênio) 13.725.465 for 2025 in a table of movements that did not affect cash; I did not give it as period_total, because the instructions ask for a sentence and refuse lines of tables of movements.",
+  "Page 10: the receivables assigned of R$5.134.803 are off_balance because the note says that all risks of collection from the clients are transferred and the receivables are settled.",
+  "Page 38: the acquisition payable of 212.313 includes the subscription bonus of up to 5 million shares for KaBuM and 307.722 shares (also page 42), so I gave no separate share_financing.",
+  "Page 35: the deposits in digital accounts of clients and sellers (159.168) and the transfers to sellers (1.198.222) are operating balances of the payment institution, so I gave no item of kind other.",
+  "Page 13: the payables to related parties (Luizacred 54.680, ETCO 17.345, MTG 2.417) are transfers, advertising and rent, not loans.",
+  "Left out because the check refuses it: page 10, receivables_sold, term_days, 47, quote 'O prazo médio de recebimento das contas a receber de clientes é de 37 dias na controladora e 47 no consolidado em 31 de dezembro de 2025'. Reason: amount_not_in_quote, because the page prints the word dias only after 37, the number of the parent company. The term is also the average one of all receivables, not only of those sold.",
+  "Page 12: the inventories of R$8.988 pledged in lawsuits are the company's own assets, not a guarantee of a bank or an insurer."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 27,
+   "quote": "Saldo final 3.479.339 3.418.880 3.583.872 3.533.535",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "3.583.872"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 34,
+   "quote": "Fornecedores - convênio importação (b) - - 372.277 68.236\n2.860.362 2.946.541 3.356.388 3.100.213",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Fornecedores - convênio",
+   "counterparty": "bancos parceiros",
+   "measure": "balance",
+   "amounts": [
+    "3.356.388"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 10,
+   "quote": "adquirentes e instituições financeiras que montavam R$3.307.696 (R$3.307.836 em 31 de dezembro de 2024) na\nControladora e R$5.134.803 (R$5.217.300 em 31 de dezembro de 2024) no Consolidado",
+   "source": "footnote",
+   "kind": "receivables_sold",
+   "name_as_written": "créditos cedidos",
+   "counterparty": "adquirentes e instituições financeiras",
+   "measure": "balance",
+   "amounts": [
+    "5.134.803"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 38,
+   "quote": "Valores a pagar por aquisição (c) 189.767 210.417 212.313 251.574",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Valores a pagar por aquisição",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "212.313"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 28,
+   "quote": "Total 793.876 708.877 625.817 584.628 580.455 490.626 1.893.921",
+   "period_label": "2026",
+   "period_basis": "calendar",
+   "first_year": "2026",
+   "starts_after_first_year": false,
+   "last_year": "2026",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "793.876"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 28,
+   "quote": "Total 793.876 708.877 625.817 584.628 580.455 490.626 1.893.921",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "708.877"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 28,
+   "quote": "Total 793.876 708.877 625.817 584.628 580.455 490.626 1.893.921",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "625.817"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 28,
+   "quote": "Total 793.876 708.877 625.817 584.628 580.455 490.626 1.893.921",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "584.628"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 28,
+   "quote": "Total 793.876 708.877 625.817 584.628 580.455 490.626 1.893.921",
+   "period_label": "2030",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": false,
+   "last_year": "2030",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "580.455"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 28,
+   "quote": "Total 793.876 708.877 625.817 584.628 580.455 490.626 1.893.921",
+   "period_label": "2031",
+   "period_basis": "calendar",
+   "first_year": "2031",
+   "starts_after_first_year": false,
+   "last_year": "2031",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "490.626"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 28,
+   "quote": "Total 793.876 708.877 625.817 584.628 580.455 490.626 1.893.921",
+   "period_label": "Acima de 2031",
+   "period_basis": "calendar",
+   "first_year": "2031",
+   "starts_after_first_year": true,
+   "last_year": null,
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "1.893.921"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  }
+ ]
+}

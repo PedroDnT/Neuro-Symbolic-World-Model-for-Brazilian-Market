@@ -1,0 +1,182 @@
+{
+ "id_doc": 155474,
+ "cd_cvm": 24805,
+ "company": "VIVARA PARTICIPAÇÕES S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "cfa26437e82473638f9202479bd7b542ff004134e51ed993728679b81b283fa0",
+ "B_sha256": "9b103868caa0458c5d2ce4ee683b42eea358d1df5a077d3599d47032593a0c47",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "found",
+  "receivables_sold": "found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "682705000"
+   ],
+   "page": 35,
+   "quote": "Total 682.705 560.200",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivos de arrendamentos de direito de uso",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "682.705"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais - R$",
+   "recorded": "other_liability",
+   "value": "682705000"
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "4610000"
+   ],
+   "page": 14,
+   "quote": "Montante antecipado: Do saldo total de R$ 4.610 em 31 de dezembro de 2025",
+   "source": "text",
+   "kind": "supplier_finance",
+   "name_as_written": "Fornecedores convênio",
+   "counterparty": "instituições financeiras",
+   "measure": "balance",
+   "amounts": [
+    "4.610"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais - R$",
+   "recorded": "other_liability",
+   "value": "4610000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "period_total",
+    "164985000"
+   ],
+   "page": 5,
+   "quote": "Em 26 de dezembro de 2025, a Companhia antecipou recebíveis diretamente com a adquirente, sem direito \nde regresso, no montante de bruto de R$164.985",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "antecipou recebíveis",
+   "counterparty": "adquirente",
+   "measure": "period_total",
+   "amounts": [
+    "164.985"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais - R$",
+   "recorded": "not_stated",
+   "value": "164985000",
+   "differs": {
+    "recorded": [
+     "not_stated",
+     "off_balance"
+    ]
+   }
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "term_days",
+    "95"
+   ],
+   "page": 6,
+   "quote": "Em 31 de dezembro de \n2025, o prazo médio dos recebíveis, era de 95 dias",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "prazo médio dos recebíveis",
+   "counterparty": null,
+   "measure": "term_days",
+   "amounts": [
+    "95"
+   ],
+   "unit": null,
+   "unit_as_written": null,
+   "recorded": "not_stated",
+   "value": "95"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    0,
+    12,
+    "139829000"
+   ],
+   "page": 36,
+   "quote": "Até 1 ano 139.829 125.438",
+   "period_label": "Até 1 ano",
+   "value": "139829000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    12,
+    24,
+    "139666000"
+   ],
+   "page": 36,
+   "quote": "De 1 a 2 anos 139.666 115.327",
+   "period_label": "De 1 a 2 anos",
+   "value": "139666000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    24,
+    36,
+    "139350000"
+   ],
+   "page": 36,
+   "quote": "De 2 a 3 anos 139.350 109.805",
+   "period_label": "De 2 a 3 anos",
+   "value": "139350000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    36,
+    60,
+    "273517000"
+   ],
+   "page": 36,
+   "quote": "De 3 a 5 anos 273.517 197.032",
+   "period_label": "De 3 a 5 anos",
+   "value": "273517000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    60,
+    null,
+    "360342000"
+   ],
+   "page": 36,
+   "quote": "Maior que 5 anos 360.342 309.582",
+   "period_label": "Maior que 5 anos",
+   "value": "360342000"
+  }
+ ],
+ "decided": []
+}

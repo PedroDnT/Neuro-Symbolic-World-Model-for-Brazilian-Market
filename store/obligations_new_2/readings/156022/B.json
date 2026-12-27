@@ -1,0 +1,239 @@
+{
+ "reader": "B",
+ "id_doc": 156022,
+ "notes": [
+  "Page 33: the 3 FIDC lines are only named in the loan table and no page says that receivables were sold, so receivables_sold fits by the name only.",
+  "Page 33: Kanastra 20.579 is not given, because the page does not say what this debt is.",
+  "Page 37: the total (7.250) holds the FIP Nilai quotaholders (5.912), which includes an indemnity of R$ 1.080, and shareholders in the recovery plan (1.338); that the FIP Nilai quotaholders are owners of the company is an inference.",
+  "Page 36: R$ 145 milhões is the value of the recourse claim on the insurance guarantee and not clearly that of the guarantee, so amounts is empty.",
+  "Page 37 says that no guarantee is given in the name of related parties, but page 41 tells of counter-guarantee contracts in favour of the guarantors of the group's own debt, with properties of R$ 1.057 mil and R$ 3.905 mil; these are not guarantees of a third party's debt.",
+  "Page 29: the non-current suppliers 33.282 can be creditors of the judicial recovery, but the page does not say so, so they are not given.",
+  "Page 38: the dividends of 4.880 in the recovery plan are not given, because dividends are excluded.",
+  "Page 35: the year 2026 equals the discounted current liability 5.190, though the periods add up to the undiscounted 21.754; undiscounted is chosen.",
+  "Page 35: the label 'Acima de 4 anos' follows 2028, so the start of the last period (48 months) leaves a gap."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "stated_none",
+   "page": 37,
+   "quote": "Em 31 de dezembro de 2025 não há avais concedidos em nome de partes relacionadas."
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 34,
+   "quote": "Edificações 19.118 4.169 (3.353) (5.682) 2.638 16.890",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivos de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "16.890"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 37,
+   "quote": "Passivo não circulante (12.066) (408.986) (7.250) (6.283)",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Mútuo",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "(7.250)"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 33,
+   "quote": "FIDC 2025 10,70% a.a. 44.644 138 - 10.138 - 54.920",
+   "source": "table",
+   "kind": "receivables_sold",
+   "name_as_written": "FIDC",
+   "counterparty": "FIDC",
+   "measure": "balance",
+   "amounts": [
+    "54.920"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "loan_note"
+  },
+  {
+   "page": 33,
+   "quote": "FIDC 2025 3,22% a.m. 2.025 - (8) 317 - 2.334",
+   "source": "table",
+   "kind": "receivables_sold",
+   "name_as_written": "FIDC",
+   "counterparty": "FIDC",
+   "measure": "balance",
+   "amounts": [
+    "2.334"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "loan_note"
+  },
+  {
+   "page": 33,
+   "quote": "FIDC 2025 IPCA + 2,00% a.m. 3.117 3.250 - 6.432 - 12.799",
+   "source": "table",
+   "kind": "receivables_sold",
+   "name_as_written": "FIDC",
+   "counterparty": "FIDC",
+   "measure": "balance",
+   "amounts": [
+    "12.799"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "loan_note"
+  },
+  {
+   "page": 36,
+   "quote": "Em agosto de 2023, a controlada Contax S.A. recebeu intimação a regresso de seguro garantia, no \nvalor aproximado de R$ 145 milhões",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 35,
+   "quote": "2026 5.190",
+   "period_label": "2026",
+   "period_basis": "calendar",
+   "first_year": "2026",
+   "starts_after_first_year": false,
+   "last_year": "2026",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "5.190"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 35,
+   "quote": "2027 5.449",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "5.449"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 35,
+   "quote": "2028 4.803",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "4.803"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 35,
+   "quote": "Acima de 4 anos 6.312",
+   "period_label": "Acima de 4 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 48,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "6.312"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  }
+ ]
+}

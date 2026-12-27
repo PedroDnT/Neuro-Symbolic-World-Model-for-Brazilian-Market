@@ -1,0 +1,127 @@
+{
+ "id_doc": 155530,
+ "cd_cvm": 27316,
+ "company": "BRAZIL TOWER, CESSÃO DE INFRA-ESTRUTURAS S.A",
+ "reference_date": "2025-12-31",
+ "A_sha256": "e5528ef748bc0f8bcaa7b4f4333d1f88534eb3cedcf542351cd269e6e243b8fa",
+ "B_sha256": "b6b2c4449d204454a52c0ff8c9bc03af2c671404d57b498571d22d5f7d827c3f",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "stated_none",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "521917000"
+   ],
+   "page": 17,
+   "quote": "Passivos de arrendamento 521.917 426.337 645.646 545.917",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivos de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "521.917"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability",
+   "value": "521917000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2026,
+    2026,
+    "79090000"
+   ],
+   "page": 18,
+   "quote": "2026 79.090 97.642",
+   "period_label": "2026",
+   "value": "79090000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2027,
+    2027,
+    "79090000"
+   ],
+   "page": 18,
+   "quote": "2027 79.090 97.642",
+   "period_label": "2027",
+   "value": "79090000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2028,
+    2028,
+    "79090000"
+   ],
+   "page": 18,
+   "quote": "2028 79.090 97.642",
+   "period_label": "2028",
+   "value": "79090000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2029,
+    2029,
+    "79090000"
+   ],
+   "page": 18,
+   "quote": "2029 79.090 97.642",
+   "period_label": "2029",
+   "value": "79090000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2030,
+    2030,
+    "79090000"
+   ],
+   "page": 18,
+   "quote": "2030 79.090 97.642",
+   "period_label": "2030",
+   "value": "79090000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2031,
+    null,
+    "846521000"
+   ],
+   "page": 18,
+   "quote": "2031 em diante 846.521 961.995",
+   "period_label": "2031 em diante",
+   "value": "846521000"
+  }
+ ],
+ "decided": []
+}

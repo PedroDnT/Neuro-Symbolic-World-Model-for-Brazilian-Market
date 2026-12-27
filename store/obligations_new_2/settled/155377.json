@@ -1,0 +1,169 @@
+{
+ "id_doc": 155377,
+ "cd_cvm": 8575,
+ "company": "MAHLE METAL LEVE S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "ef2c28c85b42ad6ad0399a921e7d37415b4a9a3d01a8d8549c01f7cdfc44b4f0",
+ "B_sha256": "3c97f287ee354bb5343b468e36bcc88b07db12d5f6200d3a065c0a5abf2536c6",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "43582000"
+   ],
+   "page": 62,
+   "quote": "Saldo em 31 de dezembro de 2025 36.234 43.582",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "43.582"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "43582000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "79861000"
+   ],
+   "page": 57,
+   "quote": "Processos judiciais 2.861 2.860\nEmpréstimos 77.000 -\n79.861 2.860",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "fianças bancárias",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "79.861"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "off_balance",
+   "value": "79861000"
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "43119000"
+   ],
+   "page": 30,
+   "quote": "Em 31 de dezembro de 2025, a controlada possui saldo a pagar no passivo \ncirculante decorrente dessas operações, no montante de R$ 43.119",
+   "source": "text",
+   "kind": "other",
+   "name_as_written": "contrato de gestão de suas \ndisponibilidades financeiras diária",
+   "counterparty": "MAHLE Holding Áustria GmbH",
+   "measure": "balance",
+   "amounts": [
+    "43.119"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "43119000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "18372000"
+   ],
+   "page": 62,
+   "quote": "Até 12 meses 15.640 18.372",
+   "period_label": "Até 12 meses",
+   "value": "18372000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    12,
+    24,
+    "18770000"
+   ],
+   "page": 62,
+   "quote": "13 a 24 meses 15.872 18.770",
+   "period_label": "13 a 24 meses",
+   "value": "18770000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    24,
+    36,
+    "2943000"
+   ],
+   "page": 62,
+   "quote": "25 a 36 meses 1.600 2.943",
+   "period_label": "25 a 36 meses",
+   "value": "2943000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    36,
+    48,
+    "705000"
+   ],
+   "page": 62,
+   "quote": "37 a 48 meses 361 705",
+   "period_label": "37 a 48 meses",
+   "value": "705000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    48,
+    60,
+    "378000"
+   ],
+   "page": 62,
+   "quote": "49 a 60 meses 347 378",
+   "period_label": "49 a 60 meses",
+   "value": "378000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    60,
+    null,
+    "2414000"
+   ],
+   "page": 62,
+   "quote": "Acima 60 meses 2.414 2.414",
+   "period_label": "Acima 60 meses",
+   "value": "2414000"
+  }
+ ],
+ "decided": []
+}

@@ -1,0 +1,453 @@
+{
+ "id_doc": 155564,
+ "cd_cvm": 26190,
+ "company": "CARAMURU ALIMENTOS S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "4585657b1b6aca39df45df5d100c509f9a17f7dc7526a0c8cf267acd21e7402e",
+ "B_sha256": "ec2440affb61fdbb2401d61e4fab8d221578e77a59a98641b3c6965874a7ffbd",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "60629000"
+   ],
+   "page": 56,
+   "quote": "Total 60.629 22.250 60.629 22.250",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "60.629"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais - R$",
+   "recorded": "other_liability",
+   "value": "60629000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "balance",
+    "145386000"
+   ],
+   "page": 52,
+   "quote": "montante de US$40.000 mil, denominada Securitização, o saldo devedor em 31 de dezembro de 2025 é de R$145.386",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "Securitização de Recebíveis",
+   "counterparty": "Intergrain Trading Limited",
+   "measure": "balance",
+   "amounts": [
+    "145.386"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais - R$",
+   "recorded": "loan_note",
+   "value": "145386000"
+  },
+  {
+   "fact": [
+    "third_party_guarantee",
+    "balance",
+    "143803000"
+   ],
+   "page": 69,
+   "quote": "A Companhia é garantidora em conjunto com a Rumo S.A. (por aval dos acionistas) na \ntransação de empréstimo de capital de giro no montante de R$143.803, posição de 31 de \ndezembro de 2025",
+   "source": "text",
+   "kind": "third_party_guarantee",
+   "name_as_written": "garantidora",
+   "counterparty": "Terminal XXXIX de Santos S.A.",
+   "measure": "balance",
+   "amounts": [
+    "143.803"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais - R$",
+   "recorded": "off_balance",
+   "value": "143803000"
+  },
+  {
+   "fact": [
+    "third_party_guarantee",
+    "balance",
+    "112731000"
+   ],
+   "page": 69,
+   "quote": "A Companhia é garantidora em conjunto com a Três Tentos Agroindustrial S.A. (por aval dos \nacionistas) na transação de empréstimo de capital de giro no montante de R$112.731, \nposição de 31 de dezembro de 2025",
+   "source": "text",
+   "kind": "third_party_guarantee",
+   "name_as_written": "garantidora",
+   "counterparty": "Via Maris \nNavegação e Portos S.A.",
+   "measure": "balance",
+   "amounts": [
+    "112.731"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais - R$",
+   "recorded": "off_balance",
+   "value": "112731000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "89467000"
+   ],
+   "page": 92,
+   "quote": "Seguro garantia Garantia judicial \n(Mandado Segurança) R$89.467",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "89.467"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais - R$",
+   "recorded": "off_balance",
+   "value": "89467000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "316000"
+   ],
+   "page": 92,
+   "quote": "Seguro garantia Garantia de contrato ANTAQ - Itaituba R$316",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": "ANTAQ",
+   "measure": "balance",
+   "amounts": [
+    "316"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais - R$",
+   "recorded": "off_balance",
+   "value": "316000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "294000"
+   ],
+   "page": 92,
+   "quote": "Seguro garantia Garantia judicial ANTAQ(Portuária) R$294",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": "ANTAQ",
+   "measure": "balance",
+   "amounts": [
+    "294"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais - R$",
+   "recorded": "off_balance",
+   "value": "294000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "76000"
+   ],
+   "page": 92,
+   "quote": "Seguro garantia Garantia de contrato ANTAQ - São Simão R$76",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": "ANTAQ",
+   "measure": "balance",
+   "amounts": [
+    "76"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais - R$",
+   "recorded": "off_balance",
+   "value": "76000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "588000"
+   ],
+   "page": 92,
+   "quote": "Seguro garantia Seguro garantia judicial - unidade \nPiracanjuba R$588",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "588"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais - R$",
+   "recorded": "off_balance",
+   "value": "588000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "81000"
+   ],
+   "page": 92,
+   "quote": "Seguro garantia Garantia contrato energia - COPEL R$81",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": "COPEL",
+   "measure": "balance",
+   "amounts": [
+    "81"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais - R$",
+   "recorded": "off_balance",
+   "value": "81000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "17559000"
+   ],
+   "page": 92,
+   "quote": "Seguro garantia Garantia de execução contrato ANTAQ -\n(Porto Santana-AP) R$17.559",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": "ANTAQ",
+   "measure": "balance",
+   "amounts": [
+    "17.559"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais - R$",
+   "recorded": "off_balance",
+   "value": "17559000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "99000"
+   ],
+   "page": 92,
+   "quote": "Seguro garantia Garantia de fiança locatícia R$99",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "99"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais - R$",
+   "recorded": "off_balance",
+   "value": "99000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "12761000"
+   ],
+   "page": 92,
+   "quote": "Seguro garantia Garantia judicial – Água Boa-MT R$12.761",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "12.761"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais - R$",
+   "recorded": "off_balance",
+   "value": "12761000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "112000"
+   ],
+   "page": 92,
+   "quote": "Seguro garantia Garantia contrato energia Armazéns R$112",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "112"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais - R$",
+   "recorded": "off_balance",
+   "value": "112000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "16000"
+   ],
+   "page": 92,
+   "quote": "Seguro garantia Garantia contrato energia Santana - AP R$16",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "16"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais - R$",
+   "recorded": "off_balance",
+   "value": "16000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    12,
+    36,
+    "23580000"
+   ],
+   "page": 86,
+   "quote": "Passivo de arrendamento 60.629 - 4.044 5.774 9.818 23.580 20.762 6.469 50.811",
+   "period_label": "Mais de 1 \r\naté 3 anos",
+   "value": "23580000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    36,
+    60,
+    "20762000"
+   ],
+   "page": 86,
+   "quote": "Passivo de arrendamento 60.629 - 4.044 5.774 9.818 23.580 20.762 6.469 50.811",
+   "period_label": "Mais de 3 \r\naté 5 anos",
+   "value": "20762000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    60,
+    null,
+    "6469000"
+   ],
+   "page": 86,
+   "quote": "Passivo de arrendamento 60.629 - 4.044 5.774 9.818 23.580 20.762 6.469 50.811",
+   "period_label": "Acima \r\nde 5 anos",
+   "value": "6469000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "9818000"
+   ],
+   "page": 86,
+   "quote": "Passivo de arrendamento 60.629 - 4.044 5.774 9.818 23.580 20.762 6.469 50.811",
+   "period_label": "Circulante",
+   "value": "9818000",
+   "decision": {
+    "take": "accept_instead",
+    "by": "page",
+    "instead_of": [
+     [
+      "lease_maturity",
+      "carrying",
+      "relative",
+      0,
+      3,
+      "4044000"
+     ],
+     [
+      "lease_maturity",
+      "carrying",
+      "relative",
+      3,
+      12,
+      "5774000"
+     ]
+    ],
+    "reason": "The sum of the 2 periods in days."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    3,
+    "4044000"
+   ],
+   "page": 86,
+   "quote": "Passivo de arrendamento 60.629 - 4.044 5.774 9.818 23.580 20.762 6.469 50.811",
+   "value": "4044000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: it does not read a label in days (\"Menos de 90 dias\", \"Mais de 90 dias\")."
+   }
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    3,
+    12,
+    "5774000"
+   ],
+   "page": 86,
+   "quote": "Passivo de arrendamento 60.629 - 4.044 5.774 9.818 23.580 20.762 6.469 50.811",
+   "value": "5774000",
+   "decision": {
+    "take": "add",
+    "by": "page",
+    "reason": "Both readers saw it. They left it out because the check refuses it: it does not read a label in days (\"Menos de 90 dias\", \"Mais de 90 dias\")."
+   }
+  }
+ ]
+}

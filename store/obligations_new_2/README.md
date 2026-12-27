@@ -27,3 +27,28 @@ Written before the notes of these companies were opened, before the key and befo
   both models give, with a 95 % interval from 10,000 random draws of the companies (seed 20261227).
 - **What the result means:** a model is good enough for the next step when each of the 3 numbers is at least 0.800. Facts can be
   used without a person only where the precision is at least 0.95.
+
+## The key
+
+281 different facts: 120 balances, volumes and terms, and 161 maturities of leases. Both readings gave the same 270 items, and 10 filings had
+a difference. The pages settled them, except 1 that the owner settled (`decisions.json`). The key was committed before the first call.
+
+**What the owner decided (2026-12-27):**
+
+| Company | Amounts | Decision |
+| --- | --- | --- |
+| Rodobens (bank of the group), Randoncorp | deposits R$ 1,372.6 million, issued notes R$ 1,296.1 million, on-lending R$ 212.1 million; funds of third parties R$ 738.9 million | Keep as `other`. They are **funding of a bank or finance company of the group**, not ordinary debt of the company: do not add them to it without a look |
+| Contax | 3 lines "FIDC" of R$ 54.9, 2.3 and 12.8 million | Keep as `receivables_sold`. The kind rests **on the name only**: no page describes a sale. They are also in the loan note, so they must not be added to the debt |
+| EPR | Preferred shares that the company can redeem | Keep as `share_financing` with no amount. They are in equity, and the company has no duty to redeem them |
+
+For Randoncorp, the page prints only the name of the line. That it is funding of the bank of the group is an inference of both readers.
+
+**Facts that the check refuses are in the key.** The readers saw 6 facts that a page proves and `src/obligations/check.py` refuses, in 5 of the 30
+filings. They have `take: add`. A model that reads them right still loses them, as in the 1st test.
+
+**A 2nd lease schedule of the same basis** is often printed in the note on liquidity risk. The instructions do not ask for it and do not forbid
+it, so it is in `set_aside.json`: it gives no point and costs no point. Where both readers gave the 2 schedules, both are in the key.
+
+**Pictures:** the carrying schedule of ISA Energia is a chart with no text. It is not in the key.
+
+**Limit:** both readers are models, and they can share an error. The 270 items on which they agree were read once more only where a reader had a doubt.

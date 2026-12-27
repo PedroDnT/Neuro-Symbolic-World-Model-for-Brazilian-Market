@@ -1,0 +1,317 @@
+{
+ "reader": "A",
+ "id_doc": 155271,
+ "notes": [
+  "Pages 59 and 60: the acquisition payable of 172.411 is only in the tables of financial instruments; no note gives its parts, its creditors or its terms.",
+  "Page 29: a tax base 'Provisão de despesas com Earn out' of 16.450 is printed; the pages do not say whether it is inside the 172.411, so it is no item.",
+  "Page 25: the balance of 179.976 of 'antecipação de recebíveis' is printed without saying whether it is a liability or left the balance sheet, so recorded is not_stated.",
+  "Page 51: 'garantias judiciais' of 644.492 are taken as bank_guarantee, although the page does not name a bank or an insurer.",
+  "Page 43: the bank guarantee of Banco Santander for the loans has only its commission of R$795, so the item has empty amounts.",
+  "Page 44: the group guarantees loans of BNDES funds to its franchisees with no amount, so the third_party_guarantee has empty amounts; the bank guarantee in the same sentence is not a 2nd item.",
+  "Pages 27 and 53: the purchase and sale option on Paris Texas is an asset of 58.533, and the pages do not say that the company must buy the other 35%, so it is not a share_repurchase.",
+  "Page 24: suppliers assign their invoices to a FIDC whose quotas all belong to the company; it is inside the group and has no amount, so it is no item.",
+  "Page 45: the average term of 96 days belongs to supplier finance, which has no term_days item.",
+  "Pages 46 and 59: the lease liability is 770.014 in the note and 770.015 in the table of instruments; the note is used.",
+  "Page 46, lease maturity, undiscounted, 277.938, quote '2026 29.147 207.061 44.163 277.938': left out because the check refuses a 2nd item for the same period of 1 table line (period_given_twice); the carrying amount of the line is given.",
+  "Page 46, lease maturity, undiscounted, 228.408, quote '2027 26.030 179.289 37.858 228.408': left out because the check refuses a 2nd item for the same period of 1 table line (period_given_twice); the carrying amount of the line is given.",
+  "Page 46, lease maturity, undiscounted, 162.684, quote '2028 22.627 131.699 31.556 162.684': left out because the check refuses a 2nd item for the same period of 1 table line (period_given_twice); the carrying amount of the line is given.",
+  "Page 46, lease maturity, undiscounted, 112.123, quote '2029 16.167 94.483 31.399 112.123': left out because the check refuses a 2nd item for the same period of 1 table line (period_given_twice); the carrying amount of the line is given.",
+  "Page 46, lease maturity, undiscounted, 179.948, quote '2030 e após 43.691 157.482 53.411 179.948': left out because the check refuses a 2nd item for the same period of 1 table line (period_given_twice); the carrying amount of the line is given.",
+  "Pages 46 and 63: the undiscounted lease payments are 961.100 by year on page 46 and 961.097 in 2 periods on page 63; only the periods of page 63 are given.",
+  "Page 46: the current part of the lease liability is 213.240, and the present value of 2026 is 207.061; the page does not explain the difference."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 46,
+   "quote": "Passivo de arrendamento em 31/12/2025 137.662 770.014",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "770.014"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 44,
+   "quote": "Operação de risco sacado 296.181 382.482 524.962 629.105",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Operação de risco sacado",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "524.962"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 25,
+   "quote": "Em 31 de dezembro de 2025 o saldo de antecipação de recebíveis era de R$179.976",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "antecipação de recebíveis",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "179.976"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais",
+   "recorded": "not_stated"
+  },
+  {
+   "page": 59,
+   "quote": "Obrigações a pagar na aquisição de controlada - 172.411",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Obrigações a pagar na aquisição de controlada",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "172.411"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 44,
+   "quote": "Além do acordo, os empréstimos estão garantidos por aval das empresas \ndo Grupo e com carta fiança bancária",
+   "source": "text",
+   "kind": "third_party_guarantee",
+   "name_as_written": "aval das empresas",
+   "counterparty": "franqueados “Arezzo”",
+   "measure": "balance",
+   "amounts": [],
+   "unit": null,
+   "unit_as_written": null,
+   "recorded": "off_balance"
+  },
+  {
+   "page": 43,
+   "quote": "Os empréstimos estão garantidos por aval das empresas do grupo e com carta fiança bancária do Banco Santander",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "carta fiança bancária",
+   "counterparty": "Banco Santander",
+   "measure": "balance",
+   "amounts": [],
+   "unit": null,
+   "unit_as_written": null,
+   "recorded": "off_balance"
+  },
+  {
+   "page": 51,
+   "quote": "Em 31 de dezembro 2025 o saldo \ndestas garantias judiciais é de R$644.492",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "garantias judiciais",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "644.492"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 46,
+   "quote": "2026 29.147 207.061 44.163 277.938",
+   "period_label": "2026",
+   "period_basis": "calendar",
+   "first_year": "2026",
+   "starts_after_first_year": false,
+   "last_year": "2026",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "207.061"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais"
+  },
+  {
+   "page": 46,
+   "quote": "2027 26.030 179.289 37.858 228.408",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "179.289"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais"
+  },
+  {
+   "page": 46,
+   "quote": "2028 22.627 131.699 31.556 162.684",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "131.699"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais"
+  },
+  {
+   "page": 46,
+   "quote": "2029 16.167 94.483 31.399 112.123",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "94.483"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais"
+  },
+  {
+   "page": 46,
+   "quote": "2030 e após 43.691 157.482 53.411 179.948",
+   "period_label": "2030 e após",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "157.482"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais"
+  },
+  {
+   "page": 63,
+   "quote": "Arrendamento 277.796 683.301 961.097",
+   "period_label": "Até um ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "277.796"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais"
+  },
+  {
+   "page": 63,
+   "quote": "Arrendamento 277.796 683.301 961.097",
+   "period_label": "De 1 a 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 60,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "683.301"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais"
+  }
+ ]
+}

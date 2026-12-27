@@ -1,0 +1,186 @@
+{
+ "reader": "A",
+ "id_doc": 155923,
+ "notes": [
+  "Page 35: the lease liability has no printed total, so the item holds the current and the non-current amount.",
+  "Page 35: the gross current part also has 2 overdue rows, (133.438) and (294.501), which are past periods and not future ones, so they are not in the schedule; no schedule of the non-current part is printed.",
+  "Page 36: the lease amounts of the alternative model of the CVM ((456.262) and (778.352)) are not the recorded ones, so I did not use them.",
+  "Page 36: \"Fornecedores concursais\" is a supplier balance, but footnote (i) says that it is the debt to the creditors of the judicial recovery, corrected by IPCA, so I gave it as other.",
+  "Page 38: \"Fianças a pagar\" stands in the note on loans but outside its total, and page 17 shows \"Fianças\" as a separate line of the balance sheet, so recorded could also be loan_note and the kind fits badly.",
+  "Page 40: the page does not say that the amounts owed to Centennial and Eike Batista are loans; they are the controlling owners, and page 20 puts \"Débitos com pessoas ligadas assumidos\" in the financing cash flow.",
+  "Page 40: the non-current 20.536 is the line \"Partes relacionadas concursais\" of the balance sheet (pages 10 and 17); its composition is not printed, so it could hold a part of the owner balances.",
+  "Page 40: the balances with EBX (16.989), SIX Soluções (18.208), AVX (303), Integra (3.006) and LLX (1.426) come from services and shared costs, so I left them out.",
+  "Page 41: the bank guarantee of BTG to Caixa of R$159.000 ran out in January 2020 and its rest is paid under the recovery plan, so it is not open; the Carta de Fiança comes from Eike Batista, who is no bank.",
+  "Page 38: Prumo holds debentures, but the pages do not say that it is an owner, so they are no shareholder_loan."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 35,
+   "quote": "(278) (152) (468.462) (425.142) (468.740) (425.294)\n \nPassivo Não Circulante \nDireito de uso (200) - (2.805.672) (2.728.133) (2.805.872) (2.728.133)\nAVP do Direito de uso 30 - 2.371.638 2.312.599 2.371.668 2.312.599\n (170) - (434.034) (415.534) (434.204)",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Direito de uso",
+   "counterparty": "PdA",
+   "measure": "balance",
+   "amounts": [
+    "(468.740)",
+    "(434.204)"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 36,
+   "quote": "Fornecedores concursais (i) 26.522 26.132 1.529.024",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Fornecedores concursais",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.529.024"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 38,
+   "quote": "Fianças a pagar 116.198",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Fianças a pagar",
+   "counterparty": "BTG",
+   "measure": "balance",
+   "amounts": [
+    "116.198"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 40,
+   "quote": "Centennial - - (51.665)",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Centennial",
+   "counterparty": "Centennial",
+   "measure": "balance",
+   "amounts": [
+    "(51.665)"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 40,
+   "quote": "Eike Batista - - (19.725)",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Eike Batista",
+   "counterparty": "Eike Batista",
+   "measure": "balance",
+   "amounts": [
+    "(19.725)"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 40,
+   "quote": "Não Circulante - - 20.536",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Partes Relacionadas",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "20.536"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 35,
+   "quote": "A vencer nos próximos 12 meses (300) (157) (42.510) (40.723) (42.810)",
+   "period_label": "A vencer nos próximos 12 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "(42.810)"
+   ],
+   "printed_as_outflow": true,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ ]
+}

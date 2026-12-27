@@ -1,0 +1,132 @@
+{
+ "id_doc": 155042,
+ "cd_cvm": 26174,
+ "company": "AUREN OPERAÇÕES S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "1caed29eee4bc0fac67c23588851bfeec66794413bb2680af50650a2e07b0426",
+ "B_sha256": "cc0387b5acf1ef4ce6b878b1f88cff87b06b44c805e758de31de8091869d9fa1",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "79019000"
+   ],
+   "page": 47,
+   "quote": "Arrendamentos 79.019 77.580 15.814 19.268",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "79.019"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "79019000"
+  },
+  {
+   "fact": [
+    "share_repurchase",
+    "balance",
+    null
+   ],
+   "page": 45,
+   "quote": "Adicionalmente, o acordo de acionistas estabelece que o Itaú detém uma opção de venda contingente, cujo exercício",
+   "source": "text",
+   "kind": "share_repurchase",
+   "name_as_written": "opção de venda contingente",
+   "counterparty": "Itaú",
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance",
+   "value": null
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    0,
+    12,
+    "10043000"
+   ],
+   "page": 49,
+   "quote": "Arrendamentos (i) 10.043 19.965 29.693 46.358 90.656 196.715",
+   "period_label": "Até 1 ano",
+   "value": "10043000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    12,
+    24,
+    "19965000"
+   ],
+   "page": 49,
+   "quote": "Arrendamentos (i) 10.043 19.965 29.693 46.358 90.656 196.715",
+   "period_label": "Entre 1 e 2 anos",
+   "value": "19965000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    24,
+    60,
+    "29693000"
+   ],
+   "page": 49,
+   "quote": "Arrendamentos (i) 10.043 19.965 29.693 46.358 90.656 196.715",
+   "period_label": "Entre 3 e 5 anos",
+   "value": "29693000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    60,
+    120,
+    "46358000"
+   ],
+   "page": 49,
+   "quote": "Arrendamentos (i) 10.043 19.965 29.693 46.358 90.656 196.715",
+   "period_label": "Entre 6 e 10 \r\nanos",
+   "value": "46358000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    120,
+    null,
+    "90656000"
+   ],
+   "page": 49,
+   "quote": "Arrendamentos (i) 10.043 19.965 29.693 46.358 90.656 196.715",
+   "period_label": "Acima de 10 anos",
+   "value": "90656000"
+  }
+ ],
+ "decided": []
+}

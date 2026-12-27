@@ -1,0 +1,211 @@
+{
+ "id_doc": 155402,
+ "cd_cvm": 13471,
+ "company": "PLASCAR PARTICIPACOES INDUSTRIAIS S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "0b0ed0c4e1eab71a62cd1aa80d4b7d8d299210ab158fb39bb1a6b647ab1e5da9",
+ "B_sha256": "c62e578cb35e6ca75e61e2f193d0258086e19dbdcbad88872b20c561661947f8",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "56615000"
+   ],
+   "page": 31,
+   "quote": "Saldo final 56.615 74.926",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivos de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "56.615"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "56615000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "balance",
+    "10097000"
+   ],
+   "page": 24,
+   "quote": "Em 31 de dezembro de 2025, a Companhia possui saldos de desconto de duplicatas em seu \nbalanço no montante de R$ 10.097",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "desconto de duplicatas",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "10.097"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "loan_note",
+   "value": "10097000"
+  },
+  {
+   "fact": [
+    "shareholder_loan",
+    "balance",
+    "6417000"
+   ],
+   "page": 28,
+   "quote": "Kielce Gestão de Ativos Ltda ME (b) - - 6.417 7.722",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Contratos de mútuos",
+   "counterparty": "Kielce Gestão de Ativos Ltda ME",
+   "measure": "balance",
+   "amounts": [
+    "6.417"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "6417000"
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "184372000"
+   ],
+   "page": 37,
+   "quote": "Aluguéis a pagar 184.372 181.846",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Aluguéis a pagar",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "184.372"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "184372000"
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "23187000"
+   ],
+   "page": 37,
+   "quote": "Credores diversos - acordos firmados (1) 23.187 24.827",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Credores diversos - acordos firmados",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "23.187"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability",
+   "value": "23187000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2026,
+    2026,
+    "41621000"
+   ],
+   "page": 33,
+   "quote": "2026 30.433 5.407 4.023 900 858 41.621",
+   "period_label": "2026",
+   "value": "41621000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2027,
+    2027,
+    "11724000"
+   ],
+   "page": 33,
+   "quote": "2027 5.987 1.283 3.054 422 978 11.724",
+   "period_label": "2027",
+   "value": "11724000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2028,
+    null,
+    "3270000"
+   ],
+   "page": 33,
+   "quote": "2028 em diante 3.270 - - - - 3.270",
+   "period_label": "2028 em diante",
+   "value": "3270000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    3,
+    "9220000"
+   ],
+   "page": 22,
+   "quote": "Passivos de arrendamentos 56.615 56.615 9.220 18.438 28.957",
+   "period_label": "Até três \r\nmeses",
+   "value": "9220000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    3,
+    12,
+    "18438000"
+   ],
+   "page": 22,
+   "quote": "Passivos de arrendamentos 56.615 56.615 9.220 18.438 28.957",
+   "period_label": "De quatro a \r\n12 meses",
+   "value": "18438000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    12,
+    60,
+    "28957000"
+   ],
+   "page": 22,
+   "quote": "Passivos de arrendamentos 56.615 56.615 9.220 18.438 28.957",
+   "period_label": "Entre um e \r\ncinco anos",
+   "value": "28957000"
+  }
+ ],
+ "decided": []
+}

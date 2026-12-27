@@ -1,0 +1,176 @@
+{
+ "id_doc": 155950,
+ "cd_cvm": 22055,
+ "company": "MARISA LOJAS S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "547cc6966787666daddf13acac9584852582bd84794ceab22c30062af10de6c7",
+ "B_sha256": "4a06a9316f8c88e05b16d239fb130669d78f58bccbc1133ee26781328480fcad",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "468412000"
+   ],
+   "page": 36,
+   "quote": "Saldos em 31 de dezembro de 2025 468.412 468.412",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "468.412"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais - R$",
+   "recorded": "other_liability",
+   "value": "468412000"
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "52961000"
+   ],
+   "page": 38,
+   "quote": "Fornecedores convênio 52.961 - 52.961 -",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Fornecedores convênio",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "52.961"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais - R$",
+   "recorded": "other_liability",
+   "value": "52961000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "739881000"
+   ],
+   "page": 54,
+   "quote": "— taxa média de 0,27% a.a. Seguro-garantia judicial 739.881 583.727",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro-garantia judicial",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "739.881"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais - R$",
+   "recorded": "off_balance",
+   "value": "739881000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "3809000"
+   ],
+   "page": 54,
+   "quote": "bancária judicial (Tributário e Cível) 3.809 86.293",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "fiança bancária",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "3.809"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais - R$",
+   "recorded": "off_balance",
+   "value": "3809000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "98755000"
+   ],
+   "page": 36,
+   "quote": "Em até 12 meses 98.755 98.755",
+   "period_label": "Em até 12 meses",
+   "value": "98755000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    12,
+    24,
+    "84068000"
+   ],
+   "page": 36,
+   "quote": "De 13 a 24 meses 84.068 84.068",
+   "period_label": "De 13 a 24 meses",
+   "value": "84068000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    24,
+    36,
+    "41290000"
+   ],
+   "page": 36,
+   "quote": "De 25 a 36 meses 41.290 41.290",
+   "period_label": "De 25 a 36 meses",
+   "value": "41290000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    36,
+    48,
+    "53339000"
+   ],
+   "page": 36,
+   "quote": "De 37 a 48 meses 53.339 53.339",
+   "period_label": "De 37 a 48 meses",
+   "value": "53339000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    48,
+    null,
+    "190960000"
+   ],
+   "page": 36,
+   "quote": "Acima de 48 meses 190.960 190.960",
+   "period_label": "Acima de 48 meses",
+   "value": "190960000"
+  }
+ ],
+ "decided": []
+}

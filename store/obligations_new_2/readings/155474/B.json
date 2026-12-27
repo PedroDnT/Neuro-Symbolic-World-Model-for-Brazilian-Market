@@ -1,0 +1,228 @@
+{
+ "reader": "B",
+ "id_doc": 155474,
+ "notes": [
+  "Page 5: the advance of card receivables of 26 December 2025 has a gross amount (164.985) and a net one (163.800); the gross amount is given.",
+  "Page 5: the text says only 'sem direito de regresso' and not that the receivables left the balance sheet; recorded is off_balance because the risk was transferred.",
+  "Page 6: the average term of 95 days is that of all the receivables, not only of those that were sold.",
+  "Page 14: 'Fornecedores convênio' is a separate line of the balance sheet (page 39), so recorded is other_liability; the 2024 part inside the loan note (page 16, 48.182) is zero at the reference date.",
+  "Page 17: the volumes of 'fornecedores convênio' (146.635 raised and 194.416 paid) stand only in a table of movements, so they are no period_total.",
+  "Page 42: the liquidity table prints the same undiscounted lease payments with 'De 2 a 5 anos' in 1 column (412.867); only the finer schedule of page 36 is given.",
+  "Page 35: the current part of the lease liability (83.187) is not given as a maturity, because the schedule of page 36 is not one of the non-current part only."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 36,
+   "quote": "Saldo passivo de arrendamentos de direito de uso 682.705 560.200",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivo de arrendamentos de direito de uso",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "682.705"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 14,
+   "quote": "Montante antecipado: Do saldo total de R$ 4.610 em 31 de dezembro de 2025",
+   "source": "text",
+   "kind": "supplier_finance",
+   "name_as_written": "Fornecedores convênio",
+   "counterparty": "instituições financeiras",
+   "measure": "balance",
+   "amounts": [
+    "4.610"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 5,
+   "quote": "Em 26 de dezembro de 2025, a Companhia antecipou recebíveis diretamente com a adquirente, sem direito \nde regresso, no montante de bruto de R$164.985",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "antecipou recebíveis",
+   "counterparty": "adquirente",
+   "measure": "period_total",
+   "amounts": [
+    "164.985"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 6,
+   "quote": "Em 31 de dezembro de \n2025, o prazo médio dos recebíveis, era de 95 dias",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "prazo médio dos recebíveis",
+   "counterparty": null,
+   "measure": "term_days",
+   "amounts": [
+    "95"
+   ],
+   "unit": null,
+   "unit_as_written": null,
+   "recorded": "not_stated"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 36,
+   "quote": "Até 1 ano 139.829 125.438",
+   "period_label": "Até 1 ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "139.829"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 36,
+   "quote": "De 1 a 2 anos 139.666 115.327",
+   "period_label": "De 1 a 2 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 24,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "139.666"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 36,
+   "quote": "De 2 a 3 anos 139.350 109.805",
+   "period_label": "De 2 a 3 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 24,
+   "to_months": 36,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "139.350"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 36,
+   "quote": "De 3 a 5 anos 273.517 197.032",
+   "period_label": "De 3 a 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 36,
+   "to_months": 60,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "273.517"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 36,
+   "quote": "Maior que 5 anos 360.342 309.582",
+   "period_label": "Maior que 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "360.342"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ ]
+}

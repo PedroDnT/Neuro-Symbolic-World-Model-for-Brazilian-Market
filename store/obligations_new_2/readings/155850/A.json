@@ -1,0 +1,163 @@
+{
+ "reader": "A",
+ "id_doc": 155850,
+ "notes": [
+  "p32: the check refuses the schedule in the note on leases (prior_year_table: it takes the heading 31/12/2024 of the table above it), so these 3 facts are left out: lease_maturities, carrying, thousand, '2026 1.153 1.280' = 1.280, '2027 1.233 1.370' = 1.370 and '2028 em diante 730 879' = 879 (first_year 2028, no end); their total 3.529 is the liability of 31/12/2025.",
+  "p49: the lease_maturities given are those of the consolidated liquidity table instead; its heading says that interest is included, but the periods add up to the recorded 3.529, so amount_basis is carrying.",
+  "p32 and p49: the last period differs, '2028 em diante' against '25 a 36 meses', for the same amount 879.",
+  "p49: the sentence above the tables says 31 de dezembro de 2024, but the table used has the heading 31/12/2025.",
+  "p30: the company calls the operation FIDC, but footnote iv and the policy on p18 describe risco sacado, so the kind is supplier_finance and not receivables_sold, and recorded is loan_note.",
+  "p30: the average term of 60 days is of the supplier-finance operation, so there is no term_days item.",
+  "p31: Captação 12.333 is a line of a table of movements, so it is no period_total.",
+  "p30: FIDC Blackpartners Miruna NP (25.332) is a creditor of a loan of the ended judicial recovery inside the loan note, not sold receivables and not other.",
+  "p46: a sentence names mútuo com partes relacionadas, but no page prints a consolidated balance with an owner, so shareholder_loan is not_found.",
+  "p35: the related-party liability is a current account inside the group and is zero in 2025."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 32,
+   "quote": "Total 1.753 (1.106) 198 2.684 - 3.529",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "arrendamentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "3.529"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 30,
+   "quote": "Banco Daycoval S.A. 12.742 - 12.742 -",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "convênio para antecipação de pagamentos a fornecedores",
+   "counterparty": "Banco Daycoval S.A.",
+   "measure": "balance",
+   "amounts": [
+    "12.742"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais",
+   "recorded": "loan_note"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 49,
+   "quote": "Passivo de arrendamento 3.529 3.529 1.280 1.370 879 -",
+   "period_label": "Até 12 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "1.280"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  },
+  {
+   "page": 49,
+   "quote": "Passivo de arrendamento 3.529 3.529 1.280 1.370 879 -",
+   "period_label": "13 a 24 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 24,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "1.370"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  },
+  {
+   "page": 49,
+   "quote": "Passivo de arrendamento 3.529 3.529 1.280 1.370 879 -",
+   "period_label": "25 a 36 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 24,
+   "to_months": 36,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "879"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais"
+  }
+ ]
+}

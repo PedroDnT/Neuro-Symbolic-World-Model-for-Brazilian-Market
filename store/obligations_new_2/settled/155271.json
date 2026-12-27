@@ -1,0 +1,263 @@
+{
+ "id_doc": 155271,
+ "cd_cvm": 22349,
+ "company": "AZZAS 2154 S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "e3d4a58024e0ca13c833105c2f8c74832b3662b35f098bbea70ae045f704f379",
+ "B_sha256": "270ef9343e950ac3614b3e399bf67efd1a3356e3ceb606c0d6ac5c67db446341",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "found",
+  "receivables_sold": "found",
+  "acquisition_payable": "found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "770014000"
+   ],
+   "page": 46,
+   "quote": "Passivo de arrendamento em 31/12/2025 137.662 770.014",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "770.014"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "770014000"
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "524962000"
+   ],
+   "page": 44,
+   "quote": "Operação de risco sacado 296.181 382.482 524.962 629.105",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Operação de risco sacado",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "524.962"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "524962000"
+  },
+  {
+   "fact": [
+    "receivables_sold",
+    "balance",
+    "179976000"
+   ],
+   "page": 25,
+   "quote": "Em 31 de dezembro de 2025 o saldo de antecipação de recebíveis era de R$179.976",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "antecipação de recebíveis",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "179.976"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais",
+   "recorded": "not_stated",
+   "value": "179976000"
+  },
+  {
+   "fact": [
+    "acquisition_payable",
+    "balance",
+    "172411000"
+   ],
+   "page": 59,
+   "quote": "Obrigações a pagar na aquisição de controlada - 172.411",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Obrigações a pagar na aquisição de controlada",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "172.411"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "172411000"
+  },
+  {
+   "fact": [
+    "third_party_guarantee",
+    "balance",
+    null
+   ],
+   "page": 44,
+   "quote": "Além do acordo, os empréstimos estão garantidos por aval das empresas \ndo Grupo e com carta fiança bancária",
+   "source": "text",
+   "kind": "third_party_guarantee",
+   "name_as_written": "aval das empresas",
+   "counterparty": "franqueados “Arezzo”",
+   "measure": "balance",
+   "amounts": [],
+   "unit": null,
+   "unit_as_written": null,
+   "recorded": "off_balance",
+   "value": null
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    null
+   ],
+   "page": 43,
+   "quote": "Os empréstimos estão garantidos por aval das empresas do grupo e com carta fiança bancária do Banco Santander",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "carta fiança bancária",
+   "counterparty": "Banco Santander",
+   "measure": "balance",
+   "amounts": [],
+   "unit": null,
+   "unit_as_written": null,
+   "recorded": "off_balance",
+   "value": null
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "644492000"
+   ],
+   "page": 51,
+   "quote": "Em 31 de dezembro 2025 o saldo \ndestas garantias judiciais é de R$644.492",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "garantias judiciais",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "644.492"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais",
+   "recorded": "off_balance",
+   "value": "644492000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2026,
+    2026,
+    "207061000"
+   ],
+   "page": 46,
+   "quote": "2026 29.147 207.061 44.163 277.938",
+   "period_label": "2026",
+   "value": "207061000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2027,
+    2027,
+    "179289000"
+   ],
+   "page": 46,
+   "quote": "2027 26.030 179.289 37.858 228.408",
+   "period_label": "2027",
+   "value": "179289000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2028,
+    2028,
+    "131699000"
+   ],
+   "page": 46,
+   "quote": "2028 22.627 131.699 31.556 162.684",
+   "period_label": "2028",
+   "value": "131699000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2029,
+    2029,
+    "94483000"
+   ],
+   "page": 46,
+   "quote": "2029 16.167 94.483 31.399 112.123",
+   "period_label": "2029",
+   "value": "94483000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "calendar",
+    2030,
+    null,
+    "157482000"
+   ],
+   "page": 46,
+   "quote": "2030 e após 43.691 157.482 53.411 179.948",
+   "period_label": "2030 e após",
+   "value": "157482000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    0,
+    12,
+    "277796000"
+   ],
+   "page": 63,
+   "quote": "Arrendamento 277.796 683.301 961.097",
+   "period_label": "Até um ano",
+   "value": "277796000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    12,
+    60,
+    "683301000"
+   ],
+   "page": 63,
+   "quote": "Arrendamento 277.796 683.301 961.097",
+   "period_label": "De 1 a 5 anos",
+   "value": "683301000"
+  }
+ ],
+ "decided": []
+}

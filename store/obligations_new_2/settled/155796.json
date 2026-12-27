@@ -1,0 +1,204 @@
+{
+ "id_doc": 155796,
+ "cd_cvm": 25801,
+ "company": "RODOBENS SA",
+ "reference_date": "2025-12-31",
+ "A_sha256": "ec5f407de20cd8de2541db91d6c257cc32c4a1cb40942cb5b68b3db55325399c",
+ "B_sha256": "27d7ae5c0abd58f8e6f97e7c8190ad20d1016ce0333b360e6d8591fb3c4a8ab5",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "178215000"
+   ],
+   "page": 58,
+   "quote": "Saldo no final do exercício - 144 178.215 103.887",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "178.215"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "178215000"
+  },
+  {
+   "fact": [
+    "shareholder_loan",
+    "balance",
+    "836032000"
+   ],
+   "page": 26,
+   "quote": "Contratos de mútuo a pagar 836.032 836.032 836.032 - - -",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Contratos de mútuo a pagar",
+   "counterparty": "Acionistas pessoas físicas",
+   "measure": "balance",
+   "amounts": [
+    "836.032"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "836032000"
+  },
+  {
+   "fact": [
+    "bank_guarantee",
+    "balance",
+    "2819000"
+   ],
+   "page": 73,
+   "quote": "União mediante posterior cobrança em caso de perda. 2.819",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Garantia Judicial",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "2.819"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "off_balance",
+   "value": "2819000"
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "1372570000"
+   ],
+   "page": 26,
+   "quote": "Depósitos 1.372.570 1.818.188 675.190 466.127 387.237 289.634",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Depósitos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.372.570"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "1372570000"
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "1296134000"
+   ],
+   "page": 26,
+   "quote": "Recursos de aceites e emissão de títulos 1.296.134 1.742.223 576.081 506.421 642.068 17.653",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Recursos de aceites e emissão de títulos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.296.134"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "1296134000"
+  },
+  {
+   "fact": [
+    "other",
+    "balance",
+    "212129000"
+   ],
+   "page": 26,
+   "quote": "Obrigações por empréstimos e repasses 212.129 234.431 98.845 67.004 54.898 13.684",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Obrigações por empréstimos e repasses",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "212.129"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability",
+   "value": "212129000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    0,
+    12,
+    "34940000"
+   ],
+   "page": 58,
+   "quote": "Menos de 1 ano - 38 34.940 35.407",
+   "period_label": "Menos de 1 ano",
+   "value": "34940000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    12,
+    24,
+    "69623000"
+   ],
+   "page": 58,
+   "quote": "Entre 1 e 2 anos - 40 69.623 27.031",
+   "period_label": "Entre 1 e 2 anos",
+   "value": "69623000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    24,
+    60,
+    "94215000"
+   ],
+   "page": 58,
+   "quote": "Entre 2 e 5 anos - 83 94.215 61.790",
+   "period_label": "Entre 2 e 5 anos",
+   "value": "94215000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "relative",
+    60,
+    null,
+    "50595000"
+   ],
+   "page": 58,
+   "quote": "Acima de 5 anos - 51 50.595 13.005",
+   "period_label": "Acima de 5 anos",
+   "value": "50595000"
+  }
+ ],
+ "decided": []
+}

@@ -1,0 +1,106 @@
+{
+ "id_doc": 155850,
+ "cd_cvm": 8397,
+ "company": "MANGELS INDUSTRIAL S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "2fbd0e50c0407bfdc760011532c86389da1e665e3e81cf3c7581617cfbe071c9",
+ "B_sha256": "147dd440ee04523f54f2969f1fbf559355bdc732a99a2f88ca692be0550c5839",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "3529000"
+   ],
+   "page": 32,
+   "quote": "Total 1.753 (1.106) 198 2.684 - 3.529",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "arrendamentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "3.529"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais",
+   "recorded": "other_liability",
+   "value": "3529000"
+  },
+  {
+   "fact": [
+    "supplier_finance",
+    "balance",
+    "12742000"
+   ],
+   "page": 30,
+   "quote": "Banco Daycoval S.A. 12.742 - 12.742 -",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "convênio para antecipação de pagamentos a fornecedores",
+   "counterparty": "Banco Daycoval S.A.",
+   "measure": "balance",
+   "amounts": [
+    "12.742"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "em milhares de reais",
+   "recorded": "loan_note",
+   "value": "12742000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "1280000"
+   ],
+   "page": 49,
+   "quote": "Passivo de arrendamento 3.529 3.529 1.280 1.370 879",
+   "period_label": "Até 12 \r\nmeses",
+   "value": "1280000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    12,
+    24,
+    "1370000"
+   ],
+   "page": 49,
+   "quote": "Passivo de arrendamento 3.529 3.529 1.280 1.370 879",
+   "period_label": "13 a 24 \r\nmeses",
+   "value": "1370000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    24,
+    36,
+    "879000"
+   ],
+   "page": 49,
+   "quote": "Passivo de arrendamento 3.529 3.529 1.280 1.370 879",
+   "period_label": "25 a 36 \r\nmeses",
+   "value": "879000"
+  }
+ ],
+ "decided": []
+}

@@ -1,0 +1,105 @@
+{
+ "id_doc": 155566,
+ "cd_cvm": 26956,
+ "company": "OCEÂNICA ENGENHARIA E CONSULTORIA S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "0355341ddea87e02bc3f131cba396a2b915f9886d62d5bfc4ff956edba900a86",
+ "B_sha256": "b8e34d69645bc85e09de01f5a8db3e9ead3cb79c961d55c6e248582fbf6c902e",
+ "answers": {
+  "lease": "found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "lease",
+    "balance",
+    "19002000"
+   ],
+   "page": 31,
+   "quote": "Saldos em 31 de dezembro de 2025 12.032 - 6.970 - 19.002",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamentos a pagar",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "19.002"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "(Em milhares de reais)",
+   "recorded": "other_liability",
+   "value": "19002000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2027,
+    2027,
+    "4957000"
+   ],
+   "page": 34,
+   "quote": "2027 159.319 4.957",
+   "period_label": "2027",
+   "value": "4957000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2028,
+    2028,
+    "3924000"
+   ],
+   "page": 34,
+   "quote": "2028 93.667 3.924",
+   "period_label": "2028",
+   "value": "3924000"
+  },
+  {
+   "fact": [
+    "lease_maturity",
+    "undiscounted",
+    "calendar",
+    2029,
+    2029,
+    "1230000"
+   ],
+   "page": 34,
+   "quote": "2029 11.195 1.230",
+   "period_label": "2029",
+   "value": "1230000"
+  }
+ ],
+ "decided": [
+  {
+   "fact": [
+    "lease_maturity",
+    "carrying",
+    "relative",
+    0,
+    12,
+    "9693000"
+   ],
+   "page": 31,
+   "quote": "Total circulante 3.819 - 5.874 - 9.693",
+   "period_label": "circulante",
+   "value": "9693000",
+   "decision": {
+    "take": "keep",
+    "by": "page",
+    "reason": "A row \"Circulante\" is a period of 0 to 12 months (rule 23 of the instructions)."
+   }
+  }
+ ]
+}

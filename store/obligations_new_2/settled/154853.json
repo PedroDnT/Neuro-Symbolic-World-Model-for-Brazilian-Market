@@ -1,0 +1,43 @@
+{
+ "id_doc": 154853,
+ "cd_cvm": 25798,
+ "company": "KALLAS INCORPORAÇÕES E CONSTRUÇÕES S.A.",
+ "reference_date": "2025-12-31",
+ "A_sha256": "51aea4fdd4faefc39d9c0e12c86fdc2e9a6395195b519e31e8b035492603b1b9",
+ "B_sha256": "c9236afaf86af77b6c85a86aef718dd64c0a6d1fb79f95d0118ce8e0974b2a54",
+ "answers": {
+  "lease": "not_found",
+  "supplier_finance": "not_found",
+  "receivables_sold": "not_found",
+  "acquisition_payable": "not_found",
+  "share_financing": "not_found",
+  "shareholder_loan": "not_found",
+  "share_repurchase": "not_found",
+  "third_party_guarantee": "not_found",
+  "bank_guarantee": "not_found"
+ },
+ "agreed": [
+  {
+   "fact": [
+    "other",
+    "balance",
+    "28520000"
+   ],
+   "page": 32,
+   "quote": "Outros - - - 675\n8.435 41.759 28.520 29.434",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "partes relacionadas",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "28.520"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability",
+   "value": "28520000"
+  }
+ ],
+ "decided": []
+}

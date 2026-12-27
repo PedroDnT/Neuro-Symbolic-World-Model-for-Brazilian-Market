@@ -1,0 +1,85 @@
+{
+ "reader": "B",
+ "id_doc": 154853,
+ "notes": [
+  "Page 32: the total of 28.520 stands on a line without a name and mixes balances with joint ventures, partners and companies under common control; the page says that they finance the projects, without interest and without a maturity, so I used other.",
+  "Page 32: the balance payable to Ther Gold, a company of the shareholder, is a dash in 2025 (2.580 in 2024), so there is no shareholder_loan item, and no sentence says that there is none.",
+  "Page 32: the purchase of Kallas Porto Maravilha for R$80.119 is fully settled (R$61.000 in cash and R$19.119 with related-party balances), so nothing is open.",
+  "Page 21: the purchase of 33,33% of Mazda for R$5.623 has the date 29 January 2026, after the reference date, but the table already shows the new share in 2025, so the date can be a printing error; no page says that a part of the price is still owed, so there is no acquisition_payable item.",
+  "No page prints a lease liability; the payables for land and swaps of land, and the taxes in instalments, are outside the question."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 32,
+   "quote": "Outros - - - 675\n8.435 41.759 28.520 29.434",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "partes relacionadas",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "28.520"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": []
+}
