@@ -1,0 +1,542 @@
+{
+ "id_doc": 155474,
+ "company": "VIVARA PARTICIPAÇÕES S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "47017d9f2f4fdca4b1511444e5caeb73be08eff4e180f032ec616da8dce8a6cf",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T10:54:35+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 36,
+      "quote": "Saldo passivo de arrendamentos de direito de uso 682.705 560.200",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Saldo passivo de arrendamentos de direito de uso",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "682.705"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 14,
+      "quote": "• Montante antecipado: Do saldo total de R$ 4.610 em 31 de dezembro de 2025 (R$ 214.135 em 31 de dezembro de 2024), a totalidade refere-se a títulos cujos fornecedores já receberam o pagamento antecipado das instituições financeiras.",
+      "source": "text",
+      "kind": "supplier_finance",
+      "name_as_written": "Fornecedores convênio",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "4.610"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 5,
+      "quote": "Em 26 de dezembro de 2025, a Companhia antecipou recebíveis diretamente com a adquirente, sem direito de regresso, no montante de bruto de R$164.985, com juros de R$1.185 e montante líquido de R$163.800.",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "recebíveis",
+      "counterparty": "adquirente",
+      "measure": "period_total",
+      "amounts": [
+       "164.985"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 6,
+      "quote": "Em 31 de dezembro de 2025, o prazo médio dos recebíveis, era de 95 dias (106 dias em 31 de dezembro de 2024).",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "prazo médio dos recebíveis",
+      "counterparty": null,
+      "measure": "term_days",
+      "amounts": [
+       "95"
+      ],
+      "unit": null,
+      "unit_as_written": null,
+      "recorded": "not_stated"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 36,
+      "quote": "Até 1 ano 139.829 125.438",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "139.829"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$"
+     },
+     {
+      "page": 36,
+      "quote": "De 1 a 2 anos 139.666 115.327",
+      "period_label": "De 1 a 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "139.666"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$"
+     },
+     {
+      "page": 36,
+      "quote": "De 2 a 3 anos 139.350 109.805",
+      "period_label": "De 2 a 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "139.350"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$"
+     },
+     {
+      "page": 36,
+      "quote": "De 3 a 5 anos 273.517 197.032",
+      "period_label": "De 3 a 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "273.517"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$"
+     },
+     {
+      "page": 36,
+      "quote": "Maior que 5 anos 360.342 309.582",
+      "period_label": "Maior que 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "360.342"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$"
+     },
+     {
+      "page": 42,
+      "quote": "Arrendamentos direito de uso a pagar 682.705 139.829 139.666 412.867 360.342 1.052.704",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "139.829"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$"
+     },
+     {
+      "page": 42,
+      "quote": "Arrendamentos direito de uso a pagar 682.705 139.829 139.666 412.867 360.342 1.052.704",
+      "period_label": "Até 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "139.666"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$"
+     },
+     {
+      "page": 42,
+      "quote": "Arrendamentos direito de uso a pagar 682.705 139.829 139.666 412.867 360.342 1.052.704",
+      "period_label": "De 2 a 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "412.867"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$"
+     },
+     {
+      "page": 42,
+      "quote": "Arrendamentos direito de uso a pagar 682.705 139.829 139.666 412.867 360.342 1.052.704",
+      "period_label": "Acima de 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "360.342"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00329713362",
+   "cost_basis": "reported",
+   "input_tokens": 31820,
+   "output_tokens": 3945
+  },
+  {
+   "time": "2026-12-27T10:54:42+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 35,
+      "quote": "Saldo no final do período 682.705 560.200",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Saldo no final do período",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "682.705"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 14,
+      "quote": "Montante antecipado: Do saldo total de R$ 4.610 em 31 de dezembro de 2025 (R$ 214.135 em 31 de dezembro de 2024), a totalidade refere-se a títulos cujos fornecedores já receberam o pagamento",
+      "source": "text",
+      "kind": "supplier_finance",
+      "name_as_written": "Montante antecipado",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "4.610"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 5,
+      "quote": "Em 26 de dezembro de 2025, a Companhia antecipou recebíveis diretamente com a adquirente, sem direito de regresso, no montante de bruto de R$164.985, com juros de R$1.185 e montante líquido de R$163.800.",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "antecipou recebíveis diretamente com a adquirente",
+      "counterparty": "adquirente",
+      "measure": "balance",
+      "amounts": [
+       "164.985"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 6,
+      "quote": "Em 31 de dezembro de 2025, o prazo médio dos recebíveis, era de 95 dias (106 dias em 31 de dezembro de 2024).",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "prazo médio dos recebíveis",
+      "counterparty": null,
+      "measure": "term_days",
+      "amounts": [
+       "95"
+      ],
+      "unit": null,
+      "unit_as_written": null,
+      "recorded": "not_stated"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 36,
+      "quote": "Até 1 ano 139.829 125.438",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "139.829"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$"
+     },
+     {
+      "page": 36,
+      "quote": "De 1 a 2 anos 139.666 115.327",
+      "period_label": "De 1 a 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "139.666"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$"
+     },
+     {
+      "page": 36,
+      "quote": "De 2 a 3 anos 139.350 109.805",
+      "period_label": "De 2 a 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "139.350"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$"
+     },
+     {
+      "page": 36,
+      "quote": "De 3 a 5 anos 273.517 197.032",
+      "period_label": "De 3 a 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "273.517"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$"
+     },
+     {
+      "page": 36,
+      "quote": "Maior que 5 anos 360.342 309.582",
+      "period_label": "Maior que 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "360.342"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00134481006",
+   "cost_basis": "reported",
+   "input_tokens": 32451,
+   "output_tokens": 3556
+  }
+ ]
+}

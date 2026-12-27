@@ -1,0 +1,255 @@
+{
+ "id_doc": 155923,
+ "company": "OSX BRASIL S.A. - EM RECUPERAÇÃO JUDICIAL",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "66048a1cabcef99e59976d17541ede503daf97c8dae78caedddfa7346b1d288b",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-27T10:54:19+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 35,
+      "quote": "(278) (152) (468.462) (425.142) (468.740) (425.294) (170) - (434.034) (415.534) (434.204) (415.534)",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Direito de uso",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "(468.740)",
+       "(434.204)"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 40,
+      "quote": "- - (111.703) (186.390) 74.630 -",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Partes relacionadas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "(111.703)"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 35,
+      "quote": "Passivo Circulante Direito de uso (300) (157) (470.450) (427.046) (470.750) (427.204) AVP do Direito de uso 22 5 1.988 1.904 2.010 1.910 (278) (152) (468.462) (425.142) (468.740) (425.294)",
+      "period_label": "Circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "(468.740)"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.0041117076",
+   "cost_basis": "reported",
+   "input_tokens": 43342,
+   "output_tokens": 3198
+  },
+  {
+   "time": "2026-12-27T10:54:27+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 35,
+      "quote": "(278) (152) (468.462) (425.142) (468.740) (425.294)",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Direito de uso",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "(468.740)"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 35,
+      "quote": "(170) - (434.034) (415.534) (434.204) (415.534)",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Direito de uso",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "(434.204)"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 35,
+      "quote": "(278) (152) (468.462) (425.142) (468.740) (425.294)",
+      "period_label": "Circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "468.740"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00123061356",
+   "cost_basis": "reported",
+   "input_tokens": 43759,
+   "output_tokens": 3203
+  }
+ ]
+}
