@@ -77,6 +77,13 @@
    "opened": "2026-12-27"
   },
   {
+   "fact": "payment_event",
+   "quote": "teve seu resgate antecipado total em 22/12/2025",
+   "page": 3,
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/9e47ee51-f833-4a23-af98-2bac9e54e0b3/5e94793c-3b5c-efd0-36ae-852a92b8872d?origin=2",
+   "opened": "2026-12-27"
+  },
+  {
    "fact": "guarantee",
    "quote": "As Debêntures não contam com garantias",
    "page": 5,
@@ -154,13 +161,18 @@
    "opened": "2026-12-27"
   },
   {
+   "url": "https://api.mziq.com/mzfilemanager/v2/d/9e47ee51-f833-4a23-af98-2bac9e54e0b3/5e94793c-3b5c-efd0-36ae-852a92b8872d?origin=2",
+   "layout": "Pentágono: short report of 3 pages for an issue that was redeemed; text layer",
+   "opened": "2026-12-27"
+  },
+  {
    "url": "https://api.mziq.com/mzfilemanager/v2/d/29633c00-23f7-4765-9594-926012179477/d73175c7-2f44-bd1f-a026-eb4ea015479e?origin=2",
    "layout": "Vórtx: no covenant, it sends the reader to its site; text layer",
    "opened": "2026-12-27"
   }
  ],
  "candidate": true,
- "reason": "The limit, the measured level, the rating and the asset code are in 1 document that is mandatory. Of 74 reports, 39 print a limit with its level (Pentágono 32 of 55, Oliveira Trust 4 of 8, Trustee DTVM 3 of 3, Vórtx 0 of 7, GDC 0 of 1) and 52 print a rating.",
+ "reason": "The limit, the measured level, the rating and the asset code are in 1 document that is mandatory. Of 74 reports, 39 print a limit with its level (Pentágono 32 of 55, Oliveira Trust 4 of 8, Trustee DTVM 3 of 3, Vórtx 0 of 7, GDC 0 of 1). 55 print a rating (Pentágono 45, Oliveira Trust 7, Trustee DTVM 3). Rule of this count: the report has a grade of any level (AAA to D, with or without br, (bra) or .br) in its rating field together with the agency; \"N/A\" and \"Não há\" do not count. 4 reports of Pentágono have only 2 or 3 pages, because the issue was repaid or redeemed in 2025.",
  "question": "Quais emissores estão perto de romper um covenant, e quais fundos têm o papel?",
  "feeds": {
   "entities": [

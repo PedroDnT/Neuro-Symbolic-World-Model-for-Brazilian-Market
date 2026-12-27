@@ -77,9 +77,11 @@
  "silo": {
   "status": "registered_only",
   "tables": [
-   "cia_event"
+   "cia_event",
+   "cvm_oferta_distrib_160",
+   "cvm_fre_outro_valor_mobiliario"
   ],
-  "pointer": "src/parsers/field_maps/cia_event.py:25: the row of the register with its link, never the content"
+  "pointer": "src/parsers/field_maps/cia_event.py:25 (the link); src/parsers/field_maps/oferta_distrib_160.py:11 (offers of commercial notes are kept); src/store/analytical/43_api_debt_issues.sql:60 (Nota Comercial is a type of the served function); nobody reads the deed"
  },
  "opened": [
   {
@@ -94,7 +96,7 @@
   }
  ],
  "candidate": true,
- "reason": "Short debt that no debenture table shows. The reader of the deeds would read it with small changes.",
+ "reason": "The issue is already in SILO-BZ: cvm_oferta_distrib_160 keeps the offers of commercial notes (843 rows of the open file) and cvm_fre_outro_valor_mobiliario the notes that a company declares (283 rows, 104 companies, in 2026), served by the function of debt issues. The deed adds the guarantee and the events of early maturity.",
  "question": "Quanto cada emissor deve em notas comerciais, com qual prazo e garantia?",
  "feeds": {
   "entities": [
@@ -112,10 +114,10 @@
  },
  "value": {
   "score": 2,
-  "reason": "Only 33 documents of 20 companies in 2026, but it is refinancing debt."
+  "reason": "The clauses of a refinancing debt whose size and dates are already in tables."
  },
  "effort": {
   "score": 2,
-  "reason": "The same structure as a debenture deed, and few documents."
+  "reason": "The same structure as a debenture deed, and only 33 documents of 20 companies in 2026."
  }
 }

@@ -121,7 +121,7 @@
   "tables": [
    "cia_event"
   ],
-  "pointer": "src/parsers/escritura_debt_terms.py:5: the reader takes only the rate and the indexer; the rest of the deed stays a link in cia_event"
+  "pointer": "src/parsers/escritura_debt_terms.py:5 (rate and indexer, stored); src/portfolio/investigator/run.py:346 with extract.py:97 (guarantees, rating, coordinator, debtor, maturity, on demand, no table found in src/store); no covenant field in either"
  },
  "opened": [
   {
@@ -141,7 +141,7 @@
   }
  ],
  "candidate": true,
- "reason": "The definition of the covenant, the guarantee and the guarantor are only here. The reader of SILO-BZ takes the rate and the indexer from the same files and leaves the rest.",
+ "reason": "The definition of the covenant, the guarantee and the guarantor are only here. SILO-BZ has 2 readers of deeds: a batch that stores only the rate and the indexer, and the investigator of the portfolio report, which reads the guarantees, the debtor, the rating, the coordinator and the maturity on demand for 1 debenture and has no table for them. None of them has a field for a covenant.",
  "question": "Qual é o limite, a definição de EBITDA e o fiador de cada debênture da carteira?",
  "feeds": {
   "entities": [

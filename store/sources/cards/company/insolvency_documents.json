@@ -81,9 +81,11 @@
  "silo": {
   "status": "registered_only",
   "tables": [
-   "cia_event"
+   "cia_event",
+   "rj_case",
+   "rj_document"
   ],
-  "pointer": "src/store/analytical/34_api_rj_listed.sql:5: it serves the rows and the links of cia_event; docs/planning has no reader of the content"
+  "pointer": "src/store/analytical/34_api_rj_listed.sql:5 (rows and links of cia_event); src/store/schema.sql:2979 (rj_document: links only, never files). docs/reference/DATA_INVENTORY.md:517 says that its load is stopped, but docs/planning/OPEN_ITEMS.md:744 and .github/workflows/rj_collect.yml say that it runs daily again since 2026-12-10; the tables were not queried"
  },
  "opened": [
   {
@@ -98,7 +100,7 @@
   }
  ],
  "candidate": true,
- "reason": "The haircut, the term of each class of creditors and the monthly balance sheet. SILO-BZ serves the list of these documents and reads none. The types of bankruptcy and liquidation were not opened.",
+ "reason": "The haircut, the term of each class of creditors and the monthly balance sheet. SILO-BZ serves the list of the documents of listed companies, and keeps the links by type (plan, monthly report, list of creditors) from the sites of judicial administrators in rj_document. It reads none of the files. The types of bankruptcy and liquidation were not opened.",
  "question": "Qual o deságio e o prazo que o plano propõe a cada classe de credores?",
  "feeds": {
   "entities": [

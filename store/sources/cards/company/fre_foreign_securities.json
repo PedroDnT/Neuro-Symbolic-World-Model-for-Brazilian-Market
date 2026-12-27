@@ -72,7 +72,7 @@
   }
  ],
  "candidate": true,
- "reason": "138 bonds abroad of 36 companies with maturity and balance; SILO-BZ reads only the domestic debt. The ISIN is not a column and is in some names only.",
+ "reason": "138 rows (132 distinct names of securities) of 36 companies, with maturity and balance; SILO-BZ reads only the domestic debt. The ISIN is not a column and is in some names only.",
  "question": "Quanto a companhia deve em bonds, e quando vencem?",
  "feeds": {
   "entities": [
