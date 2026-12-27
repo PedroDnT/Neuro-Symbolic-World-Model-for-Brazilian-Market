@@ -1,0 +1,93 @@
+{
+ "about": "Balance sheet: DFP 2025 of the CVM, consolidated, last period, in reais. fx_unhedged: read by hand from the debt notes of store/pages, in reais.",
+ "companies": {
+  "Sabesp": {
+   "cnpj": "43776517000180",
+   "cash": 4663226000,
+   "investments": 7707745000,
+   "debt_short": 5092816000,
+   "debt_long": 35049531000,
+   "ebit": 12599621000,
+   "depreciation": -2208762000,
+   "fx_unhedged": 3827838000,
+   "fx_basis": "Notes page 41: foreign-currency debt 10,632,252 thousand. Page 57: cross-currency swaps 6,804,414 thousand (asset side)."
+  },
+  "CSN": {
+   "cnpj": "33042730000104",
+   "cash": 14421022000,
+   "investments": 642715000,
+   "debt_short": 10428559000,
+   "debt_long": 42495988000,
+   "ebit": 4816674000,
+   "depreciation": -4150475000,
+   "fx_unhedged": 25961236598,
+   "fx_basis": "Notes pages 57 and 58: loans US$ 6,002,208 thousand less cash and investments abroad, at 5.5024. The 4.4 billion of the table is mostly hedge accounting of exports (page 61), which does not reduce the debt."
+  },
+  "Energisa": {
+   "cnpj": "00864214000106",
+   "cash": 1386005000,
+   "investments": 9087240000,
+   "debt_short": 6193651000,
+   "debt_long": 38369066000,
+   "ebit": 6752947000,
+   "depreciation": -2121831000,
+   "fx_unhedged": 0,
+   "fx_basis": "Notes pages 66 to 69: the foreign-currency loans are swapped to the CDI rate."
+  },
+  "Equatorial": {
+   "cnpj": "03220438000173",
+   "cash": 2659827000,
+   "investments": 7822072000,
+   "debt_short": 4413485000,
+   "debt_long": 50058278000,
+   "ebit": 8136912000,
+   "depreciation": -2754796000,
+   "fx_unhedged": 0,
+   "fx_basis": "Notes page 126: the swap asset (6.3 billion) covers the dollar debt (6.2 billion)."
+  },
+  "Localiza": {
+   "cnpj": "16670085000155",
+   "cash": 1705451000,
+   "investments": 8887354000,
+   "debt_short": 4585163000,
+   "debt_long": 39010175000,
+   "ebit": 7811656000,
+   "depreciation": -5941749000,
+   "fx_unhedged": 0,
+   "fx_basis": "Notes pages 24 and 49: the dollar loans have swaps to the CDI rate."
+  },
+  "Motiva": {
+   "cnpj": "02846056000197",
+   "cash": 3651544000,
+   "investments": 4287272000,
+   "debt_short": 1857013000,
+   "debt_long": 35383678000,
+   "ebit": 7268199000,
+   "depreciation": -1532081000,
+   "fx_unhedged": 0,
+   "fx_basis": "Notes page 96: the dollar exposure left is suppliers of 12 million."
+  },
+  "Neoenergia": {
+   "cnpj": "01083200000118",
+   "cash": 8453000000,
+   "investments": 616000000,
+   "debt_short": 7705000000,
+   "debt_long": 50022000000,
+   "ebit": 11271000000,
+   "depreciation": -3081000000,
+   "fx_unhedged": 0,
+   "fx_basis": "Notes page 69: the company states that derivatives substantially remove the exposure. Its own word, not a sum of ours."
+  },
+  "Simpar": {
+   "cnpj": "07415333000120",
+   "cash": 3029953000,
+   "investments": 11221719000,
+   "debt_short": 9611881000,
+   "debt_long": 49461546000,
+   "ebit": 8170181000,
+   "depreciation": -4649126000,
+   "fx_unhedged": 0,
+   "fx_basis": "Notes pages 23 and 24: the dollar and euro debts have swaps to the CDI rate."
+  }
+ }
+}
