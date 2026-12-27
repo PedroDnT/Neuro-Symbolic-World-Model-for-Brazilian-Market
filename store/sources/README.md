@@ -94,6 +94,12 @@ Os dados estão em `store/linked/cvm`. Para montar e conferir o banco, troque `F
 python -m src.linked.build --inputs store/final/facts store/linked/cvm --out FILE --check
 ```
 
+O **relatório do agente fiduciário** também já foi testado aqui. Leitores em código, sem modelo pago, leram 50 relatórios (`store/linked/trustee`):
+
+- **Nota em 24 relatórios que o autor do código não viu:** 178 de 178 fatos certos, e 178 de 211 achados. As regras foram gravadas antes.
+- **Limite:** 163 dos 178 fatos são da Pentágono. Fora dela, o código achou 15 de 46. Nenhuma pessoa conferiu o gabarito.
+- **Perguntas prontas:** `python -m src.trustee.questions store/linked` responde 5, por exemplo quem está perto do limite.
+
 ## Partes não lidas de arquivos que o SILO já baixa
 
 São as mais baratas: o arquivo já chega, e falta ler mais uma parte.

@@ -1,9 +1,9 @@
 {
- "note": "As respostas cobrem só os 50 relatórios de agente fiduciário da parte de desenvolvimento (store/linked/trustee), não o mercado todo. Os 24 relatórios do conjunto ouro ficam fora. Os covenants da DFP são os da rodada 1 (store/final/facts); auditores e controladas vêm dos dados abertos da CVM (store/linked/cvm). Uma emissora ausente de uma resposta pode só não ter relatório lido. Os códigos de fonte são o protocolo do documento, a versão e a página do arquivo.",
+ "note": "As respostas cobrem só os 50 relatórios de agente fiduciário da parte de desenvolvimento (store/linked/trustee), não o mercado todo. Os 24 relatórios do conjunto ouro ficam fora. Os covenants da DFP são os da rodada 1 (store/final/facts); auditores e controladas vêm dos dados abertos da CVM (store/linked/cvm). Uma emissora ausente de uma resposta pode só não ter relatório lido. Os códigos de fonte são o protocolo do documento, a versão e a página do arquivo. Atenção: em 21 dos 25 relatórios que trazem valores de covenant, o agente fiduciário avisa que o teste de dezembro foi apurado pela parte responsável e ainda está em processo de validação. O banco não guarda esse aviso em um campo.",
  "questions": [
   {
    "id": "headroom_2025",
-   "question": "Quais emissões fecharam 2025 com menos de 20% de folga até o limite de um covenant, quem é o agente fiduciário e quem audita a emissora? Folga: distância entre o índice apurado e o limite, em % do limite, no sentido do comparador; negativa quando o limite foi ultrapassado. Auditores: os que o FRE lista com início até 31/12/2025 e sem data de fim, por isso pode haver mais de um.",
+   "question": "Quais emissões fecharam 2025 com menos de 20% de folga até o limite de um covenant, quem é o agente fiduciário e quem audita a emissora? Folga: distância entre o índice apurado e o limite, em % do limite, no sentido do comparador; negativa quando o limite foi ultrapassado. Auditores: os que o FRE lista com início até 31/12/2025 e sem data de fim, por isso pode haver mais de um. Os valores são de dezembro, e os relatórios destas linhas dizem que ainda estão em validação pelo agente fiduciário.",
    "sql": [
     "WITH auditor AS (",
     "  SELECT s.company_cnpj,",
@@ -410,7 +410,7 @@
   },
   {
    "id": "trustee_and_dfp_limits",
-   "question": "O limite que o agente fiduciário testa é o mesmo que a emissora publica nas notas da DFP de 2025 para o mesmo indicador? Quais outros limites a DFP traz e quem audita a emissora? O sentido (máximo ou mínimo) tem de ser igual; um covenant sem sentido declarado não é comparado.",
+   "question": "O limite impresso no relatório do agente fiduciário é o mesmo que a emissora publica nas notas da DFP de 2025 para o mesmo indicador? Quais outros limites a DFP traz e quem audita a emissora? O sentido (máximo ou mínimo) tem de ser igual; um covenant sem sentido declarado não é comparado. Pode haver mais de um auditor, porque o FRE não traz a data de fim.",
    "sql": [
     "WITH auditor AS (",
     "  SELECT s.company_cnpj,",
