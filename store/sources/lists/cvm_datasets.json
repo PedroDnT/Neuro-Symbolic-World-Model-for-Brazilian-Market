@@ -1,0 +1,481 @@
+{
+ "source_url": "https://dados.cvm.gov.br/api/3/action/package_list",
+ "captured": "2026-12-27",
+ "entries": [
+  {
+   "id": "cvm:adm_cart-cad",
+   "name": "adm_cart-cad",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/adm_cart-cad",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:adm_fii-cad",
+   "name": "adm_fii-cad",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/adm_fii-cad",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:agente_auton-cad",
+   "name": "agente_auton-cad",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/agente_auton-cad",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:agente_fiduc-cad",
+   "name": "agente_fiduc-cad",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/agente_fiduc-cad",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:arrecadacao-receita-publica",
+   "name": "arrecadacao-receita-publica",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/arrecadacao-receita-publica",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:ato_declr-intermed",
+   "name": "ato_declr-intermed",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/ato_declr-intermed",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:auditor-cad",
+   "name": "auditor-cad",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/auditor-cad",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:cadastro",
+   "name": "cadastro",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/cadastro",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:cia_aberta-cad",
+   "name": "cia_aberta-cad",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/cia_aberta-cad",
+   "silo_tables": [
+    "cia_company"
+   ]
+  },
+  {
+   "id": "cvm:cia_aberta-doc-cgvn",
+   "name": "cia_aberta-doc-cgvn",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/cia_aberta-doc-cgvn",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:cia_aberta-doc-dfp",
+   "name": "cia_aberta-doc-dfp",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/cia_aberta-doc-dfp",
+   "silo_tables": [
+    "cia_account",
+    "cia_filing",
+    "cia_share_count"
+   ]
+  },
+  {
+   "id": "cvm:cia_aberta-doc-fca",
+   "name": "cia_aberta-doc-fca",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/cia_aberta-doc-fca",
+   "silo_tables": [
+    "cia_ticker"
+   ]
+  },
+  {
+   "id": "cvm:cia_aberta-doc-fre",
+   "name": "cia_aberta-doc-fre",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/cia_aberta-doc-fre",
+   "silo_tables": [
+    "cia_fre_capital",
+    "cia_fre_free_float",
+    "cvm_fre_outro_valor_mobiliario"
+   ]
+  },
+  {
+   "id": "cvm:cia_aberta-doc-ipe",
+   "name": "cia_aberta-doc-ipe",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/cia_aberta-doc-ipe",
+   "silo_tables": [
+    "cia_event"
+   ]
+  },
+  {
+   "id": "cvm:cia_aberta-doc-itr",
+   "name": "cia_aberta-doc-itr",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/cia_aberta-doc-itr",
+   "silo_tables": [
+    "cia_account",
+    "cia_filing",
+    "cia_share_count"
+   ]
+  },
+  {
+   "id": "cvm:cia_aberta-doc-vlmo",
+   "name": "cia_aberta-doc-vlmo",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/cia_aberta-doc-vlmo",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:cia_aberta-eventos-recompra_acoes",
+   "name": "cia_aberta-eventos-recompra_acoes",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/cia_aberta-eventos-recompra_acoes",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:cia_estrang-cad",
+   "name": "cia_estrang-cad",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/cia_estrang-cad",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:cia_incent-cad",
+   "name": "cia_incent-cad",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/cia_incent-cad",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:consultor_vlmob-cad",
+   "name": "consultor_vlmob-cad",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/consultor_vlmob-cad",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:coord_oferta-cad",
+   "name": "coord_oferta-cad",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/coord_oferta-cad",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:crowdfunding-cad",
+   "name": "crowdfunding-cad",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/crowdfunding-cad",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:distrpubl",
+   "name": "distrpubl",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/distrpubl",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:emissor_cepac-cad",
+   "name": "emissor_cepac-cad",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/emissor_cepac-cad",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:emissores",
+   "name": "emissores",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/emissores",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:fi-cad",
+   "name": "fi-cad",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/fi-cad",
+   "silo_tables": [
+    "cvm_fi_cad_hist",
+    "cvm_fund_registry",
+    "cvm_registro_classe",
+    "cvm_registro_fundo",
+    "cvm_registro_subclasse"
+   ]
+  },
+  {
+   "id": "cvm:fi-doc-balancete",
+   "name": "fi-doc-balancete",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/fi-doc-balancete",
+   "silo_tables": [
+    "cvm_fi_balancete_resumo"
+   ]
+  },
+  {
+   "id": "cvm:fi-doc-cda",
+   "name": "fi-doc-cda",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/fi-doc-cda",
+   "silo_tables": [
+    "cvm_fi_cda",
+    "cvm_fi_cda_acoes",
+    "cvm_fi_cda_cotas",
+    "cvm_fi_cda_debentures"
+   ]
+  },
+  {
+   "id": "cvm:fi-doc-compl",
+   "name": "fi-doc-compl",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/fi-doc-compl",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:fi-doc-entrega",
+   "name": "fi-doc-entrega",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/fi-doc-entrega",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:fi-doc-eventual",
+   "name": "fi-doc-eventual",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/fi-doc-eventual",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:fi-doc-extrato",
+   "name": "fi-doc-extrato",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/fi-doc-extrato",
+   "silo_tables": [
+    "cvm_fi_extrato"
+   ]
+  },
+  {
+   "id": "cvm:fi-doc-inf_diario",
+   "name": "fi-doc-inf_diario",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/fi-doc-inf_diario",
+   "silo_tables": [
+    "cvm_fi_diario"
+   ]
+  },
+  {
+   "id": "cvm:fi-doc-lamina",
+   "name": "fi-doc-lamina",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/fi-doc-lamina",
+   "silo_tables": [
+    "cvm_fi_lamina"
+   ]
+  },
+  {
+   "id": "cvm:fi-doc-perfil_mensal",
+   "name": "fi-doc-perfil_mensal",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/fi-doc-perfil_mensal",
+   "silo_tables": [
+    "cvm_fi_perfil"
+   ]
+  },
+  {
+   "id": "cvm:fiagro-doc-inf_mensal",
+   "name": "fiagro-doc-inf_mensal",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/fiagro-doc-inf_mensal",
+   "silo_tables": [
+    "cvm_fiagro_mensal"
+   ]
+  },
+  {
+   "id": "cvm:fidc-doc-inf_mensal",
+   "name": "fidc-doc-inf_mensal",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/fidc-doc-inf_mensal",
+   "silo_tables": [
+    "cvm_fidc_aging",
+    "cvm_fidc_cedente",
+    "cvm_fidc_garantia",
+    "cvm_fidc_mensal",
+    "cvm_fidc_sacado",
+    "cvm_fidc_scr",
+    "cvm_fidc_setor",
+    "cvm_fidc_tranche",
+    "cvm_fidc_tranche_flows"
+   ]
+  },
+  {
+   "id": "cvm:fie-doc-balancete",
+   "name": "fie-doc-balancete",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/fie-doc-balancete",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:fie-doc-balanco",
+   "name": "fie-doc-balanco",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/fie-doc-balanco",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:fie-medidas",
+   "name": "fie-medidas",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/fie-medidas",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:fii-doc-dfin",
+   "name": "fii-doc-dfin",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/fii-doc-dfin",
+   "silo_tables": [
+    "cvm_fii_periodic"
+   ]
+  },
+  {
+   "id": "cvm:fii-doc-inf_anual",
+   "name": "fii-doc-inf_anual",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/fii-doc-inf_anual",
+   "silo_tables": [
+    "cvm_fii_periodic"
+   ]
+  },
+  {
+   "id": "cvm:fii-doc-inf_mensal",
+   "name": "fii-doc-inf_mensal",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/fii-doc-inf_mensal",
+   "silo_tables": [
+    "cvm_fii_mensal"
+   ]
+  },
+  {
+   "id": "cvm:fii-doc-inf_trimestral",
+   "name": "fii-doc-inf_trimestral",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/fii-doc-inf_trimestral",
+   "silo_tables": [
+    "cvm_fii_imovel",
+    "cvm_fii_periodic"
+   ]
+  },
+  {
+   "id": "cvm:fip-doc-inf_quadrimestral",
+   "name": "fip-doc-inf_quadrimestral",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/fip-doc-inf_quadrimestral",
+   "silo_tables": [
+    "cvm_fip_periodic"
+   ]
+  },
+  {
+   "id": "cvm:fip-doc-inf_trimestral",
+   "name": "fip-doc-inf_trimestral",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/fip-doc-inf_trimestral",
+   "silo_tables": [
+    "cvm_fip_periodic"
+   ]
+  },
+  {
+   "id": "cvm:intermed-cad",
+   "name": "intermed-cad",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/intermed-cad",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:invnr-cad",
+   "name": "invnr-cad",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/invnr-cad",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:oferta-distrib",
+   "name": "oferta-distrib",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
+   "silo_tables": [
+    "cvm_oferta_distrib_160",
+    "cvm_oferta_distrib_400"
+   ]
+  },
+  {
+   "id": "cvm:processo-administrativo",
+   "name": "processo-administrativo",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/processo-administrativo",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:processo-sancionador",
+   "name": "processo-sancionador",
+   "group": "company",
+   "url": "https://dados.cvm.gov.br/dataset/processo-sancionador",
+   "silo_tables": []
+  },
+  {
+   "id": "cvm:securit-doc-dfin_cra",
+   "name": "securit-doc-dfin_cra",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/securit-doc-dfin_cra",
+   "silo_tables": [
+    "cvm_securit_dfin"
+   ]
+  },
+  {
+   "id": "cvm:securit-doc-dfin_cri",
+   "name": "securit-doc-dfin_cri",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/securit-doc-dfin_cri",
+   "silo_tables": [
+    "cvm_securit_dfin"
+   ]
+  },
+  {
+   "id": "cvm:securit-doc-inf_mensal_cra",
+   "name": "securit-doc-inf_mensal_cra",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/securit-doc-inf_mensal_cra",
+   "silo_tables": [
+    "cvm_securit_fluxo",
+    "cvm_securit_mensal",
+    "cvm_securit_serie"
+   ]
+  },
+  {
+   "id": "cvm:securit-doc-inf_mensal_cri",
+   "name": "securit-doc-inf_mensal_cri",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/securit-doc-inf_mensal_cri",
+   "silo_tables": [
+    "cvm_securit_fluxo",
+    "cvm_securit_mensal",
+    "cvm_securit_serie"
+   ]
+  },
+  {
+   "id": "cvm:securit-doc-inf_mensal_ots",
+   "name": "securit-doc-inf_mensal_ots",
+   "group": "fund",
+   "url": "https://dados.cvm.gov.br/dataset/securit-doc-inf_mensal_ots",
+   "silo_tables": [
+    "cvm_securit_fluxo",
+    "cvm_securit_mensal",
+    "cvm_securit_serie"
+   ]
+  }
+ ]
+}
