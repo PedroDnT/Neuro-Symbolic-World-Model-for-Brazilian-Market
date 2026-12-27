@@ -4,7 +4,7 @@
     python -m src.obligations.gold check <file>...         every problem of a reading
     python -m src.obligations.gold compare                 write settled/ and disagreements.json
 
-store/obligations/README.md describes the files. Nothing here calls a model or the network.
+store/obligations/README.md describes the files. --store DIR before the command names another key. Nothing here calls a model or the network.
 Exit code: 0 good, 1 a problem, 2 wrong arguments.
 """
 from __future__ import annotations
@@ -205,6 +205,7 @@ def compare_files(store: Path = STORE) -> list[str]:
 
 def main(arguments: Optional[list[str]] = None) -> int:
     parser = argparse.ArgumentParser(prog="python -m src.obligations.gold", description=__doc__.split("\n")[0])
+    parser.add_argument("--store", type=Path, default=STORE)
     commands = parser.add_subparsers(dest="command", required=True)
     pages = commands.add_parser("pages")
     pages.add_argument("directory", type=Path)
@@ -213,15 +214,15 @@ def main(arguments: Optional[list[str]] = None) -> int:
     commands.add_parser("compare")
     given = parser.parse_args(arguments)
     if given.command == "pages":
-        store_pages(given.directory)
+        store_pages(given.directory, given.store)
         return 0
     problems = []
     if given.command == "compare":
-        problems = compare_files()
+        problems = compare_files(given.store)
     else:
         for path in given.files:
             try:
-                _, checked = check_file(path)
+                _, checked = check_file(path, given.store)
             except (ValidationError, ValueError, KeyError) as error:
                 problems.append(f"{path}: {error}")
                 continue

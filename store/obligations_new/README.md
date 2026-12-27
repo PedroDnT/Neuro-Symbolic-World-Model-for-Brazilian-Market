@@ -19,3 +19,17 @@ A company is replaced by the next one of its group only when:
 What the notes say is never a reason. `replaced.csv` names each replaced company and its reason.
 
 **Limit:** rule 2 can favour companies with a good investor site, above all in the group with the smallest debt.
+
+## The rule of the score
+
+Written before the key and before the first call.
+
+- **Models:** `mistralai/mistral-5-flash` and `meta/muse-ember-1.1`, with the calls of `docs/BENCHMARK_OBLIGATIONS.md` and a cap of US$ 2.
+- **Frozen:** the instructions, the check and the scorer do not change between this commit and the result. An error that the
+  readers find in the check is reported, and it is corrected only after the score.
+- **Key:** 2 independent readings of the whole notes, as in `store/obligations`. The page settles a difference, or the owner does.
+  The key is committed before the first call.
+- **Numbers:** the 3 F1 and their average, as before. The result also gives precision and recall of the facts, for each model and for the
+  facts that both models give, with a 95 % interval from 10,000 random draws of the companies (seed 20261227).
+- **What the result means:** a model is good enough for the next step when each of the 3 numbers is at least 0.800. Facts can be
+  used without a person only where the precision is at least 0.95. The interval says how sure each of these is.
