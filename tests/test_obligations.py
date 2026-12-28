@@ -385,3 +385,12 @@ def test_an_alarm_moves_an_agreed_fact_to_review():
     rows = [row("lease", "100"), row("lease_maturity", "60", "carrying", "relative 0 12")]
     alarms(rows, Decimal(1000))
     assert rows[1]["reason"] == "the periods do not add up to a lease balance" and rows[1]["value"] == "60"
+
+
+def test_the_3rd_reading_scores_accepted_and_right_claims():
+    from src.obligations.third import claim_key, rates
+
+    assert claim_key({"kind": "lease_maturity", "measure": "carrying", "period": "relative 12 None", "value": "5"}) == (
+        "lease_maturity", "carrying", "relative", 12, None, "5")
+    got = rates([(True, True), (True, False), (False, True), (False, False)])
+    assert (got["accepted"], got["accepted_right"], got["precision"], got["recall"]) == (2, 1, "0.500", "0.500")
