@@ -48,3 +48,17 @@ The shock columns show the headroom that is left. The rank correlation between h
 - The shocks move the reported level in the same proportion as the balance sheet. The definitions of the deeds differ.
 - The foreign-currency amounts were read by hand. See `src/evaluation/covenant_inputs.json`. No person checked them.
 - A breach of a covenant is not a default. The deed can allow a waiver.
+
+## Check of the 3 breaks against the definitions (2026-12-27)
+
+The trustee reports give the level and the limit, and no definition. The notes of the companies say more.
+
+| Company | What its notes say | The break in the EBITDA shock |
+| --- | --- | --- |
+| Energisa | Notes pages 73 and 79: net debt / adjusted EBITDA, where adjusted EBITDA is EBITDA plus revenue from late payment charges. Limit 4.0 or 4.25, by issue. | Holds by the numbers of the report. |
+| Neoenergia | Notes page 72: net debt / EBITDA at most 4.0, measured 3.41 (the report says 3.33). Also EBITDA / financial result at least 2.0, measured 2.46. | Holds, on both covenants. |
+| CSN | Notes page 53: a net debt / EBITDA covenant exists. No limit, level or definition. | Not confirmed by a second source. It breaks from a fall of about 22 %. |
+
+- **The store misses 1 covenant.** The trustee report of Neoenergia shows no interest coverage. With the level of the notes, coverage is 1.85 after the EBITDA shock and about 1.74 after the rate shock. The limit is 2.0, so both shocks break it. This is outside the rules fixed above and does not change the table.
+- **The full definitions are in the deeds.** The deeds are not in this repository.
+- The notes of the other 5 companies were not searched for more covenants.
