@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new_2",
+ "id_doc": 158625,
+ "model": "anthropic/claude-haiku-5.5",
+ "verdict": "not_proven",
+ "reason": "The page shows a 17.919 loan from Polo Capital Fundo de Investimento, but it is a loan from a fund and the notes call it a commercial note issue (Notas Comerciais), not a loan from an owner or shareholder outside the group, so the shareholder_loan kind is not shown; also the amount is printed in thousands and the unit is not established as reais from the sentence.",
+ "error": null
+}

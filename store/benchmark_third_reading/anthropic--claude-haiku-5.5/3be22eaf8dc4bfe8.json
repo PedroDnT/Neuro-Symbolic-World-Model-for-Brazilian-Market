@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 155189,
+ "model": "anthropic/claude-haiku-5.5",
+ "verdict": "not_proven",
+ "reason": "The claim asks for a period_total of 220695000 reais with no period, but the page prints 'R$220.695' in thousands (the page heading says 'Em milhares de reais'), so the amount is 220695 thousand, not 220695000 reais; the value copied in reais would be 220695000 only by scaling, and the claim's unit/amount conversion is not shown as printed on the page.",
+ "error": null
+}

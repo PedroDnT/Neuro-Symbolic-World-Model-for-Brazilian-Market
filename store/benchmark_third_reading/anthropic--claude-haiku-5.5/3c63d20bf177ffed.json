@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 154922,
+ "model": "anthropic/claude-haiku-5.5",
+ "verdict": "not_proven",
+ "reason": "The page shows the period 'De 25 a 36 meses' with consolidated carrying amount 6.353 in thousands, but under the relative-period rule a period starts where the previous one ends, so it runs from 24 to 36 months, not 25 to 36.",
+ "error": null
+}

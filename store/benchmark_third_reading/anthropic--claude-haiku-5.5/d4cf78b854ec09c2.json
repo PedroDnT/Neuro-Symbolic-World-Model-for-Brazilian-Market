@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 154922,
+ "model": "anthropic/claude-haiku-5.5",
+ "verdict": "not_proven",
+ "reason": "The page shows the lease undiscounted total 73.916 for 2025 but the claim's amount 2.957 is the above-five-years period, not the full undiscounted schedule; the claim's period (relative 60 to null) matches only that bucket, and the quoted line is the table row whose 'Acima de cinco anos' column is 2.957, which is a valid period amount, yet the claim names it as the measure undiscounted for the 60-null period, which the page does show as a column under undiscounted cash flows.",
+ "error": null
+}

@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new_2",
+ "id_doc": 155317,
+ "model": "anthropic/claude-haiku-5.5",
+ "verdict": "not_proven",
+ "reason": "The page shows the consolidated 2025 amount of R$ 3.480 thousand for related-party debits, but the claim's unit is reais and the page's table is in thousands, and the quoted line is from a capital structure table, not a note on related parties, so the amount in reais (3480000) is not exactly shown with the stated unit; also the kind 'other' requires an explanation of the financing, which this page does not give.",
+ "error": null
+}

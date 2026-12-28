@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new_2",
+ "id_doc": 155796,
+ "model": "anthropic/claude-haiku-5.5",
+ "verdict": "not_proven",
+ "reason": "The page shows 212.129 as the consolidated carrying amount of \"Obrigações por empréstimos e repasses\" at 31 December 2025, but it is a line of a contractual maturity table, and the claimed amount 212129000 is in reais only if the table is in thousands, which the page does not state; the quote also omits the period-specific context of the schedule, so the unit cannot be confirmed from this page alone.",
+ "error": null
+}

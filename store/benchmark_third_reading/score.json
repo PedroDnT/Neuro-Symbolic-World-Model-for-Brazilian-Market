@@ -1,0 +1,56 @@
+{
+ "anthropic--claude-haiku-5.5": {
+  "missing": 0,
+  "all": {
+   "claims": 223,
+   "right": 143,
+   "accepted": 93,
+   "accepted_right": 78,
+   "precision": "0.839",
+   "recall": "0.545"
+  },
+  "obligations_new": {
+   "claims": 158,
+   "right": 99,
+   "accepted": 71,
+   "accepted_right": 61,
+   "precision": "0.859",
+   "recall": "0.616"
+  },
+  "obligations_new_2": {
+   "claims": 65,
+   "right": 44,
+   "accepted": 22,
+   "accepted_right": 17,
+   "precision": "0.773",
+   "recall": "0.386"
+  }
+ },
+ "deepseek--deepseek-v4.1-flash-1214": {
+  "missing": 3,
+  "all": {
+   "claims": 220,
+   "right": 140,
+   "accepted": 97,
+   "accepted_right": 65,
+   "precision": "0.670",
+   "recall": "0.464"
+  },
+  "obligations_new": {
+   "claims": 156,
+   "right": 97,
+   "accepted": 69,
+   "accepted_right": 46,
+   "precision": "0.667",
+   "recall": "0.474"
+  },
+  "obligations_new_2": {
+   "claims": 64,
+   "right": 43,
+   "accepted": 28,
+   "accepted_right": 19,
+   "precision": "0.679",
+   "recall": "0.442"
+  }
+ }
+}

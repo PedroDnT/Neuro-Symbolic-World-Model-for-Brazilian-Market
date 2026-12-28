@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 155691,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "verdict": "not_proven",
+ "reason": "The lease maturity schedule row for 2029 in R$ thousands is 2.800 (98 inflation, 2.898 total) — this is only part of the period; the claim quotes 2.898 as amount for 2029, but 2.898 is the discounted present-value-like total with projected inflation, not the undiscounted 2029 payment of 2.800, and the page is not a clean match.",
+ "error": null
+}

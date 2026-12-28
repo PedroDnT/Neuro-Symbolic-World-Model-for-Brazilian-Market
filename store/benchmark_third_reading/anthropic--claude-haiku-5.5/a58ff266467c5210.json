@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 154999,
+ "model": "anthropic/claude-haiku-5.5",
+ "verdict": "not_proven",
+ "reason": "The page shows 160.899 as Empréstimos, financiamentos e debêntures in the related-party table, which is a loan_note item of the related-party transactions, not a shareholder loan balance; the claimed shareholder_loan kind is not shown at the reference date.",
+ "error": null
+}

@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 155321,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "verdict": "not_proven",
+ "reason": "The page only shows \"Total de títulos a pagar\" as an aggregate in a net-debt table without saying it is a business-acquisition payable; the consolidated 2025 column prints 25.986, but the kind acquisition_payable is not established on this page.",
+ "error": null
+}

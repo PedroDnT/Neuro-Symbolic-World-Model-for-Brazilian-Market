@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 155321,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "verdict": "not_proven",
+ "reason": "The quote 'Até 2 anos 33.573 36.374' is the parent-company column, not the consolidated amount, and the consolidado figure 36.374 is the total lease liability balance whose maturity table only covers the non-current part (sums to 110.901, matching 'Não circulante'), so it is a part of the balance and the period label 'Até 2 anos' cannot be confirmed as a carrying amount of the total lease liability at the reference date.",
+ "error": null
+}

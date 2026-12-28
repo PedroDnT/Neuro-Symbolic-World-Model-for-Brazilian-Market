@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 155189,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "verdict": "not_proven",
+ "reason": "The lease maturity table's column for 2–3 years shows 8,499 (in thousands), and the page states amounts are in thousands of reais, while the claim asks for 8,499,000 reais; also the schedule is undiscounted but the quoted value is the third column 'Entre dois e três anos', matching the period — the unit mismatch makes the amount not as stated.",
+ "error": null
+}

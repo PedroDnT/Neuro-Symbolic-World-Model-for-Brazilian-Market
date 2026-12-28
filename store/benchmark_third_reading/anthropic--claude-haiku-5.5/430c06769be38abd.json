@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 154722,
+ "model": "anthropic/claude-haiku-5.5",
+ "verdict": "proven",
+ "reason": "Page 25 balance sheet of the held-for-sale group shows Arrendamentos with consolidated 2025 amount 689 in the CIRCULANTE liabilities at 31/12/2025, which is the lease balance in reais thousand, though the page's table heading suggests 689 is in thousands and the unit is stated as thousand elsewhere, so the amount is the consolidated balance of the held-for-sale group rather than the full company.",
+ "error": null
+}

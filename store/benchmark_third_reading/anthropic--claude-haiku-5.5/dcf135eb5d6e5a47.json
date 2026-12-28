@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 155189,
+ "model": "anthropic/claude-haiku-5.5",
+ "verdict": "not_proven",
+ "reason": "The page shows the R$257.900 cession of 1 December 2025 as a sentence in thousands of reais, not in reais, so the amount 257900000 in reais is printed as 257.900 thousand; the quote 'O valor da cessão foi de R$257.900.' is not exact in the page text (it is split over lines), and the page also does not state a period_total as the claim specifies with period none, so the claim cannot be confirmed as exactly stated.",
+ "error": null
+}

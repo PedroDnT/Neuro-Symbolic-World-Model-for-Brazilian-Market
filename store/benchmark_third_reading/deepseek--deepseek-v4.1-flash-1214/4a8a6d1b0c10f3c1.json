@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 149619,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "verdict": "not_proven",
+ "reason": "The quoted line 'de 1 º/04/2026 a 31 /03/2027 17.626 32.989 18.083 33.971' belongs to the 'parcerias agrícolas a pagar' schedule, not to lease liabilities (the lease table is the one above, whose 18.083 falls in the 2027/2026 column for a different commitment), so the amount is not shown to be the carrying lease maturity for 2026/2027.",
+ "error": null
+}

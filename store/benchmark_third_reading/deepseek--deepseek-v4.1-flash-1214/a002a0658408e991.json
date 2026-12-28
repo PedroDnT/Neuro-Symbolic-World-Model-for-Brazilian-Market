@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 154922,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "verdict": "not_proven",
+ "reason": "The table line shows 55.094 in the column 'Entre dois e cinco anos' as contractual cash flow, and the claimed 55094000 corresponds to 55.094 million placed in the 24-60 month period rather than the claimed 12-24 month period; the printed 12-24 month column is 'Entre um e dois anos' whose amount is 73.916, so the claimed amount is not the 12-24 month period.",
+ "error": null
+}

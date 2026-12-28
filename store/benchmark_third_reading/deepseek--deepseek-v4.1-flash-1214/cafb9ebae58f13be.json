@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 155843,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "verdict": "proven",
+ "reason": "The page states that R$ 83.632 of the short-term debt will be settled through delivery of Company shares, which is a share-settled obligation as share_financing at the reference date (amount 83.632 thousand, in reais as 83632000? Wait need exact string; amount printed as 83.632 in thousands, unit thousand). The claim amount is 83632000 in reais, matching the printed 83.632 thousand.",
+ "error": null
+}

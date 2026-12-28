@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 147180,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "verdict": "not_proven",
+ "reason": "The claim gives the Galofer S.A. guarantee (2,742) as third_party_guarantee, but the page lists Galofer among 'Empresas relacionadas' (related parties) and prints the total guarantees of 12.711, so the amount is a part of the guarantee total, not the balance of the third-party guarantees.",
+ "error": null
+}
