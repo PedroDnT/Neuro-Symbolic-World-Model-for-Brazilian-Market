@@ -2,6 +2,8 @@
 
 [Repository overview](../README.md) · [Project plan](../plan.md) · [Glossary](../GLOSSARY.md) · [Domain definitions](../CONTEXT.md)
 
+**To see the whole study in one page, read the [study summary](STUDY_SUMMARY.md).**
+
 ## Credit receivables funds
 
 | Question | Read or run |

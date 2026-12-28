@@ -4,6 +4,7 @@ This repository connects Brazilian funds, companies, financial instruments and t
 
 | Start here | What you can do |
 | --- | --- |
+| [Study summary](docs/STUDY_SUMMARY.md) | Read what we did, what passed, what failed and what was not done. |
 | [FIDC results](docs/FIDC_RESEARCH.md) · [Offline dashboard](research/fidc/index.html) | Compare three models and inspect how many events each monthly review queue captured. Download the raw HTML and open it locally. |
 | [Research code](research/fidc/README.md) · [Synthetic lab](research/fidc/synthetic/README.md) | Check the published aggregates, replay the models with the frozen inputs or explore simulated shocks. |
 | [Source map](store/sources/README.md) · [Linked evidence](src/linked/) | Find a filing, its identifiers and the evidence for a relationship. The Portuguese catalog covers 137 sources and prioritizes 62. |
