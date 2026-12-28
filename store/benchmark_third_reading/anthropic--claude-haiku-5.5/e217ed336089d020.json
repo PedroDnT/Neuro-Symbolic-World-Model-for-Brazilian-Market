@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 155189,
+ "model": "anthropic/claude-haiku-5.5",
+ "verdict": "not_proven",
+ "reason": "The page prints 44.246 only in the column 'Contraprestação (com inflação futura)', which includes future inflation; the schedule amount for 'Acima 6 anos' is 43.196 (sem inflação futura), which is the one that adds up to the recorded liability of 88.976, so the claimed amount does not match.",
+ "error": null
+}

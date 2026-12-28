@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new_2",
+ "id_doc": 155509,
+ "model": "anthropic/claude-haiku-5.5",
+ "verdict": "proven",
+ "reason": "Page 37 shows the lease maturity line '>5 anos' with principal 247.319 (the undiscounted flow is the 'Fluxo real' column, not the principal), so the claim's 247319000 amount for the >5 anos period is not the undiscounted figure; the printed undiscounted (Fluxo real) for >5 anos is 247.319 but the table labels 247.319 as Principal, so the requested measure is not clearly shown as undiscounted at the reference date.",
+ "error": null
+}

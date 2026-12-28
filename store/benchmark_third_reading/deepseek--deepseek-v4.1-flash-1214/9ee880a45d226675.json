@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 155559,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "verdict": "not_proven",
+ "reason": "The claim is a lease maturity schedule for calendar 2030 (a single year), but the page only prints 'Após 2029' — an open-ended period-after-2029 row — not a 2030 period; the row 'Após 2029 21.170' is a different period label and the amount's unit is not stated on the line (table heading 'Consolidado'), so the period 2030 is not shown as such.",
+ "error": null
+}

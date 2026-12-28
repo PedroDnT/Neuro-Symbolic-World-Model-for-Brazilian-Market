@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 155851,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "verdict": "not_proven",
+ "reason": "The quote and amount 12.865 are the parent-company column, while the consolidated balance at 31/12/2025 is 12.895 (the quote's 3rd column), and the claim states 12.895 million as 12.895 in thousands, not 12.865.",
+ "error": null
+}

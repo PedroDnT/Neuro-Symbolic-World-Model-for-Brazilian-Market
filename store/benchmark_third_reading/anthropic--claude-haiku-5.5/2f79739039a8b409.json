@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 155189,
+ "model": "anthropic/claude-haiku-5.5",
+ "verdict": "not_proven",
+ "reason": "The page shows the 283,000 thousand cession of 27 May 2025 as an operation of the year, but the claim's quote reads 'R$283.000' with no unit and the page heading states amounts in thousands, so the claimed amount of 283000000 reais matches only after scaling; the period_total for receivables_sold is therefore tied to a sentence whose unit is thousand, not reais as the claim states, and the claim's period field 'none' does not match a period-of-the-year measure.",
+ "error": null
+}

@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 155266,
+ "model": "anthropic/claude-haiku-5.5",
+ "verdict": "proven",
+ "reason": "On page 46, the consolidated row 'Obrigações com arrendamento financeiro' at 31 de dezembro de 2025 prints 372.348 under 'Entre dois e cinco anos' (the third column, after 'Entre um e dois anos'), which is relative 24 to 60 months; the table is in thousands of reais, so 372348000 reais matches, and the table's payment schedule including interest-bearing loans supports undiscounted.",
+ "error": null
+}

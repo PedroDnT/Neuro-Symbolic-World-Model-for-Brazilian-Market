@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 155189,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "verdict": "not_proven",
+ "reason": "The claim asks for the undiscounted relative 72-to-null-month maturity amount, and the quoted 'Acima 6 anos 43.196 44.246 1.050' confuses the three columns of the inflation table: the undiscounted contract payment is 43.196 (not 44.246 which includes future inflation), and the period is labeled calendar 'Acima 6 anos' not relative 72 months.",
+ "error": null
+}

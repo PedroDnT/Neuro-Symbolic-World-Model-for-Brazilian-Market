@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new_2",
+ "id_doc": 155566,
+ "model": "anthropic/claude-haiku-5.5",
+ "verdict": "not_proven",
+ "reason": "The quoted line 'Total circulante 3.819 - 5.874 - 9.693' is the current part of the lease liability, but the page gives no schedule of maturity periods and the claim needs a lease_maturities item with carrying basis; the 9.693 is a current-part total, not a period row of the schedule, so the page does not establish the claimed maturity period amount as a schedule entry.",
+ "error": null
+}

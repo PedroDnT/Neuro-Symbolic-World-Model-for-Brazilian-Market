@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 155189,
+ "model": "anthropic/claude-haiku-5.5",
+ "verdict": "not_proven",
+ "reason": "The page prints the line 'mar/25 878772293918 Financiamento à Produção Arapua' with 7.581 (thousand reais) as one part of a table whose printed total is 1.186.554, so this line is a part of the guarantee balance, not the balance itself, and the page does not show it as a separate balance item.",
+ "error": null
+}

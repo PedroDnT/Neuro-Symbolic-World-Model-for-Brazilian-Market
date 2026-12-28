@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 155189,
+ "model": "anthropic/claude-haiku-5.5",
+ "verdict": "not_proven",
+ "reason": "The page lists the Morelia financing guarantee at 41.573 in a table of guarantees, but the table's amounts are the 'Montante envolvido' of the financing, not a guarantee balance at 31/12/2025 in thousands clearly stated as the guarantee amount, and the page prints a total of 1.186.554 for the whole list, so the item is only a part of a printed total, which the rules do not allow as the balance.",
+ "error": null
+}

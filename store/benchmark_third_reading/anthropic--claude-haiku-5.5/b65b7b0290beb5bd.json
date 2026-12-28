@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 159790,
+ "model": "anthropic/claude-haiku-5.5",
+ "verdict": "not_proven",
+ "reason": "The page confirms R$ 4.456 thousand of guarantees held at 31/12/2025 for labour claims, which is 4456000 reais in the page's stated unit, but it does not say that a bank or insurer gave them, so the bank_guarantee kind is not shown.",
+ "error": null
+}

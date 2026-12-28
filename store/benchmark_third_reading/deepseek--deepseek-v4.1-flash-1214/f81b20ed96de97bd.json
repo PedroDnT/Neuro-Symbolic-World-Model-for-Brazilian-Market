@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 154922,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "verdict": "not_proven",
+ "reason": "The table is the 2025 consolidated maturity schedule, but its columns are \"Entre dois e cinco anos\" with the 2025 figure 15.865 thousand, not the claimed 15,865,000 reais — the claim's amount is off by a factor of 1000 (unit is thousand, so the amount should be \"15.865\").",
+ "error": null
+}

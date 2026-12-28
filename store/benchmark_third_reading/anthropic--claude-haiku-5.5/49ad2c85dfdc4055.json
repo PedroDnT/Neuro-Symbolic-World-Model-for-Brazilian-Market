@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new_2",
+ "id_doc": 155548,
+ "model": "anthropic/claude-haiku-5.5",
+ "verdict": "not_proven",
+ "reason": "The page shows the lease line with 1.729 in the 'Acima de cinco anos' column of an undiscounted table, but it never prints the unit (thousand, million or reais), so the amount cannot be shown to be R$ 1.729.000 rather than R$ 1,729 in some other unit.",
+ "error": null
+}

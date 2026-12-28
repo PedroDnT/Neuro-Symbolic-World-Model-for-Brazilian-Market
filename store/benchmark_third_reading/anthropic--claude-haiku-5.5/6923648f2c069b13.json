@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 155790,
+ "model": "anthropic/claude-haiku-5.5",
+ "verdict": "not_proven",
+ "reason": "The page shows R$ 349.750 mil of debentures settled by transferring 60,30% of LAMSA's shares, but that is a debt inside the debentures (loan note) settled with a subsidiary's shares, not a share financing outside the loan note as the share_financing kind requires.",
+ "error": null
+}

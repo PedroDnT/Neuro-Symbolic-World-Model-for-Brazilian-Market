@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new_2",
+ "id_doc": 155509,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "verdict": "not_proven",
+ "reason": "The quote's line '>5 anos' is labeled 'Fluxo inflacionado' with amount 161.564, not 247.319; the requested amount 247.319 belongs to 'Principal' on that line, and the period requested (48 to None) does not match the >5 years heading.",
+ "error": null
+}

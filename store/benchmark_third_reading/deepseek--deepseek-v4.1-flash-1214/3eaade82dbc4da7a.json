@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 155466,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "verdict": "not_proven",
+ "reason": "The quote's 34.281 is the 1-to-5-year column, which the rules map to relative 12–60 months only after the prior period's boundary; the page prints 'Até 1 ano' as 0–12, so the 1 a 5 anos bucket is 12–60, but the amount is 34,281 thousand not 34,281,000 reais, and the printed quote is the 1 a 5 anos undiscounted amount, so unit mismatch.",
+ "error": null
+}

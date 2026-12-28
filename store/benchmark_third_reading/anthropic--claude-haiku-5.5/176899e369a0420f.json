@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new_2",
+ "id_doc": 155923,
+ "model": "anthropic/claude-haiku-5.5",
+ "verdict": "not_proven",
+ "reason": "The page shows consolidated suppliers under judicial recovery (Fornecedores concursais) of 1.529.024 thousand reais at 31/12/2025, but these are ordinary trade payables, not an 'other' financing where someone gave money or a creditor gave more time as the kind requires; the extraction rules treat ordinary supplier balances as excluded from other.",
+ "error": null
+}

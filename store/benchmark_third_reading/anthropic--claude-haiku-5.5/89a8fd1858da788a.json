@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new_2",
+ "id_doc": 155923,
+ "model": "anthropic/claude-haiku-5.5",
+ "verdict": "not_proven",
+ "reason": "The page shows the consolidated 'A vencer nos próximos 12 meses' line as (42.810) at 31/12/2025, but that row is the current-part total of the lease liability in a carrying-style breakdown (the table sums to the recorded liability), not an undiscounted schedule of future payments, and the claim's amount 42810000 in reais is a scaled value of the printed 42.810 thousand, so the amount, unit and basis do not match what the page supports.",
+ "error": null
+}

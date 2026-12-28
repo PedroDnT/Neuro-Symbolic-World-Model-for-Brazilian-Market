@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new_2",
+ "id_doc": 158625,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "verdict": "not_proven",
+ "reason": "The quote shown is from the right-of-use asset movement table (Controladora/Consolidado ending 482.409), not the lease liability; the requested carrying 0-12 amount 123.853 appears as the liability's 'Circulante' row in the consolidated 2025 column, but the quoted line \"Em 31 de Dezembro de 2025 123.853 438.228 562.081\" is the closing balance of the lease movement table, and the claim's quote does not establish this as the carrying 0-12 lease maturity, since the maturity schedule printed is undiscounted (Valores não descontados) and excludes the current portion.",
+ "error": null
+}

@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 155266,
+ "model": "anthropic/claude-haiku-5.5",
+ "verdict": "not_proven",
+ "reason": "The page shows a receivables sale transaction with gross portfolio of 642.857 and a term of 4 years and 4 months, but the page does not print a period_total sentence for the operations of the period, and the 642.857 figure is the gross portfolio ('Valor bruto da carteira') rather than a stated volume of the period's operations; the period is also not specified in the claim.",
+ "error": null
+}

@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new_2",
+ "id_doc": 155796,
+ "model": "anthropic/claude-haiku-5.5",
+ "verdict": "not_proven",
+ "reason": "The page prints the amount as \"R$ 118.807\" with no unit stated in the sentence or the page heading, so the scale to reais (118807000) cannot be confirmed from the page and would rest on assuming thousands.",
+ "error": null
+}

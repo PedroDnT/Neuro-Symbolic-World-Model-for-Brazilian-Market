@@ -1,0 +1,8 @@
+{
+ "store": "obligations_new",
+ "id_doc": 154722,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "verdict": "not_proven",
+ "reason": "The 2030 row prints 27.872 for 2025 consolidated and 4.182 for 2024; the quote's number 27.872 is the 2025 consolidated column, but the claim advances a carrying amount where the row is the non-current maturity schedule, and the value 27.872 appears in the 'Consolidado 2025' column while the requested 2030 column value is 4.182 — so the amount 27,872,000 does not match the 2030 consolidated column shown (4.182).",
+ "error": null
+}
