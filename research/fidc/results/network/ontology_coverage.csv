@@ -1,0 +1,47 @@
+subject,relation,object,tipo,estado,registros,conectados_treino,conectados_teste,nota
+administrator,manages,fund,Neuro,rede,13878,5035.0,4214.0,Administradora declarada na edição histórica do informe.
+auditor,audits,certificate,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+auditor,audits,company,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+auditor,audits,fund,Neuro,sem pares no treino,47,0.0,0.0,Auditor nomeado no regulamento válido. Não havia pares no treino para estimar uma mensagem.
+certificate,guaranteed_by,company,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+certificate,guaranteed_by,guarantee,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+certificate,has_covenant,covenant,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+certificate,has_rating,rating,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+company,controls,company,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+company,controls,issuer,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+company,guaranteed_by,company,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+company,has_covenant,covenant,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+company,holds,fund,Neuro,sem vínculo,0,,,Sem vínculo datado com a coorte no treino.
+company,holds,share,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+company,issued,debenture,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+company,issued,document,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+company,issued,share,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+company,sued_in,lawsuit,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+debenture,guaranteed_by,company,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+debenture,guaranteed_by,issuer,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+debenture,has_covenant,covenant,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+debenture,has_rating,rating,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+document,restates,document,Neuro,local,1849,,,"Par inferido por fundo, competência e versões consecutivas, com entrega crescente."
+fund,has_covenant,covenant,Neuro,local,2735,,,Último piso verificável e margem do próprio fundo.
+fund,has_rating,rating,Neuro,local,259,,,"Nota de cota ou grupo de séries, limitada ao relatório elegível."
+fund,holds,certificate,Neuro,sem vínculo,0,,,Sem vínculo datado com a coorte no treino.
+fund,holds,debenture,Neuro,retrospectivo,12,,,Informes de carteira somente depois do treino. Não entram nos escores.
+fund,holds,fund,Neuro,retrospectivo,61,,,Informes de carteira somente depois do treino. Não entram nos escores.
+fund,holds,share,Neuro,retrospectivo,61,,,Informes de carteira somente depois do treino. Não entram nos escores.
+fund,issued,document,Neuro,local,31542,,,Protocolos e versões de informes. A relação indica vínculo de divulgação no FNET.
+fund,issued,share,Neuro,local,59827,,,"Saldos por tipo de cota no informe, sem presumir continuidade de uma série sem ISIN."
+fund,sued_in,lawsuit,Neuro,sem vínculo,0,,,O mapa cita outra categoria de fundo. Não houve processo ligado a este FIDC com data de conhecimento.
+fund_manager,holds,share,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+fund_manager,manages,fund,Neuro,rede,2291,465.0,453.0,Gestor explicitamente identificado no regulamento válido.
+issuer,has_rating,rating,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+issuer,issued,certificate,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+issuer,issued,debenture,Neuro,retrospectivo,12,,,Cadastro de títulos verificado depois do último corte.
+issuer,issued,document,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+person_role,holds,share,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+person_role,manages,company,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+rating_agency,issued,rating,Neuro,rede,259,75.0,94.0,Agência identificada no relatório da cota.
+trustee,represents_holders_of,certificate,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+trustee,represents_holders_of,debenture,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+trustee,represents_holders_of,document,Neuro,sem vínculo,0,,,Falta caminho histórico verificado até um FIDC da coorte. O papel da empresa ou do título não se transfere ao fundo.
+custodian,custodies,fund,Extensão,rede,1421,522.0,453.0,Custodiante nomeado no regulamento válido. Extensão do mapa.
+fund,receivables_from,originator,Extensão,rede,7951,508.0,402.0,Cedente PJ e peso no informe. Extensão do estudo anterior.

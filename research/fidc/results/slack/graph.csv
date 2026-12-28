@@ -1,0 +1,13 @@
+stage,role,n,with_role,entities,connected,funds,directed_pairs
+train,cedente,5199,1997,296,508,52,5630
+test,cedente,4349,1539,294,402,39,2456
+train,administrator,5199,5191,32,5035,224,201135
+test,administrator,4349,4349,30,4214,171,143486
+train,manager,5199,804,30,441,30,1557
+test,manager,4349,842,35,443,34,1788
+train,custodian,5199,549,7,505,37,5186
+test,custodian,4349,463,7,441,37,2225
+train,auditor,5199,27,2,0,0,0
+test,auditor,4349,8,1,0,0,0
+train,agency,5199,88,2,75,27,136
+test,agency,4349,106,3,94,29,189

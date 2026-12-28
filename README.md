@@ -1,69 +1,56 @@
-# Brazilian Macro-Corporate Contagion Engine
+# Brazilian market research with public filings
 
-**Status: frozen.** This project asked if public filings can show which Brazilian listed companies a dollar shock will hurt, and if the damage spreads between companies. 5 pre-registered tests failed, so nothing here predicts FX losses or credit events.
+This repository connects Brazilian funds, companies, financial instruments and the documents behind each observation. It includes a linked evidence store, a study of delinquency in credit receivables funds (FIDCs) and a completed study of corporate exposure to currency shocks.
 
-Read the 1-page summary first: [`docs/CASE_STUDY.md`](docs/CASE_STUDY.md).
+| Start here | What you can do |
+| --- | --- |
+| [FIDC results](docs/FIDC_RESEARCH.md) · [Offline dashboard](research/fidc/index.html) | Compare three models and inspect how many events each monthly review queue captured. Download the raw HTML and open it locally. |
+| [Research code](research/fidc/README.md) · [Synthetic lab](research/fidc/synthetic/README.md) | Check the published aggregates, replay the models with the frozen inputs or explore simulated shocks. |
+| [Source map](store/sources/README.md) · [Linked evidence](src/linked/) | Find a filing, its identifiers and the evidence for a relationship. The Portuguese catalog covers 137 sources and prioritizes 62. |
+| [FX case study](docs/CASE_STUDY.md) · [Stress-test notebook](notebooks/stress_test_demo.ipynb) | Review four failed tests and the leverage screen that remains useful. |
+| [Documentation index](docs/README.md) · [Project plan](plan.md) | Navigate the research, extraction benchmarks and proposed work. |
 
-## Active work
+## Do links between funds improve credit screening?
 
-The contagion project is frozen. The work now is on market data that nobody reads:
+The [original study](docs/FIDC_CONTAGION.md) found **0.610 Gini using a fund's own data and 0.609 with network features**, across 51,827 test observations. Shared originators failed the registered test for improvement.
 
-- [`store/sources/README.md`](store/sources/README.md) (in Portuguese): a map of 137 sources, with 62 that are worth reading and the order to do it.
-- [`docs/SILO_TRUSTEE_REPORTS.md`](docs/SILO_TRUSTEE_REPORTS.md): the plan to load the reports of the trustees in SILO-BZ. It is a proposal.
-- [`docs/PLAN_OBLIGATIONS_SCALE.md`](docs/PLAN_OBLIGATIONS_SCALE.md): the plan and the price to read what 272 more companies owe outside the loan note. It is a proposal.
-- [`src/linked/`](src/linked/): a store that links companies, instruments, documents and facts, each fact with its evidence.
-- [`plan.md`](plan.md): the plan and its state.
+The follow-up studies use a separate cohort with dated filings. Each month the models rank eligible funds for review before outcomes are known. Across 27 months there were 446 slots and 998 observed events. Adding the distance to a fund's minimum subordination requirement changed the number of events captured as follows.
 
-## What is useful here
+| Model | Without the margin | With the margin | Change |
+| --- | ---: | ---: | ---: |
+| Tabular | 233 | 227 | −6 |
+| Tabular with graph features | 220 | 219 | −1 |
+| Learned relational correction | 205 | 200 | −5 |
 
-1. **Audited debt data** (`data/debt_profile.csv`): floating-rate, IPCA-linked and unswapped foreign-currency debt in reais for about 100 non-financial B3 companies. An LLM read the debt notes. Each line has a verbatim quote, and the totals are checked against the filed figures.
-2. **Dollar pass-through** (`src/evaluation/pass_through.py`): about 0.67 of a dollar move on FX loans shows in the financial result in the same quarter. This result is fragile.
-3. **Contagion bound** (`src/evaluation/contagion_bound.py`): in the worst case, known links between companies add 25 % to 53 % to the direct loss of a dollar shock. 1 link (Petrobras against Braskem) decides most of it.
-4. **Stress-test screen** (`src/simulator/stress_test.py`): give a shock and get a ranked table with an audit trail for each number. Use it as a leverage screen, not as an FX-risk measure.
+All three paired intervals for the change include zero. The [methods and results](docs/FIDC_RESEARCH.md) explain the smaller sample, the time split and a separate ten-feature control. The [interactive simulation](research/fidc/synthetic/) uses generated funds and explicit assumptions about transmission.
 
-## The tests
+## Reading the filings
 
-Each pass rule was committed before the outcome was computed.
+The [obligations pilot](store/obligations_all/README.md) compared two readings of 30 companies' filings. The models agreed on 233 facts, left 158 for review and refused 89. Agreement alone does not verify a fact. The [larger extraction plan](docs/PLAN_OBLIGATIONS_SCALE.md) and [trustee report proposal](docs/SILO_TRUSTEE_REPORTS.md) describe work beyond this pilot.
 
-| Test | Result |
-|---|---|
-| Signed FX layer against simple baselines (9 dollar-shock quarters) | Failed: 2 wins of 9 |
-| Hedge gap from the debt notes | Failed: the findings came from the method, not from hedges |
-| Stated FX sensitivity against 2025 results | Failed: 1 Oi quarter decides the result |
-| Stated FX sensitivity against credit events after the 2015 and 2020 shocks | Failed: p 0.27 |
-| FIDC funds: does stress at shared originators predict delinquency? | Failed: no lift over the fund's own history |
+## Corporate stress tests
 
-## Quick start
+The FX research stopped in December 2026 after four registered tests failed. The signed model won in two of nine shock quarters. The extraction method explained the apparent hedge gap, one Oi quarter drove the sensitivity result, and the credit-event test gave p = 0.27. See the [test rules](docs/IMPROVEMENTS.md) and [credit-event study](docs/DEEP_STUDY.md).
+
+The pipeline builds `data/debt_profile.csv` for about 100 non-financial B3 companies with quotations and reconciled totals. The [pass-through estimate](src/evaluation/pass_through.py) of about 0.67 is fragile. One link between Petrobras and Braskem drives much of the [25% to 53% upper bound on additional losses](src/evaluation/contagion_bound.py). Use the [stress test](src/simulator/stress_test.py) to examine leverage. Its predictive accuracy for FX losses remains unproven.
+
+## Run locally
+
+The FIDC dashboard opens directly in a browser. Its [build and replay instructions](research/fidc/README.md) use a separate environment. For the original corporate project, start at the repository root.
 
 ```bash
-python3.12 -m venv .venv && .venv/bin/pip install -r requirements.txt
-.venv/bin/pytest -q                                      # offline tests
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m pytest -q
+```
 
-# Public data (about 15 minutes, about 600 MB)
+The original public data download takes about 600 MB. It uses CVM filings and registers, BCB series and B3 quotations. Follow the [full run order](docs/DETAILS.md) before running the simulator. LLM extraction requires `OPENAI_API_KEY` and incurs charges.
+
+```bash
 .venv/bin/python -m src.data_ingestion.fetch_macro
 .venv/bin/python -m src.data_ingestion.fetch_cvm
 .venv/bin/python -m src.data_ingestion.universe
 .venv/bin/python -m src.data_ingestion.fetch_fre
-
-# Stress test (needs the steps in docs/DETAILS.md first)
+# After the extraction and preparation steps in docs/DETAILS.md
 .venv/bin/python -m src.simulator.stress_test --selic 3.0 --ptax-pct 15
 ```
-
-The LLM extraction needs `OPENAI_API_KEY` and costs money. The full run order is in [`docs/DETAILS.md`](docs/DETAILS.md).
-
-## Where to read more
-
-| File | What it holds |
-|---|---|
-| `docs/CASE_STUDY.md` | 1-page summary and lessons |
-| `docs/DETAILS.md` | How the engine works, results, test findings, limits |
-| `docs/IMPROVEMENTS.md` | The FX tests, their rules and reviews |
-| `docs/DEEP_STUDY.md` | The credit-event test |
-| `docs/FIDC_CONTAGION.md` | The FIDC fund test |
-| `docs/GOLD_DATA.md` | Index of the human-reviewed data (the benchmark gold set) |
-| `docs/EXTRACTION_HANDOFF.md` | How the extraction works, for reuse elsewhere |
-| `notebooks/stress_test_demo.ipynb` | Demo |
-
-## Data sources
-
-All public: CVM open data (DFP, ITR, FRE, FCA, FIDC monthly reports and the company register), the BCB time series system, and the B3 quotation history.
