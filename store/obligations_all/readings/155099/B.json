@@ -1,0 +1,129 @@
+{
+ "reader": "B",
+ "id_doc": 155099,
+ "notes": [
+  "Page 4-5: escrow of R$5.500 (kept part of the TBO price, seller can redeem from 31/07/2027) left out because page 4 prints it as 'Valor pago retido' (already paid into escrow); only 'Valor a pagar 200' is taken.",
+  "Page 11 and 72: the put option of the non-controlling holder of EAP II is matched to the liability 'Opções de compra de ações outorgadas' 11.817 (movement table); page 61 prints 'Opções de compra outorgadas' 3.372 at fair value, which may be a different or a narrower option.",
+  "Page 60: AFAC of 1.991 from non-controlling partners (Gentermo 169, Perfin 1.822) is given as 'other'; it is a capital advance, so the kind fits badly.",
+  "No lease maturity schedule is printed in the text; no guarantee for debt outside the group is printed."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 4,
+   "quote": "Valor a pagar 200",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Valor a pagar",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "200"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 63,
+   "quote": "Passivo de arrendamento 24.084 24.084 46.555 46.555 Custo amortizado -",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "24.084"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 72,
+   "quote": "Opções de compra de ações outorgadas 11.274 - - - 543 11.817",
+   "source": "table",
+   "kind": "share_repurchase",
+   "name_as_written": "Opções de compra de ações outorgadas",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "11.817"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 60,
+   "quote": "Adiantamento para futuro aumento de capital - - 1.991 1.991",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Adiantamento para futuro aumento de capital",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.991"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": []
+}

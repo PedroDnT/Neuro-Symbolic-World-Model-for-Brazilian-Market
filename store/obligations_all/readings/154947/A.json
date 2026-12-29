@@ -1,0 +1,436 @@
+{
+ "reader": "A",
+ "id_doc": 154947,
+ "notes": [
+  "p44 and p61: two undiscounted lease schedules are printed with different totals (235.615 and 325.630); only the 1 a 5 anos cell of the second passes the check.",
+  "p44: the current portion 13.745 is given as a 0-12 month carrying row beside the undiscounted non-current schedule.",
+  "p61: the consolidated liquidity table also prints lease cash flows of 1.743 (Menos de 1 mês), 3.198 (1 a 3 meses), 12.954 (3 meses a 1 ano) and 258.359 (Mais de 5 anos), total 325.630; the check refuses these column labels (broken headings), so they are left out.",
+  "p45: the commitments table (10.858, 45.027, 238.192) is for low-value, short-term and variable leases that are not in the liability, so it is not given.",
+  "p47: the contraprestação contingente (362.465, UHE Colíder) is recorded as another provision and is taken as an acquisition payable of the asset swap (p3).",
+  "p67: the guarantees to jointly controlled companies are printed per debt with no total; the amount is the guaranteed debt balance, and 263.226 covers the Matrinchã debentures.",
+  "p67: the carta fiança of R$ 716 is given by the parent Copel for energy contracts, not by a bank, so it is not given.",
+  "p33: the Banco do Nordeste fiança bancária prints only loan balances, so amounts are empty.",
+  "p68: Garantia Judicial 683.415 is taken as a seguro garantia in favour of the group (insured amount).",
+  "p45: the advance of 22.500 for a sale of assets is not a financing, so it is not given."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 44,
+   "quote": "Em 31.12.2025 85.268 135.736",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "135.736"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 47,
+   "quote": "Contraprestação contingente (NE nº \n25.3) — 686 — — (21.336) — — — 383.115 362.465",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Contraprestação contingente",
+   "counterparty": "Eletrobras",
+   "measure": "balance",
+   "amounts": [
+    "362.465"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 67,
+   "quote": "Caiuá Transmissora Financiamento BNDES 16.455 49,0",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Financiamento BNDES",
+   "counterparty": "Caiuá Transmissora",
+   "measure": "balance",
+   "amounts": [
+    "16.455"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 67,
+   "quote": "Debêntures 71.767",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Debêntures",
+   "counterparty": "Cantareira Transmissora",
+   "measure": "balance",
+   "amounts": [
+    "71.767"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 67,
+   "quote": "Financiamento 299.058",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Financiamento",
+   "counterparty": "Cantareira Transmissora",
+   "measure": "balance",
+   "amounts": [
+    "299.058"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 67,
+   "quote": "Financiamento BNDES 210.093",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Financiamento BNDES",
+   "counterparty": "Guaraciaba Transmissora",
+   "measure": "balance",
+   "amounts": [
+    "210.093"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 67,
+   "quote": "Debêntures 91.024",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Debêntures",
+   "counterparty": "Guaraciaba Transmissora",
+   "measure": "balance",
+   "amounts": [
+    "91.024"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 67,
+   "quote": "Financiamento BNDES 172.732",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Financiamento BNDES",
+   "counterparty": "Matrinchã Transmissora",
+   "measure": "balance",
+   "amounts": [
+    "172.732"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 67,
+   "quote": "Debêntures (2ª) 49,0\n 263.226\nDebêntures (3ª)",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Debêntures (3ª)",
+   "counterparty": "Matrinchã Transmissora",
+   "measure": "balance",
+   "amounts": [
+    "263.226"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 67,
+   "quote": "IMTE Transmissora Financiamento 23.146 49,0",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Financiamento",
+   "counterparty": "IMTE Transmissora",
+   "measure": "balance",
+   "amounts": [
+    "23.146"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 67,
+   "quote": "Financiamento 289.101",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Financiamento",
+   "counterparty": "Paranaíba Transmissora",
+   "measure": "balance",
+   "amounts": [
+    "289.101"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 67,
+   "quote": "Debêntures 36.067",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Debêntures",
+   "counterparty": "Paranaíba Transmissora",
+   "measure": "balance",
+   "amounts": [
+    "36.067"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 68,
+   "quote": "Garantia Judicial 10.08.2026 683.415",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Garantia Judicial",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "683.415"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 33,
+   "quote": "Banco do Nordeste do Brasil Fiança bancária, com contraprestação fidejussória da Copel GET.",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Fiança bancária",
+   "counterparty": "Banco do Nordeste do Brasil",
+   "measure": "balance",
+   "amounts": [],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 44,
+   "quote": "Circulante 12.753 13.745",
+   "period_label": "Circulante",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "13.745"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 44,
+   "quote": "2027 17.688 21.866",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "21.866"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 44,
+   "quote": "2028 11.940 15.721",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "15.721"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 44,
+   "quote": "2029 7.742 11.523",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "11.523"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 44,
+   "quote": "2030 7.677 11.458",
+   "period_label": "2030",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": false,
+   "last_year": "2030",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "11.458"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 44,
+   "quote": "2031 7.677 11.458",
+   "period_label": "2031",
+   "period_basis": "calendar",
+   "first_year": "2031",
+   "starts_after_first_year": false,
+   "last_year": "2031",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "11.458"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 44,
+   "quote": "Após 2031 71.017 163.589",
+   "period_label": "Após 2031",
+   "period_basis": "calendar",
+   "first_year": "2031",
+   "starts_after_first_year": true,
+   "last_year": null,
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "163.589"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 61,
+   "quote": "Passivo de arrendamentos NE nº 23 1.743 3.198 12.954 49.376 258.359 325.630",
+   "period_label": "1 a 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 60,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "49.376"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ ]
+}
