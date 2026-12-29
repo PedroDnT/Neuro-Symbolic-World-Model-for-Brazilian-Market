@@ -1,0 +1,679 @@
+{
+ "id_doc": 155100,
+ "company": "GIGA MAIS FIBRA TELECOMUNICAÇÕES S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "0f5bbf01a9795ba0d99a0c1924fed85d58b2769580ad8f4f4ee5fababece6cdd",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T01:37:51+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 38,
+      "quote": "(-) Pagamento de juros (6.306) (5.791) (12.197) (10.233)\n60.336 45.421 119.008 93.631",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "119.008"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 32,
+      "quote": "Imobilizado - risco sacado (nota explicativa “b” \nabaixo) 17.561 24.639 24.921 35.272",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Imobilizado - risco sacado",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "24.921"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 3,
+      "quote": "TIX - - 6.098 5.334\n39.825 39.096 103.810 125.946",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Obrigações com aquisição de controladas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "103.810"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 38,
+      "quote": "Circulante 27.346 29.502 59.881 60.126",
+      "period_label": "Circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "59.881"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)"
+     },
+     {
+      "page": 38,
+      "quote": "2027 17.721 3.649 32.420 7.848",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "32.420"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)"
+     },
+     {
+      "page": 38,
+      "quote": "2028 8.970 3.132 16.572 7.284",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "16.572"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)"
+     },
+     {
+      "page": 38,
+      "quote": "2029 4.612 2.069 7.343 4.412",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "7.343"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)"
+     },
+     {
+      "page": 38,
+      "quote": "2030 798 176 1.455 790",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "1.455"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)"
+     },
+     {
+      "page": 38,
+      "quote": "2031 em diante 889 889 1.337 1.337",
+      "period_label": "2031 em diante",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "1.337"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)"
+     },
+     {
+      "page": 51,
+      "quote": "Passivo de arrendamento 119.008 137.610 70.247 37.395 18.547 8.025 3.396",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "70.247"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)"
+     },
+     {
+      "page": 51,
+      "quote": "Passivo de arrendamento 119.008 137.610 70.247 37.395 18.547 8.025 3.396",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "37.395"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)"
+     },
+     {
+      "page": 51,
+      "quote": "Passivo de arrendamento 119.008 137.610 70.247 37.395 18.547 8.025 3.396",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "18.547"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)"
+     },
+     {
+      "page": 51,
+      "quote": "Passivo de arrendamento 119.008 137.610 70.247 37.395 18.547 8.025 3.396",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "8.025"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)"
+     },
+     {
+      "page": 51,
+      "quote": "Passivo de arrendamento 119.008 137.610 70.247 37.395 18.547 8.025 3.396",
+      "period_label": "2030 em diante",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "3.396"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00683600148",
+   "cost_basis": "reported",
+   "input_tokens": 52083,
+   "output_tokens": 10542
+  },
+  {
+   "time": "2026-12-29T01:38:42+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 38,
+      "quote": "Equipamentos 2.278 6.001 15.674 17.492\n60.336 45.421 119.008 93.631",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "119.008"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 32,
+      "quote": "Pagamentos do período (84.537) - (125.864) (536)\n17.561 24.639 24.921 35.272",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Contrato de financiamento de fornecedores (risco sacado)",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "24.921"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 22,
+      "quote": "(ii) Nos períodos findos em 31 de dezembro de 2025 e 2024, o Grupo efetuou a Cessão de Crédito, sem coobrigação, com empresa especializada em cobrança, de títulos vencidos acima de 365 dias, já baixados como perda no montante de R$ 1.042 na controladora e R$ 1.443 no consolidado",
+      "source": "footnote",
+      "kind": "receivables_sold",
+      "name_as_written": "Cessão de Crédito",
+      "counterparty": null,
+      "measure": "period_total",
+      "amounts": [
+       "1.443"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 3,
+      "quote": "TIX - - 6.098 5.334\n39.825 39.096 103.810 125.946",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Obrigações com aquisição de controladas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "103.810"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 38,
+      "quote": "Circulante 27.346 29.502 59.881 60.126",
+      "period_label": "Circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "59.881"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)"
+     },
+     {
+      "page": 38,
+      "quote": "2027 17.721 3.649 32.420 7.848",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "32.420"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)"
+     },
+     {
+      "page": 38,
+      "quote": "2028 8.970 3.132 16.572 7.284",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "16.572"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)"
+     },
+     {
+      "page": 38,
+      "quote": "2029 4.612 2.069 7.343 4.412",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "7.343"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)"
+     },
+     {
+      "page": 38,
+      "quote": "2030 798 176 1.455 790",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "1.455"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)"
+     },
+     {
+      "page": 38,
+      "quote": "2031 em diante 889 889 1.337 1.337",
+      "period_label": "2031 em diante",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "1.337"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)"
+     },
+     {
+      "page": 51,
+      "quote": "Passivo de arrendamento 119.008 137.610 70.247 37.395 18.547 8.025 3.396",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "70.247"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)"
+     },
+     {
+      "page": 51,
+      "quote": "Passivo de arrendamento 119.008 137.610 70.247 37.395 18.547 8.025 3.396",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "37.395"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)"
+     },
+     {
+      "page": 51,
+      "quote": "Passivo de arrendamento 119.008 137.610 70.247 37.395 18.547 8.025 3.396",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "18.547"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)"
+     },
+     {
+      "page": 51,
+      "quote": "Passivo de arrendamento 119.008 137.610 70.247 37.395 18.547 8.025 3.396",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "8.025"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)"
+     },
+     {
+      "page": 51,
+      "quote": "Passivo de arrendamento 119.008 137.610 70.247 37.395 18.547 8.025 3.396",
+      "period_label": "2030 em diante",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "3.396"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "(Em milhares de Reais)"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00292723596",
+   "cost_basis": "reported",
+   "input_tokens": 52313,
+   "output_tokens": 9955
+  }
+ ]
+}

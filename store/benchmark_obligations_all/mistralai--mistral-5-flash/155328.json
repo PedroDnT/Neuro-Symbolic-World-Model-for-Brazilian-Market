@@ -1,0 +1,128 @@
+{
+ "id_doc": 155328,
+ "company": "ENERGISA TRANSMISSÃO DE ENERGIA S/A",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "d7f28777a8027fd05fd29e2279d19f5d3b8a2af49e5b8ba4850d22c085e87454",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T01:34:59+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 18,
+      "quote": "Energisa S/A (6.137) (5.410)",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Mútuo – Débito com partes relacionadas",
+      "counterparty": "Energisa S/A",
+      "measure": "balance",
+      "amounts": [
+       "(6.137)"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 19,
+      "quote": "(*) Debêntures - a Companhia efetuou a 6ª emissão de debêntures em moeda corrente, que foram na sua totalidade, adquiridas pela Energisa S/A com vencimentos e condições conforme nota explicativa nº 15. Em 2025 o valor atualizado é de R$100.898 (R$96.479 em 2024).",
+      "source": "footnote",
+      "kind": "shareholder_loan",
+      "name_as_written": "Debêntures",
+      "counterparty": "Energisa S/A",
+      "measure": "balance",
+      "amounts": [
+       "100.898"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 18,
+      "quote": "Energisa S/A (646.930) (1.014.445)",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Recursos destinados a futuro aumento de capital (*)",
+      "counterparty": "Energisa S/A",
+      "measure": "balance",
+      "amounts": [
+       "(646.930)"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "not_stated"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00627910272",
+   "cost_basis": "reported",
+   "input_tokens": 55712,
+   "output_tokens": 6928
+  }
+ ]
+}

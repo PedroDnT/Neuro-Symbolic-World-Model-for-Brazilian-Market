@@ -156,3 +156,53 @@ What this does not show:
 - Of the 46 `to_review` facts of these companies, both readers give 22, 1 reader gives 10 and none gives 14.
 - Both readers give 81 facts that can be compared: the models have 58 as `agreed` and 21 as `to_review`, and 2 are in neither.
 - The readers are AI agents. 1 of them read Natura only in part, so another agent read it again in full, and that reading is the one kept.
+
+## Ranks 91 to 120 (files of 2026-12-29)
+
+27 of the 30 have a public file with a text layer in the notes; [`filings.csv`](filings.csv) holds them after the first 86. All the statements are those of 31/12/2025.
+Missing: **Highline Brasil II**, **CPFL Transmissão** and **Brasil Tecnologia e Participações**: their sites refuse the download, and no other full copy was found.
+
+Doubts:
+
+- **Grupo Mateus**: 11 pages of the notes (pages 34 to 44 of the PDF) are images with almost no text. The models and the readers cannot see them.
+- **Cemig Geração e Transmissão** filed a 2nd version in June 2026. The file is probably the 1st version.
+- **Iguatemi S.A.** and **Raia Drogasil** are newspaper publications with very large pages. A website lists newer versions of the Iguatemi statements.
+- 7 files come from public republishers: PetroRecôncavo, Grupo SBF, SBF Comércio, Inspirali, Grupo Mateus, Iguatemi Empresa and Santos Brasil. The CVM server was not used.
+
+The rule of the control is the one written for ranks 61 to 90: a wrong period counts as wrong, the facts are those after all the alarms, and 95 % must be right.
+The control of these 27, drawn before the reading with the seed 20261230:
+
+- ORIGEM ENERGIA S.A. (id 155735)
+- UNIPAR CARBOCLORO S.A. (id 155510)
+- HOLDING DO ARAGUAIA S.A. (id 155438)
+- UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S.A. (id 155813)
+- AUTOMOB PARTICIPAÇÕES S.A. (id 155654)
+- GRUPO SBF S.A. (id 155192)
+- IGUATEMI EMPRESA DE SHOPPING CENTERS S.A (id 154862)
+- GIGA MAIS FIBRA TELECOMUNICAÇÕES S.A. (id 155100)
+- SANTOS BRASIL PARTICIPACOES S.A. (id 155304)
+- HMOBI PARTICIPAÇÕES S.A. (id 155737)
+
+### The result of ranks 91 to 120
+
+The 2 models read the 27 filings for US$ 0.38: 54 of 54 readings finished. [`facts.csv`](facts.csv) has 205 more facts `agreed`, 85 `to_review` and 35 `refused`.
+The facts of the first 86 companies did not change.
+
+| `agreed` facts of the 10 companies | Facts |
+|---|---|
+| Both readers give the same fact, and it is right | 74 |
+| 1 reader gives it, and the page proves it (Origem, page 70: 4 periods of a 2nd lease schedule; Giga Mais Fibra, page 22: a sale of overdue credits) | 5 |
+| No reader gives it, and the page proves it (Iguatemi Empresa, page 25: a lease in the current liabilities) | 1 |
+| Wrong (União Química, page 49: "Acima de 2029" stands after 2028, so it includes 2029, but the fact starts in 2030) | 1 |
+
+**80 of 81 are right: 99 %** (95 % interval: 93 % to 100 %, Wilson; the facts of 1 company are not independent, so the true interval is wider). **The rule of 95 % is met.**
+
+- Both readers give the wrong fact of União Química too, with a doubt in their notes. The check of the code allows only a start in 2030 for this label.
+- The 2 lease schedules of Origem (pages 47 and 70) have different totals, and the filing does not explain why. Both are stored as printed.
+- The alarm for a schedule with a past year moved no fact here. Grupo SBF prints such a table on page 48, but no model used it. So the alarm is still not proven.
+- Of the 28 `to_review` facts of these companies, both readers give 10, 1 reader gives 1 and none gives 17.
+- The readers are AI agents, and the person who settled the differences is one too.
+
+**A kind of error that repeats.** The errors of InterCement and of União Química are the same: a schedule with a hole between 2 periods, because the filing prints the label of
+the last period badly. In the 113 companies, 10 schedules of 6 companies have such a hole among their `agreed` facts: Raízen (2), Simpar (2), JSL (3), VLI, InterCement and União Química.
+In the controls of ranks 61 to 120 these are exactly the 2 errors. No alarm exists for it yet, so these facts are still `agreed`: do not use the last period of these schedules without a look at the page.

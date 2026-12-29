@@ -1,0 +1,101 @@
+{
+ "reader": "B",
+ "id_doc": 154862,
+ "notes": [
+  "Page 25: the advance for a future capital increase (25.013) is a liability to related parties that is to be settled in shares; share_financing was chosen over shareholder_loan, and the page does not name who paid it.",
+  "Page 25: 'Outras partes relacionadas (i)' has a consolidated balance of 256; footnote (i) explains it as reimbursements with the condominiums of the malls, so it was read as an ordinary balance and left out, but it could be a current account (other).",
+  "Page 25: the lease has no schedule; the only fact is that the contract ends on 31 December 2026 and the non-current part is a dash in 2025, so no maturity is given.",
+  "Page 41: 'Outras obrigações' of 212.301 (3.573 in 2024) has no explanation in the notes; it could hold a price still owed for the malls bought in 2025, but no page says so, and it was left out.",
+  "Page 2: the purchase of Pátio Higienópolis and Pátio Paulista refers to a market notice for price and payment terms, so no acquisition_payable can be read.",
+  "Page 27: the guarantees for CSC 142 and CSC41 are for subsidiaries, so they are no third_party_guarantee."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 25,
+   "quote": "Arrendamento Shopping Center Iguatemi São Paulo (iii) 2.854 3.112 2.854 3.112",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamento Shopping Center Iguatemi São Paulo",
+   "counterparty": "Shopping Center Iguatemi São Paulo",
+   "measure": "balance",
+   "amounts": [
+    "2.854"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais - R$",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 25,
+   "quote": "Adiantamento para futuro aumento de capital 25.013 - 25.013 -",
+   "source": "table",
+   "kind": "share_financing",
+   "name_as_written": "Adiantamento para futuro aumento de capital",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "25.013"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais - R$",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": []
+}
