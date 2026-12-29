@@ -1,0 +1,258 @@
+{
+ "id_doc": 155442,
+ "company": "MRS LOGISTICA S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "39af5b245407c5a049ecfddcee7de94a7948aabc9f0178ad19e88d589568ed78",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T00:25:21+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 37,
+      "quote": "Saldo líquido do exercício 2.489.332 5.888 16.758 1.447 2.513.425",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Saldo líquido do exercício",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "2.513.425"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando de outra forma indicado",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 72,
+      "quote": "A transação foi concluída, resultando na alienação dos direitos creditórios a um terceiro pelo valor de R$50.000, com a apuração e recolhimento dos impostos devidos.",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "Venda de créditos",
+      "counterparty": "um terceiro",
+      "measure": "period_total",
+      "amounts": [
+       "50.000"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando de outra forma indicado",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 67,
+      "quote": "Obrigação contratual com partes relacionadas 37.372 12.822",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Obrigação contratual com partes relacionadas",
+      "counterparty": "Vale S.A.",
+      "measure": "balance",
+      "amounts": [
+       "37.372"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando de outra forma indicado",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 79,
+      "quote": "Seguro garantia execução contrato de concessão*** Cumprimento das obrigações com ANTT 17 de junho de 2028 1.390.723 N/A",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro garantia execução contrato de concessão",
+      "counterparty": "ANTT",
+      "measure": "balance",
+      "amounts": [
+       "1.390.723"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando de outra forma indicado",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 39,
+      "quote": "Outros 843 758 - 1.601\n 663.466 2.002.816 2.528.115 5.194.397",
+      "period_label": "Em até 12 meses",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "663.466"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando de outra forma indicado"
+     },
+     {
+      "page": 39,
+      "quote": "Outros 843 758 - 1.601\n 663.466 2.002.816 2.528.115 5.194.397",
+      "period_label": "Em até 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "2.002.816"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando de outra forma indicado"
+     },
+     {
+      "page": 39,
+      "quote": "Outros 843 758 - 1.601\n 663.466 2.002.816 2.528.115 5.194.397",
+      "period_label": "Acima de 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "2.528.115"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando de outra forma indicado"
+     },
+     {
+      "page": 39,
+      "quote": "Saldo líquido do exercício 364.589 977.408 1.171.428 2.513.425",
+      "period_label": "Em até 12 meses",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "364.589"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando de outra forma indicado"
+     },
+     {
+      "page": 39,
+      "quote": "Saldo líquido do exercício 364.589 977.408 1.171.428 2.513.425",
+      "period_label": "Em até 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 60,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "977.408"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando de outra forma indicado"
+     },
+     {
+      "page": 39,
+      "quote": "Saldo líquido do exercício 364.589 977.408 1.171.428 2.513.425",
+      "period_label": "Acima de 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "1.171.428"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando de outra forma indicado"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00593433324",
+   "cost_basis": "reported",
+   "input_tokens": 53369,
+   "output_tokens": 6297
+  }
+ ]
+}

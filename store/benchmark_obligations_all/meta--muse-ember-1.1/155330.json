@@ -1,0 +1,158 @@
+{
+ "id_doc": 155330,
+ "company": "REDE ENERGIA PARTICIPAÇÕES S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "084b541bf6ca6c9d7c19e17ac6da5ba1c920f609839d73531d8b29a0820cbb24",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T00:19:42+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 70,
+      "quote": "Arrendamentos operacionais 30.031 30.031 24.033 24.033",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamentos operacionais",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "30.031"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 33,
+      "quote": "Energisa S/A Mútuo - (7.085) - - - - (7.085) (6.246)",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Mútuo",
+      "counterparty": "Energisa S/A",
+      "measure": "balance",
+      "amounts": [
+       "(7.085)"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 33,
+      "quote": "Energisa Participações Minoritárias S/A Mútuo (9.689) - - - - (9.689) (293.091)",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Mútuo",
+      "counterparty": "Energisa Participações Minoritárias S/A",
+      "measure": "balance",
+      "amounts": [
+       "(9.689)"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 33,
+      "quote": "Em 31 de dezembro de 2025 o valor atualizado é de R$2.272.333 (R$2.160.671 em 31 de dezembro de 2024), adquiridas pela Energisa S/A;",
+      "source": "footnote",
+      "kind": "shareholder_loan",
+      "name_as_written": "Debêntures",
+      "counterparty": "Energisa S/A",
+      "measure": "balance",
+      "amounts": [
+       "2.272.333"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 62,
+      "quote": "Credores Recuperação Judicial - - 128.085 110.344",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Credores Recuperação Judicial",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "128.085"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00721514772",
+   "cost_basis": "reported",
+   "input_tokens": 94662,
+   "output_tokens": 2684
+  }
+ ]
+}

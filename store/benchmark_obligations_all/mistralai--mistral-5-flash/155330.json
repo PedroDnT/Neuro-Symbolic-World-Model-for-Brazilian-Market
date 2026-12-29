@@ -1,0 +1,370 @@
+{
+ "id_doc": 155330,
+ "company": "REDE ENERGIA PARTICIPAÇÕES S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "084b541bf6ca6c9d7c19e17ac6da5ba1c920f609839d73531d8b29a0820cbb24",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T00:20:41+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "other",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 70,
+      "quote": "Arrendamentos operacionais 30.031 30.031 24.033 24.033",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamentos operacionais",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "30.031"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 68,
+      "quote": "Recompra de créditos cedidos ao FDIC (10.984) (12.778)",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "Recompra de créditos cedidos ao FDIC",
+      "counterparty": "FDIC",
+      "measure": "period_total",
+      "amounts": [
+       "(10.984)"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 33,
+      "quote": "(324.513) (7.085) (873.517) (494.298) (372.225) (532.293) (2.603.931) (2.733.423)",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Passivos",
+      "counterparty": "Energisa S/A; Energisa Participações Minoritárias S/A",
+      "measure": "balance",
+      "amounts": [
+       "(2.603.931)"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 57,
+      "quote": "Saldo em 2025 e 2024 - circulante 31.822 31.164",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Incorporação de redes",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "31.822"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 62,
+      "quote": "Parcelamentos de multas regulatórias - - 2.825 3.515",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Parcelamentos de multas regulatórias",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "2.825"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 62,
+      "quote": "Ressarcimento EBP – Salto Paraíso (1) - - 57.136 58.548",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Ressarcimento EBP – Salto Paraíso",
+      "counterparty": "EBP (Enel Brasil Participações)",
+      "measure": "balance",
+      "amounts": [
+       "57.136"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 62,
+      "quote": "Credores Recuperação Judicial - - 128.085 110.344",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Credores Recuperação Judicial",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "128.085"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.01061368704",
+   "cost_basis": "reported",
+   "input_tokens": 92064,
+   "output_tokens": 12448
+  },
+  {
+   "time": "2026-12-29T00:21:59+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 70,
+      "quote": "Arrendamentos operacionais 30.031 30.031 24.033 24.033",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamentos operacionais",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "30.031"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 63,
+      "quote": "(ii) o saldo de crédito líquido, vencido e exigível, detido pela EPM em face da Companhia, decorrerente de contrato de mútuo celebrado entre as partes, no valor de R$321.261, conforme devidamente contabilizado no período encerrado em 30/09/2025.",
+      "source": "text",
+      "kind": "share_financing",
+      "name_as_written": "saldo de crédito líquido, vencido e exigível, detido pela EPM em face da Companhia, decorrerente de contrato de mútuo celebrado entre as partes",
+      "counterparty": "EPM",
+      "measure": "period_total",
+      "amounts": [
+       "321.261"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 33,
+      "quote": "Energisa S/A Empréstimos e Debêntures (314.824) - (873.517) (494.298) (372.225) (532.293) (2.587.157) (2.434.086)",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Empréstimos e Debêntures",
+      "counterparty": "Energisa S/A",
+      "measure": "balance",
+      "amounts": [
+       "(2.587.157)"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 33,
+      "quote": "Energisa S/A Mútuo - (7.085) - - - - (7.085) (6.246)",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Mútuo",
+      "counterparty": "Energisa S/A",
+      "measure": "balance",
+      "amounts": [
+       "(7.085)"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 33,
+      "quote": "Energisa Participações Minoritárias S/A Mútuo (9.689) - - - - - (9.689) (293.091)",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Mútuo",
+      "counterparty": "Energisa Participações Minoritárias S/A",
+      "measure": "balance",
+      "amounts": [
+       "(9.689)"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 62,
+      "quote": "Credores Recuperação Judicial - - 128.085 110.344",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Credores Recuperação Judicial",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "128.085"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 57,
+      "quote": "Saldo em 2025 e 2024 - circulante 31.822 31.164",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Incorporação de redes",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "31.822"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00429126192",
+   "cost_basis": "reported",
+   "input_tokens": 92160,
+   "output_tokens": 14063
+  }
+ ]
+}

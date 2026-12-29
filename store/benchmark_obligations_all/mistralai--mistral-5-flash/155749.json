@@ -1,0 +1,510 @@
+{
+ "id_doc": 155749,
+ "company": "VLI MULTIMODAL S.A",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "bffe870e86e7c77d61de577b3dfaf219a7c37b527389a3e1e6100d2502ffdfd7",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T00:25:12+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "other",
+      "answer": "stated_none",
+      "page": 75,
+      "quote": "Os saldos foram quitados na sua integralidade no exercício findo em 31 de dezembro de 2025, conforme premissas do acordo."
+     }
+    ],
+    "items": [
+     {
+      "page": 77,
+      "quote": "Passivo de arrendamento 605.802 679.111 12,1%",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "605.802"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 60,
+      "quote": "Contas a pagar (risco sacado) (c) 65.072 55.472 13.570 8.262",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Contas a pagar (risco sacado)",
+      "counterparty": "instituições financeiras",
+      "measure": "balance",
+      "amounts": [
+       "65.072"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 68,
+      "quote": "No contexto das companhias pertencentes ao Grupo VLI, as cartas fianças contratadas junto às instituições financeiras estão relacionadas aos contratos comerciais e de empréstimos e financiamentos e montam, no Grupo VLI Multi a R$ 67.491 (2024 – R$ 74.340).",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "cartas fianças",
+      "counterparty": "instituições financeiras",
+      "measure": "balance",
+      "amounts": [
+       "67.491"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 114,
+      "quote": "Arrendamentos 301.104 98.884 101.423 16.811 19.773 202.656 740.651",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "301.104"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 114,
+      "quote": "Arrendamentos 301.104 98.884 101.423 16.811 19.773 202.656 740.651",
+      "period_label": "De 2 a 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "98.884"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 114,
+      "quote": "Arrendamentos 301.104 98.884 101.423 16.811 19.773 202.656 740.651",
+      "period_label": "De 3 a 4 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": 48,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "101.423"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 114,
+      "quote": "Arrendamentos 301.104 98.884 101.423 16.811 19.773 202.656 740.651",
+      "period_label": "De 4 a 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 48,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "16.811"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 114,
+      "quote": "Arrendamentos 301.104 98.884 101.423 16.811 19.773 202.656 740.651",
+      "period_label": "De 5 a 6 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": 72,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "19.773"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 114,
+      "quote": "Arrendamentos 301.104 98.884 101.423 16.811 19.773 202.656 740.651",
+      "period_label": "Acima de 6 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 72,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "202.656"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.01099271844",
+   "cost_basis": "reported",
+   "input_tokens": 100279,
+   "output_tokens": 11168
+  },
+  {
+   "time": "2026-12-29T00:26:03+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 77,
+      "quote": "Passivo de arrendamento 605.802 679.111 12,1%",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "605.802"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 60,
+      "quote": "Contas a pagar (risco sacado) (c) 65.072 55.472 13.570 8.262",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Contas a pagar (risco sacado)",
+      "counterparty": "instituições financeiras",
+      "measure": "balance",
+      "amounts": [
+       "65.072"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 32,
+      "quote": "Valor remanescente em dezembro de 2025: R$ 34 milhões (debêntures) e R$ 408 milhões (empréstimos e financiamentos)",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "debêntures",
+      "counterparty": "BNDESPar",
+      "measure": "balance",
+      "amounts": [
+       "34"
+      ],
+      "unit": "million",
+      "unit_as_written": "milhões",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 32,
+      "quote": "Valor remanescente em dezembro de 2025: R$ 34 milhões (debêntures) e R$ 408 milhões (empréstimos e financiamentos)",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "empréstimos e financiamentos",
+      "counterparty": "BNDESPar",
+      "measure": "balance",
+      "amounts": [
+       "408"
+      ],
+      "unit": "million",
+      "unit_as_written": "milhões",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 68,
+      "quote": "No contexto das companhias pertencentes ao Grupo VLI, as cartas fianças contratadas junto às instituições financeiras estão relacionadas aos contratos comerciais e de empréstimos e financiamentos e montam, no Grupo VLI Multi a R$ 67.491 (2024 – R$ 74.340).",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "cartas fianças contratadas junto às instituições financeiras",
+      "counterparty": "instituições financeiras",
+      "measure": "balance",
+      "amounts": [
+       "67.491"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 114,
+      "quote": "Arrendamentos 301.104 98.884 101.423 16.811 19.773 202.656 740.651",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "301.104"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 114,
+      "quote": "Arrendamentos 301.104 98.884 101.423 16.811 19.773 202.656 740.651",
+      "period_label": "De 2 a 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "98.884"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 114,
+      "quote": "Arrendamentos 301.104 98.884 101.423 16.811 19.773 202.656 740.651",
+      "period_label": "De 3 a 4 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": 48,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "101.423"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 114,
+      "quote": "Arrendamentos 301.104 98.884 101.423 16.811 19.773 202.656 740.651",
+      "period_label": "De 4 a 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 48,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "16.811"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 114,
+      "quote": "Arrendamentos 301.104 98.884 101.423 16.811 19.773 202.656 740.651",
+      "period_label": "De 5 a 6 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": 72,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "19.773"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 114,
+      "quote": "Arrendamentos 301.104 98.884 101.423 16.811 19.773 202.656 740.651",
+      "period_label": "Acima de 6 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 72,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "202.656"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.0041419026",
+   "cost_basis": "reported",
+   "input_tokens": 100375,
+   "output_tokens": 13085
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "id_doc": 155099,
+ "company": "ALUPAR INVESTIMENTO S/A",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "a16c5c909b650610959443affc814df24a566d36c1b68e29b0224c4f89d54aeb",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T00:23:59+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 63,
+      "quote": "Passivo de arrendamento 24.084 24.084 46.555 46.555 Custo amortizado -",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "24.084"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 4,
+      "quote": "Valor a pagar 200",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Valor a pagar",
+      "counterparty": "Rialma Administração e Participações S.A.",
+      "measure": "balance",
+      "amounts": [
+       "200"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 4,
+      "quote": "Valor pago retido em conta em garantia (escrow account) 5.500",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Valor pago retido em conta em garantia (escrow account)",
+      "counterparty": "Rialma Administração e Participações S.A.",
+      "measure": "balance",
+      "amounts": [
+       "5.500"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 63,
+      "quote": "Opções de compra outorgadas 3.372 3.372 3.211 3.211 VJR 3",
+      "source": "table",
+      "kind": "share_repurchase",
+      "name_as_written": "Opções de compra outorgadas",
+      "counterparty": "O acionista não controlador",
+      "measure": "balance",
+      "amounts": [
+       "3.372"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00737856108",
+   "cost_basis": "reported",
+   "input_tokens": 74353,
+   "output_tokens": 5031
+  }
+ ]
+}
