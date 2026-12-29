@@ -1,0 +1,82 @@
+{
+ "id_doc": 156394,
+ "company": "ARGO ENERGIA EMPREENDIMENTOS E PARTICIPAÇÕES S/A",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "73094425d74bb194c57e4f276b45016d5c35591f3220770e6c3dce3e17249672",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T01:04:52+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00289225728",
+   "cost_basis": "reported",
+   "input_tokens": 30608,
+   "output_tokens": 1460
+  }
+ ]
+}

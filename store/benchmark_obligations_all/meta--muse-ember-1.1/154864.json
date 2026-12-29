@@ -1,0 +1,256 @@
+{
+ "id_doc": 154864,
+ "company": "CIA BRASILEIRA DE DISTRIBUICAO",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "e7d86766a32120014b9dbe501072ed1d6921420b920f19bf19967bbaea707b7e",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T01:01:13+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 55,
+      "quote": "Os contratos de arrendamento mercantil consolidados totalizaram R$4.370 em 31 de dezembro de 2025",
+      "source": "text",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento mercantil",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "4.370"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 32,
+      "quote": "Em 31 de dezembro de 2025, o saldo a pagar relacionado a essas operações totalizava R$382",
+      "source": "text",
+      "kind": "supplier_finance",
+      "name_as_written": "Fornecedores – convênios",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "382"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 12,
+      "quote": "A Companhia e suas subsidiárias, mediante estratégia de gerenciamento de caixa, vendem parte dos recebíveis, sem qualquer direito de regresso ou de obrigação relacionada, tendo seus custos financeiros reconhecidos no resultado financeiro.",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "recebíveis",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": "million",
+      "unit_as_written": "Em milhões de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 54,
+      "quote": "Total 16 16 13.759 13.771 13.775 13.787",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Carta de fiança / Seguro garantia",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "13.759"
+      ],
+      "unit": "million",
+      "unit_as_written": "Em milhões de Reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 55,
+      "quote": "Até 1 ano 459 454 459 451",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "459"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de Reais"
+     },
+     {
+      "page": 55,
+      "quote": "De 1 a 5 anos 1.846 1.799 1.846 1.801",
+      "period_label": "De 1 a 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 60,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "1.846"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de Reais"
+     },
+     {
+      "page": 55,
+      "quote": "Mais de 5 anos 2.064 2.074 2.065 2.076",
+      "period_label": "Mais de 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "2.065"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de Reais"
+     },
+     {
+      "page": 41,
+      "quote": "Passivo de arrendamento 1.005 3.366 3.322 7.693",
+      "period_label": "Menos de 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "1.005"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de Reais"
+     },
+     {
+      "page": 41,
+      "quote": "Passivo de arrendamento 1.005 3.366 3.322 7.693",
+      "period_label": "De 1 a 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "3.366"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de Reais"
+     },
+     {
+      "page": 41,
+      "quote": "Passivo de arrendamento 1.005 3.366 3.322 7.693",
+      "period_label": "Mais de 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "3.322"
+      ],
+      "printed_as_outflow": false,
+      "unit": "million",
+      "unit_as_written": "Em milhões de Reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00461078442",
+   "cost_basis": "reported",
+   "input_tokens": 55841,
+   "output_tokens": 2932
+  }
+ ]
+}

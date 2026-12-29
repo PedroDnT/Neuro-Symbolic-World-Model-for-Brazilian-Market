@@ -1,0 +1,299 @@
+{
+ "id_doc": 155312,
+ "company": "ANIMA HOLDING S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "fa83896132782dd29ee5351509dad4e0035f0d573ce27d1bb8827da5670cf764",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T01:03:22+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 28,
+      "quote": "Saldo em 31/12/2025 933.395 1.175.863 (300.161)",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamentos a pagar",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.175.863"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais - R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 12,
+      "quote": "Os valores líquidos recebidos foram R$ 325.669 e R$ 3.221",
+      "source": "footnote",
+      "kind": "receivables_sold",
+      "name_as_written": "antecipação de recebíveis",
+      "counterparty": null,
+      "measure": "period_total",
+      "amounts": [
+       "325.669"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais - R$",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 12,
+      "quote": "Os valores líquidos recebidos foram R$ 325.669 e R$ 3.221",
+      "source": "footnote",
+      "kind": "receivables_sold",
+      "name_as_written": "cessão de direitos fiduciários",
+      "counterparty": null,
+      "measure": "period_total",
+      "amounts": [
+       "3.221"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais - R$",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 13,
+      "quote": "a Companhia realizou operações de antecipação de recebíveis relacionados ao Pravaler, resultando no ingresso líquido de R$ 127.732, após dedução de taxas de deságio e comissões, a operação não possui direito de regresso.",
+      "source": "footnote",
+      "kind": "receivables_sold",
+      "name_as_written": "antecipação de recebíveis relacionados ao Pravaler",
+      "counterparty": "Pravaler",
+      "measure": "period_total",
+      "amounts": [
+       "127.732"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais - R$",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 43,
+      "quote": "Total 85.619 93.879",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Contas a pagar por aquisições",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "85.619"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais - R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 46,
+      "quote": "O débito encontra‑se integralmente garantido por carta de fiança.",
+      "source": "footnote",
+      "kind": "bank_guarantee",
+      "name_as_written": "carta de fiança",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": null,
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     },
+     {
+      "page": 15,
+      "quote": "Refere-se, principalmente, a matrículas e mensalidades recebidas antecipadamente e ao crédito dos alunos participantes do Pravaler, um financiamento educacional feito entre os alunos e a empresa financeira Pravaler S.A.",
+      "source": "footnote",
+      "kind": "other",
+      "name_as_written": "crédito dos alunos participantes do Pravaler",
+      "counterparty": "Pravaler S.A.",
+      "measure": "balance",
+      "amounts": [],
+      "unit": null,
+      "unit_as_written": null,
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 28,
+      "quote": "Circulante - 111.074",
+      "period_label": "Circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "111.074"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais - R$"
+     },
+     {
+      "page": 28,
+      "quote": "2027 110.381",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "110.381"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais - R$"
+     },
+     {
+      "page": 28,
+      "quote": "2028 108.821",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "108.821"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais - R$"
+     },
+     {
+      "page": 28,
+      "quote": "2029 94.058",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "94.058"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais - R$"
+     },
+     {
+      "page": 28,
+      "quote": "2030 90.080",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "90.080"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais - R$"
+     },
+     {
+      "page": 28,
+      "quote": "Após 2030 661.449",
+      "period_label": "Após 2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": true,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "661.449"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais - R$"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00844259328",
+   "cost_basis": "reported",
+   "input_tokens": 52388,
+   "output_tokens": 17197
+  }
+ ]
+}

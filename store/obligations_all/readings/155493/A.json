@@ -1,0 +1,131 @@
+{
+ "reader": "A",
+ "id_doc": 155493,
+ "notes": [
+  "Page 25: the leases stand in the loan table in 2 lines (18.950 in reais and 20.192 in foreign currency) without a printed total, so there are 2 items.",
+  "Pages 27 and 52: the maturity tables mix the leases with other loans, so there is no lease schedule.",
+  "Page 29: 56.178 is the net total of the MWM obligations after the reimbursement of (14.630) that the seller owes; the gross lines are 53 and 70.755.",
+  "Page 30: customer advances include 114.379 of working capital from a manufacturing contract; no interest is stated, so it is left out.",
+  "Page 36: the share buyback was a voluntary programme that ended in May 2025, so share_repurchase is not_found.",
+  "Page 27: the parent guarantees the Senior Unsecured Notes of its own subsidiary, so there is no third_party_guarantee."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 25,
+   "quote": "Arrendamento direito de uso jul/2029 15,85% a.a. 18.950 20.550",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamento direito de uso",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "18.950"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "loan_note"
+  },
+  {
+   "page": 25,
+   "quote": "Arrendamento direito de uso jul/2029 VC + 7,77% a.a. 20.192 36.184",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamento direito de uso",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "20.192"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "loan_note"
+  },
+  {
+   "page": 25,
+   "quote": "Operações de risco sacado 63.208 63.998 155.141 173.165",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Operações de risco sacado",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "155.141"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 29,
+   "quote": "56.178 53.695",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "OBRIGAÇÕES DE COMBINAÇÃO DE NEGÓCIOS",
+   "counterparty": "Navistar International Corporation",
+   "measure": "balance",
+   "amounts": [
+    "56.178"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": []
+}

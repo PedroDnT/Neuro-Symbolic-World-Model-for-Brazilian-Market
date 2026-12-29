@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "read_at": "2026-12-29T00:19:39+00:00",
+ "read_at": "2026-12-29T01:09:41+00:00",
  "data": [
   {
    "id": "moonshotai/kimi-k3.2-flash",
@@ -4496,9 +4496,9 @@
     "instruct_type": null
    },
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.0000003",
-    "input_cache_read": "0.0000000075",
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000015",
     "overrides": [
      {
       "utc_start": 1500,

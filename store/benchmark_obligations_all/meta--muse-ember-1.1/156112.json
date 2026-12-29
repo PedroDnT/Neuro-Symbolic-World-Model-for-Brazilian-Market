@@ -1,0 +1,96 @@
+{
+ "id_doc": 156112,
+ "company": "CHINA THREE GORGES BRASIL ENERGIA S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "c1180249aeb6e301e3c989621f423db03c89e99bcd77e8a08ea0ee98ce8504c9",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T01:01:04+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "stated_none",
+      "page": 57,
+      "quote": "Com isso, a Controlada Rio Paraná Energia liquidou o empréstimo com partes relacionadas mantido junto à CTG Lux, otimizando o fluxo de caixa e reduzindo custos financeiros."
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 57,
+      "quote": "A Companhia fornece garantias financeiras na modalidade de fiança bancária a suas empresas Controladas e Coligadas conforme o quadro abaixo:",
+      "source": "text",
+      "kind": "third_party_guarantee",
+      "name_as_written": "Fianças corporativas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": "not_stated",
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00602013852",
+   "cost_basis": "reported",
+   "input_tokens": 80133,
+   "output_tokens": 2141
+  }
+ ]
+}

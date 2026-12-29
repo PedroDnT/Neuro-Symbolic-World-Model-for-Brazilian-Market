@@ -1,0 +1,143 @@
+{
+ "id_doc": 155493,
+ "company": "TUPY S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "7dfe744f10b7b50ead8716a53f97db0b64dc17ea1c6890feed024c3a83155d15",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T01:01:15+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 25,
+      "quote": "Arrendamento direito de uso jul/2029 15,85% a.a. 18.950 20.550",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamento direito de uso",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "18.950"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 25,
+      "quote": "Arrendamento direito de uso jul/2029 VC + 7,77% a.a. 20.192 36.184",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamento direito de uso",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "20.192"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 25,
+      "quote": "Operações de risco sacado 63.208 63.998 155.141 173.165",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Operações de risco sacado",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "155.141"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 29,
+      "quote": "Impostos a recuperar (nota 8) 53 40.946 Imposto de renda diferido (nota 9) 70.755 80.450 Ressarcimento dívida CSLL (14.630) (67.701) 56.178 53.695",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Obrigações de combinação de negócios",
+      "counterparty": "Navistar International Corporation",
+      "measure": "balance",
+      "amounts": [
+       "56.178"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00412873362",
+   "cost_basis": "reported",
+   "input_tokens": 52230,
+   "output_tokens": 2263
+  }
+ ]
+}

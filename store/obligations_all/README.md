@@ -114,3 +114,45 @@ have 210 `agreed` and 122 `to_review`. It does not catch Localiza Fleet. The res
 the result, so it is proven only when a control of new facts passes.
 
 Of the facts that both readers give (98), the models have 72 as `agreed` and 23 as `to_review`, and 3 are in neither.
+
+## Ranks 61 to 90 (files of 2026-12-29)
+
+28 of the 30 have a public file with a text layer in the notes; [`filings.csv`](filings.csv) holds them after the first 58. The statements are those of 31/12/2025,
+except Jalles Machado (31/03/2025). Missing: **Serena Geração** (only a condensed publication was found) and **Unidas Locadora** (no annual file was found).
+Doubts: Cogna, Ânima and CTG Brasil filed a 2nd version, and it is not known that the file holds it. 6 files come from a public republisher: GPS, Ânima, 3tentos, Jalles
+Machado, CBA and GPA. The files of Cyrela, Dexco and Paranapanema are cut at 8 MiB, though all their pages open. The CVM server was not used.
+
+**The rule of the control, written before the reading.** A fact is right when its kind, measure, period and amount are right for the filing as a whole. A fact that
+repeats a year label that the filing prints wrong counts as wrong. The facts are those after all the alarms. The rule is still 95 % of the `agreed` facts.
+
+The control of these 28, drawn before the reading with the seed 20261229:
+
+- DEXCO S.A. (id 155065)
+- SMARTFIT ESCOLA DE GINÁSTICA E DANÇA S.A. (id 155246)
+- COGNA EDUCAÇÃO S.A. (id 155805)
+- NATURA COSMÉTICOS S.A. (id 155385)
+- IOCHPE MAXION S.A. (id 154907)
+- ARGO ENERGIA EMPREENDIMENTOS E PARTICIPAÇÕES S/A (id 156394)
+- WEG S.A. (id 154872)
+- INTERCEMENT BRASIL S.A. - EM RECUPERAÇÃO JUDICIAL (id 155396)
+- CIA BRASILEIRA DE DISTRIBUICAO (id 154864)
+- TUPY S.A. (id 155493)
+
+### The result of ranks 61 to 90
+
+The 2 models read the 28 filings for US$ 0.44: all readings finished (1 stopped with an error of the provider and ran again). [`facts.csv`](facts.csv) has 202 more
+facts `agreed`, 142 `to_review` and 49 `refused`. The facts of the first 58 companies did not change. Argo Energia has no `agreed` fact.
+
+| `agreed` facts of the 10 companies | Facts |
+|---|---|
+| Both readers give the same fact | 57 |
+| Wrong (InterCement, page 15: the filing prints "Acima de 3 anos", but its page with the years shows that the amount starts in 2028, after 2 years) | 1 |
+
+**57 of 58 are right: 98 %** (95 % interval: 91 % to 100 %, Wilson; the facts of 1 company are not independent, so the true interval is wider). **The rule of 95 % is met.**
+
+What this does not show:
+
+- The new alarm for a schedule with a past year moved no fact here, because no filing had that fault. So this control does not prove the alarm.
+- Of the 46 `to_review` facts of these companies, both readers give 22, 1 reader gives 10 and none gives 14.
+- Both readers give 81 facts that can be compared: the models have 58 as `agreed` and 21 as `to_review`, and 2 are in neither.
+- The readers are AI agents. 1 of them read Natura only in part, so another agent read it again in full, and that reading is the one kept.

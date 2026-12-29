@@ -1,0 +1,221 @@
+{
+ "id_doc": 154872,
+ "company": "WEG S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "386412afb38d526827045ba273d7a30fd54062103d8f82c679a4c8ac49121f4c",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T01:05:41+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 10,
+      "quote": " Contratos com Administradores - - 11.479 16.689",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Contratos com Administradores",
+      "counterparty": "Administradores",
+      "measure": "balance",
+      "amounts": [
+       "11.479"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 27,
+      "quote": "Garantia Contratual Conforme estipulado em contrato Conforme contrato /",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia Contratual",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": "not_stated",
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00420382116",
+   "cost_basis": "reported",
+   "input_tokens": 38351,
+   "output_tokens": 4270
+  },
+  {
+   "time": "2026-12-29T01:06:05+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 21,
+      "quote": "As operações contratadas junto à FINEP são garantidas por fianças bancárias.",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "fianças bancárias",
+      "counterparty": "FINEP",
+      "measure": "balance",
+      "amounts": [],
+      "unit": "not_stated",
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     },
+     {
+      "page": 29,
+      "quote": "Risco Operacional/Patrimonial, Poluição Ambiental, Seguro Garantia e Risco de Engenharia (Obras, Instalação, Montagem e Comissionamento).",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro Garantia",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": "not_stated",
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     },
+     {
+      "page": 29,
+      "quote": "Garantia Contratual Conforme estipulado em contrato Conforme contrato / entrega",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia Contratual",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": "not_stated",
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00181469772",
+   "cost_basis": "reported",
+   "input_tokens": 38545,
+   "output_tokens": 5829
+  }
+ ]
+}

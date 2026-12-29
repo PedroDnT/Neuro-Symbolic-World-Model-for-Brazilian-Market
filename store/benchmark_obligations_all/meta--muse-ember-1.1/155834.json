@@ -1,0 +1,275 @@
+{
+ "id_doc": 155834,
+ "company": "PARANAPANEMA S.A. - EM RECUPERAÇÃO JUDICIAL",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "6c2c05b266aae4d7ac0799783fd193741e90ab3721215b648c7b7cfe9df488b1",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T01:00:40+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 33,
+      "quote": "Passivo circulante 3.770 2.613\nPassivo não-circulante 2.886 1.718",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de Arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "2.613",
+       "1.718"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "para o milhar mais próximo",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 32,
+      "quote": "Forfaiting - Fornecedores nacional até 120 dias 9.021 - 10.782 -\nForfaiting - Fornecedores nacional - RJ - 5.784 4.995 5.388\n 9.021 5.784 15.777 5.388",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Forfaiting - Fornecedores nacional",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "9.021",
+       "5.784"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "para o milhar mais próximo",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 22,
+      "quote": "Cessão de Credito (17.728) (32.363) (17.728) (32.363)",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "Cessão de Credito",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "(17.728)"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "para o milhar mais próximo",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 37,
+      "quote": "A 8ª Emissão de Debêntures da Companhia alcançou o montante total de R$ 32.775, sendo emitidas ao todo 437 (quatrocentas e trinta e sete) Debêntures, dentro do limite do capital autorizado da Companhia, e em 23 de dezembro de 2025 o Conselho de Administração, homologou e ratificou a colocação parcial da 8ª Emissão de Debêntures da Companhia.",
+      "source": "text",
+      "kind": "share_financing",
+      "name_as_written": "Debêntures",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "32.775"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "para o milhar mais próximo",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 43,
+      "quote": "Em 31 de dezembro de 2025, a Companhia estima um valor atualizado de R$131.155",
+      "source": "text",
+      "kind": "third_party_guarantee",
+      "name_as_written": "Ação de Execução – Banco Santos S/A",
+      "counterparty": "Mamoré, Mineração e Metalurgia Ltda.",
+      "measure": "balance",
+      "amounts": [
+       "131.155"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "para o milhar mais próximo",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 33,
+      "quote": "2026........................................................................................................................................................................................................................................................ 2.986",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "2.986"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "para o milhar mais próximo"
+     },
+     {
+      "page": 33,
+      "quote": "2027........................................................................................................................................................................................................................................................ 1.218",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "1.218"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "para o milhar mais próximo"
+     },
+     {
+      "page": 33,
+      "quote": "2028........................................................................................................................................................................................................................................................ 845",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "845"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "para o milhar mais próximo"
+     },
+     {
+      "page": 60,
+      "quote": "Passivo de Arrendamento 15 (4.331) (2.986) (1.218) (845)",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "(2.986)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "para o milhar mais próximo"
+     },
+     {
+      "page": 60,
+      "quote": "Passivo de Arrendamento 15 (4.331) (2.986) (1.218) (845)",
+      "period_label": "1 - 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "(1.218)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "para o milhar mais próximo"
+     },
+     {
+      "page": 60,
+      "quote": "Passivo de Arrendamento 15 (4.331) (2.986) (1.218) (845)",
+      "period_label": "2 - 4 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 48,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "(845)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "para o milhar mais próximo"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00581313942",
+   "cost_basis": "reported",
+   "input_tokens": 58746,
+   "output_tokens": 5821
+  }
+ ]
+}

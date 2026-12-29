@@ -1,0 +1,223 @@
+{
+ "reader": "B",
+ "id_doc": 154907,
+ "notes": [
+  "p72 and p3: R$57.775 is the line 'Adições referentes a aquisição da Polimetal' of the transactions without cash; it equals the open US$10.500 mil at the closing rate, and p3 prints the 2 open parts (US$3.000 mil and US$7.500 mil) in US$ only, so 1 item is given.",
+  "p28: only the change of the receivables sold without recourse is printed, R$(99.685), never the balance, so amounts is empty.",
+  "p72: 'Adições referentes a operações com Forfait' 96.396 is a line of a table and not a sentence, so it is not given as a period_total.",
+  "p44: the forfait in R$ is a dash in 2025; only the US$ line (35.897) is open.",
+  "p72: 257.683 is the cover of 'Garantias judiciais, tradicionais e aduaneiras' in the insurance table; it is read as seguro garantia, although that name is not printed.",
+  "Left out, page 43, lease maturity, carrying, amount 227, quote '2030 e acima 227' (2030 to open end): the page proves it, but the check refuses it with label_years_mismatch because it does not read 'e acima' as an open period.",
+  "p34 and p45: the avais are for subsidiaries, inside the group, so third_party_guarantee is not_found.",
+  "p5: a commitment of US$5.500 mil to a venture fund is an investment and no item."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 43,
+   "quote": "Saldo em 31 de dezembro de 2025 115.932",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "115.932"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 44,
+   "quote": "Operações com Forfait (ix) US$ 6.73% a.a Fevereiro de 2026 - - 35.897 -",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Operações com Forfait",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "35.897"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "loan_note"
+  },
+  {
+   "page": 72,
+   "quote": "Adições referentes a aquisição da Polimetal - - 57.775 -",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "aquisição da Polimetal",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "57.775"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "not_stated"
+  },
+  {
+   "page": 28,
+   "quote": "o saldo de recebíveis cedidos sem direito de regresso, pendentes de \npagamento pelos clientes conforme os vencimentos originais",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "recebíveis cedidos sem direito de regresso",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "not_stated"
+  },
+  {
+   "page": 72,
+   "quote": "Garantia Garantias judiciais, tradicionais e aduaneiras 257.683",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Garantias judiciais, tradicionais e aduaneiras",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "257.683"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 43,
+   "quote": "Circulante 44.621",
+   "period_label": "Circulante",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "44.621"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais"
+  },
+  {
+   "page": 43,
+   "quote": "2027 40.641",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "40.641"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais"
+  },
+  {
+   "page": 43,
+   "quote": "2028 19.014",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "19.014"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais"
+  },
+  {
+   "page": 43,
+   "quote": "2029 11.429",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "11.429"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais"
+  }
+ ]
+}

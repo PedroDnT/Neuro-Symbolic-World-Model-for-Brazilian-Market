@@ -1,0 +1,85 @@
+{
+ "reader": "B",
+ "id_doc": 156394,
+ "notes": [
+  "p25: 'Fianças bancárias' are named among the guarantees of the BNB loan of Argo IV, without an amount and inside the loan note, so amounts is empty; the item can be judged too weak.",
+  "p31: rents are an expense only; no lease liability and no lease schedule are printed.",
+  "p29: the redeemable preferred shares were liquidated in June 2025, so nothing is open for share_financing.",
+  "p29: the liability of R$59 to group companies is shared expenses, not a loan.",
+  "p17: 'fundos em garantia' for the purchase of Argo IV is an asset; no amount still owed for the purchase is printed.",
+  "p34: 'Outros passivos' 67.701 has no explanation, so there is no item of kind other.",
+  "p18: the 'carta de fiança bancária' there protects the group when a client does not pay, so it is no item."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 25,
+   "quote": "Fianças bancárias e garantias usuais de projeto, tais como:",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "Fianças bancárias",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": []
+}
