@@ -319,3 +319,30 @@ But the sample is small: the 95 % interval is 90 % to 99.7 % (Wilson), and the f
 - Josapar and Aura Almas have no fact at all, and CEEE-G has none `agreed`: most of its tables are images.
 - No alarm for a past year moved a fact here, so that alarm is still not proven on new facts.
 - The readers are AI agents, and so is the one that compared the pages.
+
+## Ranks 181 to 210 (files of 2026-12-29)
+
+29 of 30 have a public file with a text layer in the notes; [`filings.csv`](filings.csv) holds them after the first 170. The statements are those of 31/12/2025.
+**Austravias** is missing: the certificate of its site has expired, the site answered with an error, and no other public copy was found.
+
+Doubts:
+
+- **Ser Educacional**: about 43 pages of the notes hold tables as images. The models and the readers cannot see them.
+- **MPM Corpóreos** and **Corpóreos**: the header of many pages prints 30/09/2025, but the statements are those of 31/12/2025.
+- **Tupi**, **Valid**, **Romi** and **Vital** filed more than 1 version, and their files print no version number.
+- **Moura Dubeux**: the annex with the tables of the investees counts as part of the notes.
+- Some files come from public republishers. The CVM server was not used.
+
+The rule of the control is the one written for ranks 61 to 90: a wrong period counts as wrong, the facts are those after all the alarms, and 95 % must be right.
+The control of these 29, drawn before the reading with the seed 20270102:
+
+- SAO CARLOS EMPREEND E PARTICIPACOES S.A. (id 155335)
+- SCHULZ S.A. (id 155500)
+- TERP GLBL BRASIL I PARTICIPAÇÕES S.A. (id 155777)
+- VITAL ENGENHARIA AMBIENTAL S.A. (id 155626)
+- INTELBRAS S.A. IND. DE TELECOMUNICAÇÃO ELETRÔNICA BRASILEIRA (id 154903)
+- PROFARMA DISTRIB PROD FARMACEUTICOS S.A. (id 155768)
+- MULTINER S/A (id 155959)
+- INEPAR S.A. INDUSTRIA E CONSTRUCOES EM RECUPERACAO JUDICIAL (id 156100)
+- TURBI COMPARTILHAMENTO DE VEÍCULOS S.A. (id 156232)
+- METALFRIO SOLUTIONS S.A. (id 155550)
