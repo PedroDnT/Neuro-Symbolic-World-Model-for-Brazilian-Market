@@ -272,3 +272,31 @@ The 140 companies now have 992 `agreed`, 573 `to_review` and 272 `refused`. The 
 8 more lease periods are `agreed`. They add up to the printed totals: 91,285 and 484,729 (R$ thousand). 1 period of Solar Bebidas (page 76, "De 3 a 10 anos") goes to `to_review`, because of the
 alarm for a hole. No fact of another company changed. The 140 companies now have 998 `agreed`, 578 `to_review` and 256 `refused`.
 The 11 refusals of Whirlpool stay: its notes print amounts without a unit, and only the pages before the notes print "(Reais Mil)". The store holds only the notes.
+
+## Ranks 151 to 180 (files of 2026-12-29)
+
+All 30 have a public file with a text layer in the notes; [`filings.csv`](filings.csv) holds them after the first 140. The statements are those of 31/12/2025, and of 30/06/2025 for BrasilAgro.
+
+Doubts:
+
+- **CEEE-G**: large images cover 23 of the 48 pages of the notes, and most tables are in them. The models and the readers cannot see them.
+- **Construtora Tenda**: 1 page of the notes (page 42 of the PDF, investments) is an image.
+- **Brasil Terrenos** and **Boa Safra**: a later version can exist. **Plano & Plano**: the file prints no version number.
+- **Aura Almas** has only individual statements.
+- **Grupo Fartura**: the text layer changes the order of the columns of 2025 and 2024 in some lines of the balance sheet, which is not in the notes.
+- Many files come from public republishers. The CVM server was not used.
+
+The rule of the control is the one written for ranks 61 to 90: a wrong period counts as wrong, the facts are those after all the alarms, and 95 % must be right.
+This control is also the first one after the 2 changes of the check and the change of the alarm of the sum of 2026-12-29.
+The control of these 30, drawn before the reading with the seed 20270101:
+
+- TIGRE S.A. PARTICIPAÇÕES (id 155594)
+- CANTU STORE S.A. (id 156539)
+- VOKE S.A. (id 155852)
+- BRASIL TERRENOS HOLDING S.A. (id 159550)
+- GRUPO FARTURA DE HORTIFRUT S.A. (id 155847)
+- ZAMP SA (id 155163)
+- AURA ALMAS MINERAÇÃO S.A. (id 155863)
+- EUCATEX S.A. INDUSTRIA E COMERCIO (id 155362)
+- PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A. (id 155293)
+- TRISUL S.A. (id 155106)
