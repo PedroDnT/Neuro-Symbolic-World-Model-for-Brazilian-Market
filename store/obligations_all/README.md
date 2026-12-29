@@ -62,3 +62,28 @@ Problems of the files and of the check:
 
 - **Ecorodovias Infraestrutura** (`155429`): no page prints the unit of the tables, so nothing is proven. Another file of the company is needed.
 - 17 of 30 first replies of one model and 19 of the other needed a 2nd call. The most frequent refusals: an amount of the prior year, and a unit that is not proven.
+
+## The next 30 companies (ranks 31 to 60, files of 2026-12-28)
+
+28 of the 30 have a public file with a text layer in the notes; [`filings.csv`](filings.csv) holds them after the first 30. All the statements are those of 31/12/2025,
+except São Martinho (31/03/2025). Missing:
+
+- **Auren Participações**: published in a newspaper that refuses the download. No other public copy was found.
+- **Eurofarma**: the site of the company refuses the download, and no other public copy was found.
+
+Doubts: Gol, BTG Pactual Commodities Sertrading, Embraer, Localiza Fleet and São Martinho are newspaper publications, with 3 to 16 very large pages. Arteris
+and Gol filed a 2nd version, and it is not known that the file holds it. The CSN Mineração file has no end marker, though all its pages open. The CVM server was
+not used. 1 search agent asked a public republisher for some thousand documents by number to find 2 files. None of them was used, and this is not done again.
+
+The control of these 28, drawn before the reading with the seed 20261228:
+
+- COMPASS GÁS E ENERGIA S.A. (id 155070)
+- BRK AMBIENTAL PARTICIPAÇÕES S.A. (id 154542)
+- IGUA SANEAMENTO S.A. (id 155708)
+- ALUPAR INVESTIMENTO S/A (id 155099)
+- UNIDAS LOCAÇÕES E SERVIÇOS S.A. (id 155482)
+- LOCALIZA FLEET S.A. (id 154954)
+- TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A. (id 155448)
+- COPEL GERAÇÃO E TRANSMISSÃO S.A. (id 154947)
+- CSN MINERAÇÃO S.A. (id 155318)
+- AXIA ENERGIA NORDESTE S.A. (id 155164)
