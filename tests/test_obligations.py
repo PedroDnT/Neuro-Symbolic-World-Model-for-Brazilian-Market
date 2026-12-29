@@ -399,6 +399,24 @@ def test_a_schedule_with_a_past_year_waits_for_a_review():
     assert [one["status"] for one in rows] == ["refused", "to_review", "agreed"]
 
 
+def test_a_period_after_a_hole_in_its_schedule_waits_for_a_review():
+    from src.obligations.facts import alarms
+
+    def row(period, value, page=49):
+        return {"status": "agreed", "reason": "", "kind": "lease_maturity", "measure": "undiscounted", "period": period, "value": value,
+                "page": page}
+
+    hole = [row("calendar 2027 2027", "86"), row("calendar 2028 2028", "80"), row("calendar 2030 None", "32")]
+    whole = [row("relative 0 12", "11", 15), row("relative 12 24", "12", 15), row("relative 24 None", "13", 15)]
+    fiscal = [row("calendar 2026 2027", "21", 2), row("calendar 2027 2028", "22", 2), row("calendar 2028 None", "23", 2)]
+    other = [row("relative 12 24", "31", 16), row("relative 24 None", "32", 16), row("relative 36 None", "32", 16)]
+    alarms(other, Decimal(1000))
+    assert [one["status"] for one in other] == ["agreed", "agreed", "to_review"]
+    alarms(hole + whole + fiscal, Decimal(1000))
+    assert [one["status"] for one in hole + whole + fiscal] == ["agreed", "agreed", "to_review"] + ["agreed"] * 6
+    assert hole[2]["value"] == "32"
+
+
 def test_the_3rd_reading_scores_accepted_and_right_claims():
     from src.obligations.third import claim_key, rates
 

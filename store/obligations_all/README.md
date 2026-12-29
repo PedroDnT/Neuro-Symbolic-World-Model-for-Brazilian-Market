@@ -205,4 +205,8 @@ The facts of the first 86 companies did not change.
 
 **A kind of error that repeats.** The errors of InterCement and of União Química are the same: a schedule with a hole between 2 periods, because the filing prints the label of
 the last period badly. In the 113 companies, 10 schedules of 6 companies have such a hole among their `agreed` facts: Raízen (2), Simpar (2), JSL (3), VLI, InterCement and União Química.
-In the controls of ranks 61 to 120 these are exactly the 2 errors. No alarm exists for it yet, so these facts are still `agreed`: do not use the last period of these schedules without a look at the page.
+In the controls of ranks 61 to 120 these are exactly the 2 errors.
+
+The owner asked for an alarm, and [`facts.csv`](facts.csv) has it: a period that starts after a hole goes to `to_review`, and the other periods stay. It moves 9 `agreed`
+facts (Raízen 2, Simpar 2, JSL 3, InterCement 1, União Química 1), so the 113 companies now have 841 `agreed` and 516 `to_review`. The hole of VLI is no fault of a label: the
+periods between are only `to_review`. The results of the controls above are those before this alarm. It was found after them, so it needs a control of new facts.

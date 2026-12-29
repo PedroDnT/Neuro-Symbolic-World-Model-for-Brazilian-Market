@@ -58,6 +58,19 @@ def alarms(rows: list[dict], debt: Decimal) -> None:
         if not any(abs(total - balance) * 50 <= balance for balance in sums):  # within 2 %
             for row in schedule:
                 move(row, "the periods do not add up to a lease balance")
+    # A period that starts after a hole in its schedule: the filing often prints the label of the last period badly.
+    # It comes last, so that the sum above still sees the whole schedule.
+    schedules = defaultdict(list)
+    for row in money:
+        if row["kind"] == "lease_maturity":
+            basis, start, end = row["period"].split()
+            schedules[row.get("page"), row["measure"], basis].append((int(start), end, row))
+    for (_, _, basis), periods in schedules.items():
+        step = 1 if basis == "calendar" else 0  # years are inclusive, months are not
+        for start, _, row in periods:
+            before = [int(end) for first, end, _ in periods if first < start and end != "None"]
+            if before and max(before) + step < start:
+                move(row, "the schedule has a hole before this period")
 
 
 def table(store: Path, out: Path, debts: dict[int, Decimal]) -> list[dict]:
