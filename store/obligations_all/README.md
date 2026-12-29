@@ -210,3 +210,50 @@ In the controls of ranks 61 to 120 these are exactly the 2 errors.
 The owner asked for an alarm, and [`facts.csv`](facts.csv) has it: a period that starts after a hole goes to `to_review`, and the other periods stay. It moves 9 `agreed`
 facts (Raízen 2, Simpar 2, JSL 3, InterCement 1, União Química 1), so the 113 companies now have 841 `agreed` and 516 `to_review`. The hole of VLI is no fault of a label: the
 periods between are only `to_review`. The results of the controls above are those before this alarm. It was found after them, so it needs a control of new facts.
+
+## Ranks 121 to 150 (files of 2026-12-29)
+
+27 of the 30 have a public file with a text layer in the notes; [`filings.csv`](filings.csv) holds them after the first 113. All the statements are those of 31/12/2025.
+Missing: **Patrimar** and **CPFL Energias Renováveis** (their sites refuse the download) and **Aeris** (its only public file has no text layer).
+
+Doubts:
+
+- **Vitru** filed 3 versions and **Solar Bebidas** 2. The files are earlier versions, and nobody could see what the last ones changed.
+- **Light Energia**: a copy marked as version 2 exists. The version of this file is not known.
+- **Guararapes**: 8 pages of the notes (80, 88, 90, 92, 95, 97, 98 and 101 of the PDF) hold a table as an image. The models and the readers cannot see them. Page 80 is the loans note.
+- **General Shopping**: some tables of the risk note (pages 71, 73 and 74 of the PDF) are images.
+- **Gafisa**: the heading of 1 page says 30 September, but its columns say 31/12/2025.
+- 3 files come from public republishers: General Shopping, Helbor and Log-In. The CVM server was not used.
+
+The rule of the control is the one written for ranks 61 to 90: a wrong period counts as wrong, the facts are those after all the alarms, and 95 % must be right. The alarm for a schedule with a hole is now one of them.
+The control of these 27, drawn before the reading with the seed 20261231:
+
+- GUARARAPES CONFECCOES S.A. (id 154721)
+- VITRU EDUCAÇÃO S.A. (id 156065)
+- IRANI PAPEL E EMBALAGEM S.A. (id 154822)
+- MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A. (id 155467)
+- FGR INCORPORAÇÕES S.A. (id 155244)
+- LIGHT ENERGIA S.A. (id 155563)
+- TECIDOS E ARMARINHOS MIGUEL BARTOLOMEU S.A. (id 155608)
+- ORIZON MEIO AMBIENTE S.A. (id 155711)
+- EVEN CONSTRUTORA E INCORPORADORA S.A. (id 155582)
+- HÉLIO VALGAS SOLAR PARTICIPAÇÕES S.A. (id 155278)
+
+### The result of ranks 121 to 150
+
+The 2 models read the 27 filings for US$ 0.34: 54 of 54 readings finished. [`facts.csv`](facts.csv) has 119 more facts `agreed`, 89 `to_review` and 66 `refused`.
+The facts of the first 113 companies did not change. The 140 companies now have 960 `agreed`, 605 `to_review` and 272 `refused`.
+
+**37 of 37 `agreed` facts of the 10 companies are right.** Both readers give each of them, and the doubtful ones were compared with the page once more. **The rule of 95 % is met.**
+But the sample is small: the 95 % interval is 91 % to 100 % (Wilson), and the facts of 1 company are not independent, so the true interval is wider.
+
+**This group gives fewer facts.** Both readers give 84 facts of the 10 companies: 37 are `agreed`, 35 are `to_review` and 12 are absent. So more than half of the proven facts wait or are missing.
+
+- 21 lease periods wait because "the periods do not add up to a lease balance". For Light Energia and Orizon (11 periods) they do add up: 3,527 + 17,610 = 21,137 and 47,534 + 51,419 = 98,953
+  (R$ thousand). The filing prints the current part apart from the years, and the alarm adds each of the 2 alone. Irani (5) misses the current part, which only 1 model gave. Guararapes (5) misses
+  the last period: its label "Demais anos" prints no year, so the check refuses it.
+- Whirlpool and Solar Bebidas lose facts because the check does not find the unit or does not know the label ("≤ 01"). Desktop loses 14 periods, which the check reads as a table of 2024.
+  These refusals were not compared with the pages.
+- General Shopping, FGR and HBR Realty have no `agreed` fact.
+- No alarm for a past year or for a hole moved a fact here. So these 2 alarms are still not proven on new facts.
+- The readers are AI agents, and the person who compared the pages is one too.

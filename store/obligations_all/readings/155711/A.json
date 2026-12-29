@@ -1,0 +1,413 @@
+{
+ "reader": "A",
+ "id_doc": 155711,
+ "notes": [
+  "p47: the printed total of related party liabilities, 318.930, mixes the owner (217.070, shareholder_loan) with sister companies (other), so the parts are given and not the total.",
+  "p47-p48: the company says that the balance with its owner is a current account without interest and not a specific loan contract (mútuo); it is still given as shareholder_loan.",
+  "p47: the text says that the related party balances are 'substancialmente' current accounts, so the nature of each small line is not proven alone.",
+  "p72-p73: the non-current schedule starts with 2026 although the reference date is 31/12/2025; the labels can be 1 year old, and they are copied as printed.",
+  "p95: the liquidity table prints a second carrying schedule of the leases (3.612, 10.282, 27.417, 39.923, 17.719, total 98.953) with relative periods; only the schedule of the lease note is given.",
+  "p10: the earn-out of Oeste Paulista is printed without an amount, and no page says if it is open at 31/12/2025; it is given with empty amounts.",
+  "p79: the 973 for CTR Santa Luzia is in the note 'Contas a pagar', and p50 prints 2.254 for CGR Cuiabá and CGR Ambiental in another note; they are taken as 2 balances.",
+  "p50: 'Outros títulos a pagar' 3.823 are 'principalmente' agreements with suppliers paid in instalments, and no interest is stated.",
+  "p72: the text prints 99.387 for the lease contracts in the right of use, which differs from the liability of 98.953 in the table; the table is used.",
+  "p80: share warrants (bônus de subscrição) stand in equity and are left out of share_financing."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 72,
+   "quote": "Saldo em 31 de dezembro de 2025 52.580 98.953",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "arrendamentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "98.953"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 47,
+   "quote": "Orizon Valorização de Resíduos S.A. (1) 215.117 - 217.070 1.953",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "conta corrente",
+   "counterparty": "Orizon Valorização de Resíduos S.A.",
+   "measure": "balance",
+   "amounts": [
+    "217.070"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 47,
+   "quote": "FOXX URE-JP 1.445 - 1.445 -",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "contas correntes",
+   "counterparty": "FOXX URE-JP",
+   "measure": "balance",
+   "amounts": [
+    "1.445"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 47,
+   "quote": "UTE Paulínia 9.291 3.322 9.291 3.322",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "contas correntes",
+   "counterparty": "UTE Paulínia",
+   "measure": "balance",
+   "amounts": [
+    "9.291"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 47,
+   "quote": "Orizon Biometano Paulínia 61.524 61.523 61.524 61.523",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "contas correntes",
+   "counterparty": "Orizon Biometano Paulínia",
+   "measure": "balance",
+   "amounts": [
+    "61.524"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 47,
+   "quote": "Orizon Energia 3.512 2.899 5.514 4.902",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "contas correntes",
+   "counterparty": "Orizon Energia",
+   "measure": "balance",
+   "amounts": [
+    "5.514"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 47,
+   "quote": "Foxx Holding - - 2.933 2.933",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "contas correntes",
+   "counterparty": "Foxx Holding",
+   "measure": "balance",
+   "amounts": [
+    "2.933"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 47,
+   "quote": "Foxx Inova - - 20.694 20.694",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "contas correntes",
+   "counterparty": "Foxx Inova",
+   "measure": "balance",
+   "amounts": [
+    "20.694"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 47,
+   "quote": "Barueri Energia - - 8 8",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "contas correntes",
+   "counterparty": "Barueri Energia",
+   "measure": "balance",
+   "amounts": [
+    "8"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 47,
+   "quote": "VAMTEC HAZTEC 334 - 334 -",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "contas correntes",
+   "counterparty": "VAMTEC HAZTEC",
+   "measure": "balance",
+   "amounts": [
+    "334"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 47,
+   "quote": "H.S.Beserra Construções e Serviços Eirel - - 117 102",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "contas correntes",
+   "counterparty": "H.S.Beserra Construções e Serviços Eirel",
+   "measure": "balance",
+   "amounts": [
+    "117"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 50,
+   "quote": "Aquisições a pagar (1) - - 2.254 3.292",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Aquisições a pagar",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "2.254"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 79,
+   "quote": "Adicionalmente, nesta rubrica há montante de R$973 em 31 de dezembro de 2025, referente a \nsaldo residual da CTR Santa Luzia.",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "saldo residual da CTR Santa Luzia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "973"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 10,
+   "quote": "Transação incluiu ainda uma parcela variável do preço de aquisição (earn-out), sujeita a \nmétricas específicas definidas nos documentos da operação.",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "parcela variável do preço de aquisição (earn-out)",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": null,
+   "unit_as_written": null,
+   "recorded": "not_stated"
+  },
+  {
+   "page": 50,
+   "quote": "Outros títulos a pagar (2) 1.287 1.476 3.823 2.008",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Outros títulos a pagar",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "3.823"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 72,
+   "quote": "Circulante 28.739 47.534",
+   "period_label": "Circulante",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "47.534"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 73,
+   "quote": "2026 6.185 19.538",
+   "period_label": "2026",
+   "period_basis": "calendar",
+   "first_year": "2026",
+   "starts_after_first_year": false,
+   "last_year": "2026",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "19.538"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 73,
+   "quote": "2027 3.576 12.489",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "12.489"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 73,
+   "quote": "2028 441 1.673",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "1.673"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 73,
+   "quote": "2029 486 1.356",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "1.356"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 73,
+   "quote": "2030 em diante 13.153 16.363",
+   "period_label": "2030 em diante",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "16.363"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "id_doc": 155097,
+ "company": "CONCESSIONÁRIA DA LINHA 4 DO METRÔ DE SÃO PAULO S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "9a9a38d7629b6f4e1c59a444f86044e8908d0c60150bb1282a92c2fb5894046c",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T17:40:14+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 52,
+      "quote": "Saldo em 31 de dezembro de 2025 (1.568.339) (449) (1.425.874) (2.994.662)",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "(449)"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.0031111344",
+   "cost_basis": "reported",
+   "input_tokens": 33640,
+   "output_tokens": 1320
+  }
+ ]
+}

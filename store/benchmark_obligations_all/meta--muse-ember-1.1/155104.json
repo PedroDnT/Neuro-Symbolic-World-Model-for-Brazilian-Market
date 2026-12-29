@@ -1,0 +1,98 @@
+{
+ "id_doc": 155104,
+ "company": "HBR REALTY EMPREENDIMENTOS IMOBILIÁRIOS S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "304e0718d492ae9a9cd2cc94423c85ae5e9fbfa0f8f8547b35f47988c15fd80e",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T17:34:46+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 29,
+      "quote": "Total 313.764 338.617",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Contas a pagar de aquisição de imóveis",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "313.764"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores em milhares de reais (R$)",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00295985052",
+   "cost_basis": "reported",
+   "input_tokens": 39993,
+   "output_tokens": 1337
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "reader": "A",
+ "id_doc": 155608,
+ "notes": [
+  "p40 and p25: the FIDC debt is printed net (754.310, p40) and gross of charges to accrue (792.503 less 38.193, p25); the net carrying amount was chosen.",
+  "p16: 'Obrigações por operações vinculadas' 8.194 consolidated is counted in net debt beside the loans, but no page explains it, so it is left out as a possible 'other'.",
+  "p25: the company has a supplier programme (convênio, cessão de crédito), but the 2025 balance of 'Fornecedores risco sacado' is a dash, so supplier_finance is not_found.",
+  "p40: balances payable to related parties Gimat 3.221, Tambasa Empreendimentos 6.790 and Bartomig 6.941 have no explanation of their nature and are left out.",
+  "p33-p34: dividends payable of 722.582 with payment up to 2028 are dividends and are left out.",
+  "p29: the lease schedule is undiscounted only; the current part 94.676 (p40: 17.061 + 77.615) has no carrying schedule beside it, so no 'Circulante' row is given.",
+  "p18: the text gives an average collection term of 60 days for the sales; p8 repeats it, and it is given once."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 29,
+   "quote": "Saldos dos passivos de arrendamento em 31 de dezembro 725.683 654.382",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivos de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "725.683"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 40,
+   "quote": "Tambasa Fundo de Investimentos em Direitos \nCreditórios FIDC 715.098 106.270 754.310 106.270",
+   "source": "table",
+   "kind": "receivables_sold",
+   "name_as_written": "Tambasa Fundo de Investimentos em Direitos \nCreditórios FIDC",
+   "counterparty": "Tambasa Fundo de Investimentos em Direitos \nCreditórios FIDC",
+   "measure": "balance",
+   "amounts": [
+    "754.310"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "loan_note"
+  },
+  {
+   "page": 18,
+   "quote": "produtos cujos recebimentos ocorrem, em média, em 60 dias.",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "recebimentos",
+   "counterparty": null,
+   "measure": "term_days",
+   "amounts": [
+    "60"
+   ],
+   "unit": null,
+   "unit_as_written": null,
+   "recorded": "not_stated"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 29,
+   "quote": "2026 108.856 95.884",
+   "period_label": "2026",
+   "period_basis": "calendar",
+   "first_year": "2026",
+   "starts_after_first_year": false,
+   "last_year": "2026",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "108.856"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 29,
+   "quote": "2027 108.856 95.884",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "108.856"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 29,
+   "quote": "2028 a 2048 1.167.572 998.033",
+   "period_label": "2028 a 2048",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2048",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "1.167.572"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ ]
+}

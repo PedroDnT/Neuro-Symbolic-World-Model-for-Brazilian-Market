@@ -1,0 +1,351 @@
+{
+ "id_doc": 154714,
+ "company": "LOG COMMERCIAL PROPERTIES E PARTICIPAÇÕES",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "54c11cf3bf33f8161e9da78829f5cd4b0c14d45d24b64ff38efe5e01a15ec0b1",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T17:34:13+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "stated_none",
+      "page": 39,
+      "quote": "Além das garantias descritas nas notas 7 e 9, o Grupo não possui ativos dados em garantia, bem como não é garantidor de quaisquer outros tipos de operações de terceiros."
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 26,
+      "quote": "Saldo final 134.900 187.040 - 9.271",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "134.900"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 34,
+      "quote": "Em 31 de dezembro de 2025, o saldo consolidado mantido neste tipo de operações encontra-se apresentado na rubrica de fornecedores e monta em R$1.006 (R$1.538 em 31 de dezembro de 2024).",
+      "source": "text",
+      "kind": "supplier_finance",
+      "name_as_written": "faturas de fornecedores descontadas",
+      "counterparty": "Banco Inter S.A. (Inter)",
+      "measure": "balance",
+      "amounts": [
+       "1.006"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 32,
+      "quote": "Banco Inter S.A. (Inter) [10 - - 105.565 104.167 - - 105.565 104.167",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Banco Inter S.A. (Inter)",
+      "counterparty": "Banco Inter S.A. (Inter)",
+      "measure": "balance",
+      "amounts": [
+       "105.565"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 40,
+      "quote": "Seguro garantia judicial\nGarante ao beneficiário da apólice o pagamento do valor total do débito em discussão,\nGarantia contratada em substituição ao depósito judicial.\n4.062",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro garantia judicial",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "4.062"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 40,
+      "quote": "Seguro Garantia Permuta\nGarante o cumprimento da obrigação, por parte da Companhia, seja financeira\n(pagamento das parcelas devidas) ou de entrega de ABL após a conclusão da obra\nacordada, para o permutante.\n74.468",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro Garantia Permuta",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "74.468"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 40,
+      "quote": "Seguro Garantia/Fiança\nMercado Livre de Energia\nGarante ao fornecedor de energia elétrica, o pagamento dos valores acordados em\ncontratos anualmente.\n1.983",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro Garantia/Fiança Mercado Livre de Energia",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.983"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 26,
+      "quote": "Consolidado 5.971 8.520 10.952 575.562 601.005",
+      "period_label": "Em até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "5.971"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 26,
+      "quote": "Consolidado 5.971 8.520 10.952 575.562 601.005",
+      "period_label": "De 1 a 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "8.520"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 26,
+      "quote": "Consolidado 5.971 8.520 10.952 575.562 601.005",
+      "period_label": "De 2 a 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "10.952"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 26,
+      "quote": "Consolidado 5.971 8.520 10.952 575.562 601.005",
+      "period_label": "Acima de 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "575.562"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00396393822",
+   "cost_basis": "reported",
+   "input_tokens": 41177,
+   "output_tokens": 3998
+  },
+  {
+   "time": "2026-12-29T17:34:23+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "stated_none",
+      "page": 39,
+      "quote": "Além das garantias descritas nas notas 7 e 9, o Grupo não possui ativos dados em garantia, bem como não é garantidor de quaisquer outros tipos de operações de terceiros."
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 34,
+      "quote": "Em 31 de dezembro de 2025, o saldo consolidado mantido neste tipo de operações encontra-se apresentado na rubrica de fornecedores e monta em R$1.006 (R$1.538 em 31 de dezembro de 2024).",
+      "source": "text",
+      "kind": "supplier_finance",
+      "name_as_written": "saldo consolidado mantido neste tipo de operações",
+      "counterparty": "Banco Inter S.A. (Inter)",
+      "measure": "balance",
+      "amounts": [
+       "1.006"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 40,
+      "quote": "Seguro garantia judicial\nGarante ao beneficiário da apólice o pagamento do valor total do débito em discussão,\nreferente a ação distribuída ou a ser distribuída perante uma das Varas Judiciais.\nGarantia contratada em substituição ao depósito judicial.\n4.062",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro garantia judicial",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "4.062"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00104882778",
+   "cost_basis": "reported",
+   "input_tokens": 41562,
+   "output_tokens": 2695
+  }
+ ]
+}

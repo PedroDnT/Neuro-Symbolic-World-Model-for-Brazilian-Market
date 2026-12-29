@@ -1,0 +1,330 @@
+{
+ "reader": "A",
+ "id_doc": 155278,
+ "notes": [
+  "p41 and p54: the group granted options on shares of its SPEs, called 'opções de recompra' on p41 and 'opções de compras outorgadas' on p54; they are given as share_repurchase, but they can be call options of the partners and not a duty to buy.",
+  "p35: 1.607 is due to the owner Comerc Energia S.A. for a sale of shares and its preferential right to receive, not for a loan, so it is left out of shareholder_loan.",
+  "p31: the column 'Principal' holds the payments before the present value adjustment and is given as undiscounted; the column 'Total' is the carrying amount.",
+  "p63: the liquidity table repeats the carrying schedule by year (2026 591 to 2031 em diante 26.493); only the schedule of the lease note is given.",
+  "p49: an expense for 'Fianças e garantias' of 342 exists, but no page describes the guarantee, so bank_guarantee is not_found.",
+  "p66: the purchase of the shares of Liasa in Hélio Valgas III closed in January 2026, after the reference date, and is left out."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 30,
+   "quote": "Saldo final 1.828 788 1.809 845 28.812 27.256 29.123 27.052",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de Arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "29.123"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 41,
+   "quote": "Opção de recompra 5.553 2.016 5.553 2.016",
+   "source": "table",
+   "kind": "share_repurchase",
+   "name_as_written": "Opção de recompra",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "5.553"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 31,
+   "quote": "até 1 ano 4.690 (4.099) 591",
+   "period_label": "até 1 ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "591"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais"
+  },
+  {
+   "page": 31,
+   "quote": "até 2 anos 4.684 (4.013) 671",
+   "period_label": "até 2 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 24,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "671"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais"
+  },
+  {
+   "page": 31,
+   "quote": "até 3 anos 4.608 (3.922) 686",
+   "period_label": "até 3 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 24,
+   "to_months": 36,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "686"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais"
+  },
+  {
+   "page": 31,
+   "quote": "até 4 anos 4.306 (3.834) 472",
+   "period_label": "até 4 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 36,
+   "to_months": 48,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "472"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais"
+  },
+  {
+   "page": 31,
+   "quote": "até 5 anos 4.007 (3.797) 210",
+   "period_label": "até 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 48,
+   "to_months": 60,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "210"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais"
+  },
+  {
+   "page": 31,
+   "quote": "Mais de 5 anos 82.740 (56.247) 26.493",
+   "period_label": "Mais de 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "26.493"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais"
+  },
+  {
+   "page": 31,
+   "quote": "até 1 ano 4.690 (4.099) 591",
+   "period_label": "até 1 ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "4.690"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais"
+  },
+  {
+   "page": 31,
+   "quote": "até 2 anos 4.684 (4.013) 671",
+   "period_label": "até 2 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 24,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "4.684"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais"
+  },
+  {
+   "page": 31,
+   "quote": "até 3 anos 4.608 (3.922) 686",
+   "period_label": "até 3 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 24,
+   "to_months": 36,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "4.608"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais"
+  },
+  {
+   "page": 31,
+   "quote": "até 4 anos 4.306 (3.834) 472",
+   "period_label": "até 4 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 36,
+   "to_months": 48,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "4.306"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais"
+  },
+  {
+   "page": 31,
+   "quote": "até 5 anos 4.007 (3.797) 210",
+   "period_label": "até 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 48,
+   "to_months": 60,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "4.007"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais"
+  },
+  {
+   "page": 31,
+   "quote": "Mais de 5 anos 82.740 (56.247) 26.493",
+   "period_label": "Mais de 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "82.740"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais"
+  }
+ ]
+}

@@ -1,0 +1,577 @@
+{
+ "id_doc": 155261,
+ "company": "LOG-IN LOGISTICA INTERMODAL S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "843f996cd037bbdf5cf8df5bdf9a2c25baba3bf723a6dd2318dd3be08d050d63",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T17:38:40+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "other",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 20,
+      "quote": "Saldos em 31.12.2025 340.698 125.216",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "obrigações com arrendamento mercantil",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "340.698"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$, exceto quando indicado de outra forma",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 22,
+      "quote": "Risco Sacado (f) R$ - - Mar 26 23.634 11.008 15.695 6.495",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Risco Sacado (f)",
+      "counterparty": "Banco Itaú, Banco Sofisa, Banco do Brasil, BV (Votorantim), Banco Safra, Banco Bradesco, Direta Securitizadora, Banco ABC.",
+      "measure": "balance",
+      "amounts": [
+       "23.634"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$, exceto quando indicado de outra forma",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 23,
+      "quote": "▪ Fiança bancária no valor de face de R$6.318 (cascos 506, 507 e 508).",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "Fiança bancária",
+      "counterparty": "BNDES/FMM",
+      "measure": "balance",
+      "amounts": [
+       "6.318"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$, exceto quando indicado de outra forma",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 23,
+      "quote": "▪ Fiança bancária no valor de face de R$76.597 .",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "Fiança bancária",
+      "counterparty": "BNDES/FINAME",
+      "measure": "balance",
+      "amounts": [
+       "76.597"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$, exceto quando indicado de outra forma",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 25,
+      "quote": "Para o processo trabalhista RT-189-1996-055-01-00-4, foi realizada a fiança bancária no valor atualizado de R$ 13.441.",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "fiança bancária",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "13.441"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$, exceto quando indicado de outra forma",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 37,
+      "quote": "Seguro Garantia Locatícia Escritório RJ 613 42",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro Garantía Locatícia Escritório RJ",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "613"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$, exceto quando indicado de outra forma",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 37,
+      "quote": "Seguro Garantia Locatícia Escritório SP 1.119 13",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro Garantía Locatícia Escritório SP",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.119"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$, exceto quando indicado de outra forma",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 37,
+      "quote": "Seguro Garantia Contratual TVV 61.637 973",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro Garantía Contratual TVV",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "61.637"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$, exceto quando indicado de outra forma",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 37,
+      "quote": "Seguro Garantia Judicial 82.743 1.395 Diversos*",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro Garantía Judicial",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "82.743"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$, exceto quando indicado de outra forma",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 37,
+      "quote": "Seguro Garantia Recursal 2.984 55 Diversos**",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro Garantie Recursal",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "2.984"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$, exceto quando indicado de outra forma",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 20,
+      "quote": "2026 113.522 78.699",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "113.522"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$, exceto quando indicado de outra forma"
+     },
+     {
+      "page": 20,
+      "quote": "2027 39.108 10.343",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "39.108"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$, exceto quando indicado de outra forma"
+     },
+     {
+      "page": 20,
+      "quote": "2028 26.161 5.353",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "26.161"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$, exceto quando indicado de outra forma"
+     },
+     {
+      "page": 20,
+      "quote": "2029 25.070 5.493",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "25.070"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$, exceto quando indicado de outra forma"
+     },
+     {
+      "page": 20,
+      "quote": "2030 a 2048 136.837 25.328",
+      "period_label": "2030 a 2048",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2048",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "136.837"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$, exceto quando indicado de outra forma"
+     },
+     {
+      "page": 33,
+      "quote": "Arrendamentos 559.665 41.185 110.471 195.195 212.815",
+      "period_label": "De 0 a 3 meses",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 3,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "41.185"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$, exceto quando indicado de outra forma"
+     },
+     {
+      "page": 33,
+      "quote": "Arrendamentos 559.665 41.185 110.471 195.195 212.815",
+      "period_label": "De 3 meses a 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 3,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "110.471"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$, exceto quando indicado de outra forma"
+     },
+     {
+      "page": 33,
+      "quote": "Arrendamentos 559.665 41.185 110.471 195.195 212.815",
+      "period_label": "De 1 a 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "195.195"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$, exceto quando indicado de outra forma"
+     },
+     {
+      "page": 33,
+      "quote": "Arrendamentos 559.665 41.185 110.471 195.195 212.815",
+      "period_label": "Mais de 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "212.815"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$, exceto quando indicado de outra forma"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00631372104",
+   "cost_basis": "reported",
+   "input_tokens": 44414,
+   "output_tokens": 11028
+  },
+  {
+   "time": "2026-12-29T17:39:47+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 37,
+      "quote": "Seguro Garantie Locatícia Escritório RJ 613 42",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro Garantie Locatícia Escritório RJ",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "613"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$, exceto quando indicado de outra forma",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 37,
+      "quote": "Seguro Garantie Locatícia Escritório SP 1.119 13",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro Garantie Locatícia Escritório SP",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.119"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$, exceto quando indicado de outra forma",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 37,
+      "quote": "Seguro Garantie Contratual TVV 61.637 973",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro Garantie Contratual TVV",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "61.637"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$, exceto quando indicado de outra forma",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 37,
+      "quote": "Seguro Garantie Judicial 82.743 1.395 Diversos*\nSeguro Garantie Recursal 2.984 55 Diversos**\n* Diversas apólices onde a mais antiga tem vigência de 24/03/2021 a 24/03/2026 e a mais recente, 24/09/2025 a 24/09/2030",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro Garantie Judicial",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "82.743"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$, exceto quando indicado de outra forma",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 37,
+      "quote": "Seguro Garantie Recursal 2.984 55 Diversos**\n* Diversas apólices onde a mais antiga tem vigência de 24/03/2021 a 24/03/2026 e a mais recente, 24/09/2025 a 24/09/2030\n** Diversas apólices onde a mais antiga tem vigência de 21/01/2022 a 21/01/2027 e a mais recente, 03/12/2025 a 03/12/2030",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro Garantie Recursal",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "2.984"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$, exceto quando indicado de outra forma",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 33,
+      "quote": "Arrendamentos 559.665 41.185 110.471 195.195 212.815",
+      "period_label": "De 0 a 3 meses",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": 3,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "41.185"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$, exceto quando indicado de outra forma"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00532908684",
+   "cost_basis": "reported",
+   "input_tokens": 45261,
+   "output_tokens": 20164
+  }
+ ]
+}
