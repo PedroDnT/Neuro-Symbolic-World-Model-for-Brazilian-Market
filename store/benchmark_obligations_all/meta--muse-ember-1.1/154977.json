@@ -1,0 +1,428 @@
+{
+ "id_doc": 154977,
+ "company": "EMPREENDIMENTOS PAGUE MENOS S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "4f18fe19fa841f90dfb46d2cd0bbaacb95e3003b0c0615524381babbe783798c",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T17:34:41+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 22,
+      "quote": "Imóveis 1.645.446 1.693.541 1.886.293 1.990.711 Equipamentos de informática 52.681 69.804 52.681 69.804 Máquinas e equipamentos 17.918 30.206 17.918 30.206 1.716.045 1.793.551 1.956.892 2.090.721",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "arrendamentos a pagar",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.956.892"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 17,
+      "quote": "Fornecedores – convênio (i) 257.307 218.702 361.587 256.006",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Fornecedores – convênio",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "361.587"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "Fianças bancárias 24.055 26.272",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Fianças bancárias",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "24.055"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 23,
+      "quote": "Circulante 257.125 20.181 12.058 289.364",
+      "period_label": "Circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "289.364"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 24,
+      "quote": "1 a 2 anos 242.039 261.299 303.550 339.571",
+      "period_label": "1 a 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "303.550"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 24,
+      "quote": "2 a 5 anos 525.316 524.483 600.627 630.648",
+      "period_label": "2 a 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 60,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "600.627"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 24,
+      "quote": "Acima de 5 anos 729.302 790.587 763.351 821.753",
+      "period_label": "Acima de 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "763.351"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 37,
+      "quote": "Arrendamento mercantil (Nota 15) (1.956.892) (2.836.982) (469.199) (393.232) (852.684) (1.121.867)",
+      "period_label": "1 ano ou menos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "(469.199)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 37,
+      "quote": "Arrendamento mercantil (Nota 15) (1.956.892) (2.836.982) (469.199) (393.232) (852.684) (1.121.867)",
+      "period_label": "Entre 1 e 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "(393.232)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 37,
+      "quote": "Arrendamento mercantil (Nota 15) (1.956.892) (2.836.982) (469.199) (393.232) (852.684) (1.121.867)",
+      "period_label": "Entre 2 e 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "(852.684)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 37,
+      "quote": "Arrendamento mercantil (Nota 15) (1.956.892) (2.836.982) (469.199) (393.232) (852.684) (1.121.867)",
+      "period_label": "Acima de 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "(1.121.867)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00347987772",
+   "cost_basis": "reported",
+   "input_tokens": 36697,
+   "output_tokens": 3497
+  },
+  {
+   "time": "2026-12-29T17:34:48+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [],
+    "lease_maturities": [
+     {
+      "page": 37,
+      "quote": "Arrendamento mercantil (Nota 15) (1.956.892) (2.836.982) (469.199) (393.232) (852.684) (1.121.867)",
+      "period_label": "1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "(469.199)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 37,
+      "quote": "Arrendamento mercantil (Nota 15) (1.956.892) (2.836.982) (469.199) (393.232) (852.684) (1.121.867)",
+      "period_label": "Entre 1",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "(393.232)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 37,
+      "quote": "Arrendamento mercantil (Nota 15) (1.956.892) (2.836.982) (469.199) (393.232) (852.684) (1.121.867)",
+      "period_label": "Entre 2 e",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "(852.684)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 37,
+      "quote": "Arrendamento mercantil (Nota 15) (1.956.892) (2.836.982) (469.199) (393.232) (852.684) (1.121.867)",
+      "period_label": "Acima",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "(1.121.867)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00141861258",
+   "cost_basis": "reported",
+   "input_tokens": 37366,
+   "output_tokens": 3731
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "reader": "B",
+ "id_doc": 154721,
+ "notes": [
+  "Page 2: only this page prints the unit (\"arredondados para o milhar mais próximo\"), so every item copies \"milhar\" from it.",
+  "Page 9: the remainder of the Midway Mall price was assigned without recourse to Banco BTG Pactual; the page prints no amount for it (only the total 1.610.000, the 805.000 received and the cost 198.438), so the item has empty amounts, and the measure period_total is a choice.",
+  "Page 17: the R$ 1.427.069 that the parent received early from Lojas Riachuelo is inside the group and eliminated, so it is no item.",
+  "Page 17: the assignment of 50.461 to FIDC Midway EP is inside the group, because the fund is consolidated and Lojas Riachuelo holds all its subordinated quotas, so it is no item.",
+  "Page 25: the supplier line gives 4,3 months as average term, which is not a term_days of receivables_sold; no volume of the period is printed.",
+  "Pages 26 and 46: R$ 21.486 that Midway Financeira took from directors and executives (natural persons) is inside loans, and the pages do not say that they are shareholders, so it is no shareholder_loan.",
+  "Page 31: the check refuses the last period of the schedule, so it is left out: lease maturity, carrying, 221.855, quote \"Demais anos 221.855\" (relative, 60 months to null); reason label_months_mismatch, because the label prints no year and no distance; the 5 given periods and this one add up to 1.069.523.",
+  "Page 31: the nominal liability 1.231.698 (CVM benchmark) and the second schedule of 716.940 (variable rents that are not in the liability) are not used.",
+  "Page 6: the liquidity table repeats the same carrying amounts of the leases in 3 wider periods, so only the schedule of page 31 is given.",
+  "Page 32: the balance payable to card administrators is an operating payable, so it is no item.",
+  "Page 52: the total 1.131.723 joins the guarantees of the parent and of the subsidiaries, and seguro garantia with carta de fiança; it covers the guarantees for lawsuits named on page 36."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 30,
+   "quote": "Saldo em 31 de dezembro de 2025 1.069.523",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "PASSIVO DE ARRENDAMENTO",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.069.523"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhar",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 25,
+   "quote": "Fornecedor - \"Antecipação\" 1,7 a.m. 4,3 meses 2026 58.352 232.720",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Fornecedor - \"Antecipação\"",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "58.352"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhar",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 17,
+   "quote": "No exercício findo em 31 de dezembro de 2025, a Controlada Lojas Riachuelo realizou a antecipação de recebíveis de cartão de \ncrédito de terceiros no valor total de R$ 2.258.678",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "antecipação de recebíveis",
+   "counterparty": null,
+   "measure": "period_total",
+   "amounts": [
+    "2.258.678"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhar",
+   "recorded": "not_stated"
+  },
+  {
+   "page": 9,
+   "quote": "foi antecipado integralmente por meio de uma operação de \ncessão de recebíveis sem direito de regresso, com o Banco BTG Pactual S.A.",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "cessão de recebíveis sem direito de regresso",
+   "counterparty": "Banco BTG Pactual S.A.",
+   "measure": "period_total",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "not_stated"
+  },
+  {
+   "page": 52,
+   "quote": " Carta de fiança concedida por bancos como garantia em processos judiciais e financiamentos 697\n 1.131.723",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Carta de fiança",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.131.723"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhar",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 31,
+   "quote": "2026 223.798",
+   "period_label": "2026",
+   "period_basis": "calendar",
+   "first_year": "2026",
+   "starts_after_first_year": false,
+   "last_year": "2026",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "223.798"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhar"
+  },
+  {
+   "page": 31,
+   "quote": "2027 218.357",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "218.357"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhar"
+  },
+  {
+   "page": 31,
+   "quote": "2028 179.807",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "179.807"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhar"
+  },
+  {
+   "page": 31,
+   "quote": "2029 133.697",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "133.697"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhar"
+  },
+  {
+   "page": 31,
+   "quote": "2030 92.009",
+   "period_label": "2030",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": false,
+   "last_year": "2030",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "92.009"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhar"
+  }
+ ]
+}

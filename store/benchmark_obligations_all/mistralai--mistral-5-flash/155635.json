@@ -1,0 +1,229 @@
+{
+ "id_doc": 155635,
+ "company": "HELBOR EMPREENDIMENTOS S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "88f6c56e8333fb1bcfc89377bfdec3a7534c19807d453583348252506cec7446",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T17:37:27+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 31,
+      "quote": "Arrendamento mercantil a pagar 22.838 11.575 32.622 25.506",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamento mercantil a pagar",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "32.622"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 31,
+      "quote": "Aquisições de participações societárias 150.370 161.819 1.077 11.834",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Aquisições de participações societárias",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.077"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 23,
+      "quote": "Total passivo circulante 2.023.991 1.803.822 101.099 116.140",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Total passivo circulante",
+      "counterparty": "partes relacionadas",
+      "measure": "balance",
+      "amounts": [
+       "101.099"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 42,
+      "quote": "Os créditos garantidos somam R$ 470.214 conforme demonstrado a seguir:",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "cartas de fiança",
+      "counterparty": "bancos de primeira linha",
+      "measure": "balance",
+      "amounts": [
+       "470.214"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00433640196",
+   "cost_basis": "reported",
+   "input_tokens": 41471,
+   "output_tokens": 3736
+  },
+  {
+   "time": "2026-12-29T17:37:53+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 42,
+      "quote": "Os créditos garantidos somam R$ 470.214 conforme demonstrado a seguir:",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "créditos garantidos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "470.214"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00153948564",
+   "cost_basis": "reported",
+   "input_tokens": 41699,
+   "output_tokens": 4514
+  }
+ ]
+}

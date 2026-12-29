@@ -1,0 +1,199 @@
+{
+ "id_doc": 155244,
+ "company": "FGR INCORPORAÇÕES S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "6e7cb45eddfd8471902e0e4cd3089de69dd54437039122c46ac52f0625912048",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T17:37:56+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 27,
+      "quote": "FGR Urbanismo Natal SPE – Ltda. 4.246 430 3.762 160 3.762 203",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Adiantamentos de recursos a parceiros",
+      "counterparty": "FGR Urbanismo Natal SPE – Ltda.",
+      "measure": "balance",
+      "amounts": [
+       "430"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.0072232182",
+   "cost_basis": "reported",
+   "input_tokens": 53485,
+   "output_tokens": 11681
+  },
+  {
+   "time": "2026-12-29T17:39:13+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 59,
+      "quote": "Adiantamentos de recursos a parceiros (241.474) - (430) -",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Adiantamentos de recursos a parceiros",
+      "counterparty": "FGR Urbanismo Natal SPE – Ltda.",
+      "measure": "balance",
+      "amounts": [
+       "(430)"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 59,
+      "quote": "Compromissos com parceiros (43.809) - (629.953) -",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Compromissos com parceiros",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "(629.953)"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.0018217188",
+   "cost_basis": "reported",
+   "input_tokens": 53698,
+   "output_tokens": 5291
+  }
+ ]
+}

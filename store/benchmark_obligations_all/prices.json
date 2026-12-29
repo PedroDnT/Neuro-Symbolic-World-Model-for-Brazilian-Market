@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "read_at": "2026-12-29T01:40:10+00:00",
+ "read_at": "2026-12-29T17:43:59+00:00",
  "data": [
   {
    "id": "moonshotai/kimi-k3.2-flash",
@@ -926,7 +926,7 @@
    "context_length": 1048576,
    "top_provider": {
     "context_length": 1048576,
-    "max_completion_tokens": 943718,
+    "max_completion_tokens": 393216,
     "is_moderated": false
    },
    "supported_parameters": [
@@ -967,9 +967,9 @@
     "instruct_type": null
    },
    "pricing": {
-    "prompt": "0.00000002",
-    "completion": "0.0000001",
-    "input_cache_read": "0.000000018"
+    "prompt": "0.000000015",
+    "completion": "0.00000006",
+    "input_cache_read": "0.0000000003"
    }
   },
   {
@@ -1015,9 +1015,9 @@
     "instruct_type": null
    },
    "pricing": {
-    "prompt": "0.000000023",
+    "prompt": "0.000000038",
     "completion": "0.000000135",
-    "input_cache_read": "0.000000001"
+    "input_cache_read": "0.000000002"
    }
   },
   {
@@ -3377,8 +3377,8 @@
    "canonical_slug": "thinkingmachines/inkling-2-small-20261107",
    "context_length": 1048576,
    "top_provider": {
-    "context_length": 1048576,
-    "max_completion_tokens": 943718,
+    "context_length": 262144,
+    "max_completion_tokens": 40960,
     "is_moderated": false
    },
    "supported_parameters": [
@@ -3417,9 +3417,8 @@
     "instruct_type": null
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000005",
-    "input_cache_read": "0.00000003"
+    "prompt": "0.00000019",
+    "completion": "0.0000015"
    }
   },
   {
@@ -4496,9 +4495,9 @@
     "instruct_type": null
    },
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015",
+    "prompt": "0.000000075",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075",
     "overrides": [
      {
       "utc_start": 1500,
@@ -7016,7 +7015,7 @@
    "context_length": 1048576,
    "top_provider": {
     "context_length": 1048576,
-    "max_completion_tokens": 943718,
+    "max_completion_tokens": 393216,
     "is_moderated": false
    },
    "supported_parameters": [
@@ -7057,9 +7056,9 @@
     "instruct_type": null
    },
    "pricing": {
-    "prompt": "0.00000002",
-    "completion": "0.0000001",
-    "input_cache_read": "0.000000018"
+    "prompt": "0.000000015",
+    "completion": "0.00000006",
+    "input_cache_read": "0.0000000003"
    }
   },
   {
@@ -13313,7 +13312,7 @@
     "instruct_type": null
    },
    "pricing": {
-    "prompt": "0.00000089",
+    "prompt": "0.00000087894",
     "completion": "0.0000015069",
     "input_cache_read": "0.0000002"
    }
@@ -13689,9 +13688,9 @@
     "instruct_type": null
    },
    "pricing": {
-    "prompt": "0.00000006375",
-    "completion": "0.00000019125",
-    "input_cache_read": "0.000000031875"
+    "prompt": "0.000000075",
+    "completion": "0.000000225",
+    "input_cache_read": "0.0000000375"
    }
   },
   {
@@ -13826,9 +13825,9 @@
     "instruct_type": null
    },
    "pricing": {
-    "prompt": "0.00000008",
-    "completion": "0.000000133",
-    "input_cache_read": "0.00000004"
+    "prompt": "0.000000083",
+    "completion": "0.000000139",
+    "input_cache_read": "0.000000042"
    }
   },
   {

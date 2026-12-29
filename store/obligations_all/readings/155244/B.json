@@ -1,0 +1,87 @@
+{
+ "reader": "B",
+ "id_doc": 155244,
+ "notes": [
+  "Page 27: the liability of 430 to a related partner stays open in the consolidated column, and page 59 calls it 'Adiantamentos de recursos a parceiros'; another page lists FGR Natal as a subsidiary, so the kind other is doubtful.",
+  "Page 43: 'Compromissos com parceiros' (629.953 consolidated, 'obrigações financeiras' with monetary update) is owed to owners of land for a percentage of the sales, so it is read as a purchase of land and left out; a reader can also see it as other.",
+  "Page 40: the assignment of receivables guarantees loans, so it is a pledge and not receivables_sold.",
+  "Page 62: the assignment of real-estate credits of R$250.000 is an event of January 2026, after the reference date, and is not given.",
+  "The filing prints no lease liability at the reference date; the aircraft 'leasing financeiro' stands in the loan note with a dash in 2025.",
+  "Page 21: the text says that the new disclosure rules had no impact, which is no clear statement that the company has no supplier finance.",
+  "Page 32: the text on the increase of the stake in AR Agropecuária prints no amount that is still payable."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 27,
+   "quote": "FGR Urbanismo Natal SPE – Ltda. 4.246 430 3.762 160 3.762 203",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Partes relacionadas (parceiros)",
+   "counterparty": "FGR Urbanismo Natal SPE – Ltda.",
+   "measure": "balance",
+   "amounts": [
+    "430"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": []
+}

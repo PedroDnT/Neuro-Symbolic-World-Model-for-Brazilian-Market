@@ -1,0 +1,287 @@
+{
+ "id_doc": 155582,
+ "company": "EVEN CONSTRUTORA E INCORPORADORA S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "cce33445e1451679fc4536f12ce9c463188ae409cb35d17466dde9667d3b3106",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T17:40:24+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 23,
+      "quote": "Variação do INCC - permuta financeira (*) - - 708.478 971.798",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Variação do INCC - permuta financeira (*)",
+      "counterparty": "demais sócios participantes",
+      "measure": "balance",
+      "amounts": [
+       "708.478"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 25,
+      "quote": "Em garantia da entrega das unidades, objeto das permutas, foram firmados termos de confissão de dívida, garantidos por fiança bancária.",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "fiança bancária",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": "not_stated",
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     },
+     {
+      "page": 28,
+      "quote": "Ações sujeitas a recompra (i) 756.646 7.634",
+      "source": "table",
+      "kind": "share_repurchase",
+      "name_as_written": "Ações sujeitas a recompra (i)",
+      "counterparty": "beneficiários do plano",
+      "measure": "balance",
+      "amounts": [
+       "7.634"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 29,
+      "quote": "o montante de R$ 12.113 foi reclassificado para o passivo",
+      "source": "text",
+      "kind": "share_repurchase",
+      "name_as_written": "obrigação futura da empresa",
+      "counterparty": "beneficiários",
+      "measure": "balance",
+      "amounts": [
+       "12.113"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 35,
+      "quote": "Fazenda Roseira Gamma Empreendimentos Imobiliários Cpe S.A. (ii) - - - - - - 66 66",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Fazenda Roseira Gamma Empreendimentos Imobiliários Cpe S.A. (ii)",
+      "counterparty": "acionistas não controladores",
+      "measure": "balance",
+      "amounts": [
+       "66"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 35,
+      "quote": "Fazenda Roseira Eta Empreendimentos Imobiliários Cpe S.A. (ii) - - - - - - 62 62",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Fazenda Roseira Eta Empreendimentos Imobiliários Cpe S.A. (ii)",
+      "counterparty": "acionistas não controladores",
+      "measure": "balance",
+      "amounts": [
+       "62"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 38,
+      "quote": "Permuta financeira em não controlada (iii) Passivo SCP Largo da Batata 184.675 -",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Permuta financeira em não controlada (iii)",
+      "counterparty": "SCP Largo da Batata",
+      "measure": "period_total",
+      "amounts": [
+       "184.675"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 38,
+      "quote": "Investimento de parte relacionada em SCP Passivo Summer 20.900 -",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Investimento de parte relacionada em SCP",
+      "counterparty": "Summer",
+      "measure": "period_total",
+      "amounts": [
+       "20.900"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00830648412",
+   "cost_basis": "reported",
+   "input_tokens": 46657,
+   "output_tokens": 18630
+  },
+  {
+   "time": "2026-12-29T17:42:25+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 28,
+      "quote": "Em 31 de Dezembro de 2025 | Ex- Ações sujeitas a recompra 3.979.536 29.182\nAções sujeitas a recompra (i) 756.646 7.634\nEm 31 de dezembro de 2025 4.736.182 36.816",
+      "source": "table",
+      "kind": "share_repurchase",
+      "name_as_written": "Ações sujeitas a recompra (i)",
+      "counterparty": "beneficiários do plano",
+      "measure": "balance",
+      "amounts": [
+       "7.634"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "not_stated"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00371564424",
+   "cost_basis": "reported",
+   "input_tokens": 46866,
+   "output_tokens": 13601
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "id_doc": 155582,
+ "company": "EVEN CONSTRUTORA E INCORPORADORA S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "cce33445e1451679fc4536f12ce9c463188ae409cb35d17466dde9667d3b3106",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T17:35:04+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 28,
+      "quote": "Ações sujeitas a recompra (i) 756.646 7.634",
+      "source": "table",
+      "kind": "share_repurchase",
+      "name_as_written": "Ações sujeitas a recompra",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "7.634"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 29,
+      "quote": "Em 31 de dezembro de 2025, o montante de R$ 12.113 foi reclassificado para o passivo, em razão de cláusulas contratuais que estabelecem que os beneficiários somente poderão alienar tais ações à própria Companhia, o que caracteriza uma obrigação futura da empresa.",
+      "source": "text",
+      "kind": "share_repurchase",
+      "name_as_written": "Plano de Incentivo de Longo Prazo (ILP)",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "12.113"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 25,
+      "quote": "Em garantia da entrega das unidades, objeto das permutas, foram firmados termos de confissão de dívida, garantidos por fiança bancária.",
+      "source": "footnote",
+      "kind": "bank_guarantee",
+      "name_as_written": "fiança bancária",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": null,
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00411771492",
+   "cost_basis": "reported",
+   "input_tokens": 48776,
+   "output_tokens": 2922
+  },
+  {
+   "time": "2026-12-29T17:35:12+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 28,
+      "quote": "Ações sujeitas a recompra (i) 756.646 7.634",
+      "source": "table",
+      "kind": "share_repurchase",
+      "name_as_written": "Ações sujeitas a recompra",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "7.634"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 29,
+      "quote": "Em 31 de dezembro de 2025, o montante de R$ 12.113 foi reclassificado para o passivo, em razão de cláusulas contratuais que estabelecem que os beneficiários somente poderão alienar tais ações à própria Companhia, o que caracteriza uma obrigação futura da empresa.",
+      "source": "text",
+      "kind": "share_repurchase",
+      "name_as_written": "obrigação futura da empresa",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "12.113"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 25,
+      "quote": "Em garantia da entrega das unidades, objeto das permutas, foram firmados termos de confissão de dívida, garantidos por fiança bancária.",
+      "source": "footnote",
+      "kind": "bank_guarantee",
+      "name_as_written": "fiança bancária",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00131732568",
+   "cost_basis": "reported",
+   "input_tokens": 48972,
+   "output_tokens": 3480
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "reader": "B",
+ "id_doc": 155582,
+ "notes": [
+  "Page 23 prints the financial swaps (708.478) in the note on payables for the purchase of land; pages 38 and 39 show that partners of SCPs gave cash that must be paid back, so the line is given as other although a part can be ordinary purchase of land.",
+  "Page 38 prints the part of these swaps with SCPs that are related parties (491.344); it is inside the 708.478 of page 23 and is not a 2nd item.",
+  "Page 39 says that the partners of the SCPs are shareholders of Even itself, so shareholder_loan would also be possible for a part of the swaps.",
+  "Page 38 prints the R$ 184.675 as money received in the period by a related investment vehicle for a SCP; the wording leaves it unclear which company of the group received it.",
+  "Pages 35 and 36 print 32.034 of consolidated related-party liabilities that mix advances for capital, dividends to pay and loans between the SPEs and their other owners; the kind other is a doubt.",
+  "Left out because the check refuses it: page 28, share_repurchase, balance, 7.634, thousand, not_stated, quote 'Ações sujeitas a recompra (i) 756.646 7.634', refused with amount_not_in_quote; page 29 proves the duty to buy back these 756.646 shares at book value.",
+  "Page 28 prints the 7.634 in the table of treasury shares and page 29 prints the 12.113 for the 2025 plan; the pages do not say if the 2 amounts overlap, nor that a liability is recorded for the 7.634.",
+  "Page 25 prints no amount for the bank guarantees of the land swaps, so the item has no amount.",
+  "No page prints a lease liability."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 29,
+   "quote": "Em 31 de dezembro de 2025, o montante de R$ 12.113 foi reclassificado para o passivo, em razão de cláusulas contratuais \nque estabelecem que os beneficiários somente poderão alienar tais ações à própria Companhia",
+   "source": "text",
+   "kind": "share_repurchase",
+   "name_as_written": "Remuneração de longo prazo",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "12.113"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais, exceto quando apresentado de outra forma",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 25,
+   "quote": "foram firmados termos \nde confissão de dívida, garantidos por fiança bancária.",
+   "source": "footnote",
+   "kind": "bank_guarantee",
+   "name_as_written": "fiança bancária",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": null,
+   "unit_as_written": null,
+   "recorded": "off_balance"
+  },
+  {
+   "page": 23,
+   "quote": "Variação do INCC - permuta financeira (*) - - 708.478 971.798",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "permuta financeira",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "708.478"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais, exceto quando apresentado de outra forma",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 38,
+   "quote": "recebeu aporte no valor de \nR$ 184.675, destinado à participação como sócia em uma Sociedade em Conta de Participação (“SCP”).",
+   "source": "footnote",
+   "kind": "other",
+   "name_as_written": "Sociedade em Conta de Participação",
+   "counterparty": null,
+   "measure": "period_total",
+   "amounts": [
+    "184.675"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais, exceto quando apresentado de outra forma",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 35,
+   "quote": "Circulante como partes relacionadas - - 25.628 26.180 - - 32.034 10.409",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "partes relacionadas",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "32.034"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais, exceto quando apresentado de outra forma",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": []
+}

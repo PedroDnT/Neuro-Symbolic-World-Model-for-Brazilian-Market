@@ -1,0 +1,268 @@
+{
+ "id_doc": 155544,
+ "company": "ASSURUÁ 4 E 5 HOLDING ENERGIA S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "1110bb6437a90a4a67326d6f7aced4d0e4e4c8f070d4116b905e50db391b488f",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T17:35:31+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 22,
+      "quote": "Total 9.241 9.658",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivos de arrendamentos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "9.241"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 23,
+      "quote": "Passivo de recompra de ações 27.900 19.282",
+      "source": "table",
+      "kind": "share_repurchase",
+      "name_as_written": "Passivo de recompra de ações",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "27.900"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 24,
+      "quote": "O grupo de outros créditos e outras obrigações refere-se à alocação de custos administrativos bem como contas a pagar pela aquisição de empresas.",
+      "source": "text",
+      "kind": "acquisition_payable",
+      "name_as_written": "contas a pagar pela aquisição de empresas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": "not_stated",
+      "unit_as_written": null,
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.0033655446",
+   "cost_basis": "reported",
+   "input_tokens": 22865,
+   "output_tokens": 6162
+  },
+  {
+   "time": "2026-12-29T17:36:08+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "other",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 22,
+      "quote": "Total 9.241 9.658",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "PASSIVOS DE ARRENDAMENTOS",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "9.241"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 25,
+      "quote": "12.33 (19.553) (2.315) (16.061) 13.307 12.197 (86.771) (7.079)",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Outras obrigações",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "(16.061)"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 23,
+      "quote": "Passivo de recompra de ações 27.900 19.282",
+      "source": "table",
+      "kind": "share_repurchase",
+      "name_as_written": "Passivo de recompra de ações",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "27.900"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de R$",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 22,
+      "quote": "Circulante 441 441",
+      "period_label": "Circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "441"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de R$"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00200392236",
+   "cost_basis": "reported",
+   "input_tokens": 23069,
+   "output_tokens": 7306
+  }
+ ]
+}

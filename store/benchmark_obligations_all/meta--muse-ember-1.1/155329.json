@@ -1,0 +1,98 @@
+{
+ "id_doc": 155329,
+ "company": "EZ TEC EMPREEND. E PARTICIPACOES S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "f2c559ee0bd5c9daa06fdbc89c5ca95a5d39eb0011590bd005b26a60a7c17430",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T17:34:42+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 10,
+      "quote": "A Companhia é fiadora da Construtora Adolpho Lindenberg S.A em operação de emissão de Certificados e Recebíveis imobiliários em operação efetuada em setembro de 2025 no valor de R$200.000.",
+      "source": "text",
+      "kind": "third_party_guarantee",
+      "name_as_written": "fiadora da Construtora Adolpho Lindenberg S.A",
+      "counterparty": "Construtora Adolpho Lindenberg S.A",
+      "measure": "balance",
+      "amounts": [
+       "200.000"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais - R$",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00240690582",
+   "cost_basis": "reported",
+   "input_tokens": 31189,
+   "output_tokens": 1502
+  }
+ ]
+}

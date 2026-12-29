@@ -1,0 +1,85 @@
+{
+ "reader": "A",
+ "id_doc": 155244,
+ "notes": [
+  "Page 43: 'Compromissos com parceiros' of R$ 629.953 thousand (current 73.330, non-current 556.623) is owed to owners of land as a share of the sales receipts; it is read as the purchase of land and left out, but the page calls it 'obrigações financeiras'.",
+  "Page 27: the liability of R$ 430 thousand is with FGR Urbanismo Natal SPE, a company in the table of partners; it is given as other because it is a current account with a partner, and page 4 names it 'Adiantamentos de recursos de parceiros'.",
+  "Page 39: the financial lease line is a dash at 31/12/2025 and page 42 says that the aircraft liability went to the owner FGR Participações, so lease is not_found and there is no lease schedule.",
+  "Page 62: an assignment of receivables that backs a CRI of R$ 250.000 thousand is of January 2026, after the reference date, so it is no item.",
+  "Page 21: the text on the supplier finance amendment says only that it had no impact; this does not say that the company has no such operation, so the answer is not_found."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 27,
+   "quote": "FGR Urbanismo Natal SPE – Ltda. 4.246 430 3.762 160 3.762 203",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Partes relacionadas (parceiros)",
+   "counterparty": "FGR Urbanismo Natal SPE – Ltda.",
+   "measure": "balance",
+   "amounts": [
+    "430"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": []
+}

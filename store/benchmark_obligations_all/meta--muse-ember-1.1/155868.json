@@ -1,0 +1,525 @@
+{
+ "id_doc": 155868,
+ "company": "SOLAR BEBIDAS S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "9a63d9f4a70f2cbbcac1cc9db31fae148250b5ceae8c681dac8b987706c9ef7e",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T17:34:34+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 57,
+      "quote": "Total do passivo de arrendamento 362.139 302.245",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Total do passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "362.139"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 64,
+      "quote": "Fornecedores - Risco Sacado 339.997 388.445\nAjuste a valor presente (8.013) (7.693)\n331.984 380.752",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Fornecedores - Risco Sacado",
+      "counterparty": "Santander, Itaú e Bradesco",
+      "measure": "balance",
+      "amounts": [
+       "331.984"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 50,
+      "quote": "Conta garantida com o Grupo Lago (i) 806 806\nConta garantida com o Grupo Vieira (i) 18.637 16.588\n19.443 17.394",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Obrigações com antigos acionistas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "19.443"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 82,
+      "quote": "utilizam das três principais modalidades de garantia judicial: depósito judicial, fiança bancária ou seguro garantia",
+      "source": "footnote",
+      "kind": "bank_guarantee",
+      "name_as_written": "fiança bancária",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": "not_stated",
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     },
+     {
+      "page": 69,
+      "quote": "Subvenções governamentais - 5.795 5.795 6.490 6.490",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Subvenções governamentais",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "5.795"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 57,
+      "quote": "≤ 01 143.715 104.118",
+      "period_label": "≤ 01",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "143.715"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     },
+     {
+      "page": 57,
+      "quote": "01 - 02 117.101 80.387",
+      "period_label": "01 - 02",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "117.101"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     },
+     {
+      "page": 57,
+      "quote": "02 - 05 180.043 170.780",
+      "period_label": "02 - 05",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "180.043"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     },
+     {
+      "page": 57,
+      "quote": "> 05 43.870 55.692",
+      "period_label": "> 05",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "43.870"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     },
+     {
+      "page": 76,
+      "quote": "Passivo de arrendamento 362.139 484.730 143.716 117.101 223.913",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "143.716"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     },
+     {
+      "page": 76,
+      "quote": "Passivo de arrendamento 362.139 484.730 143.716 117.101 223.913",
+      "period_label": "Até 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "117.101"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     },
+     {
+      "page": 76,
+      "quote": "Passivo de arrendamento 362.139 484.730 143.716 117.101 223.913",
+      "period_label": "De 3 a 10 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 120,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "223.913"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00525638322",
+   "cost_basis": "reported",
+   "input_tokens": 59387,
+   "output_tokens": 4086
+  },
+  {
+   "time": "2026-12-29T17:34:45+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 57,
+      "quote": "Saldos em 31 de dezembro de 2025 193.552 82.568 10.670 61.995 13.354 362.139",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "362.139"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 64,
+      "quote": "Fornecedores - Risco Sacado 339.997 388.445 Ajuste a valor presente (8.013) (7.693) 331.984 380.752",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Fornecedores - Risco Sacado",
+      "counterparty": "Santander, Itaú e Bradesco",
+      "measure": "balance",
+      "amounts": [
+       "331.984"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 57,
+      "quote": "≤ 01 143.715 104.118",
+      "period_label": "≤ 01 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "143.715"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     },
+     {
+      "page": 57,
+      "quote": "01 - 02 117.101 80.387",
+      "period_label": "01 - 02 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "117.101"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     },
+     {
+      "page": 57,
+      "quote": "02 - 05 180.043 170.780",
+      "period_label": "02 - 05 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "180.043"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     },
+     {
+      "page": 57,
+      "quote": "> 05 43.870 55.692",
+      "period_label": "> 05 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "43.870"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     },
+     {
+      "page": 76,
+      "quote": "Passivo de arrendamento 362.139 484.730 143.716 117.101 223.913",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "143.716"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     },
+     {
+      "page": 76,
+      "quote": "Passivo de arrendamento 362.139 484.730 143.716 117.101 223.913",
+      "period_label": "Até 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "117.101"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     },
+     {
+      "page": 76,
+      "quote": "Passivo de arrendamento 362.139 484.730 143.716 117.101 223.913",
+      "period_label": "De 3 a 10 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 120,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "223.913"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.0015601905",
+   "cost_basis": "reported",
+   "input_tokens": 59952,
+   "output_tokens": 4049
+  }
+ ]
+}

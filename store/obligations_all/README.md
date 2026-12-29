@@ -238,3 +238,22 @@ The control of these 27, drawn before the reading with the seed 20261231:
 - ORIZON MEIO AMBIENTE S.A. (id 155711)
 - EVEN CONSTRUTORA E INCORPORADORA S.A. (id 155582)
 - HÉLIO VALGAS SOLAR PARTICIPAÇÕES S.A. (id 155278)
+
+### The result of ranks 121 to 150
+
+The 2 models read the 27 filings for US$ 0.34: 54 of 54 readings finished. [`facts.csv`](facts.csv) has 119 more facts `agreed`, 89 `to_review` and 66 `refused`.
+The facts of the first 113 companies did not change. The 140 companies now have 960 `agreed`, 605 `to_review` and 272 `refused`.
+
+**37 of 37 `agreed` facts of the 10 companies are right.** Both readers give each of them, and the doubtful ones were compared with the page once more. **The rule of 95 % is met.**
+But the sample is small: the 95 % interval is 91 % to 100 % (Wilson), and the facts of 1 company are not independent, so the true interval is wider.
+
+**This group gives fewer facts.** Both readers give 84 facts of the 10 companies: 37 are `agreed`, 35 are `to_review` and 12 are absent. So more than half of the proven facts wait or are missing.
+
+- 21 lease periods wait because "the periods do not add up to a lease balance". For Light Energia and Orizon (11 periods) they do add up: 3,527 + 17,610 = 21,137 and 47,534 + 51,419 = 98,953
+  (R$ thousand). The filing prints the current part apart from the years, and the alarm adds each of the 2 alone. Irani (5) misses the current part, which only 1 model gave. Guararapes (5) misses
+  the last period: its label "Demais anos" prints no year, so the check refuses it.
+- Whirlpool and Solar Bebidas lose facts because the check does not find the unit or does not know the label ("≤ 01"). Desktop loses 14 periods, which the check reads as a table of 2024.
+  These refusals were not compared with the pages.
+- General Shopping, FGR and HBR Realty have no `agreed` fact.
+- No alarm for a past year or for a hole moved a fact here. So these 2 alarms are still not proven on new facts.
+- The readers are AI agents, and the person who compared the pages is one too.
