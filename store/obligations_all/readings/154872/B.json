@@ -1,0 +1,99 @@
+{
+ "reader": "B",
+ "id_doc": 154872,
+ "notes": [
+  "Page 18: the lease note prints only the right-of-use asset (886.315) and no lease liability, so lease is not_found.",
+  "Page 10: \"Contratos com Administradores\" 11.479 pays 95,0% of the CDI, so I read it as money of the managers held by the group (kind other), but the page does not explain the contract.",
+  "Page 21: bank guarantees secure the FINEP loans, but no amount is printed, so the item has empty amounts; it can also be read as a loan guarantee that is out of scope.",
+  "Page 29: \"Seguro Garantia\" is only a name in the list of insurance, without an amount for it, so it is no item.",
+  "Page 10: the guarantees of US$ 369,5 milhões are for subsidiaries, so they are not third_party_guarantee.",
+  "Pages 14 to 17: the notes on acquisitions print no price that is still open at the reference date."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 10,
+   "quote": "Contratos com Administradores - - 11.479 16.689",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Contratos com Administradores",
+   "counterparty": "Administradores",
+   "measure": "balance",
+   "amounts": [
+    "11.479"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 21,
+   "quote": "As operações\ncontratadas junto à FINEP são garantidas por fianças bancárias.",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "fianças bancárias",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "not_stated"
+  }
+ ],
+ "lease_maturities": []
+}

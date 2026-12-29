@@ -1,0 +1,334 @@
+{
+ "id_doc": 155167,
+ "company": "MRV ENGENHARIA E PARTICIPACOES S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "3ab2009302ede288c33a7582419b5d9114047e70375624d4a9ecbe94647bd9be",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T01:00:19+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 42,
+      "quote": "Em 31 de dezembro de 2025, o saldo consolidado mantido neste tipo de operações encontra-se apresentado na rubrica de “Fornecedores” e monta em R$74.639 (R$59.034 em 31 de dezembro de 2024).",
+      "source": "footnote",
+      "kind": "supplier_finance",
+      "name_as_written": "faturas de fornecedores descontadas",
+      "counterparty": "Banco Inter S.A.",
+      "measure": "balance",
+      "amounts": [
+       "74.639"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 20,
+      "quote": "A movimentação do passivo de cessão no consolidado é como segue:\nSaldo final 4.312.162 3.778.976",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "passivo de cessão",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "4.312.162"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 1,
+      "quote": "No exercício findo em 31 de dezembro de 2025, o Grupo realizou operações de venda de recebíveis, cedendo títulos de recebíveis no valor total de R$3,2 bilhões, sendo o montante recebido à vista de R$2,5 bilhões.",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "venda de recebíveis",
+      "counterparty": null,
+      "measure": "period_total",
+      "amounts": [
+       "3,2"
+      ],
+      "unit": "billion",
+      "unit_as_written": "bilhões",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 53,
+      "quote": "Contas a pagar por aquisição de investimento 34.305 34.305 19.666 19.666",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Contas a pagar por aquisição de investimento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "34.305"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 40,
+      "quote": "Banco Inter S.A. [23] - - 12.600 24.757 - - - -",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Banco Inter S.A. [23]",
+      "counterparty": "Banco Inter S.A.",
+      "measure": "balance",
+      "amounts": [
+       "12.600"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 33,
+      "quote": "12/25 12/28 40.051\nPrime Incorporações e Construções S.A. 09/21 09/26patient 230.744\n04/22 04/27 51.510\n 1.002.413",
+      "source": "table",
+      "kind": "third_party_guarantee",
+      "name_as_written": "Garantias, fianças e avais",
+      "counterparty": "MRL Engenharia e Empreendimentos S.A. e Prime Incorporações e Construções S.A.",
+      "measure": "balance",
+      "amounts": [
+       "1.002.413"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 37,
+      "quote": "2 anos 183.204 -\n 416.143 624.810",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "fianças bancárias",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "416.143"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 40,
+      "quote": "Prime Incorporações e Construções S.A. [12] - - 104.442 60.931 - - - -",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Prime Incorporações e Construções S.A. [12]",
+      "counterparty": "Prime Incorporações e Construções S.A.",
+      "measure": "balance",
+      "amounts": [
+       "104.442"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 40,
+      "quote": "MRL Engenharia e Empreendimentos S.A. [12] - - 192.389 124.065 - - - -",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "MRL Engenharia e Empreendimentos S.A. [12]",
+      "counterparty": "MRL Engenharia e Empreendimentos S.A.",
+      "measure": "balance",
+      "amounts": [
+       "192.389"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 40,
+      "quote": "Parceiros em empreendimentos de incorporação imobiliária [12] - - 10.762 7.902 - - - -",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Parceiros em empreendimentos de incorporação imobiliária [12]",
+      "counterparty": "Parceiros em empreendimentos de incorporação imobiliária",
+      "measure": "balance",
+      "amounts": [
+       "10.762"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00625679802",
+   "cost_basis": "reported",
+   "input_tokens": 73328,
+   "output_tokens": 4185
+  },
+  {
+   "time": "2026-12-29T01:00:33+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 20,
+      "quote": "Saldo final 4.312.162 3.778.976",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "passivo de cessão",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "4.312.162"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 33,
+      "quote": "Prime Incorporações e Construções S.A. 09/21 09/26 230.744\n04/22 04/27 51.510\n 1.002.413",
+      "source": "table",
+      "kind": "third_party_guarantee",
+      "name_as_written": "Garantias, fianças e avais",
+      "counterparty": "MRL Engenharia e Empreendimentos S.A. e Prime Incorporações e Construções S.A.",
+      "measure": "balance",
+      "amounts": [
+       "1.002.413"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00084903192",
+   "cost_basis": "reported",
+   "input_tokens": 73724,
+   "output_tokens": 1928
+  }
+ ]
+}

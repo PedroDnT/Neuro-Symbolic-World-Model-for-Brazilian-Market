@@ -1,0 +1,128 @@
+{
+ "id_doc": 155491,
+ "company": "CYRELA BRAZIL REALTY S.A.EMPREEND E PART",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "6a0db6c570d65f4228d8b0e84ec82e17cf0d5ae6bb3bb1e98088749bdeaedee6",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T01:01:19+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 64,
+      "quote": "Circulante - - 259.502 623.157 - - 128.500 129.156",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Obrigações a pagar com partes relacionadas",
+      "counterparty": "partes relacionadas",
+      "measure": "balance",
+      "amounts": [
+       "128.500"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 67,
+      "quote": "Passivo Circulante - - (12.176) (49.660)",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "CONTAS-CORRENTES COM PARCEIROS NOS EMPREENDIMENTOS",
+      "counterparty": "PARCEIROS NOS EMPREENDIMENTOS",
+      "measure": "balance",
+      "amounts": [
+       "(12.176)"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 95,
+      "quote": "c) Garantias contratuais: R$ 887.723",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantias contratuais",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "887.723"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00757454544",
+   "cost_basis": "reported",
+   "input_tokens": 77244,
+   "output_tokens": 4844
+  }
+ ]
+}

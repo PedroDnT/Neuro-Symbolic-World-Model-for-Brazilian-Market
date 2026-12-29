@@ -1,0 +1,96 @@
+{
+ "id_doc": 154872,
+ "company": "WEG S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "386412afb38d526827045ba273d7a30fd54062103d8f82c679a4c8ac49121f4c",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T01:01:07+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 29,
+      "quote": "Responsabilidade Civil Administradores (D&O), Risco Operacional/Patrimonial, Poluição Ambiental, Seguro Garantia e Risco de Engenharia (Obras, Instalação, Montagem e Comissionamento).",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro Garantia",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": null,
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00304626762",
+   "cost_basis": "reported",
+   "input_tokens": 39225,
+   "output_tokens": 1740
+  }
+ ]
+}

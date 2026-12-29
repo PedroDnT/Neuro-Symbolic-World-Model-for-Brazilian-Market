@@ -1,0 +1,412 @@
+{
+ "id_doc": 155089,
+ "company": "FLEURY S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "b09ccf8ea8f70755483ff8ddf9edf6bcd733809a516b6025e2d58f64f2d23f3e",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T01:00:52+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 34,
+      "quote": "Valor presente dos pagamentos mínimos 793.878 838.782 1.240.974 1.286.491",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.240.974"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 35,
+      "quote": "Risco sacado 21.588 - - - (121.187) 116.126 16.527",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Risco sacado",
+      "counterparty": "Banco Itaú",
+      "measure": "balance",
+      "amounts": [
+       "16.527"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 39,
+      "quote": "Total 270.953 113.191 427.370 344.383",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Contas a pagar  aquisições de empresas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "427.370"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 34,
+      "quote": "Circulante 190.699 169.340 318.732 290.854",
+      "period_label": "Circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "318.732"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$"
+     },
+     {
+      "page": 34,
+      "quote": "2026 121.684 428.740",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "428.740"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$"
+     },
+     {
+      "page": 34,
+      "quote": "2027 91.410 169.845",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "169.845"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$"
+     },
+     {
+      "page": 34,
+      "quote": "2028 em diante 390.085 323.657",
+      "period_label": "2028 em diante",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "323.657"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$"
+     },
+     {
+      "page": 17,
+      "quote": "Arrendamento 1.240.974 1.729.688 416.253 305.400 522.160 485.875",
+      "period_label": "Menos de 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "416.253"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 17,
+      "quote": "Arrendamento 1.240.974 1.729.688 416.253 305.400 522.160 485.875",
+      "period_label": "Entre 1 e 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "305.400"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 17,
+      "quote": "Arrendamento 1.240.974 1.729.688 416.253 305.400 522.160 485.875",
+      "period_label": "Entre 2 e 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "522.160"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 17,
+      "quote": "Arrendamento 1.240.974 1.729.688 416.253 305.400 522.160 485.875",
+      "period_label": "Acima de 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "485.875"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00420198372",
+   "cost_basis": "reported",
+   "input_tokens": 46892,
+   "output_tokens": 3542
+  },
+  {
+   "time": "2026-12-29T01:00:59+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 17,
+      "quote": "Contas a pagar - aquisições empresas 427.370 551.476 81.755 86.851 172.578 210.292",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Contas a pagar - aquisições empresas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "427.370"
+      ],
+      "unit": "thousand",
+      "unit_as_written": null,
+      "recorded": "other_liability"
+     },
+     {
+      "page": 14,
+      "quote": "Foi adquirida 100% da sociedade em junho de 2025, pelo montante de R$130.000, sendo R$100.000 pagos à vista e R$30.000 retidos para fins de ajuste do preço de compra/indenização.",
+      "source": "text",
+      "kind": "acquisition_payable",
+      "name_as_written": "R$30.000 retidos para fins de ajuste do preço de compra/indenização",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "30.000"
+      ],
+      "unit": "thousand",
+      "unit_as_written": null,
+      "recorded": "other_liability"
+     },
+     {
+      "page": 14,
+      "quote": "Em 01 de agosto de 2025, o Instituto Hermes Pardini concluiu a aquisição de 100% da empresa Hemolab. O valor da aquisição foi de R$39.518, sendo R$27.500 pagos à vista e R$12.018 retidos para fins de ajuste do preço de compra/indenização.",
+      "source": "text",
+      "kind": "acquisition_payable",
+      "name_as_written": "R$12.018 retidos para fins de ajuste do preço de compra/indenização",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "12.018"
+      ],
+      "unit": "thousand",
+      "unit_as_written": null,
+      "recorded": "other_liability"
+     },
+     {
+      "page": 15,
+      "quote": "Em 28 de outubro de 2025, foi concluída a aquisição de 100% da empresa LSL  Laboratório de Análises Clínicas Ltda. O valor da aquisição foi de R$34.314, sendo R$24.049 pagos à vista e R$10.265 retidos para fins de ajuste do preço de compra/indenização.",
+      "source": "text",
+      "kind": "acquisition_payable",
+      "name_as_written": "R$10.265 retidos para fins de ajuste do preço de compra/indenização",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "10.265"
+      ],
+      "unit": "thousand",
+      "unit_as_written": null,
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00123175008",
+   "cost_basis": "reported",
+   "input_tokens": 47112,
+   "output_tokens": 3232
+  }
+ ]
+}

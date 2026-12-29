@@ -1,0 +1,444 @@
+{
+ "id_doc": 155268,
+ "company": "SLC AGRICOLA S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "70482a995f00e53287f095b0e5be9f406788b5a01613f7d99aa91152487f0987",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T01:00:19+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 39,
+      "quote": "Total 3.882.565 4.300.218 3.417.890 3.067.047",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Total",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "3.417.890"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 71,
+      "quote": "Aquisição Sierentz Agro Brasil Ltda. (nota 2.f) 268.193 -",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Aquisição Sierentz Agro Brasil Ltda. (nota 2.f)",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "268.193"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 105,
+      "quote": "Seguro garantia(2) 76.711",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro garantia(2)",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "76.711"
+      ],
+      "unit": "reais",
+      "unit_as_written": "(R$)",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 95,
+      "quote": "Passivo de arrendamento 3.417.890 6.530.650 625.486 617.242 597.745 514.578 452.060 3.723.539",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "625.486"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 95,
+      "quote": "Passivo de arrendamento 3.417.890 6.530.650 625.486 617.242 597.745 514.578 452.060 3.723.539",
+      "period_label": "De 1 a 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "617.242"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 95,
+      "quote": "Passivo de arrendamento 3.417.890 6.530.650 625.486 617.242 597.745 514.578 452.060 3.723.539",
+      "period_label": "De 2 a 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "597.745"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 95,
+      "quote": "Passivo de arrendamento 3.417.890 6.530.650 625.486 617.242 597.745 514.578 452.060 3.723.539",
+      "period_label": "De 3 a 4 nos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": 48,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "514.578"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 95,
+      "quote": "Passivo de arrendamento 3.417.890 6.530.650 625.486 617.242 597.745 514.578 452.060 3.723.539",
+      "period_label": "De 4 a 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 48,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "452.060"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 95,
+      "quote": "Passivo de arrendamento 3.417.890 6.530.650 625.486 617.242 597.745 514.578 452.060 3.723.539",
+      "period_label": "Acima de 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "3.723.539"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00793150182",
+   "cost_basis": "reported",
+   "input_tokens": 102589,
+   "output_tokens": 3166
+  },
+  {
+   "time": "2026-12-29T01:00:29+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 105,
+      "quote": "Seguro garantia(2) 76.711",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro garantia(2)",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "76.711"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 41,
+      "quote": "Até 1 ano 625.065 648.245 625.485 648.681",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "625.485"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "De 1 a 2 anos 613.992 686.499 617.241 690.132",
+      "period_label": "De 1 a 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "617.241"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "De 2 a 3 anos 586.482 706.076 597.745 719.637",
+      "period_label": "De 2 a 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "597.745"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "De 3 a 4 anos 536.011 690.581 514.578 662.967",
+      "period_label": "De 3 a 4 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": 48,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "514.578"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "De 4 a 5 anos 500.503 688.846 452.060 622.173",
+      "period_label": "De 4 a 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 48,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "452.060"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 41,
+      "quote": "Acima de 5 anos 4.099.421 6.046.738 3.723.539 5.492.304",
+      "period_label": "Acima de 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "3.723.539"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00108489348",
+   "cost_basis": "reported",
+   "input_tokens": 103687,
+   "output_tokens": 2311
+  }
+ ]
+}

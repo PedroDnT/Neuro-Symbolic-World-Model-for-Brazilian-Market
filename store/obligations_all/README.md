@@ -137,3 +137,22 @@ The control of these 28, drawn before the reading with the seed 20261229:
 - INTERCEMENT BRASIL S.A. - EM RECUPERAÇÃO JUDICIAL (id 155396)
 - CIA BRASILEIRA DE DISTRIBUICAO (id 154864)
 - TUPY S.A. (id 155493)
+
+### The result of ranks 61 to 90
+
+The 2 models read the 28 filings for US$ 0.44: all readings finished (1 stopped with an error of the provider and ran again). [`facts.csv`](facts.csv) has 202 more
+facts `agreed`, 142 `to_review` and 49 `refused`. The facts of the first 58 companies did not change. Argo Energia has no `agreed` fact.
+
+| `agreed` facts of the 10 companies | Facts |
+|---|---|
+| Both readers give the same fact | 57 |
+| Wrong (InterCement, page 15: the filing prints "Acima de 3 anos", but its page with the years shows that the amount starts in 2028, after 2 years) | 1 |
+
+**57 of 58 are right: 98 %** (95 % interval: 91 % to 100 %, Wilson; the facts of 1 company are not independent, so the true interval is wider). **The rule of 95 % is met.**
+
+What this does not show:
+
+- The new alarm for a schedule with a past year moved no fact here, because no filing had that fault. So this control does not prove the alarm.
+- Of the 46 `to_review` facts of these companies, both readers give 22, 1 reader gives 10 and none gives 14.
+- Both readers give 81 facts that can be compared: the models have 58 as `agreed` and 21 as `to_review`, and 2 are in neither.
+- The readers are AI agents. 1 of them read Natura only in part, so another agent read it again in full, and that reading is the one kept.
