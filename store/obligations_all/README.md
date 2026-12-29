@@ -257,3 +257,8 @@ But the sample is small: the 95 % interval is 91 % to 100 % (Wilson), and the fa
 - General Shopping, FGR and HBR Realty have no `agreed` fact.
 - No alarm for a past year or for a hole moved a fact here. So these 2 alarms are still not proven on new facts.
 - The readers are AI agents, and the person who compared the pages is one too.
+
+**The alarm of the sum, corrected after this control.** When a filing prints the current part apart and only the later years by year, the alarm now adds the 2 parts.
+It gives 32 lease periods of 4 companies back to `agreed`: BRK Ambiental 12, Engie Brasil 9, Telefônica 6 and Light Energia 5. In each one the parts add up exactly to the lease balance, and
+the pages were compared. Orizon stays in `to_review`: its schedule of the non-current part starts in 2026, a year that is current, so its years are doubtful.
+The 140 companies now have 992 `agreed`, 573 `to_review` and 272 `refused`. The results of the controls above are those before this change.

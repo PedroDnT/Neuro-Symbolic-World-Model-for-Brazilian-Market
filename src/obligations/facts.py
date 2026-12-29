@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import csv
 from collections import defaultdict
+from datetime import date
 from decimal import Decimal
 from pathlib import Path
 
@@ -23,8 +24,8 @@ ALWAYS_REVIEW = {"share_financing", "share_repurchase", "other"}  # the tests ho
 COLUMNS = ["id_doc", "company", "status", "reason", "models", "kind", "measure", "period", "value", "page", "quote"]
 
 
-def alarms(rows: list[dict], debt: Decimal) -> None:
-    """Move the agreed rows that an alarm names to to_review. rows: the facts of 1 filing."""
+def alarms(rows: list[dict], debt: Decimal, reference: date) -> None:
+    """Move the agreed rows that an alarm names to to_review. rows: the facts of 1 filing. reference: its date."""
     def move(row: dict, reason: str) -> None:
         if row["status"] == "agreed":
             row["status"], row["reason"] = "to_review", reason
@@ -53,9 +54,20 @@ def alarms(rows: list[dict], debt: Decimal) -> None:
     for row in money:
         if row["kind"] == "lease_maturity" and row["measure"] == "carrying" and row["status"] == "agreed":
             carrying[row["period"].split()[0]].append(row)
-    for schedule in carrying.values():
+
+    def adds_up(schedule: list[dict]) -> bool:
         total = sum(Decimal(row["value"]) for row in schedule)
-        if not any(abs(total - balance) * 50 <= balance for balance in sums):  # within 2 %
+        return any(abs(total - balance) * 50 <= balance for balance in sums)  # within 2 %
+
+    # A filing can print the current part apart, in months, and only the rest by year: the 2 together are 1 schedule.
+    # But a rest that starts inside those 12 months has doubtful years, and stays for a review.
+    current = [row for row in carrying["relative"] if row["period"] == "relative 0 12"]
+    after = all(int(row["period"].split()[1]) > reference.year + (reference.month == 12) for row in carrying["calendar"])
+    if len(carrying["relative"]) == 1 and current and carrying["calendar"] and after and not adds_up(carrying["calendar"]) \
+            and adds_up(carrying["calendar"] + current):
+        carrying = {"both": carrying["calendar"] + current}
+    for schedule in carrying.values():
+        if schedule and not adds_up(schedule):
             for row in schedule:
                 move(row, "the periods do not add up to a lease balance")
     # A period that starts after a hole in its schedule: the filing often prints the label of the last period badly.
@@ -118,7 +130,7 @@ def table(store: Path, out: Path, debts: dict[int, Decimal]) -> list[dict]:
             if key not in done:
                 rows.append({"status": "refused", "reason": reason, "models": model, "kind": key[0], "measure": key[1],
                              "period": "", "value": "", "page": key[2], "quote": key[3]})
-        alarms(rows, debts[filing.id_doc])
+        alarms(rows, debts[filing.id_doc], filing.reference_date)
         result += [{"id_doc": filing.id_doc, "company": filing.name, **row} for row in rows]
     return result
 
