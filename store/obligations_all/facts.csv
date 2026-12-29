@@ -1874,13 +1874,12 @@ Conta garantida com o Grupo Vieira (i) 18.637 16.588
 19.443 17.394"
 155868,SOLAR BEBIDAS S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,bank_guarantee,balance,,,82,"utilizam das três principais modalidades de garantia judicial: depósito judicial, fiança bancária ou seguro garantia"
 155868,SOLAR BEBIDAS S.A.,to_review,a kind with too few cases,meta--muse-ember-1.1 mistralai--mistral-5-flash,other,balance,,5795000,69,Subvenções governamentais - 5.795 5.795 6.490 6.490
+155868,SOLAR BEBIDAS S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 0 12,143715000,57,≤ 01 143.715 104.118
+155868,SOLAR BEBIDAS S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 12 24,117101000,57,01 - 02 117.101 80.387
+155868,SOLAR BEBIDAS S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 24 60,180043000,57,02 - 05 180.043 170.780
+155868,SOLAR BEBIDAS S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 60 None,43870000,57,> 05 43.870 55.692
 155868,SOLAR BEBIDAS S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 0 12,143716000,76,Passivo de arrendamento 362.139 484.730 143.716 117.101 223.913
-155868,SOLAR BEBIDAS S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 12 24,117101000,76,Passivo de arrendamento 362.139 484.730 143.716 117.101 223.913
-155868,SOLAR BEBIDAS S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 24 120,223913000,76,Passivo de arrendamento 362.139 484.730 143.716 117.101 223.913
-155868,SOLAR BEBIDAS S.A.,refused,label_months_mismatch: months 0 to 12 for the label ≤ 01,meta--muse-ember-1.1,lease_maturity,undiscounted,,,57,≤ 01 143.715 104.118
-155868,SOLAR BEBIDAS S.A.,refused,label_months_mismatch: months 12 to 24 for the label 01 - 02,meta--muse-ember-1.1,lease_maturity,undiscounted,,,57,01 - 02 117.101 80.387
-155868,SOLAR BEBIDAS S.A.,refused,label_months_mismatch: months 24 to 60 for the label 02 - 05,meta--muse-ember-1.1,lease_maturity,undiscounted,,,57,02 - 05 180.043 170.780
-155868,SOLAR BEBIDAS S.A.,refused,label_months_mismatch: months 60 to None for the label > 05,meta--muse-ember-1.1,lease_maturity,undiscounted,,,57,> 05 43.870 55.692
+155868,SOLAR BEBIDAS S.A.,to_review,the schedule has a hole before this period,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 24 120,223913000,76,Passivo de arrendamento 362.139 484.730 143.716 117.101 223.913
 155868,SOLAR BEBIDAS S.A.,refused,"unit_not_copied: the pages print the unit (thousand), and unit_as_written does not prove it",mistralai--mistral-5-flash,lease,balance,,,57,"Saldos em 31 de
 dezembro de 2025 193.552 82.568 10.670 61.995 13.354 362.139"
 155868,SOLAR BEBIDAS S.A.,refused,"unit_not_copied: the pages print the unit (thousand), and unit_as_written does not prove it",mistralai--mistral-5-flash,acquisition_payable,balance,,,50,"Obrigações com antigos acionistas
@@ -1937,6 +1936,10 @@ Seguro Garantie Recursal 2.984 55 Diversos**
 79.134 53.384 91.285 71.013"
 155444,DESKTOP S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,acquisition_payable,balance,,249193000,41,"Netell Internet S.A. 5.431 14.220 5.431 14.219
 58.283 85.188 249.193 309.689"
+155444,DESKTOP S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 0 12,39425000,40,Até 1 ano 49.436 (10.011) 39.425 39.855 (8.510) 31.345
+155444,DESKTOP S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 12 24,18869000,40,Entre 1 e 2 anos 21.093 (2.224) 18.869 16.764 (1.821) 14.943
+155444,DESKTOP S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 24 36,18681000,40,Entre 2 e 3 anos 20.895 (2.214) 18.681 16.640 (1.815) 14.825
+155444,DESKTOP S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 36 None,14310000,40,Mais de 3 anos 19.219 (4.909) 14.310 11.522 (1.622) 9.900
 155444,DESKTOP S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 0 12,40680000,69,"Passivo de 
 arrendamento 91.285 93.338 40.680 19.044 18.850 14.764"
 155444,DESKTOP S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 12 24,19044000,69,"Passivo de 
@@ -1945,23 +1948,15 @@ arrendamento 91.285 93.338 40.680 19.044 18.850 14.764"
 arrendamento 91.285 93.338 40.680 19.044 18.850 14.764"
 155444,DESKTOP S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 36 None,14764000,69,"Passivo de 
 arrendamento 91.285 93.338 40.680 19.044 18.850 14.764"
-155444,DESKTOP S.A.,refused,prior_year_table: the heading above the line is of 2024,meta--muse-ember-1.1,lease_maturity,carrying,,,40,Até 1 ano 49.436 (10.011) 39.425 39.855 (8.510) 31.345
-155444,DESKTOP S.A.,refused,prior_year_table: the heading above the line is of 2024,meta--muse-ember-1.1,lease_maturity,carrying,,,40,Entre 1 e 2 anos 21.093 (2.224) 18.869 16.764 (1.821) 14.943
-155444,DESKTOP S.A.,refused,prior_year_table: the heading above the line is of 2024,meta--muse-ember-1.1,lease_maturity,carrying,,,40,Entre 2 e 3 anos 20.895 (2.214) 18.681 16.640 (1.815) 14.825
-155444,DESKTOP S.A.,refused,prior_year_table: the heading above the line is of 2024,meta--muse-ember-1.1,lease_maturity,carrying,,,40,Mais de 3 anos 19.219 (4.909) 14.310 11.522 (1.622) 9.900
-155444,DESKTOP S.A.,refused,prior_year_table: the heading above the line is of 2024,meta--muse-ember-1.1,lease_maturity,carrying,,,40,Até 1 ano 49.436 (10.011) 39.425
-155444,DESKTOP S.A.,refused,prior_year_table: the heading above the line is of 2024,meta--muse-ember-1.1,lease_maturity,carrying,,,40,Entre 1 e 2 anos 21.093 (2.224) 18.869
-155444,DESKTOP S.A.,refused,prior_year_table: the heading above the line is of 2024,meta--muse-ember-1.1,lease_maturity,carrying,,,40,Entre 2 e 3 anos 20.895 (2.214) 18.681
-155444,DESKTOP S.A.,refused,prior_year_table: the heading above the line is of 2024,meta--muse-ember-1.1,lease_maturity,carrying,,,40,Mais de 3 anos 19.219 (4.909) 14.310
+155444,DESKTOP S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 0 12,49436000,40,Até 1 ano 49.436 (10.011) 39.425 39.855 (8.510) 31.345
+155444,DESKTOP S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 12 24,21093000,40,Entre 1 e 2 anos 21.093 (2.224) 18.869 16.764 (1.821) 14.943
+155444,DESKTOP S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 24 36,20895000,40,Entre 2 e 3 anos 20.895 (2.214) 18.681 16.640 (1.815) 14.825
+155444,DESKTOP S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 36 None,19219000,40,Mais de 3 anos 19.219 (4.909) 14.310 11.522 (1.622) 9.900
 155444,DESKTOP S.A.,refused,"parent_company_line: the line is of the parent company, not consolidated",mistralai--mistral-5-flash,lease,balance,,,39,"Controladora Consolidado
 31/12/2025 31/12/2024 31/12/2025 31/12/2024
 Valor nominal a pagar 96.439 63.870 110.643 84.781
 Despesa financeira não realizada (17.305) (10.486) (19.358) (13.768)
 79.134 53.384 91.285 71.013"
-155444,DESKTOP S.A.,refused,prior_year_table: the heading above the line is of 2024,mistralai--mistral-5-flash,lease_maturity,undiscounted,,,40,Até 1 ano 49.436 (10.011) 39.425 39.855 (8.510) 31.345
-155444,DESKTOP S.A.,refused,prior_year_table: the heading above the line is of 2024,mistralai--mistral-5-flash,lease_maturity,undiscounted,,,40,Entre 1 e 2 anos 21.093 (2.224) 18.869 16.764 (1.821) 14.943
-155444,DESKTOP S.A.,refused,prior_year_table: the heading above the line is of 2024,mistralai--mistral-5-flash,lease_maturity,undiscounted,,,40,Entre 2 e 3 anos 20.895 (2.214) 18.681 16.640 (1.815) 14.825
-155444,DESKTOP S.A.,refused,prior_year_table: the heading above the line is of 2024,mistralai--mistral-5-flash,lease_maturity,undiscounted,,,40,Mais de 3 anos 19.219 (4.909) 14.310 11.522 (1.622) 9.900
 155444,DESKTOP S.A.,refused,prior_year_table: the heading above the line is of 2024,mistralai--mistral-5-flash,lease_maturity,carrying,,,40,"Consolidado
 Valor
 nominal

@@ -262,3 +262,13 @@ But the sample is small: the 95 % interval is 91 % to 100 % (Wilson), and the fa
 It gives 32 lease periods of 4 companies back to `agreed`: BRK Ambiental 12, Engie Brasil 9, Telefônica 6 and Light Energia 5. In each one the parts add up exactly to the lease balance, and
 the pages were compared. Orizon stays in `to_review`: its schedule of the non-current part starts in 2026, a year that is current, so its years are doubtful.
 The 140 companies now have 992 `agreed`, 573 `to_review` and 272 `refused`. The results of the controls above are those before this change.
+
+**2 wrong refusals of the check, corrected after this control.**
+
+- Desktop, page 40: the table of 2025 and the table of 2024 stand side by side, and the check saw only the date of 2024. It now reads such a line when each half proves its own sum and the 2 halves of
+  the heading print the same words. An amount of the right half or of the parent company is still refused.
+- Solar Bebidas, page 57: the check now reads the labels "≤ 01", "01 - 02", "02 - 05" and "> 05" below the line "Em anos:".
+
+8 more lease periods are `agreed`. They add up to the printed totals: 91,285 and 484,729 (R$ thousand). 1 period of Solar Bebidas (page 76, "De 3 a 10 anos") goes to `to_review`, because of the
+alarm for a hole. No fact of another company changed. The 140 companies now have 998 `agreed`, 578 `to_review` and 256 `refused`.
+The 11 refusals of Whirlpool stay: its notes print amounts without a unit, and only the pages before the notes print "(Reais Mil)". The store holds only the notes.
