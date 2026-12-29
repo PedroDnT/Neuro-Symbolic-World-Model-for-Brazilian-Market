@@ -114,3 +114,26 @@ have 210 `agreed` and 122 `to_review`. It does not catch Localiza Fleet. The res
 the result, so it is proven only when a control of new facts passes.
 
 Of the facts that both readers give (98), the models have 72 as `agreed` and 23 as `to_review`, and 3 are in neither.
+
+## Ranks 61 to 90 (files of 2026-12-29)
+
+28 of the 30 have a public file with a text layer in the notes; [`filings.csv`](filings.csv) holds them after the first 58. The statements are those of 31/12/2025,
+except Jalles Machado (31/03/2025). Missing: **Serena Geração** (only a condensed publication was found) and **Unidas Locadora** (no annual file was found).
+Doubts: Cogna, Ânima and CTG Brasil filed a 2nd version, and it is not known that the file holds it. 6 files come from a public republisher: GPS, Ânima, 3tentos, Jalles
+Machado, CBA and GPA. The files of Cyrela, Dexco and Paranapanema are cut at 8 MiB, though all their pages open. The CVM server was not used.
+
+**The rule of the control, written before the reading.** A fact is right when its kind, measure, period and amount are right for the filing as a whole. A fact that
+repeats a year label that the filing prints wrong counts as wrong. The facts are those after all the alarms. The rule is still 95 % of the `agreed` facts.
+
+The control of these 28, drawn before the reading with the seed 20261229:
+
+- DEXCO S.A. (id 155065)
+- SMARTFIT ESCOLA DE GINÁSTICA E DANÇA S.A. (id 155246)
+- COGNA EDUCAÇÃO S.A. (id 155805)
+- NATURA COSMÉTICOS S.A. (id 155385)
+- IOCHPE MAXION S.A. (id 154907)
+- ARGO ENERGIA EMPREENDIMENTOS E PARTICIPAÇÕES S/A (id 156394)
+- WEG S.A. (id 154872)
+- INTERCEMENT BRASIL S.A. - EM RECUPERAÇÃO JUDICIAL (id 155396)
+- CIA BRASILEIRA DE DISTRIBUICAO (id 154864)
+- TUPY S.A. (id 155493)
