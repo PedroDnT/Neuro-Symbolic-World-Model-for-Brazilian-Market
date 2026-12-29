@@ -156,3 +156,29 @@ What this does not show:
 - Of the 46 `to_review` facts of these companies, both readers give 22, 1 reader gives 10 and none gives 14.
 - Both readers give 81 facts that can be compared: the models have 58 as `agreed` and 21 as `to_review`, and 2 are in neither.
 - The readers are AI agents. 1 of them read Natura only in part, so another agent read it again in full, and that reading is the one kept.
+
+## Ranks 91 to 120 (files of 2026-12-29)
+
+27 of the 30 have a public file with a text layer in the notes; [`filings.csv`](filings.csv) holds them after the first 86. All the statements are those of 31/12/2025.
+Missing: **Highline Brasil II**, **CPFL Transmissão** and **Brasil Tecnologia e Participações**: their sites refuse the download, and no other full copy was found.
+
+Doubts:
+
+- **Grupo Mateus**: 11 pages of the notes (pages 34 to 44 of the PDF) are images with almost no text. The models and the readers cannot see them.
+- **Cemig Geração e Transmissão** filed a 2nd version in June 2026. The file is probably the 1st version.
+- **Iguatemi S.A.** and **Raia Drogasil** are newspaper publications with very large pages. A website lists newer versions of the Iguatemi statements.
+- 7 files come from public republishers: PetroRecôncavo, Grupo SBF, SBF Comércio, Inspirali, Grupo Mateus, Iguatemi Empresa and Santos Brasil. The CVM server was not used.
+
+The rule of the control is the one written for ranks 61 to 90: a wrong period counts as wrong, the facts are those after all the alarms, and 95 % must be right.
+The control of these 27, drawn before the reading with the seed 20261230:
+
+- ORIGEM ENERGIA S.A. (id 155735)
+- UNIPAR CARBOCLORO S.A. (id 155510)
+- HOLDING DO ARAGUAIA S.A. (id 155438)
+- UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S.A. (id 155813)
+- AUTOMOB PARTICIPAÇÕES S.A. (id 155654)
+- GRUPO SBF S.A. (id 155192)
+- IGUATEMI EMPRESA DE SHOPPING CENTERS S.A (id 154862)
+- GIGA MAIS FIBRA TELECOMUNICAÇÕES S.A. (id 155100)
+- SANTOS BRASIL PARTICIPACOES S.A. (id 155304)
+- HMOBI PARTICIPAÇÕES S.A. (id 155737)
