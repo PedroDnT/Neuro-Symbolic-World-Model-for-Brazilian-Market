@@ -1,0 +1,652 @@
+{
+ "id_doc": 154733,
+ "company": "AMBEV S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "91bf879b8837471dc32956f222a3b7576df9a4b3944a1711c2fa35f6a5fd9a45",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T01:33:30+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 93,
+      "quote": "Arrendamentos 2.975.646 3.837.785 1.229.439 946.023 688.200 441.695 532.428",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamentos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "2.975.646"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 40,
+      "quote": "possuem transações de desconto de duplicatas com endosso (securitização do contas a pagar) com fornecedores no montante de R$20.247 em 31 de dezembrode 2025 (R$76.230 em 31dedezembrode 2024),",
+      "source": "text",
+      "kind": "supplier_finance",
+      "name_as_written": "transações de desconto de duplicatas com endosso (securitização do contas a pagar)",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "20.247"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 88,
+      "quote": "Em 31 de dezembro de 2025 a Tranche B, detida pela ELJ, está valorizada em R$1.154.203 (R$1.184.177 em 31 de dezembro de 2024).",
+      "source": "text",
+      "kind": "share_repurchase",
+      "name_as_written": "PUT CND",
+      "counterparty": "E. León Jimenez, S.A. (“ELJ”)",
+      "measure": "balance",
+      "amounts": [
+       "1.154.203"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 48,
+      "quote": "A Companhia e suas subsidiárias possuem apólices de seguros-garantia e cartas fianças para alguns processos judiciais, as quais são apresentadas como garantia em processos cíveis, trabalhistas e tributários.",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "apólices de seguros-garantia e cartas fianças",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 44,
+      "quote": "Arrendamentos 1.012.979 743.285 525.585 307.203 386.594 2.975.646",
+      "period_label": "2025",
+      "period_basis": "calendar",
+      "first_year": "2025",
+      "starts_after_first_year": false,
+      "last_year": "2025",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "1.012.979"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 44,
+      "quote": "Arrendamentos 1.012.979 743.285 525.585 307.203 386.594 2.975.646",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "743.285"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 44,
+      "quote": "Arrendamentos 1.012.979 743.285 525.585 307.203 386.594 2.975.646",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "525.585"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 44,
+      "quote": "Arrendamentos 1.012.979 743.285 525.585 307.203 386.594 2.975.646",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "307.203"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 44,
+      "quote": "Arrendamentos 1.012.979 743.285 525.585 307.203 386.594 2.975.646",
+      "period_label": ">2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": true,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "386.594"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 93,
+      "quote": "Arrendamentos 2.975.646 3.837.785 1.229.439 946.023 688.200 441.695 532.428",
+      "period_label": "Menos de 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "1.229.439"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 93,
+      "quote": "Arrendamentos 2.975.646 3.837.785 1.229.439 946.023 688.200 441.695 532.428",
+      "period_label": "1-2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "946.023"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 93,
+      "quote": "Arrendamentos 2.975.646 3.837.785 1.229.439 946.023 688.200 441.695 532.428",
+      "period_label": "2-3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "688.200"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 93,
+      "quote": "Arrendamentos 2.975.646 3.837.785 1.229.439 946.023 688.200 441.695 532.428",
+      "period_label": "3-5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "441.695"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 93,
+      "quote": "Arrendamentos 2.975.646 3.837.785 1.229.439 946.023 688.200 441.695 532.428",
+      "period_label": "Mais de 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "532.428"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00787037922",
+   "cost_basis": "reported",
+   "input_tokens": 92952,
+   "output_tokens": 4917
+  },
+  {
+   "time": "2026-12-29T01:33:40+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "stated_none",
+      "page": 89,
+      "quote": "não havia saldo de contraprestação contingente a pagar em 31 de dezembro de 2025, conforme detalhado no item 29.3.2."
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 44,
+      "quote": "Arrendamentos 1.012.979 743.285 525.585 307.203 386.594 2.975.646",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamentos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "2.975.646"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 40,
+      "quote": "transações de desconto de duplicatas com endosso (securitização do contas a pagar) com fornecedores no montante de R$20.247 em 31 de dezembrode 2025 (R$76.230 em 31dedezembrode 2024),",
+      "source": "text",
+      "kind": "supplier_finance",
+      "name_as_written": "transações de desconto de duplicatas com endosso (securitização do contas a pagar)",
+      "counterparty": "fornecedores",
+      "measure": "balance",
+      "amounts": [
+       "20.247"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 83,
+      "quote": "Obrigações relacionadas à aquisição de participação minoritária(i) 1.154.203 1.184.177 1.154.203 1.184.177",
+      "source": "table",
+      "kind": "share_repurchase",
+      "name_as_written": "Obrigações relacionadas à aquisição de participação minoritária",
+      "counterparty": "E. León Jimenez, S.A. (“ELJ”)",
+      "measure": "balance",
+      "amounts": [
+       "1.154.203"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 48,
+      "quote": "A Companhia e suas subsidiárias possuem apólices de seguros-garantia e cartas fianças para alguns processos judiciais, as quais são apresentadas como garantia em processos cíveis, trabalhistas e tributários.",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "apólices de seguros-garantia e cartas fianças",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": "not_stated",
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 44,
+      "quote": "Arrendamentos 1.012.979 743.285 525.585 307.203 386.594 2.975.646",
+      "period_label": "2025",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "1.012.979"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 44,
+      "quote": "Arrendamentos 1.012.979 743.285 525.585 307.203 386.594 2.975.646",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "743.285"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 44,
+      "quote": "Arrendamentos 1.012.979 743.285 525.585 307.203 386.594 2.975.646",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "525.585"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 44,
+      "quote": "Arrendamentos 1.012.979 743.285 525.585 307.203 386.594 2.975.646",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "307.203"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 44,
+      "quote": "Arrendamentos 1.012.979 743.285 525.585 307.203 386.594 2.975.646",
+      "period_label": ">2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": true,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "386.594"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 93,
+      "quote": "Arrendamentos 2.975.646 3.837.785 1.229.439 946.023 688.200 441.695 532.428",
+      "period_label": "Menos de 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "1.229.439"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 93,
+      "quote": "Arrendamentos 2.975.646 3.837.785 1.229.439 946.023 688.200 441.695 532.428",
+      "period_label": "1-2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "946.023"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 93,
+      "quote": "Arrendamentos 2.975.646 3.837.785 1.229.439 946.023 688.200 441.695 532.428",
+      "period_label": "2-3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "688.200"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 93,
+      "quote": "Arrendamentos 2.975.646 3.837.785 1.229.439 946.023 688.200 441.695 532.428",
+      "period_label": "3-5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "441.695"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 93,
+      "quote": "Arrendamentos 2.975.646 3.837.785 1.229.439 946.023 688.200 441.695 532.428",
+      "period_label": "Mais de 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "532.428"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00240372198",
+   "cost_basis": "reported",
+   "input_tokens": 93302,
+   "output_tokens": 6329
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "id_doc": 154860,
+ "company": "IGUATEMI S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "e1120cb04828ebf21ce7d1ca50dceb6d4ff18c8b186d8076f6a7299108a186ae",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T01:33:18+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 2,
+      "quote": "Arrendamento Shopping Center Iguatemi São Paulo (iii) - - 2.854 3.112",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamento Shopping Center Iguatemi São Paulo",
+      "counterparty": "Shopping Center Iguatemi São Paulo",
+      "measure": "balance",
+      "amounts": [
+       "2.854"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 3,
+      "quote": "Aquisição fração ideal Riosul - - 75.805 393.987",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Aquisição fração ideal Riosul",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "75.805"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 3,
+      "quote": "Aquisição fração ideal Pátio Paulista e Higienópolis - IPPPH (i) - - 366.761 -",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Aquisição fração ideal Pátio Paulista e Higienópolis - IPPPH",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "366.761"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.0039009663",
+   "cost_basis": "reported",
+   "input_tokens": 46471,
+   "output_tokens": 1964
+  }
+ ]
+}

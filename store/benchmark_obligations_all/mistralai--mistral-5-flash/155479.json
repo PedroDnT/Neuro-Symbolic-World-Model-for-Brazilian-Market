@@ -1,0 +1,252 @@
+{
+ "id_doc": 155479,
+ "company": "GRUPO MATEUS S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "128b064f2787367019d803fbc960b495b65b215890df768c74227a59a0ea0d6f",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T01:37:10+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 53,
+      "quote": "Total 2.168.763 3.919.269",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivos de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "3.919.269"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 46,
+      "quote": "Risco sacado (a) - - 155.608 129.642",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Risco sacado (a)",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "155.608"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 58,
+      "quote": "Na data da divulgação, o saldo da operação é R$ 78.917.",
+      "source": "text",
+      "kind": "acquisition_payable",
+      "name_as_written": "Partes Relacionadas Pessoa Física",
+      "counterparty": "sócio minoritário",
+      "measure": "balance",
+      "amounts": [
+       "78.917"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 30,
+      "quote": "Aporte financeiro de face de R$ 285 milhões, sendo que R$ 130 milhões deste total já foi contribuído pelo Grupo Mateus",
+      "source": "text",
+      "kind": "acquisition_payable",
+      "name_as_written": "Aporte financeiro",
+      "counterparty": "Novo Atacarejo Comércio de Alimentos S.A.",
+      "measure": "balance",
+      "amounts": [],
+      "unit": "million",
+      "unit_as_written": "milhões",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 51,
+      "quote": "Os contratos da “Tocantins Participações e Empreendimentos Ltda.” que as empresas supracitadas são fiadoras/avalistas totalizaram R$ 161.404 em 31 de dezembro de 2025 (R$ 175.453 em 31 de dezembro de 2024), conforme seguem a seguir:",
+      "source": "text",
+      "kind": "third_party_guarantee",
+      "name_as_written": "Garantias e fianças",
+      "counterparty": "Tocantins Participações e Empreendimentos Ltda.",
+      "measure": "balance",
+      "amounts": [
+       "161.404"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 53,
+      "quote": "Circulante 79.464 262.150",
+      "period_label": "Circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "262.150"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 54,
+      "quote": "2027 551.689 333.523",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "551.689"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 54,
+      "quote": "2028 527.548 308.174",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "527.548"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 54,
+      "quote": "2029 512.132 296.241",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "512.132"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 54,
+      "quote": "A partir de 2030 6.501.582 3.596.141",
+      "period_label": "A partir de 2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "6.501.582"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00638659296",
+   "cost_basis": "reported",
+   "input_tokens": 52696,
+   "output_tokens": 8436
+  }
+ ]
+}

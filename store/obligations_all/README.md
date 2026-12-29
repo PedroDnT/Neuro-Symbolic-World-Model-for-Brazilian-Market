@@ -182,3 +182,27 @@ The control of these 27, drawn before the reading with the seed 20261230:
 - GIGA MAIS FIBRA TELECOMUNICAÇÕES S.A. (id 155100)
 - SANTOS BRASIL PARTICIPACOES S.A. (id 155304)
 - HMOBI PARTICIPAÇÕES S.A. (id 155737)
+
+### The result of ranks 91 to 120
+
+The 2 models read the 27 filings for US$ 0.38: 54 of 54 readings finished. [`facts.csv`](facts.csv) has 205 more facts `agreed`, 85 `to_review` and 35 `refused`.
+The facts of the first 86 companies did not change.
+
+| `agreed` facts of the 10 companies | Facts |
+|---|---|
+| Both readers give the same fact, and it is right | 74 |
+| 1 reader gives it, and the page proves it (Origem, page 70: 4 periods of a 2nd lease schedule; Giga Mais Fibra, page 22: a sale of overdue credits) | 5 |
+| No reader gives it, and the page proves it (Iguatemi Empresa, page 25: a lease in the current liabilities) | 1 |
+| Wrong (União Química, page 49: "Acima de 2029" stands after 2028, so it includes 2029, but the fact starts in 2030) | 1 |
+
+**80 of 81 are right: 99 %** (95 % interval: 93 % to 100 %, Wilson; the facts of 1 company are not independent, so the true interval is wider). **The rule of 95 % is met.**
+
+- Both readers give the wrong fact of União Química too, with a doubt in their notes. The check of the code allows only a start in 2030 for this label.
+- The 2 lease schedules of Origem (pages 47 and 70) have different totals, and the filing does not explain why. Both are stored as printed.
+- The alarm for a schedule with a past year moved no fact here. Grupo SBF prints such a table on page 48, but no model used it. So the alarm is still not proven.
+- Of the 28 `to_review` facts of these companies, both readers give 10, 1 reader gives 1 and none gives 17.
+- The readers are AI agents, and the person who settled the differences is one too.
+
+**A kind of error that repeats.** The errors of InterCement and of União Química are the same: a schedule with a hole between 2 periods, because the filing prints the label of
+the last period badly. In the 113 companies, 10 schedules of 6 companies have such a hole among their `agreed` facts: Raízen (2), Simpar (2), JSL (3), VLI, InterCement and União Química.
+In the controls of ranks 61 to 120 these are exactly the 2 errors. No alarm exists for it yet, so these facts are still `agreed`: do not use the last period of these schedules without a look at the page.

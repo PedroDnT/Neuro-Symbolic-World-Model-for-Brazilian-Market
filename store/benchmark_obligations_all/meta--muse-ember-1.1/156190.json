@@ -1,0 +1,343 @@
+{
+ "id_doc": 156190,
+ "company": "INSPIRALI EDUCAÇÃO S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "b884607b69dd430ec9c03ff5f56af78861fd740a071ca71b09156185b2c02b37",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T01:33:52+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 62,
+      "quote": "Arrendamento a pagar - - 836.129 857.322",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamento a pagar",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "836.129"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais - R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 8,
+      "quote": "O valor líquido recebido referente à antecipação de recebíveis foi de R$ 277.460 (R$ 117.611 medicina e R$ 159.849 ex-medicina)",
+      "source": "footnote",
+      "kind": "receivables_sold",
+      "name_as_written": "antecipação de recebíveis",
+      "counterparty": null,
+      "measure": "period_total",
+      "amounts": [
+       "277.460"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais - R$",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 8,
+      "quote": "O valor líquido recebido referente à cessão de direitos fiduciários foi de R$ 2.848 (R$ 36.245 em 31 de dezembro de 2024), somente em ex-medicina",
+      "source": "footnote",
+      "kind": "receivables_sold",
+      "name_as_written": "cessão de direitos fiduciários",
+      "counterparty": null,
+      "measure": "period_total",
+      "amounts": [
+       "2.848"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais - R$",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 9,
+      "quote": "a Companhia realizou operações de antecipação de recebíveis relacionados ao Pravaler, em medicina, resultando no ingresso líquido de R$ 127.732",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "antecipação de recebíveis",
+      "counterparty": null,
+      "measure": "period_total",
+      "amounts": [
+       "127.732"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais - R$",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 41,
+      "quote": "Total 2.307 3.228 66.509 71.566",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Contas a pagar por aquisições",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "66.509"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais - R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 45,
+      "quote": "O débito encontra-se integralmente garantido por carta de fiança.",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "carta de fiança",
+      "counterparty": "UAM/ISCP",
+      "measure": "balance",
+      "amounts": [],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais - R$",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 26,
+      "quote": "Ativo circulante - 73.663",
+      "period_label": "Circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "73.663"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais - R$"
+     },
+     {
+      "page": 26,
+      "quote": "2027 73.154",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "73.154"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais - R$"
+     },
+     {
+      "page": 26,
+      "quote": "2028 69.870",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "69.870"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais - R$"
+     },
+     {
+      "page": 26,
+      "quote": "2029 59.113",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "59.113"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais - R$"
+     },
+     {
+      "page": 26,
+      "quote": "2030 59.166",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "59.166"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais - R$"
+     },
+     {
+      "page": 26,
+      "quote": "Após 2030 501.163",
+      "period_label": "Após 2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": true,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "501.163"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais - R$"
+     },
+     {
+      "page": 60,
+      "quote": "Arrendamentos a pagar 163.638 153.731 1.164.030 1.481.399",
+      "period_label": "Menos de 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "163.638"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais - R$"
+     },
+     {
+      "page": 60,
+      "quote": "Arrendamentos a pagar 163.638 153.731 1.164.030 1.481.399",
+      "period_label": "Entre 1 e 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "153.731"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais - R$"
+     },
+     {
+      "page": 60,
+      "quote": "Arrendamentos a pagar 163.638 153.731 1.164.030 1.481.399",
+      "period_label": "Acima de 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "1.164.030"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais - R$"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00494508762",
+   "cost_basis": "reported",
+   "input_tokens": 54555,
+   "output_tokens": 4154
+  }
+ ]
+}

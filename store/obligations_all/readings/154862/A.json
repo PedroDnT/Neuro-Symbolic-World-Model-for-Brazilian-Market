@@ -1,0 +1,101 @@
+{
+ "reader": "A",
+ "id_doc": 154862,
+ "notes": [
+  "Page 25: the advance for a future capital increase (25.013) is a related-party liability and the payer is not named; share_financing was chosen over shareholder_loan.",
+  "Page 25: 'Outras partes relacionadas' (256) are condominium reimbursements and were left out.",
+  "Page 41: 'Outras obrigações' (212.301 at 31 December 2025, 3.573 one year before) has no explanation; it can be a purchase price of an acquisition, but no page proves it.",
+  "Page 2: the acquisition of shopping centers has no amount still to pay in the text, so acquisition_payable is not_found.",
+  "Pages 27 and 35: the guarantees and the aval are for subsidiaries, so third_party_guarantee is not_found.",
+  "Page 25: the lease has only a contract end date (31 December 2026) and no maturity schedule."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 25,
+   "quote": "Arrendamento Shopping Center Iguatemi São Paulo (iii) 2.854 3.112 2.854 3.112",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamento Shopping Center Iguatemi São Paulo",
+   "counterparty": "Shopping Center Iguatemi São Paulo",
+   "measure": "balance",
+   "amounts": [
+    "2.854"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais - R$",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 25,
+   "quote": "Adiantamento para futuro aumento de capital 25.013 - 25.013 -",
+   "source": "table",
+   "kind": "share_financing",
+   "name_as_written": "Adiantamento para futuro aumento de capital",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "25.013"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais - R$",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": []
+}

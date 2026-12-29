@@ -1,0 +1,470 @@
+{
+ "id_doc": 155514,
+ "company": "BR MALLS PARTICIPACOES S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "70c7c1407712e37e4e5e14fbfc8f86f0f97028dc2c8bc45bf63da82b50d9c845",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T01:33:26+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 21,
+      "quote": "Passivo de arrendamento 125.915 308.599 9.827 9.827 17.634 41.676 229.635 - -",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "125.915"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais – R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 48,
+      "quote": "Total 819 403.618",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "OBRIGAÇÕES A PAGAR POR COMPRA DE ATIVOS (CONSOLIDADO)",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "819"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais – R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 54,
+      "quote": "Em 31 de dezembro de 2025, a Companhia possui com suas partes relacionadas o montante líquido credor de R$32.094 (R$ 11.220 devedor em 31 de dezembro de 2024).",
+      "source": "text",
+      "kind": "other",
+      "name_as_written": "partes relacionadas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "32.094"
+      ],
+      "unit": "reais",
+      "unit_as_written": "R$",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 21,
+      "quote": "Passivo de arrendamento 125.915 308.599 9.827 9.827 17.634 41.676 229.635 - -",
+      "period_label": "6 meses ou menos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 6,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "9.827"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais – R$"
+     },
+     {
+      "page": 21,
+      "quote": "Passivo de arrendamento 125.915 308.599 9.827 9.827 17.634 41.676 229.635 - -",
+      "period_label": "6-12 meses",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 6,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "9.827"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais – R$"
+     },
+     {
+      "page": 21,
+      "quote": "Passivo de arrendamento 125.915 308.599 9.827 9.827 17.634 41.676 229.635 - -",
+      "period_label": "1-2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "17.634"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais – R$"
+     },
+     {
+      "page": 21,
+      "quote": "Passivo de arrendamento 125.915 308.599 9.827 9.827 17.634 41.676 229.635 - -",
+      "period_label": "2-3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "41.676"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais – R$"
+     },
+     {
+      "page": 21,
+      "quote": "Passivo de arrendamento 125.915 308.599 9.827 9.827 17.634 41.676 229.635 - -",
+      "period_label": "3-4 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": 48,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "229.635"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais – R$"
+     },
+     {
+      "page": 21,
+      "quote": "Passivo de arrendamento 125.915 308.599 9.827 9.827 17.634 41.676 229.635 - -",
+      "period_label": "4-5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 48,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais – R$"
+     },
+     {
+      "page": 21,
+      "quote": "Passivo de arrendamento 125.915 308.599 9.827 9.827 17.634 41.676 229.635 - -",
+      "period_label": "Mais de 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais – R$"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00420960672",
+   "cost_basis": "reported",
+   "input_tokens": 47137,
+   "output_tokens": 3515
+  },
+  {
+   "time": "2026-12-29T01:33:36+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 21,
+      "quote": "Passivo de arrendamento 125.915 308.599 9.827 9.827 17.634 41.676 229.635 - -",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "125.915"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais – R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 23,
+      "quote": "Obrigações a pagar por compra de ativos (Nota 15) 819 403.618",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Obrigações a pagar por compra de ativos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "819"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais – R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 54,
+      "quote": "Em 31 de dezembro de 2025, a Companhia possui com suas partes relacionadas o montante líquido credor de R$32.094 (R$ 11.220 devedor em 31 de dezembro de 2024).",
+      "source": "text",
+      "kind": "other",
+      "name_as_written": "partes relacionadas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "32.094"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais – R$",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 21,
+      "quote": "Passivo de arrendamento 125.915 308.599 9.827 9.827 17.634 41.676 229.635 - -",
+      "period_label": "6 meses ou menos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 6,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "9.827"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais – R$"
+     },
+     {
+      "page": 21,
+      "quote": "Passivo de arrendamento 125.915 308.599 9.827 9.827 17.634 41.676 229.635 - -",
+      "period_label": "6-12 meses",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 6,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "9.827"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais – R$"
+     },
+     {
+      "page": 21,
+      "quote": "Passivo de arrendamento 125.915 308.599 9.827 9.827 17.634 41.676 229.635 - -",
+      "period_label": "1-2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "17.634"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais – R$"
+     },
+     {
+      "page": 21,
+      "quote": "Passivo de arrendamento 125.915 308.599 9.827 9.827 17.634 41.676 229.635 - -",
+      "period_label": "2-3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "41.676"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais – R$"
+     },
+     {
+      "page": 21,
+      "quote": "Passivo de arrendamento 125.915 308.599 9.827 9.827 17.634 41.676 229.635 - -",
+      "period_label": "3-4 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": 48,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "229.635"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais – R$"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00115228476",
+   "cost_basis": "reported",
+   "input_tokens": 47609,
+   "output_tokens": 2953
+  }
+ ]
+}
