@@ -1,0 +1,140 @@
+{
+ "reader": "B",
+ "id_doc": 155362,
+ "notes": [
+  "Page 50: left out after the check refused it (label_years_mismatch, because the heading 'Demais anos' prints no year): lease maturity after 2027, undiscounted, amount 516.039, thousand, quote 'Total Geral 69.058 69.060 516.039 654.157'.",
+  "Page 50: the schedule totals 654.157 against a liability of 387.088 on page 49, so it is undiscounted; page 49 says that it holds projected inflation.",
+  "Page 55: the balance of 51.955 of 'Fornecedores Convênio' can also hold purchases by corporate credit card, which the note describes under the same title.",
+  "Pages 2, 6 and 33: the FIDC is consolidated and only the group holds its quotas, so I gave no receivables_sold.",
+  "Page 53: the aval of the parent company is for a debt of its own subsidiary, inside the group, and gives no item.",
+  "Page 56: the PIS in instalments (2.158) is a tax and gives no item."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 49,
+   "quote": "Saldo em 31 de dezembro de 2025 340.139 9.317 7.696 29.936 387.088",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivos de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "387.088"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 55,
+   "quote": "o montante \nregistrado nessa rubrica em 31 de dezembro de 2025 é de R$ 51.955",
+   "source": "text",
+   "kind": "supplier_finance",
+   "name_as_written": "Fornecedores Convênio",
+   "counterparty": "bancos parceiros",
+   "measure": "balance",
+   "amounts": [
+    "51.955"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 50,
+   "quote": "Total Geral 69.058 69.060 516.039 654.157",
+   "period_label": "2026",
+   "period_basis": "calendar",
+   "first_year": "2026",
+   "starts_after_first_year": false,
+   "last_year": "2026",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "69.058"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 50,
+   "quote": "Total Geral 69.058 69.060 516.039 654.157",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "69.060"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ ]
+}

@@ -2156,3 +2156,270 @@ Em 31 de dezembro de 2025 4.736.182 36.816"
 155278,HÉLIO VALGAS SOLAR PARTICIPAÇÕES S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 36 48,4306000,31,até 4 anos 4.306 (3.834) 472
 155278,HÉLIO VALGAS SOLAR PARTICIPAÇÕES S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 48 60,4007000,31,até 5 anos 4.007 (3.797) 210
 155278,HÉLIO VALGAS SOLAR PARTICIPAÇÕES S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 60 None,82740000,31,Mais de 5 anos 82.740 (56.247) 26.493
+155594,TIGRE S.A. PARTICIPAÇÕES,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease,balance,,62042000,29,Passivos de arrendamento Circulante 28.630 20.875 Não circulante 33.412 27.413  62.042 48.288
+155594,TIGRE S.A. PARTICIPAÇÕES,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,supplier_finance,balance,,22029000,33,Operações de risco sacado 31/12/2025 31/12/2024 Mercado interno 22.029 21.631
+155594,TIGRE S.A. PARTICIPAÇÕES,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 0 12,42352000,30,Até 1 ano 42.352 29.806
+155594,TIGRE S.A. PARTICIPAÇÕES,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 12 None,54093000,30,Acima de 1 ano 54.093 42.550
+154936,M.DIAS BRANCO S.A. IND COM DE ALIMENTOS,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease,balance,,322005000,22,Saldo em 31 de dezembro de 2025 322.005 322.005
+154936,M.DIAS BRANCO S.A. IND COM DE ALIMENTOS,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,supplier_finance,balance,,312999000,27,"Operações de ""risco sacado"" 312.999 242.587 312.999 242.587"
+154936,M.DIAS BRANCO S.A. IND COM DE ALIMENTOS,to_review,only 1 model gives it,meta--muse-ember-1.1,bank_guarantee,balance,,137778000,29,"Em 31 de dezembro de 2025, alguns financiamentos e empréstimos consolidados são garantidos por fiança bancária. Estes financiamentos e empréstimos totalizavam o valor de R$ 137.778"
+154936,M.DIAS BRANCO S.A. IND COM DE ALIMENTOS,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,calendar 2026 2026,120891000,22,Circulante 120.891 120.891
+154936,M.DIAS BRANCO S.A. IND COM DE ALIMENTOS,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,calendar 2027 2027,89724000,22,2027 89.724
+154936,M.DIAS BRANCO S.A. IND COM DE ALIMENTOS,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,calendar 2028 2028,41038000,22,2028 41.038
+154936,M.DIAS BRANCO S.A. IND COM DE ALIMENTOS,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,calendar 2029 2029,31314000,22,2029 31.314
+154936,M.DIAS BRANCO S.A. IND COM DE ALIMENTOS,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,calendar 2030 2030,17141000,22,2030 17.141
+154936,M.DIAS BRANCO S.A. IND COM DE ALIMENTOS,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,calendar 2031 2049,21897000,22,2031 a 2049 21.897
+154936,M.DIAS BRANCO S.A. IND COM DE ALIMENTOS,to_review,only 1 model gives it,meta--muse-ember-1.1,acquisition_payable,balance,,244728000,31,Total 238.777 221.495 244.728 240.552
+154936,M.DIAS BRANCO S.A. IND COM DE ALIMENTOS,to_review,only 1 model gives it,meta--muse-ember-1.1,acquisition_payable,balance,,39478000,34,Contraprestação contingente na aquisição de empresa CDI 39.478 39.478 37.792 37.792 39.478 39.478 37.792 37.792
+154936,M.DIAS BRANCO S.A. IND COM DE ALIMENTOS,refused,"unit_unknown: no page prints the unit, and the filed debt does not show it",meta--muse-ember-1.1,lease_maturity,undiscounted,,,39,Menos de um ano (77.833) (1.103.228) (151.160) (133.824) (1.593.197) (1.239.078) (1.822.190) (2.476.130)
+154936,M.DIAS BRANCO S.A. IND COM DE ALIMENTOS,refused,"unit_unknown: no page prints the unit, and the filed debt does not show it",meta--muse-ember-1.1,lease_maturity,undiscounted,,,39,Entre um e três anos (571.747) (143.859) (160.163) (204.980) - - (731.910) (348.839)
+154936,M.DIAS BRANCO S.A. IND COM DE ALIMENTOS,refused,"unit_unknown: no page prints the unit, and the filed debt does not show it",meta--muse-ember-1.1,lease_maturity,undiscounted,,,39,Entre três e cinco anos (642.454) (827.336) (58.324) (76.987) - - (700.778) (904.323)
+154936,M.DIAS BRANCO S.A. IND COM DE ALIMENTOS,refused,"unit_unknown: no page prints the unit, and the filed debt does not show it",meta--muse-ember-1.1,lease_maturity,undiscounted,,,39,Superior a cinco anos (366.748) (635.746) (31.178) (34.893) - - (397.926) (670.639)
+159152,HOSPITAL CARE CALEDONIA S.A.,to_review,only 1 model gives it,meta--muse-ember-1.1,lease,balance,,353010000,50,Total 345.941 60.179 - 39.443 (68.102) (24.452) - 353.010
+159152,HOSPITAL CARE CALEDONIA S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,acquisition_payable,balance,,11999000,47,Total 11.999 19.918 18.481
+159152,HOSPITAL CARE CALEDONIA S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,bank_guarantee,balance,,81254000,88,"Garantia Judicial
+Indenização em caso de danos ou 
+prejuízos a terceiros, abrangendo 
+despesas com danos corporais, danos 
+à propriedade, danos morais, e custos 
+legais relacionados a ações judiciais.
+De 08/05/2023 a 
+09/01/2031 81.254 93"
+159152,HOSPITAL CARE CALEDONIA S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 0 12,42112000,51,Até 1 ano 42.112 39.437 53.205
+159152,HOSPITAL CARE CALEDONIA S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 12 24,75807000,51,Entre 1 e 2 anos 75.807 44.541 44.136
+159152,HOSPITAL CARE CALEDONIA S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 24 60,140524000,51,Entre 2 e 5 anos 140.524 93.625 98.242
+159152,HOSPITAL CARE CALEDONIA S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 60 None,447353000,51,Acima de 5 anos 447.353 212.857 208.693
+159152,HOSPITAL CARE CALEDONIA S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,lease,balance,,13956000,36,Estoques 7.578 Passivo de arrendamento 13.956
+159152,HOSPITAL CARE CALEDONIA S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,lease,balance,,8166000,36,Direito de uso 13.317 Passivo de arrendamento 8.166
+159152,HOSPITAL CARE CALEDONIA S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,share_financing,balance,,,6,"aumento de capital social mediante a 
+emissão de ações preferenciais resgatáveis pela Companhia e conversíveis em ações ordinárias pelo 
+detentor"
+159152,HOSPITAL CARE CALEDONIA S.A.,refused,quote_not_on_page: name_as_written: Passivo de arrendamento,mistralai--mistral-5-flash,lease,balance,,,51,Total 353.010 345.941 230.144
+155569,HOSPITAL MATER DEI S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease,balance,,776798000,35,Total do passivo 766.858 736.105 776.798 741.834
+155569,HOSPITAL MATER DEI S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,supplier_finance,balance,,,42,"Em 2025, a Companhia estabeleceu parcerias com instituições financeiras que viabilizam aos"
+155569,HOSPITAL MATER DEI S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,acquisition_payable,balance,,172400000,46,Total 136.900 - 172.400 196.056
+155569,HOSPITAL MATER DEI S.A.,to_review,a kind with too few cases,meta--muse-ember-1.1 mistralai--mistral-5-flash,share_repurchase,balance,,2383000,30,Passivo de resgate (Nota 13) 2.383 2.383 59.860 59.860
+155569,HOSPITAL MATER DEI S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,bank_guarantee,balance,,64919000,59,Seguro Garantia Judicial (i) 64.919 65.376 64.919 65.376
+155569,HOSPITAL MATER DEI S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 0 12,84427000,22,Arrendamentos 84.427 86.769 172.302 1.809.529
+155569,HOSPITAL MATER DEI S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 12 24,86769000,22,Arrendamentos 84.427 86.769 172.302 1.809.529
+155569,HOSPITAL MATER DEI S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 24 60,172302000,22,Arrendamentos 84.427 86.769 172.302 1.809.529
+155569,HOSPITAL MATER DEI S.A.,to_review,larger than the filed debt,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 60 None,1809529000,22,Arrendamentos 84.427 86.769 172.302 1.809.529
+155569,HOSPITAL MATER DEI S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,share_repurchase,period_total,,55986000,38,"Esse aumento de 23,15% na participação decorreu do exercício da opção de venda por acionistas minoritários realizado em agosto de 2025 e concretizado em outubro, gerando um pagamento de R$ 55.986 pela Companhia."
+155569,HOSPITAL MATER DEI S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,lease_maturity,carrying,relative 0 12,78371000,35,Circulante 73.132 65.635 78.371 66.377
+155569,HOSPITAL MATER DEI S.A.,refused,quote_not_on_page: name_as_written: Passivo de resgate de ações,mistralai--mistral-5-flash,share_repurchase,balance,,,38,"O direito de venda referente aos 1,02% restantes do capital (avaliados em R$ 2.383) não foi exercido."
+155569,HOSPITAL MATER DEI S.A.,refused,quote_not_on_page: no such text on the page,mistralai--mistral-5-flash,bank_guarantee,balance,,,59,Seguro Garantie Judicial (i) 64.919 65.376 64.919 65.376
+155284,COMPANHIA ESTADUAL DE GERAÇÃO DE ENERGIA ELÉTRICA - CEEE-G,to_review,a kind with too few cases,meta--muse-ember-1.1 mistralai--mistral-5-flash,other,balance,,27535000,32,O valor acordado monta a importância de R$ 27.535 em 31 de dezembro de 2025 (R$ 43.372 em 31 de dezembro de 2024).
+155284,COMPANHIA ESTADUAL DE GERAÇÃO DE ENERGIA ELÉTRICA - CEEE-G,to_review,only 1 model gives it,meta--muse-ember-1.1,other,balance,,13151000,34,"O saldo de R$ 13.151 em 31 de dezembro de 2025 (R$ 12.137 em 31 de dezembro de 2024) na Controladora e no Consolidado refere-se à obrigação contraída para fins de integralização de capital na investida Jaguari Energética S/A., cujo desembolso para pagamento ocorrerá através de dividendos de direito da Companhia."
+155694,CRUZEIRO DO SUL EDUCACIONAL S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease,balance,,1150605000,41,Saldo em 31 de dezembro de 2025 358.461 1.150.605
+155694,CRUZEIRO DO SUL EDUCACIONAL S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,receivables_sold,balance,,57561000,27,(iv) Cartões a receber é representado por valores de mensalidades pagos com cartões de crédito. Em 31 de dezembro de 2025 a Companhia e suas Controladas anteciparam R$57.561 do saldo a receber de cartão de crédito.
+155694,CRUZEIRO DO SUL EDUCACIONAL S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,acquisition_payable,balance,,49083000,54,"Positivo Taxa IPCA 11.476 11.598 
+49.083 305.965"
+155694,CRUZEIRO DO SUL EDUCACIONAL S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,bank_guarantee,balance,,,52,"A instituição apresentou defesa em todos os processos, além de garantir integralmente o juízo por meio de seguro garantia."
+155694,CRUZEIRO DO SUL EDUCACIONAL S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 0 12,251776000,43,Até um ano 78.481 76.252 251.776 240.461
+155694,CRUZEIRO DO SUL EDUCACIONAL S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 12 60,858316000,43,Um ano até cinco anos 322.969 335.517 858.316 929.194
+155694,CRUZEIRO DO SUL EDUCACIONAL S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 60 120,442788000,43,Cinco anos até dez anos 109.371 159.702 442.788 501.534
+155694,CRUZEIRO DO SUL EDUCACIONAL S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 12 36,582846000,61,Passivos de arrendamento 15 251.776 582.846 912.409 1.747.031
+155694,CRUZEIRO DO SUL EDUCACIONAL S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 36 None,912409000,61,Passivos de arrendamento 15 251.776 582.846 912.409 1.747.031
+155694,CRUZEIRO DO SUL EDUCACIONAL S.A.,to_review,only 1 model gives it,meta--muse-ember-1.1,lease_maturity,undiscounted,relative 48 120,442788000,43,Cinco anos até dez anos 109.371 159.702 442.788 501.534
+155694,CRUZEIRO DO SUL EDUCACIONAL S.A.,refused,label_months_mismatch: months 120 to 180 for the label Dez anos até quinze anos,meta--muse-ember-1.1,lease_maturity,undiscounted,,,43,Dez anos até quinze anos - 4.810 194.151 245.215
+155694,CRUZEIRO DO SUL EDUCACIONAL S.A.,refused,quote_not_on_page: name_as_written: Obrigações por aquisições de participações societárias,mistralai--mistral-5-flash,acquisition_payable,balance,,,55,(=) Saldo em 31/12/2025 17.192 20.415 11.476 49.083
+156539,CANTU STORE S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease,balance,,229711000,46,Saldo no final do exercício 229.711 100.121
+156539,CANTU STORE S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,supplier_finance,balance,,56491000,24,Fornecedores risco sacado - - 56.491 92.217
+156539,CANTU STORE S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 0 12,68979000,44,Passivos de arrendamentos 68.979 40.180 120.552
+156539,CANTU STORE S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 12 24,40180000,44,Passivos de arrendamentos 68.979 40.180 120.552
+156539,CANTU STORE S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 24 60,120552000,44,Passivos de arrendamentos 68.979 40.180 120.552
+156539,CANTU STORE S.A.,refused,amount_is_a_dash: a dash is an empty cell,meta--muse-ember-1.1,lease_maturity,carrying,,,44,Passivos de arrendamentos 68.979 40.180 120.552 -
+155657,BOA SAFRA SEMENTES S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease,balance,,69468000,48,Passivo de arrendamento Outros passivos - 69.468 15.009 - -
+155657,BOA SAFRA SEMENTES S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 0 12,13173000,53,Passivo de arrendamento 69.468 191.524 13.173 22.751 20.519 135.081
+155657,BOA SAFRA SEMENTES S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 12 36,22751000,53,Passivo de arrendamento 69.468 191.524 13.173 22.751 20.519 135.081
+155657,BOA SAFRA SEMENTES S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 36 60,20519000,53,Passivo de arrendamento 69.468 191.524 13.173 22.751 20.519 135.081
+155657,BOA SAFRA SEMENTES S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 60 None,135081000,53,Passivo de arrendamento 69.468 191.524 13.173 22.751 20.519 135.081
+155657,BOA SAFRA SEMENTES S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,other,balance,,,9,"A Companhia participa do Programa de Desenvolvimento Industrial de Goiás - PRODUZIR, que concede subvenção para investimento através do financiamento de 73% do valor do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) apurado no período"
+155657,BOA SAFRA SEMENTES S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,receivables_sold,balance,,990638000,54,"Cessão de recebíveis (990.638) CDI+3 17,90% (177.324) 20,59% (203.923)"
+155273,LAVVI EMPREENDIMENTOS IMOBILIÁRIOS S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,acquisition_payable,balance,,4861000,20,Cyrela Brazil Realty S.A - aquisição de participação societária 4.697 6.732 4.861 6.732
+155273,LAVVI EMPREENDIMENTOS IMOBILIÁRIOS S.A.,to_review,only 1 model gives it,meta--muse-ember-1.1,other,balance,,3667000,30,Contratos de SCPs (c) 3.667 3.667
+155273,LAVVI EMPREENDIMENTOS IMOBILIÁRIOS S.A.,to_review,a kind with too few cases,meta--muse-ember-1.1 mistralai--mistral-5-flash,other,balance,,23925000,32,"Obrigações em contratos de Sociedades em
+Cotas de Participação (SCPs) (i) - - 23.925 26.429"
+155273,LAVVI EMPREENDIMENTOS IMOBILIÁRIOS S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,bank_guarantee,balance,,93768000,41,Garantias contratuais privada e setor público 93.768
+155118,CONSTRUTORA TENDA S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease,balance,,40500000,23,Saldo Final 31/12/2025 10.726 25.277 4.497 40.500
+155118,CONSTRUTORA TENDA S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,supplier_finance,balance,,165525000,23,Risco Sacado (convênio) 38.751 24.135 165.525 109.944
+155118,CONSTRUTORA TENDA S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,receivables_sold,balance,,603429000,12,Saldo em 31/12/2025 62.524 33.475 121.991 128.410 257.029 603.429
+155118,CONSTRUTORA TENDA S.A.,to_review,only 1 model gives it,meta--muse-ember-1.1,shareholder_loan,balance,,2467000,15,Mútuo a pagar 2.467 10.830 2.467 10.830
+155118,CONSTRUTORA TENDA S.A.,to_review,only 1 model gives it,meta--muse-ember-1.1,other,balance,,25575000,14,Controladas em conjunto 25.576 60.632 25.575 60.632
+155118,CONSTRUTORA TENDA S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,third_party_guarantee,balance,,364306000,15,"esses avais referem-se a operações com Terrenista, no montante de R$364.306 em 31 de dezembro de 2025"
+155118,CONSTRUTORA TENDA S.A.,to_review,the periods do not add up to a lease balance,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 0 60,10726000,23,Saldo Final 31/12/2025 10.726 25.277 4.497 40.500
+155118,CONSTRUTORA TENDA S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,other,balance,,30079000,14,Total passivo 88.364 393.662 30.079 71.962
+151759,BRASILAGRO - CIA BRAS DE PROP AGRICOLAS,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease,balance,,425784000,55,Em 30 de junho de 2025 408.912 352.539 73.245 425.784
+151759,BRASILAGRO - CIA BRAS DE PROP AGRICOLAS,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,acquisition_payable,balance,,24445000,61,Novo Horizonte (nota 2.3) - - 1.305 - 23.140 32.913 24.445 32.913
+151759,BRASILAGRO - CIA BRAS DE PROP AGRICOLAS,to_review,only 1 model gives it,meta--muse-ember-1.1,share_financing,balance,,610000,63,"O saldo bloqueado vem sendo baixado e atualmente é de R$610, as baixas foram realizadas"
+151759,BRASILAGRO - CIA BRAS DE PROP AGRICOLAS,to_review,only 1 model gives it,meta--muse-ember-1.1,bank_guarantee,balance,,6438000,74,Seguro Garantia 6.438
+151759,BRASILAGRO - CIA BRAS DE PROP AGRICOLAS,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 0 12,82330000,56,1 ano 114.341 82.330
+151759,BRASILAGRO - CIA BRAS DE PROP AGRICOLAS,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 12 24,67701000,56,2 anos 67.273 67.701
+151759,BRASILAGRO - CIA BRAS DE PROP AGRICOLAS,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 24 36,58969000,56,3 anos 57.793 58.969
+151759,BRASILAGRO - CIA BRAS DE PROP AGRICOLAS,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 36 48,49167000,56,4 anos 45.252 49.167
+151759,BRASILAGRO - CIA BRAS DE PROP AGRICOLAS,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 48 60,42062000,56,5 anos 37.152 42.062
+151759,BRASILAGRO - CIA BRAS DE PROP AGRICOLAS,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 60 None,125555000,56,Acima de 5 anos 87.101 125.555
+151759,BRASILAGRO - CIA BRAS DE PROP AGRICOLAS,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 0 12,88397000,36,Arrendamentos a pagar 15 352.539 635.192 88.397 144.367 248.148 154.280 635.192
+151759,BRASILAGRO - CIA BRAS DE PROP AGRICOLAS,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 12 24,144367000,36,Arrendamentos a pagar 15 352.539 635.192 88.397 144.367 248.148 154.280 635.192
+151759,BRASILAGRO - CIA BRAS DE PROP AGRICOLAS,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 24 60,248148000,36,Arrendamentos a pagar 15 352.539 635.192 88.397 144.367 248.148 154.280 635.192
+151759,BRASILAGRO - CIA BRAS DE PROP AGRICOLAS,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 60 None,154280000,36,Arrendamentos a pagar 15 352.539 635.192 88.397 144.367 248.148 154.280 635.192
+151759,BRASILAGRO - CIA BRAS DE PROP AGRICOLAS,to_review,only 1 model gives it,mistralai--mistral-5-flash,acquisition_payable,balance,,5707000,74,Helmir S.A. (c) 451 436 5.707 5.805
+151759,BRASILAGRO - CIA BRAS DE PROP AGRICOLAS,refused,quote_not_on_page: no such text on the page,mistralai--mistral-5-flash,bank_guarantee,balance,,,74,Seguro Garantía 6.438
+159274,RIO ALTO ENERGIAS RENOVÁVEIS S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease,balance,,927000,27,Total de arrendamento mercantil 927 1.652
+159274,RIO ALTO ENERGIAS RENOVÁVEIS S.A.,to_review,a kind with too few cases,meta--muse-ember-1.1 mistralai--mistral-5-flash,other,balance,,738062000,35,Fianças a pagar (i) 13 12 738.062 59.941
+159274,RIO ALTO ENERGIAS RENOVÁVEIS S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,bank_guarantee,balance,,1064000,46,Fiança Locatícia Rio Alto Serviços e Construções Ltda. 10/09/2021 a 09/09/2026 1.064 171
+159274,RIO ALTO ENERGIAS RENOVÁVEIS S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,bank_guarantee,balance,,7235000,46,Garantia Fiel Cumprimento Rio Alto UFV Stl XXVI Spe Ltda. 25/01/2023 a 14/04/2027 7.235 435
+159274,RIO ALTO ENERGIAS RENOVÁVEIS S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,bank_guarantee,balance,,8122000,46,Garantia Fiel Cumprimento Rio Alto UFV Stl XXVII Spe Ltda. 25/01/2023 a 14/04/2027 8.122 488
+159274,RIO ALTO ENERGIAS RENOVÁVEIS S.A.,to_review,the periods do not add up to a lease balance,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 0 12,828000,27,Circulante 828 885
+159274,RIO ALTO ENERGIAS RENOVÁVEIS S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,third_party_guarantee,balance,,,23,As quotas do Fundo de Investimentos em Participações Rio Alto foram dadas em garantia na primeira e segunda emissões de debêntures pelas controladas Coremas Holding S.A. e Coremas Holding II S.A.
+159274,RIO ALTO ENERGIAS RENOVÁVEIS S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,other,period_total,,543972000,36,"honraram plenamente a quitação antecipada das debentures não conversíveis, pelo valor total de R$ 543.972, emitidas em outubro de 2022 pela Rio Alto STL Holding S.A."
+159274,RIO ALTO ENERGIAS RENOVÁVEIS S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,bank_guarantee,balance,,38531000,46,"Garantia Para Construção, Fornecimento Ou Prestação De Serviços Coremas IV Geração De Energia Spe Ltda. 17/03/2025 a 17/03/2026 38.531 206"
+159274,RIO ALTO ENERGIAS RENOVÁVEIS S.A.,refused,prior_year_table: the heading above the line is of 2024,meta--muse-ember-1.1,other,balance,,,24,"Rio Alto Infraestrutura Contas a receber 1.501 - - 901 - -
+  1.779 338 5.748 4.573 113.620 29.591"
+159274,RIO ALTO ENERGIAS RENOVÁVEIS S.A.,refused,prior_year_table: the heading above the line is of 2024,meta--muse-ember-1.1,other,balance,,,24,1.779 338 5.748 4.573 113.620 29.591
+159274,RIO ALTO ENERGIAS RENOVÁVEIS S.A.,refused,quote_not_on_page: no such text on the page,mistralai--mistral-5-flash,shareholder_loan,balance,,,36,"no montante de R$ 67.785, em decoratorrência da execução judicial, os valores referentes a este processo que já estavam reconnus contabilmente como empréstimos de partes relacionadas (nota explicativa 10), foram atualizados e reclassificados para Provisão para demandas judicial"
+159274,RIO ALTO ENERGIAS RENOVÁVEIS S.A.,refused,quote_not_on_page: name_as_written: fianças executadas,mistralai--mistral-5-flash,bank_guarantee,period_total,,,36,"honraram plenamente a quitação antecipada das debentures não conversíveis, pelo valor total de R$ 543.972, emitidas em outubro de 2022 pela Rio Alto STL Holding S.A."
+159274,RIO ALTO ENERGIAS RENOVÁVEIS S.A.,refused,prior_year_table: the heading above the line is of 2024,mistralai--mistral-5-flash,other,balance,,,24, 1.779 338 5.748 4.573 113.620 29.591
+159274,RIO ALTO ENERGIAS RENOVÁVEIS S.A.,refused,quote_not_on_page: no such text on the page,mistralai--mistral-5-flash,shareholder_loan,balance,,,36,"avaliavam dezembro de 2025 a causa como provável no montante de R$ 67.785, em decoração da execução judicial, os valores referentes a este processo que já estavam reconhecidos contabilmente como empréstimos de partes relacionadas (nota explicativa 10)"
+159274,RIO ALTO ENERGIAS RENOVÁVEIS S.A.,refused,unit_conflict: an amount printed with cents on a page in thousand,mistralai--mistral-5-flash,other,balance,,,6,"Valor total dos créditos sujeitos 1.725.577.151,10 360.621.575,31 274.880.173,12 292.074.066,17 303.170.765,90"
+159274,RIO ALTO ENERGIAS RENOVÁVEIS S.A.,refused,prior_year_table: the heading above the line is of 2024,mistralai--mistral-5-flash,other,balance,,,24,"Rio Alto Infraestrutura Contas a receber 1.501 - - 901 - -
+ 1.779 338 5.748 4.573 113.620 29.591"
+155855,PBG S/A,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease,balance,,732096000,46,31 de dezembro de 2025 824 2.087 9.683 1.472 750 14.816 13.848 39.621 654.446 - 2.087 20.364 750 980 732.096
+155855,PBG S/A,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,supplier_finance,balance,,185332000,48,Passivo circulante 138.719 105.180 185.332 120.375
+155855,PBG S/A,to_review,only 1 model gives it,meta--muse-ember-1.1,other,balance,,56330000,67,Débitos com controladas e pessoas ligadas Refinadora Catarinense S.A. (a) (56.330) (56.330)
+155855,PBG S/A,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,bank_guarantee,balance,,,58,A execução foi garantida integralmente pela Companhia mediante o seguro garantia para fins de interposição de embargos à execução
+155855,PBG S/A,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,calendar 2026 2026,46759000,47,2026 9.767 5.381 46.759 33.582
+155855,PBG S/A,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,calendar 2027 2027,56823000,47,2027 2.884 2.045 56.823 22.754
+155855,PBG S/A,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,calendar 2028 2028,46837000,47,2028 2.165 747 46.837 17.715
+155855,PBG S/A,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,calendar 2029 2029,37786000,47,2029 - - 37.786 15.066
+155855,PBG S/A,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,calendar 2030 2043,543891000,47,2030 a 2043 - - 543.891 414.812
+155855,PBG S/A,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 0 12,46759000,20,Obrigações de arrendamento 46.759 97.387 65.421 522.529 732.096
+155855,PBG S/A,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 12 24,97387000,20,Obrigações de arrendamento 46.759 97.387 65.421 522.529 732.096
+155855,PBG S/A,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 24 60,65421000,20,Obrigações de arrendamento 46.759 97.387 65.421 522.529 732.096
+155855,PBG S/A,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 60 None,522529000,20,Obrigações de arrendamento 46.759 97.387 65.421 522.529 732.096
+155855,PBG S/A,to_review,only 1 model gives it,mistralai--mistral-5-flash,receivables_sold,balance,,,35,"Dessa forma, os direitos creditórios adquiridos pelo cessionário são desreconhecidos no momento da transação, uma vez que são transferidos substancialmente os riscos e benefícios dos títulos."
+155855,PBG S/A,to_review,only 1 model gives it,mistralai--mistral-5-flash,other,balance,,17799000,56,"Em 31 de dezembro de 2025, o valor atualizado da provisão é de R$ 17.799 (R$ 16.995 em 31 de dezembro de 2024)."
+155855,PBG S/A,to_review,only 1 model gives it,mistralai--mistral-5-flash,other,balance,,7807000,54,"Em 31 de dezembro de 2025, o saldo registrado como receita diferida foi de R$ 7.807 (R$12.496 em 31 de dezembro de 2024), tendo sido iniciada a apropriação após o início das operações da fábrica."
+155852,VOKE S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease,balance,,7599000,34,Saldo em 31 de dezembro de 2025 7.006 7.599
+155852,VOKE S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,supplier_finance,balance,,4996000,36,"Risco sacado (i) Risco Sacado 18,68% aa 4.996 - 4.996 -"
+155852,VOKE S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,acquisition_payable,balance,,110445000,40,Total 110.445 128.789 110.445 128.789
+155852,VOKE S.A.,to_review,a kind with too few cases,meta--muse-ember-1.1 mistralai--mistral-5-flash,other,balance,,23015000,41,Outras obrigações com ex-acionistas (i) 23.001 34.239 23.015 34.253
+155852,VOKE S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,calendar 2026 2026,3563000,34,01/01/2026 à 31/12/2026 3.330 3.563
+155852,VOKE S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,calendar 2027 2027,1609000,34,01/01/2027 à 31/12/2027 1.424 1.609
+155852,VOKE S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,calendar 2028 2028,1252000,34,01/01/2028 à 31/12/2028 1.112 1.252
+155852,VOKE S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,calendar 2029 2029,1069000,34,01/01/2029 à 31/12/2029 1.034 1.069
+155852,VOKE S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,calendar 2030 2030,106000,34,01/01/2030 à 31/12/2030 106 106
+155852,VOKE S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,bank_guarantee,balance,,94099000,49,Financeiro 22/04/2025 até 22/12/2029 94.099
+155158,TPI - TRIUNFO PARTICIP. E INVEST. S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease,balance,,720000,57,Passivos de arrendamento 720 2.227 720 2.227
+155158,TPI - TRIUNFO PARTICIP. E INVEST. S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,bank_guarantee,balance,,725766000,55,Total 20.000 139.788 16.524 725.766 85.229 987.307
+155158,TPI - TRIUNFO PARTICIP. E INVEST. S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,third_party_guarantee,balance,,,11,"A Companhia, na qualidade de avalista da Aeroportos Brasil no contrato de financiamento junto à Financiadora de Estudos e Projetos (FINEP)"
+159550,BRASIL TERRENOS HOLDING S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease,balance,,6243000,23,Saldo em 31/12/2025 5.034 5.033 6.136 6.243
+159550,BRASIL TERRENOS HOLDING S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,acquisition_payable,balance,,500730000,18,Obrigações na compra de investimentos (a) 418.233 406.696 500.730 500.138
+159550,BRASIL TERRENOS HOLDING S.A.,to_review,only 1 model gives it,meta--muse-ember-1.1,shareholder_loan,balance,,58542000,15,Contrato de mútuo (b) 33.558 71.822 58.542 83.006
+159550,BRASIL TERRENOS HOLDING S.A.,to_review,only 1 model gives it,meta--muse-ember-1.1,other,balance,,8939000,17,Capital de giro 7.500 47.500 8.939 48.939
+159550,BRASIL TERRENOS HOLDING S.A.,to_review,only 1 model gives it,meta--muse-ember-1.1,other,balance,,838777000,30,Instrumento de dívida com terreneiro (e) - - 838.777 576.513
+159550,BRASIL TERRENOS HOLDING S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,calendar 2026 2026,1791000,24,2026 1.431 4.049 1.791 4.444
+159550,BRASIL TERRENOS HOLDING S.A.,to_review,the schedule has a hole before this period,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,calendar 2028 None,4345000,24,Após 2027 3.603 - 4.345
+159550,BRASIL TERRENOS HOLDING S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,share_financing,balance,,8939000,17,Capital de giro 7.500 47.500 8.939 48.939
+159550,BRASIL TERRENOS HOLDING S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,other,balance,,58542000,15,Contrato de mútuo (b) 33.558 71.822 58.542 83.006
+155484,POSITIVO TECNOLOGIA S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease,balance,,23075000,35,Saldo em 31/12/2025 15.672 23.075
+155484,POSITIVO TECNOLOGIA S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,acquisition_payable,balance,,26327000,42,Contas a pagar por aquisição de controlada (b) 26.327 10.629 26.327 75.763
+155484,POSITIVO TECNOLOGIA S.A.,to_review,only 1 model gives it,meta--muse-ember-1.1,receivables_sold,period_total,,4958000,61,"No exercício findo em 31 de dezembro de 2025, a Companhia realizou integralização de cotas, no montante de R$4.958, no Positivo Tecnologia Fundo de Investimento em Direitos Creditórios - Recebíveis Comerciais de Responsabilidade Limitada.”, fundo de investimento em direitos creditórios constituído 28 de janeiro de 2025, utilizando contas a receber proveniente de vendas de equipamentos eletrônicos."
+155484,POSITIVO TECNOLOGIA S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,calendar 2026 2026,11422000,35,2026 7.547 11.422
+155484,POSITIVO TECNOLOGIA S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,calendar 2027 2027,10405000,35,2027 7.032 10.405
+155484,POSITIVO TECNOLOGIA S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,calendar 2028 2028,477000,35,2028 322 477
+155484,POSITIVO TECNOLOGIA S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,calendar 2029 2029,363000,35,2029 363 363
+155484,POSITIVO TECNOLOGIA S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 0 1,1375000,55,"Arrendamento Mercantil 102,47 1.375 2.749 9.338 12.709 - 26.171"
+155484,POSITIVO TECNOLOGIA S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 1 3,2749000,55,"Arrendamento Mercantil 102,47 1.375 2.749 9.338 12.709 - 26.171"
+155484,POSITIVO TECNOLOGIA S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 3 12,9338000,55,"Arrendamento Mercantil 102,47 1.375 2.749 9.338 12.709 - 26.171"
+155484,POSITIVO TECNOLOGIA S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 12 60,12709000,55,"Arrendamento Mercantil 102,47 1.375 2.749 9.338 12.709 - 26.171"
+155484,POSITIVO TECNOLOGIA S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,acquisition_payable,balance,,2362000,5,Em 31 de dezembro de 2025 o saldo remanescente dessa obrigação é de R$2.362.
+155484,POSITIVO TECNOLOGIA S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,receivables_sold,term_days,,102,22,O período médio de recebimento é de 102 dias (100 dias em 31 de dezembro de 2024).
+155484,POSITIVO TECNOLOGIA S.A.,refused,"label_years_mismatch: ['2029', None] for the label > 2029",meta--muse-ember-1.1,lease_maturity,carrying,,,35,> 2029 408 408
+155484,POSITIVO TECNOLOGIA S.A.,refused,quote_not_on_page: name_as_written: Valores a reembolsar à vendedora,mistralai--mistral-5-flash,acquisition_payable,balance,,,5,"(iii) Valores registrados no ativo da adquirida na data de aquisição, que deverão ser transferidos pela 
+compradora à vendedora, quando os recursos ficarem disponíveis no caixa da adquirida. Em 31 de dezembro
+de 2025 o saldo remanescente dessa obrigação é de R$2.362."
+155484,POSITIVO TECNOLOGIA S.A.,refused,quote_not_on_page: no such text on the page,mistralai--mistral-5-flash,receivables_sold,period_total,,,61,"(a) No exercício findo em 31 de dezembro de 2025, a Companhia realizou integralização de cotas, no 
+montante de R$4.958, no Positivo Tecnologia Fundo de Investimento em Direitos Creditórios - 
+Recebíveis Comerciais de Responsibility Limitada.”"
+155847,GRUPO FARTURA DE HORTIFRUT S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease,balance,,453825000,28,Saldo em 31 de dezembro de 2025 (453.825)
+155847,GRUPO FARTURA DE HORTIFRUT S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,third_party_guarantee,balance,,,35,O Grupo Fartura atua como avalista da Crala Empreendimentos e Participações Ltda. garantindo a solvência e o cumprimento das obrigações financeiras da mesma.
+155847,GRUPO FARTURA DE HORTIFRUT S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 0 12,98516000,28,Circulante 98.516
+155847,GRUPO FARTURA DE HORTIFRUT S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,calendar 2027 2027,63640000,29,2027 63.640
+155847,GRUPO FARTURA DE HORTIFRUT S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,calendar 2028 2028,61900000,29,2028 61.900
+155847,GRUPO FARTURA DE HORTIFRUT S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,calendar 2029 2029,52804000,29,2029 52.804
+155847,GRUPO FARTURA DE HORTIFRUT S.A.,to_review,the schedule has a hole before this period,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,calendar 2031 None,176965000,29,Acima de 2030 176.965
+155847,GRUPO FARTURA DE HORTIFRUT S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,other,balance,,,1,devido ao acordo firmado com os fornecedores no mês de dezembro para a postergação do vencimento das duplicatas a pagar
+155847,GRUPO FARTURA DE HORTIFRUT S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,lease_maturity,carrying,relative 0 12,93891000,51,Passivo de arrendamento 17.b 453.825 453.825 93.891 125.540 155.007 79.387
+155847,GRUPO FARTURA DE HORTIFRUT S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,lease_maturity,carrying,relative 12 24,125540000,51,Passivo de arrendamento 17.b 453.825 453.825 93.891 125.540 155.007 79.387
+155847,GRUPO FARTURA DE HORTIFRUT S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,lease_maturity,carrying,relative 24 60,155007000,51,Passivo de arrendamento 17.b 453.825 453.825 93.891 125.540 155.007 79.387
+155847,GRUPO FARTURA DE HORTIFRUT S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,lease_maturity,carrying,relative 60 96,79387000,51,Passivo de arrendamento 17.b 453.825 453.825 93.891 125.540 155.007 79.387
+155163,ZAMP SA,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease,balance,,899807000,20,Total de passivos arrendados 789.106 814.262 899.807 937.129
+155163,ZAMP SA,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,supplier_finance,balance,,1842000,30,Fornecedores conveniados (i) 1.842 2.943 1.842 2.943
+155163,ZAMP SA,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,acquisition_payable,balance,,16454000,32,Investimentos a pagar – King Food/ Good Food/ Fast Burger (ii) 16.454 14.376 16.454 14.376
+155163,ZAMP SA,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,bank_guarantee,balance,,500000,30,"Em 31 de dezembro de 2025, a fiança bancária do Grupo com os bancos era de R$ 500 (R$8.051 em 31 de dezembro de 2024),"
+155163,ZAMP SA,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 0 12,308945000,21,Até 1 ano 308.945 (87.435) 221.510 282.335 (80.417) 201.918
+155163,ZAMP SA,to_review,the schedule has a hole before this period,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 60 None,189042000,21,Mais de 5 anos 189.042 (33.413) 155.629 164.158 (31.890) 132.268
+155163,ZAMP SA,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 0 3,77236000,42,Passivo de arrendamento (Nota 9) 899.807 1.251.802 77.236 231.709 942.857 1.251.802
+155163,ZAMP SA,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 3 12,231709000,42,Passivo de arrendamento (Nota 9) 899.807 1.251.802 77.236 231.709 942.857 1.251.802
+155163,ZAMP SA,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 12 60,942857000,42,Passivo de arrendamento (Nota 9) 899.807 1.251.802 77.236 231.709 942.857 1.251.802
+155163,ZAMP SA,to_review,the periods do not add up to a lease balance,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 0 12,221510000,21,Até 1 ano 308.945 (87.435) 221.510 282.335 (80.417) 201.918
+155163,ZAMP SA,to_review,the periods do not add up to a lease balance,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 60 None,155629000,21,Mais de 5 anos 189.042 (33.413) 155.629 164.158 (31.890) 132.268
+155163,ZAMP SA,refused,"label_months_mismatch: months 12 to 36 for the label Após 1 ano, mas menos de 3 anos",meta--muse-ember-1.1,lease_maturity,carrying,,,21,"Após 1 ano, mas menos de 3 anos 567.343 (171.660) 395.683 648.711 (191.996) 456.715"
+155163,ZAMP SA,refused,"label_months_mismatch: months 36 to 60 for the label Após 3 anos, mas menos que 5 anos",meta--muse-ember-1.1,lease_maturity,carrying,,,21,"Após 3 anos, mas menos que 5 anos 186.472 (59.487) 126.985 204.742 (58.514) 146.228"
+155163,ZAMP SA,refused,"label_months_mismatch: months 12 to 36 for the label Após 1 ano, mas menos de 3 anos",meta--muse-ember-1.1,lease_maturity,undiscounted,,,21,"Após 1 ano, mas menos de 3 anos 567.343 (171.660) 395.683 648.711 (191.996) 456.715"
+155163,ZAMP SA,refused,"label_months_mismatch: months 36 to 60 for the label Após 3 anos, mas menos que 5 anos",meta--muse-ember-1.1,lease_maturity,undiscounted,,,21,"Após 3 anos, mas menos que 5 anos 186.472 (59.487) 126.985 204.742 (58.514) 146.228"
+155116,ALPARGATAS S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease,balance,,163418000,25,Saldos em 31 de dezembro de 2025 (130.878) (163.418)
+155116,ALPARGATAS S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,supplier_finance,balance,,158137000,27,"Em 31 de dezembro de 2025, o valor é de R$158.137 na Controladora e no Consolidado"
+155116,ALPARGATAS S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,acquisition_payable,balance,,89064000,21,"possui um saldo a pagar com vencimento em maio de 2026, registrado no passivo circulante na Controladora e no Consolidado, no montante de R$89.064"
+155116,ALPARGATAS S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 0 12,39610000,45,Passivo de arrendamento 39.610 81.862 47.160 4.185 172.817
+155116,ALPARGATAS S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 12 24,81862000,45,Passivo de arrendamento 39.610 81.862 47.160 4.185 172.817
+155116,ALPARGATAS S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 24 60,47160000,45,Passivo de arrendamento 39.610 81.862 47.160 4.185 172.817
+155116,ALPARGATAS S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 60 None,4185000,45,Passivo de arrendamento 39.610 81.862 47.160 4.185 172.817
+155116,ALPARGATAS S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,shareholder_loan,balance,,216580000,30,Banco Itaú-Unibanco – Debêntures 216.580 472.890
+155116,ALPARGATAS S.A.,refused,"parent_company_line: the line is of the parent company, not consolidated",mistralai--mistral-5-flash,lease,balance,,,25,"Controladora Consolidado
+31/12/2025 31/12/2024 31/12/2025 31/12/2024
+Circulante 25.312 19.965 39.235 38.068
+Não circulante 105.566 109.703 124.183 151.692
+130.878 129.668 163.418 189.760"
+154908,J. MACEDO S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease,balance,,34418000,25,Saldos em 31 de dezembro de 2025 20.796 13.622 34.418
+154908,J. MACEDO S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,calendar 2026 2026,14127000,26,2026 14.127 7.922
+154908,J. MACEDO S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,calendar 2027 2027,13359000,26,2027 13.359 7.172
+154908,J. MACEDO S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,calendar 2028 2028,9523000,26,2028 9.523 7.033
+154908,J. MACEDO S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,calendar 2029 2029,4274000,26,2029 4.274 4.154
+156538,CPX DISTRIBUIDORA S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,supplier_finance,balance,,29522000,23,Fornecedores risco sacado (a) 29.522 3.776 29.522 3.776
+156538,CPX DISTRIBUIDORA S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease,balance,,115502000,39,Saldo no final do exercício 115.502 76.549
+156538,CPX DISTRIBUIDORA S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 0 12,18503000,37,Passivos de arrendamentos 18.503 24.250 72.749
+156538,CPX DISTRIBUIDORA S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 12 24,24250000,37,Passivos de arrendamentos 18.503 24.250 72.749
+156538,CPX DISTRIBUIDORA S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 24 60,72749000,37,Passivos de arrendamentos 18.503 24.250 72.749
+155362,EUCATEX S.A. INDUSTRIA E COMERCIO,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease,balance,,387088000,49,Saldo em 31 de dezembro de 2025 340.139 9.317 7.696 29.936 387.088
+155362,EUCATEX S.A. INDUSTRIA E COMERCIO,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,supplier_finance,balance,,51955000,55,o montante registrado nessa rubrica em 31 de dezembro de 2025 é de R$ 51.955
+155362,EUCATEX S.A. INDUSTRIA E COMERCIO,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,calendar 2026 2026,69058000,50,Total Geral 69.058 69.060 516.039 654.157
+155362,EUCATEX S.A. INDUSTRIA E COMERCIO,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,calendar 2027 2027,69060000,50,Total Geral 69.058 69.060 516.039 654.157
+155293,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease,balance,,21328000,46,Arrendamento a pagar líquido 20.920 21.328 22.435 23.490
+155293,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,receivables_sold,balance,,259688000,19,Saldo em 31 de dezembro de 2025 137.285 122.403 259.688
+155293,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,receivables_sold,period_total,,314377000,19,Valor dos créditos cedidos 159.768 154.609 314.377
+155293,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,receivables_sold,term_days,,305,19,Prazo médio 305 dias 545 dias -
+155293,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,receivables_sold,term_days,,545,19,Prazo médio 305 dias 545 dias -
+155293,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,acquisition_payable,balance,,3353000,26,Plano & Plano Construções e Participações Ltda. - Aquisição da Plano Cambara pela Companhia 3.353 2.704 3.353 2.704
+155293,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,acquisition_payable,balance,,2769000,26,Plano & Plano Construções e Participações Ltda. - Aquisição da Plano Laranjeira pela Companhia 2.769 2.422 2.769 2.422
+155293,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,acquisition_payable,balance,,11792000,26,Plano Eucalipto - Aquisição da AK 19 (Nota Explicativa n o 10) - - 11.792 8.553
+155293,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,to_review,only 1 model gives it,meta--muse-ember-1.1,acquisition_payable,balance,,33285000,59,"Inclui o montante a pagar de R$ 66.096, sendo R$ 33.285 pela aquisição de 74% da AK19 e R$ 32.811 pela aquisição da AK14"
+155293,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,to_review,only 1 model gives it,meta--muse-ember-1.1,acquisition_payable,balance,,32811000,59,"Inclui o montante a pagar de R$ 66.096, sendo R$ 33.285 pela aquisição de 74% da AK19 e R$ 32.811 pela aquisição da AK14"
+155293,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,to_review,a kind with too few cases,meta--muse-ember-1.1 mistralai--mistral-5-flash,other,balance,,3107000,25,Mundo Apto Empreendimentos e Participações Ltda. 3.107 3.107
+155293,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,calendar 2026 2026,4327000,46,2026 3.926 4.327 3.749 4.206
+155293,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,calendar 2027 2027,3519000,46,2027 3.477 3.519 3.300 3.361
+155293,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,calendar 2028 None,19123000,46,Acima de 2027 19.124 19.123 18.153 18.153
+155293,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 0 12,2984000,78,Arrendamentos a pagar 2.616 18.304 20.920 2.984 18.344 21.328
+155293,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,carrying,relative 12 None,18344000,78,Arrendamentos a pagar 2.616 18.304 20.920 2.984 18.344 21.328
+155293,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,to_review,only 1 model gives it,meta--muse-ember-1.1,other,balance,,706000,63,General Legend Desenvolvimento Imobiliário e Comercial Ltda. Plano Pinheiros Empreendimentos Imobiliários Ltda. 30% 706 589
+155293,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,to_review,a kind with too few cases,meta--muse-ember-1.1 mistralai--mistral-5-flash,other,balance,,3842000,63,Total não circulante - 3.842 4.321
+155293,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,to_review,only 1 model gives it,mistralai--mistral-5-flash,acquisition_payable,balance,,66096000,59,"Inclui o montante a pagar de R$ 66.096, sendo R$ 33.285 pela aquisição de 74% da AK19 e R$ 32.811 pela aquisição da AK14 (Nota Explicativa n o 10 item f);"
+154517,MADERO INDÚSTRIA E COMÉRCIO S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease,balance,,828198000,20,Saldo em 31/12/2025 828.198
+154517,MADERO INDÚSTRIA E COMÉRCIO S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 0 12,133274000,21,Menos de 1 ano 133.274 131.966
+154517,MADERO INDÚSTRIA E COMÉRCIO S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 12 24,143151000,21,Entre 1 ano e 2 anos 143.151 133.669
+154517,MADERO INDÚSTRIA E COMÉRCIO S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 24 36,147466000,21,Entre 2 e 3 anos 147.466 125.119
+154517,MADERO INDÚSTRIA E COMÉRCIO S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 36 48,144129000,21,Entre 3 e 4 anos 144.129 118.237
+154517,MADERO INDÚSTRIA E COMÉRCIO S.A.,to_review,larger than the filed debt,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 48 None,1391261000,21,Acima de 4 anos 1.391.261 1.004.560
+155106,TRISUL S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease,balance,,9779000,34,Direitos de uso de imóvel 9.779 12.479 9.779 12.479
+155106,TRISUL S.A.,to_review,a kind with too few cases,meta--muse-ember-1.1 mistralai--mistral-5-flash,other,balance,,6622000,19,Total 83.499 214.302 6.622 725

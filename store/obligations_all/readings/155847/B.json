@@ -1,0 +1,195 @@
+{
+ "reader": "B",
+ "id_doc": 155847,
+ "notes": [
+  "Page 29: the label 'Acima de 2030' follows the row 2029, so it probably includes 2030; starts_after_first_year is true because the label is worded so.",
+  "Page 51: the table of liquidity risk prints a 2nd schedule of the leases (93.891, 125.540, 155.007 and 79.387) that also adds up to the recorded 453.825, so it is carrying too; its parts disagree with note 17 (98.516 current on page 28), and only the schedule of note 17 is given.",
+  "Page 30: the table by year from 2026 to 2038 prints balances at the end of each year, with and without inflation, and is no schedule of payments.",
+  "Page 35: the group guarantees the debts of Crala, a shareholder outside the group, and prints no amount, so the item has no amounts.",
+  "Page 1: the suppliers agreed in December to postpone invoices; the page prints only an increase of R$ 158.907, equal to the change of cash and not to that of note 18, and names no bank, so it is no item.",
+  "Page 21: the lease liability with related parties (113.757) is a part of the total of 453.825."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 28,
+   "quote": "Saldo em 31 de dezembro de 2025 (453.825)",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "(453.825)"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 35,
+   "quote": "O Grupo Fartura atua como avalista da Crala Empreendimentos e Participações Ltda. garantindo",
+   "source": "text",
+   "kind": "third_party_guarantee",
+   "name_as_written": "avalista",
+   "counterparty": "Crala Empreendimentos e Participações Ltda.",
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 28,
+   "quote": "Circulante 98.516",
+   "period_label": "Circulante",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "98.516"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 29,
+   "quote": "2027 63.640",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "63.640"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 29,
+   "quote": "2028 61.900",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "61.900"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 29,
+   "quote": "2029 52.804",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "52.804"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 29,
+   "quote": "Acima de 2030 176.965",
+   "period_label": "Acima de 2030",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": true,
+   "last_year": null,
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "176.965"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  }
+ ]
+}

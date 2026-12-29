@@ -272,3 +272,50 @@ The 140 companies now have 992 `agreed`, 573 `to_review` and 272 `refused`. The 
 8 more lease periods are `agreed`. They add up to the printed totals: 91,285 and 484,729 (R$ thousand). 1 period of Solar Bebidas (page 76, "De 3 a 10 anos") goes to `to_review`, because of the
 alarm for a hole. No fact of another company changed. The 140 companies now have 998 `agreed`, 578 `to_review` and 256 `refused`.
 The 11 refusals of Whirlpool stay: its notes print amounts without a unit, and only the pages before the notes print "(Reais Mil)". The store holds only the notes.
+
+## Ranks 151 to 180 (files of 2026-12-29)
+
+All 30 have a public file with a text layer in the notes; [`filings.csv`](filings.csv) holds them after the first 140. The statements are those of 31/12/2025, and of 30/06/2025 for BrasilAgro.
+
+Doubts:
+
+- **CEEE-G**: large images cover 23 of the 48 pages of the notes, and most tables are in them. The models and the readers cannot see them.
+- **Construtora Tenda**: 1 page of the notes (page 42 of the PDF, investments) is an image.
+- **Brasil Terrenos** and **Boa Safra**: a later version can exist. **Plano & Plano**: the file prints no version number.
+- **Aura Almas** has only individual statements.
+- **Grupo Fartura**: the text layer changes the order of the columns of 2025 and 2024 in some lines of the balance sheet, which is not in the notes.
+- Many files come from public republishers. The CVM server was not used.
+
+The rule of the control is the one written for ranks 61 to 90: a wrong period counts as wrong, the facts are those after all the alarms, and 95 % must be right.
+This control is also the first one after the 2 changes of the check and the change of the alarm of the sum of 2026-12-29.
+The control of these 30, drawn before the reading with the seed 20270101:
+
+- TIGRE S.A. PARTICIPAÇÕES (id 155594)
+- CANTU STORE S.A. (id 156539)
+- VOKE S.A. (id 155852)
+- BRASIL TERRENOS HOLDING S.A. (id 159550)
+- GRUPO FARTURA DE HORTIFRUT S.A. (id 155847)
+- ZAMP SA (id 155163)
+- AURA ALMAS MINERAÇÃO S.A. (id 155863)
+- EUCATEX S.A. INDUSTRIA E COMERCIO (id 155362)
+- PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A. (id 155293)
+- TRISUL S.A. (id 155106)
+
+### The result of ranks 151 to 180
+
+The 2 models read the 30 filings for US$ 0.35: 60 of 60 readings finished. [`facts.csv`](facts.csv) has 156 more facts `agreed`, 63 `to_review` and 27 `refused`.
+The facts of the first 140 companies did not change. The 170 companies now have 1,154 `agreed`, 641 `to_review` and 283 `refused`.
+
+**51 of 52 `agreed` facts of the 10 companies are right (98.1 %).** Both readers give 48 of them. The other 4 were judged on the pages, and the lines of all 52 were compared once more. **The rule of 95 % is met.**
+But the sample is small: the 95 % interval is 90 % to 99.7 % (Wilson), and the facts of 1 company are not independent, so the true interval is wider.
+
+- **The wrong fact**: Zamp, page 42, 942,857 (R$ thousand) for "de 1 a 5 anos". The schedule of page 21 shows that 189,042 of this amount falls due after 5 years: 567,343 + 186,472 + 189,042 = 942,857.
+  The filing prints the label wrong, both models copy it, and no alarm compares 2 schedules of the same filing. The fact stays `agreed` in `facts.csv`.
+- **More of the proven facts arrive.** Both readers give 60 facts of the 10 companies: 48 are `agreed`, 11 are `to_review` and 1 is absent. For ranks 121 to 150 it was 37 of 84.
+  The 2 groups have different companies, so this does not show how much the corrections of the check and of the alarm of the sum gave.
+- **The alarm for a hole worked on new facts.** It moved 3: Brasil Terrenos ("Após 2027") and Grupo Fartura ("Acima de 2030"), where the label probably includes the year it names, and
+  Zamp ("Mais de 5 anos"), where the amount is right but the 2 periods before it are missing.
+- The check refuses the Zamp labels "Após 1 ano, mas menos de 3 anos" and "Após 3 anos, mas menos que 5 anos" (4 facts), although page 21 proves them.
+- Josapar and Aura Almas have no fact at all, and CEEE-G has none `agreed`: most of its tables are images.
+- No alarm for a past year moved a fact here, so that alarm is still not proven on new facts.
+- The readers are AI agents, and so is the one that compared the pages.

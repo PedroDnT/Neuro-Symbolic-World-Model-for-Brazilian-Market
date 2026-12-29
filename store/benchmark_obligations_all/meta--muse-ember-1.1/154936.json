@@ -1,0 +1,512 @@
+{
+ "id_doc": 154936,
+ "company": "M.DIAS BRANCO S.A. IND COM DE ALIMENTOS",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "d17884769f442b192815d39eacab49e47adc42a8cf2e55877414b08e91cbc91e",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T23:38:59+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 22,
+      "quote": "Saldo em 31 de dezembro de 2025 322.005 322.005",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "322.005"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto se indicado de outra forma",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 27,
+      "quote": "Operações de \"risco sacado\" 312.999 242.587 312.999 242.587",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Operações de \"risco sacado\"",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "312.999"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto se indicado de outra forma",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 31,
+      "quote": "Total 238.777 221.495 244.728 240.552",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Financiamentos diretos - aquisições de empresas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "244.728"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto se indicado de outra forma",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 29,
+      "quote": "Em 31 de dezembro de 2025, alguns financiamentos e empréstimos consolidados são garantidos por fiança bancária. Estes financiamentos e empréstimos totalizavam o valor de R$ 137.778",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "fiança bancária",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "137.778"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto se indicado de outra forma",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 22,
+      "quote": "Circulante 120.891 120.891",
+      "period_label": "Circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "120.891"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto se indicado de outra forma"
+     },
+     {
+      "page": 22,
+      "quote": "2027 89.724",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "89.724"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto se indicado de outra forma"
+     },
+     {
+      "page": 22,
+      "quote": "2028 41.038",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "41.038"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto se indicado de outra forma"
+     },
+     {
+      "page": 22,
+      "quote": "2029 31.314",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "31.314"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto se indicado de outra forma"
+     },
+     {
+      "page": 22,
+      "quote": "2030 17.141",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "17.141"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto se indicado de outra forma"
+     },
+     {
+      "page": 22,
+      "quote": "2031 a 2049 21.897",
+      "period_label": "2031 a 2049",
+      "period_basis": "calendar",
+      "first_year": "2031",
+      "starts_after_first_year": false,
+      "last_year": "2049",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "21.897"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto se indicado de outra forma"
+     },
+     {
+      "page": 39,
+      "quote": "Menos de um ano (77.833) (1.103.228) (151.160) (133.824) (1.593.197) (1.239.078) (1.822.190) (2.476.130)",
+      "period_label": "Menos de um ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "(151.160)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto se indicado de outra forma"
+     },
+     {
+      "page": 39,
+      "quote": "Entre um e três anos (571.747) (143.859) (160.163) (204.980) - - (731.910) (348.839)",
+      "period_label": "Entre um e três anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "(160.163)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto se indicado de outra forma"
+     },
+     {
+      "page": 39,
+      "quote": "Entre três e cinco anos (642.454) (827.336) (58.324) (76.987) - - (700.778) (904.323)",
+      "period_label": "Entre três e cinco anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "(58.324)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto se indicado de outra forma"
+     },
+     {
+      "page": 39,
+      "quote": "Superior a cinco anos (366.748) (635.746) (31.178) (34.893) - - (397.926) (670.639)",
+      "period_label": "Superior a cinco anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "(31.178)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto se indicado de outra forma"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.0057631266",
+   "cost_basis": "reported",
+   "input_tokens": 60337,
+   "output_tokens": 4565
+  },
+  {
+   "time": "2026-12-29T23:39:10+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 31,
+      "quote": "Total 238.777 221.495 244.728 240.552",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "financiamentos diretos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "244.728"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto se indicado de outra forma",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 34,
+      "quote": "Contraprestação contingente na aquisição de empresa CDI 39.478 39.478 37.792 37.792 39.478 39.478 37.792 37.792",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Contraprestação contingente na aquisição de empresa",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "39.478"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto se indicado de outra forma",
+      "recorded": "loan_note"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 39,
+      "quote": "Menos de um ano (77.833) (1.103.228) (151.160) (133.824) (1.593.197) (1.239.078) (1.822.190) (2.476.130)",
+      "period_label": "Menos de um ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "(151.160)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 39,
+      "quote": "Entre um e três anos (571.747) (143.859) (160.163) (204.980) - - (731.910) (348.839)",
+      "period_label": "Entre um e três anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "(160.163)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 39,
+      "quote": "Entre três e cinco anos (642.454) (827.336) (58.324) (76.987) - - (700.778) (904.323)",
+      "period_label": "Entre três e cinco anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "(58.324)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "not_stated",
+      "unit_as_written": null
+     },
+     {
+      "page": 39,
+      "quote": "Superior a cinco anos (366.748) (635.746) (31.178) (34.893) - - (397.926) (670.639)",
+      "period_label": "Superior a cinco anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "(31.178)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "not_stated",
+      "unit_as_written": null
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00165531168",
+   "cost_basis": "reported",
+   "input_tokens": 61190,
+   "output_tokens": 4250
+  }
+ ]
+}

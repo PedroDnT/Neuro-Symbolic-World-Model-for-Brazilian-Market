@@ -1,0 +1,104 @@
+{
+ "reader": "B",
+ "id_doc": 155106,
+ "notes": [
+  "Page 34: the lease liability is the line 'Direitos de uso de imóvel' (9.779) of the accounts payable; page 27 prints the right-of-use asset under almost the same name.",
+  "Page 34: no page prints a schedule of the leases; the table by year on that page is of all accounts payable together (12.090), so lease_maturities is empty.",
+  "Page 19: the 6.622 is owed to companies that are not consolidated, without interest and without maturity, for the cash of joint projects; I gave it as other.",
+  "Page 19: the table of the 6.622 has only the heading 'Passivo circulante' on its page; the name of the balance, 'Saldos de transações com partes relacionadas', is on page 17.",
+  "Page 34: 'Contratos Home Equety' (4.841) has no explanation, so I gave no item.",
+  "Page 28: the owners gave guarantees ('instrumentos de fiança dos acionistas') for the construction loans; no bank or insurer gives them, so I gave no bank_guarantee.",
+  "Page 31: the personal guarantee with the quotas of the SPEs is for land purchases of the group itself and gives no item.",
+  "Page 42: 'Seguro término de obras' is in the insurance note, inside a coverage of 1.548.744 for all engineering risks; I read it as ordinary insurance and gave no bank_guarantee.",
+  "Page 35: the buyback programme is voluntary and gives no share_repurchase."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 34,
+   "quote": "Direitos de uso de imóvel 9.779 12.479 9.779 12.479",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Direitos de uso de imóvel",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "9.779"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 19,
+   "quote": "Total 83.499 214.302 6.622 725",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Passivo circulante",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "6.622"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": []
+}

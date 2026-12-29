@@ -1,0 +1,538 @@
+{
+ "id_doc": 155694,
+ "company": "CRUZEIRO DO SUL EDUCACIONAL S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "70eed1cde364e29d09e022174cbb7a4701656a0f6c3d3c7a688b497e51d6f855",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T23:39:04+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 41,
+      "quote": "Saldo em 31 de dezembro de 2025 358.461 1.150.605",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Saldo em 31 de dezembro de 2025",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.150.605"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 27,
+      "quote": "(iv) Cartões a receber é representado por valores de mensalidades pagos com cartões de crédito. Em 31 de dezembro de 2025 a Companhia e suas Controladas anteciparam R$57.561 do saldo a receber de cartão de crédito.",
+      "source": "footnote",
+      "kind": "receivables_sold",
+      "name_as_written": "Cartões a receber",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "57.561"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 54,
+      "quote": "Positivo Taxa IPCA 11.476 11.598 \n49.083 305.965",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Obrigações por aquisições de participações societárias",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "49.083"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 52,
+      "quote": "A instituição apresentou defesa em todos os processos, além de garantir integralmente o juízo por meio de seguro garantia.",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "seguro garantia",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 43,
+      "quote": "Até um ano 78.481 76.252 251.776 240.461",
+      "period_label": "Até um ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "251.776"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "Um ano até cinco anos 322.969 335.517 858.316 929.194",
+      "period_label": "Um ano até cinco anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "858.316"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "Cinco anos até dez anos 109.371 159.702 442.788 501.534",
+      "period_label": "Cinco anos até dez anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": 120,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "442.788"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "Dez anos até quinze anos - 4.810 194.151 245.215",
+      "period_label": "Dez anos até quinze anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 120,
+      "to_months": 180,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "194.151"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     },
+     {
+      "page": 61,
+      "quote": "Passivos de arrendamento 15 251.776 582.846 912.409 1.747.031",
+      "period_label": "Menos de 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "251.776"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     },
+     {
+      "page": 61,
+      "quote": "Passivos de arrendamento 15 251.776 582.846 912.409 1.747.031",
+      "period_label": "Entre 2 e 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "582.846"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     },
+     {
+      "page": 61,
+      "quote": "Passivos de arrendamento 15 251.776 582.846 912.409 1.747.031",
+      "period_label": "Acima de 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "912.409"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00532034712",
+   "cost_basis": "reported",
+   "input_tokens": 57805,
+   "output_tokens": 4587
+  },
+  {
+   "time": "2026-12-29T23:39:15+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 41,
+      "quote": "Saldo em 31 de dezembro de 2025 358.461 1.150.605",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.150.605"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 27,
+      "quote": "Em 31 de dezembro de 2025 a Companhia e suas Controladas anteciparam R$57.561 do saldo a receber de cartão de crédito.",
+      "source": "footnote",
+      "kind": "receivables_sold",
+      "name_as_written": "Cartões a receber",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "57.561"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 54,
+      "quote": "Positivo Taxa IPCA 11.476 11.598 49.083 305.965",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Obrigações por aquisições de participações societárias",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "49.083"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 52,
+      "quote": "A instituição apresentou defesa em todos os processos, além de garantir integralmente o juízo por meio de seguro garantia.",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "seguro garantia",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 43,
+      "quote": "Até um ano 78.481 76.252 251.776 240.461",
+      "period_label": "Até um ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "251.776"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "Um ano até cinco anos 322.969 335.517 858.316 929.194",
+      "period_label": "Um ano até cinco anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "858.316"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "Cinco anos até dez anos 109.371 159.702 442.788 501.534",
+      "period_label": "Cinco anos até dez anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 48,
+      "to_months": 120,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "442.788"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     },
+     {
+      "page": 43,
+      "quote": "Dez anos até quinze anos - 4.810 194.151 245.215",
+      "period_label": "Dez anos até quinze anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 108,
+      "to_months": 180,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "194.151"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     },
+     {
+      "page": 61,
+      "quote": "Passivos de arrendamento 15 251.776 582.846 912.409 1.747.031",
+      "period_label": "Menos de 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "251.776"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     },
+     {
+      "page": 61,
+      "quote": "Passivos de arrendamento 15 251.776 582.846 912.409 1.747.031",
+      "period_label": "Entre 2 e 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "582.846"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     },
+     {
+      "page": 61,
+      "quote": "Passivos de arrendamento 15 251.776 582.846 912.409 1.747.031",
+      "period_label": "Acima de 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "912.409"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00315661698",
+   "cost_basis": "reported",
+   "input_tokens": 58022,
+   "output_tokens": 8719
+  }
+ ]
+}
