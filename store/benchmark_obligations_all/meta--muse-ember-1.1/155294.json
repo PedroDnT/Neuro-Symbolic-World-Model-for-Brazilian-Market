@@ -1,0 +1,214 @@
+{
+ "id_doc": 155294,
+ "company": "BTG PACTUAL COMMODITIES SERTRADING S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "7a5949278813294c439217c45ac21d911ac4f698cd3a787c5388760a41ed6e95",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T00:19:53+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 3,
+      "quote": "757.694 702.490 765.101 709.274",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "709.274"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 3,
+      "quote": "– Banco BTG Pactual S.A. Controladora 11 (45.782) –",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Empréstimos",
+      "counterparty": "Banco BTG Pactual S.A.",
+      "measure": "balance",
+      "amounts": [
+       "(45.782)"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 3,
+      "quote": "Seguro Garantia Judicial para Execução Fiscal 01.06.2028 BRL 6.240.679",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro Garantia Judicial para Execução Fiscal",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "6.240.679"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00315569232",
+   "cost_basis": "reported",
+   "input_tokens": 38009,
+   "output_tokens": 2299
+  },
+  {
+   "time": "2026-12-29T00:19:59+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 3,
+      "quote": "22. Ativo de direito de uso: Controladora Consolidado Ativo Passivo Ativo Passivo Aluguéis 7.409 6.779 14.816 13.563 PAR14 (i) 750.285 695.711 750.285 695.711 757.694 702.490 765.101 709.274",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Ativo de direito de uso",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "709.274"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00107379162",
+   "cost_basis": "reported",
+   "input_tokens": 38208,
+   "output_tokens": 2841
+  }
+ ]
+}

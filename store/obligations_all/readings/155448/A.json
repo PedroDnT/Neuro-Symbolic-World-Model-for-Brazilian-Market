@@ -1,0 +1,144 @@
+{
+ "reader": "A",
+ "id_doc": 155448,
+ "notes": [
+  "p42: left out, check refuses (prior_year_table, the heading above names 2024): kind bank_guarantee, measure balance, amount 87.503, quote 'ANT 002/2021 Junto Seguros S.A. 05/01/2022 à 01/07/2027 87.503'; it is a current insured value.",
+  "p42: left out for the same reason: kind bank_guarantee, measure balance, amount 55.854, quote 'TNG 002/2022 Junto Seguros S.A. 24/02/2023 a 30/06/2028 55.854'.",
+  "p30: the acquisition payable prints 25.191 in the table and a corrected contract value of R$24.301 in the text; the table balance is given.",
+  "p27: the Fiança proporcional of Taesa for the EDTE debentures has no guarantee amount (EDTE debt on p26 is not the amount of the guarantee), so amounts are empty.",
+  "p42-43: the seguro garantia amounts are the insured values per concession, with no total; the insurer is given as counterparty.",
+  "p46: no maturity schedule of the lease liability and no current or non-current split is printed."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 46,
+   "quote": "- Passivo de arrendamento - Custo amortizado - 614 1.406 614 1.390",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "614"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 30,
+   "quote": "10 Aquisição Transmineiras - Valor Adicional -\nTAESA x CEMIG 25.191 22.047 3.144 7.018",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Aquisição Transmineiras - Valor Adicional",
+   "counterparty": "CEMIG",
+   "measure": "balance",
+   "amounts": [
+    "25.191"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 27,
+   "quote": "(c) Fiança proporcional da Alupar de 50,01% e da Taesa de 49,99% do montante total;",
+   "source": "footnote",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Fiança proporcional",
+   "counterparty": "EDTE",
+   "measure": "balance",
+   "amounts": [],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 43,
+   "quote": "Concessão Leilão Seguradora Vigência Valor segurado\nSIT 002/2022 Junto Seguros S.A. 24/02/2023 a 30/06/2028 14.691",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Valor segurado",
+   "counterparty": "Junto Seguros S.A.",
+   "measure": "balance",
+   "amounts": [
+    "14.691"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 43,
+   "quote": "JUTR 002/2024 BMG Seguros S.A. 12/12/2024 a 20/09/2028 18.300",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Valor segurado",
+   "counterparty": "BMG Seguros S.A.",
+   "measure": "balance",
+   "amounts": [
+    "18.300"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": []
+}

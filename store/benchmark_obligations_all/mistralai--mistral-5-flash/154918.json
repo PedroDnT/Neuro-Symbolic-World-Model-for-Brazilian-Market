@@ -1,0 +1,475 @@
+{
+ "id_doc": 154918,
+ "company": "EDP - ENERGIAS DO BRASIL S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "105a51d483eddec9002adfdbeb0c582aa18314fb2ca6d332b80a555832c2cec9",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T00:21:48+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "other",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 28,
+      "quote": "Arrendamentos e aluguéis 16.2 5.261 9.323 36.508 36.305 17.121 29.885 132.063 120.345",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamentos e aluguéis",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "17.121",
+       "132.063"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 43,
+      "quote": "Materiais e serviços (Risco sacado) 25.3 0,00 306 3.376 12.315",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Materiais e serviços (Risco sacado)",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "3.376"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 30,
+      "quote": "Em 10 de novembro de 2025, a controlada EDP Espírito Santo celebrou o instrumento particular de contrato de cessão de créditos, sem coobrigação com o banco para antecipação de uma parcela vincenda de recebível da CDE de janeiro de 2026, no valor de R$53.892.",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "Antecipação CDE",
+      "counterparty": "banco",
+      "measure": "balance",
+      "amounts": [
+       "53.892"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 28,
+      "quote": "Cessão de créditos de ICMS 0,00 0,00 0,00 0,00 42.083 41.228 0,00 0,00",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "Cessão de créditos de ICMS",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "42.083"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 30,
+      "quote": "O montante de R$32.943 no Não circulante, refere-se ao recebimento de adiantamento decorrente de contrato de venda de energia elétrica firmado entre a controlada EDP Trading e a ABC Brasil Comercializadora de Energia (Nota 4.27).",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "Adiantamentos recebidos - alienação de bens e direitos",
+      "counterparty": "ABC Brasil Comercializadora de Energia",
+      "measure": "balance",
+      "amounts": [
+       "32.943"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 62,
+      "quote": "Contraprestação contingente 31.3 19.197 11.668 35.488 0,00 42.126 33.627",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Contraprestação contingente",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "35.488",
+       "42.126"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 54,
+      "quote": "O saldo em 31 de dezembro de 2025 de R$104.195 (R$107.933 em 31 de dezembro de 2024) contempla o montante original e os juros até 2035 (término da concessão), ambos descontados a valor presente pela taxa de 8,70% a.a.",
+      "source": "footnote",
+      "kind": "share_financing",
+      "name_as_written": "Ações preferenciais resgatáveis",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "104.195"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 88,
+      "quote": "948.816 1.120.444 1.108.168 1.266.048",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantias",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.108.168"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 43,
+      "quote": "(i) O valor total de garantias de compras de energia em 31 de dezembro de 2025 é de R$254.442 (R$148.579 em 31 de dezembro de 2024) na Controladora e R$550.824 (R$426.866 em 31 de dezembro de 2024) no Consolidado.",
+      "source": "footnote",
+      "kind": "bank_guarantee",
+      "name_as_written": "garantias de compras de energia",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "550.824"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 63,
+      "quote": "O valor total referente às garantias de provisões prováveis na Companhia e no Consolidado é de R$159.043 em 31 de dezembro de 2025 (R$77.022 em 31 de dezembro de 2024).",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "garantias de provisões prováveis",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "159.043"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 65,
+      "quote": "O valor total referente às garantias de provisões possíveis na Companhia e Consolidado é de R$806.639 em 31 de dezembro de 2025 (R$782.000 em 31 de dezembro de 2024).",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "garantias de provisões possíveis",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "806.639"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 24,
+      "quote": "EDP Portugal Controladora 330 329 0,00 0,00 104.453 107.266 0,00 1.327 (4.195) (37.091) (3.414) (12.926)",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Contrato de prestação de serviços",
+      "counterparty": "EDP Portugal",
+      "measure": "balance",
+      "amounts": [
+       "104.453"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 24,
+      "quote": "EDP Global Solutions Parte Relacionada 0,00 0,00 0,00 0,00 33.362 1.837 1.313 0,00 (31.554) (2.513) 0,00 0,00",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Contrato de prestação de serviços",
+      "counterparty": "EDP Global Solutions",
+      "measure": "balance",
+      "amounts": [
+       "33.362",
+       "1.313"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 84,
+      "quote": "Arrendamentos e aluguéis 3.042 3.032 26.751 92.757 142.022 (118.420) 149.184 150.230",
+      "period_label": "Até 1 mês",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 1,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "3.042"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 84,
+      "quote": "Arrendamentos e aluguéis 3.042 3.032 26.751 92.757 142.022 (118.420) 149.184 150.230",
+      "period_label": "De 1 a 3 meses",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 1,
+      "to_months": 3,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "3.032"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 84,
+      "quote": "Arrendamentos e aluguéis 3.042 3.032 26.751 92.757 142.022 (118.420) 149.184 150.230",
+      "period_label": "De 3 meses a 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 3,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "26.751"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 84,
+      "quote": "Arrendamentos e aluguéis 3.042 3.032 26.751 92.757 142.022 (118.420) 149.184 150.230",
+      "period_label": "De 1 a 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "92.757"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 84,
+      "quote": "Arrendamentos e aluguéis 3.042 3.032 26.751 92.757 142.022 (118.420) 149.184 150.230",
+      "period_label": "Mais de 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "142.022"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.019497753",
+   "cost_basis": "reported",
+   "input_tokens": 176155,
+   "output_tokens": 20407
+  },
+  {
+   "time": "2026-12-29T00:23:20+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "other",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 30,
+      "quote": "O montante de R$32.943 no Não circulante, refere-se ao recebimento de adiantamento decorrente de contrato de venda de energia elétrica firmado entre a controlada EDP Trading e a ABC Brasil Comercializadora de Energia (Nota 4.27).",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "Credores diversos - consumidores e concessionárias",
+      "counterparty": "ABC Brasil Comercializadora de Energia",
+      "measure": "balance",
+      "amounts": [
+       "32.943"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00356949252",
+   "cost_basis": "reported",
+   "input_tokens": 176415,
+   "output_tokens": 7584
+  }
+ ]
+}

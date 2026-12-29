@@ -1,0 +1,370 @@
+{
+ "reader": "B",
+ "id_doc": 154954,
+ "notes": [
+  "Page 3: supplier finance agreement exists, but the company states no balance at 31/12/2025 (262.324 at 31/12/2024); answered stated_none.",
+  "Pages 1-3: the sale of receivables is described as without recourse and derecognised, yet a liability of 10.601 is on the balance sheet; recorded is other_liability.",
+  "Pages 1 and 3: the lease balance 183.733 excludes 1.009 moved to liabilities held for sale (Voll).",
+  "Pages 1-3: two undiscounted lease schedules print the same amounts with years shifted by 1 (2026 to 'A partir de 2031' against 2025 to '2030 e após'); both are given.",
+  "Page 3: avals of R$57.267 on bank guarantees and surety bonds in lawsuits are not clear on who guarantees whom; left out. Kind bank_guarantee or third_party_guarantee, measure balance, amount 57.267, quote 'fianças bancárias e seguros garantia em processos judiciais no montante de R$57.267'.",
+  "Page 3: the bank guarantee totals 4.099 (provisioned cases) and 52.898 (possible losses) have no printed sum; both are given. The R$42.183 insured by Pottencial is taken as part of them and left out.",
+  "Page 3: 'Contas a pagar com partes relacionadas' 55.520 has no explanation of its nature, so it is not an item.",
+  "Refused by the check (period_before_reference), left out: page 3, lease maturity, undiscounted, label '2025', amount 39.282, quote '2025 18.442 39.282'.",
+  "Refused by the check (label_mismatch, heading printed on the same text line), left out: page 2, lease maturity, undiscounted, label 'A partir de 2031', amount 171.878, quote 'Arrendamento por direito de uso 39.282 34.082 23.537 22.345 22.220 171.878 313.344'."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "stated_none",
+   "page": 3,
+   "quote": "Em 31 de dezembro de 2025, a Companhia não \npossui saldo a pagar negociado pelos fornecedores no contexto do referido convênio."
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 2,
+   "quote": "Arrendamento por direito de uso 18 (133.616) (133.163) (183.733) (217.871)",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamento por direito de uso",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "(183.733)"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 2,
+   "quote": "Cessão de direitos creditórios 16 (10.601) (48.052) (10.601) (48.052)",
+   "source": "table",
+   "kind": "receivables_sold",
+   "name_as_written": "Cessão de direitos creditórios",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "(10.601)"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 3,
+   "quote": "Obrigações vinculadas (a) 61.537 58.572 61.537 58.572",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Obrigações vinculadas",
+   "counterparty": "vendedores",
+   "measure": "balance",
+   "amounts": [
+    "61.537"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 4,
+   "quote": "Saldo a pagar aquisição Voll 6.853 6.853",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Saldo a pagar aquisição Voll",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "6.853"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 2,
+   "quote": "Localiza Fleet Localiza 29.868.062 30.076.876",
+   "source": "table",
+   "kind": "third_party_guarantee",
+   "name_as_written": "avais",
+   "counterparty": "Localiza",
+   "measure": "balance",
+   "amounts": [
+    "29.868.062"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 3,
+   "quote": "Total 388 36.061 65 4.099 371 20.356 45 3.238",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "seguro￾garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "4.099"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 3,
+   "quote": "Total 869 531.626 29.488 52.898 501 279.028 30.109 19.329",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "seguro￾garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "52.898"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 2,
+   "quote": "Arrendamento por direito de uso 39.282 34.082 23.537 22.345 22.220 171.878 313.344",
+   "period_label": "2026",
+   "period_basis": "calendar",
+   "first_year": "2026",
+   "starts_after_first_year": false,
+   "last_year": "2026",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "39.282"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 2,
+   "quote": "Arrendamento por direito de uso 39.282 34.082 23.537 22.345 22.220 171.878 313.344",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "34.082"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 2,
+   "quote": "Arrendamento por direito de uso 39.282 34.082 23.537 22.345 22.220 171.878 313.344",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "23.537"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 2,
+   "quote": "Arrendamento por direito de uso 39.282 34.082 23.537 22.345 22.220 171.878 313.344",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "22.345"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 2,
+   "quote": "Arrendamento por direito de uso 39.282 34.082 23.537 22.345 22.220 171.878 313.344",
+   "period_label": "2030",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": false,
+   "last_year": "2030",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "22.220"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 3,
+   "quote": "2026 19.172 34.082",
+   "period_label": "2026",
+   "period_basis": "calendar",
+   "first_year": "2026",
+   "starts_after_first_year": false,
+   "last_year": "2026",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "34.082"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 3,
+   "quote": "2027 19.833 23.537",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "23.537"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 3,
+   "quote": "2028 20.386 22.345",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "22.345"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 3,
+   "quote": "2029 21.099 22.220",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "22.220"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 3,
+   "quote": "2030 e após 169.120 171.878",
+   "period_label": "2030 e após",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "171.878"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ ]
+}

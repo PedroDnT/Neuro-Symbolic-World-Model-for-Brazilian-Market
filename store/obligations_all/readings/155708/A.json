@@ -1,0 +1,145 @@
+{
+ "reader": "A",
+ "id_doc": 155708,
+ "notes": [
+  "Page 47: BNDES is a related party only through the shares of BNDESPAR (page 35), so the owner is indirect; the BNDES loans are given as a shareholder loan.",
+  "Page 27: \"Conta corrente - partes relacionadas\" 1.206 has no named counterparty and is in the loan note, so it is not an item.",
+  "Page 48: Seguro garantia and Fiança Locatícia are coverage amounts in the insurance table.",
+  "Page 41: the liquidity table has no lease line, so there is no lease maturity schedule.",
+  "Page 2: the lease of the subsidiary held for sale is not shown apart; only the consolidated 62.582 is given."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 40,
+   "quote": "Passivo de arrendamento 6.424 2.964 62.582 38.097",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "62.582"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 27,
+   "quote": "montante de R$28.138 (R$26.619 em 31 de dezembro de 2024) referente a fornecedores risco \nsacado.",
+   "source": "text",
+   "kind": "supplier_finance",
+   "name_as_written": "risco \nsacado",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "28.138"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 47,
+   "quote": "Financiamentos com o BNDES - - 302.371 329.313",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Financiamentos com o BNDES",
+   "counterparty": "BNDES",
+   "measure": "balance",
+   "amounts": [
+    "302.371"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "loan_note"
+  },
+  {
+   "page": 48,
+   "quote": "Seguro garantia 722.384 589.379",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "722.384"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 48,
+   "quote": "Fiança Locatícia 3.723 636",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Fiança Locatícia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "3.723"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": []
+}

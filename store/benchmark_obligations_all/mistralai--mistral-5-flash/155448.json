@@ -1,0 +1,336 @@
+{
+ "id_doc": 155448,
+ "company": "TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "c7f5ec356b7a7535475556ca05d218f8e9080a651c27d1564a6c081d16079c46",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T00:24:48+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 46,
+      "quote": "- Passivo de arrendamento - Custo amortizado - 614 1.406 614 1.390",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "614"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 30,
+      "quote": "10 Aquisição Transmineiras - Valor Adicional -\nTAESA x CEMIG 25.191 22.047 3.144 7.018",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Aquisição Transmineiras - Valor Adicional",
+      "counterparty": "CEMIG",
+      "measure": "balance",
+      "amounts": [
+       "25.191"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 27,
+      "quote": "(c) Fiança proporcional da Alupar de 50,01% e da Taesa de 49,99% do montante total;",
+      "source": "footnote",
+      "kind": "third_party_guarantee",
+      "name_as_written": "Fiança proporcional da Alupar de 50,01% e da Taesa de 49,99% do montante total",
+      "counterparty": "EDTE",
+      "measure": "balance",
+      "amounts": [],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 42,
+      "quote": "ANT 002/2021 Junto Seguros S.A. 05/01/2022 à 01/07/2027 87.503",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro garantia de fiel cumprimento",
+      "counterparty": "Junto Seguros S.A.",
+      "measure": "balance",
+      "amounts": [
+       "87.503"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 42,
+      "quote": "TNG 002/2022 Junto Seguros S.A. 24/02/2023 a 30/06/2028 55.854",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro garantia de fiel cumprimento",
+      "counterparty": "Junto Seguros S.A.",
+      "measure": "balance",
+      "amounts": [
+       "55.854"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 43,
+      "quote": "SIT 002/2022 Junto Seguros S.A. 24/02/2023 a 30/06/2028 14.691",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro garantia de fiel cumprimento",
+      "counterparty": "Junto Seguros S.A.",
+      "measure": "balance",
+      "amounts": [
+       "14.691"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 43,
+      "quote": "JUTR 002/2024 BMG Seguros S.A. 12/12/2024 a 20/09/2028 18.300",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro garantia de fiel cumprimento",
+      "counterparty": "BMG Seguros S.A.",
+      "measure": "balance",
+      "amounts": [
+       "18.300"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00818482104",
+   "cost_basis": "reported",
+   "input_tokens": 74274,
+   "output_tokens": 8452
+  },
+  {
+   "time": "2026-12-29T00:25:44+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "other",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 10,
+      "quote": "Para evitar que essa inadimplência gerasse impacto financeiro às transmissoras, a ANEEL publicou normas excepcionais para tratar os encargos rescisórios e, junto ao ONS, passou a exigir garantias financeiras na assinatura dos CUST.",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "garantias financeiras na assinatura dos CUST",
+      "counterparty": "ONS",
+      "measure": "balance",
+      "amounts": [],
+      "unit": null,
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     },
+     {
+      "page": 42,
+      "quote": "ANT 002/2021 Junto Seguros S.A. 05/01/2022 à 01/07/2027 87.503",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "ANT",
+      "counterparty": "Junto Seguros S.A.",
+      "measure": "balance",
+      "amounts": [
+       "87.503"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 42,
+      "quote": "TNG 002/2022 Junto Seguros S.A. 24/02/2023 a 30/06/2028 55.854",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "TNG",
+      "counterparty": "Junto Seguros S.A.",
+      "measure": "balance",
+      "amounts": [
+       "55.854"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 43,
+      "quote": "SIT 002/2022 Junto Seguros S.A. 24/02/2023 a 30/06/2028 14.691",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "SIT",
+      "counterparty": "Junto Seguros S.A.",
+      "measure": "balance",
+      "amounts": [
+       "14.691"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 43,
+      "quote": "JUTR 002/2024 BMG Seguros S.A. 12/12/2024 a 20/09/2028 18.300",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "JUTR",
+      "counterparty": "BMG Seguros S.A.",
+      "measure": "balance",
+      "amounts": [
+       "18.300"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00270059328",
+   "cost_basis": "reported",
+   "input_tokens": 74928,
+   "output_tokens": 8032
+  }
+ ]
+}

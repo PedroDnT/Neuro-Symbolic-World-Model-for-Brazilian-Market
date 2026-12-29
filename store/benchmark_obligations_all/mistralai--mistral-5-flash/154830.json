@@ -1,0 +1,466 @@
+{
+ "id_doc": 154830,
+ "company": "GERDAU S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "b723c9ae22a460369c4471c4634f9752a60866d8772ba55d0dd4bec1f0828bb8",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T00:23:10+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 32,
+      "quote": "Vencimento do arrendamento mercantil\n2025 2024\n2025 - 430.727 \n2026 386.472 285.711 \n2027 324.770 184.682 \n2028 221.401 130.349 \n2029 134.829 249.200 \n2030 em diante 321.689 - \n 1.389.161 1.280.669",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamento mercantil a pagar",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.389.161"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais, exceto quando especificado",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 33,
+      "quote": "Fornecedores risco sacado 26.281 46.859 381.415 459.899",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Fornecedores risco sacado",
+      "counterparty": "instituições financeiras",
+      "measure": "balance",
+      "amounts": [
+       "381.415"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais, exceto quando especificado",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 47,
+      "quote": "as Companhias ofertado garantias judiciais, em sede de medida cautelar",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "garantias judiciais",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": null,
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 32,
+      "quote": "2026 386.472 285.711",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "386.472"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais, exceto quando especificado"
+     },
+     {
+      "page": 32,
+      "quote": "2027 324.770 184.682",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "324.770"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais, exceto quando especificado"
+     },
+     {
+      "page": 32,
+      "quote": "2028 221.401 130.349",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "221.401"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais, exceto quando especificado"
+     },
+     {
+      "page": 32,
+      "quote": "2029 134.829 249.200",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "134.829"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais, exceto quando especificado"
+     },
+     {
+      "page": 32,
+      "quote": "2030 em diante 321.689 -",
+      "period_label": "2030 em diante",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "321.689"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais, exceto quando especificado"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00867948048",
+   "cost_basis": "reported",
+   "input_tokens": 72348,
+   "output_tokens": 11208
+  },
+  {
+   "time": "2026-12-29T00:24:10+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "other",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 32,
+      "quote": "2030 em diante 321.689 -\n1.389.161 1.280.669",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamento mercantil a pagar",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.389.161"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 33,
+      "quote": "Fornecedores risco sacado 26.281 46.859 381.415 459.899",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Fornecedores risco sacado",
+      "counterparty": "instituições financeiras",
+      "measure": "balance",
+      "amounts": [
+       "381.415"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 53,
+      "quote": "Gerdau Corsa S.A.P.I. de C.V. Empresa controlada em conjunto Contratos de Financiamento 601.588 jun/28 243.023 610.245",
+      "source": "table",
+      "kind": "third_party_guarantee",
+      "name_as_written": "Contratos de Financiamento",
+      "counterparty": "Gerdau Corsa S.A.P.I. de C.V.",
+      "measure": "balance",
+      "amounts": [
+       "243.023"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 47,
+      "quote": "(i) R$ 4.971.219 (R$ 4.721.327 em 31/12/2024) correspondem a quatro processos da Gerdau S.A. (na condição de sucessora de Gerdau Aços Especiais S.A.) e de suas controladas Gerdau Aços Longos S.A. e Gerdau Açominas S.A., em fase de cobrança judicial, tendo as Companhias ofertado garantias judiciais",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "garantias judiciais",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": null,
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     },
+     {
+      "page": 48,
+      "quote": "(vi) R$ 129.629 (R$ 122.116 em 31/12/2024) correspondem a um processo da Gerdau S.A. (na condição de sucessora de Gerdau Aços Especiais S.A.), cuja discussão administrativa se encerrou, tendo a Gerdau S.A. ofertado garantia judicial antecipada",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "garantia judicial antecipada",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": null,
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 32,
+      "quote": "2026 386.472 285.711",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "386.472"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 32,
+      "quote": "2027 324.770 184.682",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "324.770"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 32,
+      "quote": "2028 221.401 130.349",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "221.401"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 32,
+      "quote": "2029 134.829 249.200",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "134.829"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 32,
+      "quote": "2030 em diante 321.689 -",
+      "period_label": "2030 em diante",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "321.689"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00401841",
+   "cost_basis": "reported",
+   "input_tokens": 72542,
+   "output_tokens": 13782
+  }
+ ]
+}

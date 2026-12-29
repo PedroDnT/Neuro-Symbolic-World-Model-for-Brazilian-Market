@@ -1,0 +1,605 @@
+{
+ "id_doc": 155283,
+ "company": "BRAVA ENERGIA S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "04530730a7cbff62b27a1b67e7aa73be200e63b3013a030987271ab3aa2e3cb6",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T00:20:51+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 52,
+      "quote": "45.313 288.449 4.351.025 (43.843) 8.287 (150.227) 18.572 (7.335) 5.651 4.515.892 505.255 (5.086) (667.091) (496.380) 7.335 380.554 4.240.479",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamentos – Passivo",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "4.240.479"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "Nesta transação os créditos a receber de curto e longo prazo no montante de R$ 2.302.894 foram baixados",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "Antecipação de créditos a receber com a Yinson",
+      "counterparty": "Yinson",
+      "measure": "period_total",
+      "amounts": [
+       "2.302.894"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 43,
+      "quote": "Aquisição Parque das Conchas (d) - - 172.214 348.987\n- - 1.545.176 2.423.800",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Valores a pagar por aquisições",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.545.176"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 43,
+      "quote": "Obrigações com antigo controlador (d) 62.112 44.520 62.112 44.520",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Obrigações com antigo controlador",
+      "counterparty": "antigo controlador",
+      "measure": "balance",
+      "amounts": [
+       "62.112"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 63,
+      "quote": "Swap ações tesouraria - - (45.093) -",
+      "source": "table",
+      "kind": "share_financing",
+      "name_as_written": "Swap ações tesouraria",
+      "counterparty": "Banco XP",
+      "measure": "balance",
+      "amounts": [
+       "(45.093)"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 63,
+      "quote": "Em 5 de junho de 2025, a Companhia contratou um total return swap (“TRS”) referenciado ao preço médio de R$ 19,78 por ação na ponta ativa, totalizando o montante de R$ 187.374 corrigido por CDI + 0,5% a.a. com vencimento de 18 meses na ponta passiva.",
+      "source": "text",
+      "kind": "share_financing",
+      "name_as_written": "Swap ações da Companhia",
+      "counterparty": "Banco XP",
+      "measure": "period_total",
+      "amounts": [
+       "187.374"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 44,
+      "quote": "(c) Em 31 de dezembro de 2025 o valor de R$ 57.922 (R$ 57.922 em 31 de dezembro de 2024) refere-se a adiantamentos de Programa Exploratório Mínimo (“PEM”) recebido dos sócios dos blocos PAMA-M-265, PAMA-M-337 e FZA-M-90.",
+      "source": "footnote",
+      "kind": "other",
+      "name_as_written": "Obrigações com consórcio",
+      "counterparty": "sócios dos blocos PAMA-M-265, PAMA-M-337 e FZA-M-90",
+      "measure": "balance",
+      "amounts": [
+       "57.922"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 43,
+      "quote": "Adiantamento venda de ativos 16.565 - 16.565 -",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Adiantamento venda de ativos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "16.565"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 70,
+      "quote": "Seguro Garantia Descomissionamento 4.090.189.609 -",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro Garantia Descomissionamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "4.090.189.609"
+      ],
+      "unit": "reais",
+      "unit_as_written": "Montante de cobertura (R$)",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 70,
+      "quote": "Seguro Garantia Programa Exploratório Mínimo 343.899.007 -",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro Garantia Programa Exploratório Mínimo",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "343.899.007"
+      ],
+      "unit": "reais",
+      "unit_as_written": "Montante de cobertura (R$)",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 70,
+      "quote": "Seguro garantia e fiança locatícia 95.410.786 -",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro garantia e fiança locatícia",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "95.410.786"
+      ],
+      "unit": "reais",
+      "unit_as_written": "Montante de cobertura (R$)",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 53,
+      "quote": "FPSO Atlanta 468.158 468.158 469.441 468.158 7.023.659 8.897.576",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "468.158"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
+     },
+     {
+      "page": 53,
+      "quote": "FPSO Atlanta 468.158 468.158 469.441 468.158 7.023.659 8.897.576",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "468.158"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
+     },
+     {
+      "page": 53,
+      "quote": "FPSO Atlanta 468.158 468.158 469.441 468.158 7.023.659 8.897.576",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "469.441"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
+     },
+     {
+      "page": 53,
+      "quote": "FPSO Atlanta 468.158 468.158 469.441 468.158 7.023.659 8.897.576",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "468.158"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
+     },
+     {
+      "page": 53,
+      "quote": "FPSO Atlanta 468.158 468.158 469.441 468.158 7.023.659 8.897.576",
+      "period_label": "2030 em diante",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "7.023.659"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
+     },
+     {
+      "page": 66,
+      "quote": "Arrendamentos 4.240.479 178.087 8.548.633 291 -",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "178.087"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
+     },
+     {
+      "page": 66,
+      "quote": "Arrendamentos 4.240.479 178.087 8.548.633 291 -",
+      "period_label": "> 1 a 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "8.548.633"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
+     },
+     {
+      "page": 66,
+      "quote": "Arrendamentos 4.240.479 178.087 8.548.633 291 -",
+      "period_label": "> 3 a 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "291"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00987814872",
+   "cost_basis": "reported",
+   "input_tokens": 68902,
+   "output_tokens": 17459
+  },
+  {
+   "time": "2026-12-29T00:22:26+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "other",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 63,
+      "quote": "Passivo não circulante - - (45.093) (23.638)",
+      "source": "table",
+      "kind": "share_financing",
+      "name_as_written": "Swap ações tesouraria",
+      "counterparty": "Banco XP",
+      "measure": "balance",
+      "amounts": [
+       "(45.093)"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 43,
+      "quote": "Obrigações com consórcio (c) 57.922 - 57.922 57.922",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Obrigações com consórcio",
+      "counterparty": "sócios dos blocos PAMA-M-265, PAMA-M-337 e FZA-M-90",
+      "measure": "balance",
+      "amounts": [
+       "57.922"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 38,
+      "quote": "O empréstimo conta com garantia de fiança bancária em favor do BNB e em valor equivalente ao montante desembolsado.",
+      "source": "footnote",
+      "kind": "bank_guarantee",
+      "name_as_written": "garantia de fiança bancária",
+      "counterparty": "BNB",
+      "measure": "balance",
+      "amounts": [],
+      "unit": "not_stated",
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     },
+     {
+      "page": 70,
+      "quote": "Seguro Garantia Descomissionamento 4.090.189.609 -",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro Garantia Descomissionamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "4.090.189.609"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 70,
+      "quote": "Seguro Garantia Programa Exploratório Mínimo 343.899.007 -",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro Garantia Programa Exploratório Mínimo",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "343.899.007"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 70,
+      "quote": "Seguro garantia e fiança locatícia 95.410.786 -",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro garantia e fiança locatícia",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "95.410.786"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 66,
+      "quote": "Arrendamentos 4.240.479 178.087 8.548.633 291 -",
+      "period_label": "> 1 a 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 13,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "8.548.633"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
+     },
+     {
+      "page": 66,
+      "quote": "Arrendamentos 4.240.479 178.087 8.548.633 291 -",
+      "period_label": "> 3 a 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 37,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "291"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00336276864",
+   "cost_basis": "reported",
+   "input_tokens": 69972,
+   "output_tokens": 10817
+  }
+ ]
+}

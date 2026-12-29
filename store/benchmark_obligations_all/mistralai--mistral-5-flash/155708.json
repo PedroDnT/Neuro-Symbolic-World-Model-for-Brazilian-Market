@@ -1,0 +1,274 @@
+{
+ "id_doc": 155708,
+ "company": "IGUA SANEAMENTO S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "6503279c944272c9dae0e2161becb63978950a5207fab89dad5b039a3fbe67a8",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T00:23:37+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 40,
+      "quote": "Passivo de arrendamento 6.424 2.964 62.582 38.097",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "62.582"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 27,
+      "quote": "Em 31 de dezembro de 2025, o Grupo apresenta, em linha separada no balanço patrimonial, o montante de R$28.138 (R$26.619 em 31 de dezembro de 2024) referente a fornecedores risco sacado.",
+      "source": "text",
+      "kind": "supplier_finance",
+      "name_as_written": "fornecedores risco sacado",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "28.138"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 35,
+      "quote": "6ª emissão 2021 26/07/2036 90.825 877.372",
+      "source": "table",
+      "kind": "share_financing",
+      "name_as_written": "Debêntures obrigatoriamente conversíveis em ações",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "877.372"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 47,
+      "quote": "Financiamentos com o BNDES - - 302.371 329.313",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Financiamentos com o BNDES",
+      "counterparty": "BNDES",
+      "measure": "balance",
+      "amounts": [
+       "302.371"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 48,
+      "quote": "Seguro garantia 722.384 589.379",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro garantia",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "722.384"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 48,
+      "quote": "Fiança Locatícia 3.723 636",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Fiança Locatícia",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "3.723"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 51,
+      "quote": "Aquisição de intangível a prazo 3.196 2.285 119.494 85.866",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Aquisição de intangível a prazo",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "119.494"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "not_stated"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00567599076",
+   "cost_basis": "reported",
+   "input_tokens": 40531,
+   "output_tokens": 9703
+  },
+  {
+   "time": "2026-12-29T00:24:31+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 35,
+      "quote": "Total registrado em patrimônio líquido \n6ª emissão 2021 26/07/2036 90.825 877.372\n",
+      "source": "table",
+      "kind": "share_financing",
+      "name_as_written": "Debêntures obrigatoriamente conversíveis em ações",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "877.372"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "not_stated"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.002291256",
+   "cost_basis": "reported",
+   "input_tokens": 40748,
+   "output_tokens": 7853
+  }
+ ]
+}

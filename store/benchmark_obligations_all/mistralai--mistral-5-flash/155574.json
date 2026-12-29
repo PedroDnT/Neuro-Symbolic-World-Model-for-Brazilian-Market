@@ -1,0 +1,863 @@
+{
+ "id_doc": 155574,
+ "company": "ARTERIS S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "6d550427b5b1210be7ef6fe82b93976ff641dbf810833e7c394f29256e5d94f1",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T00:22:40+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "stated_none",
+      "page": 57,
+      "quote": "Em relação às cláusulas restritivas contábeis e financeiras mencionadas acima, a Sociedade e suas controladas avaliaram e não há impacto nas demonstrações a ser apresentado, pois em 31 de dezembro de 2025 e 2024 não há passivos financeiros conversíveis em ações."
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "other",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 68,
+      "quote": "Saldo final 44.228 141.568 185.796 75.039 123.518 198.557",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamento mercantil a pagar",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "185.796"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 90,
+      "quote": "Garantia Garantia de execução do Contrato de Concessão - - 332.997 - 826.551",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia de execução do Contrato de Concessão",
+      "counterparty": "Intervias",
+      "measure": "balance",
+      "amounts": [
+       "332.997"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 90,
+      "quote": "Garantia Garantia de execução do Contrato de Concessão - - 332.997 - 826.551",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia de execução do Contrato de Concessão",
+      "counterparty": "ViaPaulista",
+      "measure": "balance",
+      "amounts": [
+       "826.551"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 90,
+      "quote": "Garantia Garantia de execução do Contrato de Concessão 94.249 134.041 - 257.018 219.707",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia de execução do Contrato de Concessão",
+      "counterparty": "Planalto Sul",
+      "measure": "balance",
+      "amounts": [
+       "94.249"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 90,
+      "quote": "Garantia Garantia de execução do Contrato de Concessão 94.249 134.041 - 257.018 219.707",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia de execução do Contrato de Concessão",
+      "counterparty": "Fluminense",
+      "measure": "balance",
+      "amounts": [
+       "134.041"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 90,
+      "quote": "Garantia Garantia de execução do Contrato de Concessão 94.249 134.041 - 257.018 219.707",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia de execução do Contrato de Concessão",
+      "counterparty": "Régis Bittencourt",
+      "measure": "balance",
+      "amounts": [
+       "257.018"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 90,
+      "quote": "Garantia Garantia de execução do Contrato de Concessão 94.249 134.041 - 257.018 219.707",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia de execução do Contrato de Concessão",
+      "counterparty": "Litoral Sul",
+      "measure": "balance",
+      "amounts": [
+       "219.707"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 91,
+      "quote": "Em 31 de dezembro de 2025, o valor dessas garantias é de R$887.233 (R$668.600 em 31 de dezembro de 2024) provenientes de autos de infração da ANTT, auto de infração do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA, proveniente de prestação de garantia nos autos de ação de execução fiscal e de auto de infração da ARTESP.",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro Garantia Judicial",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "887.233"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 68,
+      "quote": "Saldo final 44.228 141.568 185.796 75.039 123.518 198.557",
+      "period_label": "Circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "44.228"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 68,
+      "quote": "2027 4.250 24.956",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "24.956"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 68,
+      "quote": "2028 4.360 15.511",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "15.511"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 68,
+      "quote": "2029 2.205 14.725",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "14.725"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 68,
+      "quote": "2030 1.112 13.044",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "13.044"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 68,
+      "quote": "Após 2030 40.102 73.332",
+      "period_label": "Após 2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": true,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "73.332"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 86,
+      "quote": "Arrendamento mercantil a pagar 12,80% 185.796 400.175 27.698 51.394 50.110 70.113 200.860",
+      "period_label": "3 meses ou menos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 3,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "27.698"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 86,
+      "quote": "Arrendamento mercantil a pagar 12,80% 185.796 400.175 27.698 51.394 50.110 70.113 200.860",
+      "period_label": "3 a 12 meses",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 3,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "51.394"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 86,
+      "quote": "Arrendamento mercantil a pagar 12,80% 185.796 400.175 27.698 51.394 50.110 70.113 200.860",
+      "period_label": "1 a 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "50.110"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 86,
+      "quote": "Arrendamento mercantil a pagar 12,80% 185.796 400.175 27.698 51.394 50.110 70.113 200.860",
+      "period_label": "2 a 4 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 48,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "70.113"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 86,
+      "quote": "Arrendamento mercantil a pagar 12,80% 185.796 400.175 27.698 51.394 50.110 70.113 200.860",
+      "period_label": "5 anos ou mais",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "200.860"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00895886244",
+   "cost_basis": "reported",
+   "input_tokens": 85239,
+   "output_tokens": 7872
+  },
+  {
+   "time": "2026-12-29T00:23:19+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 68,
+      "quote": "Saldo final 44.228 141.568 185.796 75.039 123.518 198.557",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "ARRENDAMENTO MERCANTIL A PAGAR",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "185.796"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 27,
+      "quote": "Contas a receber 20.161 Arrendamento mercantil a pagar 8.686",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamento mercantil a pagar",
+      "counterparty": "Autopista Fernão Dias S.A.",
+      "measure": "balance",
+      "amounts": [
+       "8.686"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 27,
+      "quote": "Outras contas a receber 165 Arrendamento mercantil a pagar 23.206",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamento mercantil a pagar",
+      "counterparty": "Autopista Fernão Dias S.A.",
+      "measure": "balance",
+      "amounts": [
+       "23.206"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 67,
+      "quote": "Os referidos valores estão suportados por apólices de seguro garantia contratual e as Sociedades controladas já acionaram as garantias para reaver os \nadiantamentos.",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "apólices de seguro garantia contratual",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": "not_stated",
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     },
+     {
+      "page": 90,
+      "quote": "Garantia Garantia de execução do \nContrato de Concessão - - 332.997 - 826.551",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia de execução do Contrato de Concessão",
+      "counterparty": "Intervias",
+      "measure": "balance",
+      "amounts": [
+       "332.997"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 90,
+      "quote": "Garantia Garantia de execução do \nContrato de Concessão - - 332.997 - 826.551",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia de execução do Contrato de Concessão",
+      "counterparty": "ViaPaulista",
+      "measure": "balance",
+      "amounts": [
+       "826.551"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 90,
+      "quote": "Garantia Garantia de execução do \nContrato de Concessão 94.249 134.041 - 257.018 219.707",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia de execução do Contrato de Concessão",
+      "counterparty": "Planalto Sul",
+      "measure": "balance",
+      "amounts": [
+       "94.249"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 90,
+      "quote": "Garantia Garantia de execução do \nContrato de Concessão 94.249 134.041 - 257.018 219.707",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia de execução do Contrato de Concessão",
+      "counterparty": "Fluminense",
+      "measure": "balance",
+      "amounts": [
+       "134.041"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 90,
+      "quote": "Garantia Garantia de execução do \nContrato de Concessão 94.249 134.041 - 257.018 219.707",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia de execução do Contrato de Concessão",
+      "counterparty": "Régis Bittencourt",
+      "measure": "balance",
+      "amounts": [
+       "257.018"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 90,
+      "quote": "Garantia Garantia de execução do \nContrato de Concessão 94.249 134.041 - 257.018 219.707",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia de execução do Contrato de Concessão",
+      "counterparty": "Litoral Sul",
+      "measure": "balance",
+      "amounts": [
+       "219.707"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 91,
+      "quote": "Em 31 de dezembro de 2025, o valor dessas garantias é de R$887.233 (R$668.600 em 31 de dezembro de 2024)",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro Garantia Judicial",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "887.233"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 68,
+      "quote": "Saldo final 44.228 141.568 185.796 75.039 123.518 198.557",
+      "period_label": "Circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "44.228"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 68,
+      "quote": "2027 4.250 24.956",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "24.956"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 68,
+      "quote": "2028 4.360 15.511",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "15.511"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 68,
+      "quote": "2029 2.205 14.725",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "14.725"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 68,
+      "quote": "2030 1.112 13.044",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "13.044"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 68,
+      "quote": "Após 2030 40.102 73.332",
+      "period_label": "Após 2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": true,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "73.332"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 86,
+      "quote": "Arrendamento mercantil a pagar 12,80% 185.796 400.175 27.698 51.394 50.110 70.113 200.860",
+      "period_label": "3 meses ou menos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 3,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "27.698"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 86,
+      "quote": "Arrendamento mercantil a pagar 12,80% 185.796 400.175 27.698 51.394 50.110 70.113 200.860",
+      "period_label": "3 a 12 meses",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 3,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "51.394"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 86,
+      "quote": "Arrendamento mercantil a pagar 12,80% 185.796 400.175 27.698 51.394 50.110 70.113 200.860",
+      "period_label": "1 a 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "50.110"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 86,
+      "quote": "Arrendamento mercantil a pagar 12,80% 185.796 400.175 27.698 51.394 50.110 70.113 200.860",
+      "period_label": "2 a 4 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 48,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "70.113"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     },
+     {
+      "page": 86,
+      "quote": "Arrendamento mercantil a pagar 12,80% 185.796 400.175 27.698 51.394 50.110 70.113 200.860",
+      "period_label": "5 anos ou mais",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 48,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "200.860"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.0045181026",
+   "cost_basis": "reported",
+   "input_tokens": 85607,
+   "output_tokens": 15259
+  }
+ ]
+}

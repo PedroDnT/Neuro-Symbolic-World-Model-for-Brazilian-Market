@@ -1,0 +1,144 @@
+{
+ "reader": "B",
+ "id_doc": 155448,
+ "notes": [
+  "p42: 2 guarantees left out because the check refuses them (prior_year_table, from the dividend tables higher on the page): kind bank_guarantee, measure balance, amount 87.503, quote 'ANT 002/2021 Junto Seguros S.A. 05/01/2022 à 01/07/2027 87.503'; and amount 55.854, quote 'TNG 002/2022 Junto Seguros S.A. 24/02/2023 a 30/06/2028 55.854'; both are insured amounts of current policies at 31/12/2025.",
+  "p46: the only consolidated lease liability is the line of the financial instruments table (614); there is no lease note and no lease maturity schedule (the liquidity table on p51 holds only loans, debentures and derivatives).",
+  "p30: acquisition_payable uses the liability column 25.191; the text of p30 prints 'Valor corrigido R$24.301' for the same Transmineiras amount (maximum R$11.786).",
+  "p26-27: Taesa guarantees 49,99% of the EDTE loan (fiança proporcional); the total debt 340.945 is printed but not the guaranteed part, so the item has empty amounts.",
+  "p43: the 2 kept (of 4) 'seguro de fiel cumprimento' policies are given as bank_guarantee, with no printed total; the page says that the insurance data is outside the scope of the auditor.",
+  "p25-27: the other loans of joint ventures and associates show no Taesa guarantee; the share pledges on p24 secure Taesa's own debentures."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 46,
+   "quote": "- Passivo de arrendamento - Custo amortizado - 614 1.406 614 1.390",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "614"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 30,
+   "quote": "10 Aquisição Transmineiras - Valor Adicional -\nTAESA x CEMIG 25.191 22.047 3.144 7.018",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Aquisição Transmineiras - Valor Adicional",
+   "counterparty": "CEMIG",
+   "measure": "balance",
+   "amounts": [
+    "25.191"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 27,
+   "quote": "(c) Fiança proporcional da Alupar de 50,01% e da Taesa de 49,99% do montante total",
+   "source": "footnote",
+   "kind": "third_party_guarantee",
+   "name_as_written": "Fiança proporcional",
+   "counterparty": "EDTE",
+   "measure": "balance",
+   "amounts": [],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 43,
+   "quote": "SIT 002/2022 Junto Seguros S.A. 24/02/2023 a 30/06/2028 14.691",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Junto Seguros S.A.",
+   "counterparty": "Junto Seguros S.A.",
+   "measure": "balance",
+   "amounts": [
+    "14.691"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 43,
+   "quote": "JUTR 002/2024 BMG Seguros S.A. 12/12/2024 a 20/09/2028 18.300",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "BMG Seguros S.A.",
+   "counterparty": "BMG Seguros S.A.",
+   "measure": "balance",
+   "amounts": [
+    "18.300"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": []
+}
