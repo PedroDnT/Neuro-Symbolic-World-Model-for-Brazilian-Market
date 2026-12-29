@@ -100,6 +100,9 @@ An alarm moves the fact to `to_review`. It never changes a value.
 Added on 2026-12-28, after the control of ranks 31 to 60: when the check refuses 1 line of a lease schedule because its year is not after the reference date,
 the whole schedule of that page waits for a review.
 
+Added on 2026-12-29, after the control of ranks 91 to 120: when a lease schedule has a hole before a period (2028, then "Acima de 2029"), that period waits for a
+review. The other periods stay as they are.
+
 ## Where the data goes
 
 `store/obligations_all/`: the files read, the page text (about 50 MB for all, at the 0.19 MB of each filing until now), the replies, and 1 table of facts with
