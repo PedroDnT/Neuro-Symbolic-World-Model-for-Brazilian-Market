@@ -380,10 +380,10 @@ def test_an_alarm_moves_an_agreed_fact_to_review():
 
     rows = [row("lease", "100"), row("bank_guarantee", "5000"), row("supplier_finance", "7"), row("receivables_sold", "7"),
             row("lease_maturity", "60", "carrying", "relative 0 12"), row("lease_maturity", "41", "carrying", "relative 12 24")]
-    alarms(rows, Decimal(1000))
+    alarms(rows, Decimal(1000), date(2025, 12, 31))
     assert [one["status"] for one in rows] == ["agreed", "to_review", "to_review", "to_review", "agreed", "agreed"]
     rows = [row("lease", "100"), row("lease_maturity", "60", "carrying", "relative 0 12")]
-    alarms(rows, Decimal(1000))
+    alarms(rows, Decimal(1000), date(2025, 12, 31))
     assert rows[1]["reason"] == "the periods do not add up to a lease balance" and rows[1]["value"] == "60"
 
 
@@ -395,7 +395,7 @@ def test_a_schedule_with_a_past_year_waits_for_a_review():
                 "period": "calendar 2026 2026", "value": value, "page": page}
 
     rows = [row("refused", "", 59, "period_before_reference: 2025 is not after 2025-12-31"), row("agreed", "90", 59), row("agreed", "110", 29)]
-    alarms(rows, Decimal(1000))
+    alarms(rows, Decimal(1000), date(2025, 12, 31))
     assert [one["status"] for one in rows] == ["refused", "to_review", "agreed"]
 
 
@@ -410,11 +410,28 @@ def test_a_period_after_a_hole_in_its_schedule_waits_for_a_review():
     whole = [row("relative 0 12", "11", 15), row("relative 12 24", "12", 15), row("relative 24 None", "13", 15)]
     fiscal = [row("calendar 2026 2027", "21", 2), row("calendar 2027 2028", "22", 2), row("calendar 2028 None", "23", 2)]
     other = [row("relative 12 24", "31", 16), row("relative 24 None", "32", 16), row("relative 36 None", "32", 16)]
-    alarms(other, Decimal(1000))
+    alarms(other, Decimal(1000), date(2025, 12, 31))
     assert [one["status"] for one in other] == ["agreed", "agreed", "to_review"]
-    alarms(hole + whole + fiscal, Decimal(1000))
+    alarms(hole + whole + fiscal, Decimal(1000), date(2025, 12, 31))
     assert [one["status"] for one in hole + whole + fiscal] == ["agreed", "agreed", "to_review"] + ["agreed"] * 6
     assert hole[2]["value"] == "32"
+
+
+def test_the_current_part_and_the_later_years_are_1_schedule():
+    from src.obligations.facts import alarms
+
+    def statuses(first_year):
+        def row(kind, measure, period, value):
+            return {"status": "agreed", "reason": "", "kind": kind, "measure": measure, "period": period, "value": value, "page": 39}
+
+        rows = [row("lease", "balance", "", "21137"), row("lease_maturity", "carrying", "relative 0 12", "3527"),
+                row("lease_maturity", "carrying", f"calendar {first_year} {first_year}", "4043"),
+                row("lease_maturity", "carrying", f"calendar {first_year + 1} None", "13567")]
+        alarms(rows, Decimal(100000), date(2025, 12, 31))
+        return [one["status"] for one in rows]
+
+    assert statuses(2027) == ["agreed"] * 4
+    assert statuses(2026) == ["agreed"] + ["to_review"] * 3  # the current part is 2026 too: the years are doubtful
 
 
 def test_the_3rd_reading_scores_accepted_and_right_claims():

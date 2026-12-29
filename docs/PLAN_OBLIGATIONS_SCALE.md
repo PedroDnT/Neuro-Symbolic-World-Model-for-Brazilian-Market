@@ -103,6 +103,9 @@ the whole schedule of that page waits for a review.
 Added on 2026-12-29, after the control of ranks 91 to 120: when a lease schedule has a hole before a period (2028, then "Acima de 2029"), that period waits for a
 review. The other periods stay as they are.
 
+Changed on 2026-12-29, after the control of ranks 121 to 150: the alarm of the sum adds the current part ("Circulante", 0 to 12 months) to a schedule by year that starts after it. When the
+schedule by year starts inside those 12 months, its years are doubtful, and all its periods wait for a review.
+
 ## Where the data goes
 
 `store/obligations_all/`: the files read, the page text (about 50 MB for all, at the 0.19 MB of each filing until now), the replies, and 1 table of facts with
