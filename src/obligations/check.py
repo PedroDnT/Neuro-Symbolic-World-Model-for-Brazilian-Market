@@ -8,6 +8,8 @@ Added here:
   page that declares a larger unit than the rest of the filing. "R$ 1,00" with cents and no unit beside it is in reais;
 - years: the last line of a table of movements, a sentence below a table, a heading of bare years, and a refusal of an
   amount that stands in the column of the prior year, or on a page that can print the titles of its tables below them;
+- 2 tables side by side, of the reference date and of the prior year, when each half proves its own sum; the short labels "≤ 01" and
+  "01 - 02" below a line "Em anos:";
 - liabilities printed in parentheses, the average term in days, and the fixed questions with their 3 answers.
 """
 from __future__ import annotations
@@ -61,6 +63,7 @@ _WHOLE = re.compile(rf"(?:{debt._OPENING.pattern}\s+)?{debt._DISTANCE.pattern}\s
 _DAYS = re.compile(r"(?:(?P<up>at[ée]|em at[ée]|menos (?:de|que)|inferior a)|(?P<open>mais (?:de|que)|acima de|superior a|ap[óo]s)|(?:de |entre )?"
                    r"(?P<first>[0-9]+)(?: dias)? (?:a|at[ée]|e))\s?(?P<last>[0-9]+) dias", re.I)
 _CENTS = re.compile(r",[0-9]{2}$")
+_SHORT_LABEL = re.compile(r"(?P<up>[≤<])?(?P<open>>)?\s*(?P<first>[0-9]{1,2})(?:\s*[-\u2013]\s*(?P<last>[0-9]{1,2}))?")  # "≤ 01", "01 - 02", "> 05"
 _MONTH_YEAR = re.compile(r"(ap[óo]s\s+)?([a-zç]{3,9})\.?/([0-9]{2})", re.I)
 
 
@@ -117,7 +120,7 @@ class _PageText(debt.PageText):
         month = debt._MONTHS.split("|")[reference.month - 1]
         day = re.compile(rf"(?<![0-9]){reference.day}(?:/{reference.month:02d}/|\s+de\s+{month}\s+de\s+)(20[0-9]{{2}})(?![0-9])", re.I)
         end = self.text.find("\n", at)
-        if self._schedule_of_the_year(at, reference):
+        if self._schedule_of_the_year(at, reference) or self.halves(at, reference):
             return [reference.year]
         dates = list(day.finditer(self.text, 0, len(self.text) if end < 0 else end))
         if dates and int(dates[-1][1]) == reference.year:
@@ -157,6 +160,32 @@ class _PageText(debt.PageText):
         return any(super(_PageText, self).balance_years_above(line.start(), reference) == [reference.year]
                    and any(self.text[slice(*cell)] in totals for cell in self.cells(line.span()))
                    for line in lines[:first] if any("." in total and total in line[0] for total in totals))
+
+    def halves(self, at: int, reference: date) -> Optional[tuple[str, list[debt.Span]]]:
+        """A table line with the columns of the reference date on the left and those of the prior year on the right, below a heading
+        that prints 1 word on each line: (scope, cells of the left half). In both halves the last cell must be the sum of the others."""
+        cells = self.cells((at, at))
+        values = [Decimal(digits) * (-1 if self.text[start] == "(" else 1) if (digits := re.sub("[^0-9]", "", self.text[start:end])) else Decimal(0)
+                  for start, end in cells]
+        half = len(cells) // 2
+        if len(cells) < 6 or len(cells) % 2 or any(sum(part[:-1]) != part[-1] or not part[-1] for part in (values[:half], values[half:])):
+            return None
+        lines = self.text[:self.text.rfind("\n", 0, at) + 1].split("\n")[:-1]
+        while lines and re.search(r"[0-9]\.[0-9]{3}", lines[-1]):
+            lines.pop()
+        heading = []
+        while lines and not re.search(r"[0-9]\.[0-9]{3}", lines[-1]) and len(heading) < 20:
+            heading.insert(0, lines.pop().strip())
+            if heading[0].casefold() in ("controladora", "consolidado"):
+                break
+        else:
+            return None
+        year = rf"{reference.day}/{reference.month:02d}/(20[0-9]{{2}})"
+        years = [int(one) for one in re.findall(year, "\n".join(heading))]
+        words = [re.sub(year, "", line) for line in heading[1:]]
+        if years != [reference.year, reference.year - 1] or len(words) % 2 or words[:len(words) // 2] != words[len(words) // 2:]:
+            return None  # the 2 halves of the heading must print the same words
+        return heading[0].casefold(), cells[:half]
 
     def heading_names_inflation(self, at: int) -> bool:
         """The column headings of the table at a position name inflation: 1 column has it and the other has not, so neither is discounted."""
@@ -220,6 +249,13 @@ class _Checker(debt._Checker):
                    if not ((after := dated.match(page.text, number.end)) and int(after[1]) < self.reference.year)]
         if given and not any(number.not_an_amount() is None for number in numbers) and len(numbers) < len(given):
             raise debt.Rejected("prior_year_table", "the text gives the amount for a prior year")
+        if halves := page.halves(span[0], self.reference):
+            if halves[0] == "controladora":
+                raise debt.Rejected("parent_company_line", "the heading is of the parent company, not consolidated")
+            kept = [number for number in numbers if any(debt._overlap((number.start, number.end), cell) for cell in halves[1])]
+            if numbers and not kept:
+                raise debt.Rejected("prior_year_table", "the amounts stand in the columns of the prior year")
+            return kept
         years, cells = page.bare_years_above(span[0]), page.cells(span)
         if len(cells) >= 2 and page.title_years(span[0]) - {self.reference.year}:
             raise debt.Rejected("prior_year_table", "the title of this table can stand above it or below it, with different years")
@@ -298,6 +334,10 @@ class _Checker(debt._Checker):
             return calendar_years(self.reference, item.from_months, item.to_months)
         if re.fullmatch(r"[0-9]+ a [0-9]+", plain) and (unit := self._unit_below(item.page, plain)):
             item = item.model_copy(update={"period_label": f"{plain} {unit}"})
+        if (short := _SHORT_LABEL.fullmatch(plain)) and (unit := self._unit_above(item, plain)):
+            words = f"até {short['first']}" if short["up"] and not short["last"] else f"mais de {short['first']}" if short["open"] and not short["last"] \
+                else f"de {short['first']} a {short['last']}" if short["last"] and not short["up"] and not short["open"] else ""
+            item = item.model_copy(update={"period_label": f"{words} {unit}"}) if words else item
         found = _MONTH_YEAR.fullmatch(item.period_label.strip())
         month = debt._MONTHS.split("|")[self.reference.month - 1]
         if not found or found[2].casefold() not in (month, month[:3]):
@@ -342,6 +382,20 @@ class _Checker(debt._Checker):
             if line == label:
                 below = next((one.split() for one in lines[at + 1:at + 9] if re.fullmatch(r"(anos|meses)(?: \1)+", one)), [])
                 units |= set(below) or {""}
+        return units.pop() if len(units) == 1 else None
+
+    def _unit_above(self, item: MaturityBucketItem, label: str) -> Optional[str]:
+        """The unit of the short labels "≤ 01", "01 - 02" and "> 05": a line "Em anos:" above them, with only such lines between."""
+        page, units = self.pages[item.page], set()
+        for span in page.matches(normalize(item.quote)):
+            lines = page.text[:page.text.find("\n", span[0]) if "\n" in page.text[span[0]:] else None].split("\n")
+            if not lines[-1].strip().startswith(label):
+                return None
+            above = [line.strip() for line in lines[:-1]]
+            while above and re.match(rf"(?:{_SHORT_LABEL.pattern})\s+[0-9(-]", above[-1]):
+                above.pop()
+            found = re.fullmatch(r"em (anos|meses):?", above[-1], re.I) if above else None
+            units.add(found[1].casefold() if found else "")
         return units.pop() if len(units) == 1 else None
 
     @staticmethod

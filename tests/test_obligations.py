@@ -2,6 +2,7 @@
 
 The quotes are lines and sentences of real pages in store/obligations/pages/.
 """
+import dataclasses
 import hashlib
 import json
 from datetime import date
@@ -432,6 +433,42 @@ def test_the_current_part_and_the_later_years_are_1_schedule():
 
     assert statuses(2027) == ["agreed"] * 4
     assert statuses(2026) == ["agreed"] + ["to_review"] * 3  # the current part is 2026 too: the years are doubtful
+
+
+def maturities_of(id_doc: int, page: int, unit: str, periods: list[tuple], edit=lambda text: text):
+    """The proven lease maturities and the problems of a page. periods: (quote, amount, basis, label, from_months, to_months)."""
+    store = gold.STORE.parent / "obligations_all"
+    texts = [dataclasses.replace(one, text_layer=edit(one.text_layer)) for one in gold.read_pages(gold.filings(store)[id_doc], store / "pages")]
+    given = reading([]).model_dump() | {"lease_maturities": [
+        {"page": page, "quote": quote, "period_label": label, "period_basis": "relative", "first_year": None,
+         "last_year": None, "starts_after_first_year": False, "from_months": first, "to_months": last, "amounts": [amount],
+         "amount_basis": basis, "includes_leases": True, "printed_as_outflow": False, "unit": "thousand", "unit_as_written": unit} for quote, amount, basis, label, first, last in periods]}
+    result = check(Obligations.model_validate(given), texts, reference_date=date(2025, 12, 31))
+    return [one.amount_brl for one in result.lease_maturities], result.problems
+
+
+def test_2_years_side_by_side_need_the_sums_of_both_halves():
+    line = "Até 1 ano 49.436 (10.011) 39.425 39.855 (8.510) 31.345"
+
+    def run(amount, quote=line, edit=lambda text: text):
+        return maturities_of(155444, 40, "Em milhares de reais", [(quote, amount, "carrying", "Até 1 ano", 0, 12)], edit)
+
+    assert run("39.425") == ([Decimal(39425000)], [])
+    assert run("31.345")[0] == []  # the column of the prior year
+    assert "parent_company_line" in run("32.944", "Até 1 ano 41.700 (8.756) 32.944 29.382 (6.543) 22.839")[1][0]
+    broken = line.replace("49.436", "49.437")
+    assert run("39.425", broken, lambda text: text.replace(line, broken))[0] == []
+
+
+def test_short_labels_need_their_unit_above():
+    periods = [("≤ 01 143.715 104.118", "143.715", "undiscounted", "≤ 01", 0, 12),
+               ("01 - 02 117.101 80.387", "117.101", "undiscounted", "01 - 02", 12, 24),
+               ("02 - 05 180.043 170.780", "180.043", "undiscounted", "02 - 05", 24, 60),
+               ("> 05 43.870 55.692", "43.870", "undiscounted", "> 05", 60, None)]
+    unit = "Valores expressos em milhares de reais"
+    assert maturities_of(155868, 57, unit, periods) == ([Decimal(one) for one in (143715000, 117101000, 180043000, 43870000)], [])
+    assert maturities_of(155868, 57, unit, periods, lambda text: text.replace("Em anos:", "Prazo:"))[0] == []
+    assert maturities_of(155868, 57, unit, periods[:3], lambda text: text.replace("Em anos:", "Em meses:"))[0] == []
 
 
 def test_the_3rd_reading_scores_accepted_and_right_claims():
