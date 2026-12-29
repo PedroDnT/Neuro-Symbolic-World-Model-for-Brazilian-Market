@@ -763,8 +763,8 @@ adiantamentos."
 155099,ALUPAR INVESTIMENTO S/A,to_review,a kind with too few cases,meta--muse-ember-1.1 mistralai--mistral-5-flash,share_repurchase,balance,,3372000,63,Opções de compra outorgadas 3.372 3.372 3.211 3.211 VJR 3
 155482,UNIDAS LOCAÇÕES E SERVIÇOS S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease,balance,,215688000,59,Passivo de arrendamento 15.817 215.688
 155482,UNIDAS LOCAÇÕES E SERVIÇOS S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,supplier_finance,balance,,56844000,48,"Risco sacado (veículos, máquinas e equipamentos) 55.523 61.607 56.844 144.286"
-155482,UNIDAS LOCAÇÕES E SERVIÇOS S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,calendar 2026 2026,89907000,59,2026 7.336 89.907
-155482,UNIDAS LOCAÇÕES E SERVIÇOS S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,calendar 2027 None,113597000,59,2027 em diante 11.882 113.597
+155482,UNIDAS LOCAÇÕES E SERVIÇOS S.A.,to_review,a line of this schedule has a year that is not after the reference date,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,calendar 2026 2026,89907000,59,2026 7.336 89.907
+155482,UNIDAS LOCAÇÕES E SERVIÇOS S.A.,to_review,a line of this schedule has a year that is not after the reference date,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,calendar 2027 None,113597000,59,2027 em diante 11.882 113.597
 155482,UNIDAS LOCAÇÕES E SERVIÇOS S.A.,agreed,,meta--muse-ember-1.1 mistralai--mistral-5-flash,lease_maturity,undiscounted,relative 0 12,109904000,29,Arrendamentos 18 (215.688) (313.408) (109.904) (89.907) (113.597) (313.408)
 155482,UNIDAS LOCAÇÕES E SERVIÇOS S.A.,to_review,only 1 model gives it,meta--muse-ember-1.1,lease_maturity,undiscounted,relative 12 60,89907000,29,Arrendamentos 18 (215.688) (313.408) (109.904) (89.907) (113.597) (313.408)
 155482,UNIDAS LOCAÇÕES E SERVIÇOS S.A.,to_review,only 1 model gives it,meta--muse-ember-1.1,lease_maturity,undiscounted,relative 60 None,113597000,29,Arrendamentos 18 (215.688) (313.408) (109.904) (89.907) (113.597) (313.408)

@@ -109,6 +109,8 @@ The 3 facts with a wrong year come from 1 kind of fault in the filings. A note p
 so counts as right, the result is 73 of 74 (98.6 %). This count was not agreed before the reading, so the stricter one is used.
 
 A check by code can catch part of it: when 1 line of a schedule is refused because its year is not after the reference date, hold the whole schedule for a review.
-In all 58 companies this holds 2 `agreed` facts (Unidas). It does not catch Localiza Fleet. This rule was found after the result, so it needs a test on new facts.
+The owner asked for this check, and [`facts.csv`](facts.csv) has it: in all 58 companies it moves 2 `agreed` facts to `to_review` (Unidas), so the 28 now
+have 210 `agreed` and 122 `to_review`. It does not catch Localiza Fleet. The result above is that of the reading, before the check. The check was found after
+the result, so it is proven only when a control of new facts passes.
 
 Of the facts that both readers give (98), the models have 72 as `agreed` and 23 as `to_review`, and 3 are in neither.

@@ -29,7 +29,12 @@ def alarms(rows: list[dict], debt: Decimal) -> None:
         if row["status"] == "agreed":
             row["status"], row["reason"] = "to_review", reason
 
-    money = [row for row in rows if row["status"] != "refused" and row["measure"] != "term_days"]
+    # A schedule with a year that is not after the reference date has wrong year labels, or is of another year.
+    stale = {row["page"] for row in rows if row["kind"] == "lease_maturity" and row["reason"].startswith("period_before_reference")}
+    for row in rows:
+        if row["kind"] == "lease_maturity" and row.get("page") in stale:
+            move(row, "a line of this schedule has a year that is not after the reference date")
+    money = [row for row in rows if row["status"] != "refused" and row["measure"] != "term_days" and row["value"] != ""]
     kinds = defaultdict(set)
     for row in money:
         kinds[row["value"]].add(row["kind"])
@@ -100,7 +105,7 @@ def table(store: Path, out: Path, debts: dict[int, Decimal]) -> list[dict]:
             if key not in done:
                 rows.append({"status": "refused", "reason": reason, "models": model, "kind": key[0], "measure": key[1],
                              "period": "", "value": "", "page": key[2], "quote": key[3]})
-        alarms([row for row in rows if row["value"] != ""], debts[filing.id_doc])
+        alarms(rows, debts[filing.id_doc])
         result += [{"id_doc": filing.id_doc, "company": filing.name, **row} for row in rows]
     return result
 
