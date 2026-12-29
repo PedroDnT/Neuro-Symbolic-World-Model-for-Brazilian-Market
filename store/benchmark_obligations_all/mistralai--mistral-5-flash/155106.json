@@ -1,0 +1,205 @@
+{
+ "id_doc": 155106,
+ "company": "TRISUL S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "081c856c47bafb5fb140b949db66694b8321ba7b7b6e0f72943377ea1c14139d",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T23:44:58+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 34,
+      "quote": "Direitos de uso de imóvel 9.779 12.479 9.779 12.479",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Direitos de uso de imóvel",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "9.779"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 19,
+      "quote": "Total 83.499 214.302 6.622 725",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "saldos com partes relacionadas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "6.622"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de Reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00412260948",
+   "cost_basis": "reported",
+   "input_tokens": 39883,
+   "output_tokens": 3392
+  },
+  {
+   "time": "2026-12-29T23:45:17+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "other",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 19,
+      "quote": "Total 83.499 214.302 6.622 725",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Total",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "6.622"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de Reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.0015401628",
+   "cost_basis": "reported",
+   "input_tokens": 40074,
+   "output_tokens": 4612
+  }
+ ]
+}

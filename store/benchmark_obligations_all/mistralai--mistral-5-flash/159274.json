@@ -1,0 +1,597 @@
+{
+ "id_doc": 159274,
+ "company": "RIO ALTO ENERGIAS RENOVÁVEIS S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "666b4a7ad3b8ba5c8bcbff05b7645634d308cbfd8a99a89552c7030aa624d8a5",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T23:41:50+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 27,
+      "quote": "Total de arrendamento mercantil 927 1.652",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Total de arrendamento mercantil",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "927"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 36,
+      "quote": "no montante de R$ 67.785, em decoratorrência da execução judicial, os valores referentes a este processo que já estavam reconnus contabilmente como empréstimos de partes relacionadas (nota explicativa 10), foram atualizados e reclassificados para Provisão para demandas judicial",
+      "source": "text",
+      "kind": "shareholder_loan",
+      "name_as_written": "empréstimos de partes relacionadas",
+      "counterparty": "Nordic Power Partners",
+      "measure": "balance",
+      "amounts": [
+       "67.785"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 23,
+      "quote": "As quotas do Fundo de Investimentos em Participações Rio Alto foram dadas em garantia na primeira e segunda emissões de debêntures pelas controladas Coremas Holding S.A. e Coremas Holding II S.A.",
+      "source": "text",
+      "kind": "third_party_guarantee",
+      "name_as_written": "quotas do Fundo de Investimentos em Participações Rio Alto",
+      "counterparty": "Coremas Holding S.A. e Coremas Holding II S.A.",
+      "measure": "balance",
+      "amounts": [],
+      "unit": null,
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     },
+     {
+      "page": 36,
+      "quote": "honraram plenamente a quitação antecipada das debentures não conversíveis, pelo valor total de R$ 543.972, emitidas em outubro de 2022 pela Rio Alto STL Holding S.A.",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "fianças executadas",
+      "counterparty": "bancos fiadores",
+      "measure": "period_total",
+      "amounts": [
+       "543.972"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 46,
+      "quote": "Fiança Locatícia Rio Alto Serviços e Construções Ltda. 10/09/2021 a 09/09/2026 1.064 171",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Fiança Locatícia",
+      "counterparty": "Rio Alto Serviços e Construções Ltda.",
+      "measure": "balance",
+      "amounts": [
+       "1.064"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 46,
+      "quote": "Garantia Fiel Cumprimento Rio Alto UFV Stl XXVI Spe Ltda. 25/01/2023 a 14/04/2027 7.235 435",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia Fiel Cumprimento",
+      "counterparty": "Rio Alto UFV Stl XXVI Spe Ltda.",
+      "measure": "balance",
+      "amounts": [
+       "7.235"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 46,
+      "quote": "Garantia Fiel Cumprimento Rio Alto UFV Stl XXVII Spe Ltda. 25/01/2023 a 14/04/2027 8.122 488",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia Fiel Cumprimento",
+      "counterparty": "Rio Alto UFV Stl XXVII Spe Ltda.",
+      "measure": "balance",
+      "amounts": [
+       "8.122"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 35,
+      "quote": "Fianças a pagar (i) 13 12 738.062 59.941",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Fianças a pagar",
+      "counterparty": "Bancos fiadores",
+      "measure": "balance",
+      "amounts": [
+       "738.062"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 24,
+      "quote": " 1.779 338 5.748 4.573 113.620 29.591",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Partes relacionadas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "338"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 27,
+      "quote": "Circulante 828 885",
+      "period_label": "Circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "828"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00708580224",
+   "cost_basis": "reported",
+   "input_tokens": 41524,
+   "output_tokens": 15289
+  },
+  {
+   "time": "2026-12-29T23:43:16+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 27,
+      "quote": "Total de arrendamento mercantil 927 1.652",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Total de arrendamento mercantil",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "927"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 36,
+      "quote": "avaliavam dezembro de 2025 a causa como provável no montante de R$ 67.785, em decoração da execução judicial, os valores referentes a este processo que já estavam reconhecidos contabilmente como empréstimos de partes relacionadas (nota explicativa 10)",
+      "source": "text",
+      "kind": "shareholder_loan",
+      "name_as_written": "empréstimos de partes relacionadas",
+      "counterparty": "Nordic Power Partners",
+      "measure": "balance",
+      "amounts": [
+       "67.785"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 35,
+      "quote": "Fianças a pagar (i) 13 12 738.062 59.941",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Fianças a pagar",
+      "counterparty": "Bancos fiadores",
+      "measure": "balance",
+      "amounts": [
+       "738.062"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 36,
+      "quote": "honraram plenamente a quitação antecipada das debentures não conversíveis, pelo valor total de R$ 543.972, emitidas em outubro de 2022 pela Rio Alto STL Holding S.A.",
+      "source": "text",
+      "kind": "other",
+      "name_as_written": "quitação antecipada das debentures não conversíveis",
+      "counterparty": "bancos fiadores",
+      "measure": "period_total",
+      "amounts": [
+       "543.972"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 6,
+      "quote": "Valor total dos créditos sujeitos 1.725.577.151,10 360.621.575,31 274.880.173,12 292.074.066,17 303.170.765,90",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Valor total dos créditos sujeitos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.725.577.151,10"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 6,
+      "quote": "Valor total dos créditos sujeitos 1.725.577.151,10 360.621.575,31 274.880.173,12 292.074.066,17 303.170.765,90",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Valor total dos créditos sujeitos",
+      "counterparty": "SPE STL I",
+      "measure": "balance",
+      "amounts": [
+       "360.621.575,31"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 6,
+      "quote": "Valor total dos créditos sujeitos 1.725.577.151,10 360.621.575,31 274.880.173,12 292.074.066,17 303.170.765,90",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Valor total dos créditos sujeitos",
+      "counterparty": "SPE STL II",
+      "measure": "balance",
+      "amounts": [
+       "274.880.173,12"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 6,
+      "quote": "Valor total dos créditos sujeitos 1.725.577.151,10 360.621.575,31 274.880.173,12 292.074.066,17 303.170.765,90",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Valor total dos créditos sujeitos",
+      "counterparty": "SPE STL III",
+      "measure": "balance",
+      "amounts": [
+       "292.074.066,17"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 6,
+      "quote": "Valor total dos créditos sujeitos 1.725.577.151,10 360.621.575,31 274.880.173,12 292.074.066,17 303.170.765,90",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Valor total dos créditos sujeitos",
+      "counterparty": "SPE STL IV",
+      "measure": "balance",
+      "amounts": [
+       "303.170.765,90"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 24,
+      "quote": "Rio Alto Infraestrutura Contas a receber 1.501 - - 901 - -\n 1.779 338 5.748 4.573 113.620 29.591",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Partes relacionadas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "338"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 46,
+      "quote": "Fiança Locatícia Rio Alto Serviços e Construções Ltda. 10/09/2021 a 09/09/2026 1.064 171",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Fiança Locatícia",
+      "counterparty": "Rio Alto Serviços e Construções Ltda.",
+      "measure": "balance",
+      "amounts": [
+       "1.064"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 46,
+      "quote": "Garantia Para Construção, Fornecimento Ou Prestação De Serviços Coremas IV Geração De Energia Spe Ltda. 17/03/2025 a 17/03/2026 38.531 206",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia Para Construção, Fornecimento Ou Prestação De Serviços",
+      "counterparty": "Coremas IV Geração De Energia Spe Ltda.",
+      "measure": "balance",
+      "amounts": [
+       "38.531"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 46,
+      "quote": "Garantia Para Construção, Fornecimento Ou Prestação De Serviços Coremas V Geração De Energia Spe Ltda. 17/03/2025 a 17/03/2026 38.531 206",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia Para Construção, Fornecimento Ou Prestação De Serviços",
+      "counterparty": "Coremas V Geração De Energia Spe Ltda.",
+      "measure": "balance",
+      "amounts": [
+       "38.531"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 46,
+      "quote": "Garantia Para Construção, Fornecimento Ou Prestação De Serviços Coremas VI Geração De Energia Spe Ltda. 17/03/2025 a 17/03/2026 38.531 206",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia Para Construção, Fornecimento Ou Prestação De Serviços",
+      "counterparty": "Coremas VI Geração De Energia Spe Ltda.",
+      "measure": "balance",
+      "amounts": [
+       "38.531"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 46,
+      "quote": "Garantia Para Construção, Fornecimento Ou Prestação De Serviços Coremas VII Geração De Energia Spe Ltda. 17/03/2025 a 17/03/2026 38.531 206",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia Para Construção, Fornecimento Ou Prestação De Serviços",
+      "counterparty": "Coremas VII Geração De Energia Spe Ltda.",
+      "measure": "balance",
+      "amounts": [
+       "38.531"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 46,
+      "quote": "Garantia Para Construção, Fornecimento Ou Prestação De Serviços Coremas VIII Geração De Energia Spe Ltda. 17/03/2025 a 17/03/2026 38.531 206",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia Para Construção, Fornecimento Ou Prestação De Serviços",
+      "counterparty": "Coremas VIII Geração De Energia Spe Ltda.",
+      "measure": "balance",
+      "amounts": [
+       "38.531"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 46,
+      "quote": "Garantia Fiel Cumprimento Rio Alto UFV Stl XXVI Spe Ltda. 25/01/2023 a 14/04/2027 7.235 435",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia Fiel Cumprimento",
+      "counterparty": "Rio Alto UFV Stl XXVI Spe Ltda.",
+      "measure": "balance",
+      "amounts": [
+       "7.235"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 46,
+      "quote": "Garantia Fiel Cumprimento Rio Alto UFV Stl XXVII Spe Ltda. 25/01/2023 a 14/04/2027 8.122 488",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia Fiel Cumprimento",
+      "counterparty": "Rio Alto UFV Stl XXVII Spe Ltda.",
+      "measure": "balance",
+      "amounts": [
+       "8.122"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 27,
+      "quote": "Circulante 828 885",
+      "period_label": "Circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "828"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00540713448",
+   "cost_basis": "reported",
+   "input_tokens": 42030,
+   "output_tokens": 20834
+  }
+ ]
+}

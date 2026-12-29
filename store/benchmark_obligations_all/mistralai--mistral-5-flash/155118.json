@@ -1,0 +1,362 @@
+{
+ "id_doc": 155118,
+ "company": "CONSTRUTORA TENDA S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "954c7991edcd3e2f2bca56556f3e89f150306d4b610ee90ceb7f30ffca4426b3",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T23:41:09+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 23,
+      "quote": "Saldo Final 31/12/2025 10.726 25.277 4.497 40.500",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "PASSIVO DE ARRENDAMENTO",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "40.500"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 23,
+      "quote": "Risco Sacado (convênio) 38.751 24.135 165.525 109.944",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Risco Sacado (convênio)",
+      "counterparty": "Instituições Financeiras conveniadas",
+      "measure": "balance",
+      "amounts": [
+       "165.525"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 12,
+      "quote": "Saldo em 31/12/2025 62.524 33.475 121.991 128.410 257.029 603.429",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "CESSÃO DE CRÉDITOS",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "603.429"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 15,
+      "quote": "As operações financeiras do Grupo possuem garantias de avais ou fianças na proporção da participação da Companhia no capital social de tais sociedades, esses avais referem-se a operações com Terrenista, no montante de R$364.306 em 31 de dezembro de 2025 (R$322.087 em 31 de dezembro de 2024).",
+      "source": "text",
+      "kind": "third_party_guarantee",
+      "name_as_written": "Avais, garantias e fianças",
+      "counterparty": "Terrenista",
+      "measure": "balance",
+      "amounts": [
+       "364.306"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de Reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 14,
+      "quote": "Total passivo 88.364 393.662 30.079 71.962",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Total passivo",
+      "counterparty": "partes relacionadas",
+      "measure": "balance",
+      "amounts": [
+       "30.079"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de Reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00567007452",
+   "cost_basis": "reported",
+   "input_tokens": 40597,
+   "output_tokens": 9655
+  },
+  {
+   "time": "2026-12-29T23:42:02+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 23,
+      "quote": "Saldo Final 31/12/2025 10.726 25.277 4.497 40.500",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Saldo Final 31/12/2025",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "40.500"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 23,
+      "quote": "Risco Sacado (convênio) 38.751 24.135 165.525 109.944",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Risco Sacado (convênio)",
+      "counterparty": "Instituições Financeiras conveniadas",
+      "measure": "balance",
+      "amounts": [
+       "165.525"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 12,
+      "quote": "Saldo em 31/12/2025 62.524 33.475 121.991 128.410 257.029 603.429",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "Saldo em 31/12/2025",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "603.429"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 15,
+      "quote": "esses avais referem-se a operações com Terrenista, no montante de R$364.306 em 31 de dezembro de 2025",
+      "source": "text",
+      "kind": "third_party_guarantee",
+      "name_as_written": "Avais, garantias e fianças",
+      "counterparty": "Terrenista",
+      "measure": "balance",
+      "amounts": [
+       "364.306"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de Reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 14,
+      "quote": "Total passivo 88.364 393.662 30.079 71.962",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Total passivo",
+      "counterparty": "partes relacionadas",
+      "measure": "balance",
+      "amounts": [
+       "30.079"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de Reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 23,
+      "quote": "Saldo Final 31/12/2025 10.726 25.277 4.497 40.500",
+      "period_label": "Até 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 60,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "10.726"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de Reais"
+     },
+     {
+      "page": 23,
+      "quote": "Saldo Final 31/12/2025 10.726 25.277 4.497 40.500",
+      "period_label": "De 5 a 10",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": 120,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "25.277"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de Reais"
+     },
+     {
+      "page": 23,
+      "quote": "Saldo Final 31/12/2025 10.726 25.277 4.497 40.500",
+      "period_label": "Acima de 10",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 120,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "4.497"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de Reais"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.0043739982",
+   "cost_basis": "reported",
+   "input_tokens": 40813,
+   "output_tokens": 16596
+  }
+ ]
+}

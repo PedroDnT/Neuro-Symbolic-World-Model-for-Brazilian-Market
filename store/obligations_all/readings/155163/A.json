@@ -1,0 +1,214 @@
+{
+ "reader": "A",
+ "id_doc": 155163,
+ "notes": [
+  "Page 21, lease maturity, carrying, consolidated, amount 395.683 (thousand), months 12 to 36, quote 'Após 1 ano, mas menos de 3 anos 567.343 (171.660) 395.683 648.711 (191.996) 456.715': left out, because the check refuses these months for the label 'Após 1 ano, mas menos de 3 anos' (label_months_mismatch), although the page proves the fact.",
+  "Page 21, lease maturity, carrying, consolidated, amount 126.985 (thousand), months 36 to 60, quote 'Após 3 anos, mas menos que 5 anos 186.472 (59.487) 126.985 204.742 (58.514) 146.228': left out, because the check refuses these months for the label 'Após 3 anos, mas menos que 5 anos' (label_months_mismatch), although the page proves the fact.",
+  "Page 21, lease maturity, undiscounted, consolidated, amount 567.343 (thousand), months 12 to 36, quote 'Após 1 ano, mas menos de 3 anos 567.343 (171.660) 395.683 648.711 (191.996) 456.715': left out, because the check refuses these months for the label 'Após 1 ano, mas menos de 3 anos' (label_months_mismatch), although the page proves the fact.",
+  "Page 21, lease maturity, undiscounted, consolidated, amount 186.472 (thousand), months 36 to 60, quote 'Após 3 anos, mas menos que 5 anos 186.472 (59.487) 126.985 204.742 (58.514) 146.228': left out, because the check refuses these months for the label 'Após 3 anos, mas menos que 5 anos' (label_months_mismatch), although the page proves the fact.",
+  "Page 21: the 4 periods left out are needed for the sums: with them the schedule adds up to 899.807 (carrying) and 1.251.802 (undiscounted).",
+  "Page 32: 'Contas a pagar - Aquisição de contrato' (4.127) is left out, because it seems to be the price of a franchise contract, which is a licence and not a business.",
+  "Page 30: the bank guarantee is printed as 'R$ 500' without a unit beside it; I take thousand from the heading of the page.",
+  "Page 42: the liquidity table prints the same undiscounted total of 1.251.802 in 3 wider periods (77.236, 231.709 and 942.857); I give only the finer schedule of the lease note on page 21.",
+  "Page 22 prints the undiscounted lease payments again, less the potential PIS/COFINS; I do not give this net schedule.",
+  "Page 2: the right of the other holders to sell their shares was against the shareholder MC Brazil and ended on 23 December 2025, so share_repurchase is not_found.",
+  "Page 31: the deferred income from banks and suppliers (37.433) is an incentive that becomes revenue, and is no item.",
+  "Page 30: the volume of the supplier finance operations of the period is not printed, only the average rate and the 24 days."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 20,
+   "quote": "Total de passivos arrendados 789.106 814.262 899.807 937.129",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivos arrendados",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "899.807"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 30,
+   "quote": "Fornecedores conveniados (i) 1.842 2.943 1.842 2.943",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Fornecedores conveniados",
+   "counterparty": "instituições financeiras",
+   "measure": "balance",
+   "amounts": [
+    "1.842"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 32,
+   "quote": "Investimentos a pagar – King Food/ Good Food/ Fast Burger (ii) 16.454 14.376 16.454 14.376",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Investimentos a pagar – King Food/ Good Food/ Fast Burger",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "16.454"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 30,
+   "quote": "Em 31 de dezembro de 2025, a fiança bancária do Grupo com os bancos era de R$ 500",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "fiança bancária",
+   "counterparty": "bancos",
+   "measure": "balance",
+   "amounts": [
+    "500"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 21,
+   "quote": "Até 1 ano 308.945 (87.435) 221.510 282.335 (80.417) 201.918",
+   "period_label": "Até 1 ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "221.510"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais"
+  },
+  {
+   "page": 21,
+   "quote": "Mais de 5 anos 189.042 (33.413) 155.629 164.158 (31.890) 132.268",
+   "period_label": "Mais de 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "155.629"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais"
+  },
+  {
+   "page": 21,
+   "quote": "Até 1 ano 308.945 (87.435) 221.510 282.335 (80.417) 201.918",
+   "period_label": "Até 1 ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "308.945"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais"
+  },
+  {
+   "page": 21,
+   "quote": "Mais de 5 anos 189.042 (33.413) 155.629 164.158 (31.890) 132.268",
+   "period_label": "Mais de 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "189.042"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de Reais"
+  }
+ ]
+}

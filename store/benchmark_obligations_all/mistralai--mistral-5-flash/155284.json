@@ -1,0 +1,98 @@
+{
+ "id_doc": 155284,
+ "company": "COMPANHIA ESTADUAL DE GERAÇÃO DE ENERGIA ELÉTRICA - CEEE-G",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "e3363b6cf757104706216543cf9c6927b1a3a6c11abe5ec135881cbc1bb65c47",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T23:40:05+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 32,
+      "quote": "O valor acordado monta a importância de R$ 27.535 em 31 de dezembro de 2025 (R$ 43.372 em 31 de dezembro de 2024).",
+      "source": "text",
+      "kind": "other",
+      "name_as_written": "CONTAS A PAGAR",
+      "counterparty": "SACE SPA – SERVIZI ASSICURATIVA DEL COMMERCIO ESTERO",
+      "measure": "balance",
+      "amounts": [
+       "27.535"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.0032640894",
+   "cost_basis": "reported",
+   "input_tokens": 28805,
+   "output_tokens": 3656
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "id_doc": 155273,
+ "company": "LAVVI EMPREENDIMENTOS IMOBILIÁRIOS S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "af95985baf4f95c9a0dae57dd0566364698dee527118d94915f44d3aaa897b3c",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T23:40:37+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "stated_none",
+      "page": 13,
+      "quote": "Em 31 de dezembro de 2025 e 2024, a Companhia não possuía instrumentos de dívida ou direito conversíveis em ações de capital."
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "other",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 20,
+      "quote": "Cyrela Brazil Realty S.A - aquisição de participação societária 4.697 6.732 4.861 6.732",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Cyrela Brazil Realty S.A - aquisição de participação societária",
+      "counterparty": "Cyrela Brazil Realty S.A",
+      "measure": "balance",
+      "amounts": [
+       "4.861"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 41,
+      "quote": "Garantias contratuais privada e setor público 93.768",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantias contratuais privata e setor público",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "93.768"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 32,
+      "quote": "Obrigações em contratos de Sociedades em\nCotas de Participação (SCPs) (i) - - 23.925 26.429",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Obrigações em contratos de Sociedades em Cotas de Participação (SCPs)",
+      "counterparty": "investidores (sócios participantes)",
+      "measure": "balance",
+      "amounts": [
+       "23.925"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00523821276",
+   "cost_basis": "reported",
+   "input_tokens": 45141,
+   "output_tokens": 6247
+  },
+  {
+   "time": "2026-12-29T23:41:08+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "stated_none",
+      "page": 13,
+      "quote": "Em 31 de dezembro de 2025 e 2024, a Companhia não possuía instrumentos de dívida ou direito conversíveis em ações de capital."
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 41,
+      "quote": "Garantias contratuais privada e setor público 93.768",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantias contratuais privada e setor público",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "93.768"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.0022810986",
+   "cost_basis": "reported",
+   "input_tokens": 45371,
+   "output_tokens": 7613
+  }
+ ]
+}

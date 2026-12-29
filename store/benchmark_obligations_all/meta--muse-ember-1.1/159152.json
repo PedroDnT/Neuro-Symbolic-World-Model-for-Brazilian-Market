@@ -1,0 +1,205 @@
+{
+ "id_doc": 159152,
+ "company": "HOSPITAL CARE CALEDONIA S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "df14c1664340bfb5718228a72bfaff87fe2c0eab4d774e092d5b64baa665a3f4",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T23:38:59+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 50,
+      "quote": "Total 345.941 60.179 - 39.443 (68.102) (24.452) - 353.010",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Total",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "353.010"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 47,
+      "quote": "Total 11.999 19.918 18.481",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Total",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "11.999"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 88,
+      "quote": "Garantia Judicial\nIndenização em caso de danos ou \nprejuízos a terceiros, abrangendo \ndespesas com danos corporais, danos \nà propriedade, danos morais, e custos \nlegais relacionados a ações judiciais.\nDe 08/05/2023 a \n09/01/2031 81.254 93",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia Judicial",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "81.254"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 51,
+      "quote": "Até 1 ano 42.112 39.437 53.205",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "42.112"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 51,
+      "quote": "Entre 1 e 2 anos 75.807 44.541 44.136",
+      "period_label": "Entre 1 e 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "75.807"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 51,
+      "quote": "Entre 2 e 5 anos 140.524 93.625 98.242",
+      "period_label": "Entre 2 e 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "140.524"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 51,
+      "quote": "Acima de 5 anos 447.353 212.857 208.693",
+      "period_label": "Acima de 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "447.353"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00599248782",
+   "cost_basis": "reported",
+   "input_tokens": 76224,
+   "output_tokens": 2843
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "reader": "A",
+ "id_doc": 155863,
+ "notes": [
+  "Page 26: 'IFRS 16 – passivos de arrendamentos 1.077' is a deferred tax difference, not the lease liability; no page prints the liability (page 15 has only the right-of-use asset of 2.585), so lease is not_found.",
+  "Pages 21 and 22: the 622 payable to companies of the Aura group is for shared services, not a loan, so it is no item; the contract with Aura Minerals Inc. is a loan that the company gave.",
+  "Page 17: the tax instalments (Parcelamentos) are taxes and are left out."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [],
+ "lease_maturities": []
+}

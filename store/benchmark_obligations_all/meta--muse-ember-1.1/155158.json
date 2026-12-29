@@ -1,0 +1,113 @@
+{
+ "id_doc": 155158,
+ "company": "TPI - TRIUNFO PARTICIP. E INVEST. S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "94279e1cb6a6aebb608ae69f43532bcedd5e5478a4ecdd74b26a6be29dcdbfd8",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T23:39:28+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 57,
+      "quote": "Passivos de arrendamento 720 2.227 720 2.227",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivos de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "720"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 55,
+      "quote": "Total 20.000 139.788 16.524 725.766 85.229 987.307",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "725.766"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais, exceto quando indicado de outra forma",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00432651582",
+   "cost_basis": "reported",
+   "input_tokens": 54179,
+   "output_tokens": 2444
+  }
+ ]
+}

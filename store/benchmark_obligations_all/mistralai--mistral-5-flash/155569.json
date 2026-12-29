@@ -1,0 +1,374 @@
+{
+ "id_doc": 155569,
+ "company": "HOSPITAL MATER DEI S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "d96e3379649c8dcb4d541161c225e0a4282c2e2d482f1c003ec96b560800bc98",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T23:39:59+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 35,
+      "quote": "Total do passivo 766.858 736.105 776.798 741.834",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamentos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "776.798"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 42,
+      "quote": "Em 2025, a Companhia estabeleceu parcerias com instituições financeiras que viabilizam aos fornecedores a antecipação, a critério exclusivo do fornecedor, do recebimento de valores por meio da cessão de seus direitos creditórios a essas entidades.",
+      "source": "text",
+      "kind": "supplier_finance",
+      "name_as_written": "Risco sacado",
+      "counterparty": "instituições financeiras",
+      "measure": "balance",
+      "amounts": [],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 45,
+      "quote": "Saldo final 136.900 - 172.400 196.056",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Aquisição de empresas a pagar",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "172.400"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 38,
+      "quote": "O direito de venda referente aos 1,02% restantes do capital (avaliados em R$ 2.383) não foi exercido.",
+      "source": "text",
+      "kind": "share_repurchase",
+      "name_as_written": "Passivo de resgate de ações",
+      "counterparty": "acionistas não controladores do Hospital Santa Clara",
+      "measure": "balance",
+      "amounts": [
+       "2.383"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 38,
+      "quote": "Esse aumento de 23,15% na participação decorreu do exercício da opção de venda por acionistas minoritários realizado em agosto de 2025 e concretizado em outubro, gerando um pagamento de R$ 55.986 pela Companhia.",
+      "source": "text",
+      "kind": "share_repurchase",
+      "name_as_written": "exercício da opção de venda por acionistas minoritários",
+      "counterparty": "acionistas minoritários",
+      "measure": "period_total",
+      "amounts": [
+       "55.986"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 59,
+      "quote": "Seguro Garantie Judicial (i) 64.919 65.376 64.919 65.376",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro Garantie Judicial",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "64.919"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 35,
+      "quote": "Circulante 73.132 65.635 78.371 66.377",
+      "period_label": "Circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "78.371"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 22,
+      "quote": "Arrendamentos 84.427 86.769 172.302 1.809.529",
+      "period_label": "Menos de um ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "84.427"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 22,
+      "quote": "Arrendamentos 84.427 86.769 172.302 1.809.529",
+      "period_label": "Entre um e dois anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "86.769"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 22,
+      "quote": "Arrendamentos 84.427 86.769 172.302 1.809.529",
+      "period_label": "Entre três e cinco anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "172.302"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 22,
+      "quote": "Arrendamentos 84.427 86.769 172.302 1.809.529",
+      "period_label": "Acima de cinco anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "1.809.529"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.0065082798",
+   "cost_basis": "reported",
+   "input_tokens": 46505,
+   "output_tokens": 11115
+  },
+  {
+   "time": "2026-12-29T23:41:02+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "other",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 38,
+      "quote": "O direito de venda referente aos 1,02% restantes do capital (avaliados em R$ 2.383) não foi exercido.",
+      "source": "text",
+      "kind": "share_repurchase",
+      "name_as_written": "direito de venda referente aos 1,02% restantes do capital",
+      "counterparty": "acionistas minoritários",
+      "measure": "balance",
+      "amounts": [
+       "2.383"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 59,
+      "quote": "Seguro Garantia Judicial (i) 64.919 65.376 64.919 65.376",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro Garantia Judicial",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "64.919"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00221949288",
+   "cost_basis": "reported",
+   "input_tokens": 46858,
+   "output_tokens": 7149
+  }
+ ]
+}

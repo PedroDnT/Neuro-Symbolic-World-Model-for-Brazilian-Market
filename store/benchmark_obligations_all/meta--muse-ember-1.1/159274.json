@@ -1,0 +1,354 @@
+{
+ "id_doc": 159274,
+ "company": "RIO ALTO ENERGIAS RENOVÁVEIS S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "666b4a7ad3b8ba5c8bcbff05b7645634d308cbfd8a99a89552c7030aa624d8a5",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T23:39:17+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 27,
+      "quote": "Total de arrendamento mercantil 927 1.652",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Total de arrendamento mercantil",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "927"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 35,
+      "quote": "Fianças a pagar (i) 13 12 738.062 59.941",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Fianças a pagar",
+      "counterparty": "Bancos fiadores",
+      "measure": "balance",
+      "amounts": [
+       "738.062"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 24,
+      "quote": "Rio Alto Infraestrutura Contas a receber 1.501 - - 901 - -\n  1.779 338 5.748 4.573 113.620 29.591",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Partes relacionadas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "338"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 46,
+      "quote": "Fiança Locatícia Rio Alto Serviços e Construções Ltda. 10/09/2021 a 09/09/2026 1.064 171",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Fiança Locatícia",
+      "counterparty": "Rio Alto Serviços e Construções Ltda.",
+      "measure": "balance",
+      "amounts": [
+       "1.064"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 46,
+      "quote": "Garantia Fiel Cumprimento Rio Alto UFV Stl XXVI Spe Ltda. 25/01/2023 a 14/04/2027 7.235 435",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia Fiel Cumprimento",
+      "counterparty": "Rio Alto UFV Stl XXVI Spe Ltda.",
+      "measure": "balance",
+      "amounts": [
+       "7.235"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 46,
+      "quote": "Garantia Fiel Cumprimento Rio Alto UFV Stl XXVII Spe Ltda. 25/01/2023 a 14/04/2027 8.122 488",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia Fiel Cumprimento",
+      "counterparty": "Rio Alto UFV Stl XXVII Spe Ltda.",
+      "measure": "balance",
+      "amounts": [
+       "8.122"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 27,
+      "quote": "Circulante 828 885",
+      "period_label": "Circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "828"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00389657862",
+   "cost_basis": "reported",
+   "input_tokens": 42690,
+   "output_tokens": 3501
+  },
+  {
+   "time": "2026-12-29T23:39:28+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 27,
+      "quote": "Total de arrendamento mercantil 927 1.652",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Total de arrendamento mercantil",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "927"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 24,
+      "quote": "1.779 338 5.748 4.573 113.620 29.591",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Partes relacionadas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "338"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 35,
+      "quote": "Fianças a pagar (i) 13 12 738.062 59.941",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Fianças a pagar",
+      "counterparty": "Bancos fiadores",
+      "measure": "balance",
+      "amounts": [
+       "738.062"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 46,
+      "quote": "Fiança Locatícia Rio Alto Serviços e Construções Ltda. 10/09/2021 a 09/09/2026 1.064 171",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Fiança Locatícia",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.064"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 46,
+      "quote": "Garantia Fiel Cumprimento Rio Alto UFV Stl XXVI Spe Ltda. 25/01/2023 a 14/04/2027 7.235 435",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia Fiel Cumprimento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "7.235"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 46,
+      "quote": "Garantia Fiel Cumprimento Rio Alto UFV Stl XXVII Spe Ltda. 25/01/2023 a 14/04/2027 8.122 488",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia Fiel Cumprimento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "8.122"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00131895126",
+   "cost_basis": "reported",
+   "input_tokens": 42897,
+   "output_tokens": 3506
+  }
+ ]
+}

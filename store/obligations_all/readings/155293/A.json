@@ -1,0 +1,320 @@
+{
+ "reader": "A",
+ "id_doc": 155293,
+ "notes": [
+  "Page 19: 'Valor dos créditos cedidos 159.768 154.609 314.377' is the volume sold in the year, but only a table line prints it and no sentence does, so it is not given as period_total.",
+  "Page 19: the sale is 'pro soluto' but the company keeps it as a liability of its own line (pages 73 and 78), so recorded is other_liability.",
+  "Page 26: the total 46.876 also holds 28.962 for the purchase of land, so the 3 purchases of companies are given one by one.",
+  "Page 26: the heading prints '31/12/2024 31/12/2024' for the consolidated columns; the 3rd column is read as 2025, because 46.876 agrees with the schedule below it.",
+  "Page 59: 66.096 is the sum of 33.285 (74% of AK19) and 32.811 (AK14) and stands inside the payables for land; the pages call them purchases of companies, so it is acquisition_payable, although a land reading is possible.",
+  "Page 78: the text calls the liquidity table undiscounted, but the lease line adds up to the liability of 21.328, so it is carrying.",
+  "Page 47: a 2nd set of flows with inflation (4.496, 3.660 and 19.859) is an extra disclosure and is not given.",
+  "Page 52: the company is guarantor of loans of its own subsidiaries, which is inside the group, so there is no third_party_guarantee.",
+  "Page 59: 19.654 owed for land under SCP contracts is a purchase of land and is left out."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 46,
+   "quote": "Arrendamento a pagar líquido 20.920 21.328 22.435 23.490",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamento a pagar líquido",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "21.328"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 19,
+   "quote": "Saldo em 31 de dezembro de 2025 137.285 122.403 259.688",
+   "source": "table",
+   "kind": "receivables_sold",
+   "name_as_written": "Cessão de direitos sobre os recebíveis",
+   "counterparty": "Banco Daycoval S.A.",
+   "measure": "balance",
+   "amounts": [
+    "259.688"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 19,
+   "quote": "Prazo médio 305 dias 545 dias -",
+   "source": "table",
+   "kind": "receivables_sold",
+   "name_as_written": "Cessão de direitos sobre os recebíveis",
+   "counterparty": "Banco Daycoval S.A.",
+   "measure": "term_days",
+   "amounts": [
+    "305"
+   ],
+   "unit": null,
+   "unit_as_written": null,
+   "recorded": "not_stated"
+  },
+  {
+   "page": 19,
+   "quote": "Prazo médio 305 dias 545 dias -",
+   "source": "table",
+   "kind": "receivables_sold",
+   "name_as_written": "Cessão de direitos sobre os recebíveis",
+   "counterparty": "Banco Daycoval S.A.",
+   "measure": "term_days",
+   "amounts": [
+    "545"
+   ],
+   "unit": null,
+   "unit_as_written": null,
+   "recorded": "not_stated"
+  },
+  {
+   "page": 26,
+   "quote": "Plano & Plano Construções e Participações Ltda. -\nAquisição da Plano Cambara pela Companhia 3.353 2.704 3.353 2.704",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Aquisição da Plano Cambara pela Companhia",
+   "counterparty": "Plano & Plano Construções e Participações Ltda.",
+   "measure": "balance",
+   "amounts": [
+    "3.353"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 26,
+   "quote": "Plano & Plano Construções e Participações Ltda. -\nAquisição da Plano Laranjeira pela Companhia 2.769 2.422 2.769 2.422",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Aquisição da Plano Laranjeira pela Companhia",
+   "counterparty": "Plano & Plano Construções e Participações Ltda.",
+   "measure": "balance",
+   "amounts": [
+    "2.769"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 26,
+   "quote": "Plano Eucalipto - Aquisição da AK 19 (Nota Explicativa n o 10) - - 11.792 8.553",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Aquisição da AK 19",
+   "counterparty": "Plano Eucalipto",
+   "measure": "balance",
+   "amounts": [
+    "11.792"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 59,
+   "quote": "montante a pagar de R$ 66.096, sendo R$ 33.285 pela aquisição de 74% da AK19 e R$ 32.811 pela aquisição da \nAK14",
+   "source": "footnote",
+   "kind": "acquisition_payable",
+   "name_as_written": "aquisição de 74% da AK19",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "66.096"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 25,
+   "quote": "Mundo Apto Empreendimentos e Participações Ltda. 3.107 3.107",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Conta corrente com demais sócios nos\nempreendimentos controlados pela Companhia",
+   "counterparty": "Mundo Apto Empreendimentos e Participações Ltda.",
+   "measure": "balance",
+   "amounts": [
+    "3.107"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 63,
+   "quote": "Total não circulante - 3.842 4.321",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Outros débitos com terceiros e SCPs",
+   "counterparty": "Sócio participante",
+   "measure": "balance",
+   "amounts": [
+    "3.842"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 46,
+   "quote": "2026 3.926 4.327 3.749 4.206",
+   "period_label": "2026",
+   "period_basis": "calendar",
+   "first_year": "2026",
+   "starts_after_first_year": false,
+   "last_year": "2026",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "4.327"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 46,
+   "quote": "2027 3.477 3.519 3.300 3.361",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "3.519"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 46,
+   "quote": "Acima de 2027 19.124 19.123 18.153 18.153",
+   "period_label": "Acima de 2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": true,
+   "last_year": null,
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "19.123"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 78,
+   "quote": "Arrendamentos a pagar 2.616 18.304 20.920 2.984 18.344 21.328",
+   "period_label": "Até 01 ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "2.984"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 78,
+   "quote": "Arrendamentos a pagar 2.616 18.304 20.920 2.984 18.344 21.328",
+   "period_label": "Acima de 01 ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "18.344"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ ]
+}
