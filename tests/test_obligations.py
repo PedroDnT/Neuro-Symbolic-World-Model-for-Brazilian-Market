@@ -387,6 +387,18 @@ def test_an_alarm_moves_an_agreed_fact_to_review():
     assert rows[1]["reason"] == "the periods do not add up to a lease balance" and rows[1]["value"] == "60"
 
 
+def test_a_schedule_with_a_past_year_waits_for_a_review():
+    from src.obligations.facts import alarms
+
+    def row(status, value, page, reason=""):
+        return {"status": status, "reason": reason, "kind": "lease_maturity", "measure": "undiscounted",
+                "period": "calendar 2026 2026", "value": value, "page": page}
+
+    rows = [row("refused", "", 59, "period_before_reference: 2025 is not after 2025-12-31"), row("agreed", "90", 59), row("agreed", "110", 29)]
+    alarms(rows, Decimal(1000))
+    assert [one["status"] for one in rows] == ["refused", "to_review", "agreed"]
+
+
 def test_the_3rd_reading_scores_accepted_and_right_claims():
     from src.obligations.third import claim_key, rates
 
