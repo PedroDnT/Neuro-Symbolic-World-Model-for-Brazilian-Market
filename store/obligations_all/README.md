@@ -378,3 +378,30 @@ same time. The alarm compares them, in years or in months, and moves the periods
 - Solar Bebidas stays: its 2 amounts differ by 1 (R$ thousand), a rounding.
 - The 199 companies now have 1,222 `agreed`, 813 `to_review` and 305 `refused`. 6 of the 7 facts that the controls of ranks 151 to 210 counted as wrong now wait for a review. The insurance of Vital stays `agreed`.
 - The results of the controls above are those before this change. The alarm was written after seeing these errors, so only a control on new companies can prove it.
+
+## Ranks 211 to 240 (files of 2026-12-30)
+
+27 of 30 have a public file with a text layer in the notes; [`filings.csv`](filings.csv) holds them after the first 199. The statements are those of 31/12/2025, and of 30/06/2025 for Pettenati.
+**Melnick**, **Tecnogera** and **Conservas Oderich** are missing: their sites refuse the download, and no other public copy was found.
+
+Doubts:
+
+- **Pettenati**: the notes print "(Em milhares de Reais)", but the amounts are in whole reais, as the balance sheet says. An amount read with the printed unit is 1,000 times too large, and counts as wrong.
+- **Lojas Renner**: the notes never print the unit of the amounts.
+- **Grupo Toky**: the file is version 2. **Construtora Metrocasa**, **Grupo Multilaser** and **SYN** filed more than once, and their files print no version number.
+- Some files come from public republishers. The CVM server was not used.
+
+The rule of the control is the one written for ranks 61 to 90: a wrong period counts as wrong, the facts are those after all the alarms, and 95 % must be right. When 2 schedules of a filing do not agree,
+a fact that does not fit the lease balance counts as wrong, as for ranks 181 to 210. This control is the first one after the alarm for 2 schedules.
+The control of these 27, drawn before the reading with the seed 20270103:
+
+- LOJAS QUERO QUERO S.A. (id 155058)
+- PACAEMBU CONSTRUTORA S.A. (id 155165)
+- UNIFIQUE TELECOMUNICAÇÕES S.A. (id 155459)
+- GRUPO MULTILASER S.A. (id 155705)
+- OUROFINO S.A. (id 155090)
+- EZ INC INCORPORAÇÕES S.A. (id 155315)
+- WLM PART. E COMÉRCIO DE MÁQUINAS E VEÍCULOS S.A. (id 155797)
+- PET CENTER COMÉRCIO E PARTICIPAÇÕES S.A. (id 155745)
+- LOJAS RENNER S.A. (id 155117)
+- URBA DESENVOLVIMENTO URBANO S.A. (id 155186)
