@@ -23,6 +23,45 @@ from src.obligations.schemas import Obligations
 ALWAYS_REVIEW = {"share_financing", "share_repurchase", "other"}  # the tests hold too few of these
 COLUMNS = ["id_doc", "company", "status", "reason", "models", "kind", "measure", "period", "value", "page", "quote"]
 
+OPEN = 10**6  # the end, in months, of a period without an end
+
+
+def _months(period: str, reference: date) -> tuple[int, int] | None:
+    """The period as months after the reference date, or None for years after a date that does not end a year."""
+    basis, start, end = period.split()
+    if basis == "relative":
+        return int(start), OPEN if end == "None" else int(end)
+    if reference.month != 12:
+        return None
+    return max(0, (int(start) - 1 - reference.year) * 12), OPEN if end == "None" else (int(end) - reference.year) * 12
+
+
+def _sums(schedule: list[tuple[int, int, dict]], start: int, end: int) -> list[Decimal]:
+    """The amounts that the schedule gives from start to end: 1 for each chain of its periods that fills it with no hole."""
+    if start == end:
+        return [Decimal(0)]
+    return [Decimal(row["value"]) + rest for first, last, row in schedule if first == start and last <= end
+            for rest in _sums(schedule, last, end)]
+
+
+def _disagree(one: list[tuple[int, int, dict]], other: list[tuple[int, int, dict]]) -> int | None:
+    """The first month from which 2 schedules of the same lease differ by more than 2 %, or None."""
+    common = sorted({m for a, b, _ in one for m in (a, b)} & {m for a, b, _ in other for m in (a, b)})
+    for i, start in enumerate(common):
+        for end in common[i + 1:]:
+            here, there = _sums(one, start, end), _sums(other, start, end)
+            if here and there:
+                if all(abs(a - b) * 50 > max(a, b) for a in here for b in there):
+                    return start
+                break  # the shortest stretch that both fill agrees: go on from the next one
+    # A whole schedule that ends, while the other has an amount after its end: the label of its last period is wrong.
+    # A lone current part is no schedule.
+    for short, long in ((one, other), (other, one)):
+        end = max(b for _, b, _ in short)
+        if 12 < end < OPEN and _sums(short, 0, end) and any(a >= end and Decimal(row["value"]) for a, _, row in long):
+            return max(a for a, b, _ in short if b == end)
+    return None
+
 
 def alarms(rows: list[dict], debt: Decimal, reference: date) -> None:
     """Move the agreed rows that an alarm names to to_review. rows: the facts of 1 filing. reference: its date."""
@@ -70,6 +109,30 @@ def alarms(rows: list[dict], debt: Decimal, reference: date) -> None:
         if schedule and not adds_up(schedule):
             for row in schedule:
                 move(row, "the periods do not add up to a lease balance")
+    # 2 schedules of 1 filing that do not agree: nothing here says which is right, so both wait from the first difference on.
+    tables, disputed = defaultdict(list), []
+    for row in money:
+        if row["kind"] == "lease_maturity" and row["status"] == "agreed" and (months := _months(row["period"], reference)):
+            tables[row["measure"], row.get("page"), row["period"].split()[0]].append((*months, row))
+    for schedule in tables.values():  # or 1 schedule with 2 amounts for 1 period
+        twice = [start for i, (start, end, row) in enumerate(schedule) for first, last, other in schedule[i + 1:]
+                 if (start, end) == (first, last) and abs(Decimal(row["value"]) - Decimal(other["value"])) * 50 > Decimal(row["value"])]
+        disputed += [row for _, end, row in schedule if twice and end > min(twice)]
+    names = list(tables)
+    for i, name in enumerate(names):
+        for second in names[i + 1:]:
+            if name[0] != second[0]:
+                continue
+            if name[0] == "carrying":  # each adds up to its own balance: they are 2 different leases
+                own = [{b for b in balances if abs(sum(Decimal(row["value"]) for *_, row in tables[key]) - b) * 50 <= b}
+                       for key in (name, second)]
+                if own[0] and own[1] and not own[0] & own[1]:
+                    continue
+            start = _disagree(tables[name], tables[second])
+            if start is not None:
+                disputed += [row for key in (name, second) for _, end, row in tables[key] if end > start]
+    for row in disputed:
+        move(row, "2 schedules of this filing do not agree")
     # A period that starts after a hole in its schedule: the filing often prints the label of the last period badly.
     # It comes last, so that the sum above still sees the whole schedule.
     schedules = defaultdict(list)

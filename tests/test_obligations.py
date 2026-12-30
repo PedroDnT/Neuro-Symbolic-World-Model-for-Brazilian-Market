@@ -413,9 +413,44 @@ def test_a_period_after_a_hole_in_its_schedule_waits_for_a_review():
     other = [row("relative 12 24", "31", 16), row("relative 24 None", "32", 16), row("relative 36 None", "32", 16)]
     alarms(other, Decimal(1000), date(2025, 12, 31))
     assert [one["status"] for one in other] == ["agreed", "agreed", "to_review"]
-    alarms(hole + whole + fiscal, Decimal(1000), date(2025, 12, 31))
+    for schedule in (hole, whole, fiscal):
+        alarms(schedule, Decimal(1000), date(2025, 12, 31))
     assert [one["status"] for one in hole + whole + fiscal] == ["agreed", "agreed", "to_review"] + ["agreed"] * 6
     assert hole[2]["value"] == "32"
+
+
+def test_2_schedules_that_do_not_agree_wait_for_a_review():
+    from src.obligations.facts import alarms
+
+    def statuses(*pages, reference=date(2025, 12, 31), measure="undiscounted", balances=()):
+        def row(kind, measure, period, value, page):
+            return {"status": "agreed", "reason": "", "kind": kind, "measure": measure, "period": period, "value": str(value), "page": page}
+
+        rows = [row("lease_maturity", measure, period, value, page) for page, periods in enumerate(pages) for period, value in periods]
+        alarms(rows + [row("lease", "balance", "", value, 9) for value in balances], Decimal(10 ** 9), reference)
+        assert all(one["reason"] == "2 schedules of this filing do not agree" for one in rows if one["status"] == "to_review")
+        return [one["status"] == "to_review" for one in rows]
+
+    # Turbi, pages 14 and 22; then 2 schedules that agree but divide the time in 2 ways (Ultrapar, pages 33 and 72)
+    assert statuses([("calendar 2026 2026", 5230), ("calendar 2027 2027", 5230)], [("calendar 2026 2026", 5916), ("calendar 2027 2027", 5916)]) == [True] * 4
+    parts = [("relative 0 12", 483696), ("relative 12 24", 339415), ("relative 24 36", 265036)]
+    assert statuses(parts, [("relative 12 36", 604451)]) == [False] * 4
+    # Vamos, pages 31 and 47: the periods before the first difference stay, those after it wait
+    months = [("relative 0 12", 20684), ("relative 12 24", 27012), ("relative 24 96", 43857)]
+    years = [("calendar 2026 2026", 20684), ("calendar 2027 2027", 16764), ("calendar 2028 2028", 10248), ("calendar 2029 None", 43858)]
+    assert statuses(months, years) == [False, True, True] + [False, True, True, True]
+    # a year of a company that does not end its year in December is not the same as 12 months
+    assert statuses(months, years, reference=date(2025, 6, 30)) == [False] * 7
+    # Zamp, pages 42 and 21: the last period says 5 years, but the other schedule has an amount after them
+    short = [("relative 0 3", 77236), ("relative 3 12", 231709), ("relative 12 60", 942857)]
+    late = [("relative 0 12", 308945), ("relative 12 36", 567343), ("relative 36 60", 186472), ("relative 60 None", 189042)]
+    assert statuses(short, late) == [False, False, True] + [False, True, True, True]
+    assert statuses(short, [late[0], ("relative 60 120", 189042)])[:4] == [False, False, True, False]
+    # a lone current part and the later years are 1 schedule; 2 leases with their own balances are 2 (JSL, pages 55 and 57)
+    assert statuses([("relative 0 12", 98516)], [("calendar 2027 None", 355309)]) == [False] * 2
+    assert statuses([("calendar 2026 None", 21275)], [("calendar 2026 None", 807427)], measure="carrying", balances=(21275, 807427)) == [False] * 2
+    # Fleury, page 34: 1 schedule gives 2 amounts for 2026
+    assert statuses([("calendar 2026 2026", 318732), ("calendar 2026 2026", 428740), ("calendar 2027 2027", 169845)]) == [True] * 3
 
 
 def test_the_current_part_and_the_later_years_are_1_schedule():

@@ -368,3 +368,13 @@ The wrong facts stay `agreed` in `facts.csv`.
 - Both readers give 70 facts of the 10 companies: 50 are `agreed`, 19 are `to_review` and 1 is absent. Inepar has 22 facts in `to_review`, most of them balances with related parties.
 - São Carlos, Romi, Moura Dubeux and Ser Educacional have no `agreed` fact. For Ser Educacional most tables are images. For Romi neither model found a fact.
 - The readers are AI agents, and the person who compared the pages is one too.
+
+**The alarm for 2 schedules that do not agree, added after this control.** Some filings print the lease schedule twice, for example in the lease note and in the liquidity table, with other amounts for the
+same time. The alarm compares them, in years or in months, and moves the periods of both to `to_review` from the first difference on. It does not choose between them.
+
+- It moves 86 facts of 14 companies: Turbi 10, Origem 9, Copel 8, CM Hospitalar 8, Copel Geração 7, PBG 7, PRIO 6, PRIO Forte 6, Brava 6, Vamos 5, Elfa 5, JSL 4, Fleury 4 and Zamp 1.
+  The pages of these companies do print amounts that do not agree. No other status changed, and no value changed.
+- Some of the 86 facts are right, because 1 of the 2 schedules often is. They wait too, because nothing in the 2 tables says which.
+- Solar Bebidas stays: its 2 amounts differ by 1 (R$ thousand), a rounding.
+- The 199 companies now have 1,222 `agreed`, 813 `to_review` and 305 `refused`. 6 of the 7 facts that the controls of ranks 151 to 210 counted as wrong now wait for a review. The insurance of Vital stays `agreed`.
+- The results of the controls above are those before this change. The alarm was written after seeing these errors, so only a control on new companies can prove it.
