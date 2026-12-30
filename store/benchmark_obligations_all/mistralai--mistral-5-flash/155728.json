@@ -1,0 +1,156 @@
+{
+ "id_doc": 155728,
+ "company": "TECNISA S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "ee7be28c9610cc5495f8dd02de203af49d2f6655d368e435992542b42bde143a",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-30T19:59:53+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 25,
+      "quote": "Demais SPEs (i) 3.597 3.122 276 276\n128.003 205.943 (ii) 18.831 (ii) 22.499",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Passivo circulante",
+      "counterparty": "terceiros que participam nas SPEs",
+      "measure": "balance",
+      "amounts": [
+       "18.831"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 26,
+      "quote": "O preço de venda foi de R$6.500, sendo pago à vista em moeda corrente, gerando um ganho líquido pela venda de participação no valor de R$4.109.",
+      "source": "text",
+      "kind": "share_financing",
+      "name_as_written": "venda de participação",
+      "counterparty": "Srs. Joseph Meyer Nigri (“Joseph”)",
+      "measure": "period_total",
+      "amounts": [
+       "6.500"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 28,
+      "quote": "Ferraz Bueno Administração e Part. 222 222\n(i)222 (i)3.802",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Parceiros em Negócios",
+      "counterparty": "Ferraz Bueno Administração e Part.",
+      "measure": "balance",
+      "amounts": [
+       "222"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 61,
+      "quote": "Em 31 de dezembro de 2025, a Companhia prestou fiança bancária para o parceiro CP Residencial Empreendimentos Ltda, para obtenção do SFH do empreendimento Zait.",
+      "source": "text",
+      "kind": "third_party_guarantee",
+      "name_as_written": "fiança bancária",
+      "counterparty": "CP Residencial Empreendimentos Ltda",
+      "measure": "balance",
+      "amounts": [],
+      "unit": null,
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     },
+     {
+      "page": 63,
+      "quote": "Em janeiro de 2026, a Companhia exerceu uma opção de compra de participação societária de 50% do Sr. Joseph Meyer Nigri, vice-presidente do Conselho de Administração da Companhia, na empresa SILAY INVESTIMENTOS IMOBILIÁRIOS LTDA (“SILAY”) por R$ 7,4 milhões",
+      "source": "text",
+      "kind": "share_financing",
+      "name_as_written": "opção de compra de participação societária",
+      "counterparty": "Sr. Joseph Meyer Nigri",
+      "measure": "balance",
+      "amounts": [
+       "7,4"
+      ],
+      "unit": "million",
+      "unit_as_written": "milhões",
+      "recorded": "not_stated"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.0070868358",
+   "cost_basis": "reported",
+   "input_tokens": 45665,
+   "output_tokens": 13844
+  }
+ ]
+}

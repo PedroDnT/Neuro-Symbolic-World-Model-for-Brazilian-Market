@@ -1,0 +1,235 @@
+{
+ "id_doc": 158838,
+ "company": "GRUPO TOKY S.A. - EM RECUPERAÇÃO JUDICIAL",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "adbceb89db972a7d80b86e1e9cf993be23dd6ac8681f851b9d8371724fbcd9e8",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-30T19:59:27+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 42,
+      "quote": "Saldo em 31 de dezembro de 2025 300.063 1.779 4.878 306.720",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "306.720"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 32,
+      "quote": "Risco sacado 39.895 6.640",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Risco sacado",
+      "counterparty": "instituições financeiras (bancos e fundos)",
+      "measure": "balance",
+      "amounts": [
+       "39.895"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 33,
+      "quote": "Antecipação de recebíveis 25.840",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "Antecipação de recebíveis",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "25.840"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 43,
+      "quote": "Provisão para parcela sob condição suspensiva (i) 72.862 60.125",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Provisão para parcela sob condição suspensiva",
+      "counterparty": "ex-controladores do Grupo",
+      "measure": "balance",
+      "amounts": [
+       "72.862"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 43,
+      "quote": "Empréstimo com acionistas (ii) 5.179 191.700",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Empréstimo com acionistas",
+      "counterparty": "acionistas majoritários",
+      "measure": "balance",
+      "amounts": [
+       "5.179"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 50,
+      "quote": "Passivos de arrendamentos 21 306.720 306.720 7.172 21.899 65.080 212.569",
+      "period_label": "Menos de 1 mês",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 1,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "7.172"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 50,
+      "quote": "Passivos de arrendamentos 21 306.720 306.720 7.172 21.899 65.080 212.569",
+      "period_label": "1 –3 meses",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 1,
+      "to_months": 3,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "21.899"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 50,
+      "quote": "Passivos de arrendamentos 21 306.720 306.720 7.172 21.899 65.080 212.569",
+      "period_label": "4 -12 meses",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 3,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "65.080"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 50,
+      "quote": "Passivos de arrendamentos 21 306.720 306.720 7.172 21.899 65.080 212.569",
+      "period_label": "Maior que 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "212.569"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00485284932",
+   "cost_basis": "reported",
+   "input_tokens": 55669,
+   "output_tokens": 3665
+  }
+ ]
+}

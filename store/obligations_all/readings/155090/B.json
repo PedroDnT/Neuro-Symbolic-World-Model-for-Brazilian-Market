@@ -1,0 +1,156 @@
+{
+ "reader": "B",
+ "id_doc": 155090,
+ "notes": [
+  "Page 39: the lease line prints 14.005 and 15.778 for the consolidated; 14.005 is 2025, because 97.332 + 489.583 + 2.153 + 14.005 + 44.851 is the printed total 647.924.",
+  "Page 26: the risco sacado of 1.379 is a line of the loan table, so recorded is loan_note; its name and its amount stand on 2 lines.",
+  "Page 26: the bank guarantees of R$482.988 secure the FINEP loans of a subsidiary; they are given by a sentence with their own amount, so they are an item.",
+  "Page 26: working capital loans are secured by the parent and/or the controlling shareholders; this is a guarantee received or inside the group, no item.",
+  "Page 35 says that the company has no debt convertible into common shares; this is about earnings per share and not about every form of share_financing, so the answer stays not_found.",
+  "Page 44: the text puts 6.997 of the lease line in 1 to 2 years, because 83.980 + 6.997 + 35.805 is the printed total 126.782.",
+  "Page 36: 'Outros passivos' of 50 and 31 with related parties are refunds of shared expenses (page 37), no financing."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 39,
+   "quote": "Arrendamentos 7.947 115 14.005 15.778",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "14.005"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 26,
+   "quote": "Risco sacado (ii) Taxa média de 18,92% ao ano\n(2024 - 15,21% ao ano) 1.379 3.296",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Risco sacado",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.379"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "loan_note"
+  },
+  {
+   "page": 26,
+   "quote": "garantidos por: (i) fianças bancárias, no montante de R$482.988",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "fianças bancárias",
+   "counterparty": "FINEP",
+   "measure": "balance",
+   "amounts": [
+    "482.988"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 44,
+   "quote": "Arrendamentos (i) 9.592 6.997",
+   "period_label": "Menos de 1 ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "9.592"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 44,
+   "quote": "Arrendamentos (i) 9.592 6.997",
+   "period_label": "Entre 1 e 2 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 24,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "6.997"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ ]
+}

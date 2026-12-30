@@ -1,0 +1,70 @@
+{
+ "reader": "A",
+ "id_doc": 155315,
+ "notes": [
+  "Page 15 says that the company has no financial instruments convertible into shares; this covers only convertibles, so share_financing stays not_found and not stated_none.",
+  "Page 4 names 'terrenos a pagar' among the liabilities; it is the purchase of land, so it is no item.",
+  "Page 20: the lease table is of the group as lessor (rents to receive); no lease liability is printed.",
+  "Page 17: 'Contas a pagar' of 225 has no explanation, so it is no item.",
+  "Page 19: the insurance is the ordinary insurance of works and assets, so it is no bank_guarantee.",
+  "Page 20: long-term supply commitments of R$ 188.210 are purchases not yet delivered and fit no kind."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [],
+ "lease_maturities": []
+}

@@ -1,0 +1,233 @@
+{
+ "reader": "B",
+ "id_doc": 155117,
+ "notes": [
+  "The undiscounted lease schedule is printed twice: by year on page 41 (used) and on page 13 as 149.477, 307.047, 301.094, 655.463, 986.234 and 1.165.659 under 'Menos de 3 meses' to 'Acima de 5 anos'.",
+  "Pages 13 and 41 disagree on the last period: 1.165.659 is 'Acima de 5 anos' on page 13 and 'Após 2029' (more than 4 years) on page 41; page 13 has 986.234 for 2 to 5 years, equal to 2028 plus 2029.",
+  "Page 39: the lease liability is split only in current (740.237) and non-current (1.765.254); 'Circulante' is not given as a period, because the schedule of page 41 covers all years.",
+  "Page 50: 'Convênio fornecedores' (2.349) is a pass-through of supplier agreements to BNDES with an equal asset on page 23, so the kind supplier_finance fits only in part.",
+  "Page 38: note 18, 'Financiamentos - operações serviços financeiros' (379.875, interbank and bank deposits of the credit company), is read as part of the notes on loans and financing and is left out; a reader that sees note 17 alone as the loan note would give it as other.",
+  "Page 13: 'Obrigações com administradoras de cartões' (2.602.231) is an operating balance of the card business without a text about financing, so it is left out.",
+  "Page 50: 'Aquisição de créditos de ICMS' (61.871) is a purchase of tax credits and not of a business, so it is left out.",
+  "Page 42: early payments to suppliers with the own cash of the company (333.955) are not supplier finance of a bank.",
+  "Page 56: the buyback programme is voluntary, so there is no share_repurchase item.",
+  "Page 15: a fund is tied to the guarantee of a contract; that is an own asset and not a guarantee of a bank.",
+  "Page 66 (insurance limits) and other pages have charts or tables without text, so a guarantee insurance could be hidden there.",
+  "Page 2: the unit is only given as 'saldos arredondados para o milhar mais próximo'."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 39,
+   "quote": "Total 2.212.323 2.302.377 2.505.491 2.631.411",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "arrendamentos a pagar",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "2.505.491"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "arredondados para o milhar mais próximo",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 42,
+   "quote": "Total 41.156 - 41.156 -",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Risco sacado",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "41.156"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "arredondados para o milhar mais próximo",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 50,
+   "quote": "Convênio fornecedores (vii) 2.349 13.735 2.349 13.735",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Convênio fornecedores",
+   "counterparty": "BNDES",
+   "measure": "balance",
+   "amounts": [
+    "2.349"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "arredondados para o milhar mais próximo",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 50,
+   "quote": "Obrigações com investimento (viii) - - 15.235 16.389",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Obrigações com investimento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "15.235"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "arredondados para o milhar mais próximo",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 41,
+   "quote": "Total 3.564.974 757.618 655.463 540.906 445.328 1.165.659",
+   "period_label": "2026",
+   "period_basis": "calendar",
+   "first_year": "2026",
+   "starts_after_first_year": false,
+   "last_year": "2026",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "757.618"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "arredondados para o milhar mais próximo"
+  },
+  {
+   "page": 41,
+   "quote": "Total 3.564.974 757.618 655.463 540.906 445.328 1.165.659",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "655.463"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "arredondados para o milhar mais próximo"
+  },
+  {
+   "page": 41,
+   "quote": "Total 3.564.974 757.618 655.463 540.906 445.328 1.165.659",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "540.906"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "arredondados para o milhar mais próximo"
+  },
+  {
+   "page": 41,
+   "quote": "Total 3.564.974 757.618 655.463 540.906 445.328 1.165.659",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "445.328"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "arredondados para o milhar mais próximo"
+  },
+  {
+   "page": 41,
+   "quote": "Total 3.564.974 757.618 655.463 540.906 445.328 1.165.659",
+   "period_label": "Após 2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": true,
+   "last_year": null,
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "1.165.659"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "arredondados para o milhar mais próximo"
+  }
+ ]
+}

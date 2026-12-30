@@ -1,0 +1,260 @@
+{
+ "reader": "B",
+ "id_doc": 155459,
+ "notes": [
+  "p103: the insurance table lists 'Fiança' 307, 'Licitação' 36.685 and 'Garantia Judicial Trabalhista' 1.619; I read them as guarantees of insurers in favour of the group, but the page prints only these names and the insured amounts.",
+  "p95: the liquidity table says that its flows are not discounted, but its lease line adds up to the recorded liability (204.341) and repeats p54 in wider periods; I gave only the schedule of p54.",
+  "p75: the 111.636 also holds what is owed for customer portfolios (3SNET 1.851 and SerraNet 2.041, p79); the page prints 1 total, so I gave 1 item.",
+  "p69: the loans have personal guarantees of directors ('avais de diretores'), which are not guarantees of a bank or an insurer; I left them out.",
+  "p105: the purchases of iSUPER (37.922) and of the radio frequency (20.000) were signed in 2026, after the reference date; I left them out."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 53,
+   "quote": "Saldo em 31 de dezembro de 2025 30.963 62.539 110.839 204.341",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivos de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "204.341"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 75,
+   "quote": "Participações societárias a pagar 110.562 188.671 111.636 188.671",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Participações societárias a pagar",
+   "counterparty": "sócios e/ou acionistas alienantes",
+   "measure": "balance",
+   "amounts": [
+    "111.636"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 103,
+   "quote": "Fiança 307 01/12/2021 à 11/08/2027",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Fiança",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "307"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 103,
+   "quote": "Licitação 36.685 04/03/2023 à 13/08/2029",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Licitação",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "36.685"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 103,
+   "quote": "Garantia Judicial Trabalhista 1.619 19/07/2024 à 19/07/2027",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Garantia Judicial Trabalhista",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.619"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 54,
+   "quote": "Vencimento em 1 ano 10.420 23.896 12.497 46.813",
+   "period_label": "Vencimento em 1 ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "46.813"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 54,
+   "quote": "Vencimento entre 1 e 2 Anos 8.146 23.277 12.295 43.718",
+   "period_label": "Vencimento entre 1 e 2 Anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 24,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "43.718"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 54,
+   "quote": "Vencimento entre 2 e 3 Anos 4.058 15.366 11.905 31.329",
+   "period_label": "Vencimento entre 2 e 3 Anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 24,
+   "to_months": 36,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "31.329"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 54,
+   "quote": "Vencimento entre 3 e 4 anos 3.364 - 11.859 15.223",
+   "period_label": "Vencimento entre 3 e 4 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 36,
+   "to_months": 48,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "15.223"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 54,
+   "quote": "Vencimento entre 4 e 5 Anos 2.030 - 11.855 13.885",
+   "period_label": "Vencimento entre 4 e 5 Anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 48,
+   "to_months": 60,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "13.885"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 54,
+   "quote": "Vencimento superior a 5 anos 2.945 - 50.428 53.373",
+   "period_label": "Vencimento superior a 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "53.373"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  }
+ ]
+}

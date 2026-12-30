@@ -1,0 +1,179 @@
+{
+ "reader": "B",
+ "id_doc": 155705,
+ "notes": [
+  "Page 45: 'De 2 a 3 anos' follows 'Em até 1 ano', so it is read as 12 to 36 months, because a period starts where the one before it ends.",
+  "Page 45: the row 'Circulante' (15.416) is the same as 'Em até 1 ano' of the schedule and is not repeated.",
+  "Page 68: the liquidity table puts the whole recorded lease liability of 44.230 below 1 year, against the schedule of page 45; it is the carrying amount and no undiscounted flow, so it is left out.",
+  "Page 48: the FINEP loan is secured by bank guarantees without a printed amount, so the item has empty amounts.",
+  "Page 46: letters of credit of banks serve as guarantee or means of payment for some foreign suppliers, without an amount; they are a means of payment more than a bank guarantee, so they are no item.",
+  "Page 19: the credit policy lists the sale of receivables without recourse 'quando necessário'; no page says that receivables were sold or how much, so receivables_sold is not_found.",
+  "Page 57: the share buyback was a voluntary programme that ended on 13 November 2025, so it is no share_repurchase.",
+  "Pages 78 to 81: the convertible loans (mútuos) are receivables of the funds of the group, not debts.",
+  "Page 51: the instalments of 160.205 are taxes, so they are no item of kind other."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "stated_none",
+   "page": 46,
+   "quote": "A Companhia não mantém nenhum tipo de operações de riscos sacados ou similares, inclusive as que envolvem custos financeiros."
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 45,
+   "quote": "Saldo final líquido 40.768 12.077 44.230 29.286",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "44.230"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 48,
+   "quote": "A operação vinculada à FINEP conta com o suporte de fianças bancárias específicas.",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "fianças bancárias",
+   "counterparty": "FINEP",
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 45,
+   "quote": "Em até 1 ano 13.534 3.341 15.416 11.096",
+   "period_label": "Em até 1 ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "15.416"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 45,
+   "quote": "De 2 a 3 anos 15.851 4.206 17.431 7.067",
+   "period_label": "De 2 a 3 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 36,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "17.431"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 45,
+   "quote": "De 3 a 4 anos 10.720 2.289 10.720 3.362",
+   "period_label": "De 3 a 4 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 36,
+   "to_months": 48,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "10.720"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 45,
+   "quote": "De 4 a 5 Anos 663 2.241 663 7.761",
+   "period_label": "De 4 a 5 Anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 48,
+   "to_months": 60,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "663"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ ]
+}

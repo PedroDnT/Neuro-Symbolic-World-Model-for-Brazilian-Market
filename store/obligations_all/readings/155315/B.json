@@ -1,0 +1,68 @@
+{
+ "reader": "B",
+ "id_doc": 155315,
+ "notes": [
+  "Page 15 says that the company has no financial instruments convertible into shares; this is about earnings per share and not about every form of share_financing, so the answer stays not_found.",
+  "Page 20: the lease contracts are those of the group as lessor (rents receivable), so there is no lease liability and no maturity schedule.",
+  "Page 4 names 'terrenos a pagar' as a liability without an amount; the purchase of land is no item.",
+  "Page 20: the commitments of R$188.210 with suppliers of services and material are ordinary future purchases, no financing."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [],
+ "lease_maturities": []
+}

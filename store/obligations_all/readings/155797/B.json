@@ -1,0 +1,117 @@
+{
+ "reader": "B",
+ "id_doc": 155797,
+ "notes": [
+  "Page 28: the 8.500 for the last 25% of CHP Brasil 'será concluído durante o ano de 2026'; only 35% is held and in the goodwill, so this can be a price of a step not yet completed and not a debt.",
+  "Page 41: the line 'Outros' (10.252) is explained as 'principalmente, a cotas de consórcio e contratos de seguros a pagar', so it mixes consortium quotas with insurance payable and no split is printed.",
+  "Page 41: 'Veículos em consignação' (43.754) is left out, because no text says that somebody finances it.",
+  "Page 41: 'Créditos de clientes' (52.060) are advances of customers without interest, so they are left out.",
+  "Page 60: 'Garantia judicial' (61.300) is a line of the insurance table; its total 305.322 is mostly ordinary insurance and is not used.",
+  "Page 54: only an expense 'Aluguéis e arrendamentos' is printed; no lease liability is in the pages.",
+  "Page 22: the liability with the associate Plenogás is a dash in 2025 and only open in 2024, so there is no item."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 28,
+   "quote": "o restante do processo no valor de R$ 8.500, equivalente a 25% de participação",
+   "source": "text",
+   "kind": "acquisition_payable",
+   "name_as_written": "restante do processo",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "8.500"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "not_stated"
+  },
+  {
+   "page": 60,
+   "quote": "Garantia judicial Débitos de execução fiscal, ações cautelares, mandado de \nsegurança, ações ordinários e etc.\n R$ 61.300",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Garantia judicial",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "61.300"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 41,
+   "quote": "Outros 8.219 8.222 10.252 8.444",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Outros",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "10.252"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": []
+}

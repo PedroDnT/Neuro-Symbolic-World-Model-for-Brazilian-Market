@@ -1,0 +1,128 @@
+{
+ "id_doc": 155472,
+ "company": "RNI NEGÓCIOS IMOBILIÁRIOS S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "832a17bacd44dee4cc9e9f4bdfc045fb23dea22058f03342a9504ed1aea1149c",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-30T20:01:43+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "stated_none",
+      "page": 55,
+      "quote": "A Companhia e suas controladas fornecem garantias financeiras apenas para obrigações próprias e de suas controladas."
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 25,
+      "quote": "Saldo no final 98.153 61.393",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "Cessão de recebíveis",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "98.153"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 25,
+      "quote": "No exercício findo em 31 de dezembro de 2025, a Companhia ampliou significativamente o volume de cessões, totalizando R$ 98.153, frente a R$ 61.393 no exercício anterior.",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "volume de cessões",
+      "counterparty": null,
+      "measure": "period_total",
+      "amounts": [
+       "98.153"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 41,
+      "quote": "Créditos (débitos) com partes relacionadas (a) 14.386 1.587 1.345 9.590 2.629 443",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Créditos (débitos) com partes relacionadas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.587"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.0059830056",
+   "cost_basis": "reported",
+   "input_tokens": 49100,
+   "output_tokens": 7996
+  }
+ ]
+}

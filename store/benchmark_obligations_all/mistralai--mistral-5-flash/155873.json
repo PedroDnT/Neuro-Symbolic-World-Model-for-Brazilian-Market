@@ -1,0 +1,659 @@
+{
+ "id_doc": 155873,
+ "company": "YOU INC INCORPORADORA E PARTICIPAÇÕES S.A",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "9417a6469a4d3f5b4093c5bd3204f7187efd99447a8f0995251c7d742989f300",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-30T19:59:54+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "other",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 37,
+      "quote": "Saldo em 30 de dezembro de 2025 359 919",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamentos a pagar",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "919"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "Toledo Ferrari Construtora e Incorporadora Ltda. (b) 150 767",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Toledo Ferrari Construtora e Incorporadora Ltda.",
+      "counterparty": "Toledo Ferrari Construtora e Incorporadora Ltda.",
+      "measure": "balance",
+      "amounts": [
+       "150"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "Rocontec Construções e Incorporações Ltda. (b) 18 40",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Rocontec Construções e Incorporações Ltda.",
+      "counterparty": "Rocontec Construções e Incorporações Ltda.",
+      "measure": "balance",
+      "amounts": [
+       "18"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "Tiberio Participações Ltda. (b) 27 314",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Tiberio Participações Ltda.",
+      "counterparty": "Tiberio Participações Ltda.",
+      "measure": "balance",
+      "amounts": [
+       "27"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "Concord Inc Imob Ltda. (b) 243 249",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Concord Inc Imob Ltda.",
+      "counterparty": "Concord Inc Imob Ltda.",
+      "measure": "balance",
+      "amounts": [
+       "243"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "MF7 Construtora e Incorporadora Ltda. (b) 1.274 1.130",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "MF7 Construtora e Incorporadora Ltda.",
+      "counterparty": "MF7 Construtora e Incorporadora Ltda.",
+      "measure": "balance",
+      "amounts": [
+       "1.274"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "Camargo Corrêa Desenvolvimento Imobiliário S.A (b) 180 180",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Camargo Corrêa Desenvolvimento Imobiliário S.A",
+      "counterparty": "Camargo Corrêa Desenvolvimento Imobiliário S.A",
+      "measure": "balance",
+      "amounts": [
+       "180"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "I.B.J.S.P.E. Empreendimentos e Participações S/A (b) 5 5",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "I.B.J.S.P.E. Empreendimentos e Participações S/A",
+      "counterparty": "I.B.J.S.P.E. Empreendimentos e Participações S/A",
+      "measure": "balance",
+      "amounts": [
+       "5"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "VR I Participações S.A. (b) 8 8",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "VR I Participações S.A.",
+      "counterparty": "VR I Participações S.A.",
+      "measure": "balance",
+      "amounts": [
+       "8"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "Kallas Arkhes Inc e Construções Ltda. (b) 1.852 12.493",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Kallas Arkhes Inc e Construções Ltda.",
+      "counterparty": "Kallas Arkhes Inc e Construções Ltda.",
+      "measure": "balance",
+      "amounts": [
+       "1.852"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "Abrão Muszkat (b) 4.230 -",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Abrão Muszkat",
+      "counterparty": "Abrão Muszkat",
+      "measure": "balance",
+      "amounts": [
+       "4.230"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "Dany Muszkat (b) 620 -",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Dany Muszkat",
+      "counterparty": "Dany Muszkat",
+      "measure": "balance",
+      "amounts": [
+       "620"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "CV Real Estate Empreendimentos e Participações (b) 6 900",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "CV Real Estate Empreendimentos e Participações",
+      "counterparty": "CV Real Estate Empreendimentos e Participações",
+      "measure": "balance",
+      "amounts": [
+       "6"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "Tibério Construções e Incorp. S/A (b) 293 -",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Tibério Construções e Incorp. S/A",
+      "counterparty": "Tibério Construções e Incorp. S/A",
+      "measure": "balance",
+      "amounts": [
+       "293"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "RB Capital Realty IV (b) 32 -",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "RB Capital Realty IV",
+      "counterparty": "RB Capital Realty IV",
+      "measure": "balance",
+      "amounts": [
+       "32"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "RB Capital Residencial III Empreend. Imob. (b) 40 -",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "RB Capital Residencial III Empreend. Imob.",
+      "counterparty": "RB Capital Residencial III Empreend. Imob.",
+      "measure": "balance",
+      "amounts": [
+       "40"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "Tambaqui Participações SPE tda (b) 30 -",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Tambaqui Participações SPE tda",
+      "counterparty": "Tambaqui Participações SPE tda",
+      "measure": "balance",
+      "amounts": [
+       "30"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 37,
+      "quote": "Recompra de ações 3.447 9.552 3.447 9.552",
+      "source": "table",
+      "kind": "share_repurchase",
+      "name_as_written": "Recompra de ações",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "3.447"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "YOU - Oscar Freire III - SC (d) 348 353",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "YOU - Oscar Freire III - SC",
+      "counterparty": "YOU - Oscar Freire III - SC",
+      "measure": "balance",
+      "amounts": [
+       "348"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "Bariloche - VM (d) 2.957 3.055",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Bariloche - VM",
+      "counterparty": "Bariloche - VM",
+      "measure": "balance",
+      "amounts": [
+       "2.957"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "Bariloche - AGM (d) 2.549 2.612",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Bariloche - AGM",
+      "counterparty": "Bariloche - AGM",
+      "measure": "balance",
+      "amounts": [
+       "2.549"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "Bariloche - EC LLC (d) 3.159 3.942",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Bariloche - EC LLC",
+      "counterparty": "Bariloche - EC LLC",
+      "measure": "balance",
+      "amounts": [
+       "3.159"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "Macuco I SCP - MAE (d) 4.561 4.563",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Macuco I SCP - MAE",
+      "counterparty": "Macuco I SCP - MAE",
+      "measure": "balance",
+      "amounts": [
+       "4.561"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "Macuco II SCP - MAS (d) 3.739 3.740",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Macuco II SCP - MAS",
+      "counterparty": "Macuco II SCP - MAS",
+      "measure": "balance",
+      "amounts": [
+       "3.739"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "Macuco III SCP - WJA (d) 3.258 3.260",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Macuco III SCP - WJA",
+      "counterparty": "Macuco III SCP - WJA",
+      "measure": "balance",
+      "amounts": [
+       "3.258"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "Macuco IV SCP - APRSF (d) 3.258 3.260",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Macuco IV SCP - APRSF",
+      "counterparty": "Macuco IV SCP - APRSF",
+      "measure": "balance",
+      "amounts": [
+       "3.258"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "Arthur Prado I SCP - VS (d) 726 1.161",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Arthur Prado I SCP - VS",
+      "counterparty": "Arthur Prado I SCP - VS",
+      "measure": "balance",
+      "amounts": [
+       "726"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "Pinheiros I SCP - KP (d) 1.846 1.994",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Pinheiros I SCP - KP",
+      "counterparty": "Pinheiros I SCP - KP",
+      "measure": "balance",
+      "amounts": [
+       "1.846"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "Gilberto Sabino I SCP - KP (d) 1.145 1.252",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Gilberto Sabino I SCP - KP",
+      "counterparty": "Gilberto Sabino I SCP - KP",
+      "measure": "balance",
+      "amounts": [
+       "1.145"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 21,
+      "quote": "You - Silvânia I SCP - RMN (d) 4.991 5.014",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "You - Silvânia I SCP - RMN",
+      "counterparty": "You - Silvânia I SCP - RMN",
+      "measure": "balance",
+      "amounts": [
+       "4.991"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 37,
+      "quote": "Compromissos contratuais 201.258 204.359",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Compromissos contratuais",
+      "counterparty": "fundos de investimentos",
+      "measure": "balance",
+      "amounts": [
+       "201.258"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 37,
+      "quote": "Confissão de dívida (a) - - 52.541 -",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Confissão de dívida",
+      "counterparty": "SPE Azera Empreendimento Imobiliário Ltda., Chandon Empreendimento Imobiliário Ltda. e Stark Empreendimento Imobiliário Ltda",
+      "measure": "balance",
+      "amounts": [
+       "52.541"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 37,
+      "quote": "Circulante 359 766",
+      "period_label": "Circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "766"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.0058598694",
+   "cost_basis": "reported",
+   "input_tokens": 44085,
+   "output_tokens": 9233
+  },
+  {
+   "time": "2026-12-30T20:00:41+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00170726688",
+   "cost_basis": "reported",
+   "input_tokens": 44180,
+   "output_tokens": 5299
+  }
+ ]
+}

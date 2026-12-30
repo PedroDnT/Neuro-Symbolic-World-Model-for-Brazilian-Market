@@ -1,0 +1,111 @@
+{
+ "id_doc": 155728,
+ "company": "TECNISA S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "ee7be28c9610cc5495f8dd02de203af49d2f6655d368e435992542b42bde143a",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-30T19:59:11+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "stated_none",
+      "page": 61,
+      "quote": "A Companhia não prestou avais a parceiros de negócios em incorporações imobiliárias para operações de capital de giro em 31 de dezembro de 2025."
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 61,
+      "quote": "Em 31 de dezembro de 2025, a Companhia prestou fiança bancária para o parceiro CP Residencial Empreendimentos Ltda, para obtenção do SFH do empreendimento Zait.",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "fiança bancária",
+      "counterparty": "CP Residencial Empreendimentos Ltda",
+      "measure": "balance",
+      "amounts": [],
+      "unit": "not_stated",
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     },
+     {
+      "page": 28,
+      "quote": "Ferraz Bueno Administração e Part. 222 222",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Parceiros em Negócios:",
+      "counterparty": "Ferraz Bueno Administração e Part.",
+      "measure": "balance",
+      "amounts": [
+       "222"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.0042094206",
+   "cost_basis": "reported",
+   "input_tokens": 47037,
+   "output_tokens": 2741
+  }
+ ]
+}

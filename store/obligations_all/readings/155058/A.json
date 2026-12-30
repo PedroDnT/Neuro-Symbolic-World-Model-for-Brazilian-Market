@@ -1,0 +1,240 @@
+{
+ "reader": "A",
+ "id_doc": 155058,
+ "notes": [
+  "p22: the senior quotas of the consolidated FIDC Verdecard could be 'other' instead of receivables_sold; the total 1.002.720 is after 3.911 of structuring costs.",
+  "p20: the issue of 400.000 of senior quotas in May 2025 is given as period_total; the same page also names 100.000 of subordinated quotas that the Company itself paid in, which is no item.",
+  "p42: the balance is a contractual retention for obligations of the former founding shareholders, under the name 'aquisição de investimento'.",
+  "p46: 'Obrigações com ex-controladores (b) 43.994' is a tax credit to pass on to the former controlling founders; it is left out because the page shows neither a financing nor a purchase price.",
+  "p57: the liquidity table prints a 2nd undiscounted lease schedule in other periods, with total 728.851 against 743.927 on p61; the schedule of the lease note is given.",
+  "p54, p57: 'Obrigações com conveniadas' (522.078) are ordinary payables to the merchants of the card and are left out.",
+  "p55: overdue receivables are transferred definitively and without recourse, but the page prints no amount.",
+  "p45: advances received from commercial partners are deferred revenue without interest and are left out."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 61,
+   "quote": "Saldo em 31/12/2025 508.661 2.179 510.840",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "510.840"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 38,
+   "quote": "Fornecedores - convênio (b) 10.866 19.296",
+   "source": "table",
+   "kind": "supplier_finance",
+   "name_as_written": "Fornecedores - convênio",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "10.866"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 22,
+   "quote": "Total 1.002.720 944.352",
+   "source": "table",
+   "kind": "receivables_sold",
+   "name_as_written": "Cotas seniores FIDC Verdecard",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "1.002.720"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 20,
+   "quote": "Em 14 de maio de 2025, o FIDC Verdecard procedeu com a emissão da 13ª série de cotas\nseniores no montante de R$400.000",
+   "source": "text",
+   "kind": "receivables_sold",
+   "name_as_written": "cotas\nseniores",
+   "counterparty": null,
+   "measure": "period_total",
+   "amounts": [
+    "400.000"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 42,
+   "quote": "Saldo em 31 de dezembro de 2025 31",
+   "source": "table",
+   "kind": "acquisition_payable",
+   "name_as_written": "Contas a pagar por aquisição de investimento",
+   "counterparty": "antigos acionistas fundadores da Companhia",
+   "measure": "balance",
+   "amounts": [
+    "31"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 38,
+   "quote": "Inclui também financiamento direto por certos fornecedores no montante de R$42.743",
+   "source": "footnote",
+   "kind": "other",
+   "name_as_written": "financiamento direto por certos fornecedores",
+   "counterparty": "certos fornecedores",
+   "measure": "balance",
+   "amounts": [
+    "42.743"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 61,
+   "quote": "< 1 ano 128.896 1.284 130.180",
+   "period_label": "< 1 ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "130.180"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 61,
+   "quote": "1 a 5 anos 382.018 1.072 383.090",
+   "period_label": "1 a 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 60,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "383.090"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 61,
+   "quote": "5 a 10 anos 166.402 - 166.402",
+   "period_label": "5 a 10 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": 120,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "166.402"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 61,
+   "quote": "> 10 anos 64.255 - 64.255",
+   "period_label": "> 10 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 120,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "64.255"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  }
+ ]
+}

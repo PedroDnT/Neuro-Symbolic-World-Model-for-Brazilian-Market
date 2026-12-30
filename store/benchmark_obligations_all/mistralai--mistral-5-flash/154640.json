@@ -1,0 +1,113 @@
+{
+ "id_doc": 154640,
+ "company": "INC EMPREENDIMENTOS IMOBILIÁRIOS S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "e38e8a37efae86d37ff4fc5bfd926dce0df59e9cb7aa98b3b90bd36cfe8e30d6",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-30T20:04:02+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 29,
+      "quote": "Risco Sacado (i) 1.785 1.888 6.659 7.236",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Risco Sacado",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "6.659"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 31,
+      "quote": "Cessão da carteira de créditos 23.171 25.610",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "Cessão da carteira de créditos",
+      "counterparty": "Redasset Gestão de Recursos Ltda.",
+      "measure": "balance",
+      "amounts": [
+       "23.171"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00351697896",
+   "cost_basis": "reported",
+   "input_tokens": 36846,
+   "output_tokens": 1906
+  }
+ ]
+}

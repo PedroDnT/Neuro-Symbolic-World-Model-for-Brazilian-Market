@@ -405,3 +405,28 @@ The control of these 27, drawn before the reading with the seed 20270103:
 - PET CENTER COMÉRCIO E PARTICIPAÇÕES S.A. (id 155745)
 - LOJAS RENNER S.A. (id 155117)
 - URBA DESENVOLVIMENTO URBANO S.A. (id 155186)
+
+### The result of ranks 211 to 240
+
+The 2 models read the 27 filings for US$ 0.30: 54 of 54 readings finished. [`facts.csv`](facts.csv) has 126 more facts `agreed`, 124 `to_review` and 14 `refused`.
+The facts of the first 199 companies did not change. The 226 companies now have 1,348 `agreed`, 937 `to_review` and 319 `refused`.
+
+**59 of 61 `agreed` facts of the 10 companies are right (96.7 %). The rule of 95 % is met, by a small margin.** The 95 % interval is 89 % to 99 % (Wilson), so this control alone does not prove 95 %.
+Both readers give 56 of the 61. The lines of all 61 were compared with the pages.
+
+- **Lojas Quero-Quero, 2 lease periods of page 57: wrong.** The filing prints 2 undiscounted schedules for the same lease. The one of page 61 adds up to 743,927 and, less the interest of 233,087, gives the
+  liability of 510,840 (R$ thousand). The one of page 57 adds up to 728,851, and nothing explains the difference. By the rule written before the reading, the 2 facts of page 57 count as wrong.
+- **Lojas Renner, 3 lease periods of page 13: right.** Only reader A gives them. They add up to 757,618, the amount of 2026 in the schedule of page 41.
+- **WLM, 8,500 of page 28: counted as right, with a doubt.** It is what remains to be paid for a part of CHP Brasil. Both readers give it, but the page does not say that it is recorded as a debt.
+  If it counts as wrong, the result is 58 of 61 (95.1 %).
+- EZ Inc has no fact: the readers and the models agree that it has none of these obligations.
+- Both readers give 71 facts that the models also found: 56 are `agreed` and 15 are `to_review`.
+- The readers are AI agents, and the person who compared the pages is one too.
+
+**The alarm for 2 schedules worked once and missed once on new companies. It is not proven yet.**
+
+- It worked for Inbrands, which is not in the control: 9 facts wait. The schedule of page 24 gives the recorded liability of 105,719, and the one of page 7 adds up to 135,441 and does not.
+- It missed Lojas Quero-Quero. The first year differs by 1.8 %, under the limit of 2 %, and the other periods of the 2 tables do not end at the same date, so the alarm cannot compare them.
+- Grupo Multilaser prints a second schedule that puts the whole liability under 1 year (page 68). No model gave it, so the alarm had nothing to compare. The facts from page 45 agree with the liability.
+
+Pettenati, which prints the wrong unit, has no fact: neither model found an obligation, so the wrong unit had no effect. Celeo Redes has no fact either.
