@@ -1,0 +1,242 @@
+{
+ "id_doc": 154909,
+ "company": "FOZ DO RIO CLARO ENERGIA S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "5addd32290afa0cb537d0eaed4dd4471af97bd7b65f257a59282a059f0964c9b",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T23:55:07+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "stated_none",
+      "page": 22,
+      "quote": "Essa operação assim como os passivos de Contrato de Uso do Sistema de Transmissão- (“CUST”), Retenção contratual e compras de energia são realizadas sem envolvimento de operação de “forfait”."
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 41,
+      "quote": "Arrendamentos 7.429 (1.026) - 657 - 321 6.739 Movimento relativo às atividades de financiamento (Passivos",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamentos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "6.739"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 30,
+      "quote": "Opções de compra de ações outorgadas - WEG Equipamentos Elétricos S.A 8.445 8.060 8.445 8.060",
+      "source": "table",
+      "kind": "share_repurchase",
+      "name_as_written": "Opções de compra de ações outorgadas - WEG Equipamentos Elétricos S.A",
+      "counterparty": "WEG Equipamentos Elétricos S.A",
+      "measure": "balance",
+      "amounts": [
+       "8.445"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 25,
+      "quote": "Para contratação do Financiamento foi exigido contratação de Fiança Bancária em favor do Banco, no valor equivalente a liberação do recurso financiado.",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "Fiança Bancária",
+      "counterparty": "Banco",
+      "measure": "balance",
+      "amounts": [],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00328736232",
+   "cost_basis": "reported",
+   "input_tokens": 39214,
+   "output_tokens": 2438
+  },
+  {
+   "time": "2026-12-29T23:55:14+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "stated_none",
+      "page": 22,
+      "quote": "Essa operação assim como os passivos de Contrato de Uso do Sistema de Transmissão- (“CUST”), Retenção contratual e compras de energia são realizadas sem envolvimento de operação de “forfait”."
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 41,
+      "quote": "Arrendamentos 7.429 (1.026) - 657 - 321 6.739 Movimento relativo às atividades de financiamento (Passivos ",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamentos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "6.739"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 30,
+      "quote": "Opções de compra de ações outorgadas - WEG Equipamentos Elétricos S.A 8.445 8.060 8.445 8.060",
+      "source": "table",
+      "kind": "share_repurchase",
+      "name_as_written": "Opções de compra de ações outorgadas",
+      "counterparty": "WEG Equipamentos Elétricos S.A",
+      "measure": "balance",
+      "amounts": [
+       "8.445"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 31,
+      "quote": "08/11/18 Diretoria Foz e Ijui N/A Fiança Garantia do processo 0001487-22.2017.8.17.2730 - Carta nº 181578818 08/11/18 Indeterminado 935 935",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Fiança",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "935"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00137066688",
+   "cost_basis": "reported",
+   "input_tokens": 39436,
+   "output_tokens": 3676
+  }
+ ]
+}

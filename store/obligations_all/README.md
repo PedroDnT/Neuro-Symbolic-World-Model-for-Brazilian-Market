@@ -346,3 +346,25 @@ The control of these 29, drawn before the reading with the seed 20270102:
 - INEPAR S.A. INDUSTRIA E CONSTRUCOES EM RECUPERACAO JUDICIAL (id 156100)
 - TURBI COMPARTILHAMENTO DE VEÍCULOS S.A. (id 156232)
 - METALFRIO SOLUTIONS S.A. (id 155550)
+
+### The result of ranks 181 to 210
+
+The 2 models read the 29 filings for US$ 0.33: 58 of 58 readings finished. [`facts.csv`](facts.csv) has 154 more facts `agreed`, 86 `to_review` and 22 `refused`.
+The facts of the first 170 companies did not change. The 199 companies now have 1,308 `agreed`, 727 `to_review` and 305 `refused`.
+
+**50 of 56 `agreed` facts of the 10 companies are right (89.3 %). The rule of 95 % is not met.** Both readers give these 50, and the lines of all 56 were compared with the pages.
+The 95 % interval is 79 % to 95 % (Wilson). The errors are not independent: 5 of the 6 come from 1 table.
+
+- **Turbi, 5 lease periods of page 22.** The filing prints 2 undiscounted schedules for the same lease. The one of page 14 adds up to 15,451 and, less the present value adjustment of 2,028, gives the
+  liability of 13,423 (R$ thousand). The one of page 22 adds up to 17,479, and nothing explains the difference. The models copied both tables correctly, but the 2 amounts of a period cannot both be
+  right for the filing as a whole. So the 5 facts that do not agree with the liability count as wrong.
+- **Vital, 23,689 of page 57.** The page prints only "Seguro executor". It does not say that this insurance is a guarantee, and neither reader gave it. So the fact counts as not proven.
+- A softer rule, "the fact copies its line correctly", gives 55 of 56. The rule was written before the reading, so the stricter count stands.
+
+**This is the same cause as the wrong fact of ranks 151 to 180** (Zamp): 2 schedules of 1 filing do not agree, and no alarm compares them.
+In the whole `facts.csv`, 4 companies have 2 `agreed` amounts for the same measure and period: Turbi 5 periods, JSL 4, Fleury 1 and Solar Bebidas 1. JSL, Fleury and Solar Bebidas were not compared with the pages for this.
+The wrong facts stay `agreed` in `facts.csv`.
+
+- Both readers give 70 facts of the 10 companies: 50 are `agreed`, 19 are `to_review` and 1 is absent. Inepar has 22 facts in `to_review`, most of them balances with related parties.
+- São Carlos, Romi, Moura Dubeux and Ser Educacional have no `agreed` fact. For Ser Educacional most tables are images. For Romi neither model found a fact.
+- The readers are AI agents, and the person who compared the pages is one too.

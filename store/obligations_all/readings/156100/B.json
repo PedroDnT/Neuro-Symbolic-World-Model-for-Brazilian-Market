@@ -1,0 +1,304 @@
+{
+ "reader": "B",
+ "id_doc": 156100,
+ "notes": [
+  "p39: the printed totals 185.286 and 185.305 mix the 41.480 owed to the controlling owner with the debts to other related parties, so no total holds 1 kind only and each part is given.",
+  "p39: the line of MDC of 10/03/2023 prints 6.452 without its column; it is a liability, because the liabilities add up to 185.286 only with it.",
+  "p39: Inepar Innovida 5.890 is a liability in the consolidated table, but the page calls the company 'Controlada', so it is left out as a loan inside the group; the kind would be other.",
+  "p39: the 4.312 and 9.605 of MDC are called 'Cessão de direitos creditório', with a rate and a term, so I chose receivables_sold; the pages do not say who assigned the rights, and other is the alternative.",
+  "p37: the text prints R$ 94,3 milhões for MDC, but at 30 September 2025, so it is not used.",
+  "p49: 'Outras contas a pagar (c)' 28.110 holds 'principalmente' financial debts for the judicial recovery and for working capital, so a part of it can be something else.",
+  "p49: the debt of 2.450 with CVM is parcelled, but the pages do not show interest or a financing, so it is left out.",
+  "p16: 'Títulos a pagar' of 156.983 (current) and 14.960 (non-current) have no explaining note in the pages, so the name alone is no item.",
+  "p3: refused by the check: other, balance, 47,2 in million (R$ M), quote 'TOTAL - R$ 47,2', the balance due to the creditors of classes I (33,6) and IV (13,6) of the judicial recovery; reason: unit_conflict, the check reads the page as thousand.",
+  "p3: the columns of this table are not in order in the text, and the 47,2 can overlap balances of wages and suppliers in the balance sheet.",
+  "p51-52: the perpetual convertible debentures of 391.162 and the credits to convert of 364 are equity without a duty to pay cash, so I give no share_financing.",
+  "p2, p24 and p48: claims were assigned to FIDC Taranis, which the group consolidates, and the R$ 619,1 milhões is of its constitution and not of the period, so it is no item.",
+  "p11: the company says that the lease liability has no relevant effect and prints no amount, so lease is not_found and there is no schedule.",
+  "p44: the lawsuit of Fator Seguradora is about an insurance that was already paid, not an open guarantee."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 39,
+   "quote": "Controlador Conta corrente Indeterminado Não se aplica - 41.480 - 85.318",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Conta corrente",
+   "counterparty": "Inepar Admistração e Participações S.A.",
+   "measure": "balance",
+   "amounts": [
+    "41.480"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 39,
+   "quote": "Diques S.A. 21/06/2024 Ligada Empréstimo Indeterminado CDI + 1,3% am - 807 - 4.164",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Empréstimo",
+   "counterparty": "Cia Brasileira de Diques S.A.",
+   "measure": "balance",
+   "amounts": [
+    "807"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 39,
+   "quote": "Participações S.A 01/10/2014 224047 ligada Conta corrente Indeterminado Não se aplica 7.925 6.065 7.601 -",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Conta corrente",
+   "counterparty": "Delft Adm e Participações S.A",
+   "measure": "balance",
+   "amounts": [
+    "6.065"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 39,
+   "quote": "31/12/2022 CDI + 1,66.% - 15.210 - -",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Remessa de numerário",
+   "counterparty": "MDC Assessoria Empresarial S.A",
+   "measure": "balance",
+   "amounts": [
+    "15.210"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 39,
+   "quote": "30/06/2023 CDI + 1,78% 6.452 - -",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Remessa de numerário",
+   "counterparty": "MDC Assessoria Empresarial S.A",
+   "measure": "balance",
+   "amounts": [
+    "6.452"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 39,
+   "quote": "31/08/2023 CDI + 1,78% - 5.344 - -",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Remessa de numerário",
+   "counterparty": "MDC Assessoria Empresarial S.A",
+   "measure": "balance",
+   "amounts": [
+    "5.344"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 39,
+   "quote": "Empresarial S.A 29/12/2022 Ligada Operação de crédito Indeterminado IPCA+1,78% - 38.504 - -",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Operação de crédito",
+   "counterparty": "MDC Assessoria Empresarial S.A",
+   "measure": "balance",
+   "amounts": [
+    "38.504"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 39,
+   "quote": "Empresarial S.A 07/12/2022 Ligada Empréstimo 23/01/2023 CDI + 1,78% - 22.964 - -",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Empréstimo",
+   "counterparty": "MDC Assessoria Empresarial S.A",
+   "measure": "balance",
+   "amounts": [
+    "22.964"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 39,
+   "quote": "creditório 24/01/2020 CDI + 2,00% - 4.312 - -",
+   "source": "table",
+   "kind": "receivables_sold",
+   "name_as_written": "Cessão de direitos",
+   "counterparty": "MDC Assessoria Empresarial S.A",
+   "measure": "balance",
+   "amounts": [
+    "4.312"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 39,
+   "quote": "creditório 24/11/2020 CDI + 2,00% - 9.605 - -",
+   "source": "table",
+   "kind": "receivables_sold",
+   "name_as_written": "Cessão de direitos",
+   "counterparty": "MDC Assessoria Empresarial S.A",
+   "measure": "balance",
+   "amounts": [
+    "9.605"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 39,
+   "quote": "Empresarial S.A 31/12/2024 Ligada Notas de débitos 31/12/2026 CDI + 1,66.% - 255",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Notas de débitos",
+   "counterparty": "MDC Assessoria Empresarial S.A",
+   "measure": "balance",
+   "amounts": [
+    "255"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 39,
+   "quote": "QGI Brasil S.A. 31/08/2016 Ligada Contas correntes Indeterminado Não se aplica - 28.349 - 28.349",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Contas correntes",
+   "counterparty": "QGI Brasil S.A.",
+   "measure": "balance",
+   "amounts": [
+    "28.349"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 39,
+   "quote": "Demais Empresas Diversas datas Ligada Contas correntes Indeterminado Não se aplica 940 48 11.422 62",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Contas correntes",
+   "counterparty": "Demais Empresas",
+   "measure": "balance",
+   "amounts": [
+    "48"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 39,
+   "quote": "Demais Empresas Ligada Ligada Conta corrente Indeterminado Não se aplica - 18 - 10",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Conta corrente",
+   "counterparty": "Demais Empresas",
+   "measure": "balance",
+   "amounts": [
+    "18"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 49,
+   "quote": "Outras contas a pagar (c) 10.008 43.441 28.110 177.394",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Outras contas a pagar",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "28.110"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": []
+}

@@ -1,0 +1,349 @@
+{
+ "id_doc": 155862,
+ "company": "GRANJA FARIA S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "5eaaaffb874f4dd0b6757d1d205b76d05e45f68c2b39f79d04a9324a094c1c29",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T23:54:49+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 54,
+      "quote": "Total 30.073 61.187 49.849 81.543",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "49.849"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em Milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 30,
+      "quote": "Contas a pagar - aquisição de controladas 21 Custo amortizado Nível 2 44.696 74.001 44.696 74.001",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Contas a pagar - aquisição de controladas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "44.696"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em Milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 30,
+      "quote": "Contas a pagar - aquisição de controladas - opção de compra 21 Custo amortizado Nível 2 148.718 131.356 148.718 131.356",
+      "source": "table",
+      "kind": "share_repurchase",
+      "name_as_written": "Contas a pagar - aquisição de controladas - opção de compra",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "148.718"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em Milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 65,
+      "quote": "no valor de €47.000 EUR (quarenta e sete milhões de euros), equivalente a R$303.991 (trezentos e três milhões, novecentos e noventa e um mil reais), em 31 de dezembro 2025, com vencimento em 26 de novembro de 2030, junto ao Banco Santander para garantia de financiamento concedido à empresa Forex Capital 2000, S.L.",
+      "source": "text",
+      "kind": "third_party_guarantee",
+      "name_as_written": "Carta de Crédito Standby (Standby Letter of Credit)",
+      "counterparty": "Forex Capital 2000, S.L.",
+      "measure": "balance",
+      "amounts": [
+       "303.991"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em Milhares de Reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 65,
+      "quote": "no valor de US$ 150.000 (cento e cinquenta milhões de dólares), equivalente a R$ 825.270 (oitocentos e vinte e cinco, duzentos e setenta mil reais) em 31 de dezembro de 2025, com vencimento em 11 de maio de 2028, junto ao Banco Itaú para garantia de financiamento concedido à empresa US EGG Holding, Inc.,",
+      "source": "text",
+      "kind": "third_party_guarantee",
+      "name_as_written": "Carta de Crédito Standby",
+      "counterparty": "US EGG Holding, Inc.",
+      "measure": "balance",
+      "amounts": [
+       "825.270"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em Milhares de Reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 54,
+      "quote": "Total passivo circulante 5.964 6.047 14.410 8.599",
+      "period_label": "Circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "14.410"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em Milhares de Reais"
+     },
+     {
+      "page": 55,
+      "quote": "2027 2.679 13.785 9.153 18.236",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "9.153"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em Milhares de Reais"
+     },
+     {
+      "page": 55,
+      "quote": "2028 2.679 13.785 7.535 18.236",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "7.535"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em Milhares de Reais"
+     },
+     {
+      "page": 55,
+      "quote": "2029 2.679 13.785 2.679 18.236",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "2.679"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em Milhares de Reais"
+     },
+     {
+      "page": 55,
+      "quote": "2030 2.679 - 2.679 -",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "2.679"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em Milhares de Reais"
+     },
+     {
+      "page": 55,
+      "quote": "Vencimento superior a 2030 13.393 - 13.393 -",
+      "period_label": "Vencimento superior a 2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": true,
+      "last_year": null,
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "13.393"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em Milhares de Reais"
+     },
+     {
+      "page": 24,
+      "quote": "Passivo com arrendamentos (49.849) (75.453) (12.729) (12.602) (10.859) (39.263)",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "(12.729)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "Em Milhares de Reais"
+     },
+     {
+      "page": 24,
+      "quote": "Passivo com arrendamentos (49.849) (75.453) (12.729) (12.602) (10.859) (39.263)",
+      "period_label": "Até 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "(12.602)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "Em Milhares de Reais"
+     },
+     {
+      "page": 24,
+      "quote": "Passivo com arrendamentos (49.849) (75.453) (12.729) (12.602) (10.859) (39.263)",
+      "period_label": "Até 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "(10.859)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "Em Milhares de Reais"
+     },
+     {
+      "page": 24,
+      "quote": "Passivo com arrendamentos (49.849) (75.453) (12.729) (12.602) (10.859) (39.263)",
+      "period_label": "Acima de 3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "(39.263)"
+      ],
+      "printed_as_outflow": true,
+      "unit": "thousand",
+      "unit_as_written": "Em Milhares de Reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00538250922",
+   "cost_basis": "reported",
+   "input_tokens": 52172,
+   "output_tokens": 5893
+  }
+ ]
+}

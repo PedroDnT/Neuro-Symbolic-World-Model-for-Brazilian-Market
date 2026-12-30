@@ -1,0 +1,98 @@
+{
+ "id_doc": 155335,
+ "company": "SAO CARLOS EMPREEND E PARTICIPACOES S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "67ad818c91b1459e2a401632084afbb2b98f7bbbdec7869d8c7129e677bd38e3",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T23:54:49+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 37,
+      "quote": "Cotas Sêniores FII TGRU Master IPCA + 9,58% - - 224.148 -\nCotas Sêniores FII SC JiveMauá IPCA + 10,00% - - 635.000 -\nCorreção de juros (Nota 20) 22.511\nCusto de transação - - (35.012) -\n- - 846.647 -",
+      "source": "table",
+      "kind": "share_financing",
+      "name_as_written": "Outras obrigações financeiras",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "846.647"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais - R$",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.0039783051",
+   "cost_basis": "reported",
+   "input_tokens": 44692,
+   "output_tokens": 2543
+  }
+ ]
+}

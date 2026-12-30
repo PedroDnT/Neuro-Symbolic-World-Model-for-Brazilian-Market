@@ -1,0 +1,128 @@
+{
+ "id_doc": 155626,
+ "company": "VITAL ENGENHARIA AMBIENTAL S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "27beaa972e94a06c3c6d3497f72b2dc22ce93df488471237326b5f4944233cad",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T23:54:57+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "stated_none",
+      "page": 26,
+      "quote": "(iii) Compra de 5,5% das ações da investida São Simão Saneamento Ambiental S.A., integralmente liquidado em 31 de dezembro de 2025;"
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 27,
+      "quote": "Empréstimos a pagar Pela investida CMTR – Central Metrop.de Trat.de Resíduos S/A (i) 45,00% 1.053 1.053 Pela investida MACAÚBAS Meio Ambiente S/A (ii) 100,00% 37.595 29.079 Total 38.648 30.132",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Empréstimos a pagar",
+      "counterparty": "Orbis",
+      "measure": "balance",
+      "amounts": [
+       "38.648"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "valores em milhares de reais",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 56,
+      "quote": "Ecourbis Seguro garantia - Contrato de concessão 29/11/2025 a 29/11/2026 124.325 149",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro garantia - Contrato de concessão",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "124.325"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "valores em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 57,
+      "quote": "Macaúbas Seguro executor - 266/08 30/11/2025 a 30/11/2026 23.689 47",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro executor - 266/08",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "23.689"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "valores em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00404134632",
+   "cost_basis": "reported",
+   "input_tokens": 49909,
+   "output_tokens": 2475
+  }
+ ]
+}
