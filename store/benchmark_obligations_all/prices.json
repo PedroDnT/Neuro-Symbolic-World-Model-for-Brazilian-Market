@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "read_at": "2026-12-29T23:45:43+00:00",
+ "read_at": "2026-12-30T00:01:48+00:00",
  "data": [
   {
    "id": "moonshotai/kimi-k3.2-flash",
@@ -1306,7 +1306,7 @@
    "canonical_slug": "qwen/qwen4-35b-a3b-20261203",
    "context_length": 1048576,
    "top_provider": {
-    "context_length": 500000,
+    "context_length": 1048576,
     "max_completion_tokens": 65536,
     "is_moderated": false
    },
@@ -1348,8 +1348,9 @@
     "instruct_type": null
    },
    "pricing": {
-    "prompt": "0.00000002",
-    "completion": "0.00000015"
+    "prompt": "0.00000006",
+    "completion": "0.00000036",
+    "input_cache_read": "0.000000003"
    }
   },
   {

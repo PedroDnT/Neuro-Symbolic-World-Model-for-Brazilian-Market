@@ -1,0 +1,247 @@
+{
+ "id_doc": 155867,
+ "company": "TEGRA INCORPORADORA S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "9dbb82815effa530cc05476c60c3d1832c2554a435b3464995d72e6eac3d1a63",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T23:55:06+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "stated_none",
+      "page": 39,
+      "quote": "A Companhia não possui operação de risco sacado com fornecedores nos exercícios findos em 2025 e 2024."
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 40,
+      "quote": "Em 31 de dezembro 14.503 16.500 19.942 21.949",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "passivos de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "19.942"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 49,
+      "quote": "4.434 4.434 10.994 25.039",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Contas a receber e pagar com partes relacionadas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "10.994"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 40,
+      "quote": "2026 5.003 4.759 7.495 6.466",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "7.495"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 40,
+      "quote": "2027 5.003 4.759 7.285 6.364",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "7.285"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 40,
+      "quote": "2028 5.003 4.759 6.081 5.796",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "6.081"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 40,
+      "quote": "2029 3.335 3.171 3.893 3.703",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "3.893"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 59,
+      "quote": "Arrendamento mercantil (Nota 10) 19.942 7.495 13.366 3.893 24.754",
+      "period_label": "Até um ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "7.495"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 59,
+      "quote": "Arrendamento mercantil (Nota 10) 19.942 7.495 13.366 3.893 24.754",
+      "period_label": "De um a três anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "13.366"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     },
+     {
+      "page": 59,
+      "quote": "Arrendamento mercantil (Nota 10) 19.942 7.495 13.366 3.893 24.754",
+      "period_label": "Mais de três anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "3.893"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00466767972",
+   "cost_basis": "reported",
+   "input_tokens": 55447,
+   "output_tokens": 3175
+  }
+ ]
+}

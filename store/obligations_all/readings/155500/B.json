@@ -1,0 +1,102 @@
+{
+ "reader": "B",
+ "id_doc": 155500,
+ "notes": [
+  "Page 21: the lease table prints its headings and dates below the numbers; 45.617 is the consolidated amount of 2025, and page 28 confirms it (14.586 current and 31.031 non-current).",
+  "Page 28: the lease liability is 2 lines of the table of loans and financing, so recorded is loan_note.",
+  "Pages 21 and 28: no schedule of the leases alone is printed; the ageing on page 28 mixes them with the loans, so lease_maturities is empty and the current part, 14.586 on page 21, is not given as a period.",
+  "Page 19: a line Vendor of 376 stands inside the receivables without any explanation, so it is no receivables_sold item.",
+  "Page 28: the loan table has a line Vendor of 5 and lines with a bank guarantee; they are debt of the loan note and no item.",
+  "Page 38: the bank guarantee of R$ 25,6 milhões secures the FINEP loans of the group itself.",
+  "Page 27: taxes in instalments are no item."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 21,
+   "quote": "Total 48.984 (3.367) 45.617 7.925 (85) 7.840",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de Arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "45.617"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "loan_note"
+  },
+  {
+   "page": 38,
+   "quote": "R$ 25,6 milhões em fiança bancária prestada como garantia para o financiamento de projetos FINEP",
+   "source": "text",
+   "kind": "bank_guarantee",
+   "name_as_written": "fiança bancária",
+   "counterparty": "FINEP",
+   "measure": "balance",
+   "amounts": [
+    "25,6"
+   ],
+   "unit": "million",
+   "unit_as_written": "milhões",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": []
+}

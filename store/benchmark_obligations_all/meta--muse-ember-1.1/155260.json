@@ -1,0 +1,113 @@
+{
+ "id_doc": 155260,
+ "company": "MOURA DUBEUX ENGENHARIA S/A",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "0c7170861a4c3dbc38b15af5fba1d08f575efb7c4fc47190601d325c49ca428d",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T23:55:04+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "stated_none",
+      "page": 24,
+      "quote": "A Companhia não se utiliza de operações de descontos de duplicatas e/ou contratação de operações de risco sacado junto aos bancos e seus fornecedores."
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "stated_none",
+      "page": 24,
+      "quote": "A Companhia não se utiliza de operações de descontos de duplicatas e/ou contratação de operações de risco sacado junto aos bancos e seus fornecedores."
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 37,
+      "quote": "Arrendamento\nImobilizado 6.630 6.630 \nOutras contas a pagar (6.630) (6.630)",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "(6.630)"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 18,
+      "quote": "Total do passivo circulante 5.780 3.963",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Total do passivo circulante",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "5.780"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais – R$",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00451265562",
+   "cost_basis": "reported",
+   "input_tokens": 57715,
+   "output_tokens": 2274
+  }
+ ]
+}

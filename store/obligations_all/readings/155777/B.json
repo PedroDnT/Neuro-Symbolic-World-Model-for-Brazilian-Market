@@ -1,0 +1,276 @@
+{
+ "reader": "B",
+ "id_doc": 155777,
+ "notes": [
+  "Page 28: the text says that the schedule is of the non-current balance, but it includes 2026 (1.150, the current part) and adds up to the whole liability of 29.431, so no row Circulante is added.",
+  "Page 60: the headings of the liquidity table break over several lines; '4 - 5 anos' is read as 36 to 60 months.",
+  "Page 47: an expense for letters of credit (39) is printed, but no page gives a guarantee or its amount, so bank_guarantee is not_found.",
+  "Page 52: the loan with Terra Form Global Singapore is an amount that the company lent, so it is no shareholder_loan.",
+  "Page 29: the payable to CCEE of 73.137 is a refund for energy that was not delivered, an ordinary supplier balance and no item."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 27,
+   "quote": "950 1.409 29.431 30.415",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivos de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "29.431"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 28,
+   "quote": "2026 12 1.150",
+   "period_label": "2026",
+   "period_basis": "calendar",
+   "first_year": "2026",
+   "starts_after_first_year": false,
+   "last_year": "2026",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "1.150"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 28,
+   "quote": "2027 902 1.027",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "1.027"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 28,
+   "quote": "2028 36 691",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "691"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 28,
+   "quote": "2029 - 1.496",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "1.496"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 28,
+   "quote": "A partir de 2030 - 25.067",
+   "period_label": "A partir de 2030",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "25.067"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 60,
+   "quote": "Passivo de arrendamento 29.431 56.909 3.380 3.125 2.728 5.384 42.292",
+   "period_label": "Até 12 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "3.380"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 60,
+   "quote": "Passivo de arrendamento 29.431 56.909 3.380 3.125 2.728 5.384 42.292",
+   "period_label": "2 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 24,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "3.125"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 60,
+   "quote": "Passivo de arrendamento 29.431 56.909 3.380 3.125 2.728 5.384 42.292",
+   "period_label": "3 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 24,
+   "to_months": 36,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "2.728"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 60,
+   "quote": "Passivo de arrendamento 29.431 56.909 3.380 3.125 2.728 5.384 42.292",
+   "period_label": "4 - 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 36,
+   "to_months": 60,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "5.384"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  },
+  {
+   "page": 60,
+   "quote": "Passivo de arrendamento 29.431 56.909 3.380 3.125 2.728 5.384 42.292",
+   "period_label": "Mais de 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "42.292"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais"
+  }
+ ]
+}

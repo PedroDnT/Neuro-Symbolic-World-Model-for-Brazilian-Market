@@ -1,0 +1,143 @@
+{
+ "id_doc": 155927,
+ "company": "ALPHAVILLE S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "f022754348432d304343963f4854f300ad9644e2093f0551d5f949d5be2d8c5b",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T23:55:30+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 21,
+      "quote": "Total de Créditos cedidos 2.245 28.034",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "Total de Créditos cedidos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "2.245"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 43,
+      "quote": "Conta corrente com SPEs Consórcios (a) 315.883 335.680 10.489 8.297",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Conta corrente com SPEs Consórcios (a)",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "10.489"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 48,
+      "quote": "d) Seguro performance bond (obra) 99.858 147.430",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro performance bond (obra)",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "99.858"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 48,
+      "quote": "e) Execuções judiciais 4.644 5.306",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Execuções judiciais",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "4.644"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00323843652",
+   "cost_basis": "reported",
+   "input_tokens": 39478,
+   "output_tokens": 2244
+  }
+ ]
+}

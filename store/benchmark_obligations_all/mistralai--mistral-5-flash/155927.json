@@ -1,0 +1,300 @@
+{
+ "id_doc": 155927,
+ "company": "ALPHAVILLE S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "f022754348432d304343963f4854f300ad9644e2093f0551d5f949d5be2d8c5b",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T23:58:59+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 21,
+      "quote": "Total de Créditos cedidos 2.245 28.034",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "Total de Créditos cedidos",
+      "counterparty": "agente securitizadora",
+      "measure": "balance",
+      "amounts": [
+       "2.245"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 43,
+      "quote": "As operações financeiras das empresas controladas e controladas em conjunto são garantidas por avais ou fianças da Companhia na proporção de sua participação no capital social de tais empresas.",
+      "source": "text",
+      "kind": "third_party_guarantee",
+      "name_as_written": "avais ou fianças da Companhia",
+      "counterparty": "controladas em conjunto",
+      "measure": "balance",
+      "amounts": [],
+      "unit": null,
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     },
+     {
+      "page": 48,
+      "quote": "d) Seguro performance bond (obra) 99.858 147.430",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro performance bond (obra)",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "99.858"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressa em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 48,
+      "quote": "e) Execuções judiciais 4.644 5.306",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Execuções judiciais",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "4.644"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 48,
+      "quote": "f) Fiança locatícia 3.155 1.886",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Fiança locatícia",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "3.155"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 43,
+      "quote": "Conta corrente com SPEs Consórcios (a) 315.883 335.680 10.489 8.297",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Conta corrente com SPEs Consórcios (a)",
+      "counterparty": "Consórcios",
+      "measure": "balance",
+      "amounts": [
+       "10.489"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.0048266064",
+   "cost_basis": "reported",
+   "input_tokens": 38200,
+   "output_tokens": 6944
+  },
+  {
+   "time": "2026-12-29T23:59:37+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 43,
+      "quote": "As operações financeiras das empresas controladas e controladas em conjunto são garantidas por avais ou fianças da Companhia na proporção de sua participação no capital social de tais empresas.",
+      "source": "text",
+      "kind": "third_party_guarantee",
+      "name_as_written": "avais ou fianças da Companhia",
+      "counterparty": "controladas em conjunto",
+      "measure": "balance",
+      "amounts": [],
+      "unit": "not_stated",
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     },
+     {
+      "page": 48,
+      "quote": "d) Seguro performance bond (obra) 99.858 147.430",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro performance bond (obra)",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "99.858"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 48,
+      "quote": "e) Execuções judiciais 4.644 5.306",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Execuções judiciais",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "4.644"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 48,
+      "quote": "f) Fiança locatícia 3.155 1.886",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Fiança locatícia",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "3.155"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00315692388",
+   "cost_basis": "reported",
+   "input_tokens": 38411,
+   "output_tokens": 11525
+  }
+ ]
+}

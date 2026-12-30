@@ -1,0 +1,180 @@
+{
+ "id_doc": 155901,
+ "company": "VALID SOLUÇÕES S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "6a09380a71819ad7f44a7c0cc4b4b4e9ff001a8bf3adae00937000d3e719d1c4",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T23:55:24+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 44,
+      "quote": "Passivo de arrendamento (d) 13.689 8.400 25.588 19.310",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "25.588"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 57,
+      "quote": "VSoft / Via Soft 39.315 - 39.315 -\n58.659 27.285 62.589 28.083",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Contas a pagar por aquisição de empresas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "62.589"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 35,
+      "quote": "Compra adicional de 20% dos não controladores (b) 18.989",
+      "source": "table",
+      "kind": "share_repurchase",
+      "name_as_written": "Compra adicional de 20% dos não controladores",
+      "counterparty": "não controladores",
+      "measure": "balance",
+      "amounts": [
+       "18.989"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 54,
+      "quote": "A Companhia requereu a substituição dos valores bloqueados por seguro garantia.",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "seguro garantia",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": "thousand",
+      "unit_as_written": "Valores em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 48,
+      "quote": "Até 1 ano 4.189 6.371 9.322 9.933",
+      "period_label": "Até 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "9.322"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores em milhares de reais"
+     },
+     {
+      "page": 48,
+      "quote": "De 1 ano a 5 anos 9.500 2.029 16.266 9.377",
+      "period_label": "De 1 ano a 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 60,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "16.266"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00485271072",
+   "cost_basis": "reported",
+   "input_tokens": 58852,
+   "output_tokens": 3028
+  }
+ ]
+}

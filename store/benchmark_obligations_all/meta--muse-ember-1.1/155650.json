@@ -1,0 +1,111 @@
+{
+ "id_doc": 155650,
+ "company": "ESSENTIA PCHS S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "8ef34e9ec09a20ea8ba3befe64340457d3c242ef5f43341073ce3f0f343b4812",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T23:55:33+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 20,
+      "quote": "Total 131 3 68.713",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Total",
+      "counterparty": "Chapada Branca Holding S.A.",
+      "measure": "balance",
+      "amounts": [
+       "131"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais - R$, exceto quando indicado de outra forma",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 43,
+      "quote": "As modalidades de seguros contratados pela Companhia e suas controladas refere-se principalmente a riscos operacionais com cobertura de lucros cessantes, D&O, responsabilidade civil e seguro garantia referente ao contrato de compra e venda de energia.",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "seguro garantia",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [],
+      "unit": "not_stated",
+      "unit_as_written": null,
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00313857522",
+   "cost_basis": "reported",
+   "input_tokens": 38457,
+   "output_tokens": 2160
+  }
+ ]
+}

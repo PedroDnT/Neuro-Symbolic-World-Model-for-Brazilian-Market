@@ -1,0 +1,505 @@
+{
+ "id_doc": 156100,
+ "company": "INEPAR S.A. INDUSTRIA E CONSTRUCOES EM RECUPERACAO JUDICIAL",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "39ea5c337aaa9d762783af82042e89fc5a0edc16d569fa17818bccfb049bfff0",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T23:57:51+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "other",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 3,
+      "quote": "TOTAL - R$ 47,2",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "RJ GRUPO INEPAR - CONCURSAL",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "47,2"
+      ],
+      "unit": "million",
+      "unit_as_written": "R$ M",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 39,
+      "quote": "Inepar Admistração e Participações S.A. 01/10/2014 Acionista Controlador Conta corrente Indeterminado Não se aplica - 41.480 - 85.318",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Conta corrente",
+      "counterparty": "Inepar Admistração e Participações S.A.",
+      "measure": "balance",
+      "amounts": [
+       "41.480"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 39,
+      "quote": "Cia Brasileira de Diques S.A. 21/06/2024 Ligada Empréstimo Indeterminado CDI + 1,3% am - 807 - 4.164",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Empréstimo",
+      "counterparty": "Cia Brasileira de Diques S.A.",
+      "measure": "balance",
+      "amounts": [
+       "807"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 39,
+      "quote": "Delft Adm e Participações S.A 01/10/2014 224047 ligada Conta corrente Indeterminado Não se aplica 7.925 6.065 7.601 -",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Conta corrente",
+      "counterparty": "Delft Adm e Participações S.A",
+      "measure": "balance",
+      "amounts": [
+       "6.065"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 39,
+      "quote": "MDC Assessoria Empresarial S.A 30/09/2022 Ligada Remessa de numerário para pagamentos de obrigações tributárias 31/12/2022 CDI + 1,66.% - 15.210 - -",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Remessa de numerário para pagamentos de obrigações tributárias",
+      "counterparty": "MDC Assessoria Empresarial S.A",
+      "measure": "balance",
+      "amounts": [
+       "15.210"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 39,
+      "quote": "MDC Assessoria Empresarial S.A 10/03/2023 Ligada Remessa de numerário para pagamentos de obrigações 30/06/2023 CDI + 1,78% 6.452 - -",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Remessa de numerário para pagamentos de obrigações",
+      "counterparty": "MDC Assessoria Empresarial S.A",
+      "measure": "balance",
+      "amounts": [
+       "6.452"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 39,
+      "quote": "MDC Assessoria Empresarial S.A 23/03/2023 Ligada Remessa de numerário para pagamentos de obrigações 31/08/2023 CDI + 1,78% - 5.344 - -",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Remessa de numerário para pagamentos de obrigações",
+      "counterparty": "MDC Assessoria Empresarial S.A",
+      "measure": "balance",
+      "amounts": [
+       "5.344"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 39,
+      "quote": "MDC Assessoria Empresarial S.A 29/12/2022 Ligada Operação de crédito Indeterminado IPCA+1,78% - 38.504 - -",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Operação de crédito",
+      "counterparty": "MDC Assessoria Empresarial S.A",
+      "measure": "balance",
+      "amounts": [
+       "38.504"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 39,
+      "quote": "MDC Assessoria Empresarial S.A 07/12/2022 Ligada Empréstimo 23/01/2023 CDI + 1,78% - 22.964 - -",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Empréstimo",
+      "counterparty": "MDC Assessoria Empresarial S.A",
+      "measure": "balance",
+      "amounts": [
+       "22.964"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 39,
+      "quote": "MDC Assessoria Empresarial S.A 15/08/2019 Ligada Cessão de direitos creditório 24/01/2020 CDI + 2,00% - 4.312 - -",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "Cessão de direitos creditório",
+      "counterparty": "MDC Assessoria Empresarial S.A",
+      "measure": "balance",
+      "amounts": [
+       "4.312"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 39,
+      "quote": "MDC Assessoria Empresarial S.A 23/12/2019 Ligada Cessão de direitos creditório 24/11/2020 CDI + 2,00% - 9.605 - -",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "Cessão de direitos creditório",
+      "counterparty": "MDC Assessoria Empresarial S.A",
+      "measure": "balance",
+      "amounts": [
+       "9.605"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 39,
+      "quote": "MDC Assessoria Empresarial S.A 31/12/2024 Ligada Notas de débitos 31/12/2026 CDI + 1,66.% - 255",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Notas de débitos",
+      "counterparty": "MDC Assessoria Empresarial S.A",
+      "measure": "balance",
+      "amounts": [
+       "255"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 39,
+      "quote": "QGI Brasil S.A. 31/08/2016 Ligada Contas correntes Indeterminado Não se aplica - 28.349 - 28.349",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Contas correntes",
+      "counterparty": "QGI Brasil S.A.",
+      "measure": "balance",
+      "amounts": [
+       "28.349"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 39,
+      "quote": "Demais Empresas Diversas datas Ligada Contas correntes Indeterminado Não se aplica 940 48 11.422 62",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Contas correntes",
+      "counterparty": "Demais Empresas",
+      "measure": "balance",
+      "amounts": [
+       "48"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 39,
+      "quote": "Demais Empresas Ligada Ligada Conta corrente Indeterminado Não se aplica - 18 - 10",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Conta corrente",
+      "counterparty": "Demais Empresas",
+      "measure": "balance",
+      "amounts": [
+       "18"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 49,
+      "quote": "Outras contas a pagar (c) 10.008 43.441 28.110 177.394",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Outras contas a pagar (c)",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "28.110"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 48,
+      "quote": "Valor atualizado dos claims 1.742",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "FIDC Taranis",
+      "counterparty": "FIDC Taranis",
+      "measure": "balance",
+      "amounts": [
+       "1.742"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em R$ mil",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 51,
+      "quote": "d) Debêntures Perpétuas: As debêntures perpétuas (6ª a 13ª emissões) apresentam o saldo de R$ 391.162, e estão assim compostas:",
+      "source": "text",
+      "kind": "share_financing",
+      "name_as_written": "Debêntures Perpétuas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "391.162"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 52,
+      "quote": "serão obrigatoriamente convertidos em debêntures perpétuas e/ ou ações a serem emitidas oportunamente pela Companhia, perfazendo o montante de R$ 364.",
+      "source": "text",
+      "kind": "share_financing",
+      "name_as_written": "Créditos quirografários a converter",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "364"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 52,
+      "quote": "392 de 20/08/2025 28.276 6ª/10ª/12ª e 13ª emissão",
+      "source": "table",
+      "kind": "share_financing",
+      "name_as_written": "Conversões realizadas das debêntures perpétuas em ações",
+      "counterparty": null,
+      "measure": "period_total",
+      "amounts": [
+       "28.276"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 56,
+      "quote": "d) Refere-se a dívida da Swiss-RE, cuja liquidación ocorreu por meio do pagamento em debêntures perpétuas da classe III - quirografários no montante aproximado de R$ 35.000",
+      "source": "footnote",
+      "kind": "share_financing",
+      "name_as_written": "dívida da Swiss-RE",
+      "counterparty": "Swiss-RE",
+      "measure": "period_total",
+      "amounts": [
+       "35.000"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00949457916",
+   "cost_basis": "reported",
+   "input_tokens": 51961,
+   "output_tokens": 21774
+  },
+  {
+   "time": "2026-12-29T23:59:44+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 3,
+      "quote": "TOTAL - R$ 47,2",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "RJ GRUPO INEPAR - CONCURSAL",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "47,2"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 56,
+      "quote": "d) Refere-se a dívida da Swiss-RE, cuja liquidação ocorreu por meio do pagamento em debêntures perpétuas da classe III - quirografários no montante aproximado de R$ 35.000",
+      "source": "footnote",
+      "kind": "share_financing",
+      "name_as_written": "dívida da Swiss-RE",
+      "counterparty": "Swiss-RE",
+      "measure": "period_total",
+      "amounts": [
+       "35.000"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00573179508",
+   "cost_basis": "reported",
+   "input_tokens": 52295,
+   "output_tokens": 21765
+  }
+ ]
+}

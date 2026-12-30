@@ -1,0 +1,102 @@
+{
+ "reader": "A",
+ "id_doc": 155626,
+ "notes": [
+  "Page 27: 'Total 38.648' joins 1.053 owed to the associate CMTR and 37.595 of debentures of Macaúbas held by Orbis, a related party outside the consolidated group; the page does not say that Orbis is an owner, so the kind is other and not shareholder_loan.",
+  "Page 27: the debentures of 37.595 are a debt in form, but the table of the loan note does not name them, so recorded is other_liability.",
+  "Page 26: acquisition_payable is stated_none from the notes (iii) and (iv), which say that 2 purchases of shares were fully settled by 31/12/2025.",
+  "Page 27: the guarantee of 144.355,30 for AMA (Mercedes-Benz) is for a consolidated subsidiary of 51%, so it is no third_party_guarantee.",
+  "Pages 56 and 57: only the policy of Ecourbis is called 'Seguro garantia'; other policies that cite a contract, such as 'Matriz - FINEP' of 41.612 and 'Seguro executor' of 23.689, can be guarantees too, but the page does not say so.",
+  "Page 42: bank guarantees ('fianças bancárias') are named for the loans, without an amount.",
+  "Page 15: the policy on leases is only for the group as lessor, and no lease liability is printed."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "stated_none",
+   "page": 26,
+   "quote": "(iii) Compra de 5,5% das ações da investida São Simão Saneamento Ambiental S.A., integralmente liquidado em \n31 de dezembro de 2025; \n(iv) Compra de 30% das ações da investida Ecoparque Pirapora Ambiental S.A., integralmente liquidado em 31 \nde dezembro de 2025."
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 27,
+   "quote": "Total 38.648 30.132",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Empréstimos a pagar",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "38.648"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "valores em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 56,
+   "quote": "Ecourbis Seguro garantia - Contrato de concessão 29/11/2025 a 29/11/2026 124.325 149",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "124.325"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "valores em milhares de reais",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": []
+}

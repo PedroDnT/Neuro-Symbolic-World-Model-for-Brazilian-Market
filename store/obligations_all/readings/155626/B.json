@@ -1,0 +1,104 @@
+{
+ "reader": "B",
+ "id_doc": 155626,
+ "notes": [
+  "Page 27: the total 38.648 (CMTR 1.053 and Macaúbas 37.595) is given as other, because the pages do not say that CMTR or Orbis, the holder of the Macaúbas debentures, is an owner of the company; shareholder_loan is the other possible kind.",
+  "Page 27: recorded is other_liability, because the total of the loan note does not show the Macaúbas debentures held by Orbis.",
+  "Page 26: acquisition_payable is stated_none, because both share purchases (São Simão and Pirapora) were settled in full by 31 December 2025 and the balance shows a dash; the pages have no general sentence that says that the company owes nothing for acquisitions.",
+  "Page 56: the guarantee insurance of 124.325 stands in a note on insurance that is not audited.",
+  "Page 57: \"Macaúbas Seguro executor - 266/08\" of 23.689 may be a performance guarantee, but the page does not call it a guarantee, so it is left out.",
+  "Page 56: \"Matriz - FINEP Contrato de financiamento 02.24.006300\" of 41.612 may be a guarantee insurance for a loan, but the page does not say so, and it is left out.",
+  "Page 42: the loan note names \"fianças bancárias\" as guarantees of loans and prints no amount, so there is no item.",
+  "Page 27: the only guarantee given (144.355,30, for AMA) is for a subsidiary that is consolidated (51%), so third_party_guarantee is not_found.",
+  "Page 15: the text on leases is about the company as the lessor, and no page prints a lease liability."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "stated_none",
+   "page": 26,
+   "quote": "(iii) Compra de 5,5% das ações da investida São Simão Saneamento Ambiental S.A., integralmente liquidado em\n31 de dezembro de 2025;\n(iv) Compra de 30% das ações da investida Ecoparque Pirapora Ambiental S.A., integralmente liquidado em 31\nde dezembro de 2025."
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 27,
+   "quote": "Total 38.648 30.132",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Empréstimos a pagar",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "38.648"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "valores em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 56,
+   "quote": "Ecourbis Seguro garantia - Contrato de concessão 29/11/2025 a 29/11/2026 124.325 149",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "124.325"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "valores em milhares de reais",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": []
+}

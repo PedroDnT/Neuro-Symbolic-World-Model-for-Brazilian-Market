@@ -1,0 +1,211 @@
+{
+ "reader": "B",
+ "id_doc": 156232,
+ "notes": [
+  "p22: the liquidity table prints a second undiscounted lease schedule (5.916, 5.916, 4.059, 1.215, 372, total 17.479); I used the schedule of the lease note on p14 (total 15.451), because its total less the present value adjustment is the recorded liability of 13.423.",
+  "p14: the row Circulante 4.451 is not given as a period, because the schedule prints 2026 as a year.",
+  "p20: the pages call Daniel Prado the CEO and do not say that he is an owner, so his loan of R$ 998 is other and not shareholder_loan.",
+  "p16 and p18: the 12th debenture must be converted into shares; its liability part is in the loan note and its other part is in equity, so I give no share_financing.",
+  "p25: a convertible loan of shareholders of up to R$ 20.000.000 (March 2026) is after the reference date and is left out."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 14,
+   "quote": "Em dezembro de 2025 13.423 - 13.423",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Arrendamentos a pagar",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "13.423"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 17,
+   "quote": "Total consorcio a pagar - 2.991 24.891 2.991",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "consorcio a pagar",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "24.891"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de Reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 20,
+   "quote": "financeiras individuais e consolidadas no montante de R$ 998 (R$1.234 em 31 de dezembro de 2024) referente ao mútuo \nfeito com o Daniel Prado (CEO da Companhia).",
+   "source": "text",
+   "kind": "other",
+   "name_as_written": "mútuo",
+   "counterparty": "Daniel Prado",
+   "measure": "balance",
+   "amounts": [
+    "998"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de Reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 14,
+   "quote": "2026 5.230",
+   "period_label": "2026",
+   "period_basis": "calendar",
+   "first_year": "2026",
+   "starts_after_first_year": false,
+   "last_year": "2026",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "5.230"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 14,
+   "quote": "2027 5.230",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "5.230"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 14,
+   "quote": "2028 3.588",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "3.588"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 14,
+   "quote": "2029 1.074",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "1.074"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  },
+  {
+   "page": 14,
+   "quote": "2030 329",
+   "period_label": "2030",
+   "period_basis": "calendar",
+   "first_year": "2030",
+   "starts_after_first_year": false,
+   "last_year": "2030",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "329"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de Reais"
+  }
+ ]
+}

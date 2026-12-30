@@ -1,0 +1,85 @@
+{
+ "reader": "A",
+ "id_doc": 155335,
+ "notes": [
+  "Page 37: the senior quotas of the 2 consolidated real estate funds (Outras obrigações financeiras, 846.647) are given as share_financing, as quotas that are a liability with a fixed return; other (money of investors) is the alternative.",
+  "Page 37: the company says that Best Center and São Carlos have no duty to pay this liability, but the consolidated funds do and the group records it, so it is an item.",
+  "Page 37: the 874.687 of 'Valor principal' stands only in a table of movements, so it is not given as a period_total.",
+  "Page 31: the table prints a right of use of 15.625 at cost, but no page prints a lease liability, so lease is not_found.",
+  "Page 50: a capital reduction for non-controlling holders of 2.700 is a transaction without cash; no page says that it is still owed, so it is no item."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 37,
+   "quote": "Saldo em 31 de dezembro de 2025 - - 846.647 -",
+   "source": "table",
+   "kind": "share_financing",
+   "name_as_written": "outras obrigações financeiras",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "846.647"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Em milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": []
+}

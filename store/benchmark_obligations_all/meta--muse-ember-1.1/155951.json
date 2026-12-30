@@ -1,0 +1,359 @@
+{
+ "id_doc": 155951,
+ "company": "RENOVA ENERGIA S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "60c6bc52ea1ff046c8778ebe19d37fbd368630163db660477eba81e63a6ac5dc",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T23:55:32+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 44,
+      "quote": "Ativo total 9.506 65.790 Passivo total 11.483 67.875",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo total",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "67.875"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 52,
+      "quote": "Passivo com a CEMIG GT* 101.081 90.272 101.081 90.272",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Passivo com a CEMIG GT*",
+      "counterparty": "CEMIG GT",
+      "measure": "balance",
+      "amounts": [
+       "101.081"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 60,
+      "quote": "No 2° trimestre de 2025 a Companhia recebeu R$ 23.500 registrado na rubrica de “outras despesas (receitas)” por meio da venda de direito creditório originado de ativo contingente vinculado a processo",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "venda de direito creditório",
+      "counterparty": null,
+      "measure": "period_total",
+      "amounts": [
+       "23.500"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 75,
+      "quote": "Fiança bancária 3.250 09/08/2024 09/08/2026",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Fiança bancária",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "3.250"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 75,
+      "quote": "Fiança bancária 10.529 28/02/2025 28/02/2026",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Fiança bancária",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "10.529"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 46,
+      "quote": "jan/2026 a dez/2026 9.611 19.789",
+      "period_label": "jan/2026 a dez/2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "9.611",
+       "19.789"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 46,
+      "quote": "jan/2027 a dez/2027 10.252 22.567",
+      "period_label": "jan/2027 a dez/2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "10.252",
+       "22.567"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 46,
+      "quote": "jan/2028 a dez/2030 8.215 22.517",
+      "period_label": "jan/2028 a dez/2030",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "8.215",
+       "22.517"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 46,
+      "quote": "jan/2030 a dez/2034 6.818 18.789",
+      "period_label": "jan/2030 a dez/2034",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2034",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "6.818",
+       "18.789"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 46,
+      "quote": "jan/2034 a dez/2039 5.903 8.068",
+      "period_label": "jan/2034 a dez/2039",
+      "period_basis": "calendar",
+      "first_year": "2034",
+      "starts_after_first_year": false,
+      "last_year": "2039",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "5.903",
+       "8.068"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 46,
+      "quote": "jan/2039 a dez/2044 4.839 7.596",
+      "period_label": "jan/2039 a dez/2044",
+      "period_basis": "calendar",
+      "first_year": "2039",
+      "starts_after_first_year": false,
+      "last_year": "2044",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "4.839",
+       "7.596"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 46,
+      "quote": "jan/2044 a dez/2049 3.619 7.068",
+      "period_label": "jan/2044 a dez/2049",
+      "period_basis": "calendar",
+      "first_year": "2044",
+      "starts_after_first_year": false,
+      "last_year": "2049",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "3.619",
+       "7.068"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 46,
+      "quote": "jan/2049 a dez/2054 2.857 6.909",
+      "period_label": "jan/2049 a dez/2054",
+      "period_basis": "calendar",
+      "first_year": "2049",
+      "starts_after_first_year": false,
+      "last_year": "2054",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "2.857",
+       "6.909"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 46,
+      "quote": "jan/2054 a dez/2062 1.714 7.162",
+      "period_label": "jan/2054 a dez/2062",
+      "period_basis": "calendar",
+      "first_year": "2054",
+      "starts_after_first_year": false,
+      "last_year": "2062",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "1.714",
+       "7.162"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     },
+     {
+      "page": 46,
+      "quote": "jan/2062 a dez/2063 653 1.891",
+      "period_label": "jan/2062 a dez/2063",
+      "period_basis": "calendar",
+      "first_year": "2062",
+      "starts_after_first_year": false,
+      "last_year": "2063",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "653",
+       "1.891"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00554910642",
+   "cost_basis": "reported",
+   "input_tokens": 62206,
+   "output_tokens": 4367
+  }
+ ]
+}

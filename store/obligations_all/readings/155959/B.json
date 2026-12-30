@@ -1,0 +1,244 @@
+{
+ "reader": "B",
+ "id_doc": 155959,
+ "notes": [
+  "p19: the table of the lease note prints the 2 final balances in the opposite order (17.950 17.148); p20 prints 17.148 below 31.12.2025, and p43 confirms it.",
+  "p44: the schedule comes from the liquidity table and not from the lease note, because the check refuses the lease table of p20 (label_not_on_page: its headings break over 2 lines with the words 'Fluxo contratado' in front).",
+  "p20: refused by the check: 'Passivo de arrendamento 17.148 360 720 1.080 14.988', carrying, with Até 12 meses 360, Até 24 meses 720, Até 36 meses 1.080 and Acima 4 anos 14.988; p44 prints the same amounts and divides the last one into 1.800 and 13.188.",
+  "p44: the text above the table says that it holds future interest, but the periods add up to the recorded liability of 17.148, so the basis is carrying; the headings of the periods stand below the table in the text.",
+  "p15: 302.132 is the sum of Fundiágua 14.067 and Postalis 288.065, both described as debts to convert into capital (p16-17); the total of 302.585 on p17 also holds 453 of shared services and is not used.",
+  "p16: Fundiágua and Postalis can also be owners through FIP Multiner, so shareholder_loan is an alternative kind for the 302.132.",
+  "p28: the debentures of 25.224 are held by Bolognesi Energia, which owns shares of the company (p34), so the kind is shareholder_loan inside the loan note.",
+  "p26: R$ 99.000 is the remaining part of the renegotiated debt with Vibra Energia; the consolidated line Fornecedor nacional 175.750 is 'substancialmente' this debt with its updates, and the pages print no separate updated balance.",
+  "p24: the bank guarantee (Carta Fiança) in favour of BNB has no printed amount; 45.438 and 13.335 are the deposits that the company gave as security for it.",
+  "p33: the contract liability of 135.753 for the supply of energy is a customer balance and is left out."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 20,
+   "quote": "Saldo final 17.148 17.950",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "Passivo de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "17.148"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 15,
+   "quote": "Partes relacionadas - 105.476 - 87.091 - 302.132 - 302.132",
+   "source": "table",
+   "kind": "share_financing",
+   "name_as_written": "Partes relacionadas",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "302.132"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 28,
+   "quote": "Bolognesi Energia S.A. Multiner Debêntures 3.000 25.224 25.224 - 23.052 23.052 -",
+   "source": "table",
+   "kind": "shareholder_loan",
+   "name_as_written": "Debêntures",
+   "counterparty": "Bolognesi Energia S.A.",
+   "measure": "balance",
+   "amounts": [
+    "25.224"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "loan_note"
+  },
+  {
+   "page": 26,
+   "quote": "O pagamento do saldo remanescente de R$ 99.000 está condicionado à obtenção de decisão favorável à",
+   "source": "footnote",
+   "kind": "other",
+   "name_as_written": "saldo remanescente",
+   "counterparty": "Vibra Energia S.A.",
+   "measure": "balance",
+   "amounts": [
+    "99.000"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 24,
+   "quote": "(ii) Os saldos das instituições Daycoval e Bradesco referem-se à aplicação financeira em garantia à Carta Fiança \nemitida por essas instituições em favor do BNB",
+   "source": "footnote",
+   "kind": "bank_guarantee",
+   "name_as_written": "Carta Fiança",
+   "counterparty": "BNB",
+   "measure": "balance",
+   "amounts": [],
+   "unit": "not_stated",
+   "unit_as_written": null,
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 44,
+   "quote": "Passivos de arrendamento (NE 09) 17.148 17.148 360 720 1.080 1.800 13.188",
+   "period_label": "Até 12 meses",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "360"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais"
+  },
+  {
+   "page": 44,
+   "quote": "Passivos de arrendamento (NE 09) 17.148 17.148 360 720 1.080 1.800 13.188",
+   "period_label": "2 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 24,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "720"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais"
+  },
+  {
+   "page": 44,
+   "quote": "Passivos de arrendamento (NE 09) 17.148 17.148 360 720 1.080 1.800 13.188",
+   "period_label": "3 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 24,
+   "to_months": 36,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "1.080"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais"
+  },
+  {
+   "page": 44,
+   "quote": "Passivos de arrendamento (NE 09) 17.148 17.148 360 720 1.080 1.800 13.188",
+   "period_label": "4 - 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 36,
+   "to_months": 60,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "1.800"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais"
+  },
+  {
+   "page": 44,
+   "quote": "Passivos de arrendamento (NE 09) 17.148 17.148 360 720 1.080 1.800 13.188",
+   "period_label": "Mais de 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 60,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "13.188"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais"
+  }
+ ]
+}

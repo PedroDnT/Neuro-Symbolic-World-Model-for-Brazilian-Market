@@ -1,0 +1,143 @@
+{
+ "id_doc": 156100,
+ "company": "INEPAR S.A. INDUSTRIA E CONSTRUCOES EM RECUPERACAO JUDICIAL",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "39ea5c337aaa9d762783af82042e89fc5a0edc16d569fa17818bccfb049bfff0",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-29T23:55:13+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 51,
+      "quote": "d) Debêntures Perpétuas: As debêntures perpétuas (6ª a 13ª emissões) apresentam o saldo de R$ 391.162, e",
+      "source": "text",
+      "kind": "share_financing",
+      "name_as_written": "Debêntures Perpétuas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "391.162"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 39,
+      "quote": "Inepar Admistração e Participações S.A. 01/10/2014 Acionista Controlador Conta corrente Indeterminado Não se aplica - 41.480 - 85.318",
+      "source": "table",
+      "kind": "shareholder_loan",
+      "name_as_written": "Conta corrente",
+      "counterparty": "Inepar Admistração e Participações S.A.",
+      "measure": "balance",
+      "amounts": [
+       "41.480"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 20,
+      "quote": "Do valor original de R$ 57,7 milhões, permanecia, em 31 de dezembro de 2025, o saldo de R$ 35,7 milhões, correspondente ao montante ainda vinculado à finalidade da referida garantia.",
+      "source": "text",
+      "kind": "third_party_guarantee",
+      "name_as_written": "garantia constituída durante a negociação da alienação do Estaleiro Inhaúma",
+      "counterparty": "ICTSI",
+      "measure": "balance",
+      "amounts": [
+       "35,7"
+      ],
+      "unit": "million",
+      "unit_as_written": "milhões",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 37,
+      "quote": "RUBRICA VALOR R$ Outras Contas a Pagar 37.093 Empréstimos e Financiamento 57.258 TOTAL 94.351",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "MDC Assessoria Empresarial S.A",
+      "counterparty": "MDC Assessoria Empresarial S.A",
+      "measure": "balance",
+      "amounts": [
+       "94.351"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00464598882",
+   "cost_basis": "reported",
+   "input_tokens": 54024,
+   "output_tokens": 3397
+  }
+ ]
+}
