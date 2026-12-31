@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import re
 from collections import defaultdict
 from datetime import date
 from decimal import Decimal
@@ -63,8 +64,44 @@ def _disagree(one: list[tuple[int, int, dict]], other: list[tuple[int, int, dict
     return None
 
 
-def alarms(rows: list[dict], debt: Decimal, reference: date) -> None:
-    """Move the agreed rows that an alarm names to to_review. rows: the facts of 1 filing. reference: its date."""
+def _printed(text: str) -> set[int]:
+    """The whole numbers of a text in Brazilian format, without a sign: 1.234 is 1234, and 12,5 is no whole number."""
+    return {int(one.replace(".", "")) for one in re.findall(r"(?<![\d.,])(?:\d{1,3}(?:\.\d{3})+|\d+)(?![.,]?\d)", text)}
+
+
+def _total(schedule: list[tuple[int, int, dict]], text: str) -> tuple[Decimal, bool, int] | None:
+    """The total of an undiscounted schedule that its page prints, whether the models gave all its periods, and its
+    unit, or None. The periods must fill the time from the reference date on, each month once."""
+    amounts = [Decimal(row["value"]) for *_, row in schedule]
+    if len(schedule) < 2 or _sums(schedule, 0, max(end for _, end, _ in schedule)) != [sum(amounts)]:
+        return None
+    quotes, page = {row.get("quote") for *_, row in schedule}, _printed(text)
+    for unit in (1, 1000, 10**6):
+        if any(amount % unit for amount in amounts):
+            continue
+        given = int(sum(amounts) / unit)
+        if any(given + rounding in page for rounding in (0, -1, 1)):
+            return given * Decimal(unit), True, unit
+        # 1 line holds the whole schedule: it can print the total and a last period that the models did not give
+        line = _printed(schedule[0][2]["quote"]) if len(quotes) == 1 and None not in quotes else set()
+        whole = [one for one in line if one - given in line and one - given > 0]
+        if len(whole) == 1:
+            return whole[0] * Decimal(unit), False, unit
+    return None
+
+
+def _fits(total: tuple[Decimal, bool, int] | None, balances: list[Decimal], text: str) -> bool:
+    """The page prints a lease balance, and the interest that leads from it to the total of the schedule."""
+    if total is None or not total[1]:
+        return False
+    unit, page = total[2], _printed(text)
+    return any(balance % unit == 0 and int(balance / unit) in page and (interest := int((total[0] - balance) / unit)) >= 100
+               and any(interest + rounding in page for rounding in (0, -1, 1)) for balance in balances)
+
+
+def alarms(rows: list[dict], debt: Decimal, reference: date, texts: dict[int, str] | None = None) -> None:
+    """Move the agreed rows that an alarm names to to_review. rows: the facts of 1 filing. reference: its date.
+    texts: the text of each page, which can tell which of 2 schedules fits the lease balance."""
     def move(row: dict, reason: str) -> None:
         if row["status"] == "agreed":
             row["status"], row["reason"] = "to_review", reason
@@ -109,7 +146,7 @@ def alarms(rows: list[dict], debt: Decimal, reference: date) -> None:
         if schedule and not adds_up(schedule):
             for row in schedule:
                 move(row, "the periods do not add up to a lease balance")
-    # 2 schedules of 1 filing that do not agree: nothing here says which is right, so both wait from the first difference on.
+    # 2 schedules of 1 filing that do not agree: when no page says which is right, both wait from the first difference on.
     tables, disputed = defaultdict(list), []
     for row in money:
         if row["kind"] == "lease_maturity" and row["status"] == "agreed" and (months := _months(row["period"], reference)):
@@ -118,7 +155,20 @@ def alarms(rows: list[dict], debt: Decimal, reference: date) -> None:
         twice = [start for i, (start, end, row) in enumerate(schedule) for first, last, other in schedule[i + 1:]
                  if (start, end) == (first, last) and abs(Decimal(row["value"]) - Decimal(other["value"])) * 50 > Decimal(row["value"])]
         disputed += [row for _, end, row in schedule if twice and end > min(twice)]
-    names = list(tables)
+    # The page can tell which undiscounted schedule is right: its total, less the interest that the page prints, is the balance.
+    # Then a schedule with another total is the wrong one, however small the difference is, and the right one does not wait.
+    whole = defaultdict(list)
+    for row in money:  # with the periods that only 1 model gives: the check proves them too
+        if row["kind"] == "lease_maturity" and row["measure"] == "undiscounted" and (months := _months(row["period"], reference)):
+            whole[row["measure"], row.get("page"), row["period"].split()[0]].append((*months, row))
+    totals = {key: _total(schedule, (texts or {}).get(key[1], "")) for key, schedule in whole.items()}
+    right = [key for key, total in totals.items() if _fits(total, balances, (texts or {}).get(key[1], ""))]
+    wrong = {key for key, total in totals.items() if total and key not in right and right
+             and all(abs(total[0] - totals[one][0]) * 1000 > total[0] for one in right)}
+    for key in wrong:
+        for *_, row in whole[key]:
+            move(row, "another schedule of this filing fits the lease balance, and this one does not")
+    names = [name for name in tables if name not in wrong]
     for i, name in enumerate(names):
         for second in names[i + 1:]:
             if name[0] != second[0]:
@@ -193,7 +243,7 @@ def table(store: Path, out: Path, debts: dict[int, Decimal]) -> list[dict]:
             if key not in done:
                 rows.append({"status": "refused", "reason": reason, "models": model, "kind": key[0], "measure": key[1],
                              "period": "", "value": "", "page": key[2], "quote": key[3]})
-        alarms(rows, debts[filing.id_doc], filing.reference_date)
+        alarms(rows, debts[filing.id_doc], filing.reference_date, {page.page: page.text_layer for page in pages})
         result += [{"id_doc": filing.id_doc, "company": filing.name, **row} for row in rows]
     return result
 
