@@ -453,6 +453,39 @@ def test_2_schedules_that_do_not_agree_wait_for_a_review():
     assert statuses([("calendar 2026 2026", 318732), ("calendar 2026 2026", 428740), ("calendar 2027 2027", 169845)]) == [True] * 3
 
 
+
+def test_the_schedule_that_fits_the_lease_balance_does_not_wait():
+    """The page prints the total of 1 schedule, the interest and the balance: a schedule with another total is the wrong one."""
+    from src.obligations.facts import alarms
+
+    def statuses(right, right_text, other, other_text, balance, quote=None):
+        def row(kind, measure, period, value, page, quote=None):
+            return {"status": "to_review" if value == 115804 else "agreed", "reason": "", "kind": kind, "measure": measure, "period": period, "value": str(value * 1000), "page": page, "quote": quote}
+
+        rows = [row("lease_maturity", "undiscounted", period, value, 1) for period, value in right]
+        rows += [row("lease_maturity", "undiscounted", period, value, 2, quote) for period, value in other]
+        alarms(rows + [row("lease", "balance", "", balance, 1)], Decimal(10 ** 9), date(2025, 12, 31), {1: right_text, 2: other_text})
+        return [one["status"] == "to_review" for one in rows]
+
+    # Lojas Quero-Quero, pages 61 and 57: the first year differs by 1.8 %. On page 57, 1 model alone gives the 2nd period, and none the last
+    right = [("relative 0 12", 130180), ("relative 12 60", 383090), ("relative 60 120", 166402), ("relative 120 None", 64255)]
+    other = [("relative 0 12", 127927), ("relative 12 24", 115804), ("relative 24 36", 101731)]
+    line = "Passivos de arrendamento 510.840 728.851 127.927 115.804 101.731 383.389"
+    text = "Valores não descontados 741.571 2.356 743.927\nJuros embutidos (232.910) (177) (233.087)\nSaldo em 31/12/2025 508.661 2.179 510.840"
+    assert statuses(right, text, other, line, 510840, line) == [False] * 4 + [True] * 3
+    # no proof on the page: the interest is not printed, or the total of the other schedule is not known
+    assert statuses(right, text.replace("233.087", "233.187"), other, line, 510840, line) == [False] * 5 + [True, False]
+    assert statuses(right, text, other, "127.927 115.804 101.731", 510840, "127.927 115.804 101.731") == [False] * 5 + [True, False]
+    # Turbi, pages 14 and 22: only the schedule that does not fit waits; the page rounds its total by 1
+    right = [("calendar 2026 2026", 5230), ("calendar 2027 2027", 5230), ("calendar 2028 2028", 3588), ("calendar 2029 2029", 1074), ("calendar 2030 2030", 329)]
+    other = [("calendar 2026 2026", 5916), ("calendar 2027 2027", 5916), ("calendar 2028 2028", 4059), ("calendar 2029 2029", 1215), ("calendar 2030 2030", 372)]
+    assert statuses(right, "15.451 (2.028) 13.423", other, "17.479", 13423) == [False] * 5 + [True] * 5
+    assert statuses(right, "15.451", other, "17.479", 13423) == [True] * 10
+    # the same total in both: a label of 1 of them is wrong, and the total cannot say which
+    late = [("calendar 2026 2026", 5230), ("calendar 2027 2027", 3588), ("calendar 2028 2028", 6633)]
+    assert statuses(right, "15.451 (2.028) 13.423", late, "15.451", 13423) == [False] + [True] * 4 + [False] + [True] * 2
+
+
 def test_the_current_part_and_the_later_years_are_1_schedule():
     from src.obligations.facts import alarms
 

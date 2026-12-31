@@ -426,7 +426,17 @@ Both readers give 56 of the 61. The lines of all 61 were compared with the pages
 **The alarm for 2 schedules worked once and missed once on new companies. It is not proven yet.**
 
 - It worked for Inbrands, which is not in the control: 9 facts wait. The schedule of page 24 gives the recorded liability of 105,719, and the one of page 7 adds up to 135,441 and does not.
+  Correction of 2026-12-31: page 7 is not wrong. Its total is that of the second line of page 24, the payments with inflation (113,546 + 21,895). The first line is without inflation.
 - It missed Lojas Quero-Quero. The first year differs by 1.8 %, under the limit of 2 %, and the other periods of the 2 tables do not end at the same date, so the alarm cannot compare them.
 - Grupo Multilaser prints a second schedule that puts the whole liability under 1 year (page 68). No model gave it, so the alarm had nothing to compare. The facts from page 45 agree with the liability.
 
 Pettenati, which prints the wrong unit, has no fact: neither model found an obligation, so the wrong unit had no effect. Celeo Redes has no fact either.
+
+**The alarm now also looks at the totals, changed after this control.** The 2 % limit missed Lojas Quero-Quero. When a page prints a lease balance, and the interest that leads from it to the total of an
+undiscounted schedule, this schedule is the right one. A schedule of the same filing with another total then waits for a review, however small the difference is, and the right one does not wait.
+
+- 6 facts move from `agreed` to `to_review`: Desktop 4 (page 69 adds up to 93,338, page 40 to 110,643) and Lojas Quero-Quero 2 (page 57).
+- 18 facts go back from `to_review` to `agreed`: Origem 5, Turbi 5, PRIO 4 and PRIO Forte 4. The pages of all 24 facts were read.
+- It cannot choose when the page does not print the interest, when both schedules add up to the balance, or when both have the same total: then one has a wrong label, and both wait as before.
+- The 226 companies now have 1,360 `agreed`, 925 `to_review` and 319 `refused`. No value changed. The results of the controls above are those before this change.
+- The change was written after seeing these errors, so only a control on new companies can prove it.

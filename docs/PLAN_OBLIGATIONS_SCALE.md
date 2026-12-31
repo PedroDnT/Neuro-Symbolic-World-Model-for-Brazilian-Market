@@ -109,6 +109,9 @@ schedule by year starts inside those 12 months, its years are doubtful, and all 
 Added on 2026-12-30, after the control of ranks 181 to 210: when 2 lease schedules of 1 filing differ by more than 2 % for the same stretch of time, the periods of both wait for a review, from the
 first difference on. The same holds when 1 whole schedule ends and the other has an amount after its end, and when 1 schedule gives 2 amounts for 1 period. Nothing here says which schedule is right.
 
+Changed on 2026-12-31, after the control of ranks 211 to 240: when a page prints a lease balance and the interest that leads from it to the total of an undiscounted schedule, this schedule is the
+right one and does not wait. A schedule with another total waits, however small the difference is. The total cannot choose between 2 schedules with the same total.
+
 ## Where the data goes
 
 `store/obligations_all/`: the files read, the page text (about 50 MB for all, at the 0.19 MB of each filing until now), the replies, and 1 table of facts with
