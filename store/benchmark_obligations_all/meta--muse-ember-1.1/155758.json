@@ -1,0 +1,395 @@
+{
+ "id_doc": 155758,
+ "company": "KARSTEN S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "3c6b6d92ef4919a7ca67077ac8e1d373e2aaee71a16bee9455019ed48f71c33f",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-30T19:59:43+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "stated_none",
+      "page": 21,
+      "quote": "A Companhia não possui operações de risco sacado e não apurou impactos relevantes no cálculo do ajuste a valor presente de fornecedores em 31 de dezembro de 2025 e 31 de dezembro de 2024."
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 21,
+      "quote": "Passivo de arrendamento 414 797 8.886 4.685",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "8.886"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores em milhares de Reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 20,
+      "quote": "Circulante 414 546 3.126 2.524",
+      "period_label": "Circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "3.126"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores em milhares de Reais"
+     },
+     {
+      "page": 20,
+      "quote": "2026 - 251 - 1.400",
+      "period_label": "2026",
+      "period_basis": "calendar",
+      "first_year": "2026",
+      "starts_after_first_year": false,
+      "last_year": "2026",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "-"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores em milhares de Reais"
+     },
+     {
+      "page": 20,
+      "quote": "2027 - - 2.118 660",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "2.118"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores em milhares de Reais"
+     },
+     {
+      "page": 20,
+      "quote": "2028 - - 1.505 101",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "1.505"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores em milhares de Reais"
+     },
+     {
+      "page": 20,
+      "quote": "2029 - - 1.515 -",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "1.515"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores em milhares de Reais"
+     },
+     {
+      "page": 20,
+      "quote": "2030 - - 622 -",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "622"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores em milhares de Reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00299256012",
+   "cost_basis": "reported",
+   "input_tokens": 36175,
+   "output_tokens": 2195
+  },
+  {
+   "time": "2026-12-30T19:59:50+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "stated_none",
+      "page": 21,
+      "quote": "A Companhia não possui operações de risco sacado e não apurou impactos relevantes no cálculo do ajuste a valor presente de fornecedores em 31 de dezembro de 2025 e 31 de dezembro de 2024."
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 20,
+      "quote": "Passivo de arrendamento 414 797 8.886 4.685",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "8.886"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores em milhares de Reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 20,
+      "quote": "Circulante 414 546 3.126 2.524",
+      "period_label": "Circulante",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "3.126"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores em milhares de Reais"
+     },
+     {
+      "page": 20,
+      "quote": "2027 - - 2.118 660",
+      "period_label": "2027",
+      "period_basis": "calendar",
+      "first_year": "2027",
+      "starts_after_first_year": false,
+      "last_year": "2027",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "2.118"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores em milhares de Reais"
+     },
+     {
+      "page": 20,
+      "quote": "2028 - - 1.505 101",
+      "period_label": "2028",
+      "period_basis": "calendar",
+      "first_year": "2028",
+      "starts_after_first_year": false,
+      "last_year": "2028",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "1.505"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores em milhares de Reais"
+     },
+     {
+      "page": 20,
+      "quote": "2029 - - 1.515 -",
+      "period_label": "2029",
+      "period_basis": "calendar",
+      "first_year": "2029",
+      "starts_after_first_year": false,
+      "last_year": "2029",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "1.515"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores em milhares de Reais"
+     },
+     {
+      "page": 20,
+      "quote": "2030 - - 622 -",
+      "period_label": "2030",
+      "period_basis": "calendar",
+      "first_year": "2030",
+      "starts_after_first_year": false,
+      "last_year": "2030",
+      "from_months": null,
+      "to_months": null,
+      "amount_basis": "carrying",
+      "includes_leases": true,
+      "amounts": [
+       "622"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores em milhares de Reais"
+     }
+    ]
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00096361452",
+   "cost_basis": "reported",
+   "input_tokens": 36483,
+   "output_tokens": 2495
+  }
+ ]
+}

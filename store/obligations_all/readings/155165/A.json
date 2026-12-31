@@ -1,0 +1,232 @@
+{
+ "reader": "A",
+ "id_doc": 155165,
+ "notes": [
+  "p39: the redeemable preferred shares are recorded in share capital, the redemption terms are not printed, and nearly all of them are held by the controlling family, so share_financing is a doubt.",
+  "p39: 346.423 is given as period_total (raised in the year); all 57.641.217 shares are still outstanding at the reference date, so balance is also possible.",
+  "p36, p49: the consolidated balance with related parties is 20.207 in the note on related parties and 2.720 in the table of financial instruments; the note is used.",
+  "p36: the text calls these balances advances of profits, without interest and without a due date, so the kind other is a doubt.",
+  "p37: the price for RNI Incorporadora Imobiliária 451 shows a dash at 2025 (2.727 in 2024, last instalment August 2025), so acquisition_payable is stated_none on a table line and not on a sentence.",
+  "p32: 'Cauções a pagar' (43.934) are contractual retentions from contractors without interest and are left out.",
+  "p48: the net debt table prints a dash for leases in 2025, against 17.257 on p28."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "stated_none",
+   "page": 37,
+   "quote": "Aquisição de participação societária a pagar (i) - 2.727 - 2.727"
+  },
+  {
+   "kind": "share_financing",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 28,
+   "quote": "Saldos em 31 de dezembro de 2025 17.257",
+   "source": "table",
+   "kind": "lease",
+   "name_as_written": "passivos de arrendamento",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "17.257"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 39,
+   "quote": "Em 05 de dezembro de 2025, foi homologado o aumento de capital social da Companhia no \nvalor de R$346.423 com a emissão de 57.641.217 novas ações preferenciais, nominativas, \nescriturais, sem valor nominal e resgatáveis “PNs Resgataveis”",
+   "source": "text",
+   "kind": "share_financing",
+   "name_as_written": "PNs Resgataveis",
+   "counterparty": null,
+   "measure": "period_total",
+   "amounts": [
+    "346.423"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "not_stated"
+  },
+  {
+   "page": 36,
+   "quote": "Centro Oeste Negócios Imobiliários Ltda. - - 20.207 -",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Contas a pagar com partes relacionadas",
+   "counterparty": "Centro Oeste Negócios Imobiliários Ltda.",
+   "measure": "balance",
+   "amounts": [
+    "20.207"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais",
+   "recorded": "other_liability"
+  }
+ ],
+ "lease_maturities": [
+  {
+   "page": 28,
+   "quote": "2026 6.517 1.899",
+   "period_label": "2026",
+   "period_basis": "calendar",
+   "first_year": "2026",
+   "starts_after_first_year": false,
+   "last_year": "2026",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "6.517"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 28,
+   "quote": "2027 6.563 2.103",
+   "period_label": "2027",
+   "period_basis": "calendar",
+   "first_year": "2027",
+   "starts_after_first_year": false,
+   "last_year": "2027",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "6.563"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 28,
+   "quote": "2028 3.290 2.341",
+   "period_label": "2028",
+   "period_basis": "calendar",
+   "first_year": "2028",
+   "starts_after_first_year": false,
+   "last_year": "2028",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "3.290"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 28,
+   "quote": "2029 887 838",
+   "period_label": "2029",
+   "period_basis": "calendar",
+   "first_year": "2029",
+   "starts_after_first_year": false,
+   "last_year": "2029",
+   "from_months": null,
+   "to_months": null,
+   "amount_basis": "carrying",
+   "includes_leases": true,
+   "amounts": [
+    "887"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 50,
+   "quote": "Arrendamentos 17.257 8.086 11.904 19.990",
+   "period_label": "Menos de 1 ano",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 0,
+   "to_months": 12,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "8.086"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  },
+  {
+   "page": 50,
+   "quote": "Arrendamentos 17.257 8.086 11.904 19.990",
+   "period_label": "De 1 a 5 anos",
+   "period_basis": "relative",
+   "first_year": null,
+   "starts_after_first_year": false,
+   "last_year": null,
+   "from_months": 12,
+   "to_months": 60,
+   "amount_basis": "undiscounted",
+   "includes_leases": true,
+   "amounts": [
+    "11.904"
+   ],
+   "printed_as_outflow": false,
+   "unit": "thousand",
+   "unit_as_written": "milhares de reais"
+  }
+ ]
+}

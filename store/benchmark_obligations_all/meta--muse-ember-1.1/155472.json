@@ -1,0 +1,113 @@
+{
+ "id_doc": 155472,
+ "company": "RNI NEGÓCIOS IMOBILIÁRIOS S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "832a17bacd44dee4cc9e9f4bdfc045fb23dea22058f03342a9504ed1aea1149c",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-30T19:59:28+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "stated_none",
+      "page": 55,
+      "quote": "A Companhia e suas controladas fornecem garantias financeiras apenas para obrigações próprias e de suas controladas."
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 26,
+      "quote": "Cessão de recebíveis 47.006 24.522 15.968 7.953 2.704 98.153",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "Cessão de recebíveis",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "98.153"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 41,
+      "quote": "Créditos (débitos) com partes relacionadas (a) 14.386 1.587 1.345 9.590 2.629 443",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Créditos (débitos) com partes relacionadas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "1.587"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00426199752",
+   "cost_basis": "reported",
+   "input_tokens": 51313,
+   "output_tokens": 2831
+  }
+ ]
+}

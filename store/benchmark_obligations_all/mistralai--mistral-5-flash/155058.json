@@ -1,0 +1,470 @@
+{
+ "id_doc": 155058,
+ "company": "LOJAS QUERO QUERO S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "5ce00826b1889ad0e1c74dbd5f44e7e72969365901442005de78e3f958caa127",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-30T19:59:58+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 60,
+      "quote": "Saldo em 31/12/25 508.661 2.179 510.840",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Passivo de Arrendamento",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "510.840"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais - R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 38,
+      "quote": "Total Fornecedores Convênio 10.866 19.296",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Fornecedores - convênio",
+      "counterparty": "instituições financeiras parceiras da Companhia",
+      "measure": "balance",
+      "amounts": [
+       "10.866"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais - R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 22,
+      "quote": "Total 1.002.720 944.352",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "Cotas seniores FIDC Verdecard",
+      "counterparty": "demais cotistas do fundo",
+      "measure": "balance",
+      "amounts": [
+       "1.002.720"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais - R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 20,
+      "quote": "Em 14 de maio de 2025, o FIDC Verdecard procedeu com a emissão da 13ª série de cotas seniores no montante de R$400.000, equivalente a 400.000 (quatrocentos mil) cotas seniores, com prazo de cinco anos",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "emissão da 13ª série de cotas seniores",
+      "counterparty": null,
+      "measure": "period_total",
+      "amounts": [
+       "400.000"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expresso em milhares de reais - R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 42,
+      "quote": "Saldo em 31 de dezembro de 2025 31",
+      "source": "table",
+      "kind": "acquisition_payable",
+      "name_as_written": "Contas a pagar por aquisição de investimento",
+      "counterparty": "antigos acionistas fundadores da Companhia",
+      "measure": "balance",
+      "amounts": [
+       "31"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais - R$",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 38,
+      "quote": "Inclui também financiamento direto por certos fornecedores no montante de R$42.743 (R$43.467 em 31 de dezembro de 2024) com prazo médio de 136 dias (136 dias em 31 de dezembro de 2024) sujeito a juros de mercado.",
+      "source": "footnote",
+      "kind": "other",
+      "name_as_written": "financiamento direto por certos fornecedores",
+      "counterparty": "certos fornecedores",
+      "measure": "balance",
+      "amounts": [
+       "42.743"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais - R$",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 61,
+      "quote": "< 1 ano 128.896 1.284 130.180",
+      "period_label": "< 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "130.180"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "R$ Mil"
+     },
+     {
+      "page": 61,
+      "quote": "1 a 5 anos 382.018 1.072 383.090",
+      "period_label": "1 a 5 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 60,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "383.090"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "R$ Mil"
+     },
+     {
+      "page": 61,
+      "quote": "5 a 10 anos 166.402 - 166.402",
+      "period_label": "5 a 10 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 60,
+      "to_months": 120,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "166.402"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "R$ Mil"
+     },
+     {
+      "page": 61,
+      "quote": "> 10 anos 64.255 - 64.255",
+      "period_label": "> 10 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 120,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "64.255"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "R$ Mil"
+     },
+     {
+      "page": 57,
+      "quote": "Passivos de arrendamento 510.840 728.851 127.927 115.804 101.731 383.389",
+      "period_label": "12 meses",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "127.927"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais - R$"
+     },
+     {
+      "page": 57,
+      "quote": "Passivos de arrendamento 510.840 728.851 127.927 115.804 101.731 383.389",
+      "period_label": "2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "115.804"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expresso em milhares de reais - R$"
+     },
+     {
+      "page": 57,
+      "quote": "Passivos de arrendamento 510.840 728.851 127.927 115.804 101.731 383.389",
+      "period_label": "3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "101.731"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expresso em milhares de reais - R$"
+     },
+     {
+      "page": 57,
+      "quote": "Passivos de arrendamento 510.840 728.851 127.927 115.804 101.731 383.389",
+      "period_label": "4 anos ou mais",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 36,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "383.389"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expresso em milhares de reais - R$"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00624055212",
+   "cost_basis": "reported",
+   "input_tokens": 42437,
+   "output_tokens": 11412
+  },
+  {
+   "time": "2026-12-30T20:01:09+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 20,
+      "quote": "Em 14 de maio de 2025, o FIDC Verdecard procedeu com a emissão da 13ª série de cotas seniores no montante de R$400.000, equivalente a 400.000 (quatrocentos mil) cotas seniores, com prazo de cinco anos",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "emissão da 13ª série de cotas seniores",
+      "counterparty": null,
+      "measure": "period_total",
+      "amounts": [
+       "400.000"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais - R$",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 57,
+      "quote": "Passivos de arrendamento 510.840 728.851 127.927 115.804 101.731 383.389",
+      "period_label": "2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "115.804"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais - R$"
+     },
+     {
+      "page": 57,
+      "quote": "Passivos de arrendamento 510.840 728.851 127.927 115.804 101.731 383.389",
+      "period_label": "3 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 24,
+      "to_months": 36,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "101.731"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais - R$"
+     },
+     {
+      "page": 57,
+      "quote": "Passivos de arrendamento 510.840 728.851 127.927 115.804 101.731 383.389",
+      "period_label": "4 anos ou mais",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 48,
+      "to_months": null,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "383.389"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais - R$"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00339749784",
+   "cost_basis": "reported",
+   "input_tokens": 43138,
+   "output_tokens": 12146
+  }
+ ]
+}

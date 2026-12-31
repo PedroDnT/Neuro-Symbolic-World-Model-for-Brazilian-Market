@@ -1,0 +1,306 @@
+{
+ "id_doc": 155186,
+ "company": "URBA DESENVOLVIMENTO URBANO S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "12d2133de3cdd5ab5028d7f02e2b1f2793789fe5b0d89495727001d4a8683619",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-30T19:59:49+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "stated_none",
+      "page": 18,
+      "quote": "Além da garantia acima descrita, a Companhia não é garantidora de quaisquer outros tipos de operações de terceiros."
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 12,
+      "quote": "Saldo final 668.511 319.813",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "passivo de cessão",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "668.511"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 12,
+      "quote": "Volume de créditos cedidos 100,253 103,759 103,530 95,951 403,493",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "Volume de créditos cedidos",
+      "counterparty": null,
+      "measure": "period_total",
+      "amounts": [
+       "403,493"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 14,
+      "quote": "Em 31 de dezembro de 2025, a Companhia possui saldos a pagar pela aquisição destes investimentos no total de R$11.012 no circulante e R$6.750 no não circulante",
+      "source": "footnote",
+      "kind": "acquisition_payable",
+      "name_as_written": "saldos a pagar pela aquisição destes investimentos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "11.012",
+       "6.750"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 35,
+      "quote": "Seguro garantia financeiro Garante a indenização ao vendedor do terreno por meio de pagamento em dinheiro em caso de impossibilidade ou insolvência do tomador. 26.030",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro garantia financeiro",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "26.030"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 35,
+      "quote": "Seguro garantia judicial Garante ao beneficiário da apólice o pagamento do valor total do débito em discussão, referente a ação distribuída ou a ser distribuída perante uma das Varas Judiciais. Garantia contratada em substituição ao depósito judicial. 6.259",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro garantia judicial",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "6.259"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00338840172",
+   "cost_basis": "reported",
+   "input_tokens": 37387,
+   "output_tokens": 3095
+  },
+  {
+   "time": "2026-12-30T19:59:57+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "stated_none",
+      "page": 18,
+      "quote": "a Companhia não é garantidora de quaisquer outros tipos de operações de terceiros."
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 12,
+      "quote": "Saldo final 668.511 319.813",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "Passivo de cessão",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "668.511"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 12,
+      "quote": "Volume de créditos cedidos 100,253 103,759 103,530 95,951 403,493",
+      "source": "table",
+      "kind": "receivables_sold",
+      "name_as_written": "Volume de créditos cedidos",
+      "counterparty": null,
+      "measure": "period_total",
+      "amounts": [
+       "403.493"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 14,
+      "quote": "a Companhia possui saldos a pagar pela aquisição destes investimentos no total de R$11.012 no circulante e R$6.750 no não circulante",
+      "source": "footnote",
+      "kind": "acquisition_payable",
+      "name_as_written": "saldos a pagar pela aquisição destes investimentos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "11.012",
+       "6.750"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 35,
+      "quote": "Seguro garantia financeiro Garante a indenização ao vendedor do terreno por meio de pagamento em dinheiro em caso de impossibilidade ou insolvência do tomador. 26.030",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro garantia financeiro",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "26.030"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "off_balance"
+     },
+     {
+      "page": 35,
+      "quote": "Seguro garantia judicial Garante ao beneficiário da apólice o pagamento do valor total do débito em discussão, referente a ação distribuída ou a ser distribuída perante uma das Varas Judiciais. Garantia contratada em substituição ao depósito judicial. 6.259",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Seguro garantia judicial",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "6.259"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Valores expressos em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00131805432",
+   "cost_basis": "reported",
+   "input_tokens": 37596,
+   "output_tokens": 3544
+  }
+ ]
+}

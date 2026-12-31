@@ -1,0 +1,199 @@
+{
+ "reader": "A",
+ "id_doc": 155186,
+ "notes": [
+  "Page 12: the volume of receivables sold in 2025 ('Volume de créditos cedidos' 403,493; 'Valor da operação' 393,647) stands only in a table, with a comma as thousands separator, and no sentence prints it, so no period_total is given.",
+  "Page 12: 'Duration original (meses)' of 45 to 56 is the duration of each issue in months, not an average collection term in days, so no term_days is given.",
+  "Page 14 against page 31: the payable for acquisitions is printed as current 11.012 and non-current 6.750 in the note and as 17.762 in the table of financial instruments; the 2 parts of the note are given.",
+  "Page 20: R$48.301 of land payables, whose suppliers assigned them to financial institutions, is given as supplier_finance although it stays inside 'Contas a pagar por aquisição de terrenos'.",
+  "Page 30: R$1.613 is the balance of supplier invoices discounted with Banco Inter, in a footnote on related parties; it is given as supplier_finance.",
+  "Page 29: the 401 that the group owes to associates (footnote [6]) is money received from them with no due date and no interest; it is given as other.",
+  "Page 18: the parent company MRV guarantees R$ 376.766 of the company's debt; this is no guarantee of a bank or of the group for others, so it is no item.",
+  "Pages 28 and 30: the loan contract with MRV shows interest of 781 in 2025 and no balance at the reference date, so there is no item of shareholder_loan.",
+  "Page 35: the insurance table has no total for the 3 guarantee insurances; 'Seguro infraestrutura' is given because it guarantees works to city halls.",
+  "Page 13: the company must buy back assigned receivables in some events; this is a term of the receivables sold, not share_repurchase.",
+  "Page 14: the duty to other holders of some lots companies is inside the land payables and has no separate amount.",
+  "Page 22: R$260 of customer advances comes from the sale of receivables; it is not a debt of the sale and is no item.",
+  "Page 30: the lease of the head office ended on 29/12/2025 and no lease liability is printed."
+ ],
+ "answers": [
+  {
+   "kind": "lease",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "supplier_finance",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "receivables_sold",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "acquisition_payable",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_financing",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "shareholder_loan",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "share_repurchase",
+   "answer": "not_found",
+   "page": null,
+   "quote": null
+  },
+  {
+   "kind": "third_party_guarantee",
+   "answer": "stated_none",
+   "page": 18,
+   "quote": "conforme mencionado na nota 5. Além da garantia acima descrita, a Companhia não é garantidora de quaisquer \noutros tipos de operações de terceiros."
+  },
+  {
+   "kind": "bank_guarantee",
+   "answer": "found",
+   "page": null,
+   "quote": null
+  }
+ ],
+ "items": [
+  {
+   "page": 12,
+   "quote": "Saldo final 668.511 319.813",
+   "source": "table",
+   "kind": "receivables_sold",
+   "name_as_written": "passivo de cessão",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "668.511"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 14,
+   "quote": "sociedades. Em 31 de dezembro de 2025, a Companhia possui saldos a pagar pela aquisição destes investimentos no total de R$11.012 no circulante e R$6.750 no não circulante",
+   "source": "footnote",
+   "kind": "acquisition_payable",
+   "name_as_written": "saldos a pagar pela aquisição destes investimentos",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "11.012",
+    "6.750"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 20,
+   "quote": "pagamento, sendo que do total do contas a pagar por aquisição de terrenos em 31 de dezembro de 2025, R$48.301",
+   "source": "text",
+   "kind": "supplier_finance",
+   "name_as_written": "Alguns fornecedores de terrenos cederam seus recebíveis a instituições financeiras",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "48.301"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 30,
+   "quote": "respectivos fornecedores. Em 31 de dezembro de 2025, o saldo consolidado mantido neste tipo de operações monta em R$1.613",
+   "source": "footnote",
+   "kind": "supplier_finance",
+   "name_as_written": "faturas de fornecedores",
+   "counterparty": "Banco Inter S.A.",
+   "measure": "balance",
+   "amounts": [
+    "1.613"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "not_stated"
+  },
+  {
+   "page": 29,
+   "quote": "SPEs [6] - - 401 140 - - 66.546 49.220",
+   "source": "table",
+   "kind": "other",
+   "name_as_written": "Obrigações com empresas ligadas",
+   "counterparty": "SPEs",
+   "measure": "balance",
+   "amounts": [
+    "401"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "other_liability"
+  },
+  {
+   "page": 35,
+   "quote": "Seguro infraestrutura\nGarantir às Prefeituras / orgãos de saneamento a execução das obras de infraestrutura \nque são exigidas para os processos de licenciamento dos loteamentos em \ndesenvolvimento.\n245.939",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro infraestrutura",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "245.939"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 35,
+   "quote": "Seguro garantia \nfinanceiro\nGarante a indenização ao vendedor do terreno por meio de pagamento em dinheiro em \ncaso de impossibilidade ou insolvência do tomador.\n26.030",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia financeiro",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "26.030"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "off_balance"
+  },
+  {
+   "page": 35,
+   "quote": "Seguro garantia judicial\nGarante ao beneficiário da apólice o pagamento do valor total do débito em discussão, \nreferente a ação distribuída ou a ser distribuída perante uma das Varas Judiciais. Garantia \ncontratada em substituição ao depósito judicial.\n6.259",
+   "source": "table",
+   "kind": "bank_guarantee",
+   "name_as_written": "Seguro garantia judicial",
+   "counterparty": null,
+   "measure": "balance",
+   "amounts": [
+    "6.259"
+   ],
+   "unit": "thousand",
+   "unit_as_written": "Valores expressos em milhares de reais",
+   "recorded": "off_balance"
+  }
+ ],
+ "lease_maturities": []
+}

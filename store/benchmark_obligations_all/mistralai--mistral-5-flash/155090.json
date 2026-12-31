@@ -1,0 +1,167 @@
+{
+ "id_doc": 155090,
+ "company": "OUROFINO S.A.",
+ "model": "mistralai/mistral-5-flash",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "95ccd41626279bdb711cfc7ef2db199f82562935d1f0cc91191ae127025a0d9b",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-30T20:02:18+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "stated_none",
+      "page": 35,
+      "quote": "A Companhia não possui ações ordinárias em circulação que possam causar diluição ou dívida conversível em ações ordinárias."
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 39,
+      "quote": "Arrendamentos 7.947 115 14.005 15.778",
+      "source": "table",
+      "kind": "lease",
+      "name_as_written": "Arrendamentos",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "14.005"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 26,
+      "quote": "Risco sacado (ii) Taxa média de 18,92% ao ano\n(2024 - 15,21% ao ano) 1.379 3.296",
+      "source": "table",
+      "kind": "supplier_finance",
+      "name_as_written": "Risco sacado",
+      "counterparty": "instituições financeiras",
+      "measure": "balance",
+      "amounts": [
+       "1.379"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 26,
+      "quote": "Os financiamentos destinados a Pesquisa, Inovação e Desenvolvimento de produtos, contratados pela controlada Ouro Fino Saúde Animal Ltda. junto à FINEP, estão garantidos por: (i) fianças bancárias, no montante de R$482.988;",
+      "source": "text",
+      "kind": "bank_guarantee",
+      "name_as_written": "fianças bancárias",
+      "counterparty": "FINEP",
+      "measure": "balance",
+      "amounts": [
+       "482.988"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": [
+     {
+      "page": 44,
+      "quote": "Arrendamentos (i) 9.592 6.997",
+      "period_label": "Menos de 1 ano",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 0,
+      "to_months": 12,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "9.592"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     },
+     {
+      "page": 44,
+      "quote": "Arrendamentos (i) 9.592 6.997",
+      "period_label": "Entre 1 e 2 anos",
+      "period_basis": "relative",
+      "first_year": null,
+      "starts_after_first_year": false,
+      "last_year": null,
+      "from_months": 12,
+      "to_months": 24,
+      "amount_basis": "undiscounted",
+      "includes_leases": true,
+      "amounts": [
+       "6.997"
+      ],
+      "printed_as_outflow": false,
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais"
+     }
+    ]
+   },
+   "model_reported": "mistralai/mistral-5-flash",
+   "provider": "Mistral",
+   "cost_usd": "0.00485364528",
+   "cost_basis": "reported",
+   "input_tokens": 40568,
+   "output_tokens": 6229
+  }
+ ]
+}

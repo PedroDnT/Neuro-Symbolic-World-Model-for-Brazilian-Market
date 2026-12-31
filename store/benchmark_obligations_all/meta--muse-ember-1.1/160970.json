@@ -1,0 +1,214 @@
+{
+ "id_doc": 160970,
+ "company": "ROSSI RESIDENCIAL S.A. - EM RECUPERAÇÃO JUDICIAL",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "739fc98df09598d4f6ceed94aaf2cb5b808570236af2edc04a6134077ec0ca96",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-30T19:59:36+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 17,
+      "quote": "Em 31 de dezembro de 2025, o valor contábil do respectivo passivo é de R$ 1.425 na controladora e no consolidado (R$ 1.294 em 31 de dezembro de 2024), conforme Nota Explicativa no 9.b.",
+      "source": "text",
+      "kind": "receivables_sold",
+      "name_as_written": "cessão de créditos",
+      "counterparty": "instituições financeiras",
+      "measure": "balance",
+      "amounts": [
+       "1.425"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "loan_note"
+     },
+     {
+      "page": 23,
+      "quote": "Total geral 1.049.046 56.621 (9.940) 15.316 1.111.043 (947.994) 163.049 26.088 (553) 30.490 1.167.068 (44.547) 174.527",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Total geral",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "174.527"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     },
+     {
+      "page": 30,
+      "quote": "Passivo com partes relacionadas\nNão controladas 14.538 14.574 14.538 14.573",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Não controladas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "14.538"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00453594042",
+   "cost_basis": "reported",
+   "input_tokens": 54776,
+   "output_tokens": 2929
+  },
+  {
+   "time": "2026-12-30T19:59:46+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 30,
+      "quote": "Não controladas 14.538 14.574 14.538 14.573",
+      "source": "table",
+      "kind": "other",
+      "name_as_written": "Não controladas",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "14.538"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de Reais",
+      "recorded": "other_liability"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Meta",
+   "cost_usd": "0.00139425462",
+   "cost_basis": "reported",
+   "input_tokens": 54968,
+   "output_tokens": 2279
+  }
+ ]
+}

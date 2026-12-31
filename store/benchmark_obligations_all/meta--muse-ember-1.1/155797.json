@@ -1,0 +1,113 @@
+{
+ "id_doc": 155797,
+ "company": "WLM PART. E COMÉRCIO DE MÁQUINAS E VEÍCULOS S.A.",
+ "model": "meta/muse-ember-1.1",
+ "effort": "low",
+ "prompt_version": "obligations-v4",
+ "retry_sha256": "2758217bea9b5b7f144403c9a66618270341048045926af3556c505bd5250f3d",
+ "input_sha256": "aa0f70081589ad7e34efd7c0aae37ca8700c70ac5e1b03f6453ba7c467fa72bf",
+ "status": "ok",
+ "calls": [
+  {
+   "time": "2026-12-30T19:59:40+00:00",
+   "error": null,
+   "value": {
+    "answers": [
+     {
+      "kind": "lease",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "supplier_finance",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "receivables_sold",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "acquisition_payable",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_financing",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "shareholder_loan",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "share_repurchase",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "third_party_guarantee",
+      "answer": "not_found",
+      "page": null,
+      "quote": null
+     },
+     {
+      "kind": "bank_guarantee",
+      "answer": "found",
+      "page": null,
+      "quote": null
+     }
+    ],
+    "items": [
+     {
+      "page": 28,
+      "quote": "Dessa operação, R$ 4.125, equivalente a 35% de participação, foram pagos no ato da aquisição e o restante do processo no valor de R$ 8.500, equivalente a 25% de participação,",
+      "source": "text",
+      "kind": "acquisition_payable",
+      "name_as_written": "restante do processo",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "8.500"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "not_stated"
+     },
+     {
+      "page": 60,
+      "quote": "Garantia judicial Débitos de execução fiscal, ações cautelares, mandado de segurança, ações ordinários e etc. R$ 61.300",
+      "source": "table",
+      "kind": "bank_guarantee",
+      "name_as_written": "Garantia judicial",
+      "counterparty": null,
+      "measure": "balance",
+      "amounts": [
+       "61.300"
+      ],
+      "unit": "thousand",
+      "unit_as_written": "Em milhares de reais",
+      "recorded": "off_balance"
+     }
+    ],
+    "lease_maturities": []
+   },
+   "model_reported": "meta/muse-ember-1.1",
+   "provider": "Google",
+   "cost_usd": "0.00378465912",
+   "cost_basis": "reported",
+   "input_tokens": 46910,
+   "output_tokens": 2334
+  }
+ ]
+}
